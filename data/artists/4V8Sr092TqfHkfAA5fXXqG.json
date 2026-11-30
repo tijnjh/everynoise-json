@@ -15,9 +15,44 @@
   },
   "elementId": "item27",
   "href": "https://everynoise.com/artistprofile.html?id=4V8Sr092TqfHkfAA5fXXqG",
-  "id": "4V8Sr092TqfHkfAA5fXXqG",
+  "spotifyId": "4V8Sr092TqfHkfAA5fXXqG",
+  "itunesId": 102834,
   "genres": [
-    "latinpop",
-    "puertoricanpop"
+    {
+      "genreName": "latin pop",
+      "positioning": {
+        "top": 6316,
+        "left": 826
+      },
+      "style": {
+        "color": "#ae8a03",
+        "fontSize": "126%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3829c17a7890155b43266bc3097cdddd8099a511",
+        "title": "e.g. La Quinta Estacion \"El Sol No Regresa\"",
+        "trackId": "2awKQgW88iq9jFM54VaCAp"
+      },
+      "elementId": "item13",
+      "href": "https://everynoise.com/engenremap-latinpop.html"
+    },
+    {
+      "genreName": "puerto rican pop",
+      "positioning": {
+        "top": 6290,
+        "left": 933
+      },
+      "style": {
+        "color": "#b38805",
+        "fontSize": "111%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/523bf7dfbddbb52e0d03b60003a397efc61114c5",
+        "title": "e.g. Melina Leon \"Cuando una Mujer - Balada\"",
+        "trackId": "5eNnzVKC2F17eTUqh4xxIK"
+      },
+      "elementId": "item127",
+      "href": "https://everynoise.com/engenremap-puertoricanpop.html"
+    }
   ]
 }

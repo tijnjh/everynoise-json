@@ -15,10 +15,62 @@
   },
   "elementId": "item158",
   "href": "https://everynoise.com/artistprofile.html?id=1gdaEBrH99AfhsiQNbaSBp",
-  "id": "1gdaEBrH99AfhsiQNbaSBp",
+  "spotifyId": "1gdaEBrH99AfhsiQNbaSBp",
+  "itunesId": null,
   "genres": [
-    "soul",
-    "soulblues",
-    "southernsoulblues"
+    {
+      "genreName": "soul",
+      "positioning": {
+        "top": 16511,
+        "left": 832
+      },
+      "style": {
+        "color": "#698716",
+        "fontSize": "114%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b7d1edc8d69475f33a6025d4746bb02b04df4adc",
+        "title": "e.g. Curtis Mayfield \"Move On Up\"",
+        "trackId": "2cK7SJ2O3CqDRHeixvFKgh"
+      },
+      "elementId": "item68",
+      "href": "https://everynoise.com/engenremap-soul.html"
+    },
+    {
+      "genreName": "soul blues",
+      "positioning": {
+        "top": 16423,
+        "left": 854
+      },
+      "style": {
+        "color": "#728412",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e2d93ca798309a135b8e9a687b738f26e2c936fa",
+        "title": "e.g. John Primer \"Pay the Price\"",
+        "trackId": "7wWH5g020mkyhjo0zzL3ty"
+      },
+      "elementId": "item579",
+      "href": "https://everynoise.com/engenremap-soulblues.html"
+    },
+    {
+      "genreName": "southern soul blues",
+      "positioning": {
+        "top": 5138,
+        "left": 1045
+      },
+      "style": {
+        "color": "#988b0a",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0ce46fa37845dfff459fa1703aa0b1d8beef0253",
+        "title": "e.g. Stan Mosley \"Stomp\"",
+        "trackId": "5sraRdhps6BIkOFFVaBpGS"
+      },
+      "elementId": "item2638",
+      "href": "https://everynoise.com/engenremap-southernsoulblues.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item23",
   "href": "https://everynoise.com/artistprofile.html?id=7i0URZ8gP6342PKTJWxqbJ",
-  "id": "7i0URZ8gP6342PKTJWxqbJ",
+  "spotifyId": "7i0URZ8gP6342PKTJWxqbJ",
+  "itunesId": null,
   "genres": [
-    "britishbrassband",
-    "euphonium"
+    {
+      "genreName": "british brass band",
+      "positioning": {
+        "top": 21242,
+        "left": 400
+      },
+      "style": {
+        "color": "#3990c9",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fea4bd160e782139378784dce8e4d708120e6777",
+        "title": "e.g. Brighouse And Rastrick Brass Band \"The Floral Dance\"",
+        "trackId": "1QfaXzeHGPavaO5GOV8HDu"
+      },
+      "elementId": "item5200",
+      "href": "https://everynoise.com/engenremap-britishbrassband.html"
+    },
+    {
+      "genreName": "euphonium",
+      "positioning": {
+        "top": 21206,
+        "left": 456
+      },
+      "style": {
+        "color": "#1aacdc",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/75fa943fd1e0350d0452161040eec6f7385c1beb",
+        "title": "e.g. Bastien Baumet \"Symphonic Variants: I. Allegro con brio\"",
+        "trackId": "4fO8TmY6Hla6GGWMdvme32"
+      },
+      "elementId": "item6091",
+      "href": "https://everynoise.com/engenremap-euphonium.html"
+    }
   ]
 }

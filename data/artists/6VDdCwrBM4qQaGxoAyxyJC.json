@@ -15,12 +15,98 @@
   },
   "elementId": "item89",
   "href": "https://everynoise.com/artistprofile.html?id=6VDdCwrBM4qQaGxoAyxyJC",
-  "id": "6VDdCwrBM4qQaGxoAyxyJC",
+  "spotifyId": "6VDdCwrBM4qQaGxoAyxyJC",
+  "itunesId": null,
   "genres": [
-    "modernrock",
-    "modernalternativerock",
-    "indierock",
-    "stompandholler",
-    "pianorock"
+    {
+      "genreName": "modern rock",
+      "positioning": {
+        "top": 5689,
+        "left": 471
+      },
+      "style": {
+        "color": "#bd7812",
+        "fontSize": "127%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a7a72315d777f4ed078d955238f9db158c915fc1",
+        "title": "e.g. Cage The Elephant \"Cigarette Daydreams\"",
+        "trackId": "2tznHmp70DxMyr2XhWLOW0"
+      },
+      "elementId": "item10",
+      "href": "https://everynoise.com/engenremap-modernrock.html"
+    },
+    {
+      "genreName": "modern alternative rock",
+      "positioning": {
+        "top": 5114,
+        "left": 443
+      },
+      "style": {
+        "color": "#be7713",
+        "fontSize": "112%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/19089162cd7d61e5cc80fbc1623332df0c59baa3",
+        "title": "e.g. Nothing But Thieves \"Overcome\"",
+        "trackId": "2YmJZWGcy0yONMCsEKOuVD"
+      },
+      "elementId": "item91",
+      "href": "https://everynoise.com/engenremap-modernalternativerock.html"
+    },
+    {
+      "genreName": "indie rock",
+      "positioning": {
+        "top": 9921,
+        "left": 469
+      },
+      "style": {
+        "color": "#a1823a",
+        "fontSize": "112%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/85280509156c3f6ba4f72d9c25f455f72e9f8240",
+        "title": "e.g. Grizzly Bear \"Two Weeks\"",
+        "trackId": "04uR2cdkgiaLIzebPcs25m"
+      },
+      "elementId": "item93",
+      "href": "https://everynoise.com/engenremap-indierock.html"
+    },
+    {
+      "genreName": "stomp and holler",
+      "positioning": {
+        "top": 13256,
+        "left": 530
+      },
+      "style": {
+        "color": "#818f1b",
+        "fontSize": "111%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/06879b94e321463fd8e20cb3d8b267d5f78c4450",
+        "title": "e.g. Langhorne Slim \"Changes\"",
+        "trackId": "0gKiONJeEtwb3hps4sUgyn"
+      },
+      "elementId": "item122",
+      "href": "https://everynoise.com/engenremap-stompandholler.html"
+    },
+    {
+      "genreName": "piano rock",
+      "positioning": {
+        "top": 12549,
+        "left": 588
+      },
+      "style": {
+        "color": "#9a820c",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/12219c6fd17e96b5196e2ec083d825ee8d13b8e3",
+        "title": "e.g. Jack's Mannequin \"Dark Blue - 2015 Remastered\"",
+        "trackId": "3tZwKujD64Ad6vlDVxZOrg"
+      },
+      "elementId": "item139",
+      "href": "https://everynoise.com/engenremap-pianorock.html"
+    }
   ]
 }

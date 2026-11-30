@@ -15,9 +15,44 @@
   },
   "elementId": "item53",
   "href": "https://everynoise.com/artistprofile.html?id=1eEJbNVFQTDmQETQpLMoWD",
-  "id": "1eEJbNVFQTDmQETQpLMoWD",
+  "spotifyId": "1eEJbNVFQTDmQETQpLMoWD",
+  "itunesId": 1231889882,
   "genres": [
-    "mariachi",
-    "nuevofolkloremexicano"
+    {
+      "genreName": "mariachi",
+      "positioning": {
+        "top": 15208,
+        "left": 765
+      },
+      "style": {
+        "color": "#6b992a",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4a82ad861eef70378068813c7ac9e6ac6f9eb935",
+        "title": "e.g. Mariachi Juvenil Tecalitlan \"El Sinaloense\"",
+        "trackId": "1mJfI3URp5PhC2jCH14lz7"
+      },
+      "elementId": "item202",
+      "href": "https://everynoise.com/engenremap-mariachi.html"
+    },
+    {
+      "genreName": "nuevo folklore mexicano",
+      "positioning": {
+        "top": 13850,
+        "left": 799
+      },
+      "style": {
+        "color": "#78950d",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c92d91aded3fcd1d1ed4499a8bd49be9d2abc908",
+        "title": "e.g. Sonex \"Café\"",
+        "trackId": "1bBmF5nqaoyKKFXPT60pUg"
+      },
+      "elementId": "item1726",
+      "href": "https://everynoise.com/engenremap-nuevofolkloremexicano.html"
+    }
   ]
 }

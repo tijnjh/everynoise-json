@@ -15,9 +15,44 @@
   },
   "elementId": "item24",
   "href": "https://everynoise.com/artistprofile.html?id=3cIJzFXg4AVLLc6z2XLBIu",
-  "id": "3cIJzFXg4AVLLc6z2XLBIu",
+  "spotifyId": "3cIJzFXg4AVLLc6z2XLBIu",
+  "itunesId": null,
   "genres": [
-    "puntarock",
-    "garifunafolk"
+    {
+      "genreName": "punta rock",
+      "positioning": {
+        "top": 6915,
+        "left": 1021
+      },
+      "style": {
+        "color": "#c7770c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9f3d8566b5158310e5da4f7105c599ae3c09484f",
+        "title": "e.g. Mohobub \"Garifuna Punta\"",
+        "trackId": "0mDcnE7ZElnQugHMOXYmlJ"
+      },
+      "elementId": "item3990",
+      "href": "https://everynoise.com/engenremap-puntarock.html"
+    },
+    {
+      "genreName": "garifuna folk",
+      "positioning": {
+        "top": 10574,
+        "left": 923
+      },
+      "style": {
+        "color": "#ac7d14",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3d00bdfbb7da4d143823545d7f503065b5d0732b",
+        "title": "e.g. Andy Palacio \"Weyu Lárigi Weyu\"",
+        "trackId": "6yvj6wuSV2knfaGt7HJBrz"
+      },
+      "elementId": "item5582",
+      "href": "https://everynoise.com/engenremap-garifunafolk.html"
+    }
   ]
 }

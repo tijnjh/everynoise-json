@@ -15,10 +15,62 @@
   },
   "elementId": "item145",
   "href": "https://everynoise.com/artistprofile.html?id=7kwCkEJ384PWm0UQW3hxjS",
-  "id": "7kwCkEJ384PWm0UQW3hxjS",
+  "spotifyId": "7kwCkEJ384PWm0UQW3hxjS",
+  "itunesId": null,
   "genres": [
-    "trap",
-    "southernhiphop",
-    "dfwrap"
+    {
+      "genreName": "trap",
+      "positioning": {
+        "top": 5478,
+        "left": 1064
+      },
+      "style": {
+        "color": "#a38f02",
+        "fontSize": "124%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1e15f2d4ac12c4f851604da51d13eccc5db47cef",
+        "title": "e.g. Rich Homie Quan \"Flex (Ooh, Ooh, Ooh)\"",
+        "trackId": "4T0ScSPdQKmGvruK7pavNP"
+      },
+      "elementId": "item17",
+      "href": "https://everynoise.com/engenremap-trap.html"
+    },
+    {
+      "genreName": "southern hip hop",
+      "positioning": {
+        "top": 5426,
+        "left": 1055
+      },
+      "style": {
+        "color": "#a88a02",
+        "fontSize": "116%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2eb13d7dbfa77401e19d5950eac8cd3c02b76ffe",
+        "title": "e.g. JUVENILE \"Back That Azz Up\"",
+        "trackId": "6o2g1BJvtYQssH84kBYs7y"
+      },
+      "elementId": "item47",
+      "href": "https://everynoise.com/engenremap-southernhiphop.html"
+    },
+    {
+      "genreName": "dfw rap",
+      "positioning": {
+        "top": 5581,
+        "left": 1097
+      },
+      "style": {
+        "color": "#9d8f02",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/54d242c4fafada31774b8ee17e5535c3e7044137",
+        "title": "e.g. Trapboy Freddy \"Freddy (feat. Young Thug)\"",
+        "trackId": "6f7yC0a5lTaUkZcSZ4Dz71"
+      },
+      "elementId": "item223",
+      "href": "https://everynoise.com/engenremap-dfwrap.html"
+    }
   ]
 }

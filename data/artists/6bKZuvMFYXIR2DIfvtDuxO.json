@@ -15,9 +15,44 @@
   },
   "elementId": "item71",
   "href": "https://everynoise.com/artistprofile.html?id=6bKZuvMFYXIR2DIfvtDuxO",
-  "id": "6bKZuvMFYXIR2DIfvtDuxO",
+  "spotifyId": "6bKZuvMFYXIR2DIfvtDuxO",
+  "itunesId": null,
   "genres": [
-    "jazztrombone",
-    "dutchjazz"
+    {
+      "genreName": "jazz trombone",
+      "positioning": {
+        "top": 19428,
+        "left": 858
+      },
+      "style": {
+        "color": "#568470",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/685ddc9feeb44ba686a56e8293dd4851368ff39b",
+        "title": "e.g. Frank Rosolino \"Autumn Leaves\"",
+        "trackId": "2Es56C4pQg3pDyVoh6Ujkq"
+      },
+      "elementId": "item2708",
+      "href": "https://everynoise.com/engenremap-jazztrombone.html"
+    },
+    {
+      "genreName": "dutch jazz",
+      "positioning": {
+        "top": 17154,
+        "left": 697
+      },
+      "style": {
+        "color": "#5a947d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/58dff04c6bc06ef6f77ab34cf3f618240f97980b",
+        "title": "e.g. Benjamin Herman \"A Place I Don’t Know\"",
+        "trackId": "6r5NsGB9lBN4YXT9NXWHDP"
+      },
+      "elementId": "item4233",
+      "href": "https://everynoise.com/engenremap-dutchjazz.html"
+    }
   ]
 }

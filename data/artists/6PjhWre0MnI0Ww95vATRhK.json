@@ -15,9 +15,44 @@
   },
   "elementId": "item94",
   "href": "https://everynoise.com/artistprofile.html?id=6PjhWre0MnI0Ww95vATRhK",
-  "id": "6PjhWre0MnI0Ww95vATRhK",
+  "spotifyId": "6PjhWre0MnI0Ww95vATRhK",
+  "itunesId": null,
   "genres": [
-    "classicukpop",
-    "novelty"
+    {
+      "genreName": "classic uk pop",
+      "positioning": {
+        "top": 11906,
+        "left": 716
+      },
+      "style": {
+        "color": "#8a850b",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0852bd01eb654f9c9e93c76bd889edb45f94643a",
+        "title": "e.g. Gallagher And Lyle \"I Wanna Stay With You\"",
+        "trackId": "61OomBhGVIFOne2dZMiZW7"
+      },
+      "elementId": "item1176",
+      "href": "https://everynoise.com/engenremap-classicukpop.html"
+    },
+    {
+      "genreName": "novelty",
+      "positioning": {
+        "top": 13733,
+        "left": 965
+      },
+      "style": {
+        "color": "#81810f",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8055fb2ddbc5cb2c18144c176b1a1e5cd157a3d5",
+        "title": "e.g. Sheb Wooley \"The Purple People Eater\"",
+        "trackId": "0WkZQPNC0c7yrsMX1arVAd"
+      },
+      "elementId": "item1977",
+      "href": "https://everynoise.com/engenremap-novelty.html"
+    }
   ]
 }

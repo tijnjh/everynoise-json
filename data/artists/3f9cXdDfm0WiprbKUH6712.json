@@ -15,9 +15,44 @@
   },
   "elementId": "item16",
   "href": "https://everynoise.com/artistprofile.html?id=3f9cXdDfm0WiprbKUH6712",
-  "id": "3f9cXdDfm0WiprbKUH6712",
+  "spotifyId": "3f9cXdDfm0WiprbKUH6712",
+  "itunesId": null,
   "genres": [
-    "musicabrasiliense",
-    "musicacampineira"
+    {
+      "genreName": "musica brasiliense",
+      "positioning": {
+        "top": 12811,
+        "left": 802
+      },
+      "style": {
+        "color": "#7d9624",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5fc05615b0e32059048b8ae6b4330dbe15629a1b",
+        "title": "e.g. Letícia Fialho \"Corpo e Canção\"",
+        "trackId": "4K8hQawrqgSIvjnrBvzybg"
+      },
+      "elementId": "item5009",
+      "href": "https://everynoise.com/engenremap-musicabrasiliense.html"
+    },
+    {
+      "genreName": "musica campineira",
+      "positioning": {
+        "top": 10994,
+        "left": 604
+      },
+      "style": {
+        "color": "#8e8d17",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/be05d93c7ac0213a2359c2bb28debf0b0357ba23",
+        "title": "e.g. Čao Laru \"Paira no Ar\"",
+        "trackId": "5JFZgF38a3bINUXwEr8YSx"
+      },
+      "elementId": "item5875",
+      "href": "https://everynoise.com/engenremap-musicacampineira.html"
+    }
   ]
 }

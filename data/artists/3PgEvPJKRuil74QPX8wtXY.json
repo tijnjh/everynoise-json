@@ -15,9 +15,44 @@
   },
   "elementId": "item42",
   "href": "https://everynoise.com/artistprofile.html?id=3PgEvPJKRuil74QPX8wtXY",
-  "id": "3PgEvPJKRuil74QPX8wtXY",
+  "spotifyId": "3PgEvPJKRuil74QPX8wtXY",
+  "itunesId": null,
   "genres": [
-    "modernalternativerock",
-    "indierockism"
+    {
+      "genreName": "modern alternative rock",
+      "positioning": {
+        "top": 5114,
+        "left": 443
+      },
+      "style": {
+        "color": "#be7713",
+        "fontSize": "112%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/19089162cd7d61e5cc80fbc1623332df0c59baa3",
+        "title": "e.g. Nothing But Thieves \"Overcome\"",
+        "trackId": "2YmJZWGcy0yONMCsEKOuVD"
+      },
+      "elementId": "item91",
+      "href": "https://everynoise.com/engenremap-modernalternativerock.html"
+    },
+    {
+      "genreName": "indie rockism",
+      "positioning": {
+        "top": 3945,
+        "left": 433
+      },
+      "style": {
+        "color": "#bc7e09",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/62a429d1755126f7084dc2e74e938f6f57d8d24b",
+        "title": "e.g. Olen \"DOA\"",
+        "trackId": "4sy86utWrvEKd2w7zfnzL3"
+      },
+      "elementId": "item2144",
+      "href": "https://everynoise.com/engenremap-indierockism.html"
+    }
   ]
 }

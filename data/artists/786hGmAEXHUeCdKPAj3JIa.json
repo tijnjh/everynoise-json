@@ -15,9 +15,44 @@
   },
   "elementId": "item4",
   "href": "https://everynoise.com/artistprofile.html?id=786hGmAEXHUeCdKPAj3JIa",
-  "id": "786hGmAEXHUeCdKPAj3JIa",
+  "spotifyId": "786hGmAEXHUeCdKPAj3JIa",
+  "itunesId": 203234926,
   "genres": [
-    "nzreggae",
-    "nzhiphop"
+    {
+      "genreName": "nz reggae",
+      "positioning": {
+        "top": 4520,
+        "left": 1055
+      },
+      "style": {
+        "color": "#9b8c30",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cb0eefd5b759e42c3101ee2d6a6ca2e8e8cc0a62",
+        "title": "e.g. 1814 \"Jah Rastafari\"",
+        "trackId": "2EYh1D0vwuMKmkYxdykhX9"
+      },
+      "elementId": "item1380",
+      "href": "https://everynoise.com/engenremap-nzreggae.html"
+    },
+    {
+      "genreName": "nz hip hop",
+      "positioning": {
+        "top": 5830,
+        "left": 1055
+      },
+      "style": {
+        "color": "#a88612",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/aad48ca7310fca494cafcaef58f0db207b2e622a",
+        "title": "e.g. Mareko \"Stop, Drop and Roll\"",
+        "trackId": "5LXoql0wLI54FCIbn61IU5"
+      },
+      "elementId": "item2238",
+      "href": "https://everynoise.com/engenremap-nzhiphop.html"
+    }
   ]
 }

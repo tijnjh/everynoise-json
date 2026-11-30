@@ -15,10 +15,62 @@
   },
   "elementId": "item104",
   "href": "https://everynoise.com/artistprofile.html?id=0ou1EkRCAJcfRv2P1qKVPo",
-  "id": "0ou1EkRCAJcfRv2P1qKVPo",
+  "spotifyId": "0ou1EkRCAJcfRv2P1qKVPo",
+  "itunesId": null,
   "genres": [
-    "turkishrock",
-    "turkishalternativerock",
-    "turkishpsych"
+    {
+      "genreName": "turkish rock",
+      "positioning": {
+        "top": 10932,
+        "left": 554
+      },
+      "style": {
+        "color": "#90891d",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3fd76c35dd584858b3506d00b2b6106340411d10",
+        "title": "e.g. Gece \"Ben Öldüm\"",
+        "trackId": "3de9GVjuFpwVM6uC5YLQS2"
+      },
+      "elementId": "item200",
+      "href": "https://everynoise.com/engenremap-turkishrock.html"
+    },
+    {
+      "genreName": "turkish alternative rock",
+      "positioning": {
+        "top": 8149,
+        "left": 490
+      },
+      "style": {
+        "color": "#9b8928",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a9fb9ce35ac1875262fb4b9c8a385453533579cc",
+        "title": "e.g. Yok Öyle Kararlı Şeyler \"Özümden Çok\"",
+        "trackId": "1ow3QzXfJEyhRU9UXZBlSf"
+      },
+      "elementId": "item657",
+      "href": "https://everynoise.com/engenremap-turkishalternativerock.html"
+    },
+    {
+      "genreName": "turkish psych",
+      "positioning": {
+        "top": 14241,
+        "left": 659
+      },
+      "style": {
+        "color": "#8d8523",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/74f69159e122c895ea0facb070996dd205221f40",
+        "title": "e.g. Selçuk Alagöz \"Malabadi Köprüsü\"",
+        "trackId": "06kKzXzzIuE6uteIJ2PFHB"
+      },
+      "elementId": "item1276",
+      "href": "https://everynoise.com/engenremap-turkishpsych.html"
+    }
   ]
 }

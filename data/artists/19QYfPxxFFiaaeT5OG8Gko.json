@@ -15,9 +15,44 @@
   },
   "elementId": "item135",
   "href": "https://everynoise.com/artistprofile.html?id=19QYfPxxFFiaaeT5OG8Gko",
-  "id": "19QYfPxxFFiaaeT5OG8Gko",
+  "spotifyId": "19QYfPxxFFiaaeT5OG8Gko",
+  "itunesId": null,
   "genres": [
-    "zouk",
-    "kompa"
+    {
+      "genreName": "zouk",
+      "positioning": {
+        "top": 2862,
+        "left": 1004
+      },
+      "style": {
+        "color": "#bb8e14",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/43707ee46a7a117e1b3370731fcc16d332a8c38c",
+        "title": "e.g. Jocelyne Beroard \"Kolé Séré\"",
+        "trackId": "01CrPv9jX9sUMd4fmSMIWp"
+      },
+      "elementId": "item1988",
+      "href": "https://everynoise.com/engenremap-zouk.html"
+    },
+    {
+      "genreName": "kompa",
+      "positioning": {
+        "top": 7409,
+        "left": 929
+      },
+      "style": {
+        "color": "#b98610",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ae2a9f2ceffa2994c076102596f599c6fe6d20d9",
+        "title": "e.g. Djakout Mizik \"La Familia\"",
+        "trackId": "5CarmzrKgb2VJIv1VOZMIx"
+      },
+      "elementId": "item2334",
+      "href": "https://everynoise.com/engenremap-kompa.html"
+    }
   ]
 }

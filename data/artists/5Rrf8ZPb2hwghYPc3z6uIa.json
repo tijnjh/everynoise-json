@@ -15,10 +15,62 @@
   },
   "elementId": "item46",
   "href": "https://everynoise.com/artistprofile.html?id=5Rrf8ZPb2hwghYPc3z6uIa",
-  "id": "5Rrf8ZPb2hwghYPc3z6uIa",
+  "spotifyId": "5Rrf8ZPb2hwghYPc3z6uIa",
+  "itunesId": 66364087,
   "genres": [
-    "latinclassical",
-    "contemporaryclassical",
-    "americancontemporaryclassical"
+    {
+      "genreName": "latin classical",
+      "positioning": {
+        "top": 20953,
+        "left": 748
+      },
+      "style": {
+        "color": "#3d9c7f",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5ab39045cf6947669f008767ede5cefdcdd5cc70",
+        "title": "e.g. Camargo Guarnieri \"Dansa brasileira\"",
+        "trackId": "1cLcL6WQY5wN92sHHGVZUu"
+      },
+      "elementId": "item1576",
+      "href": "https://everynoise.com/engenremap-latinclassical.html"
+    },
+    {
+      "genreName": "contemporary classical",
+      "positioning": {
+        "top": 21803,
+        "left": 329
+      },
+      "style": {
+        "color": "#1d9e96",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bffd59b41d8743374db2f2e44ca756d0ef02ce74",
+        "title": "e.g. Sofia Gubaidulina \"String Quartet No. 2\"",
+        "trackId": "0SmH4R3Crc2MjeKXZRWszq"
+      },
+      "elementId": "item1655",
+      "href": "https://everynoise.com/engenremap-contemporaryclassical.html"
+    },
+    {
+      "genreName": "american contemporary classical",
+      "positioning": {
+        "top": 21316,
+        "left": 384
+      },
+      "style": {
+        "color": "#1ea1a1",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a2aeaffc67625ec826307b8215ad569d085e35a6",
+        "title": "e.g. John Cage \"In a Landscape\"",
+        "trackId": "1qbrS9PKOzsack0g7LiBhh"
+      },
+      "elementId": "item2314",
+      "href": "https://everynoise.com/engenremap-americancontemporaryclassical.html"
+    }
   ]
 }

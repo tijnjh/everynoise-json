@@ -15,9 +15,44 @@
   },
   "elementId": "item120",
   "href": "https://everynoise.com/artistprofile.html?id=6DMXD8rvBAQzlEf5lwmJiy",
-  "id": "6DMXD8rvBAQzlEf5lwmJiy",
+  "spotifyId": "6DMXD8rvBAQzlEf5lwmJiy",
+  "itunesId": 542478275,
   "genres": [
-    "newwaveofthrashmetal",
-    "austrianmetal"
+    {
+      "genreName": "new wave of thrash metal",
+      "positioning": {
+        "top": 7088,
+        "left": 242
+      },
+      "style": {
+        "color": "#f1443a",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6a1478f0ad469b953e1202a22a4072146cf0d4aa",
+        "title": "e.g. Thrashback \"Night of the Sacrifice\"",
+        "trackId": "7tOhVCRwE93AodlnPuyKwA"
+      },
+      "elementId": "item2870",
+      "href": "https://everynoise.com/engenremap-newwaveofthrashmetal.html"
+    },
+    {
+      "genreName": "austrian metal",
+      "positioning": {
+        "top": 6641,
+        "left": 207
+      },
+      "style": {
+        "color": "#d65945",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6c0558eea4f45a6eb4472762e4982bddd86b6140",
+        "title": "e.g. We Blame The Empire \"As I Fall\"",
+        "trackId": "0pgINHDWuYS5pPvYyGUsWA"
+      },
+      "elementId": "item3580",
+      "href": "https://everynoise.com/engenremap-austrianmetal.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item2",
   "href": "https://everynoise.com/artistprofile.html?id=3Hb64DQZIhDCgyHKrzBXOL",
-  "id": "3Hb64DQZIhDCgyHKrzBXOL",
+  "spotifyId": "3Hb64DQZIhDCgyHKrzBXOL",
+  "itunesId": null,
   "genres": [
-    "icelandicpop",
-    "sunnlensktonlist"
+    {
+      "genreName": "icelandic pop",
+      "positioning": {
+        "top": 10031,
+        "left": 683
+      },
+      "style": {
+        "color": "#868d19",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ea5d67e01cd2faa3da19ba7867da699d4a5900c4",
+        "title": "e.g. Friðrik Dór \"Í síðasta skipti\"",
+        "trackId": "0s6wluanO3gDy0IU5wyQYW"
+      },
+      "elementId": "item1391",
+      "href": "https://everynoise.com/engenremap-icelandicpop.html"
+    },
+    {
+      "genreName": "sunnlensk tonlist",
+      "positioning": {
+        "top": 9700,
+        "left": 700
+      },
+      "style": {
+        "color": "#859120",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5ef15a1e69ddc709d13415fddb33c83ec9355de5",
+        "title": "e.g. Á Móti Sól \"Spenntur\"",
+        "trackId": "6RBl4WDtUNsNLeOpjUwQKa"
+      },
+      "elementId": "item3584",
+      "href": "https://everynoise.com/engenremap-sunnlensktonlist.html"
+    }
   ]
 }

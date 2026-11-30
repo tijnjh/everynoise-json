@@ -15,9 +15,44 @@
   },
   "elementId": "item28",
   "href": "https://everynoise.com/artistprofile.html?id=2wCtq4Tq27Gwul1s90zZ8s",
-  "id": "2wCtq4Tq27Gwul1s90zZ8s",
+  "spotifyId": "2wCtq4Tq27Gwul1s90zZ8s",
+  "itunesId": null,
   "genres": [
-    "nordicshoegaze",
-    "osloindie"
+    {
+      "genreName": "nordic shoegaze",
+      "positioning": {
+        "top": 7100,
+        "left": 221
+      },
+      "style": {
+        "color": "#af8072",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f3052303088e4f9800eabc1d622b8a8c9856affb",
+        "title": "e.g. The Radio Dept. \"Pulling Our Weight\"",
+        "trackId": "5JfibYpOT2Rtw6a0iWHiNm"
+      },
+      "elementId": "item4300",
+      "href": "https://everynoise.com/engenremap-nordicshoegaze.html"
+    },
+    {
+      "genreName": "oslo indie",
+      "positioning": {
+        "top": 10220,
+        "left": 437
+      },
+      "style": {
+        "color": "#948839",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/eb2af05c7b8bac207b6522d9bdde0b0041fed934",
+        "title": "e.g. Cold Mailman \"My Recurring Dream\"",
+        "trackId": "6hratcjVUSMksMLKh1c4m8"
+      },
+      "elementId": "item4649",
+      "href": "https://everynoise.com/engenremap-osloindie.html"
+    }
   ]
 }

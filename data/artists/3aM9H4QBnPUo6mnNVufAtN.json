@@ -15,9 +15,44 @@
   },
   "elementId": "item21",
   "href": "https://everynoise.com/artistprofile.html?id=3aM9H4QBnPUo6mnNVufAtN",
-  "id": "3aM9H4QBnPUo6mnNVufAtN",
+  "spotifyId": "3aM9H4QBnPUo6mnNVufAtN",
+  "itunesId": null,
   "genres": [
-    "cooljazz",
-    "jazztrombone"
+    {
+      "genreName": "cool jazz",
+      "positioning": {
+        "top": 19328,
+        "left": 860
+      },
+      "style": {
+        "color": "#4d965c",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1406b9eeedd7756cba6e52040aaa75f4461e2d25",
+        "title": "e.g. Lee Konitz \"Someone To Watch Over Me\"",
+        "trackId": "3Gcpi1CwKoQtc8B3H2ZOIX"
+      },
+      "elementId": "item891",
+      "href": "https://everynoise.com/engenremap-cooljazz.html"
+    },
+    {
+      "genreName": "jazz trombone",
+      "positioning": {
+        "top": 19428,
+        "left": 858
+      },
+      "style": {
+        "color": "#568470",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/685ddc9feeb44ba686a56e8293dd4851368ff39b",
+        "title": "e.g. Frank Rosolino \"Autumn Leaves\"",
+        "trackId": "2Es56C4pQg3pDyVoh6Ujkq"
+      },
+      "elementId": "item2708",
+      "href": "https://everynoise.com/engenremap-jazztrombone.html"
+    }
   ]
 }

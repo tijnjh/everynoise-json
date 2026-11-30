@@ -15,9 +15,44 @@
   },
   "elementId": "item100",
   "href": "https://everynoise.com/artistprofile.html?id=1Lbqd8FJjClS8zbbH8PhBD",
-  "id": "1Lbqd8FJjClS8zbbH8PhBD",
+  "spotifyId": "1Lbqd8FJjClS8zbbH8PhBD",
+  "itunesId": null,
   "genres": [
-    "acidtechno",
-    "acididm"
+    {
+      "genreName": "acid techno",
+      "positioning": {
+        "top": 1084,
+        "left": 1117
+      },
+      "style": {
+        "color": "#c388cd",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f401879733a52f7b430091ea7151de89a7d5cb41",
+        "title": "e.g. Regal \"Still Raving\"",
+        "trackId": "6wP7R5nWR4Zv5xiqWmGnea"
+      },
+      "elementId": "item2604",
+      "href": "https://everynoise.com/engenremap-acidtechno.html"
+    },
+    {
+      "genreName": "acid idm",
+      "positioning": {
+        "top": 2027,
+        "left": 1079
+      },
+      "style": {
+        "color": "#b68ac4",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a300c38160f90b40353104211f1a64bcffb5a933",
+        "title": "e.g. Bochum Welt \"Southern England in Summer\"",
+        "trackId": "5JpUhAcaSRVMiP6DD5MYzH"
+      },
+      "elementId": "item5061",
+      "href": "https://everynoise.com/engenremap-acididm.html"
+    }
   ]
 }

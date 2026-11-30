@@ -15,9 +15,44 @@
   },
   "elementId": "item87",
   "href": "https://everynoise.com/artistprofile.html?id=2PMFm0z412L9xRCPRfMmkN",
-  "id": "2PMFm0z412L9xRCPRfMmkN",
+  "spotifyId": "2PMFm0z412L9xRCPRfMmkN",
+  "itunesId": null,
   "genres": [
-    "nzpop",
-    "nzhiphop"
+    {
+      "genreName": "nz pop",
+      "positioning": {
+        "top": 7631,
+        "left": 804
+      },
+      "style": {
+        "color": "#899310",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/aca7247c4bb224065d94177597842f9e15078237",
+        "title": "e.g. Drax Project \"Catching Feelings (feat. SIX60)\"",
+        "trackId": "0gCNs3jCCDhObAK0MRghtv"
+      },
+      "elementId": "item556",
+      "href": "https://everynoise.com/engenremap-nzpop.html"
+    },
+    {
+      "genreName": "nz hip hop",
+      "positioning": {
+        "top": 5830,
+        "left": 1055
+      },
+      "style": {
+        "color": "#a88612",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/aad48ca7310fca494cafcaef58f0db207b2e622a",
+        "title": "e.g. Mareko \"Stop, Drop and Roll\"",
+        "trackId": "5LXoql0wLI54FCIbn61IU5"
+      },
+      "elementId": "item2238",
+      "href": "https://everynoise.com/engenremap-nzhiphop.html"
+    }
   ]
 }

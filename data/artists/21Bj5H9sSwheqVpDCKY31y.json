@@ -15,9 +15,44 @@
   },
   "elementId": "item101",
   "href": "https://everynoise.com/artistprofile.html?id=21Bj5H9sSwheqVpDCKY31y",
-  "id": "21Bj5H9sSwheqVpDCKY31y",
+  "spotifyId": "21Bj5H9sSwheqVpDCKY31y",
+  "itunesId": null,
   "genres": [
-    "turkishjazz",
-    "cocuksarkilari"
+    {
+      "genreName": "turkish jazz",
+      "positioning": {
+        "top": 15208,
+        "left": 650
+      },
+      "style": {
+        "color": "#659650",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c2a93d9790458a32a9b28cbe100a1e7583f9cba0",
+        "title": "e.g. Birsen Tezer \"Sanki Rüya\"",
+        "trackId": "694a4ZvjAz7B1RKGEZFMrU"
+      },
+      "elementId": "item1287",
+      "href": "https://everynoise.com/engenremap-turkishjazz.html"
+    },
+    {
+      "genreName": "cocuk sarkilari",
+      "positioning": {
+        "top": 15897,
+        "left": 604
+      },
+      "style": {
+        "color": "#4a9c6b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5372f7104cb12483ffab768ca855f4a3e91ab2d3",
+        "title": "e.g. Sihirli Grup \"Yağ Satarım Bal Satarım\"",
+        "trackId": "2lMtPSgBvAG7JEzxtUqvne"
+      },
+      "elementId": "item2243",
+      "href": "https://everynoise.com/engenremap-cocuksarkilari.html"
+    }
   ]
 }

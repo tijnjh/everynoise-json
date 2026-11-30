@@ -15,9 +15,44 @@
   },
   "elementId": "item147",
   "href": "https://everynoise.com/artistprofile.html?id=6VuxycWaTHHrz5ZP5sNSsd",
-  "id": "6VuxycWaTHHrz5ZP5sNSsd",
+  "spotifyId": "6VuxycWaTHHrz5ZP5sNSsd",
+  "itunesId": null,
   "genres": [
-    "jpop",
-    "japaneseteenpop"
+    {
+      "genreName": "j-pop",
+      "positioning": {
+        "top": 5268,
+        "left": 519
+      },
+      "style": {
+        "color": "#bb7b15",
+        "fontSize": "115%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/32272361f0a4765efd6f50ee68873065bd447998",
+        "title": "e.g. Sukima Switch \"奏(かなで)\"",
+        "trackId": "5RbMlPFL4gVyEHW2lEOuzG"
+      },
+      "elementId": "item57",
+      "href": "https://everynoise.com/engenremap-jpop.html"
+    },
+    {
+      "genreName": "japanese teen pop",
+      "positioning": {
+        "top": 5406,
+        "left": 718
+      },
+      "style": {
+        "color": "#b28408",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5044bb36b2e18a75a64effb1e2004c0ed42f734b",
+        "title": "e.g. マルシィ \"ラブソング\"",
+        "trackId": "5ezanQZbxISkNLgQUW08Cs"
+      },
+      "elementId": "item234",
+      "href": "https://everynoise.com/engenremap-japaneseteenpop.html"
+    }
   ]
 }

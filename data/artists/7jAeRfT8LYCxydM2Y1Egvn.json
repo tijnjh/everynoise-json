@@ -15,9 +15,44 @@
   },
   "elementId": "item5",
   "href": "https://everynoise.com/artistprofile.html?id=7jAeRfT8LYCxydM2Y1Egvn",
-  "id": "7jAeRfT8LYCxydM2Y1Egvn",
+  "spotifyId": "7jAeRfT8LYCxydM2Y1Egvn",
+  "itunesId": 885012,
   "genres": [
-    "experimentalguitar",
-    "tzadik"
+    {
+      "genreName": "experimental guitar",
+      "positioning": {
+        "top": 17271,
+        "left": 540
+      },
+      "style": {
+        "color": "#5c8ba9",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cd0a00181162eb89a364e7e39d9a9ff2efd622d8",
+        "title": "e.g. Loren Connors \"Now Who Are These Guys?\"",
+        "trackId": "6DBGn5MePqP07MppK1s8Vo"
+      },
+      "elementId": "item4111",
+      "href": "https://everynoise.com/engenremap-experimentalguitar.html"
+    },
+    {
+      "genreName": "tzadik",
+      "positioning": {
+        "top": 18060,
+        "left": 521
+      },
+      "style": {
+        "color": "#4b8c84",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/506079c98361ec599da5216d6a77bc98a65826da",
+        "title": "e.g. Morton Feldman \"Rothko Chapel 5\"",
+        "trackId": "3ci95cJaK7fYZN3o9YBTXf"
+      },
+      "elementId": "item4387",
+      "href": "https://everynoise.com/engenremap-tzadik.html"
+    }
   ]
 }

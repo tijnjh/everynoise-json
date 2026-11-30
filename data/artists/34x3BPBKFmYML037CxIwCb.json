@@ -15,9 +15,44 @@
   },
   "elementId": "item82",
   "href": "https://everynoise.com/artistprofile.html?id=34x3BPBKFmYML037CxIwCb",
-  "id": "34x3BPBKFmYML037CxIwCb",
+  "spotifyId": "34x3BPBKFmYML037CxIwCb",
+  "itunesId": null,
   "genres": [
-    "countryblues",
-    "deepdeltablues"
+    {
+      "genreName": "country blues",
+      "positioning": {
+        "top": 20193,
+        "left": 1092
+      },
+      "style": {
+        "color": "#4d9226",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/515b6e0a268fa4ee926cfaae1190f4a80e6a1910",
+        "title": "e.g. Mance Lipscomb \"Sugar Babe\"",
+        "trackId": "4Er5rZBXn4DHdSRpnyLgRb"
+      },
+      "elementId": "item2066",
+      "href": "https://everynoise.com/engenremap-countryblues.html"
+    },
+    {
+      "genreName": "deep delta blues",
+      "positioning": {
+        "top": 21216,
+        "left": 891
+      },
+      "style": {
+        "color": "#409438",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/61928596ef75fffa106f96d7f85b4a87949adba0",
+        "title": "e.g. William Harris \"O what their joy and their glory must be (Regnator Orbis)\"",
+        "trackId": "6uI7v3FS0bNKuH5iXXHsnr"
+      },
+      "elementId": "item6127",
+      "href": "https://everynoise.com/engenremap-deepdeltablues.html"
+    }
   ]
 }

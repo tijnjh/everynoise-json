@@ -15,9 +15,44 @@
   },
   "elementId": "item43",
   "href": "https://everynoise.com/artistprofile.html?id=36dCfwdorBypZDdh4Zlcbg",
-  "id": "36dCfwdorBypZDdh4Zlcbg",
+  "spotifyId": "36dCfwdorBypZDdh4Zlcbg",
+  "itunesId": 63272559,
   "genres": [
-    "warmdrone",
-    "experimentalguitar"
+    {
+      "genreName": "warm drone",
+      "positioning": {
+        "top": 18118,
+        "left": 80
+      },
+      "style": {
+        "color": "#4592cf",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/db2fff10907613eec15f2a56f61b2996724c67bd",
+        "title": "e.g. Rafael Anton Irisarri \"Moments Descend On My Windowpane\"",
+        "trackId": "1D2vuD2SBfeCxfu9ah8nqc"
+      },
+      "elementId": "item3260",
+      "href": "https://everynoise.com/engenremap-warmdrone.html"
+    },
+    {
+      "genreName": "experimental guitar",
+      "positioning": {
+        "top": 17271,
+        "left": 540
+      },
+      "style": {
+        "color": "#5c8ba9",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cd0a00181162eb89a364e7e39d9a9ff2efd622d8",
+        "title": "e.g. Loren Connors \"Now Who Are These Guys?\"",
+        "trackId": "6DBGn5MePqP07MppK1s8Vo"
+      },
+      "elementId": "item4111",
+      "href": "https://everynoise.com/engenremap-experimentalguitar.html"
+    }
   ]
 }

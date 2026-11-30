@@ -15,9 +15,44 @@
   },
   "elementId": "item18",
   "href": "https://everynoise.com/artistprofile.html?id=4cUkGQyhLFqKHBtL58HYVp",
-  "id": "4cUkGQyhLFqKHBtL58HYVp",
+  "spotifyId": "4cUkGQyhLFqKHBtL58HYVp",
+  "itunesId": null,
   "genres": [
-    "indiesoul",
-    "lapop"
+    {
+      "genreName": "indie soul",
+      "positioning": {
+        "top": 7210,
+        "left": 949
+      },
+      "style": {
+        "color": "#928d4a",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/632d6c82c76df12239b31e81936f7ca316a3d45b",
+        "title": "e.g. Tom Misch \"It Runs Through Me\"",
+        "trackId": "0vMctOnb4YNIvbqgkbWNDy"
+      },
+      "elementId": "item186",
+      "href": "https://everynoise.com/engenremap-indiesoul.html"
+    },
+    {
+      "genreName": "la pop",
+      "positioning": {
+        "top": 7211,
+        "left": 760
+      },
+      "style": {
+        "color": "#969015",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/304ab0ffa5902c602b0c0bc9ff81a8fcb7e889d6",
+        "title": "e.g. XYLØ \"yes & no\"",
+        "trackId": "6UVZo6UKUZC1J2KPP3IIwQ"
+      },
+      "elementId": "item442",
+      "href": "https://everynoise.com/engenremap-lapop.html"
+    }
   ]
 }

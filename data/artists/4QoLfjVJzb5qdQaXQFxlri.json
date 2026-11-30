@@ -15,9 +15,44 @@
   },
   "elementId": "item14",
   "href": "https://everynoise.com/artistprofile.html?id=4QoLfjVJzb5qdQaXQFxlri",
-  "id": "4QoLfjVJzb5qdQaXQFxlri",
+  "spotifyId": "4QoLfjVJzb5qdQaXQFxlri",
+  "itunesId": null,
   "genres": [
-    "deeptechhouse",
-    "deepminimaltechno"
+    {
+      "genreName": "deep tech house",
+      "positioning": {
+        "top": 190,
+        "left": 1360
+      },
+      "style": {
+        "color": "#c589c4",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6501bb622dad17b25c50c07996cb69460786fa86",
+        "title": "e.g. Darlyn Vlys \"Horse - Mind Against Remix\"",
+        "trackId": "0BhYGhsSgYFe69zgEz9orO"
+      },
+      "elementId": "item2151",
+      "href": "https://everynoise.com/engenremap-deeptechhouse.html"
+    },
+    {
+      "genreName": "deep minimal techno",
+      "positioning": {
+        "top": 219,
+        "left": 1372
+      },
+      "style": {
+        "color": "#c58ad0",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/40570b78dd2c94a404a2e2b2f935fb707282e916",
+        "title": "e.g. Hollen \"No Limits\"",
+        "trackId": "6Vg8bATN2dtUVbEUJJ4CUm"
+      },
+      "elementId": "item2247",
+      "href": "https://everynoise.com/engenremap-deepminimaltechno.html"
+    }
   ]
 }

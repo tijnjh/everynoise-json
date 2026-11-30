@@ -15,9 +15,44 @@
   },
   "elementId": "item51",
   "href": "https://everynoise.com/artistprofile.html?id=7B70Z3klXMzonBcr5BB4eY",
-  "id": "7B70Z3klXMzonBcr5BB4eY",
+  "spotifyId": "7B70Z3klXMzonBcr5BB4eY",
+  "itunesId": null,
   "genres": [
-    "metalgotico",
-    "metalcearense"
+    {
+      "genreName": "metal gotico",
+      "positioning": {
+        "top": 7682,
+        "left": 270
+      },
+      "style": {
+        "color": "#bf742b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/54b505d097fadd430527d4b78723ae274a8f8edc",
+        "title": "e.g. Nuits Eternelles \"Arsénico y Encaje\"",
+        "trackId": "3WE6YoIcUhkNLFgKCcn143"
+      },
+      "elementId": "item4099",
+      "href": "https://everynoise.com/engenremap-metalgotico.html"
+    },
+    {
+      "genreName": "metal cearense",
+      "positioning": {
+        "top": 9957,
+        "left": 167
+      },
+      "style": {
+        "color": "#e93a45",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f717c088467c60fa1a0782aba746b90805298474",
+        "title": "e.g. Warbiff \"Blessed for What?\"",
+        "trackId": "0LDdtijBhR7SDrIX4ScC1v"
+      },
+      "elementId": "item6078",
+      "href": "https://everynoise.com/engenremap-metalcearense.html"
+    }
   ]
 }

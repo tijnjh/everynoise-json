@@ -15,9 +15,44 @@
   },
   "elementId": "item33",
   "href": "https://everynoise.com/artistprofile.html?id=5zQWNsOjTso1YH6VErZ0Ds",
-  "id": "5zQWNsOjTso1YH6VErZ0Ds",
+  "spotifyId": "5zQWNsOjTso1YH6VErZ0Ds",
+  "itunesId": 350751410,
   "genres": [
-    "deathnroll",
-    "grislydeathmetal"
+    {
+      "genreName": "death 'n' roll",
+      "positioning": {
+        "top": 10073,
+        "left": 176
+      },
+      "style": {
+        "color": "#e6476d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a36f77a328283e31661517f2a2784bb10ed76ac2",
+        "title": "e.g. Entombed \"Wolverine Blues\"",
+        "trackId": "6WBdwdLLif4kuG3s6ot8uB"
+      },
+      "elementId": "item3672",
+      "href": "https://everynoise.com/engenremap-deathnroll.html"
+    },
+    {
+      "genreName": "grisly death metal",
+      "positioning": {
+        "top": 8322,
+        "left": 147
+      },
+      "style": {
+        "color": "#e94189",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3d2c5233139e062e98bc25c54c65a9760379d90d",
+        "title": "e.g. Skeletal Remains \"Void of Despair\"",
+        "trackId": "7KfqeyqviGbEwOKDziI4Ay"
+      },
+      "elementId": "item5510",
+      "href": "https://everynoise.com/engenremap-grislydeathmetal.html"
+    }
   ]
 }

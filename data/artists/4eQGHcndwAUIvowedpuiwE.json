@@ -15,9 +15,44 @@
   },
   "elementId": "item30",
   "href": "https://everynoise.com/artistprofile.html?id=4eQGHcndwAUIvowedpuiwE",
-  "id": "4eQGHcndwAUIvowedpuiwE",
+  "spotifyId": "4eQGHcndwAUIvowedpuiwE",
+  "itunesId": 1138898867,
   "genres": [
-    "experimentalsynth",
-    "acididm"
+    {
+      "genreName": "experimental synth",
+      "positioning": {
+        "top": 13971,
+        "left": 388
+      },
+      "style": {
+        "color": "#6493b8",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1a0003a4402fb275011fa4d2911eb6e4249ba5b6",
+        "title": "e.g. Sarah Davachi \"Or Something\"",
+        "trackId": "07qI32Eu5hhWx54YOaxE1K"
+      },
+      "elementId": "item4090",
+      "href": "https://everynoise.com/engenremap-experimentalsynth.html"
+    },
+    {
+      "genreName": "acid idm",
+      "positioning": {
+        "top": 2027,
+        "left": 1079
+      },
+      "style": {
+        "color": "#b68ac4",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a300c38160f90b40353104211f1a64bcffb5a933",
+        "title": "e.g. Bochum Welt \"Southern England in Summer\"",
+        "trackId": "5JpUhAcaSRVMiP6DD5MYzH"
+      },
+      "elementId": "item5061",
+      "href": "https://everynoise.com/engenremap-acididm.html"
+    }
   ]
 }

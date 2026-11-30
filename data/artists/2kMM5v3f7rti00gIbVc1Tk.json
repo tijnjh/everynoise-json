@@ -15,11 +15,80 @@
   },
   "elementId": "item121",
   "href": "https://everynoise.com/artistprofile.html?id=2kMM5v3f7rti00gIbVc1Tk",
-  "id": "2kMM5v3f7rti00gIbVc1Tk",
+  "spotifyId": "2kMM5v3f7rti00gIbVc1Tk",
+  "itunesId": 4789347,
   "genres": [
-    "classical",
-    "baroque",
-    "earlymusic",
-    "bohemianbaroque"
+    {
+      "genreName": "classical",
+      "positioning": {
+        "top": 21730,
+        "left": 380
+      },
+      "style": {
+        "color": "#24a193",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/13025c200f29b51f981e9821274b18090cd7d2d0",
+        "title": "e.g. Richard Strauss \"Morgen, Op. 27 No. 4 (Arr. Reger for Piano)\"",
+        "trackId": "1YHB1xwXPgCkuGjQ0prNdb"
+      },
+      "elementId": "item151",
+      "href": "https://everynoise.com/engenremap-classical.html"
+    },
+    {
+      "genreName": "baroque",
+      "positioning": {
+        "top": 20573,
+        "left": 394
+      },
+      "style": {
+        "color": "#2ba479",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1fdcd5a816088700d4180db1f57c68cdcbdb2a3b",
+        "title": "e.g. Giovanni Legrenzi \"Lumi, potete piangere\"",
+        "trackId": "6b68ZFSmSx94TfV3K6kDie"
+      },
+      "elementId": "item488",
+      "href": "https://everynoise.com/engenremap-baroque.html"
+    },
+    {
+      "genreName": "early music",
+      "positioning": {
+        "top": 20660,
+        "left": 388
+      },
+      "style": {
+        "color": "#2ba47a",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f05d0ddeea2bbc7851327f842d186db8e02ef682",
+        "title": "e.g. Johannes Ockeghem \"Intemerata Dei mater\"",
+        "trackId": "13dTXGC6c4t9XPMaAzumtU"
+      },
+      "elementId": "item493",
+      "href": "https://everynoise.com/engenremap-earlymusic.html"
+    },
+    {
+      "genreName": "bohemian baroque",
+      "positioning": {
+        "top": 20797,
+        "left": 333
+      },
+      "style": {
+        "color": "#24a864",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/edb3fd7ca716e381a4f378af5241bda7aa4ab469",
+        "title": "e.g. Jan Dismas Zelenka \"Miserere in C Minor Psalm 50, ZWV. 57\"",
+        "trackId": "2HlogpD3MSw6oaETL4hE6l"
+      },
+      "elementId": "item4937",
+      "href": "https://everynoise.com/engenremap-bohemianbaroque.html"
+    }
   ]
 }

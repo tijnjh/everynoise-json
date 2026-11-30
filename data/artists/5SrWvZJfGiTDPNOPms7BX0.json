@@ -15,9 +15,44 @@
   },
   "elementId": "item67",
   "href": "https://everynoise.com/artistprofile.html?id=5SrWvZJfGiTDPNOPms7BX0",
-  "id": "5SrWvZJfGiTDPNOPms7BX0",
+  "spotifyId": "5SrWvZJfGiTDPNOPms7BX0",
+  "itunesId": 342802667,
   "genres": [
-    "throatsinging",
-    "tuvanfolk"
+    {
+      "genreName": "throat singing",
+      "positioning": {
+        "top": 15629,
+        "left": 481
+      },
+      "style": {
+        "color": "#68914a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2606b1329c274f0e584ab23c0acae3507e1c7e30",
+        "title": "e.g. Tuva Ensemble \"Kulteginning Kyigyzy\"",
+        "trackId": "42WjBJfptqlPaNohSVk6Aj"
+      },
+      "elementId": "item3975",
+      "href": "https://everynoise.com/engenremap-throatsinging.html"
+    },
+    {
+      "genreName": "tuvan folk",
+      "positioning": {
+        "top": 17358,
+        "left": 443
+      },
+      "style": {
+        "color": "#5b8f33",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/91b81c9dc5fcaac62a6fecffe8ea0077132b4a5d",
+        "title": "e.g. Huun-Huur-Tu \"Ancestors\"",
+        "trackId": "0upq5GkOZ25DoExIOyWHkE"
+      },
+      "elementId": "item5404",
+      "href": "https://everynoise.com/engenremap-tuvanfolk.html"
+    }
   ]
 }

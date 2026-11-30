@@ -15,9 +15,44 @@
   },
   "elementId": "item61",
   "href": "https://everynoise.com/artistprofile.html?id=6OnvFAxe7lSHRF5NIwo1SS",
-  "id": "6OnvFAxe7lSHRF5NIwo1SS",
+  "spotifyId": "6OnvFAxe7lSHRF5NIwo1SS",
+  "itunesId": null,
   "genres": [
-    "belgianhiphop",
-    "belgianrock"
+    {
+      "genreName": "belgian hip hop",
+      "positioning": {
+        "top": 11328,
+        "left": 1068
+      },
+      "style": {
+        "color": "#949107",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/29d3a3463e94d19d2b0e0bc9a49141d89e6c79f9",
+        "title": "e.g. STIKSTOF \"AMBRAS\"",
+        "trackId": "4lQbDhxd5mxZph2HEnXjNu"
+      },
+      "elementId": "item688",
+      "href": "https://everynoise.com/engenremap-belgianhiphop.html"
+    },
+    {
+      "genreName": "belgian rock",
+      "positioning": {
+        "top": 8910,
+        "left": 607
+      },
+      "style": {
+        "color": "#978621",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/40069ac6b1078c090139621a237dc6f92b2eb64d",
+        "title": "e.g. De Mens \"Irene\"",
+        "trackId": "7aeMoOjk2XxtFopJOSesrO"
+      },
+      "elementId": "item1623",
+      "href": "https://everynoise.com/engenremap-belgianrock.html"
+    }
   ]
 }

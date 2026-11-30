@@ -15,9 +15,44 @@
   },
   "elementId": "item160",
   "href": "https://everynoise.com/artistprofile.html?id=7mDIeCiA6rVy7Mn5LLdJ5x",
-  "id": "7mDIeCiA6rVy7Mn5LLdJ5x",
+  "spotifyId": "7mDIeCiA6rVy7Mn5LLdJ5x",
+  "itunesId": null,
   "genres": [
-    "swissmetal",
-    "swissblackmetal"
+    {
+      "genreName": "swiss metal",
+      "positioning": {
+        "top": 6185,
+        "left": 203
+      },
+      "style": {
+        "color": "#d9554b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/479059fd22756ef4aa4994fa0ebccd1ae92dec91",
+        "title": "e.g. Comaniac \"Desolation Manifest\"",
+        "trackId": "4nr3X7JLDZ0LXw5xFQZ0Ub"
+      },
+      "elementId": "item2696",
+      "href": "https://everynoise.com/engenremap-swissmetal.html"
+    },
+    {
+      "genreName": "swiss black metal",
+      "positioning": {
+        "top": 7174,
+        "left": 129
+      },
+      "style": {
+        "color": "#d34c80",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/127731a9d841087227af698081769b63f907dc14",
+        "title": "e.g. Aara \"Phthonos I\"",
+        "trackId": "1wTkT3b4kn7qENfiAtoNVr"
+      },
+      "elementId": "item4598",
+      "href": "https://everynoise.com/engenremap-swissblackmetal.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item65",
   "href": "https://everynoise.com/artistprofile.html?id=4owt1GWUqAh4gsXT13roop",
-  "id": "4owt1GWUqAh4gsXT13roop",
+  "spotifyId": "4owt1GWUqAh4gsXT13roop",
+  "itunesId": null,
   "genres": [
-    "dutchhiphop",
-    "dutchrappop"
+    {
+      "genreName": "dutch hip hop",
+      "positioning": {
+        "top": 6903,
+        "left": 1123
+      },
+      "style": {
+        "color": "#a48d0c",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b9db080693fb2af296bfbac73d144f49dc1aa32c",
+        "title": "e.g. D-Double \"Draai Ollos\"",
+        "trackId": "2Du9l738OxAnfqhouT8Kv2"
+      },
+      "elementId": "item341",
+      "href": "https://everynoise.com/engenremap-dutchhiphop.html"
+    },
+    {
+      "genreName": "dutch rap pop",
+      "positioning": {
+        "top": 6829,
+        "left": 1150
+      },
+      "style": {
+        "color": "#a0940e",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2105c3845bdbaf838801117dafafa7d6343ec284",
+        "title": "e.g. Equalz \"Stop Met Typen\"",
+        "trackId": "2fBHmGi4cnKynlXd7P6GZD"
+      },
+      "elementId": "item569",
+      "href": "https://everynoise.com/engenremap-dutchrappop.html"
+    }
   ]
 }

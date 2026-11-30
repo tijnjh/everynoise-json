@@ -15,10 +15,62 @@
   },
   "elementId": "item144",
   "href": "https://everynoise.com/artistprofile.html?id=4MPVcjGs9Sq5o5FhcIi1l5",
-  "id": "4MPVcjGs9Sq5o5FhcIi1l5",
+  "spotifyId": "4MPVcjGs9Sq5o5FhcIi1l5",
+  "itunesId": 157815256,
   "genres": [
-    "classicswedishpop",
-    "barnmusik",
-    "vintageswedishpop"
+    {
+      "genreName": "classic swedish pop",
+      "positioning": {
+        "top": 11193,
+        "left": 686
+      },
+      "style": {
+        "color": "#8f8809",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/82fd5159ca860623c820b252b2643087a4b4adf2",
+        "title": "e.g. Marie Fredriksson \"Ännu doftar kärlek\"",
+        "trackId": "2cvgUpzXjHLtoE6P8SccL6"
+      },
+      "elementId": "item538",
+      "href": "https://everynoise.com/engenremap-classicswedishpop.html"
+    },
+    {
+      "genreName": "barnmusik",
+      "positioning": {
+        "top": 14896,
+        "left": 1073
+      },
+      "style": {
+        "color": "#5b8f23",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2ef33e2d148466583872acd02d3213bddd92d367",
+        "title": "e.g. Truls Söderman Carlberg \"Du käre lille snickerbo\"",
+        "trackId": "2qWK67avb4EndczgysMkxu"
+      },
+      "elementId": "item853",
+      "href": "https://everynoise.com/engenremap-barnmusik.html"
+    },
+    {
+      "genreName": "vintage swedish pop",
+      "positioning": {
+        "top": 17108,
+        "left": 854
+      },
+      "style": {
+        "color": "#659015",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3b1906b1c16978c0369e285b67861557a1542c01",
+        "title": "e.g. Bertil Boo \"Violer till mor\"",
+        "trackId": "7gl7izWukORFBHMskrBLzt"
+      },
+      "elementId": "item3364",
+      "href": "https://everynoise.com/engenremap-vintageswedishpop.html"
+    }
   ]
 }

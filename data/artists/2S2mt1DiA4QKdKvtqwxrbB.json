@@ -15,9 +15,44 @@
   },
   "elementId": "item32",
   "href": "https://everynoise.com/artistprofile.html?id=2S2mt1DiA4QKdKvtqwxrbB",
-  "id": "2S2mt1DiA4QKdKvtqwxrbB",
+  "spotifyId": "2S2mt1DiA4QKdKvtqwxrbB",
+  "itunesId": null,
   "genres": [
-    "memphishiphop",
-    "floridarap"
+    {
+      "genreName": "memphis hip hop",
+      "positioning": {
+        "top": 3882,
+        "left": 1141
+      },
+      "style": {
+        "color": "#a29005",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fa0b03f966fef8984c484d2bf06c86f8c43b74d7",
+        "title": "e.g. Gangsta Blac \"Powder\"",
+        "trackId": "4bX8llPsbMtRZhcOoK7n9U"
+      },
+      "elementId": "item201",
+      "href": "https://everynoise.com/engenremap-memphishiphop.html"
+    },
+    {
+      "genreName": "florida rap",
+      "positioning": {
+        "top": 6187,
+        "left": 1137
+      },
+      "style": {
+        "color": "#969502",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/01436bb0e29cccb34b8c6ebcaf6a8281afad7706",
+        "title": "e.g. Rico Cartel \"Hate It or Love It\"",
+        "trackId": "5HfIpePUt0QwN3PKVdwSeG"
+      },
+      "elementId": "item261",
+      "href": "https://everynoise.com/engenremap-floridarap.html"
+    }
   ]
 }

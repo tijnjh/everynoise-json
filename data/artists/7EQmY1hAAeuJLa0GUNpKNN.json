@@ -15,9 +15,44 @@
   },
   "elementId": "item22",
   "href": "https://everynoise.com/artistprofile.html?id=7EQmY1hAAeuJLa0GUNpKNN",
-  "id": "7EQmY1hAAeuJLa0GUNpKNN",
+  "spotifyId": "7EQmY1hAAeuJLa0GUNpKNN",
+  "itunesId": null,
   "genres": [
-    "ontarioindie",
-    "canadianshoegaze"
+    {
+      "genreName": "ontario indie",
+      "positioning": {
+        "top": 10428,
+        "left": 484
+      },
+      "style": {
+        "color": "#9c8528",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c754c470ec1a3d303c2e76517a5ac824b0ee3900",
+        "title": "e.g. Great Lake Swimmers \"Your Rocky Spine\"",
+        "trackId": "0N0r9fZeAPf7OmPnUEMQtv"
+      },
+      "elementId": "item2416",
+      "href": "https://everynoise.com/engenremap-ontarioindie.html"
+    },
+    {
+      "genreName": "canadian shoegaze",
+      "positioning": {
+        "top": 8407,
+        "left": 163
+      },
+      "style": {
+        "color": "#a47d84",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/575468d349d43d767a6d9b5648b41bb71b27053c",
+        "title": "e.g. No Joy \"Hare Tarot Lies\"",
+        "trackId": "5MPwtPihKgW44mnH80rpX1"
+      },
+      "elementId": "item5405",
+      "href": "https://everynoise.com/engenremap-canadianshoegaze.html"
+    }
   ]
 }

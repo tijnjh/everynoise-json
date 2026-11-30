@@ -15,9 +15,44 @@
   },
   "elementId": "item123",
   "href": "https://everynoise.com/artistprofile.html?id=2rblp9fJo16ZPTcKDtlmKW",
-  "id": "2rblp9fJo16ZPTcKDtlmKW",
+  "spotifyId": "2rblp9fJo16ZPTcKDtlmKW",
+  "itunesId": null,
   "genres": [
-    "hiphop",
-    "miamibass"
+    {
+      "genreName": "hip hop",
+      "positioning": {
+        "top": 6854,
+        "left": 1086
+      },
+      "style": {
+        "color": "#ac7f08",
+        "fontSize": "135%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f27225424bca80900ee9a32f4a494c900a012200",
+        "title": "e.g. Nas \"N.Y. State of Mind\"",
+        "trackId": "0trHOzAhNpGCsGBEu7dOJo"
+      },
+      "elementId": "item5",
+      "href": "https://everynoise.com/engenremap-hiphop.html"
+    },
+    {
+      "genreName": "miami bass",
+      "positioning": {
+        "top": 1826,
+        "left": 1237
+      },
+      "style": {
+        "color": "#a3813a",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c331b0b66235aefe8c673d7caba8643b43b912e6",
+        "title": "e.g. 69 Boyz \"Tootsee Roll (Dance Version)\"",
+        "trackId": "0SAIjVOwxVnO1l9HGvLuOU"
+      },
+      "elementId": "item1836",
+      "href": "https://everynoise.com/engenremap-miamibass.html"
+    }
   ]
 }

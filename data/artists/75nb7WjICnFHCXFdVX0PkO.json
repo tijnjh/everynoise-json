@@ -15,10 +15,62 @@
   },
   "elementId": "item123",
   "href": "https://everynoise.com/artistprofile.html?id=75nb7WjICnFHCXFdVX0PkO",
-  "id": "75nb7WjICnFHCXFdVX0PkO",
+  "spotifyId": "75nb7WjICnFHCXFdVX0PkO",
+  "itunesId": 39395188,
   "genres": [
-    "chanson",
-    "frenchrock",
-    "rockindependantfrancais"
+    {
+      "genreName": "chanson",
+      "positioning": {
+        "top": 16202,
+        "left": 756
+      },
+      "style": {
+        "color": "#6b9007",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8de86861b43512362a32d9e5afb72ae98a9a6a14",
+        "title": "e.g. Alain Souchon \"Foule sentimentale\"",
+        "trackId": "2W4ZxAHZAXOf6r65pCskGR"
+      },
+      "elementId": "item259",
+      "href": "https://everynoise.com/engenremap-chanson.html"
+    },
+    {
+      "genreName": "french rock",
+      "positioning": {
+        "top": 11378,
+        "left": 819
+      },
+      "style": {
+        "color": "#8d8612",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/702278b04ee64dd36906cf48a11ee3bf9a8b9f22",
+        "title": "e.g. Les Wampas \"Manu Chao - Single Version\"",
+        "trackId": "3iP2zPzKv47zEB6FsQ5gKW"
+      },
+      "elementId": "item467",
+      "href": "https://everynoise.com/engenremap-frenchrock.html"
+    },
+    {
+      "genreName": "rock independant francais",
+      "positioning": {
+        "top": 6916,
+        "left": 549
+      },
+      "style": {
+        "color": "#a78429",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/aa00ef94ddeda27cda49a690f48ebfd973d3aa1b",
+        "title": "e.g. Deportivo \"Parmi Eux\"",
+        "trackId": "72ATyJjD4fdzdd05Sh2CRo"
+      },
+      "elementId": "item1805",
+      "href": "https://everynoise.com/engenremap-rockindependantfrancais.html"
+    }
   ]
 }

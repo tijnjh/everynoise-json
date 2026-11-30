@@ -15,9 +15,44 @@
   },
   "elementId": "item50",
   "href": "https://everynoise.com/artistprofile.html?id=6fHETUBbKmdmgybtFOFQuc",
-  "id": "6fHETUBbKmdmgybtFOFQuc",
+  "spotifyId": "6fHETUBbKmdmgybtFOFQuc",
+  "itunesId": 138069852,
   "genres": [
-    "garagerock",
-    "britpop"
+    {
+      "genreName": "garage rock",
+      "positioning": {
+        "top": 9106,
+        "left": 396
+      },
+      "style": {
+        "color": "#c6662d",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cc73c19243cd3f3a33b726d2bceec7d49429abc7",
+        "title": "e.g. The Raconteurs \"Steady, As She Goes\"",
+        "trackId": "4xlEKYv7HmC8zXoJIbpZKM"
+      },
+      "elementId": "item148",
+      "href": "https://everynoise.com/engenremap-garagerock.html"
+    },
+    {
+      "genreName": "britpop",
+      "positioning": {
+        "top": 6827,
+        "left": 374
+      },
+      "style": {
+        "color": "#b97620",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/965410f1ef2fedb9474077ae8c6f4de167493863",
+        "title": "e.g. The Bluetones \"Slight Return\"",
+        "trackId": "3SyPTIK2xO4UhlpmKPsnK6"
+      },
+      "elementId": "item288",
+      "href": "https://everynoise.com/engenremap-britpop.html"
+    }
   ]
 }

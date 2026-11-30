@@ -15,9 +15,44 @@
   },
   "elementId": "item148",
   "href": "https://everynoise.com/artistprofile.html?id=2uA0g2bLN2rIGZDkx671Ig",
-  "id": "2uA0g2bLN2rIGZDkx671Ig",
+  "spotifyId": "2uA0g2bLN2rIGZDkx671Ig",
+  "itunesId": null,
   "genres": [
-    "classicsoul",
-    "northernsoul"
+    {
+      "genreName": "classic soul",
+      "positioning": {
+        "top": 14736,
+        "left": 802
+      },
+      "style": {
+        "color": "#7f820f",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/aaa5ade3fb7152515dc70e4814d98ccff6d91be9",
+        "title": "e.g. The Persuaders \"Thin Line Between Love and Hate\"",
+        "trackId": "6uDRZi9MOTtkuNUHMfREib"
+      },
+      "elementId": "item204",
+      "href": "https://everynoise.com/engenremap-classicsoul.html"
+    },
+    {
+      "genreName": "northern soul",
+      "positioning": {
+        "top": 12909,
+        "left": 746
+      },
+      "style": {
+        "color": "#917c0b",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b0316e1acba1fc49318cca666c05af45011cac05",
+        "title": "e.g. Dean Parrish \"I'm on My Way\"",
+        "trackId": "7sw0dqaBBobrSiQY5fUZQb"
+      },
+      "elementId": "item854",
+      "href": "https://everynoise.com/engenremap-northernsoul.html"
+    }
   ]
 }

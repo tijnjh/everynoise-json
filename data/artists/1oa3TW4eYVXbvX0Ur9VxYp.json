@@ -15,9 +15,44 @@
   },
   "elementId": "item12",
   "href": "https://everynoise.com/artistprofile.html?id=1oa3TW4eYVXbvX0Ur9VxYp",
-  "id": "1oa3TW4eYVXbvX0Ur9VxYp",
+  "spotifyId": "1oa3TW4eYVXbvX0Ur9VxYp",
+  "itunesId": null,
   "genres": [
-    "belgiantechno",
-    "hardtechno"
+    {
+      "genreName": "belgian techno",
+      "positioning": {
+        "top": 570,
+        "left": 1221
+      },
+      "style": {
+        "color": "#c089ce",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6859af4e99b6d8f94f0232f750f0f27fd45c976b",
+        "title": "e.g. Charlotte de Witte \"Pria\"",
+        "trackId": "5NLu9XiiF80Txfg2Pl8zE8"
+      },
+      "elementId": "item2587",
+      "href": "https://everynoise.com/engenremap-belgiantechno.html"
+    },
+    {
+      "genreName": "hard techno",
+      "positioning": {
+        "top": 468,
+        "left": 1119
+      },
+      "style": {
+        "color": "#d27ed4",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fcad5c9ba714b030b4f3f52c420b6332de74b8b1",
+        "title": "e.g. Brecc \"Rave Attack\"",
+        "trackId": "5rDRmhgtcOkeiTmLMlQotP"
+      },
+      "elementId": "item2913",
+      "href": "https://everynoise.com/engenremap-hardtechno.html"
+    }
   ]
 }

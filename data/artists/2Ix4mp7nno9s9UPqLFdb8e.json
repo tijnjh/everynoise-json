@@ -15,10 +15,62 @@
   },
   "elementId": "item120",
   "href": "https://everynoise.com/artistprofile.html?id=2Ix4mp7nno9s9UPqLFdb8e",
-  "id": "2Ix4mp7nno9s9UPqLFdb8e",
+  "spotifyId": "2Ix4mp7nno9s9UPqLFdb8e",
+  "itunesId": null,
   "genres": [
-    "speedmetal",
-    "uspowermetal",
-    "nwothm"
+    {
+      "genreName": "speed metal",
+      "positioning": {
+        "top": 8222,
+        "left": 203
+      },
+      "style": {
+        "color": "#e24a31",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fef6939070f877d0d6670492eeb2b8ae253ecc1a",
+        "title": "e.g. Metal Church \"Metal Church\"",
+        "trackId": "34LXW73avo8xz0NLiVuiow"
+      },
+      "elementId": "item435",
+      "href": "https://everynoise.com/engenremap-speedmetal.html"
+    },
+    {
+      "genreName": "us power metal",
+      "positioning": {
+        "top": 8825,
+        "left": 258
+      },
+      "style": {
+        "color": "#d35726",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/640ea7f41becec949745ca0e06433d926cf145dd",
+        "title": "e.g. Jag Panzer \"Achilles\"",
+        "trackId": "7GKjfrjaHDK0WQOFahQaef"
+      },
+      "elementId": "item2281",
+      "href": "https://everynoise.com/engenremap-uspowermetal.html"
+    },
+    {
+      "genreName": "nwothm",
+      "positioning": {
+        "top": 7136,
+        "left": 216
+      },
+      "style": {
+        "color": "#df562e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cc3777a5caf624c3dbc2d8ab39f71a2dbc6b5d50",
+        "title": "e.g. HIGH SPIRITS \"This Is the Night\"",
+        "trackId": "3NFbjY7c562BrA6KgNTazz"
+      },
+      "elementId": "item3620",
+      "href": "https://everynoise.com/engenremap-nwothm.html"
+    }
   ]
 }

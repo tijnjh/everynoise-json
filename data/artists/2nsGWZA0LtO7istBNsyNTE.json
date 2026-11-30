@@ -15,9 +15,44 @@
   },
   "elementId": "item96",
   "href": "https://everynoise.com/artistprofile.html?id=2nsGWZA0LtO7istBNsyNTE",
-  "id": "2nsGWZA0LtO7istBNsyNTE",
+  "spotifyId": "2nsGWZA0LtO7istBNsyNTE",
+  "itunesId": 14915060,
   "genres": [
-    "frenchrock",
-    "frenchpunk"
+    {
+      "genreName": "french rock",
+      "positioning": {
+        "top": 11378,
+        "left": 819
+      },
+      "style": {
+        "color": "#8d8612",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/702278b04ee64dd36906cf48a11ee3bf9a8b9f22",
+        "title": "e.g. Les Wampas \"Manu Chao - Single Version\"",
+        "trackId": "3iP2zPzKv47zEB6FsQ5gKW"
+      },
+      "elementId": "item467",
+      "href": "https://everynoise.com/engenremap-frenchrock.html"
+    },
+    {
+      "genreName": "french punk",
+      "positioning": {
+        "top": 6591,
+        "left": 400
+      },
+      "style": {
+        "color": "#d95b17",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/31b1f996e4676a136ce46b3a8f129aa4bd035734",
+        "title": "e.g. Guerilla Poubelle \"Demain il pleut\"",
+        "trackId": "2h1aovvKPbIupnb8DQLPy6"
+      },
+      "elementId": "item3051",
+      "href": "https://everynoise.com/engenremap-frenchpunk.html"
+    }
   ]
 }

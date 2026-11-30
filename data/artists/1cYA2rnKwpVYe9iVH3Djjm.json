@@ -15,9 +15,44 @@
   },
   "elementId": "item16",
   "href": "https://everynoise.com/artistprofile.html?id=1cYA2rnKwpVYe9iVH3Djjm",
-  "id": "1cYA2rnKwpVYe9iVH3Djjm",
+  "spotifyId": "1cYA2rnKwpVYe9iVH3Djjm",
+  "itunesId": null,
   "genres": [
-    "cloudrapfrancais",
-    "rapcalme"
+    {
+      "genreName": "cloud rap francais",
+      "positioning": {
+        "top": 11315,
+        "left": 1047
+      },
+      "style": {
+        "color": "#8d9803",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d8775cc66d27d1bce8bed3d761798fee5f123354",
+        "title": "e.g. Roshi \"Journal de bord\"",
+        "trackId": "7ATSdSIJfgcaIiJz0U7WCT"
+      },
+      "elementId": "item452",
+      "href": "https://everynoise.com/engenremap-cloudrapfrancais.html"
+    },
+    {
+      "genreName": "rap calme",
+      "positioning": {
+        "top": 11680,
+        "left": 1032
+      },
+      "style": {
+        "color": "#889805",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/42b9c0be7fcba9c84c6d75da55927e29bc8b7629",
+        "title": "e.g. Leith \"Entre mes mains\"",
+        "trackId": "38ePayk6FbrzzF8bHBZP6g"
+      },
+      "elementId": "item793",
+      "href": "https://everynoise.com/engenremap-rapcalme.html"
+    }
   ]
 }

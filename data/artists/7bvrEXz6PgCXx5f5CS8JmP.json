@@ -15,9 +15,44 @@
   },
   "elementId": "item73",
   "href": "https://everynoise.com/artistprofile.html?id=7bvrEXz6PgCXx5f5CS8JmP",
-  "id": "7bvrEXz6PgCXx5f5CS8JmP",
+  "spotifyId": "7bvrEXz6PgCXx5f5CS8JmP",
+  "itunesId": null,
   "genres": [
-    "irishmetal",
-    "neotradmetal"
+    {
+      "genreName": "irish metal",
+      "positioning": {
+        "top": 8334,
+        "left": 156
+      },
+      "style": {
+        "color": "#cf565a",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a656526d15fb6347c2a272910ed242255b52ed7e",
+        "title": "e.g. Ten Ton Slug \"Matriarch of Slime\"",
+        "trackId": "2LaqAG5yaeIADkmzZQLz9b"
+      },
+      "elementId": "item2517",
+      "href": "https://everynoise.com/engenremap-irishmetal.html"
+    },
+    {
+      "genreName": "neo-trad metal",
+      "positioning": {
+        "top": 5590,
+        "left": 207
+      },
+      "style": {
+        "color": "#e25521",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/603144957bc5f972fdfef3d18b9cb96db90d43bd",
+        "title": "e.g. Jack Starr's Burning Starr \"Sands Of Time\"",
+        "trackId": "7ImFDdwt6EcB6AJUd3vavc"
+      },
+      "elementId": "item4502",
+      "href": "https://everynoise.com/engenremap-neotradmetal.html"
+    }
   ]
 }

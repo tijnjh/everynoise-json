@@ -15,9 +15,44 @@
   },
   "elementId": "item129",
   "href": "https://everynoise.com/artistprofile.html?id=0HosDiKX3VWIIjtSkP8cfC",
-  "id": "0HosDiKX3VWIIjtSkP8cfC",
+  "spotifyId": "0HosDiKX3VWIIjtSkP8cfC",
+  "itunesId": null,
   "genres": [
-    "heartlandrock",
-    "pubrock"
+    {
+      "genreName": "heartland rock",
+      "positioning": {
+        "top": 11956,
+        "left": 540
+      },
+      "style": {
+        "color": "#a17a10",
+        "fontSize": "114%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b03b592db51b8b06e0b04b538630912849195a14",
+        "title": "e.g. John Mellencamp \"Jack & Diane\"",
+        "trackId": "43btz2xjMKpcmjkuRsvxyg"
+      },
+      "elementId": "item73",
+      "href": "https://everynoise.com/engenremap-heartlandrock.html"
+    },
+    {
+      "genreName": "pub rock",
+      "positioning": {
+        "top": 9390,
+        "left": 563
+      },
+      "style": {
+        "color": "#b76c1d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/086ccde158b4818e27086fe34551ca1d71d86aca",
+        "title": "e.g. Graham Parker \"Almost Thanksgiving Day\"",
+        "trackId": "6HoTkT5bN1U5uvyPG6l9U2"
+      },
+      "elementId": "item2014",
+      "href": "https://everynoise.com/engenremap-pubrock.html"
+    }
   ]
 }

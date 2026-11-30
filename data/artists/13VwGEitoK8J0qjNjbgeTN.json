@@ -15,9 +15,44 @@
   },
   "elementId": "item103",
   "href": "https://everynoise.com/artistprofile.html?id=13VwGEitoK8J0qjNjbgeTN",
-  "id": "13VwGEitoK8J0qjNjbgeTN",
+  "spotifyId": "13VwGEitoK8J0qjNjbgeTN",
+  "itunesId": 554327967,
   "genres": [
-    "reggaeton",
-    "panamanianpop"
+    {
+      "genreName": "reggaeton",
+      "positioning": {
+        "top": 3087,
+        "left": 1173
+      },
+      "style": {
+        "color": "#c08f02",
+        "fontSize": "131%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3c1278cf0eb6aba0f72552a3aa469dfed37d8e75",
+        "title": "e.g. Zion \"More\"",
+        "trackId": "0AAl3LtvIhEilWXZmYHeh5"
+      },
+      "elementId": "item7",
+      "href": "https://everynoise.com/engenremap-reggaeton.html"
+    },
+    {
+      "genreName": "panamanian pop",
+      "positioning": {
+        "top": 8614,
+        "left": 1081
+      },
+      "style": {
+        "color": "#bc8806",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0f5c903c427bfa8dc42bbe778828e842cfa645f5",
+        "title": "e.g. Robinho \"Si Tu Mamá Te Viera\"",
+        "trackId": "4mn7PX8HNPDbfFVMWDWd87"
+      },
+      "elementId": "item738",
+      "href": "https://everynoise.com/engenremap-panamanianpop.html"
+    }
   ]
 }

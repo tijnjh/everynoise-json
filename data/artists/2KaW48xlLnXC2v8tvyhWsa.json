@@ -15,10 +15,62 @@
   },
   "elementId": "item6",
   "href": "https://everynoise.com/artistprofile.html?id=2KaW48xlLnXC2v8tvyhWsa",
-  "id": "2KaW48xlLnXC2v8tvyhWsa",
+  "spotifyId": "2KaW48xlLnXC2v8tvyhWsa",
+  "itunesId": null,
   "genres": [
-    "powermetal",
-    "symphonicmetal",
-    "gothicsymphonicmetal"
+    {
+      "genreName": "power metal",
+      "positioning": {
+        "top": 5740,
+        "left": 203
+      },
+      "style": {
+        "color": "#d75e24",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0dc965881b0f62cb47a2d2620b2018860fb48226",
+        "title": "e.g. Edguy \"King of Fools\"",
+        "trackId": "4wEtmW6jIuPQ8NTYHbkOGm"
+      },
+      "elementId": "item375",
+      "href": "https://everynoise.com/engenremap-powermetal.html"
+    },
+    {
+      "genreName": "symphonic metal",
+      "positioning": {
+        "top": 6100,
+        "left": 192
+      },
+      "style": {
+        "color": "#ce662b",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/775dd0346e770ded19dc7228efd9c2e3552e5e08",
+        "title": "e.g. Edenbridge \"Higher\"",
+        "trackId": "5nc1VsBQKLMX7ozuTlwaj5"
+      },
+      "elementId": "item504",
+      "href": "https://everynoise.com/engenremap-symphonicmetal.html"
+    },
+    {
+      "genreName": "gothic symphonic metal",
+      "positioning": {
+        "top": 5915,
+        "left": 210
+      },
+      "style": {
+        "color": "#c67023",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5f11c5a8f84a1ec2204500cece832cfc313b81c5",
+        "title": "e.g. Amberian Dawn \"Lay All Your Love On Me\"",
+        "trackId": "30uAChStbIUgI2170pVBP5"
+      },
+      "elementId": "item811",
+      "href": "https://everynoise.com/engenremap-gothicsymphonicmetal.html"
+    }
   ]
 }

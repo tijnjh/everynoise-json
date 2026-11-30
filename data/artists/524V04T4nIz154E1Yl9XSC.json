@@ -15,9 +15,44 @@
   },
   "elementId": "item55",
   "href": "https://everynoise.com/artistprofile.html?id=524V04T4nIz154E1Yl9XSC",
-  "id": "524V04T4nIz154E1Yl9XSC",
+  "spotifyId": "524V04T4nIz154E1Yl9XSC",
+  "itunesId": null,
   "genres": [
-    "seattlemetal",
-    "grimdeathmetal"
+    {
+      "genreName": "seattle metal",
+      "positioning": {
+        "top": 10202,
+        "left": 156
+      },
+      "style": {
+        "color": "#d45669",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7eeb346a88cfc64887023d92b61197c60d414690",
+        "title": "e.g. Big Business \"Chump Chance\"",
+        "trackId": "2748v8CnwHyDainyfxuVVA"
+      },
+      "elementId": "item4671",
+      "href": "https://everynoise.com/engenremap-seattlemetal.html"
+    },
+    {
+      "genreName": "grim death metal",
+      "positioning": {
+        "top": 11636,
+        "left": 163
+      },
+      "style": {
+        "color": "#da4294",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1296d849e71f56eae5d6ccbb00e343468e978b52",
+        "title": "e.g. Inverted \"Diabolical Ceremonies\"",
+        "trackId": "596fAyhuQ6qq9sVeBkHARA"
+      },
+      "elementId": "item5663",
+      "href": "https://everynoise.com/engenremap-grimdeathmetal.html"
+    }
   ]
 }

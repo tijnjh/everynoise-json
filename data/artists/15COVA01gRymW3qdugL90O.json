@@ -15,9 +15,44 @@
   },
   "elementId": "item129",
   "href": "https://everynoise.com/artistprofile.html?id=15COVA01gRymW3qdugL90O",
-  "id": "15COVA01gRymW3qdugL90O",
+  "spotifyId": "15COVA01gRymW3qdugL90O",
+  "itunesId": null,
   "genres": [
-    "fullongroove",
-    "goapsytrance"
+    {
+      "genreName": "full on groove",
+      "positioning": {
+        "top": 614,
+        "left": 1051
+      },
+      "style": {
+        "color": "#e681c3",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/472594ef2465aba8933394d93ddaed6b4ff56962",
+        "title": "e.g. West Galaxy \"Power of Connection\"",
+        "trackId": "6acYVffmTtuvCVBAaimlbg"
+      },
+      "elementId": "item5147",
+      "href": "https://everynoise.com/engenremap-fullongroove.html"
+    },
+    {
+      "genreName": "goa psytrance",
+      "positioning": {
+        "top": 716,
+        "left": 990
+      },
+      "style": {
+        "color": "#e27ebe",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fb63dfd2e05db84a7ac21e46940fc364d2fc3beb",
+        "title": "e.g. Faders \"Oasis (Volcano on Mars Remix)\"",
+        "trackId": "6e8FdTzWujfp3esnWpYyXU"
+      },
+      "elementId": "item5522",
+      "href": "https://everynoise.com/engenremap-goapsytrance.html"
+    }
   ]
 }

@@ -15,10 +15,62 @@
   },
   "elementId": "item2",
   "href": "https://everynoise.com/artistprofile.html?id=0f4zEF6vddRYg7Y3GDL8lk",
-  "id": "0f4zEF6vddRYg7Y3GDL8lk",
+  "spotifyId": "0f4zEF6vddRYg7Y3GDL8lk",
+  "itunesId": 24256372,
   "genres": [
-    "comedy",
-    "newcomedy",
-    "cleancomedy"
+    {
+      "genreName": "comedy",
+      "positioning": {
+        "top": 19638,
+        "left": 1004
+      },
+      "style": {
+        "color": "#a24304",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/12efa223973566a01345d3b8159082d5cfb0978a",
+        "title": "e.g. Patton Oswalt \"The Parking Ticket\"",
+        "trackId": "4JaUEaiwj4IQgBwabo5fa1"
+      },
+      "elementId": "item1639",
+      "href": "https://everynoise.com/engenremap-comedy.html"
+    },
+    {
+      "genreName": "new comedy",
+      "positioning": {
+        "top": 19638,
+        "left": 1075
+      },
+      "style": {
+        "color": "#994e01",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/50a46d0e59d8cac7b99279f21224409e237ab3bb",
+        "title": "e.g. Mike Sheer \"Gentrification\"",
+        "trackId": "4vOr8RTc4SKoFwaDieD5Je"
+      },
+      "elementId": "item1795",
+      "href": "https://everynoise.com/engenremap-newcomedy.html"
+    },
+    {
+      "genreName": "clean comedy",
+      "positioning": {
+        "top": 18790,
+        "left": 984
+      },
+      "style": {
+        "color": "#a14904",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/970a720f9a1e760789fd281391a3a53ed856d0cb",
+        "title": "e.g. Steve Soelberg \"Eating Ice Cream\"",
+        "trackId": "1EqDXe8FeooUSiXlrkwU1N"
+      },
+      "elementId": "item2563",
+      "href": "https://everynoise.com/engenremap-cleancomedy.html"
+    }
   ]
 }

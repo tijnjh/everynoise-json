@@ -15,9 +15,44 @@
   },
   "elementId": "item11",
   "href": "https://everynoise.com/artistprofile.html?id=6lQbKezHkug0aJSkAjYYO5",
-  "id": "6lQbKezHkug0aJSkAjYYO5",
+  "spotifyId": "6lQbKezHkug0aJSkAjYYO5",
+  "itunesId": null,
   "genres": [
-    "swedishtropicalhouse",
-    "beachhouse"
+    {
+      "genreName": "swedish tropical house",
+      "positioning": {
+        "top": 2528,
+        "left": 862
+      },
+      "style": {
+        "color": "#b48d4f",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d6c7f625e502c1e5fde4a710dd764aac22e9892f",
+        "title": "e.g. Ludvigsson \"Globetrotter\"",
+        "trackId": "1bFQhFmmfURmAIzyp5nIRO"
+      },
+      "elementId": "item1343",
+      "href": "https://everynoise.com/engenremap-swedishtropicalhouse.html"
+    },
+    {
+      "genreName": "beach house",
+      "positioning": {
+        "top": 4496,
+        "left": 955
+      },
+      "style": {
+        "color": "#9c9faa",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5ed7715b55aa62e1e283bc3364425aeb3144b68e",
+        "title": "e.g. Isla Bonner \"Nightcap\"",
+        "trackId": "16iZLTcnyEYXJ4JvQo5dRf"
+      },
+      "elementId": "item2507",
+      "href": "https://everynoise.com/engenremap-beachhouse.html"
+    }
   ]
 }

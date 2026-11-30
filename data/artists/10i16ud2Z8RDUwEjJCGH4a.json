@@ -15,9 +15,44 @@
   },
   "elementId": "item61",
   "href": "https://everynoise.com/artistprofile.html?id=10i16ud2Z8RDUwEjJCGH4a",
-  "id": "10i16ud2Z8RDUwEjJCGH4a",
+  "spotifyId": "10i16ud2Z8RDUwEjJCGH4a",
+  "itunesId": null,
   "genres": [
-    "bostonrock",
-    "bostonhardcore"
+    {
+      "genreName": "boston rock",
+      "positioning": {
+        "top": 10662,
+        "left": 398
+      },
+      "style": {
+        "color": "#ae7225",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/eca7033266b0585faf8ced3f7ad1c9cd34f637b4",
+        "title": "e.g. The Breeders \"Cannonball\"",
+        "trackId": "1KdwPeY1WRWQGHCmRJTveb"
+      },
+      "elementId": "item910",
+      "href": "https://everynoise.com/engenremap-bostonrock.html"
+    },
+    {
+      "genreName": "boston hardcore",
+      "positioning": {
+        "top": 11259,
+        "left": 236
+      },
+      "style": {
+        "color": "#e4463b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5bd9eb059efef7ca14791e4355d7412c8c8a533f",
+        "title": "e.g. Righteous Jams \"Rage Of Discipline\"",
+        "trackId": "1JyOc1xM18KAiHUYBPUo3N"
+      },
+      "elementId": "item3646",
+      "href": "https://everynoise.com/engenremap-bostonhardcore.html"
+    }
   ]
 }

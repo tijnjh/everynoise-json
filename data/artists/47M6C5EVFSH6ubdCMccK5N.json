@@ -15,9 +15,44 @@
   },
   "elementId": "item86",
   "href": "https://everynoise.com/artistprofile.html?id=47M6C5EVFSH6ubdCMccK5N",
-  "id": "47M6C5EVFSH6ubdCMccK5N",
+  "spotifyId": "47M6C5EVFSH6ubdCMccK5N",
+  "itunesId": null,
   "genres": [
-    "cyberpunk",
-    "ambientpsychill"
+    {
+      "genreName": "cyberpunk",
+      "positioning": {
+        "top": 3828,
+        "left": 447
+      },
+      "style": {
+        "color": "#b87788",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c580b6ee1692073de238ff753c2cb81fe23b2ea6",
+        "title": "e.g. Street Cleaner \"Nightlife\"",
+        "trackId": "3eOnpUxxM5FjSETY4fWXhd"
+      },
+      "elementId": "item1125",
+      "href": "https://everynoise.com/engenremap-cyberpunk.html"
+    },
+    {
+      "genreName": "ambient psychill",
+      "positioning": {
+        "top": 3286,
+        "left": 726
+      },
+      "style": {
+        "color": "#a198c8",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4400ade166de9f00c47fd81b359994d02a256791",
+        "title": "e.g. Cabeiri \"Voices\"",
+        "trackId": "1myQltJvhVE8GjYhflX06y"
+      },
+      "elementId": "item3195",
+      "href": "https://everynoise.com/engenremap-ambientpsychill.html"
+    }
   ]
 }

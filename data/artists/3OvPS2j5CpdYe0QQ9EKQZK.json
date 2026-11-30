@@ -15,9 +15,44 @@
   },
   "elementId": "item73",
   "href": "https://everynoise.com/artistprofile.html?id=3OvPS2j5CpdYe0QQ9EKQZK",
-  "id": "3OvPS2j5CpdYe0QQ9EKQZK",
+  "spotifyId": "3OvPS2j5CpdYe0QQ9EKQZK",
+  "itunesId": null,
   "genres": [
-    "deathrash",
-    "britishdeathmetal"
+    {
+      "genreName": "deathrash",
+      "positioning": {
+        "top": 9512,
+        "left": 205
+      },
+      "style": {
+        "color": "#ea3e54",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/993c1c4134727fed2ce73a4cbdde6efec37b91ae",
+        "title": "e.g. Demolition Hammer \"Infectious Hospital Waste\"",
+        "trackId": "1JtlCg0HnOiwTlIEVoHk62"
+      },
+      "elementId": "item2393",
+      "href": "https://everynoise.com/engenremap-deathrash.html"
+    },
+    {
+      "genreName": "british death metal",
+      "positioning": {
+        "top": 10867,
+        "left": 138
+      },
+      "style": {
+        "color": "#e33988",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4b029a5e29b381c2e73706f2c55c5df66badddb9",
+        "title": "e.g. Benediction \"Stormcrow\"",
+        "trackId": "2vEU8DLZzKSiouUtL9UnZ9"
+      },
+      "elementId": "item3324",
+      "href": "https://everynoise.com/engenremap-britishdeathmetal.html"
+    }
   ]
 }

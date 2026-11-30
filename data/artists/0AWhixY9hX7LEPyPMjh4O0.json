@@ -15,10 +15,62 @@
   },
   "elementId": "item114",
   "href": "https://everynoise.com/artistprofile.html?id=0AWhixY9hX7LEPyPMjh4O0",
-  "id": "0AWhixY9hX7LEPyPMjh4O0",
+  "spotifyId": "0AWhixY9hX7LEPyPMjh4O0",
+  "itunesId": null,
   "genres": [
-    "eastcoasthiphop",
-    "oldschoolhiphop",
-    "bronxhiphop"
+    {
+      "genreName": "east coast hip hop",
+      "positioning": {
+        "top": 7975,
+        "left": 1112
+      },
+      "style": {
+        "color": "#b4710e",
+        "fontSize": "112%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cea4658190b7d2e1ea6d960db419f18e65e9a2e7",
+        "title": "e.g. Kool G Rap \"Fast Life (with Nas)\"",
+        "trackId": "4TyOdHslAsrWZyXuStT2Ay"
+      },
+      "elementId": "item97",
+      "href": "https://everynoise.com/engenremap-eastcoasthiphop.html"
+    },
+    {
+      "genreName": "old school hip hop",
+      "positioning": {
+        "top": 3054,
+        "left": 1245
+      },
+      "style": {
+        "color": "#b46a11",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/86d77286d1bec298eabb21ccd9c4d589a1605016",
+        "title": "e.g. Dana Dane \"Cinderfella Dana Dane\"",
+        "trackId": "3A70aETyMt4sffFu9Del9s"
+      },
+      "elementId": "item651",
+      "href": "https://everynoise.com/engenremap-oldschoolhiphop.html"
+    },
+    {
+      "genreName": "bronx hip hop",
+      "positioning": {
+        "top": 6273,
+        "left": 1162
+      },
+      "style": {
+        "color": "#b47015",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9606e6dee364edd8c51b321d7370cd14a821fdd0",
+        "title": "e.g. Showbiz & A.G. \"Next Level - Nyte Time Mix\"",
+        "trackId": "2mehHNForRahnPueLQAgfv"
+      },
+      "elementId": "item1293",
+      "href": "https://everynoise.com/engenremap-bronxhiphop.html"
+    }
   ]
 }

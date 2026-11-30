@@ -15,9 +15,44 @@
   },
   "elementId": "item17",
   "href": "https://everynoise.com/artistprofile.html?id=4LDBZLf3EgeL87J9ZVSmRL",
-  "id": "4LDBZLf3EgeL87J9ZVSmRL",
+  "spotifyId": "4LDBZLf3EgeL87J9ZVSmRL",
+  "itunesId": null,
   "genres": [
-    "trapmexicano",
-    "reggaetonmexicano"
+    {
+      "genreName": "trap mexicano",
+      "positioning": {
+        "top": 5693,
+        "left": 1105
+      },
+      "style": {
+        "color": "#9f9105",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/47e340eac9424ece92295ea0cb02029cb67951d0",
+        "title": "e.g. Go Golden Junk \"333 - Remix\"",
+        "trackId": "2THG5JnwWDXABaf3APvUr8"
+      },
+      "elementId": "item698",
+      "href": "https://everynoise.com/engenremap-trapmexicano.html"
+    },
+    {
+      "genreName": "reggaeton mexicano",
+      "positioning": {
+        "top": 4033,
+        "left": 1097
+      },
+      "style": {
+        "color": "#ad910a",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/35ba33e365aa8d7e6f4abc4af8920cea7f658da6",
+        "title": "e.g. Ghetto Kids \"Tra Tra Tra Remix - Remix\"",
+        "trackId": "4YqCBC4FwzGXuhixt5cgmm"
+      },
+      "elementId": "item770",
+      "href": "https://everynoise.com/engenremap-reggaetonmexicano.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item29",
   "href": "https://everynoise.com/artistprofile.html?id=3vSX14E4YqHrx8nyXeOVen",
-  "id": "3vSX14E4YqHrx8nyXeOVen",
+  "spotifyId": "3vSX14E4YqHrx8nyXeOVen",
+  "itunesId": 1293478878,
   "genres": [
-    "danishpop",
-    "danishindiepop"
+    {
+      "genreName": "danish pop",
+      "positioning": {
+        "top": 5632,
+        "left": 887
+      },
+      "style": {
+        "color": "#a58a0a",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/49e4e7640f6c5d17821bb68a869dbde3bfe6df43",
+        "title": "e.g. NOAH \"Over Byen\"",
+        "trackId": "1QumWi19xh7JIlDN5mbOtH"
+      },
+      "elementId": "item378",
+      "href": "https://everynoise.com/engenremap-danishpop.html"
+    },
+    {
+      "genreName": "danish indie pop",
+      "positioning": {
+        "top": 11982,
+        "left": 510
+      },
+      "style": {
+        "color": "#80943d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9d3236c10480d4aeee0a6a26b730dbd04079214a",
+        "title": "e.g. Ganger \"Elsker Dig For Evigt\"",
+        "trackId": "0ycWQ3FmjUcSvA8uMiYzR8"
+      },
+      "elementId": "item2788",
+      "href": "https://everynoise.com/engenremap-danishindiepop.html"
+    }
   ]
 }

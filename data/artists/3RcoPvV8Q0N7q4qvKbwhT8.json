@@ -15,9 +15,44 @@
   },
   "elementId": "item4",
   "href": "https://everynoise.com/artistprofile.html?id=3RcoPvV8Q0N7q4qvKbwhT8",
-  "id": "3RcoPvV8Q0N7q4qvKbwhT8",
+  "spotifyId": "3RcoPvV8Q0N7q4qvKbwhT8",
+  "itunesId": 1041461256,
   "genres": [
-    "kurdishremix",
-    "beats"
+    {
+      "genreName": "kurdish remix",
+      "positioning": {
+        "top": 3857,
+        "left": 923
+      },
+      "style": {
+        "color": "#9d9164",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8b1872d028e0aadc7ff148f7315c72b9c9d568b3",
+        "title": "e.g. Etd Produktion \"Karacadağ 2 - Remix\"",
+        "trackId": "1rhUdidtI0K2zUnoPImyMk"
+      },
+      "elementId": "item3311",
+      "href": "https://everynoise.com/engenremap-kurdishremix.html"
+    },
+    {
+      "genreName": "beats",
+      "positioning": {
+        "top": 3857,
+        "left": 1119
+      },
+      "style": {
+        "color": "#7f9abb",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2c24116e11ca46fa6dc6d6e68db9a8494a6b820e",
+        "title": "e.g. SHAWN WEST Beats \"Reminiscences\"",
+        "trackId": "5beLhHpKjqMuqrpSugQheL"
+      },
+      "elementId": "item3441",
+      "href": "https://everynoise.com/engenremap-beats.html"
+    }
   ]
 }

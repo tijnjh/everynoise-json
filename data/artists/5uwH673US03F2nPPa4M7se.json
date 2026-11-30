@@ -15,9 +15,44 @@
   },
   "elementId": "item65",
   "href": "https://everynoise.com/artistprofile.html?id=5uwH673US03F2nPPa4M7se",
-  "id": "5uwH673US03F2nPPa4M7se",
+  "spotifyId": "5uwH673US03F2nPPa4M7se",
+  "itunesId": 1082733080,
   "genres": [
-    "latincore",
-    "mexicanhardcore"
+    {
+      "genreName": "latincore",
+      "positioning": {
+        "top": 5156,
+        "left": 289
+      },
+      "style": {
+        "color": "#da6412",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/232d9d1c3f9795fa36282befd1d1601642c3c9e3",
+        "title": "e.g. Uniones \"Perdido\"",
+        "trackId": "05O0bLNxtlZ9XeoywBskXj"
+      },
+      "elementId": "item2523",
+      "href": "https://everynoise.com/engenremap-latincore.html"
+    },
+    {
+      "genreName": "mexican hardcore",
+      "positioning": {
+        "top": 8419,
+        "left": 291
+      },
+      "style": {
+        "color": "#e64e2d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d088e6efebfb92bc79cb6d413b8b4ad9e016225d",
+        "title": "e.g. Senda de Honor \"Abre los Ojos\"",
+        "trackId": "4prRaaPBZAjqmK0SaUJb92"
+      },
+      "elementId": "item4759",
+      "href": "https://everynoise.com/engenremap-mexicanhardcore.html"
+    }
   ]
 }

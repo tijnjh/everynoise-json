@@ -15,9 +15,44 @@
   },
   "elementId": "item156",
   "href": "https://everynoise.com/artistprofile.html?id=026dvDBov85fl0lroknCdK",
-  "id": "026dvDBov85fl0lroknCdK",
+  "spotifyId": "026dvDBov85fl0lroknCdK",
+  "itunesId": null,
   "genres": [
-    "classicrussianpop",
-    "detskiepesni"
+    {
+      "genreName": "classic russian pop",
+      "positioning": {
+        "top": 8651,
+        "left": 821
+      },
+      "style": {
+        "color": "#9c820a",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4da500af403c3221a992ae5e83ea0c2d9380cda0",
+        "title": "e.g. Alexander Buinov \"Пусть\"",
+        "trackId": "16EATs4npJbeIrBnO5WZnv"
+      },
+      "elementId": "item1135",
+      "href": "https://everynoise.com/engenremap-classicrussianpop.html"
+    },
+    {
+      "genreName": "detskie pesni",
+      "positioning": {
+        "top": 13047,
+        "left": 1077
+      },
+      "style": {
+        "color": "#748e16",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/57ec8c26777cfd93393a48a476860cbd840f7cbd",
+        "title": "e.g. Alexander Kalyagin \"Если добрый ты\"",
+        "trackId": "3CusE2TEOXwlDibDC5V1SY"
+      },
+      "elementId": "item3743",
+      "href": "https://everynoise.com/engenremap-detskiepesni.html"
+    }
   ]
 }

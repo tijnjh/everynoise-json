@@ -15,9 +15,44 @@
   },
   "elementId": "item184",
   "href": "https://everynoise.com/artistprofile.html?id=5U50JUQa65YaVpi1g9UFVt",
-  "id": "5U50JUQa65YaVpi1g9UFVt",
+  "spotifyId": "5U50JUQa65YaVpi1g9UFVt",
+  "itunesId": null,
   "genres": [
-    "minimaltechno",
-    "spanishtechno"
+    {
+      "genreName": "minimal techno",
+      "positioning": {
+        "top": 964,
+        "left": 1261
+      },
+      "style": {
+        "color": "#ae91c7",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a2b5c546aa604c205ddbada01421a9f938e542c8",
+        "title": "e.g. Ricardo Villalobos \"Recat\"",
+        "trackId": "5AxF9GFsJIMZMBgvxhazMi"
+      },
+      "elementId": "item809",
+      "href": "https://everynoise.com/engenremap-minimaltechno.html"
+    },
+    {
+      "genreName": "spanish techno",
+      "positioning": {
+        "top": 451,
+        "left": 1259
+      },
+      "style": {
+        "color": "#c988d3",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/90f92fa57cc09f2908db70bdf82e5ddaeed593ec",
+        "title": "e.g. Exium \"Time - Oscar Mulero Remix\"",
+        "trackId": "1wfPqpkwFtgGe4x9uLl6FH"
+      },
+      "elementId": "item3830",
+      "href": "https://everynoise.com/engenremap-spanishtechno.html"
+    }
   ]
 }

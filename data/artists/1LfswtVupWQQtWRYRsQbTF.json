@@ -15,10 +15,62 @@
   },
   "elementId": "item54",
   "href": "https://everynoise.com/artistprofile.html?id=1LfswtVupWQQtWRYRsQbTF",
-  "id": "1LfswtVupWQQtWRYRsQbTF",
+  "spotifyId": "1LfswtVupWQQtWRYRsQbTF",
+  "itunesId": 3222090,
   "genres": [
-    "nwobhm",
-    "welshrock",
-    "welshmetal"
+    {
+      "genreName": "nwobhm",
+      "positioning": {
+        "top": 9697,
+        "left": 232
+      },
+      "style": {
+        "color": "#db5029",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7e7dc7d44b6722b17eb772e6d5b1ece401cd7971",
+        "title": "e.g. Jaguar \"Axe Crazy\"",
+        "trackId": "1LPrDpGE0GhYUbC7749GDi"
+      },
+      "elementId": "item889",
+      "href": "https://everynoise.com/engenremap-nwobhm.html"
+    },
+    {
+      "genreName": "welsh rock",
+      "positioning": {
+        "top": 7174,
+        "left": 380
+      },
+      "style": {
+        "color": "#b6771a",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4eafc99653bae4e5815fed3ae6467726e98341d0",
+        "title": "e.g. Yr Ods \"Y Bêl yn Rowlio\"",
+        "trackId": "7ixzHhNTLNmlQ0sOLrwLnm"
+      },
+      "elementId": "item1347",
+      "href": "https://everynoise.com/engenremap-welshrock.html"
+    },
+    {
+      "genreName": "welsh metal",
+      "positioning": {
+        "top": 7310,
+        "left": 240
+      },
+      "style": {
+        "color": "#d95b3a",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cbd4808277ab41fa02f6f90c2b0b9e3b0f15572a",
+        "title": "e.g. Skindred \"Nobody\"",
+        "trackId": "581mukhDjta60CCwpvnjL9"
+      },
+      "elementId": "item1700",
+      "href": "https://everynoise.com/engenremap-welshmetal.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item11",
   "href": "https://everynoise.com/artistprofile.html?id=61NG8y3bPFr4CoTldEk6WU",
-  "id": "61NG8y3bPFr4CoTldEk6WU",
+  "spotifyId": "61NG8y3bPFr4CoTldEk6WU",
+  "itunesId": null,
   "genres": [
-    "musicaetnica",
-    "deepfreejazz"
+    {
+      "genreName": "musica etnica",
+      "positioning": {
+        "top": 13713,
+        "left": 604
+      },
+      "style": {
+        "color": "#7b9122",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3a75f33d38ad9e0ae0994c116150d852a34a5833",
+        "title": "e.g. Arakne mediterranea \"Rirolla lla\"",
+        "trackId": "0g3EYGu4su5mmwV5oNf55h"
+      },
+      "elementId": "item4801",
+      "href": "https://everynoise.com/engenremap-musicaetnica.html"
+    },
+    {
+      "genreName": "deep free jazz",
+      "positioning": {
+        "top": 18732,
+        "left": 659
+      },
+      "style": {
+        "color": "#4b8d68",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fdf1ec65ef4ccc0a41ceb4b6eca6fd9522e33caa",
+        "title": "e.g. Roberto Musci \"Claudia, Wilhelm R And Me\"",
+        "trackId": "4jR8SmpJ76qsD1TlaD6TIY"
+      },
+      "elementId": "item5693",
+      "href": "https://everynoise.com/engenremap-deepfreejazz.html"
+    }
   ]
 }

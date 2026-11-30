@@ -15,9 +15,44 @@
   },
   "elementId": "item186",
   "href": "https://everynoise.com/artistprofile.html?id=2CbZTubQz6tdFmZ3TDUwp7",
-  "id": "2CbZTubQz6tdFmZ3TDUwp7",
+  "spotifyId": "2CbZTubQz6tdFmZ3TDUwp7",
+  "itunesId": null,
   "genres": [
-    "reggaeton",
-    "electrolatino"
+    {
+      "genreName": "reggaeton",
+      "positioning": {
+        "top": 3087,
+        "left": 1173
+      },
+      "style": {
+        "color": "#c08f02",
+        "fontSize": "131%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3c1278cf0eb6aba0f72552a3aa469dfed37d8e75",
+        "title": "e.g. Zion \"More\"",
+        "trackId": "0AAl3LtvIhEilWXZmYHeh5"
+      },
+      "elementId": "item7",
+      "href": "https://everynoise.com/engenremap-reggaeton.html"
+    },
+    {
+      "genreName": "electro latino",
+      "positioning": {
+        "top": 2513,
+        "left": 1041
+      },
+      "style": {
+        "color": "#cd830e",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b04b638b42e1476b54734bdb085c0287e49ecc63",
+        "title": "e.g. Danny Romero \"Agachate\"",
+        "trackId": "03ATKw97s9WHuek1TKmhVq"
+      },
+      "elementId": "item423",
+      "href": "https://everynoise.com/engenremap-electrolatino.html"
+    }
   ]
 }

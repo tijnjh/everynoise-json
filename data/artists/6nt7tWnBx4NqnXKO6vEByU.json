@@ -15,9 +15,44 @@
   },
   "elementId": "item4",
   "href": "https://everynoise.com/artistprofile.html?id=6nt7tWnBx4NqnXKO6vEByU",
-  "id": "6nt7tWnBx4NqnXKO6vEByU",
+  "spotifyId": "6nt7tWnBx4NqnXKO6vEByU",
+  "itunesId": null,
   "genres": [
-    "armenianhiphop",
-    "armenianfolk"
+    {
+      "genreName": "armenian hip hop",
+      "positioning": {
+        "top": 8915,
+        "left": 1040
+      },
+      "style": {
+        "color": "#a48909",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e595933eaf3b6cbdf700dac9e15918514af4b31f",
+        "title": "e.g. Narek Mets Hayq \"Ara Vay\"",
+        "trackId": "3mk3DLjmpzelXXE1rSZiW3"
+      },
+      "elementId": "item3629",
+      "href": "https://everynoise.com/engenremap-armenianhiphop.html"
+    },
+    {
+      "genreName": "armenian folk",
+      "positioning": {
+        "top": 14624,
+        "left": 542
+      },
+      "style": {
+        "color": "#759150",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/38cfef4d6445f28fcf81686bb6391b9c9848457f",
+        "title": "e.g. Element Band \"Soltane Ghalbha\"",
+        "trackId": "1hKzTEVtLWjwOqXSibElng"
+      },
+      "elementId": "item4038",
+      "href": "https://everynoise.com/engenremap-armenianfolk.html"
+    }
   ]
 }

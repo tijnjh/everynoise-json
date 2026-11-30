@@ -15,9 +15,44 @@
   },
   "elementId": "item221",
   "href": "https://everynoise.com/artistprofile.html?id=1NtrI7APRpX2Fw2KF14yCW",
-  "id": "1NtrI7APRpX2Fw2KF14yCW",
+  "spotifyId": "1NtrI7APRpX2Fw2KF14yCW",
+  "itunesId": null,
   "genres": [
-    "banda",
-    "musicacoahuilense"
+    {
+      "genreName": "banda",
+      "positioning": {
+        "top": 11092,
+        "left": 994
+      },
+      "style": {
+        "color": "#998e06",
+        "fontSize": "118%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a9da152ba095773913e1826bfd19c78609b43496",
+        "title": "e.g. Banda Clave Nueva \"Cuál Adiós\"",
+        "trackId": "5R9lPFnoJGppR1MsI7vHxy"
+      },
+      "elementId": "item37",
+      "href": "https://everynoise.com/engenremap-banda.html"
+    },
+    {
+      "genreName": "musica coahuilense",
+      "positioning": {
+        "top": 8939,
+        "left": 1108
+      },
+      "style": {
+        "color": "#b28d06",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fc96a1d07b61bedda8d9489a8d15877abad824e0",
+        "title": "e.g. Super Bandón Pobreza \"Luz y Agua\"",
+        "trackId": "0l3D32iEwV7CHBfB0yOSWn"
+      },
+      "elementId": "item2003",
+      "href": "https://everynoise.com/engenremap-musicacoahuilense.html"
+    }
   ]
 }

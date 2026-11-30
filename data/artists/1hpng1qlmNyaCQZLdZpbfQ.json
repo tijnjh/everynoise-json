@@ -15,9 +15,44 @@
   },
   "elementId": "item104",
   "href": "https://everynoise.com/artistprofile.html?id=1hpng1qlmNyaCQZLdZpbfQ",
-  "id": "1hpng1qlmNyaCQZLdZpbfQ",
+  "spotifyId": "1hpng1qlmNyaCQZLdZpbfQ",
+  "itunesId": null,
   "genres": [
-    "classiccitypop",
-    "classicjrock"
+    {
+      "genreName": "classic city pop",
+      "positioning": {
+        "top": 7956,
+        "left": 734
+      },
+      "style": {
+        "color": "#9f8418",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f7292a164a3bf9d63efc5367d30c84dacb70137d",
+        "title": "e.g. Yu Hayami \"夏色のナンシー\"",
+        "trackId": "2sBR4bPZoFmvZzpz1O8NlJ"
+      },
+      "elementId": "item1132",
+      "href": "https://everynoise.com/engenremap-classiccitypop.html"
+    },
+    {
+      "genreName": "classic j-rock",
+      "positioning": {
+        "top": 7249,
+        "left": 530
+      },
+      "style": {
+        "color": "#b7721b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/447fc7658a5c61ee1b752fc132b2ae431212deba",
+        "title": "e.g. RC Succession \"雨あがりの夜空に\"",
+        "trackId": "7MrERMGxt39g2iKjafDJ7l"
+      },
+      "elementId": "item1927",
+      "href": "https://everynoise.com/engenremap-classicjrock.html"
+    }
   ]
 }

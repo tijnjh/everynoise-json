@@ -15,10 +15,62 @@
   },
   "elementId": "item203",
   "href": "https://everynoise.com/artistprofile.html?id=4KeWcgX8sNnLLdPqb0FYQo",
-  "id": "4KeWcgX8sNnLLdPqb0FYQo",
+  "spotifyId": "4KeWcgX8sNnLLdPqb0FYQo",
+  "itunesId": null,
   "genres": [
-    "jrock",
-    "classicjrock",
-    "japanesegaragerock"
+    {
+      "genreName": "j-rock",
+      "positioning": {
+        "top": 6062,
+        "left": 404
+      },
+      "style": {
+        "color": "#c66e17",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5324f9b2323a3b870768c91249d4ef0e195fc9dd",
+        "title": "e.g. Fujifabric \"若者のすべて\"",
+        "trackId": "5dH4asCl80Mvbsoz6zJVyZ"
+      },
+      "elementId": "item163",
+      "href": "https://everynoise.com/engenremap-jrock.html"
+    },
+    {
+      "genreName": "classic j-rock",
+      "positioning": {
+        "top": 7249,
+        "left": 530
+      },
+      "style": {
+        "color": "#b7721b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/447fc7658a5c61ee1b752fc132b2ae431212deba",
+        "title": "e.g. RC Succession \"雨あがりの夜空に\"",
+        "trackId": "7MrERMGxt39g2iKjafDJ7l"
+      },
+      "elementId": "item1927",
+      "href": "https://everynoise.com/engenremap-classicjrock.html"
+    },
+    {
+      "genreName": "japanese garage rock",
+      "positioning": {
+        "top": 10085,
+        "left": 304
+      },
+      "style": {
+        "color": "#d65531",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/24aebe1b3acab2348f11e6955c3f1a0ca1aeec49",
+        "title": "e.g. Thee Michelle Gun Elephant \"世界の終わり - Primitive Version\"",
+        "trackId": "0c6f2H2CXN779Ooh3GrcmT"
+      },
+      "elementId": "item3277",
+      "href": "https://everynoise.com/engenremap-japanesegaragerock.html"
+    }
   ]
 }

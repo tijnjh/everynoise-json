@@ -15,9 +15,44 @@
   },
   "elementId": "item41",
   "href": "https://everynoise.com/artistprofile.html?id=5DK0YyiF7Sy2jLElnVwGIB",
-  "id": "5DK0YyiF7Sy2jLElnVwGIB",
+  "spotifyId": "5DK0YyiF7Sy2jLElnVwGIB",
+  "itunesId": null,
   "genres": [
-    "dombra",
-    "tajiktraditional"
+    {
+      "genreName": "dombra",
+      "positioning": {
+        "top": 16540,
+        "left": 992
+      },
+      "style": {
+        "color": "#69948b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/242189fccdf6df89c9d4229e1f196a83d80a7a73",
+        "title": "e.g. IZ \"Two Rivers\"",
+        "trackId": "22LKwYsnTbp1VbJCeLRHJa"
+      },
+      "elementId": "item5659",
+      "href": "https://everynoise.com/engenremap-dombra.html"
+    },
+    {
+      "genreName": "tajik traditional",
+      "positioning": {
+        "top": 19725,
+        "left": 909
+      },
+      "style": {
+        "color": "#409842",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/05e05a0235a225c530aa67578447c272e4d0f9af",
+        "title": "e.g. Sirojiddin Juraev \"Bilak Uzuk (Bracelet)\"",
+        "trackId": "3nzVSyaYk0KNrahyNQS0Ur"
+      },
+      "elementId": "item6273",
+      "href": "https://everynoise.com/engenremap-tajiktraditional.html"
+    }
   ]
 }

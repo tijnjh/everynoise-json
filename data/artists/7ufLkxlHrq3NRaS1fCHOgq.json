@@ -15,9 +15,44 @@
   },
   "elementId": "item10",
   "href": "https://everynoise.com/artistprofile.html?id=7ufLkxlHrq3NRaS1fCHOgq",
-  "id": "7ufLkxlHrq3NRaS1fCHOgq",
+  "spotifyId": "7ufLkxlHrq3NRaS1fCHOgq",
+  "itunesId": null,
   "genres": [
-    "swisshiphop",
-    "swisstrap"
+    {
+      "genreName": "swiss hip hop",
+      "positioning": {
+        "top": 8139,
+        "left": 1032
+      },
+      "style": {
+        "color": "#ab840e",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7230f519a6d260f64e663fe2f23409cc5f74c49c",
+        "title": "e.g. PVP \"Zrügg zum Glück\"",
+        "trackId": "0lKdNJTtG8J25gEimQyIGE"
+      },
+      "elementId": "item2478",
+      "href": "https://everynoise.com/engenremap-swisshiphop.html"
+    },
+    {
+      "genreName": "swiss trap",
+      "positioning": {
+        "top": 5519,
+        "left": 1134
+      },
+      "style": {
+        "color": "#91980c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4cd9724138b614dc1d108f2919671f5ed3b9e7b2",
+        "title": "e.g. DAWILL \"Mi Veneno\"",
+        "trackId": "7hGxL3cTHByJYpxjwrj3Wx"
+      },
+      "elementId": "item3759",
+      "href": "https://everynoise.com/engenremap-swisstrap.html"
+    }
   ]
 }

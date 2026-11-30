@@ -15,9 +15,44 @@
   },
   "elementId": "item40",
   "href": "https://everynoise.com/artistprofile.html?id=3VCEvO2NgnGTyWqG4zgEBU",
-  "id": "3VCEvO2NgnGTyWqG4zgEBU",
+  "spotifyId": "3VCEvO2NgnGTyWqG4zgEBU",
+  "itunesId": 418448608,
   "genres": [
-    "bhajan",
-    "telugudevotional"
+    {
+      "genreName": "bhajan",
+      "positioning": {
+        "top": 14860,
+        "left": 760
+      },
+      "style": {
+        "color": "#8f8606",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5fa826fced3c3d841c4c09abaa59e011e14e54a2",
+        "title": "e.g. Satish Dehra \"Shree RamcHandra Krupalu\"",
+        "trackId": "4VIDUK3kXaoh8vlOfqhUx3"
+      },
+      "elementId": "item965",
+      "href": "https://everynoise.com/engenremap-bhajan.html"
+    },
+    {
+      "genreName": "telugu devotional",
+      "positioning": {
+        "top": 15058,
+        "left": 929
+      },
+      "style": {
+        "color": "#90890c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0b831e5a7f23f8362543856c66f48505ae45bf00",
+        "title": "e.g. A. Ramadevi \"Varamula Yicheti\"",
+        "trackId": "1xVi1WBKfk94qrlr7EqPDT"
+      },
+      "elementId": "item3325",
+      "href": "https://everynoise.com/engenremap-telugudevotional.html"
+    }
   ]
 }

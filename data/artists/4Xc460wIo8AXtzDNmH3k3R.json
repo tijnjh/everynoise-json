@@ -15,9 +15,44 @@
   },
   "elementId": "item123",
   "href": "https://everynoise.com/artistprofile.html?id=4Xc460wIo8AXtzDNmH3k3R",
-  "id": "4Xc460wIo8AXtzDNmH3k3R",
+  "spotifyId": "4Xc460wIo8AXtzDNmH3k3R",
+  "itunesId": null,
   "genres": [
-    "norwegianmetal",
-    "autonomousblackmetal"
+    {
+      "genreName": "norwegian metal",
+      "positioning": {
+        "top": 9206,
+        "left": 108
+      },
+      "style": {
+        "color": "#d24e68",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/50bc43cf873d384592b6cfb40ba7b367611d4355",
+        "title": "e.g. Kampfar \"Urkraft\"",
+        "trackId": "43RLF0GrpxKwXwGTg3u5ad"
+      },
+      "elementId": "item1994",
+      "href": "https://everynoise.com/engenremap-norwegianmetal.html"
+    },
+    {
+      "genreName": "autonomous black metal",
+      "positioning": {
+        "top": 11014,
+        "left": 80
+      },
+      "style": {
+        "color": "#b253a7",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5f0c6216a7a62cc7d881f2fcf77de15dc08fc9c8",
+        "title": "e.g. ColdWorld \"Void\"",
+        "trackId": "0iohp09bQ5Y5pwVtQT9Jke"
+      },
+      "elementId": "item2934",
+      "href": "https://everynoise.com/engenremap-autonomousblackmetal.html"
+    }
   ]
 }

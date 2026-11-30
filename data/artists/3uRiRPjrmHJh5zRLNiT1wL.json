@@ -15,9 +15,44 @@
   },
   "elementId": "item315",
   "href": "https://everynoise.com/artistprofile.html?id=3uRiRPjrmHJh5zRLNiT1wL",
-  "id": "3uRiRPjrmHJh5zRLNiT1wL",
+  "spotifyId": "3uRiRPjrmHJh5zRLNiT1wL",
+  "itunesId": null,
   "genres": [
-    "classicalperformance",
-    "americanearlymusic"
+    {
+      "genreName": "classical performance",
+      "positioning": {
+        "top": 21596,
+        "left": 362
+      },
+      "style": {
+        "color": "#279a7d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e64ae1b6e789c754036bfd2db6630fe93250b688",
+        "title": "e.g. René Jacobs \"Le Nozze di Figaro, K. 492: Sinfonia\"",
+        "trackId": "4rjnWmrSRqXVkFWdKMG3pV"
+      },
+      "elementId": "item2340",
+      "href": "https://everynoise.com/engenremap-classicalperformance.html"
+    },
+    {
+      "genreName": "american early music",
+      "positioning": {
+        "top": 21535,
+        "left": 302
+      },
+      "style": {
+        "color": "#1da430",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8f3c864eb9d159305094f3be5ef4278400c73070",
+        "title": "e.g. Piffaro \"Si habrá en este baldrés?\"",
+        "trackId": "0xLQ3nSLKWyS11QxLI3x04"
+      },
+      "elementId": "item5548",
+      "href": "https://everynoise.com/engenremap-americanearlymusic.html"
+    }
   ]
 }

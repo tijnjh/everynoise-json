@@ -15,9 +15,44 @@
   },
   "elementId": "item61",
   "href": "https://everynoise.com/artistprofile.html?id=1i1C0GkdIFsxd9pQpH7qH9",
-  "id": "1i1C0GkdIFsxd9pQpH7qH9",
+  "spotifyId": "1i1C0GkdIFsxd9pQpH7qH9",
+  "itunesId": null,
   "genres": [
-    "quebecpunk",
-    "streetpunk"
+    {
+      "genreName": "quebec punk",
+      "positioning": {
+        "top": 6641,
+        "left": 386
+      },
+      "style": {
+        "color": "#d86012",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b91a43f0d3916c94564ab251519a26d1ed092990",
+        "title": "e.g. Rouge Pompier \"VHS\"",
+        "trackId": "4iVP1h5i3mL3V6zL95gdLw"
+      },
+      "elementId": "item3642",
+      "href": "https://everynoise.com/engenremap-quebecpunk.html"
+    },
+    {
+      "genreName": "street punk",
+      "positioning": {
+        "top": 9279,
+        "left": 255
+      },
+      "style": {
+        "color": "#ed431f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3cf4ca308613c5eb07cc9eb3f1b802f201a598f5",
+        "title": "e.g. Chaotic Alliance \"Full Force Attack\"",
+        "trackId": "2Zz1SrP8Jmxv8cCgnzDW8Q"
+      },
+      "elementId": "item4703",
+      "href": "https://everynoise.com/engenremap-streetpunk.html"
+    }
   ]
 }

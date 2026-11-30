@@ -15,9 +15,44 @@
   },
   "elementId": "item201",
   "href": "https://everynoise.com/artistprofile.html?id=74sRwMC7J1jYMbddveRUAT",
-  "id": "74sRwMC7J1jYMbddveRUAT",
+  "spotifyId": "74sRwMC7J1jYMbddveRUAT",
+  "itunesId": null,
   "genres": [
-    "psychedelicdoom",
-    "voidgaze"
+    {
+      "genreName": "psychedelic doom",
+      "positioning": {
+        "top": 10990,
+        "left": 214
+      },
+      "style": {
+        "color": "#bd7366",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/536caaba0c8fa5cd530a2a82a8c7c112b4042ae4",
+        "title": "e.g. Mothership \"High Strangeness\"",
+        "trackId": "7BwH9joPpvHIVyFnghQ5h1"
+      },
+      "elementId": "item2496",
+      "href": "https://everynoise.com/engenremap-psychedelicdoom.html"
+    },
+    {
+      "genreName": "voidgaze",
+      "positioning": {
+        "top": 10575,
+        "left": 34
+      },
+      "style": {
+        "color": "#bf50b3",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/dd3b9bc0d7e430b6ddcbdf8516328e24a578f8dd",
+        "title": "e.g. Akhlys \"Somniloquy\"",
+        "trackId": "2VcUCQOHipFsstRNAublQD"
+      },
+      "elementId": "item2901",
+      "href": "https://everynoise.com/engenremap-voidgaze.html"
+    }
   ]
 }

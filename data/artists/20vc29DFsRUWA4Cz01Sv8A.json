@@ -15,9 +15,44 @@
   },
   "elementId": "item222",
   "href": "https://everynoise.com/artistprofile.html?id=20vc29DFsRUWA4Cz01Sv8A",
-  "id": "20vc29DFsRUWA4Cz01Sv8A",
+  "spotifyId": "20vc29DFsRUWA4Cz01Sv8A",
+  "itunesId": null,
   "genres": [
-    "driftphonk",
-    "chillphonk"
+    {
+      "genreName": "drift phonk",
+      "positioning": {
+        "top": 2339,
+        "left": 939
+      },
+      "style": {
+        "color": "#bb9480",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e52056a3d33db0970f54c7e11279f249f22c240e",
+        "title": "e.g. JXXPSINNXR \"Live Forever\"",
+        "trackId": "6NeRtYhZp5M94MGKCsRpda"
+      },
+      "elementId": "item260",
+      "href": "https://everynoise.com/engenremap-driftphonk.html"
+    },
+    {
+      "genreName": "chill phonk",
+      "positioning": {
+        "top": 3010,
+        "left": 770
+      },
+      "style": {
+        "color": "#b29483",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d2b4469aabb71c921499a114a26572d55249713f",
+        "title": "e.g. BLADEFEAR \"In Essense\"",
+        "trackId": "1VNhajNuy7nM80TueJLa0f"
+      },
+      "elementId": "item1049",
+      "href": "https://everynoise.com/engenremap-chillphonk.html"
+    }
   ]
 }

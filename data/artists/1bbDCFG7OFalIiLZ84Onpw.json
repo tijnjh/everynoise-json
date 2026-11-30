@@ -15,9 +15,44 @@
   },
   "elementId": "item14",
   "href": "https://everynoise.com/artistprofile.html?id=1bbDCFG7OFalIiLZ84Onpw",
-  "id": "1bbDCFG7OFalIiLZ84Onpw",
+  "spotifyId": "1bbDCFG7OFalIiLZ84Onpw",
+  "itunesId": null,
   "genres": [
-    "melodicthrash",
-    "argentinemetal"
+    {
+      "genreName": "melodic thrash",
+      "positioning": {
+        "top": 7498,
+        "left": 231
+      },
+      "style": {
+        "color": "#e94c3c",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6bbda0d3a9267f88327cb2f3ca939165f69a8c71",
+        "title": "e.g. Kreator \"Satan Is Real\"",
+        "trackId": "14M68PdZSSMRzTBuJNuxO6"
+      },
+      "elementId": "item1212",
+      "href": "https://everynoise.com/engenremap-melodicthrash.html"
+    },
+    {
+      "genreName": "argentine metal",
+      "positioning": {
+        "top": 7780,
+        "left": 264
+      },
+      "style": {
+        "color": "#e1572e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9d58ff0b56a81456942da80f370c3c15840d8c7f",
+        "title": "e.g. Güemes \"Traidores de Mierda\"",
+        "trackId": "0Aex6mlMf0iyfp5jmeMQ1i"
+      },
+      "elementId": "item3929",
+      "href": "https://everynoise.com/engenremap-argentinemetal.html"
+    }
   ]
 }

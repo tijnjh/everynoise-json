@@ -15,9 +15,44 @@
   },
   "elementId": "item9",
   "href": "https://everynoise.com/artistprofile.html?id=12wTrvRwxmsbUxkLffkPfv",
-  "id": "12wTrvRwxmsbUxkLffkPfv",
+  "spotifyId": "12wTrvRwxmsbUxkLffkPfv",
+  "itunesId": null,
   "genres": [
-    "venezuelanhiphop",
-    "rapchileno"
+    {
+      "genreName": "venezuelan hip hop",
+      "positioning": {
+        "top": 12252,
+        "left": 1092
+      },
+      "style": {
+        "color": "#b38207",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b72982120a5fa8d69f214fd04711ffe63ae342a5",
+        "title": "e.g. Nasty Killah \"Del Fondo - Bonus\"",
+        "trackId": "1zQ7FDvDKdVn4Btp1BF4E1"
+      },
+      "elementId": "item581",
+      "href": "https://everynoise.com/engenremap-venezuelanhiphop.html"
+    },
+    {
+      "genreName": "rap chileno",
+      "positioning": {
+        "top": 11815,
+        "left": 1090
+      },
+      "style": {
+        "color": "#ac8114",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/923cff1f59d2bbad3f246a39ca177a1bc63cd1a1",
+        "title": "e.g. Bufalo Dit \"Sin Diplomas\"",
+        "trackId": "5OtHwOHXIuIsv9tib1J1ZS"
+      },
+      "elementId": "item1096",
+      "href": "https://everynoise.com/engenremap-rapchileno.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item42",
   "href": "https://everynoise.com/artistprofile.html?id=2RiMWCzjLMdNT8bQqOQTkx",
-  "id": "2RiMWCzjLMdNT8bQqOQTkx",
+  "spotifyId": "2RiMWCzjLMdNT8bQqOQTkx",
+  "itunesId": null,
   "genres": [
-    "swedishdancehall",
-    "sami"
+    {
+      "genreName": "swedish dancehall",
+      "positioning": {
+        "top": 5440,
+        "left": 1110
+      },
+      "style": {
+        "color": "#ab8d09",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/24cd5adb4a252e6b037fa034777bccb55d3b09d4",
+        "title": "e.g. Kaliffa \"Helt seriöst\"",
+        "trackId": "6uucB29G6Y7LThzNfuRkiw"
+      },
+      "elementId": "item2141",
+      "href": "https://everynoise.com/engenremap-swedishdancehall.html"
+    },
+    {
+      "genreName": "sami",
+      "positioning": {
+        "top": 13108,
+        "left": 568
+      },
+      "style": {
+        "color": "#6d9621",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/349a7e23ef0c78933a64311426b7049ae6c237a2",
+        "title": "e.g. Inger Marie Nilut \"Min duovdagat\"",
+        "trackId": "0J4uwk3YZjvBY3nsayJMCT"
+      },
+      "elementId": "item3684",
+      "href": "https://everynoise.com/engenremap-sami.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item165",
   "href": "https://everynoise.com/artistprofile.html?id=26iJVXHqlgsABP9u8rYoF1",
-  "id": "26iJVXHqlgsABP9u8rYoF1",
+  "spotifyId": "26iJVXHqlgsABP9u8rYoF1",
+  "itunesId": null,
   "genres": [
-    "grindcore",
-    "nativeamericanmetal"
+    {
+      "genreName": "grindcore",
+      "positioning": {
+        "top": 11319,
+        "left": 113
+      },
+      "style": {
+        "color": "#e72a8f",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e71c0f550ab39af146b0e712015d6e271e610a6d",
+        "title": "e.g. Phobia \"Beer, Bitches And Bulletbelts\"",
+        "trackId": "3z3iDXfzlPPFuHdmnxNiVJ"
+      },
+      "elementId": "item2407",
+      "href": "https://everynoise.com/engenremap-grindcore.html"
+    },
+    {
+      "genreName": "native american metal",
+      "positioning": {
+        "top": 8540,
+        "left": 260
+      },
+      "style": {
+        "color": "#d55356",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5fe5384e0d1d80fa95baa7806093c7dc119bf453",
+        "title": "e.g. Under Exile \"Convalescence\"",
+        "trackId": "1LXkjzi5HeGbzXbCst5011"
+      },
+      "elementId": "item5075",
+      "href": "https://everynoise.com/engenremap-nativeamericanmetal.html"
+    }
   ]
 }

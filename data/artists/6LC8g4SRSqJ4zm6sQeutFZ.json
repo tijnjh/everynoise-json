@@ -15,9 +15,44 @@
   },
   "elementId": "item63",
   "href": "https://everynoise.com/artistprofile.html?id=6LC8g4SRSqJ4zm6sQeutFZ",
-  "id": "6LC8g4SRSqJ4zm6sQeutFZ",
+  "spotifyId": "6LC8g4SRSqJ4zm6sQeutFZ",
+  "itunesId": null,
   "genres": [
-    "corrido",
-    "sierreno"
+    {
+      "genreName": "corrido",
+      "positioning": {
+        "top": 13324,
+        "left": 1062
+      },
+      "style": {
+        "color": "#a28b01",
+        "fontSize": "122%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cdb979187e3efd6a89c8cd8d3688f5818d8adb48",
+        "title": "e.g. Código FN \"Mood Malandro\"",
+        "trackId": "0zhymr6RqNuvp0RMIvdpdA"
+      },
+      "elementId": "item21",
+      "href": "https://everynoise.com/engenremap-corrido.html"
+    },
+    {
+      "genreName": "sierreno",
+      "positioning": {
+        "top": 13402,
+        "left": 1032
+      },
+      "style": {
+        "color": "#9f8d01",
+        "fontSize": "121%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3c714f7761f69f05e01a9ef084e6f31d2f4a643d",
+        "title": "e.g. Hijos De Barron \"Y Si Se Quiere Ir\"",
+        "trackId": "2qWX4mvuOfCvGgHAV1sWQO"
+      },
+      "elementId": "item24",
+      "href": "https://everynoise.com/engenremap-sierreno.html"
+    }
   ]
 }

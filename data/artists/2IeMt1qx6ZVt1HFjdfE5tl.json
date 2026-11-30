@@ -15,9 +15,44 @@
   },
   "elementId": "item17",
   "href": "https://everynoise.com/artistprofile.html?id=2IeMt1qx6ZVt1HFjdfE5tl",
-  "id": "2IeMt1qx6ZVt1HFjdfE5tl",
+  "spotifyId": "2IeMt1qx6ZVt1HFjdfE5tl",
+  "itunesId": null,
   "genres": [
-    "otacore",
-    "metalcover"
+    {
+      "genreName": "otacore",
+      "positioning": {
+        "top": 7261,
+        "left": 607
+      },
+      "style": {
+        "color": "#a48251",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/68f4a36446bd960ce5460109650ba4990d4e9dee",
+        "title": "e.g. PegasYs \"Hinterland (Rabbit Hole)\"",
+        "trackId": "1tNeldRcnAZt6oQnXju0qA"
+      },
+      "elementId": "item229",
+      "href": "https://everynoise.com/engenremap-otacore.html"
+    },
+    {
+      "genreName": "metal cover",
+      "positioning": {
+        "top": 3361,
+        "left": 329
+      },
+      "style": {
+        "color": "#dc6220",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1f5431d2e6f467efac62f5ec0975e98b43b4eda3",
+        "title": "e.g. Leo \"Dance Monkey (Metal Version)\"",
+        "trackId": "2VBs7sKauSRzsyzO52dXWT"
+      },
+      "elementId": "item2196",
+      "href": "https://everynoise.com/engenremap-metalcover.html"
+    }
   ]
 }

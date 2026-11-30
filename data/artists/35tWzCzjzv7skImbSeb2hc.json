@@ -15,9 +15,44 @@
   },
   "elementId": "item9",
   "href": "https://everynoise.com/artistprofile.html?id=35tWzCzjzv7skImbSeb2hc",
-  "id": "35tWzCzjzv7skImbSeb2hc",
+  "spotifyId": "35tWzCzjzv7skImbSeb2hc",
+  "itunesId": null,
   "genres": [
-    "icelandicexperimental",
-    "experimentalclassical"
+    {
+      "genreName": "icelandic experimental",
+      "positioning": {
+        "top": 13959,
+        "left": 325
+      },
+      "style": {
+        "color": "#5d9476",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6042bc07a17c0acfd02294261477597eb6b2e53c",
+        "title": "e.g. Hildur Guðnadóttir \"Call Me Joker\"",
+        "trackId": "257SoE95qEweGItCB9Q5rE"
+      },
+      "elementId": "item1574",
+      "href": "https://everynoise.com/engenremap-icelandicexperimental.html"
+    },
+    {
+      "genreName": "experimental classical",
+      "positioning": {
+        "top": 19521,
+        "left": 218
+      },
+      "style": {
+        "color": "#2da1bb",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/42407a4c50129a5230c82334afd2ff2c007be6f2",
+        "title": "e.g. John Luther Adams \"Canticles of the Sky: I. Sky with Four Suns\"",
+        "trackId": "0QlZY0HcpofkMGvewP3tS1"
+      },
+      "elementId": "item2113",
+      "href": "https://everynoise.com/engenremap-experimentalclassical.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item111",
   "href": "https://everynoise.com/artistprofile.html?id=0XfcR8jVPEm77dOJEN9tvq",
-  "id": "0XfcR8jVPEm77dOJEN9tvq",
+  "spotifyId": "0XfcR8jVPEm77dOJEN9tvq",
+  "itunesId": 317936764,
   "genres": [
-    "electra",
-    "footwork"
+    {
+      "genreName": "electra",
+      "positioning": {
+        "top": 5202,
+        "left": 885
+      },
+      "style": {
+        "color": "#999192",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3094334e7322da567442f5e3e4a42c360a18eb8b",
+        "title": "e.g. Laurel Halo \"Atlas\"",
+        "trackId": "2fRj10zHMEuzwNCGOirFmb"
+      },
+      "elementId": "item628",
+      "href": "https://everynoise.com/engenremap-electra.html"
+    },
+    {
+      "genreName": "footwork",
+      "positioning": {
+        "top": 2599,
+        "left": 1119
+      },
+      "style": {
+        "color": "#ad8a87",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fe7a790fa1dae747ce15991d189c181b920e4592",
+        "title": "e.g. DJ Spinn \"Bounce N Break Yo Back\"",
+        "trackId": "2mI20kUdIyOaAhtgeonE4g"
+      },
+      "elementId": "item3451",
+      "href": "https://everynoise.com/engenremap-footwork.html"
+    }
   ]
 }

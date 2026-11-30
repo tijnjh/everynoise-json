@@ -15,11 +15,80 @@
   },
   "elementId": "item107",
   "href": "https://everynoise.com/artistprofile.html?id=52ZUYpWgLZaJJDEum4P2KH",
-  "id": "52ZUYpWgLZaJJDEum4P2KH",
+  "spotifyId": "52ZUYpWgLZaJJDEum4P2KH",
+  "itunesId": null,
   "genres": [
-    "turkishrock",
-    "turkishfolk",
-    "turkishjazz",
-    "classicturkishpop"
+    {
+      "genreName": "turkish rock",
+      "positioning": {
+        "top": 10932,
+        "left": 554
+      },
+      "style": {
+        "color": "#90891d",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3fd76c35dd584858b3506d00b2b6106340411d10",
+        "title": "e.g. Gece \"Ben Öldüm\"",
+        "trackId": "3de9GVjuFpwVM6uC5YLQS2"
+      },
+      "elementId": "item200",
+      "href": "https://everynoise.com/engenremap-turkishrock.html"
+    },
+    {
+      "genreName": "turkish folk",
+      "positioning": {
+        "top": 15746,
+        "left": 609
+      },
+      "style": {
+        "color": "#779212",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8a34e5df38d6d6d255373f2dd026f536982cb5b8",
+        "title": "e.g. Hüseyin Turan \"Edremit'in Gelini\"",
+        "trackId": "4u6nd30NTdh5sjE815I6N3"
+      },
+      "elementId": "item571",
+      "href": "https://everynoise.com/engenremap-turkishfolk.html"
+    },
+    {
+      "genreName": "turkish jazz",
+      "positioning": {
+        "top": 15208,
+        "left": 650
+      },
+      "style": {
+        "color": "#659650",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c2a93d9790458a32a9b28cbe100a1e7583f9cba0",
+        "title": "e.g. Birsen Tezer \"Sanki Rüya\"",
+        "trackId": "694a4ZvjAz7B1RKGEZFMrU"
+      },
+      "elementId": "item1287",
+      "href": "https://everynoise.com/engenremap-turkishjazz.html"
+    },
+    {
+      "genreName": "classic turkish pop",
+      "positioning": {
+        "top": 15324,
+        "left": 581
+      },
+      "style": {
+        "color": "#808a0e",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2e0e5e48cde9048675e54b4440029774a29fd179",
+        "title": "e.g. Rezzan Yücel \"Bu Gece\"",
+        "trackId": "6FfxuCfXOtwb2HMKWrDunF"
+      },
+      "elementId": "item1436",
+      "href": "https://everynoise.com/engenremap-classicturkishpop.html"
+    }
   ]
 }

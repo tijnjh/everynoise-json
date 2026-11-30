@@ -15,9 +15,44 @@
   },
   "elementId": "item58",
   "href": "https://everynoise.com/artistprofile.html?id=7iu9CdCvXes2oYKMK0K5Id",
-  "id": "7iu9CdCvXes2oYKMK0K5Id",
+  "spotifyId": "7iu9CdCvXes2oYKMK0K5Id",
+  "itunesId": null,
   "genres": [
-    "floridadeathmetal",
-    "christiandeathcore"
+    {
+      "genreName": "florida death metal",
+      "positioning": {
+        "top": 11296,
+        "left": 183
+      },
+      "style": {
+        "color": "#e6396f",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/63d778fdbffb73fa0e84142687a5c692382f290d",
+        "title": "e.g. Monstrosity \"Angel of Death\"",
+        "trackId": "7lOGvp9WlpD1K04dM8svcK"
+      },
+      "elementId": "item2598",
+      "href": "https://everynoise.com/engenremap-floridadeathmetal.html"
+    },
+    {
+      "genreName": "christian deathcore",
+      "positioning": {
+        "top": 6124,
+        "left": 203
+      },
+      "style": {
+        "color": "#e34a54",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fef7ca95c0914f17a3cacb99dfb7963e274196c6",
+        "title": "e.g. All Have Sinned \"The Lion and the Lamb\"",
+        "trackId": "2Os13ioob2HKrDuasKpHcd"
+      },
+      "elementId": "item4886",
+      "href": "https://everynoise.com/engenremap-christiandeathcore.html"
+    }
   ]
 }

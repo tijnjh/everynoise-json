@@ -15,9 +15,44 @@
   },
   "elementId": "item126",
   "href": "https://everynoise.com/artistprofile.html?id=4RigOYSEhd9LEUaBcJUTRH",
-  "id": "4RigOYSEhd9LEUaBcJUTRH",
+  "spotifyId": "4RigOYSEhd9LEUaBcJUTRH",
+  "itunesId": null,
   "genres": [
-    "contemporaryjazz",
-    "modernbigband"
+    {
+      "genreName": "contemporary jazz",
+      "positioning": {
+        "top": 17315,
+        "left": 642
+      },
+      "style": {
+        "color": "#58969b",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/66b5a0b90a8ca545cd398628caf30b5b72830a56",
+        "title": "e.g. Aaron Parks \"Doors Open\"",
+        "trackId": "5Bbz9Zy8xRLCzd2AjsXU4R"
+      },
+      "elementId": "item1526",
+      "href": "https://everynoise.com/engenremap-contemporaryjazz.html"
+    },
+    {
+      "genreName": "modern big band",
+      "positioning": {
+        "top": 15572,
+        "left": 700
+      },
+      "style": {
+        "color": "#51945d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d5d710780fb8befc712d68c96b332234df427502",
+        "title": "e.g. Alan Baylock Jazz Orchestra \"Torque\"",
+        "trackId": "1gfi4nhZ4SFmh0U9mFrmsi"
+      },
+      "elementId": "item4626",
+      "href": "https://everynoise.com/engenremap-modernbigband.html"
+    }
   ]
 }

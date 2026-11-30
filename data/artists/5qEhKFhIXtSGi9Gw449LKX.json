@@ -15,9 +15,44 @@
   },
   "elementId": "item26",
   "href": "https://everynoise.com/artistprofile.html?id=5qEhKFhIXtSGi9Gw449LKX",
-  "id": "5qEhKFhIXtSGi9Gw449LKX",
+  "spotifyId": "5qEhKFhIXtSGi9Gw449LKX",
+  "itunesId": 3167281,
   "genres": [
-    "celtic",
-    "bretonfolk"
+    {
+      "genreName": "celtic",
+      "positioning": {
+        "top": 16102,
+        "left": 501
+      },
+      "style": {
+        "color": "#6a982a",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9978210220f11fdd2ab9f8240cd7892e267c67c3",
+        "title": "e.g. Altan \"The Gap of Dreams / Nia’s Jig / The Beekeeper\"",
+        "trackId": "5MH17KACijBOpJZ6VGVibO"
+      },
+      "elementId": "item1008",
+      "href": "https://everynoise.com/engenremap-celtic.html"
+    },
+    {
+      "genreName": "breton folk",
+      "positioning": {
+        "top": 14550,
+        "left": 551
+      },
+      "style": {
+        "color": "#7e9440",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/402b9594befebc9bf20ae4ba339e5b21e26638eb",
+        "title": "e.g. Carré Manchot \"Scottish\"",
+        "trackId": "1x47U735f9AemXG24SSiSw"
+      },
+      "elementId": "item3800",
+      "href": "https://everynoise.com/engenremap-bretonfolk.html"
+    }
   ]
 }

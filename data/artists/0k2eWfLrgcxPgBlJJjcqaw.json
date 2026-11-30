@@ -15,9 +15,44 @@
   },
   "elementId": "item13",
   "href": "https://everynoise.com/artistprofile.html?id=0k2eWfLrgcxPgBlJJjcqaw",
-  "id": "0k2eWfLrgcxPgBlJJjcqaw",
+  "spotifyId": "0k2eWfLrgcxPgBlJJjcqaw",
+  "itunesId": null,
   "genres": [
-    "louisianametal",
-    "warmetal"
+    {
+      "genreName": "louisiana metal",
+      "positioning": {
+        "top": 11777,
+        "left": 172
+      },
+      "style": {
+        "color": "#d1575e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3c832163fd451ce1b205ae558c629a1a21dde0fd",
+        "title": "e.g. Eyehategod \"New Orleans Is the New Vietnam\"",
+        "trackId": "2O1cAE5g9CNU5j9JWQs1fD"
+      },
+      "elementId": "item3456",
+      "href": "https://everynoise.com/engenremap-louisianametal.html"
+    },
+    {
+      "genreName": "war metal",
+      "positioning": {
+        "top": 11441,
+        "left": 31
+      },
+      "style": {
+        "color": "#de27a2",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5df51316c6ab7d654c4ede08b4b18d2a418c459c",
+        "title": "e.g. Abysmal Lord \"Sabbat\"",
+        "trackId": "35AEAjQRo4PkjuBieP1pEn"
+      },
+      "elementId": "item5036",
+      "href": "https://everynoise.com/engenremap-warmetal.html"
+    }
   ]
 }

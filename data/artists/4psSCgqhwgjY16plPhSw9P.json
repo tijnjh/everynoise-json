@@ -15,9 +15,44 @@
   },
   "elementId": "item259",
   "href": "https://everynoise.com/artistprofile.html?id=4psSCgqhwgjY16plPhSw9P",
-  "id": "4psSCgqhwgjY16plPhSw9P",
+  "spotifyId": "4psSCgqhwgjY16plPhSw9P",
+  "itunesId": null,
   "genres": [
-    "corrido",
-    "regionalmexicanofemenil"
+    {
+      "genreName": "corrido",
+      "positioning": {
+        "top": 13324,
+        "left": 1062
+      },
+      "style": {
+        "color": "#a28b01",
+        "fontSize": "122%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cdb979187e3efd6a89c8cd8d3688f5818d8adb48",
+        "title": "e.g. Código FN \"Mood Malandro\"",
+        "trackId": "0zhymr6RqNuvp0RMIvdpdA"
+      },
+      "elementId": "item21",
+      "href": "https://everynoise.com/engenremap-corrido.html"
+    },
+    {
+      "genreName": "regional mexicano femenil",
+      "positioning": {
+        "top": 13553,
+        "left": 915
+      },
+      "style": {
+        "color": "#879702",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/16caa5dffea4ac774a9decf557c425532eed3802",
+        "title": "e.g. Paola Preciado \"Ya Me Canse\"",
+        "trackId": "6BhD9uLxP3ATgQWaNsKwcS"
+      },
+      "elementId": "item1372",
+      "href": "https://everynoise.com/engenremap-regionalmexicanofemenil.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item129",
   "href": "https://everynoise.com/artistprofile.html?id=0Nxi8lK4ujPl9gMviGj7TQ",
-  "id": "0Nxi8lK4ujPl9gMviGj7TQ",
+  "spotifyId": "0Nxi8lK4ujPl9gMviGj7TQ",
+  "itunesId": null,
   "genres": [
-    "covertronica",
-    "ghouse"
+    {
+      "genreName": "covertronica",
+      "positioning": {
+        "top": 3013,
+        "left": 856
+      },
+      "style": {
+        "color": "#c4861f",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/822a3867785b3714dad6584be794a92b462f1e16",
+        "title": "e.g. Andrea Concari \"Mad World\"",
+        "trackId": "3UWlFVlkx4ntPqKWVS15Ih"
+      },
+      "elementId": "item524",
+      "href": "https://everynoise.com/engenremap-covertronica.html"
+    },
+    {
+      "genreName": "g-house",
+      "positioning": {
+        "top": 2740,
+        "left": 1060
+      },
+      "style": {
+        "color": "#b68b3b",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d52b6a750387f6b18a8a3e375135d9ca748ccdcb",
+        "title": "e.g. Payin' Top Dolla \"Add It Up\"",
+        "trackId": "6CIQtjbzvexXy7y7lf6JkI"
+      },
+      "elementId": "item1082",
+      "href": "https://everynoise.com/engenremap-ghouse.html"
+    }
   ]
 }

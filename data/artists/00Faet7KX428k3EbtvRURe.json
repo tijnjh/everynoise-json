@@ -15,9 +15,44 @@
   },
   "elementId": "item14",
   "href": "https://everynoise.com/artistprofile.html?id=00Faet7KX428k3EbtvRURe",
-  "id": "00Faet7KX428k3EbtvRURe",
+  "spotifyId": "00Faet7KX428k3EbtvRURe",
+  "itunesId": 1508460200,
   "genres": [
-    "asmr",
-    "chinesebgm"
+    {
+      "genreName": "asmr",
+      "positioning": {
+        "top": 15546,
+        "left": 443
+      },
+      "style": {
+        "color": "#79009a",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7192d131a1692eda01c9f78edc936173e050a8c2",
+        "title": "e.g. Alexa ASMR \"Intense Crinkle Sounds for Sleep\"",
+        "trackId": "47kEl0e0BGd3Y1afqIPWIM"
+      },
+      "elementId": "item817",
+      "href": "https://everynoise.com/engenremap-asmr.html"
+    },
+    {
+      "genreName": "chinese bgm",
+      "positioning": {
+        "top": 17008,
+        "left": 746
+      },
+      "style": {
+        "color": "#38a1ba",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/dd245efbb2848727f1cf1ef2374964fbea213bdb",
+        "title": "e.g. 轻松音乐 \"玫瑰的少年 -小提琴\"",
+        "trackId": "4sop68H7ocDod4s6TQ73xv"
+      },
+      "elementId": "item1971",
+      "href": "https://everynoise.com/engenremap-chinesebgm.html"
+    }
   ]
 }

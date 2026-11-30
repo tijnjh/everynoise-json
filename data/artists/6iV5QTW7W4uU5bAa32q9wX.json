@@ -15,9 +15,44 @@
   },
   "elementId": "item63",
   "href": "https://everynoise.com/artistprofile.html?id=6iV5QTW7W4uU5bAa32q9wX",
-  "id": "6iV5QTW7W4uU5bAa32q9wX",
+  "spotifyId": "6iV5QTW7W4uU5bAa32q9wX",
+  "itunesId": null,
   "genres": [
-    "australianhouse",
-    "organichouse"
+    {
+      "genreName": "australian house",
+      "positioning": {
+        "top": 1220,
+        "left": 1191
+      },
+      "style": {
+        "color": "#c7816d",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0323c427543b7edc219184e687f1721c3cda89cb",
+        "title": "e.g. Torren Foot \"Candy\"",
+        "trackId": "5YqKtfTxesXJdCfFu1Sh3F"
+      },
+      "elementId": "item1040",
+      "href": "https://everynoise.com/engenremap-australianhouse.html"
+    },
+    {
+      "genreName": "organic house",
+      "positioning": {
+        "top": 697,
+        "left": 1332
+      },
+      "style": {
+        "color": "#ab98c6",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f43c85173f066a0962467bc8d86a9fc867b85813",
+        "title": "e.g. Nhii \"Feather - Iorie & Madmotormiquel Remix\"",
+        "trackId": "5cPkKWedtNGlXW4sUdAgvz"
+      },
+      "elementId": "item1330",
+      "href": "https://everynoise.com/engenremap-organichouse.html"
+    }
   ]
 }

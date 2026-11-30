@@ -15,10 +15,62 @@
   },
   "elementId": "item77",
   "href": "https://everynoise.com/artistprofile.html?id=4SuIgDBeOQBz7cI1HfsK31",
-  "id": "4SuIgDBeOQBz7cI1HfsK31",
+  "spotifyId": "4SuIgDBeOQBz7cI1HfsK31",
+  "itunesId": 455148154,
   "genres": [
-    "melodicdeathmetal",
-    "technicaldeathmetal",
-    "technicalbrutaldeathmetal"
+    {
+      "genreName": "melodic death metal",
+      "positioning": {
+        "top": 6051,
+        "left": 138
+      },
+      "style": {
+        "color": "#e4505c",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7d741b24134624be65f8ff0aac13d2a997909ef7",
+        "title": "e.g. Mors Principium Est \"Reclaim the Sun\"",
+        "trackId": "6gkIo1NdnBsHm0S4pCp3Mw"
+      },
+      "elementId": "item895",
+      "href": "https://everynoise.com/engenremap-melodicdeathmetal.html"
+    },
+    {
+      "genreName": "technical death metal",
+      "positioning": {
+        "top": 10403,
+        "left": 154
+      },
+      "style": {
+        "color": "#e93c89",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/dfdaa465487d0747e806e26d6b3879622890a56e",
+        "title": "e.g. Spawn of Possession \"Apparition\"",
+        "trackId": "54WcgqfWNZFIgk75tL4c1a"
+      },
+      "elementId": "item1509",
+      "href": "https://everynoise.com/engenremap-technicaldeathmetal.html"
+    },
+    {
+      "genreName": "technical brutal death metal",
+      "positioning": {
+        "top": 8185,
+        "left": 169
+      },
+      "style": {
+        "color": "#e84396",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0a3e191fce07ba7f313f3691d1a5233ae51f17e9",
+        "title": "e.g. Dysmorphic \"Bathos\"",
+        "trackId": "0noMXFUZq8ahal4dXPe9OQ"
+      },
+      "elementId": "item4178",
+      "href": "https://everynoise.com/engenremap-technicalbrutaldeathmetal.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item11",
   "href": "https://everynoise.com/artistprofile.html?id=1dgDxUpQTq1goeeck85apa",
-  "id": "1dgDxUpQTq1goeeck85apa",
+  "spotifyId": "1dgDxUpQTq1goeeck85apa",
+  "itunesId": 1111606120,
   "genres": [
-    "lithuanianelectronic",
-    "darkdisco"
+    {
+      "genreName": "lithuanian electronic",
+      "positioning": {
+        "top": 2091,
+        "left": 1126
+      },
+      "style": {
+        "color": "#a491ae",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/edd22cbdef32f3955a28fcfe3aac9f0e304ad3b8",
+        "title": "e.g. Vaikinai Iš Padorių Šeimų \"Natūralumo, Pt. Two\"",
+        "trackId": "3erHb2Lkwh1Ii0i8lcY87O"
+      },
+      "elementId": "item2185",
+      "href": "https://everynoise.com/engenremap-lithuanianelectronic.html"
+    },
+    {
+      "genreName": "dark disco",
+      "positioning": {
+        "top": 853,
+        "left": 1240
+      },
+      "style": {
+        "color": "#af91b6",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/425d3a2a722bb2f565a8bbf9a4d97aac4046308d",
+        "title": "e.g. Theus Mago \"Jingo\"",
+        "trackId": "5dFacG3guLAgW8rQAHqDCj"
+      },
+      "elementId": "item2429",
+      "href": "https://everynoise.com/engenremap-darkdisco.html"
+    }
   ]
 }

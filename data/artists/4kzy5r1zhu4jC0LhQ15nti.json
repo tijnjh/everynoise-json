@@ -15,9 +15,44 @@
   },
   "elementId": "item3",
   "href": "https://everynoise.com/artistprofile.html?id=4kzy5r1zhu4jC0LhQ15nti",
-  "id": "4kzy5r1zhu4jC0LhQ15nti",
+  "spotifyId": "4kzy5r1zhu4jC0LhQ15nti",
+  "itunesId": null,
   "genres": [
-    "trapmetalitaliana",
-    "hyperpopitaliano"
+    {
+      "genreName": "trap metal italiana",
+      "positioning": {
+        "top": 7066,
+        "left": 767
+      },
+      "style": {
+        "color": "#b7820a",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9ac7c753868a9d96abcf6e0917e82f4557b71146",
+        "title": "e.g. Reakira \"Blackout\"",
+        "trackId": "5jlE4Q19CuMxAO7qb5mwnm"
+      },
+      "elementId": "item2665",
+      "href": "https://everynoise.com/engenremap-trapmetalitaliana.html"
+    },
+    {
+      "genreName": "hyperpop italiano",
+      "positioning": {
+        "top": 6518,
+        "left": 748
+      },
+      "style": {
+        "color": "#a88c11",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c614f4e83dc7cf6ad9be9d7bd5b3f8c5a95b8be7",
+        "title": "e.g. Marco444 \"Camelot\"",
+        "trackId": "5d7x7HeFJ9BksuEwhskqbi"
+      },
+      "elementId": "item3467",
+      "href": "https://everynoise.com/engenremap-hyperpopitaliano.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item2",
   "href": "https://everynoise.com/artistprofile.html?id=1GhO4jjafkz7yzMcGjGizT",
-  "id": "1GhO4jjafkz7yzMcGjGizT",
+  "spotifyId": "1GhO4jjafkz7yzMcGjGizT",
+  "itunesId": 1858318,
   "genres": [
-    "chinesesoundtrack",
-    "chineseclassical"
+    {
+      "genreName": "chinese soundtrack",
+      "positioning": {
+        "top": 15313,
+        "left": 342
+      },
+      "style": {
+        "color": "#409eb1",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5600fe8c7746d425d33713108e4b59eb36ec899d",
+        "title": "e.g. 洪川 \"执迷不悔（纯音乐）\"",
+        "trackId": "57Tf35eeMeTbIqytEG6oQk"
+      },
+      "elementId": "item3804",
+      "href": "https://everynoise.com/engenremap-chinesesoundtrack.html"
+    },
+    {
+      "genreName": "chinese classical",
+      "positioning": {
+        "top": 21291,
+        "left": 329
+      },
+      "style": {
+        "color": "#26988f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f32b69434bf19c76c23d3bc791bd87679f07707c",
+        "title": "e.g. Tan Dun \"For the World\"",
+        "trackId": "0FAR6JGruGI1m4vpz7qhC7"
+      },
+      "elementId": "item5525",
+      "href": "https://everynoise.com/engenremap-chineseclassical.html"
+    }
   ]
 }

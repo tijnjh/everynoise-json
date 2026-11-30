@@ -15,9 +15,44 @@
   },
   "elementId": "item17",
   "href": "https://everynoise.com/artistprofile.html?id=0AEbDFXbsssoSoC3pj91eq",
-  "id": "0AEbDFXbsssoSoC3pj91eq",
+  "spotifyId": "0AEbDFXbsssoSoC3pj91eq",
+  "itunesId": null,
   "genres": [
-    "discohouse",
-    "vocalhouse"
+    {
+      "genreName": "disco house",
+      "positioning": {
+        "top": 1121,
+        "left": 1112
+      },
+      "style": {
+        "color": "#cc795d",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9c99487aeafe63788bdf8a698aa872419e13d56e",
+        "title": "e.g. The Shapeshifters \"Lola's Theme - Radio Edit\"",
+        "trackId": "2SCP5oOX5OSp5RT83h2rs0"
+      },
+      "elementId": "item706",
+      "href": "https://everynoise.com/engenremap-discohouse.html"
+    },
+    {
+      "genreName": "vocal house",
+      "positioning": {
+        "top": 1170,
+        "left": 1101
+      },
+      "style": {
+        "color": "#c77c5d",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/154e5416c913491a1fbb6f5ba1573253da1764ed",
+        "title": "e.g. David Morales \"Needin' U (I Needed U) - Radio Mix\"",
+        "trackId": "7GCdYWykXhqB91Wnnjvqhu"
+      },
+      "elementId": "item915",
+      "href": "https://everynoise.com/engenremap-vocalhouse.html"
+    }
   ]
 }

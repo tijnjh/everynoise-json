@@ -15,10 +15,62 @@
   },
   "elementId": "item65",
   "href": "https://everynoise.com/artistprofile.html?id=22ILalRFhzZtQmFRfN4qR3",
-  "id": "22ILalRFhzZtQmFRfN4qR3",
+  "spotifyId": "22ILalRFhzZtQmFRfN4qR3",
+  "itunesId": null,
   "genres": [
-    "usbm",
-    "portlandmetal",
-    "rawblackmetal"
+    {
+      "genreName": "usbm",
+      "positioning": {
+        "top": 11551,
+        "left": 50
+      },
+      "style": {
+        "color": "#c840aa",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/487a016fa7b4f87ca780ae2f51ea3678b584c464",
+        "title": "e.g. Judas Iscariot \"Bathed in Clouds of Blood\"",
+        "trackId": "2Mt2Ts76CDUtBqcYCwFdlz"
+      },
+      "elementId": "item3727",
+      "href": "https://everynoise.com/engenremap-usbm.html"
+    },
+    {
+      "genreName": "portland metal",
+      "positioning": {
+        "top": 10721,
+        "left": 127
+      },
+      "style": {
+        "color": "#d64d7e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fee584db137e244d6a4346346966b7118254b0ec",
+        "title": "e.g. Witch Vomit \"Buried Deep in a Bottomless Grave\"",
+        "trackId": "5w5TLZ5Nk8YZsWRWEmfaoa"
+      },
+      "elementId": "item3836",
+      "href": "https://everynoise.com/engenremap-portlandmetal.html"
+    },
+    {
+      "genreName": "raw black metal",
+      "positioning": {
+        "top": 10452,
+        "left": 76
+      },
+      "style": {
+        "color": "#c83b9c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4537d47bb0b766063db3f288865b2e528bb4100f",
+        "title": "e.g. Vampirska \"Dreamblack: Drowning in Anhedonia\"",
+        "trackId": "1JSQhSugvOlAPWvpXJUdin"
+      },
+      "elementId": "item5351",
+      "href": "https://everynoise.com/engenremap-rawblackmetal.html"
+    }
   ]
 }

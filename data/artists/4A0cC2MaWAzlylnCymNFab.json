@@ -15,9 +15,44 @@
   },
   "elementId": "item65",
   "href": "https://everynoise.com/artistprofile.html?id=4A0cC2MaWAzlylnCymNFab",
-  "id": "4A0cC2MaWAzlylnCymNFab",
+  "spotifyId": "4A0cC2MaWAzlylnCymNFab",
+  "itunesId": null,
   "genres": [
-    "neworleansjazz",
-    "secondline"
+    {
+      "genreName": "new orleans jazz",
+      "positioning": {
+        "top": 19433,
+        "left": 1002
+      },
+      "style": {
+        "color": "#5a8472",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/09c87fc7d722f72143f38c6e9cb85bd4d8c678b2",
+        "title": "e.g. Kid Ory \"The Bucket's Got a Hole in It\"",
+        "trackId": "6ZRsVuvtvim8tY5H3gWBxG"
+      },
+      "elementId": "item1329",
+      "href": "https://everynoise.com/engenremap-neworleansjazz.html"
+    },
+    {
+      "genreName": "second line",
+      "positioning": {
+        "top": 11428,
+        "left": 870
+      },
+      "style": {
+        "color": "#a6774e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/38186615a2716ac74b9456b5012129583ad65d14",
+        "title": "e.g. New Birth Brass Band \"Who Dat Called Da Police\"",
+        "trackId": "3N5Hn6JA3FKdVsHjQzziBu"
+      },
+      "elementId": "item4661",
+      "href": "https://everynoise.com/engenremap-secondline.html"
+    }
   ]
 }

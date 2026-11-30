@@ -15,9 +15,44 @@
   },
   "elementId": "item130",
   "href": "https://everynoise.com/artistprofile.html?id=54gWVQFHf8IIqbjxAoOarN",
-  "id": "54gWVQFHf8IIqbjxAoOarN",
+  "spotifyId": "54gWVQFHf8IIqbjxAoOarN",
+  "itunesId": 1080563762,
   "genres": [
-    "kpop",
-    "kpopgirlgroup"
+    {
+      "genreName": "k-pop",
+      "positioning": {
+        "top": 5326,
+        "left": 777
+      },
+      "style": {
+        "color": "#ba8414",
+        "fontSize": "123%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/33e5ec94a2f425d6b83a045a760be6bc90bba335",
+        "title": "e.g. EXID \"Up & Down\"",
+        "trackId": "6BKOhvRPY54uvfqWwg7MKi"
+      },
+      "elementId": "item19",
+      "href": "https://everynoise.com/engenremap-kpop.html"
+    },
+    {
+      "genreName": "k-pop girl group",
+      "positioning": {
+        "top": 3066,
+        "left": 895
+      },
+      "style": {
+        "color": "#c98216",
+        "fontSize": "114%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f31c5d3f900f3ce6a17768be01511f3bb6f88ce4",
+        "title": "e.g. FAVORITE \"Loca\"",
+        "trackId": "4IcTZ4u56lvregznRG6tH1"
+      },
+      "elementId": "item74",
+      "href": "https://everynoise.com/engenremap-kpopgirlgroup.html"
+    }
   ]
 }

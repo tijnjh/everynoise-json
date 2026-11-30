@@ -15,9 +15,44 @@
   },
   "elementId": "item8",
   "href": "https://everynoise.com/artistprofile.html?id=1q3DddL7Uri9MVeJb7V271",
-  "id": "1q3DddL7Uri9MVeJb7V271",
+  "spotifyId": "1q3DddL7Uri9MVeJb7V271",
+  "itunesId": null,
   "genres": [
-    "sdaacappella",
-    "zambiangospel"
+    {
+      "genreName": "sda a cappella",
+      "positioning": {
+        "top": 15784,
+        "left": 441
+      },
+      "style": {
+        "color": "#5f9602",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/48e9ff4ec3d23c85e097dd9fd7ae18dc1f23b6da",
+        "title": "e.g. Appeal Music \"At the Cross\"",
+        "trackId": "0v4jiGYObpqHu6cWuAmtLA"
+      },
+      "elementId": "item1420",
+      "href": "https://everynoise.com/engenremap-sdaacappella.html"
+    },
+    {
+      "genreName": "zambian gospel",
+      "positioning": {
+        "top": 9456,
+        "left": 788
+      },
+      "style": {
+        "color": "#9d8b0b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f03088f00ba927f3d091b1fa22109f2dbbe325da",
+        "title": "e.g. Racheal \"Ilangeni\"",
+        "trackId": "4eRdrRr25Gu5wkHJCM99i9"
+      },
+      "elementId": "item4732",
+      "href": "https://everynoise.com/engenremap-zambiangospel.html"
+    }
   ]
 }

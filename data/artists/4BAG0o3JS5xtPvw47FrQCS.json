@@ -15,9 +15,44 @@
   },
   "elementId": "item149",
   "href": "https://everynoise.com/artistprofile.html?id=4BAG0o3JS5xtPvw47FrQCS",
-  "id": "4BAG0o3JS5xtPvw47FrQCS",
+  "spotifyId": "4BAG0o3JS5xtPvw47FrQCS",
+  "itunesId": 220264206,
   "genres": [
-    "baroque",
-    "germanopera"
+    {
+      "genreName": "baroque",
+      "positioning": {
+        "top": 20573,
+        "left": 394
+      },
+      "style": {
+        "color": "#2ba479",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1fdcd5a816088700d4180db1f57c68cdcbdb2a3b",
+        "title": "e.g. Giovanni Legrenzi \"Lumi, potete piangere\"",
+        "trackId": "6b68ZFSmSx94TfV3K6kDie"
+      },
+      "elementId": "item488",
+      "href": "https://everynoise.com/engenremap-baroque.html"
+    },
+    {
+      "genreName": "german opera",
+      "positioning": {
+        "top": 22098,
+        "left": 283
+      },
+      "style": {
+        "color": "#318f3d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4656b90ee64b65d6375d82200a2450a380a97222",
+        "title": "e.g. Leo Fall \"Der fidele Bauer: Jeder tragt sein Pinkerl\"",
+        "trackId": "3TwSjtSotoaftrCCqUUOaq"
+      },
+      "elementId": "item3379",
+      "href": "https://everynoise.com/engenremap-germanopera.html"
+    }
   ]
 }

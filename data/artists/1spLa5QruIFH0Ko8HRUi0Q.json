@@ -15,9 +15,44 @@
   },
   "elementId": "item28",
   "href": "https://everynoise.com/artistprofile.html?id=1spLa5QruIFH0Ko8HRUi0Q",
-  "id": "1spLa5QruIFH0Ko8HRUi0Q",
+  "spotifyId": "1spLa5QruIFH0Ko8HRUi0Q",
+  "itunesId": null,
   "genres": [
-    "indierockmexicano",
-    "cdmxindie"
+    {
+      "genreName": "indie rock mexicano",
+      "positioning": {
+        "top": 5455,
+        "left": 392
+      },
+      "style": {
+        "color": "#af8435",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3c4b2e348556e48a7232b86f8e0361468bd156bf",
+        "title": "e.g. Austin TV \"De la Orquídea y la Avispa\"",
+        "trackId": "1p6eu3AXhz8FgZZjFO5CgA"
+      },
+      "elementId": "item1431",
+      "href": "https://everynoise.com/engenremap-indierockmexicano.html"
+    },
+    {
+      "genreName": "cdmx indie",
+      "positioning": {
+        "top": 6766,
+        "left": 554
+      },
+      "style": {
+        "color": "#a18835",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/783e19ef4164f579c460680ab18f1a6a83761a33",
+        "title": "e.g. Communión \"Soltando Fantasmas\"",
+        "trackId": "7bHJgY6FJUlFEi9jv9WDDP"
+      },
+      "elementId": "item2617",
+      "href": "https://everynoise.com/engenremap-cdmxindie.html"
+    }
   ]
 }

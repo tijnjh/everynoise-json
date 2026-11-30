@@ -15,9 +15,44 @@
   },
   "elementId": "item19",
   "href": "https://everynoise.com/artistprofile.html?id=6bwJA8gugndMQxiuMsnYDV",
-  "id": "6bwJA8gugndMQxiuMsnYDV",
+  "spotifyId": "6bwJA8gugndMQxiuMsnYDV",
+  "itunesId": null,
   "genres": [
-    "pophouse",
-    "handsup"
+    {
+      "genreName": "pop house",
+      "positioning": {
+        "top": 1812,
+        "left": 941
+      },
+      "style": {
+        "color": "#ca7e2b",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c2e0abcc83e9b61ab8ad78e012c37ccf16e92000",
+        "title": "e.g. Mike Candys \"Tell Me Why\"",
+        "trackId": "4IJrHJKM6VZUenHwM8ykhZ"
+      },
+      "elementId": "item597",
+      "href": "https://everynoise.com/engenremap-pophouse.html"
+    },
+    {
+      "genreName": "hands up",
+      "positioning": {
+        "top": 1447,
+        "left": 834
+      },
+      "style": {
+        "color": "#df7032",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2678e454f5bcde4929eb44d1618c8ea8a03e6fb9",
+        "title": "e.g. Megastylez \"Jump With Me - Radio Cut\"",
+        "trackId": "74VCjahNcRUz5qnJk2aJAk"
+      },
+      "elementId": "item1168",
+      "href": "https://everynoise.com/engenremap-handsup.html"
+    }
   ]
 }

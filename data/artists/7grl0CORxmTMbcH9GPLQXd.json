@@ -15,10 +15,62 @@
   },
   "elementId": "item41",
   "href": "https://everynoise.com/artistprofile.html?id=7grl0CORxmTMbcH9GPLQXd",
-  "id": "7grl0CORxmTMbcH9GPLQXd",
+  "spotifyId": "7grl0CORxmTMbcH9GPLQXd",
+  "itunesId": null,
   "genres": [
-    "arabfolk",
-    "sufichant",
-    "andalusianclassical"
+    {
+      "genreName": "arab folk",
+      "positioning": {
+        "top": 18757,
+        "left": 618
+      },
+      "style": {
+        "color": "#529c75",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b1bdeaa37d8ae165fb8fd2939b8e9836e97ba660",
+        "title": "e.g. Munir Bashir \"Taqsîm en maqâm : Nahawand-kabîr\"",
+        "trackId": "6UWZUL60UVWXE2CwbntY7B"
+      },
+      "elementId": "item2765",
+      "href": "https://everynoise.com/engenremap-arabfolk.html"
+    },
+    {
+      "genreName": "sufi chant",
+      "positioning": {
+        "top": 17446,
+        "left": 544
+      },
+      "style": {
+        "color": "#5e9820",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4f364111e0e0ef89600456b213e6d1b6760f0af1",
+        "title": "e.g. Ahmed Şahin \"Besmele Ve Salavat\"",
+        "trackId": "6ejFeW3jKTlvL6VcEeACmz"
+      },
+      "elementId": "item5201",
+      "href": "https://everynoise.com/engenremap-sufichant.html"
+    },
+    {
+      "genreName": "andalusian classical",
+      "positioning": {
+        "top": 17914,
+        "left": 533
+      },
+      "style": {
+        "color": "#5a9a15",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4e2ccdbadf5aa6bee7c4e470e278737725929d15",
+        "title": "e.g. Ensemble Al-Âla du Ministère de la Culture \"Quddam Bawakir Al-Maya - San'A 1\"",
+        "trackId": "35G0uMi51qjOYOwCIHQTnH"
+      },
+      "elementId": "item5629",
+      "href": "https://everynoise.com/engenremap-andalusianclassical.html"
+    }
   ]
 }

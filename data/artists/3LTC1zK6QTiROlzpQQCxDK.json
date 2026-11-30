@@ -15,9 +15,44 @@
   },
   "elementId": "item30",
   "href": "https://everynoise.com/artistprofile.html?id=3LTC1zK6QTiROlzpQQCxDK",
-  "id": "3LTC1zK6QTiROlzpQQCxDK",
+  "spotifyId": "3LTC1zK6QTiROlzpQQCxDK",
+  "itunesId": 994665229,
   "genres": [
-    "jawharp",
-    "uzbektraditional"
+    {
+      "genreName": "jaw harp",
+      "positioning": {
+        "top": 17183,
+        "left": 765
+      },
+      "style": {
+        "color": "#6a7e80",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/267409ad957f8ec98a25cfb8f0b82ab62be23c0e",
+        "title": "e.g. UUTAi \"Horse Races\"",
+        "trackId": "5oXa8IISqI6DuGq0PsqJDC"
+      },
+      "elementId": "item6132",
+      "href": "https://everynoise.com/engenremap-jawharp.html"
+    },
+    {
+      "genreName": "uzbek traditional",
+      "positioning": {
+        "top": 20164,
+        "left": 711
+      },
+      "style": {
+        "color": "#3d9f34",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7d6814885973ae3b4abbfd68bdc07c2c6ecd2a88",
+        "title": "e.g. Turgun Alimatov \"Kosh-Chenar\"",
+        "trackId": "05kf0ujcPsTgKU8XExvXqs"
+      },
+      "elementId": "item6261",
+      "href": "https://everynoise.com/engenremap-uzbektraditional.html"
+    }
   ]
 }

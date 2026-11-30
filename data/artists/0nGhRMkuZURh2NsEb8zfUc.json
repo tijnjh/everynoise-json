@@ -15,9 +15,44 @@
   },
   "elementId": "item28",
   "href": "https://everynoise.com/artistprofile.html?id=0nGhRMkuZURh2NsEb8zfUc",
-  "id": "0nGhRMkuZURh2NsEb8zfUc",
+  "spotifyId": "0nGhRMkuZURh2NsEb8zfUc",
+  "itunesId": 14800465,
   "genres": [
-    "rapbelge",
-    "rapliegeois"
+    {
+      "genreName": "rap belge",
+      "positioning": {
+        "top": 8540,
+        "left": 1084
+      },
+      "style": {
+        "color": "#959603",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/415235c912244345e83cd4ef33670ac9fd4dc784",
+        "title": "e.g. Frenetik \"Je sais (feat. Jul)\"",
+        "trackId": "31Pqi3m7sdYl1nYfOaYxvI"
+      },
+      "elementId": "item800",
+      "href": "https://everynoise.com/engenremap-rapbelge.html"
+    },
+    {
+      "genreName": "rap liegeois",
+      "positioning": {
+        "top": 10469,
+        "left": 1077
+      },
+      "style": {
+        "color": "#8c940e",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2e778bb9ddcd50992339890b5a9e55eadfe186bd",
+        "title": "e.g. Moji x Sboy \"Ma go\"",
+        "trackId": "3wgh0Pnf9nI0WY0ayMhEdJ"
+      },
+      "elementId": "item2940",
+      "href": "https://everynoise.com/engenremap-rapliegeois.html"
+    }
   ]
 }

@@ -15,10 +15,62 @@
   },
   "elementId": "item39",
   "href": "https://everynoise.com/artistprofile.html?id=5m7XnloIesxxoSAmm1MZq9",
-  "id": "5m7XnloIesxxoSAmm1MZq9",
+  "spotifyId": "5m7XnloIesxxoSAmm1MZq9",
+  "itunesId": null,
   "genres": [
-    "sambajazz",
-    "afrobeatbrasileiro",
-    "brazilianexperimental"
+    {
+      "genreName": "samba-jazz",
+      "positioning": {
+        "top": 18819,
+        "left": 856
+      },
+      "style": {
+        "color": "#519a68",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a19d55f3cab01548d0eed6593920764c36cd73e3",
+        "title": "e.g. Milton Banana Trio \"Cidade Vazia\"",
+        "trackId": "6IY2P99JNJXMYEPCEUoXRy"
+      },
+      "elementId": "item1618",
+      "href": "https://everynoise.com/engenremap-sambajazz.html"
+    },
+    {
+      "genreName": "afrobeat brasileiro",
+      "positioning": {
+        "top": 8198,
+        "left": 927
+      },
+      "style": {
+        "color": "#aa846e",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d3d9b258d1e897c4e4960d529ca30e1d401bd46c",
+        "title": "e.g. Bixiga 70 \"Alumiô (Cai na Terra)\"",
+        "trackId": "2Z7LOtr7hhyHqkcFKpHsa1"
+      },
+      "elementId": "item2693",
+      "href": "https://everynoise.com/engenremap-afrobeatbrasileiro.html"
+    },
+    {
+      "genreName": "brazilian experimental",
+      "positioning": {
+        "top": 11330,
+        "left": 646
+      },
+      "style": {
+        "color": "#86849b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2a680a11b2c5537c9c97b396d9e9f016e24085cc",
+        "title": "e.g. Ana Frango Elétrico \"Electric Fish\"",
+        "trackId": "71nZeuoiMnfxISvp7luJy2"
+      },
+      "elementId": "item4258",
+      "href": "https://everynoise.com/engenremap-brazilianexperimental.html"
+    }
   ]
 }

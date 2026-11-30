@@ -15,9 +15,44 @@
   },
   "elementId": "item13",
   "href": "https://everynoise.com/artistprofile.html?id=3oKRxpszQKUjjaHz388fVA",
-  "id": "3oKRxpszQKUjjaHz388fVA",
+  "spotifyId": "3oKRxpszQKUjjaHz388fVA",
+  "itunesId": null,
   "genres": [
-    "indiesoul",
-    "aussietronica"
+    {
+      "genreName": "indie soul",
+      "positioning": {
+        "top": 7210,
+        "left": 949
+      },
+      "style": {
+        "color": "#928d4a",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/632d6c82c76df12239b31e81936f7ca316a3d45b",
+        "title": "e.g. Tom Misch \"It Runs Through Me\"",
+        "trackId": "0vMctOnb4YNIvbqgkbWNDy"
+      },
+      "elementId": "item186",
+      "href": "https://everynoise.com/engenremap-indiesoul.html"
+    },
+    {
+      "genreName": "aussietronica",
+      "positioning": {
+        "top": 3331,
+        "left": 874
+      },
+      "style": {
+        "color": "#b18b46",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/64b27836d83115bbf9f4ab38598dcf2162d85304",
+        "title": "e.g. Running Touch \"When I'm Around You\"",
+        "trackId": "2MYTYXJXUj3YeCsGfiIdRq"
+      },
+      "elementId": "item681",
+      "href": "https://everynoise.com/engenremap-aussietronica.html"
+    }
   ]
 }

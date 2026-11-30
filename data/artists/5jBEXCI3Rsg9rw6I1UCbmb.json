@@ -15,10 +15,62 @@
   },
   "elementId": "item153",
   "href": "https://everynoise.com/artistprofile.html?id=5jBEXCI3Rsg9rw6I1UCbmb",
-  "id": "5jBEXCI3Rsg9rw6I1UCbmb",
+  "spotifyId": "5jBEXCI3Rsg9rw6I1UCbmb",
+  "itunesId": null,
   "genres": [
-    "russianpop",
-    "classicrussianpop",
-    "bard"
+    {
+      "genreName": "russian pop",
+      "positioning": {
+        "top": 3632,
+        "left": 847
+      },
+      "style": {
+        "color": "#ba8308",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e9e94096a21faab92eab886e8b06dda16aed694e",
+        "title": "e.g. Elena Temnikova \"Импульсы города\"",
+        "trackId": "62nHtpBeYC0LVKLGkq1UyK"
+      },
+      "elementId": "item433",
+      "href": "https://everynoise.com/engenremap-russianpop.html"
+    },
+    {
+      "genreName": "classic russian pop",
+      "positioning": {
+        "top": 8651,
+        "left": 821
+      },
+      "style": {
+        "color": "#9c820a",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4da500af403c3221a992ae5e83ea0c2d9380cda0",
+        "title": "e.g. Alexander Buinov \"Пусть\"",
+        "trackId": "16EATs4npJbeIrBnO5WZnv"
+      },
+      "elementId": "item1135",
+      "href": "https://everynoise.com/engenremap-classicrussianpop.html"
+    },
+    {
+      "genreName": "bard",
+      "positioning": {
+        "top": 17212,
+        "left": 881
+      },
+      "style": {
+        "color": "#5e910e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d79ed2bb406b649f01532165d4bd7163fd1563db",
+        "title": "e.g. Bulat Okudzhava \"Бери шинель, пошли домой (Из к/ф \"От зари до зари\")\"",
+        "trackId": "03t9agP0NqJNhtQ35VHUhK"
+      },
+      "elementId": "item3266",
+      "href": "https://everynoise.com/engenremap-bard.html"
+    }
   ]
 }

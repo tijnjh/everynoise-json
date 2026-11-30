@@ -15,9 +15,44 @@
   },
   "elementId": "item29",
   "href": "https://everynoise.com/artistprofile.html?id=7KTrcxU3vjpmvYVKZPX4bB",
-  "id": "7KTrcxU3vjpmvYVKZPX4bB",
+  "spotifyId": "7KTrcxU3vjpmvYVKZPX4bB",
+  "itunesId": null,
   "genres": [
-    "progressivegroovemetal",
-    "progressivethrash"
+    {
+      "genreName": "progressive groove metal",
+      "positioning": {
+        "top": 7792,
+        "left": 242
+      },
+      "style": {
+        "color": "#df5245",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/04b06d2599f7f9dcc26e21847a376e9fecfcd53b",
+        "title": "e.g. Nevermore \"Believe in Nothing\"",
+        "trackId": "3zdUWmaNcbTqv2V7ZYLXQ8"
+      },
+      "elementId": "item1523",
+      "href": "https://everynoise.com/engenremap-progressivegroovemetal.html"
+    },
+    {
+      "genreName": "progressive thrash",
+      "positioning": {
+        "top": 7694,
+        "left": 231
+      },
+      "style": {
+        "color": "#d95c52",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d289cea201dbb379fac5588c721501c368e48fab",
+        "title": "e.g. Vektor \"Tetrastructural Minds\"",
+        "trackId": "7vuI7MKPrRX3vPbsft78qz"
+      },
+      "elementId": "item4505",
+      "href": "https://everynoise.com/engenremap-progressivethrash.html"
+    }
   ]
 }

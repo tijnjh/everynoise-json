@@ -15,9 +15,44 @@
   },
   "elementId": "item42",
   "href": "https://everynoise.com/artistprofile.html?id=3ojRHuIhk1dejr5gQoAtRz",
-  "id": "3ojRHuIhk1dejr5gQoAtRz",
+  "spotifyId": "3ojRHuIhk1dejr5gQoAtRz",
+  "itunesId": null,
   "genres": [
-    "israeliclassicalpiano",
-    "dutchclassicalpiano"
+    {
+      "genreName": "israeli classical piano",
+      "positioning": {
+        "top": 22122,
+        "left": 501
+      },
+      "style": {
+        "color": "#1ca6dc",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4ab1c15237630e4731617f9f682387401300f03e",
+        "title": "e.g. Daniel Barenboim \"Nocturne No. 2 in E-Flat Major, Op. 9 No. 2\"",
+        "trackId": "1VNvsvEsUpuUCbHpVop1vo"
+      },
+      "elementId": "item3780",
+      "href": "https://everynoise.com/engenremap-israeliclassicalpiano.html"
+    },
+    {
+      "genreName": "dutch classical piano",
+      "positioning": {
+        "top": 21864,
+        "left": 528
+      },
+      "style": {
+        "color": "#21a4d7",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e0bf794b2d3ea3bb6d7b3b4ac1978cb5ccdaaca4",
+        "title": "e.g. Lucas Jussen \"\"Was mir behagt, ist nur die muntre Jagd\" Cantata, BWV 208 - arr. Mary Howe for two pianos: 9. Schafe können sicher weiden\"",
+        "trackId": "4JWVkr5jUjylM3hMG5zvXw"
+      },
+      "elementId": "item5107",
+      "href": "https://everynoise.com/engenremap-dutchclassicalpiano.html"
+    }
   ]
 }

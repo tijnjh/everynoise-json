@@ -15,9 +15,44 @@
   },
   "elementId": "item104",
   "href": "https://everynoise.com/artistprofile.html?id=17ARVtNPCv0Eez5cspCgK6",
-  "id": "17ARVtNPCv0Eez5cspCgK6",
+  "spotifyId": "17ARVtNPCv0Eez5cspCgK6",
+  "itunesId": null,
   "genres": [
-    "neosynthpop",
-    "futurepop"
+    {
+      "genreName": "neo-synthpop",
+      "positioning": {
+        "top": 2718,
+        "left": 734
+      },
+      "style": {
+        "color": "#b68447",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/551fa43f4dc5cf78435eb1ed2de49faa2bb1398e",
+        "title": "e.g. Rupesh Cartel \"Embers\"",
+        "trackId": "3pzeBXcv4FNQfVnnPbsTh9"
+      },
+      "elementId": "item241",
+      "href": "https://everynoise.com/engenremap-neosynthpop.html"
+    },
+    {
+      "genreName": "futurepop",
+      "positioning": {
+        "top": 1476,
+        "left": 624
+      },
+      "style": {
+        "color": "#d0765a",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/aab90758e2681635421b28979fbdfc3740ec82a3",
+        "title": "e.g. Pride And Fall \"December\"",
+        "trackId": "6uVrk5d7WroJan5BrPlKsc"
+      },
+      "elementId": "item2304",
+      "href": "https://everynoise.com/engenremap-futurepop.html"
+    }
   ]
 }

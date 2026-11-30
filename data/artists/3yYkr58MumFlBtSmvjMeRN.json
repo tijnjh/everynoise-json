@@ -15,9 +15,44 @@
   },
   "elementId": "item8",
   "href": "https://everynoise.com/artistprofile.html?id=3yYkr58MumFlBtSmvjMeRN",
-  "id": "3yYkr58MumFlBtSmvjMeRN",
+  "spotifyId": "3yYkr58MumFlBtSmvjMeRN",
+  "itunesId": null,
   "genres": [
-    "marimbaorquesta",
-    "musicahondurena"
+    {
+      "genreName": "marimba orquesta",
+      "positioning": {
+        "top": 9418,
+        "left": 1162
+      },
+      "style": {
+        "color": "#a19653",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/759a5028f224d3298c4f7d9112dedb6013f7c5a4",
+        "title": "e.g. Marimba Orquesta Corona De Tapachula \"Son Tus Perjúmenes Mujer\"",
+        "trackId": "5ugkh4WYcSGeaBEENv09WS"
+      },
+      "elementId": "item3328",
+      "href": "https://everynoise.com/engenremap-marimbaorquesta.html"
+    },
+    {
+      "genreName": "musica hondurena",
+      "positioning": {
+        "top": 11615,
+        "left": 1062
+      },
+      "style": {
+        "color": "#b1801e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/64e4ebfa948d901748e3873f60714c64f4268576",
+        "title": "e.g. Banda Blanca \"Sopa de Caracol\"",
+        "trackId": "4V8uHuLaBRxQ02H4YNCOO7"
+      },
+      "elementId": "item3915",
+      "href": "https://everynoise.com/engenremap-musicahondurena.html"
+    }
   ]
 }

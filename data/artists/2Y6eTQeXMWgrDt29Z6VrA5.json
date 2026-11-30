@@ -15,9 +15,44 @@
   },
   "elementId": "item72",
   "href": "https://everynoise.com/artistprofile.html?id=2Y6eTQeXMWgrDt29Z6VrA5",
-  "id": "2Y6eTQeXMWgrDt29Z6VrA5",
+  "spotifyId": "2Y6eTQeXMWgrDt29Z6VrA5",
+  "itunesId": null,
   "genres": [
-    "metalnoirquebecois",
-    "crypticblackmetal"
+    {
+      "genreName": "metal noir quebecois",
+      "positioning": {
+        "top": 9194,
+        "left": 78
+      },
+      "style": {
+        "color": "#d54196",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0288dbcd5ff2d9a7505a83a8e367433d06caf001",
+        "title": "e.g. Spectral Wound \"Frigid and Spellbound\"",
+        "trackId": "5klHRNUA4G6EFplcFbL17q"
+      },
+      "elementId": "item5689",
+      "href": "https://everynoise.com/engenremap-metalnoirquebecois.html"
+    },
+    {
+      "genreName": "cryptic black metal",
+      "positioning": {
+        "top": 10685,
+        "left": 19
+      },
+      "style": {
+        "color": "#d8309b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e5f648a052112b9d425fcfd8fe738cb7301702cf",
+        "title": "e.g. Unhuman Disease \"Darkest Night\"",
+        "trackId": "6ElIL8ShR56JsB1ftgjBKU"
+      },
+      "elementId": "item6009",
+      "href": "https://everynoise.com/engenremap-crypticblackmetal.html"
+    }
   ]
 }

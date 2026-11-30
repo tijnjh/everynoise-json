@@ -15,10 +15,62 @@
   },
   "elementId": "item101",
   "href": "https://everynoise.com/artistprofile.html?id=1kk6o5FDlujcgz2d2iFXKy",
-  "id": "1kk6o5FDlujcgz2d2iFXKy",
+  "spotifyId": "1kk6o5FDlujcgz2d2iFXKy",
+  "itunesId": 938485002,
   "genres": [
-    "basshouse",
-    "deepgroovehouse",
-    "australianhouse"
+    {
+      "genreName": "bass house",
+      "positioning": {
+        "top": 1502,
+        "left": 1214
+      },
+      "style": {
+        "color": "#ce7b75",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/35c1ce0c71a6b5a81d093376507da8b3c429410f",
+        "title": "e.g. Bushbaby \"Woman's Touch\"",
+        "trackId": "0gCk62c74B2D5TF6cOrmBt"
+      },
+      "elementId": "item586",
+      "href": "https://everynoise.com/engenremap-basshouse.html"
+    },
+    {
+      "genreName": "deep groove house",
+      "positioning": {
+        "top": 1453,
+        "left": 1150
+      },
+      "style": {
+        "color": "#cc815c",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9be6a01ff285653dd5da07f513aef0087d028fdf",
+        "title": "e.g. Ryan Blyth \"Show Me\"",
+        "trackId": "2RzLCfWMkXVWWquwf9wY4K"
+      },
+      "elementId": "item838",
+      "href": "https://everynoise.com/engenremap-deepgroovehouse.html"
+    },
+    {
+      "genreName": "australian house",
+      "positioning": {
+        "top": 1220,
+        "left": 1191
+      },
+      "style": {
+        "color": "#c7816d",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0323c427543b7edc219184e687f1721c3cda89cb",
+        "title": "e.g. Torren Foot \"Candy\"",
+        "trackId": "5YqKtfTxesXJdCfFu1Sh3F"
+      },
+      "elementId": "item1040",
+      "href": "https://everynoise.com/engenremap-australianhouse.html"
+    }
   ]
 }

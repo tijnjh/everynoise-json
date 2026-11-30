@@ -15,9 +15,44 @@
   },
   "elementId": "item107",
   "href": "https://everynoise.com/artistprofile.html?id=0pH5mEz3kQtTYF1wH4tkZL",
-  "id": "0pH5mEz3kQtTYF1wH4tkZL",
+  "spotifyId": "0pH5mEz3kQtTYF1wH4tkZL",
+  "itunesId": null,
   "genres": [
-    "canadianmetal",
-    "funeraldoom"
+    {
+      "genreName": "canadian metal",
+      "positioning": {
+        "top": 8122,
+        "left": 232
+      },
+      "style": {
+        "color": "#da533e",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2a9701ee77a836a0e77310babdc7b3899dabd6a4",
+        "title": "e.g. Beyond Creation \"Omnipresent Perception\"",
+        "trackId": "37tmFNDLCoe1U9zfZqQ1Qf"
+      },
+      "elementId": "item606",
+      "href": "https://everynoise.com/engenremap-canadianmetal.html"
+    },
+    {
+      "genreName": "funeral doom",
+      "positioning": {
+        "top": 11357,
+        "left": 50
+      },
+      "style": {
+        "color": "#8882b0",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b4d49070405fa7391579f1c881c6a1635c003af4",
+        "title": "e.g. Mournful Congregation \"The Indwelling Ascent\"",
+        "trackId": "05hK5CVkjtvdsb5A5EZrYQ"
+      },
+      "elementId": "item4977",
+      "href": "https://everynoise.com/engenremap-funeraldoom.html"
+    }
   ]
 }

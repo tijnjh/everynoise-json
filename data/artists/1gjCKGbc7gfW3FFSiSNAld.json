@@ -15,9 +15,44 @@
   },
   "elementId": "item34",
   "href": "https://everynoise.com/artistprofile.html?id=1gjCKGbc7gfW3FFSiSNAld",
-  "id": "1gjCKGbc7gfW3FFSiSNAld",
+  "spotifyId": "1gjCKGbc7gfW3FFSiSNAld",
+  "itunesId": null,
   "genres": [
-    "arabfolk",
-    "arabicinstrumental"
+    {
+      "genreName": "arab folk",
+      "positioning": {
+        "top": 18757,
+        "left": 618
+      },
+      "style": {
+        "color": "#529c75",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b1bdeaa37d8ae165fb8fd2939b8e9836e97ba660",
+        "title": "e.g. Munir Bashir \"Taqsîm en maqâm : Nahawand-kabîr\"",
+        "trackId": "6UWZUL60UVWXE2CwbntY7B"
+      },
+      "elementId": "item2765",
+      "href": "https://everynoise.com/engenremap-arabfolk.html"
+    },
+    {
+      "genreName": "arabic instrumental",
+      "positioning": {
+        "top": 14525,
+        "left": 573
+      },
+      "style": {
+        "color": "#629a9f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/965b8a8dc867361faecb97d4683e73ed452f647b",
+        "title": "e.g. Amr Ismail \"Abu Ali\"",
+        "trackId": "2K9EVUVhOZkHgURBQYOLQb"
+      },
+      "elementId": "item4059",
+      "href": "https://everynoise.com/engenremap-arabicinstrumental.html"
+    }
   ]
 }

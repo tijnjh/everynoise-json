@@ -15,9 +15,44 @@
   },
   "elementId": "item90",
   "href": "https://everynoise.com/artistprofile.html?id=6DUOgWG3uapBbWN1QPl49s",
-  "id": "6DUOgWG3uapBbWN1QPl49s",
+  "spotifyId": "6DUOgWG3uapBbWN1QPl49s",
+  "itunesId": 1824501627,
   "genres": [
-    "tolkienmetal",
-    "westernnymetal"
+    {
+      "genreName": "tolkien metal",
+      "positioning": {
+        "top": 8074,
+        "left": 142
+      },
+      "style": {
+        "color": "#cf5666",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/21199322e9e7fa6f32d695e925002b4bd0390b83",
+        "title": "e.g. Emyn Muil \"Turin Son of Hurin\"",
+        "trackId": "7L35B0BIyyiMBAUDkifqUX"
+      },
+      "elementId": "item2058",
+      "href": "https://everynoise.com/engenremap-tolkienmetal.html"
+    },
+    {
+      "genreName": "western ny metal",
+      "positioning": {
+        "top": 8601,
+        "left": 183
+      },
+      "style": {
+        "color": "#e3445e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/871555e782a66137e6b7f9e53453e1a8a8f70195",
+        "title": "e.g. Perspectives NY \"Prevaricator\"",
+        "trackId": "5eMRBqrI5vpdvDRdMHo2Q3"
+      },
+      "elementId": "item5714",
+      "href": "https://everynoise.com/engenremap-westernnymetal.html"
+    }
   ]
 }

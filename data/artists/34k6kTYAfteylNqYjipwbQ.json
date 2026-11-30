@@ -15,9 +15,44 @@
   },
   "elementId": "item95",
   "href": "https://everynoise.com/artistprofile.html?id=34k6kTYAfteylNqYjipwbQ",
-  "id": "34k6kTYAfteylNqYjipwbQ",
+  "spotifyId": "34k6kTYAfteylNqYjipwbQ",
+  "itunesId": null,
   "genres": [
-    "melodichardcore",
-    "heavyalternative"
+    {
+      "genreName": "melodic hardcore",
+      "positioning": {
+        "top": 8693,
+        "left": 245
+      },
+      "style": {
+        "color": "#e74e15",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a013b987d3c93c8a6073acb358d47d07b0c5b0ce",
+        "title": "e.g. Strike Anywhere \"I'm Your Opposite Number\"",
+        "trackId": "4eFitXM5sj5S708388O7D3"
+      },
+      "elementId": "item2006",
+      "href": "https://everynoise.com/engenremap-melodichardcore.html"
+    },
+    {
+      "genreName": "heavy alternative",
+      "positioning": {
+        "top": 3828,
+        "left": 266
+      },
+      "style": {
+        "color": "#d56e09",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bb3ce72525409d62d9a850c2078cfa66b4ad2399",
+        "title": "e.g. Stellar Revival \"The Crazy Ones\"",
+        "trackId": "0TSyISpqnV0Q3wsYtnJFyl"
+      },
+      "elementId": "item3053",
+      "href": "https://everynoise.com/engenremap-heavyalternative.html"
+    }
   ]
 }

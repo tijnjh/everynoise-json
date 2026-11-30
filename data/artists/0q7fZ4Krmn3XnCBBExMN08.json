@@ -15,9 +15,44 @@
   },
   "elementId": "item82",
   "href": "https://everynoise.com/artistprofile.html?id=0q7fZ4Krmn3XnCBBExMN08",
-  "id": "0q7fZ4Krmn3XnCBBExMN08",
+  "spotifyId": "0q7fZ4Krmn3XnCBBExMN08",
+  "itunesId": null,
   "genres": [
-    "metalguitar",
-    "thaimetal"
+    {
+      "genreName": "metal guitar",
+      "positioning": {
+        "top": 8911,
+        "left": 321
+      },
+      "style": {
+        "color": "#bb6c81",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3fa7ad39a3eb7439e44ea866c735701dbfefebf1",
+        "title": "e.g. Rob Balducci \"Violet Horizon\"",
+        "trackId": "0l6ytbZ49OyP2FLJ22kjct"
+      },
+      "elementId": "item2796",
+      "href": "https://everynoise.com/engenremap-metalguitar.html"
+    },
+    {
+      "genreName": "thai metal",
+      "positioning": {
+        "top": 5602,
+        "left": 302
+      },
+      "style": {
+        "color": "#d95730",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/07f71375982fca4a9d25161071bac79cc2da7ccf",
+        "title": "e.g. SUDDEN FACE DOWN \"พ่อมึงตาย\"",
+        "trackId": "7gxpA5ixXTMK6UFW0AVOX8"
+      },
+      "elementId": "item4527",
+      "href": "https://everynoise.com/engenremap-thaimetal.html"
+    }
   ]
 }

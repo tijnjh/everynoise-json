@@ -15,9 +15,44 @@
   },
   "elementId": "item138",
   "href": "https://everynoise.com/artistprofile.html?id=5quTDSNePI4HzqzqhUWox2",
-  "id": "5quTDSNePI4HzqzqhUWox2",
+  "spotifyId": "5quTDSNePI4HzqzqhUWox2",
+  "itunesId": null,
   "genres": [
-    "gravewave",
-    "minimalsynth"
+    {
+      "genreName": "grave wave",
+      "positioning": {
+        "top": 5085,
+        "left": 479
+      },
+      "style": {
+        "color": "#ac807e",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c2c16e4ed14bbc4e83ea2063630a5e8d88cd90f4",
+        "title": "e.g. Led Er Est \"Port Isabel\"",
+        "trackId": "3n0Yv23kbggAdVdcLnoKpv"
+      },
+      "elementId": "item1205",
+      "href": "https://everynoise.com/engenremap-gravewave.html"
+    },
+    {
+      "genreName": "minimal synth",
+      "positioning": {
+        "top": 4208,
+        "left": 739
+      },
+      "style": {
+        "color": "#9e8aa6",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a2a7d1ed8fc4a9dc64792313a079729e317a424d",
+        "title": "e.g. Ortrotasce \"World Unrelated\"",
+        "trackId": "0MzEfBVrKL4pgTWqnpeBeC"
+      },
+      "elementId": "item5605",
+      "href": "https://everynoise.com/engenremap-minimalsynth.html"
+    }
   ]
 }

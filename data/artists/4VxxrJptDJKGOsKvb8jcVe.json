@@ -15,9 +15,44 @@
   },
   "elementId": "item4",
   "href": "https://everynoise.com/artistprofile.html?id=4VxxrJptDJKGOsKvb8jcVe",
-  "id": "4VxxrJptDJKGOsKvb8jcVe",
+  "spotifyId": "4VxxrJptDJKGOsKvb8jcVe",
+  "itunesId": 493274962,
   "genres": [
-    "mundart",
-    "swissreggae"
+    {
+      "genreName": "mundart",
+      "positioning": {
+        "top": 9002,
+        "left": 874
+      },
+      "style": {
+        "color": "#9f840b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c6f32ca86b5fbb8809d8034a08b0d32e4a8a85d5",
+        "title": "e.g. Baschi \"Ehrlich\"",
+        "trackId": "6fmkv459cODmFEhrU4mNZP"
+      },
+      "elementId": "item2195",
+      "href": "https://everynoise.com/engenremap-mundart.html"
+    },
+    {
+      "genreName": "swiss reggae",
+      "positioning": {
+        "top": 5174,
+        "left": 1161
+      },
+      "style": {
+        "color": "#a48f1f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5ebf8a69affd4c2d9359deb0af81aa8d89f3e01f",
+        "title": "e.g. Phenomden \"Stah da\"",
+        "trackId": "2MjgHgShRfe2t1t5R087vQ"
+      },
+      "elementId": "item4096",
+      "href": "https://everynoise.com/engenremap-swissreggae.html"
+    }
   ]
 }

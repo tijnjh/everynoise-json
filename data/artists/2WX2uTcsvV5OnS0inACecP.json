@@ -15,9 +15,44 @@
   },
   "elementId": "item18",
   "href": "https://everynoise.com/artistprofile.html?id=2WX2uTcsvV5OnS0inACecP",
-  "id": "2WX2uTcsvV5OnS0inACecP",
+  "spotifyId": "2WX2uTcsvV5OnS0inACecP",
+  "itunesId": null,
   "genres": [
-    "ukpop",
-    "neomellow"
+    {
+      "genreName": "uk pop",
+      "positioning": {
+        "top": 8311,
+        "left": 760
+      },
+      "style": {
+        "color": "#989104",
+        "fontSize": "119%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/28f56f19466d4fd09f4e791e0f40bd694c5c6cf9",
+        "title": "e.g. Griff \"Vertigo\"",
+        "trackId": "7KQejvX8GC4qMjB8vWSp2p"
+      },
+      "elementId": "item33",
+      "href": "https://everynoise.com/engenremap-ukpop.html"
+    },
+    {
+      "genreName": "neo mellow",
+      "positioning": {
+        "top": 10411,
+        "left": 568
+      },
+      "style": {
+        "color": "#908e06",
+        "fontSize": "113%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c1b502bb0df9f6392a788ef786bf7cb14b9bf070",
+        "title": "e.g. Matt Nathanson \"Come On Get Higher\"",
+        "trackId": "38YgZVHPWOWsKrsCXz6JyP"
+      },
+      "elementId": "item81",
+      "href": "https://everynoise.com/engenremap-neomellow.html"
+    }
   ]
 }

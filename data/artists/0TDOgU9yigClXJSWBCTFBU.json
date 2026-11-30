@@ -15,9 +15,44 @@
   },
   "elementId": "item85",
   "href": "https://everynoise.com/artistprofile.html?id=0TDOgU9yigClXJSWBCTFBU",
-  "id": "0TDOgU9yigClXJSWBCTFBU",
+  "spotifyId": "0TDOgU9yigClXJSWBCTFBU",
+  "itunesId": null,
   "genres": [
-    "funkmetal",
-    "wisconsinmetal"
+    {
+      "genreName": "funk metal",
+      "positioning": {
+        "top": 7273,
+        "left": 499
+      },
+      "style": {
+        "color": "#ca651d",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5a7418b48e2ce653e9f2fd5c68b74973d1ff18bf",
+        "title": "e.g. Faith No More \"Epic\"",
+        "trackId": "4ReyTz0y3TGkX48wO3Llot"
+      },
+      "elementId": "item192",
+      "href": "https://everynoise.com/engenremap-funkmetal.html"
+    },
+    {
+      "genreName": "wisconsin metal",
+      "positioning": {
+        "top": 7420,
+        "left": 221
+      },
+      "style": {
+        "color": "#e24e59",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/68bca231e187b75e21154299daaa69e212e33783",
+        "title": "e.g. Jungle Rot \"A Burning Cinder\"",
+        "trackId": "5MUrrkzamwR5yupbBmVTQY"
+      },
+      "elementId": "item5489",
+      "href": "https://everynoise.com/engenremap-wisconsinmetal.html"
+    }
   ]
 }

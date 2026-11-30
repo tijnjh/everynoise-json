@@ -15,9 +15,44 @@
   },
   "elementId": "item84",
   "href": "https://everynoise.com/artistprofile.html?id=3qIwShdoxuJoapMQZ0SH4l",
-  "id": "3qIwShdoxuJoapMQZ0SH4l",
+  "spotifyId": "3qIwShdoxuJoapMQZ0SH4l",
+  "itunesId": null,
   "genres": [
-    "soulblues",
-    "chicagoblues"
+    {
+      "genreName": "soul blues",
+      "positioning": {
+        "top": 16423,
+        "left": 854
+      },
+      "style": {
+        "color": "#728412",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e2d93ca798309a135b8e9a687b738f26e2c936fa",
+        "title": "e.g. John Primer \"Pay the Price\"",
+        "trackId": "7wWH5g020mkyhjo0zzL3ty"
+      },
+      "elementId": "item579",
+      "href": "https://everynoise.com/engenremap-soulblues.html"
+    },
+    {
+      "genreName": "chicago blues",
+      "positioning": {
+        "top": 17504,
+        "left": 1004
+      },
+      "style": {
+        "color": "#77801d",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/dcea0a567337548eef0853a9b522fa218574fd75",
+        "title": "e.g. Big Walter Horton \"Lovin' My Baby\"",
+        "trackId": "0c0LdOWInTFYNhOtAuUyDe"
+      },
+      "elementId": "item1720",
+      "href": "https://everynoise.com/engenremap-chicagoblues.html"
+    }
   ]
 }

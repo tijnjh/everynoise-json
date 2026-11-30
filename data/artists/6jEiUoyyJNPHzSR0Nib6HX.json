@@ -15,9 +15,44 @@
   },
   "elementId": "item36",
   "href": "https://everynoise.com/artistprofile.html?id=6jEiUoyyJNPHzSR0Nib6HX",
-  "id": "6jEiUoyyJNPHzSR0Nib6HX",
+  "spotifyId": "6jEiUoyyJNPHzSR0Nib6HX",
+  "itunesId": null,
   "genres": [
-    "poprock",
-    "canadianrock"
+    {
+      "genreName": "pop rock",
+      "positioning": {
+        "top": 6766,
+        "left": 469
+      },
+      "style": {
+        "color": "#b18007",
+        "fontSize": "113%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/30e2a899a94a089d5c341b782b00aa802fd87610",
+        "title": "e.g. The Goo Goo Dolls \"Iris\"",
+        "trackId": "6Qyc6fS4DsZjB2mRW9DsQs"
+      },
+      "elementId": "item82",
+      "href": "https://everynoise.com/engenremap-poprock.html"
+    },
+    {
+      "genreName": "canadian rock",
+      "positioning": {
+        "top": 6124,
+        "left": 400
+      },
+      "style": {
+        "color": "#c07413",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/57c64f81c911bcc5ab8bf5061c95f18e69f6b54d",
+        "title": "e.g. Headstones \"Tweeter And The Monkey Man\"",
+        "trackId": "5Q1kDli74zvXpNYFhQKrxU"
+      },
+      "elementId": "item326",
+      "href": "https://everynoise.com/engenremap-canadianrock.html"
+    }
   ]
 }

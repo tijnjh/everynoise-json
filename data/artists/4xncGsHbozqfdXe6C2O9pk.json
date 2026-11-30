@@ -15,10 +15,62 @@
   },
   "elementId": "item7",
   "href": "https://everynoise.com/artistprofile.html?id=4xncGsHbozqfdXe6C2O9pk",
-  "id": "4xncGsHbozqfdXe6C2O9pk",
+  "spotifyId": "4xncGsHbozqfdXe6C2O9pk",
+  "itunesId": null,
   "genres": [
-    "ukrainianclassical",
-    "balticclassical",
-    "ukrainiancontemporaryclassical"
+    {
+      "genreName": "ukrainian classical",
+      "positioning": {
+        "top": 22501,
+        "left": 312
+      },
+      "style": {
+        "color": "#1da0c2",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/dd99ce7a4fde26762efa2c20cb0a207fffcbe0fa",
+        "title": "e.g. Mykola Lysenko \"Farewell. Waltz in C Minor, Op. 39, No. 1\"",
+        "trackId": "1T3B13guRpXY9h6TeqLmCR"
+      },
+      "elementId": "item2109",
+      "href": "https://everynoise.com/engenremap-ukrainianclassical.html"
+    },
+    {
+      "genreName": "baltic classical",
+      "positioning": {
+        "top": 21889,
+        "left": 221
+      },
+      "style": {
+        "color": "#1aa374",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/73fad68b4108659817910dbf3a08ea7c4a3b9086",
+        "title": "e.g. Arvo Pärt \"Spiegel im spiegel\"",
+        "trackId": "7zHd9LxIZB8WKosSWN9Umj"
+      },
+      "elementId": "item3689",
+      "href": "https://everynoise.com/engenremap-balticclassical.html"
+    },
+    {
+      "genreName": "ukrainian contemporary classical",
+      "positioning": {
+        "top": 17926,
+        "left": 445
+      },
+      "style": {
+        "color": "#3f9cba",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/434647493680e6f5b0bb94810e92dd5f0dec345d",
+        "title": "e.g. Valentin Silvestrov \"Five Pieces For Violin And Piano: I. Elegia (Andante Larghetto)\"",
+        "trackId": "1d1FNmfO3dFlH8873yNFX3"
+      },
+      "elementId": "item4011",
+      "href": "https://everynoise.com/engenremap-ukrainiancontemporaryclassical.html"
+    }
   ]
 }

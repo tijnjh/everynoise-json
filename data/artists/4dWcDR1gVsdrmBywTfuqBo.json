@@ -15,9 +15,44 @@
   },
   "elementId": "item29",
   "href": "https://everynoise.com/artistprofile.html?id=4dWcDR1gVsdrmBywTfuqBo",
-  "id": "4dWcDR1gVsdrmBywTfuqBo",
+  "spotifyId": "4dWcDR1gVsdrmBywTfuqBo",
+  "itunesId": 1175135828,
   "genres": [
-    "belgianpostrock",
-    "belgianexperimental"
+    {
+      "genreName": "belgian post-rock",
+      "positioning": {
+        "top": 10724,
+        "left": 327
+      },
+      "style": {
+        "color": "#858fa4",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1edbd30d980f840337bcdce156c7edc83c1056d1",
+        "title": "e.g. MIAVA \"Every Heart Is A Beating Piece Of Shit\"",
+        "trackId": "7mtJeiA4HQiWoTY2OtoxFZ"
+      },
+      "elementId": "item5297",
+      "href": "https://everynoise.com/engenremap-belgianpostrock.html"
+    },
+    {
+      "genreName": "belgian experimental",
+      "positioning": {
+        "top": 15082,
+        "left": 464
+      },
+      "style": {
+        "color": "#638da2",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9c8c3f223e26094b14802bda99d2f3a025d5266b",
+        "title": "e.g. Ben Bertrand \"The Nixe of John Cage's River\"",
+        "trackId": "6oq6jkurHXr3q9RhAeEkQ7"
+      },
+      "elementId": "item5851",
+      "href": "https://everynoise.com/engenremap-belgianexperimental.html"
+    }
   ]
 }

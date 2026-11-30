@@ -15,11 +15,80 @@
   },
   "elementId": "item118",
   "href": "https://everynoise.com/artistprofile.html?id=10CN8N2O3FlGlPVJWBiu5D",
-  "id": "10CN8N2O3FlGlPVJWBiu5D",
+  "spotifyId": "10CN8N2O3FlGlPVJWBiu5D",
+  "itunesId": 516642,
   "genres": [
-    "classicalperformance",
-    "opera",
-    "classicalbaritone",
-    "artsong"
+    {
+      "genreName": "classical performance",
+      "positioning": {
+        "top": 21596,
+        "left": 362
+      },
+      "style": {
+        "color": "#279a7d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e64ae1b6e789c754036bfd2db6630fe93250b688",
+        "title": "e.g. René Jacobs \"Le Nozze di Figaro, K. 492: Sinfonia\"",
+        "trackId": "4rjnWmrSRqXVkFWdKMG3pV"
+      },
+      "elementId": "item2340",
+      "href": "https://everynoise.com/engenremap-classicalperformance.html"
+    },
+    {
+      "genreName": "opera",
+      "positioning": {
+        "top": 22268,
+        "left": 315
+      },
+      "style": {
+        "color": "#329824",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9c719490a3fc20ea39b937ccb995b2f2be12d38d",
+        "title": "e.g. Joyce DiDonato \"Handel: Rinaldo, HWV 7, Act 2: \"Lascia ch'io pianga\" (Almirena)\"",
+        "trackId": "2Sbb5o2R6zci4L0xEQhsvK"
+      },
+      "elementId": "item2615",
+      "href": "https://everynoise.com/engenremap-opera.html"
+    },
+    {
+      "genreName": "classical baritone",
+      "positioning": {
+        "top": 21632,
+        "left": 431
+      },
+      "style": {
+        "color": "#34911f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/44cf3bcc37a3eb4598ddf4d5d8e21ea161825c32",
+        "title": "e.g. Piero Cappuccilli \"Cavalleria rusticana: \"Il cavallo scalpita\"\"",
+        "trackId": "77zxiTOBQFxv2nq9YKzt2S"
+      },
+      "elementId": "item5669",
+      "href": "https://everynoise.com/engenremap-classicalbaritone.html"
+    },
+    {
+      "genreName": "art song",
+      "positioning": {
+        "top": 22074,
+        "left": 431
+      },
+      "style": {
+        "color": "#1e9d18",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5b9630f9817fc3fbcadb9b8a14c75d11358abb31",
+        "title": "e.g. Dietrich Fischer-Dieskau \"Die Forelle, Op. 32, D. 550\"",
+        "trackId": "20XBoYJepN2riuKO7X5XqJ"
+      },
+      "elementId": "item6176",
+      "href": "https://everynoise.com/engenremap-artsong.html"
+    }
   ]
 }

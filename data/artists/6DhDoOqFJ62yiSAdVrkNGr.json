@@ -15,9 +15,44 @@
   },
   "elementId": "item10",
   "href": "https://everynoise.com/artistprofile.html?id=6DhDoOqFJ62yiSAdVrkNGr",
-  "id": "6DhDoOqFJ62yiSAdVrkNGr",
+  "spotifyId": "6DhDoOqFJ62yiSAdVrkNGr",
+  "itunesId": 294994,
   "genres": [
-    "mallet",
-    "newzealandclassical"
+    {
+      "genreName": "mallet",
+      "positioning": {
+        "top": 17938,
+        "left": 804
+      },
+      "style": {
+        "color": "#569e8f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/05c60da6016232854bb150b846508e1e73aa8c59",
+        "title": "e.g. Katarzyna Mycka \"Dream of the Cherry Blossoms\"",
+        "trackId": "5Xbf77tB46v3MXCDFhnQbv"
+      },
+      "elementId": "item4500",
+      "href": "https://everynoise.com/engenremap-mallet.html"
+    },
+    {
+      "genreName": "new zealand classical",
+      "positioning": {
+        "top": 19359,
+        "left": 495
+      },
+      "style": {
+        "color": "#329a85",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9d53cbc20b517d91efb85855969bf7ba0af1847a",
+        "title": "e.g. Douglas Lilburn \"Aotearoa\"",
+        "trackId": "52Eg21scDZRQEGWP6UzQ2x"
+      },
+      "elementId": "item6161",
+      "href": "https://everynoise.com/engenremap-newzealandclassical.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item55",
   "href": "https://everynoise.com/artistprofile.html?id=5P3TMf58goWkcj5wUJKKGy",
-  "id": "5P3TMf58goWkcj5wUJKKGy",
+  "spotifyId": "5P3TMf58goWkcj5wUJKKGy",
+  "itunesId": null,
   "genres": [
-    "southafricanrock",
-    "southafricanalternative"
+    {
+      "genreName": "south african rock",
+      "positioning": {
+        "top": 5829,
+        "left": 420
+      },
+      "style": {
+        "color": "#b37d12",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7cd0e9f9770102436c8aa3e11030d704aec93627",
+        "title": "e.g. Zebra & Giraffe \"The Knife\"",
+        "trackId": "7khXO8XOnhXVgoTVftybJf"
+      },
+      "elementId": "item1356",
+      "href": "https://everynoise.com/engenremap-southafricanrock.html"
+    },
+    {
+      "genreName": "south african alternative",
+      "positioning": {
+        "top": 7421,
+        "left": 802
+      },
+      "style": {
+        "color": "#948c3e",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b99e65b022f1bc5a78e88c28e35edd577fb7e5cd",
+        "title": "e.g. Runaway Nuns \"Alright Now\"",
+        "trackId": "6zt77ktT0l7wUiULGoT4Js"
+      },
+      "elementId": "item2159",
+      "href": "https://everynoise.com/engenremap-southafricanalternative.html"
+    }
   ]
 }

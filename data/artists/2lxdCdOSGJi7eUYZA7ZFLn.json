@@ -15,9 +15,44 @@
   },
   "elementId": "item125",
   "href": "https://everynoise.com/artistprofile.html?id=2lxdCdOSGJi7eUYZA7ZFLn",
-  "id": "2lxdCdOSGJi7eUYZA7ZFLn",
+  "spotifyId": "2lxdCdOSGJi7eUYZA7ZFLn",
+  "itunesId": null,
   "genres": [
-    "britishblackmetal",
-    "crypticblackmetal"
+    {
+      "genreName": "british black metal",
+      "positioning": {
+        "top": 9831,
+        "left": 92
+      },
+      "style": {
+        "color": "#d44373",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4691156d54ddaac0a9c19ae388164ac4df2e42db",
+        "title": "e.g. Ninkharsag \"The Dread March of Solemn Gods\"",
+        "trackId": "42DjC6DsZfy4CUXpQtGWAa"
+      },
+      "elementId": "item3296",
+      "href": "https://everynoise.com/engenremap-britishblackmetal.html"
+    },
+    {
+      "genreName": "cryptic black metal",
+      "positioning": {
+        "top": 10685,
+        "left": 19
+      },
+      "style": {
+        "color": "#d8309b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e5f648a052112b9d425fcfd8fe738cb7301702cf",
+        "title": "e.g. Unhuman Disease \"Darkest Night\"",
+        "trackId": "6ElIL8ShR56JsB1ftgjBKU"
+      },
+      "elementId": "item6009",
+      "href": "https://everynoise.com/engenremap-crypticblackmetal.html"
+    }
   ]
 }

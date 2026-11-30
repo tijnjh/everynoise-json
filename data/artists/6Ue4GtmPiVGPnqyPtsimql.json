@@ -15,9 +15,44 @@
   },
   "elementId": "item130",
   "href": "https://everynoise.com/artistprofile.html?id=6Ue4GtmPiVGPnqyPtsimql",
-  "id": "6Ue4GtmPiVGPnqyPtsimql",
+  "spotifyId": "6Ue4GtmPiVGPnqyPtsimql",
+  "itunesId": null,
   "genres": [
-    "carnatic",
-    "indianpercussion"
+    {
+      "genreName": "carnatic",
+      "positioning": {
+        "top": 19048,
+        "left": 765
+      },
+      "style": {
+        "color": "#7f8930",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8ce2ad144915aed744efe9da2af34e10b6566f46",
+        "title": "e.g. Lalgudi G. Jayaraman \"Krishnanee Begane - Ragam: Yaman / Talam: Mishra Chapu (Purandaradasa)\"",
+        "trackId": "2drAAhn6C7ijUx3KlTbevR"
+      },
+      "elementId": "item1922",
+      "href": "https://everynoise.com/engenremap-carnatic.html"
+    },
+    {
+      "genreName": "indian percussion",
+      "positioning": {
+        "top": 13900,
+        "left": 1043
+      },
+      "style": {
+        "color": "#a27673",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f238f1c96b03d0e39216ce9267af8675342fcaf2",
+        "title": "e.g. Bickram Ghosh \"Lost Innocence\"",
+        "trackId": "2v52DIkeA5AHjTmmc3rNKC"
+      },
+      "elementId": "item4004",
+      "href": "https://everynoise.com/engenremap-indianpercussion.html"
+    }
   ]
 }

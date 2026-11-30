@@ -15,9 +15,44 @@
   },
   "elementId": "item16",
   "href": "https://everynoise.com/artistprofile.html?id=4NJDvfZdkJBPqecQ83THVT",
-  "id": "4NJDvfZdkJBPqecQ83THVT",
+  "spotifyId": "4NJDvfZdkJBPqecQ83THVT",
+  "itunesId": null,
   "genres": [
-    "acidrock",
-    "mexicanclassicrock"
+    {
+      "genreName": "acid rock",
+      "positioning": {
+        "top": 13010,
+        "left": 473
+      },
+      "style": {
+        "color": "#a36e2b",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a3f92d50fd16dcee2156acb502ea065bb45c2eb6",
+        "title": "e.g. Quicksilver Messenger Service \"Who Do You Love - Pt. 1\"",
+        "trackId": "14hykKy6TC9y6chiptCtje"
+      },
+      "elementId": "item708",
+      "href": "https://everynoise.com/engenremap-acidrock.html"
+    },
+    {
+      "genreName": "mexican classic rock",
+      "positioning": {
+        "top": 12807,
+        "left": 615
+      },
+      "style": {
+        "color": "#a97252",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/21887954e00ac09f28f06e048a3dc9ab3805e49c",
+        "title": "e.g. Nahuatl \"El Hongo\"",
+        "trackId": "11nP4a0rGP0UWyFWUpI70r"
+      },
+      "elementId": "item1328",
+      "href": "https://everynoise.com/engenremap-mexicanclassicrock.html"
+    }
   ]
 }

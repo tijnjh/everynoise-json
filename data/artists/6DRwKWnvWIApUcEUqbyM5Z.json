@@ -15,9 +15,44 @@
   },
   "elementId": "item269",
   "href": "https://everynoise.com/artistprofile.html?id=6DRwKWnvWIApUcEUqbyM5Z",
-  "id": "6DRwKWnvWIApUcEUqbyM5Z",
+  "spotifyId": "6DRwKWnvWIApUcEUqbyM5Z",
+  "itunesId": null,
   "genres": [
-    "whitenoise",
-    "environmental"
+    {
+      "genreName": "white noise",
+      "positioning": {
+        "top": 17985,
+        "left": 0
+      },
+      "style": {
+        "color": "#6e00c7",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/33a9df76283fb2b0ef8a43cdb5acd77b3cd8f803",
+        "title": "e.g. Fizzonaut \"Scandinavian Air\"",
+        "trackId": "7c0H5pm4XvkhYyyxk4Ifm3"
+      },
+      "elementId": "item189",
+      "href": "https://everynoise.com/engenremap-whitenoise.html"
+    },
+    {
+      "genreName": "environmental",
+      "positioning": {
+        "top": 17154,
+        "left": 43
+      },
+      "style": {
+        "color": "#b000c8",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/97e27540c3030b12eb2a231dbaf186682ade7abd",
+        "title": "e.g. Forest FX \"Campfire Rain\"",
+        "trackId": "00dvgIjHF7R8OVfNTlEusF"
+      },
+      "elementId": "item445",
+      "href": "https://everynoise.com/engenremap-environmental.html"
+    }
   ]
 }

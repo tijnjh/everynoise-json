@@ -15,9 +15,44 @@
   },
   "elementId": "item21",
   "href": "https://everynoise.com/artistprofile.html?id=4qNvazDFEQfldPBGo9CEqt",
-  "id": "4qNvazDFEQfldPBGo9CEqt",
+  "spotifyId": "4qNvazDFEQfldPBGo9CEqt",
+  "itunesId": null,
   "genres": [
-    "mexicandeathmetal",
-    "symphonicmelodicdeathmetal"
+    {
+      "genreName": "mexican death metal",
+      "positioning": {
+        "top": 11136,
+        "left": 188
+      },
+      "style": {
+        "color": "#e5416a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cae5505950cf2b173e9fc49897c4d67f459a65d2",
+        "title": "e.g. Transmetal \"Killers\"",
+        "trackId": "2IdZSBTHTSDSkAwZw8q4u7"
+      },
+      "elementId": "item4694",
+      "href": "https://everynoise.com/engenremap-mexicandeathmetal.html"
+    },
+    {
+      "genreName": "symphonic melodic death metal",
+      "positioning": {
+        "top": 4746,
+        "left": 117
+      },
+      "style": {
+        "color": "#e05752",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/276ce294594d368f2d1579a5ef027659459467fd",
+        "title": "e.g. Brymir \"Wings of Fire\"",
+        "trackId": "56RoXmDGbC8YhSBdyRCzNn"
+      },
+      "elementId": "item4868",
+      "href": "https://everynoise.com/engenremap-symphonicmelodicdeathmetal.html"
+    }
   ]
 }

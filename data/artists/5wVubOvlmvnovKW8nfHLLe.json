@@ -15,9 +15,44 @@
   },
   "elementId": "item7",
   "href": "https://everynoise.com/artistprofile.html?id=5wVubOvlmvnovKW8nfHLLe",
-  "id": "5wVubOvlmvnovKW8nfHLLe",
+  "spotifyId": "5wVubOvlmvnovKW8nfHLLe",
+  "itunesId": 479300427,
   "genres": [
-    "microtonal",
-    "atmosphericdnb"
+    {
+      "genreName": "microtonal",
+      "positioning": {
+        "top": 16260,
+        "left": 429
+      },
+      "style": {
+        "color": "#718b61",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/91d666dd211411ac08d9effbe366c876310f7c0b",
+        "title": "e.g. King Gizzard & The Lizard Wizard \"Gila Monster\"",
+        "trackId": "3M48swVS1NBX5V4SLESekp"
+      },
+      "elementId": "item2136",
+      "href": "https://everynoise.com/engenremap-microtonal.html"
+    },
+    {
+      "genreName": "atmospheric dnb",
+      "positioning": {
+        "top": 2948,
+        "left": 851
+      },
+      "style": {
+        "color": "#b887b9",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c1ae236e82b162b34eeec782e616facc0122aa5e",
+        "title": "e.g. Seba \"Shades Of Me & You - Original Mix\"",
+        "trackId": "0WMaPf04OuvWoW5vmXBN7u"
+      },
+      "elementId": "item3091",
+      "href": "https://everynoise.com/engenremap-atmosphericdnb.html"
+    }
   ]
 }

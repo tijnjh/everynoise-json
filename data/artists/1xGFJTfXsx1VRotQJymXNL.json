@@ -15,9 +15,44 @@
   },
   "elementId": "item60",
   "href": "https://everynoise.com/artistprofile.html?id=1xGFJTfXsx1VRotQJymXNL",
-  "id": "1xGFJTfXsx1VRotQJymXNL",
+  "spotifyId": "1xGFJTfXsx1VRotQJymXNL",
+  "itunesId": null,
   "genres": [
-    "folktronica",
-    "readingindie"
+    {
+      "genreName": "folktronica",
+      "positioning": {
+        "top": 11491,
+        "left": 646
+      },
+      "style": {
+        "color": "#7b9168",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e74ec75ff0500170375dc6fa0c2d1a48ea51fedd",
+        "title": "e.g. Colleen \"Soul Alphabet\"",
+        "trackId": "1TkEWtBcGGo3iEryzHB7LG"
+      },
+      "elementId": "item1548",
+      "href": "https://everynoise.com/engenremap-folktronica.html"
+    },
+    {
+      "genreName": "reading indie",
+      "positioning": {
+        "top": 5790,
+        "left": 392
+      },
+      "style": {
+        "color": "#af7e31",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e682deb2aeca794ce42c78534c2ea755a5e59350",
+        "title": "e.g. The Amazons \"Black Magic\"",
+        "trackId": "243b3t0P416vtdmxRllHEV"
+      },
+      "elementId": "item2119",
+      "href": "https://everynoise.com/engenremap-readingindie.html"
+    }
   ]
 }

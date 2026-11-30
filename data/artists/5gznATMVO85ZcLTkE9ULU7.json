@@ -15,9 +15,44 @@
   },
   "elementId": "item98",
   "href": "https://everynoise.com/artistprofile.html?id=5gznATMVO85ZcLTkE9ULU7",
-  "id": "5gznATMVO85ZcLTkE9ULU7",
+  "spotifyId": "5gznATMVO85ZcLTkE9ULU7",
+  "itunesId": 160410,
   "genres": [
-    "rock",
-    "permanentwave"
+    {
+      "genreName": "rock",
+      "positioning": {
+        "top": 11552,
+        "left": 563
+      },
+      "style": {
+        "color": "#ac7119",
+        "fontSize": "141%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c5efbed38649f0676181dc6bb6e3c8644925726e",
+        "title": "e.g. Black Sabbath \"Paranoid - 2012 - Remaster\"",
+        "trackId": "1Y373MqadDRtclJNdnUXVc"
+      },
+      "elementId": "item3",
+      "href": "https://everynoise.com/engenremap-rock.html"
+    },
+    {
+      "genreName": "permanent wave",
+      "positioning": {
+        "top": 8984,
+        "left": 488
+      },
+      "style": {
+        "color": "#ab791f",
+        "fontSize": "124%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/03da0b85c9fa2fb5e621e97d4fb145a17aaf7ef1",
+        "title": "e.g. Pixies \"Where Is My Mind? - Remastered\"",
+        "trackId": "7wCmS9TTVUcIhRalDYFgPy"
+      },
+      "elementId": "item16",
+      "href": "https://everynoise.com/engenremap-permanentwave.html"
+    }
   ]
 }

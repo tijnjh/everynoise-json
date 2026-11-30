@@ -15,9 +15,44 @@
   },
   "elementId": "item50",
   "href": "https://everynoise.com/artistprofile.html?id=76Ldoh2j78nY2ThwAuFkBT",
-  "id": "76Ldoh2j78nY2ThwAuFkBT",
+  "spotifyId": "76Ldoh2j78nY2ThwAuFkBT",
+  "itunesId": null,
   "genres": [
-    "turkishjazz",
-    "turkishmodernjazz"
+    {
+      "genreName": "turkish jazz",
+      "positioning": {
+        "top": 15208,
+        "left": 650
+      },
+      "style": {
+        "color": "#659650",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c2a93d9790458a32a9b28cbe100a1e7583f9cba0",
+        "title": "e.g. Birsen Tezer \"Sanki Rüya\"",
+        "trackId": "694a4ZvjAz7B1RKGEZFMrU"
+      },
+      "elementId": "item1287",
+      "href": "https://everynoise.com/engenremap-turkishjazz.html"
+    },
+    {
+      "genreName": "turkish modern jazz",
+      "positioning": {
+        "top": 14872,
+        "left": 716
+      },
+      "style": {
+        "color": "#719359",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9ac368fffd089ac5133dd897c82d4891c6758df9",
+        "title": "e.g. Ediz Hafızoğlu \"Kül\"",
+        "trackId": "3csoWNQueCQyuLEcOCTTi5"
+      },
+      "elementId": "item2161",
+      "href": "https://everynoise.com/engenremap-turkishmodernjazz.html"
+    }
   ]
 }

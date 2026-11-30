@@ -15,9 +15,44 @@
   },
   "elementId": "item65",
   "href": "https://everynoise.com/artistprofile.html?id=7p0BlEIc8u88hMrzTfWQhi",
-  "id": "7p0BlEIc8u88hMrzTfWQhi",
+  "spotifyId": "7p0BlEIc8u88hMrzTfWQhi",
+  "itunesId": null,
   "genres": [
-    "newfrenchtouch",
-    "deeptropicalhouse"
+    {
+      "genreName": "new french touch",
+      "positioning": {
+        "top": 2964,
+        "left": 955
+      },
+      "style": {
+        "color": "#a7925c",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6c3ee961bebf059f47afc6a120d61a12f2c4b03a",
+        "title": "e.g. Møme \"Aloha\"",
+        "trackId": "7IfOWyh4jTfkcGVrXKVNq0"
+      },
+      "elementId": "item480",
+      "href": "https://everynoise.com/engenremap-newfrenchtouch.html"
+    },
+    {
+      "genreName": "deep tropical house",
+      "positioning": {
+        "top": 2752,
+        "left": 967
+      },
+      "style": {
+        "color": "#b38f3e",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4d3060a47633205144c4e8dd9f6dfc5b02564ebd",
+        "title": "e.g. Nicolas Haelg \"Mind Games\"",
+        "trackId": "5wMgfgCLaIb3dZsL6koWj9"
+      },
+      "elementId": "item1028",
+      "href": "https://everynoise.com/engenremap-deeptropicalhouse.html"
+    }
   ]
 }

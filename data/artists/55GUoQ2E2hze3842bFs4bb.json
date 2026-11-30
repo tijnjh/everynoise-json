@@ -15,9 +15,44 @@
   },
   "elementId": "item33",
   "href": "https://everynoise.com/artistprofile.html?id=55GUoQ2E2hze3842bFs4bb",
-  "id": "55GUoQ2E2hze3842bFs4bb",
+  "spotifyId": "55GUoQ2E2hze3842bFs4bb",
+  "itunesId": null,
   "genres": [
-    "djent",
-    "progressiveposthardcore"
+    {
+      "genreName": "djent",
+      "positioning": {
+        "top": 5602,
+        "left": 232
+      },
+      "style": {
+        "color": "#da5c68",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5841015c4b3b3c246af99d1082f8e31c9e525838",
+        "title": "e.g. Uneven Structure \"Delusions of Grandeur\"",
+        "trackId": "1MWkY3WaCq0QppyfBqTEeH"
+      },
+      "elementId": "item1077",
+      "href": "https://everynoise.com/engenremap-djent.html"
+    },
+    {
+      "genreName": "progressive post-hardcore",
+      "positioning": {
+        "top": 6481,
+        "left": 279
+      },
+      "style": {
+        "color": "#c56e20",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b158de2ea2115e70967a6f5c14732c76fa4557ec",
+        "title": "e.g. Sianvar \"1100 Days\"",
+        "trackId": "25fJdCK6uoqpeBh5BDmj19"
+      },
+      "elementId": "item1614",
+      "href": "https://everynoise.com/engenremap-progressiveposthardcore.html"
+    }
   ]
 }

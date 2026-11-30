@@ -15,10 +15,62 @@
   },
   "elementId": "item35",
   "href": "https://everynoise.com/artistprofile.html?id=1TiXLyPe6F7R8TVkNfwBYF",
-  "id": "1TiXLyPe6F7R8TVkNfwBYF",
+  "spotifyId": "1TiXLyPe6F7R8TVkNfwBYF",
+  "itunesId": null,
   "genres": [
-    "volksmusik",
-    "zillertal",
-    "volkstumlichemusik"
+    {
+      "genreName": "volksmusik",
+      "positioning": {
+        "top": 7817,
+        "left": 627
+      },
+      "style": {
+        "color": "#a9870a",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1f6bec2f925893652492041082f48a030d4301e6",
+        "title": "e.g. Alpentrio Tirol \"Rot sind die Rosen\"",
+        "trackId": "60h6S5vXboPU7iXj49u4Yi"
+      },
+      "elementId": "item1814",
+      "href": "https://everynoise.com/engenremap-volksmusik.html"
+    },
+    {
+      "genreName": "zillertal",
+      "positioning": {
+        "top": 8397,
+        "left": 868
+      },
+      "style": {
+        "color": "#b48523",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0a3d073bc540efba9dab8a94f667a2660954149c",
+        "title": "e.g. Brugger Buam \"I hab an Regenbogen g'sehn\"",
+        "trackId": "2ZDmz5FB8WdIb0Gpnz5h8H"
+      },
+      "elementId": "item3184",
+      "href": "https://everynoise.com/engenremap-zillertal.html"
+    },
+    {
+      "genreName": "volkstumliche musik",
+      "positioning": {
+        "top": 6265,
+        "left": 799
+      },
+      "style": {
+        "color": "#b7820e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/19b85685a1b3c132fdd6e168b96bf5394987fd2d",
+        "title": "e.g. Die Mayrhofner \"Schei-wi-dei-wi-du\"",
+        "trackId": "14jKHATbPjaitRpccCPCxm"
+      },
+      "elementId": "item5318",
+      "href": "https://everynoise.com/engenremap-volkstumlichemusik.html"
+    }
   ]
 }

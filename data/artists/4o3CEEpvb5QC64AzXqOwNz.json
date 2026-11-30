@@ -15,9 +15,44 @@
   },
   "elementId": "item27",
   "href": "https://everynoise.com/artistprofile.html?id=4o3CEEpvb5QC64AzXqOwNz",
-  "id": "4o3CEEpvb5QC64AzXqOwNz",
+  "spotifyId": "4o3CEEpvb5QC64AzXqOwNz",
+  "itunesId": null,
   "genres": [
-    "paraguayanrock",
-    "paraguayanindie"
+    {
+      "genreName": "paraguayan rock",
+      "positioning": {
+        "top": 6259,
+        "left": 578
+      },
+      "style": {
+        "color": "#bc7916",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ffd625e498052f49ce6f492a4841ddac934b8517",
+        "title": "e.g. Pornostars \"Es Más\"",
+        "trackId": "5zczJZR23pdzahlxV6x9NR"
+      },
+      "elementId": "item3309",
+      "href": "https://everynoise.com/engenremap-paraguayanrock.html"
+    },
+    {
+      "genreName": "paraguayan indie",
+      "positioning": {
+        "top": 7631,
+        "left": 655
+      },
+      "style": {
+        "color": "#a1861f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e0bff66fd744c2c50085e5e60985c42bee86fcae",
+        "title": "e.g. El Culto Casero \"Te Quiero\"",
+        "trackId": "6uAfHK8pf9qZVB1BFMSapl"
+      },
+      "elementId": "item5463",
+      "href": "https://everynoise.com/engenremap-paraguayanindie.html"
+    }
   ]
 }

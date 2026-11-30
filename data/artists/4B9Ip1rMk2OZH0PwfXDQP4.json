@@ -15,9 +15,44 @@
   },
   "elementId": "item35",
   "href": "https://everynoise.com/artistprofile.html?id=4B9Ip1rMk2OZH0PwfXDQP4",
-  "id": "4B9Ip1rMk2OZH0PwfXDQP4",
+  "spotifyId": "4B9Ip1rMk2OZH0PwfXDQP4",
+  "itunesId": null,
   "genres": [
-    "harp",
-    "celticharp"
+    {
+      "genreName": "harp",
+      "positioning": {
+        "top": 19930,
+        "left": 694
+      },
+      "style": {
+        "color": "#36a8a6",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f115787e459f3febca2a39e3bed15e2ce7326647",
+        "title": "e.g. Marcel Grandjany \"Fantaisie sur un Thème de Haydn, Op. 31\"",
+        "trackId": "3rlLnvERdXNazSgb0rIH4l"
+      },
+      "elementId": "item3365",
+      "href": "https://everynoise.com/engenremap-harp.html"
+    },
+    {
+      "genreName": "celtic harp",
+      "positioning": {
+        "top": 20456,
+        "left": 763
+      },
+      "style": {
+        "color": "#2eb1ad",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4fd82998d2353faadc41d8e0ef8e8db90701cbf8",
+        "title": "e.g. Gráinne Hambly \"Sir Arthur Shaen\"",
+        "trackId": "3mrhQayC2vDbqp1ArINfFT"
+      },
+      "elementId": "item4351",
+      "href": "https://everynoise.com/engenremap-celticharp.html"
+    }
   ]
 }

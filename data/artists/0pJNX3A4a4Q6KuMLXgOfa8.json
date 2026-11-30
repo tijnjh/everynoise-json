@@ -15,11 +15,80 @@
   },
   "elementId": "item140",
   "href": "https://everynoise.com/artistprofile.html?id=0pJNX3A4a4Q6KuMLXgOfa8",
-  "id": "0pJNX3A4a4Q6KuMLXgOfa8",
+  "spotifyId": "0pJNX3A4a4Q6KuMLXgOfa8",
+  "itunesId": null,
   "genres": [
-    "jazz",
-    "ambeat",
-    "japanesejazz",
-    "japanesejazzfusion"
+    {
+      "genreName": "jazz",
+      "positioning": {
+        "top": 19462,
+        "left": 901
+      },
+      "style": {
+        "color": "#50905d",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6b1c4ca1799a20dbf9cdc226e22899c5664701dd",
+        "title": "e.g. Wayne Shorter \"Footprints - Remastered\"",
+        "trackId": "2JITVZu8o6ls9k8SoMRy7w"
+      },
+      "elementId": "item379",
+      "href": "https://everynoise.com/engenremap-jazz.html"
+    },
+    {
+      "genreName": "ambeat",
+      "positioning": {
+        "top": 6404,
+        "left": 957
+      },
+      "style": {
+        "color": "#908d69",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/aeb1740d8ed10b9acafa9ceb7b968c35f0ab3fe4",
+        "title": "e.g. Kondor \"Tribute to Nujabes\"",
+        "trackId": "1pWi0UbuUQzQRAJq93TeKd"
+      },
+      "elementId": "item1748",
+      "href": "https://everynoise.com/engenremap-ambeat.html"
+    },
+    {
+      "genreName": "japanese jazz",
+      "positioning": {
+        "top": 14552,
+        "left": 779
+      },
+      "style": {
+        "color": "#7a8d97",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a1ba59e6e4bb0465d51a9053457e852f75ad6695",
+        "title": "e.g. Chihiro Yamanaka \"To S.\"",
+        "trackId": "1fxupOuHbut5ml1Dsu4q2c"
+      },
+      "elementId": "item2564",
+      "href": "https://everynoise.com/engenremap-japanesejazz.html"
+    },
+    {
+      "genreName": "japanese jazz fusion",
+      "positioning": {
+        "top": 9676,
+        "left": 705
+      },
+      "style": {
+        "color": "#a684a5",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3a9c2c822e3785f39e05ddf5ae8db25272d30390",
+        "title": "e.g. The Hey Song \"Greenfield\"",
+        "trackId": "2puY8TFmn0geYy2NuPC8Jo"
+      },
+      "elementId": "item2714",
+      "href": "https://everynoise.com/engenremap-japanesejazzfusion.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item243",
   "href": "https://everynoise.com/artistprofile.html?id=1HjEnawtsiWj09rE2FRNtu",
-  "id": "1HjEnawtsiWj09rE2FRNtu",
+  "spotifyId": "1HjEnawtsiWj09rE2FRNtu",
+  "itunesId": null,
   "genres": [
-    "novampb",
-    "novamusicapernambucana"
+    {
+      "genreName": "nova mpb",
+      "positioning": {
+        "top": 11542,
+        "left": 841
+      },
+      "style": {
+        "color": "#819412",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8b68b691603ba5ea32190aaf11010dec1e6fb9b9",
+        "title": "e.g. Tulipa Ruiz \"Só Sei Dançar Com Você\"",
+        "trackId": "4IiviKTCCIJSYsWzxCpqsD"
+      },
+      "elementId": "item356",
+      "href": "https://everynoise.com/engenremap-novampb.html"
+    },
+    {
+      "genreName": "nova musica pernambucana",
+      "positioning": {
+        "top": 10448,
+        "left": 793
+      },
+      "style": {
+        "color": "#968b22",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7cf9b59d9bc89ce42e014d457eada2654d283457",
+        "title": "e.g. Siba \"Coruja Muda\"",
+        "trackId": "6p8icuHHSKO4U0QhIb89wU"
+      },
+      "elementId": "item1809",
+      "href": "https://everynoise.com/engenremap-novamusicapernambucana.html"
+    }
   ]
 }

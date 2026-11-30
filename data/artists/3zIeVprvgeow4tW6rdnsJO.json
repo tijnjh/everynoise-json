@@ -15,9 +15,44 @@
   },
   "elementId": "item71",
   "href": "https://everynoise.com/artistprofile.html?id=3zIeVprvgeow4tW6rdnsJO",
-  "id": "3zIeVprvgeow4tW6rdnsJO",
+  "spotifyId": "3zIeVprvgeow4tW6rdnsJO",
+  "itunesId": null,
   "genres": [
-    "progressiveblackmetal",
-    "instrumentaldeathmetal"
+    {
+      "genreName": "progressive black metal",
+      "positioning": {
+        "top": 9142,
+        "left": 111
+      },
+      "style": {
+        "color": "#d35376",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a26fd9e2f9dfc440fe480cab3028ba799ea5d95e",
+        "title": "e.g. Enslaved \"What Else Is There - Bonus Version\"",
+        "trackId": "6whmodY4ixeotqmVxwQOwL"
+      },
+      "elementId": "item4955",
+      "href": "https://everynoise.com/engenremap-progressiveblackmetal.html"
+    },
+    {
+      "genreName": "instrumental death metal",
+      "positioning": {
+        "top": 6456,
+        "left": 207
+      },
+      "style": {
+        "color": "#d159ca",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3fc27e24f320fb12e0b6dbd3070e3b574eb55ff4",
+        "title": "e.g. Conquering Dystopia \"Ashes of Lesser Men\"",
+        "trackId": "09F9ERsvgwC4Kel6f9VAX1"
+      },
+      "elementId": "item5384",
+      "href": "https://everynoise.com/engenremap-instrumentaldeathmetal.html"
+    }
   ]
 }

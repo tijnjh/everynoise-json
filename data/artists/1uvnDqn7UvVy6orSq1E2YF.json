@@ -15,9 +15,44 @@
   },
   "elementId": "item18",
   "href": "https://everynoise.com/artistprofile.html?id=1uvnDqn7UvVy6orSq1E2YF",
-  "id": "1uvnDqn7UvVy6orSq1E2YF",
+  "spotifyId": "1uvnDqn7UvVy6orSq1E2YF",
+  "itunesId": null,
   "genres": [
-    "livetronica",
-    "progressivejazzfusion"
+    {
+      "genreName": "livetronica",
+      "positioning": {
+        "top": 3653,
+        "left": 851
+      },
+      "style": {
+        "color": "#ac8d86",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ba3d785b5fdf7fccefbc5de9635af6370b5206bf",
+        "title": "e.g. Manic Focus \"Fractured\"",
+        "trackId": "3FJ72gTJnwglx6F21VFTi5"
+      },
+      "elementId": "item1181",
+      "href": "https://everynoise.com/engenremap-livetronica.html"
+    },
+    {
+      "genreName": "progressive jazz fusion",
+      "positioning": {
+        "top": 11771,
+        "left": 510
+      },
+      "style": {
+        "color": "#a08293",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/29fb3d8c3ee92eb0550b8d14101c6375ee96cf80",
+        "title": "e.g. Mestís \"Gentle Giant\"",
+        "trackId": "3KUzngWbwJ5a38toqxM1HY"
+      },
+      "elementId": "item1996",
+      "href": "https://everynoise.com/engenremap-progressivejazzfusion.html"
+    }
   ]
 }

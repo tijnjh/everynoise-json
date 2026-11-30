@@ -15,10 +15,62 @@
   },
   "elementId": "item9",
   "href": "https://everynoise.com/artistprofile.html?id=7rCop5AaKa7TcJ8RAnlm3B",
-  "id": "7rCop5AaKa7TcJ8RAnlm3B",
+  "spotifyId": "7rCop5AaKa7TcJ8RAnlm3B",
+  "itunesId": 280983037,
   "genres": [
-    "nederreggae",
-    "ukdub",
-    "dubreggae"
+    {
+      "genreName": "nederreggae",
+      "positioning": {
+        "top": 7298,
+        "left": 1051
+      },
+      "style": {
+        "color": "#a2880c",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/905da20972a7928905f7cf1bf5ff69e353b54d65",
+        "title": "e.g. Doe Maar \"Sinds 1 Dag Of 2 (32 Jaar)\"",
+        "trackId": "3IbkWFHKCQp1Y7oLjeQgGv"
+      },
+      "elementId": "item2261",
+      "href": "https://everynoise.com/engenremap-nederreggae.html"
+    },
+    {
+      "genreName": "uk dub",
+      "positioning": {
+        "top": 2631,
+        "left": 1217
+      },
+      "style": {
+        "color": "#929666",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cdf1d577ea96fb2188cbcf43c297da492dd92cbf",
+        "title": "e.g. Murray Man \"Come Ina the Dancehall\"",
+        "trackId": "2HCnnyS8M0i6VJJNFWqGCS"
+      },
+      "elementId": "item2982",
+      "href": "https://everynoise.com/engenremap-ukdub.html"
+    },
+    {
+      "genreName": "dub reggae",
+      "positioning": {
+        "top": 1593,
+        "left": 1219
+      },
+      "style": {
+        "color": "#9d9869",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d257c0f5c1447b0b6561ecb60965da6b94c72c57",
+        "title": "e.g. Iron Dubz \"Tuff Like Iron\"",
+        "trackId": "4ZXIwsAUKggAWBk32Mm4G7"
+      },
+      "elementId": "item3356",
+      "href": "https://everynoise.com/engenremap-dubreggae.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item107",
   "href": "https://everynoise.com/artistprofile.html?id=25ftgUzdQafd18sV63fz7r",
-  "id": "25ftgUzdQafd18sV63fz7r",
+  "spotifyId": "25ftgUzdQafd18sV63fz7r",
+  "itunesId": null,
   "genres": [
-    "irishmetal",
-    "dublinindie"
+    {
+      "genreName": "irish metal",
+      "positioning": {
+        "top": 8334,
+        "left": 156
+      },
+      "style": {
+        "color": "#cf565a",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a656526d15fb6347c2a272910ed242255b52ed7e",
+        "title": "e.g. Ten Ton Slug \"Matriarch of Slime\"",
+        "trackId": "2LaqAG5yaeIADkmzZQLz9b"
+      },
+      "elementId": "item2517",
+      "href": "https://everynoise.com/engenremap-irishmetal.html"
+    },
+    {
+      "genreName": "dublin indie",
+      "positioning": {
+        "top": 9340,
+        "left": 422
+      },
+      "style": {
+        "color": "#a0822f",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8b488d76c12c2ef1bb39eadec2a4c3ab32e95c2c",
+        "title": "e.g. Pillow Queens \"Suffer\"",
+        "trackId": "3RHMaRzMWlxDTdQXuZJ3rT"
+      },
+      "elementId": "item2937",
+      "href": "https://everynoise.com/engenremap-dublinindie.html"
+    }
   ]
 }

@@ -15,10 +15,62 @@
   },
   "elementId": "item208",
   "href": "https://everynoise.com/artistprofile.html?id=0fDwWceuLMyzxnN0UIXBAe",
-  "id": "0fDwWceuLMyzxnN0UIXBAe",
+  "spotifyId": "0fDwWceuLMyzxnN0UIXBAe",
+  "itunesId": 64846800,
   "genres": [
-    "classicswedishpop",
-    "skanskmusik",
-    "vintageswedishpop"
+    {
+      "genreName": "classic swedish pop",
+      "positioning": {
+        "top": 11193,
+        "left": 686
+      },
+      "style": {
+        "color": "#8f8809",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/82fd5159ca860623c820b252b2643087a4b4adf2",
+        "title": "e.g. Marie Fredriksson \"Ännu doftar kärlek\"",
+        "trackId": "2cvgUpzXjHLtoE6P8SccL6"
+      },
+      "elementId": "item538",
+      "href": "https://everynoise.com/engenremap-classicswedishpop.html"
+    },
+    {
+      "genreName": "skansk musik",
+      "positioning": {
+        "top": 8350,
+        "left": 724
+      },
+      "style": {
+        "color": "#aa7e0a",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/32f1de95045aa45e4d88a5fc17b8851dfe27f103",
+        "title": "e.g. Danne Stråhed \"Cykeln E Nyckelen\"",
+        "trackId": "3xMqOdWTb36OH2zZ95sU7p"
+      },
+      "elementId": "item2332",
+      "href": "https://everynoise.com/engenremap-skanskmusik.html"
+    },
+    {
+      "genreName": "vintage swedish pop",
+      "positioning": {
+        "top": 17108,
+        "left": 854
+      },
+      "style": {
+        "color": "#659015",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3b1906b1c16978c0369e285b67861557a1542c01",
+        "title": "e.g. Bertil Boo \"Violer till mor\"",
+        "trackId": "7gl7izWukORFBHMskrBLzt"
+      },
+      "elementId": "item3364",
+      "href": "https://everynoise.com/engenremap-vintageswedishpop.html"
+    }
   ]
 }

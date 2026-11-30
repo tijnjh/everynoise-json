@@ -15,9 +15,44 @@
   },
   "elementId": "item69",
   "href": "https://everynoise.com/artistprofile.html?id=6oYpxQePOOvJQ6uCW6t0jh",
-  "id": "6oYpxQePOOvJQ6uCW6t0jh",
+  "spotifyId": "6oYpxQePOOvJQ6uCW6t0jh",
+  "itunesId": null,
   "genres": [
-    "neuedeutschewelle",
-    "minimalwave"
+    {
+      "genreName": "neue deutsche welle",
+      "positioning": {
+        "top": 7002,
+        "left": 841
+      },
+      "style": {
+        "color": "#ad7523",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/84a9dcaf11a31b02a329b42542377706302c9538",
+        "title": "e.g. Fehlfarben \"Ein Jahr (Es geht voran)\"",
+        "trackId": "6mMUoEgOl1yuGMJ6dfHzh6"
+      },
+      "elementId": "item1631",
+      "href": "https://everynoise.com/engenremap-neuedeutschewelle.html"
+    },
+    {
+      "genreName": "minimal wave",
+      "positioning": {
+        "top": 3064,
+        "left": 781
+      },
+      "style": {
+        "color": "#b0807a",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/af27f0b7c1dd071094e0042a1c85de11513c132c",
+        "title": "e.g. Linear Movement \"Night in June\"",
+        "trackId": "4YtEA63UG4trqJ6MZoBZsc"
+      },
+      "elementId": "item2586",
+      "href": "https://everynoise.com/engenremap-minimalwave.html"
+    }
   ]
 }

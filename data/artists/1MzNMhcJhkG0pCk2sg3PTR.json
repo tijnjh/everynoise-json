@@ -15,9 +15,44 @@
   },
   "elementId": "item41",
   "href": "https://everynoise.com/artistprofile.html?id=1MzNMhcJhkG0pCk2sg3PTR",
-  "id": "1MzNMhcJhkG0pCk2sg3PTR",
+  "spotifyId": "1MzNMhcJhkG0pCk2sg3PTR",
+  "itunesId": 2245799,
   "genres": [
-    "pianoblues",
-    "countryblues"
+    {
+      "genreName": "piano blues",
+      "positioning": {
+        "top": 18247,
+        "left": 913
+      },
+      "style": {
+        "color": "#66882e",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/874cb01616800577a04c7dcb97b41090443991cf",
+        "title": "e.g. Big Maceo \"Worried Life Blues\"",
+        "trackId": "75GGQpqQwXVnIK5UPKEveI"
+      },
+      "elementId": "item1496",
+      "href": "https://everynoise.com/engenremap-pianoblues.html"
+    },
+    {
+      "genreName": "country blues",
+      "positioning": {
+        "top": 20193,
+        "left": 1092
+      },
+      "style": {
+        "color": "#4d9226",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/515b6e0a268fa4ee926cfaae1190f4a80e6a1910",
+        "title": "e.g. Mance Lipscomb \"Sugar Babe\"",
+        "trackId": "4Er5rZBXn4DHdSRpnyLgRb"
+      },
+      "elementId": "item2066",
+      "href": "https://everynoise.com/engenremap-countryblues.html"
+    }
   ]
 }

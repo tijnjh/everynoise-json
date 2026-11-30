@@ -15,9 +15,44 @@
   },
   "elementId": "item101",
   "href": "https://everynoise.com/artistprofile.html?id=5pP0X2l7gpAtB4LQdZFuve",
-  "id": "5pP0X2l7gpAtB4LQdZFuve",
+  "spotifyId": "5pP0X2l7gpAtB4LQdZFuve",
+  "itunesId": null,
   "genres": [
-    "nordicfolk",
-    "folkmusik"
+    {
+      "genreName": "nordic folk",
+      "positioning": {
+        "top": 15196,
+        "left": 469
+      },
+      "style": {
+        "color": "#629c40",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e9271e9f2b81bba62d234fece60114f9aba5c8e8",
+        "title": "e.g. Hedningarna \"Räven\"",
+        "trackId": "1tzL0ZN9RGFPROrFikLVZk"
+      },
+      "elementId": "item2754",
+      "href": "https://everynoise.com/engenremap-nordicfolk.html"
+    },
+    {
+      "genreName": "folkmusik",
+      "positioning": {
+        "top": 17358,
+        "left": 561
+      },
+      "style": {
+        "color": "#579f33",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8ef825c47435f77515e20b62719825a436ec195c",
+        "title": "e.g. Per Gudmundson \"Hökpers Vals\"",
+        "trackId": "211ajaDf6My6nRhPTFmlwy"
+      },
+      "elementId": "item3014",
+      "href": "https://everynoise.com/engenremap-folkmusik.html"
+    }
   ]
 }

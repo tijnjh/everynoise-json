@@ -15,9 +15,44 @@
   },
   "elementId": "item34",
   "href": "https://everynoise.com/artistprofile.html?id=5mabMBNdrC8AIPmjpiqvEq",
-  "id": "5mabMBNdrC8AIPmjpiqvEq",
+  "spotifyId": "5mabMBNdrC8AIPmjpiqvEq",
+  "itunesId": null,
   "genres": [
-    "reggaerock",
-    "troprock"
+    {
+      "genreName": "reggae rock",
+      "positioning": {
+        "top": 5842,
+        "left": 984
+      },
+      "style": {
+        "color": "#a58b10",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3ef1ec1461d3eb34a0de4952171c8e4d0597da59",
+        "title": "e.g. Tomorrows Bad Seeds \"Bad Seeds\"",
+        "trackId": "1nAowDnk4GGdV4YsE08wd7"
+      },
+      "elementId": "item630",
+      "href": "https://everynoise.com/engenremap-reggaerock.html"
+    },
+    {
+      "genreName": "trop rock",
+      "positioning": {
+        "top": 9394,
+        "left": 849
+      },
+      "style": {
+        "color": "#918c06",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b598d4c3c8b5a8e40c30bdfe5a0a6dbdf6f99a24",
+        "title": "e.g. Bob Karwin \"St. Anywhere\"",
+        "trackId": "522fCuioCyDfPdvDkmk6B6"
+      },
+      "elementId": "item1965",
+      "href": "https://everynoise.com/engenremap-troprock.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item99",
   "href": "https://everynoise.com/artistprofile.html?id=3EtvZSyR0g9QXhHEtePXza",
-  "id": "3EtvZSyR0g9QXhHEtePXza",
+  "spotifyId": "3EtvZSyR0g9QXhHEtePXza",
+  "itunesId": null,
   "genres": [
-    "turkishalternativerock",
-    "dronerock"
+    {
+      "genreName": "turkish alternative rock",
+      "positioning": {
+        "top": 8149,
+        "left": 490
+      },
+      "style": {
+        "color": "#9b8928",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a9fb9ce35ac1875262fb4b9c8a385453533579cc",
+        "title": "e.g. Yok Öyle Kararlı Şeyler \"Özümden Çok\"",
+        "trackId": "1ow3QzXfJEyhRU9UXZBlSf"
+      },
+      "elementId": "item657",
+      "href": "https://everynoise.com/engenremap-turkishalternativerock.html"
+    },
+    {
+      "genreName": "drone rock",
+      "positioning": {
+        "top": 13092,
+        "left": 127
+      },
+      "style": {
+        "color": "#8d75b8",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f209e4dc6d1821e2396ab04139f52dc23e5275de",
+        "title": "e.g. Bardo Pond \"Kali Yuga Blues\"",
+        "trackId": "1saly6ZlzRFq4gwH2taQxz"
+      },
+      "elementId": "item5392",
+      "href": "https://everynoise.com/engenremap-dronerock.html"
+    }
   ]
 }

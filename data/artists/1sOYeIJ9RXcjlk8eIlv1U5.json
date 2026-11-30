@@ -15,9 +15,44 @@
   },
   "elementId": "item72",
   "href": "https://everynoise.com/artistprofile.html?id=1sOYeIJ9RXcjlk8eIlv1U5",
-  "id": "1sOYeIJ9RXcjlk8eIlv1U5",
+  "spotifyId": "1sOYeIJ9RXcjlk8eIlv1U5",
+  "itunesId": null,
   "genres": [
-    "jcore",
-    "speedcore"
+    {
+      "genreName": "j-core",
+      "positioning": {
+        "top": 1870,
+        "left": 479
+      },
+      "style": {
+        "color": "#ed656f",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/46f9284770289944711056d373a13bc3b3419835",
+        "title": "e.g. DJ Noriken \"Quon\"",
+        "trackId": "5ui9z0a7hZbieOSXwwzhBa"
+      },
+      "elementId": "item2936",
+      "href": "https://everynoise.com/engenremap-jcore.html"
+    },
+    {
+      "genreName": "speedcore",
+      "positioning": {
+        "top": 2279,
+        "left": 445
+      },
+      "style": {
+        "color": "#f04970",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2bce1777bf922a97e52ee12703a4e60b1c587065",
+        "title": "e.g. The Destroyer \"Italian Madness 2.0\"",
+        "trackId": "4mIz0d31hi3b4ltGiHvyVK"
+      },
+      "elementId": "item4425",
+      "href": "https://everynoise.com/engenremap-speedcore.html"
+    }
   ]
 }

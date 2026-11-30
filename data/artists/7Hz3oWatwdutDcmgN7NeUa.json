@@ -15,9 +15,44 @@
   },
   "elementId": "item111",
   "href": "https://everynoise.com/artistprofile.html?id=7Hz3oWatwdutDcmgN7NeUa",
-  "id": "7Hz3oWatwdutDcmgN7NeUa",
+  "spotifyId": "7Hz3oWatwdutDcmgN7NeUa",
+  "itunesId": null,
   "genres": [
-    "chaotichardcore",
-    "sludgecore"
+    {
+      "genreName": "chaotic hardcore",
+      "positioning": {
+        "top": 10929,
+        "left": 152
+      },
+      "style": {
+        "color": "#df4557",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1e5d900a7f72e050f7de34e90b1c6ad6dd4ecb83",
+        "title": "e.g. Baptists \"Betterment\"",
+        "trackId": "7j4hdUnDlhZno5LKfnaMd1"
+      },
+      "elementId": "item2277",
+      "href": "https://everynoise.com/engenremap-chaotichardcore.html"
+    },
+    {
+      "genreName": "sludgecore",
+      "positioning": {
+        "top": 10831,
+        "left": 95
+      },
+      "style": {
+        "color": "#d24f88",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/51ddd3ba75a2273584d4afe07350e828b0a8c3e3",
+        "title": "e.g. Cult Leader \"to: Achlys\"",
+        "trackId": "4SuMs8JHla5ClmNU8ZIfNV"
+      },
+      "elementId": "item5052",
+      "href": "https://everynoise.com/engenremap-sludgecore.html"
+    }
   ]
 }

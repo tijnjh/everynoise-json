@@ -15,9 +15,44 @@
   },
   "elementId": "item32",
   "href": "https://everynoise.com/artistprofile.html?id=0ZVooF4ZzCqTQ07x8eTuWB",
-  "id": "0ZVooF4ZzCqTQ07x8eTuWB",
+  "spotifyId": "0ZVooF4ZzCqTQ07x8eTuWB",
+  "itunesId": 206059044,
   "genres": [
-    "brazilianclassical",
-    "latinamericanbaroque"
+    {
+      "genreName": "brazilian classical",
+      "positioning": {
+        "top": 20427,
+        "left": 537
+      },
+      "style": {
+        "color": "#34a19d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d514041bf7e6acf2016042836201d200c140c585",
+        "title": "e.g. Henrique Oswald \"En nacelle\"",
+        "trackId": "35otBCRXC8HdmRqndFStL0"
+      },
+      "elementId": "item2383",
+      "href": "https://everynoise.com/engenremap-brazilianclassical.html"
+    },
+    {
+      "genreName": "latin american baroque",
+      "positioning": {
+        "top": 21121,
+        "left": 342
+      },
+      "style": {
+        "color": "#28a447",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/81153539f8c984d8108f534b07ef2a9989bc7132",
+        "title": "e.g. Gaspar Fernandes \"Xicochi Conetzintle\"",
+        "trackId": "5oMZVjSfYnkEZtNEGMMp0T"
+      },
+      "elementId": "item5915",
+      "href": "https://everynoise.com/engenremap-latinamericanbaroque.html"
+    }
   ]
 }

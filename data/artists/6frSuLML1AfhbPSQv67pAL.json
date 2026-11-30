@@ -15,9 +15,44 @@
   },
   "elementId": "item80",
   "href": "https://everynoise.com/artistprofile.html?id=6frSuLML1AfhbPSQv67pAL",
-  "id": "6frSuLML1AfhbPSQv67pAL",
+  "spotifyId": "6frSuLML1AfhbPSQv67pAL",
+  "itunesId": null,
   "genres": [
-    "norwegianmetal",
-    "blackthrash"
+    {
+      "genreName": "norwegian metal",
+      "positioning": {
+        "top": 9206,
+        "left": 108
+      },
+      "style": {
+        "color": "#d24e68",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/50bc43cf873d384592b6cfb40ba7b367611d4355",
+        "title": "e.g. Kampfar \"Urkraft\"",
+        "trackId": "43RLF0GrpxKwXwGTg3u5ad"
+      },
+      "elementId": "item1994",
+      "href": "https://everynoise.com/engenremap-norwegianmetal.html"
+    },
+    {
+      "genreName": "black thrash",
+      "positioning": {
+        "top": 10018,
+        "left": 129
+      },
+      "style": {
+        "color": "#e43773",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2efe88664fd76358e3bc43e051fdd7a103135c56",
+        "title": "e.g. Deathhammer \"Warriors of Evil\"",
+        "trackId": "6jwaOZS3PhZk4SNxII4Uof"
+      },
+      "elementId": "item2650",
+      "href": "https://everynoise.com/engenremap-blackthrash.html"
+    }
   ]
 }

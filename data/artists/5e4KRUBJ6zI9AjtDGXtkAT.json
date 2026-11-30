@@ -15,9 +15,44 @@
   },
   "elementId": "item173",
   "href": "https://everynoise.com/artistprofile.html?id=5e4KRUBJ6zI9AjtDGXtkAT",
-  "id": "5e4KRUBJ6zI9AjtDGXtkAT",
+  "spotifyId": "5e4KRUBJ6zI9AjtDGXtkAT",
+  "itunesId": null,
   "genres": [
-    "suomirock",
-    "finnishindie"
+    {
+      "genreName": "suomi rock",
+      "positioning": {
+        "top": 8934,
+        "left": 599
+      },
+      "style": {
+        "color": "#a97e10",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cbdf284169459662d42bdb6a244dcaed53fe7029",
+        "title": "e.g. Ismo Alanko \"Taiteilijaelämää\"",
+        "trackId": "5Jrw5bbvh56dZVDwQGs23d"
+      },
+      "elementId": "item940",
+      "href": "https://everynoise.com/engenremap-suomirock.html"
+    },
+    {
+      "genreName": "finnish indie",
+      "positioning": {
+        "top": 8650,
+        "left": 621
+      },
+      "style": {
+        "color": "#918d5b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/af39bba99f6f5649f1aef44dafb89e986c7d9335",
+        "title": "e.g. Kynnet \"Helpommin sanottu kuin tehty\"",
+        "trackId": "6chRKYAV70uD2tCIs6VtzD"
+      },
+      "elementId": "item3086",
+      "href": "https://everynoise.com/engenremap-finnishindie.html"
+    }
   ]
 }

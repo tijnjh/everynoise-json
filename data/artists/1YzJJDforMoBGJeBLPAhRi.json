@@ -15,9 +15,44 @@
   },
   "elementId": "item12",
   "href": "https://everynoise.com/artistprofile.html?id=1YzJJDforMoBGJeBLPAhRi",
-  "id": "1YzJJDforMoBGJeBLPAhRi",
+  "spotifyId": "1YzJJDforMoBGJeBLPAhRi",
+  "itunesId": 312240784,
   "genres": [
-    "tamborazo",
-    "puertoricanfolk"
+    {
+      "genreName": "tamborazo",
+      "positioning": {
+        "top": 11329,
+        "left": 973
+      },
+      "style": {
+        "color": "#9b8b64",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c246b28fccea84538c7791c5f535dcd1567bca4b",
+        "title": "e.g. Autentico Tamborazo 2001 \"Arroyo Seco\"",
+        "trackId": "7j1VzbzFohJL4B4NfPSkVY"
+      },
+      "elementId": "item2910",
+      "href": "https://everynoise.com/engenremap-tamborazo.html"
+    },
+    {
+      "genreName": "puerto rican folk",
+      "positioning": {
+        "top": 15119,
+        "left": 994
+      },
+      "style": {
+        "color": "#8f880d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/28e48566905ca882aa24a983d2c56e77ff81bdc2",
+        "title": "e.g. Chuito El De Bayamon \"El Zorzal\"",
+        "trackId": "4Kqj0NL7XhyPdyk6BEhImO"
+      },
+      "elementId": "item2948",
+      "href": "https://everynoise.com/engenremap-puertoricanfolk.html"
+    }
   ]
 }

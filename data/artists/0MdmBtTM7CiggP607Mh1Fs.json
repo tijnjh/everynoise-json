@@ -15,9 +15,44 @@
   },
   "elementId": "item63",
   "href": "https://everynoise.com/artistprofile.html?id=0MdmBtTM7CiggP607Mh1Fs",
-  "id": "0MdmBtTM7CiggP607Mh1Fs",
+  "spotifyId": "0MdmBtTM7CiggP607Mh1Fs",
+  "itunesId": null,
   "genres": [
-    "flamencourbano",
-    "spanishreggae"
+    {
+      "genreName": "flamenco urbano",
+      "positioning": {
+        "top": 7067,
+        "left": 1045
+      },
+      "style": {
+        "color": "#ba8b02",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/77275d58c2385a0a3c11064bbd60c9c45dcf348a",
+        "title": "e.g. Barroso \"El Barrio de la Alegría\"",
+        "trackId": "4OsW9eWu7jyzCgDYHxCpEw"
+      },
+      "elementId": "item490",
+      "href": "https://everynoise.com/engenremap-flamencourbano.html"
+    },
+    {
+      "genreName": "spanish reggae",
+      "positioning": {
+        "top": 5781,
+        "left": 1105
+      },
+      "style": {
+        "color": "#b38a0f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e4467128adcf650655e07f9f393ccf520b9c20e5",
+        "title": "e.g. Lasai \"Healing Of The Nation\"",
+        "trackId": "73zjV19AyRsUadw3CC9jXP"
+      },
+      "elementId": "item3164",
+      "href": "https://everynoise.com/engenremap-spanishreggae.html"
+    }
   ]
 }

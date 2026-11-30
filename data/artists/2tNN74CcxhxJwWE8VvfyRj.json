@@ -15,9 +15,44 @@
   },
   "elementId": "item42",
   "href": "https://everynoise.com/artistprofile.html?id=2tNN74CcxhxJwWE8VvfyRj",
-  "id": "2tNN74CcxhxJwWE8VvfyRj",
+  "spotifyId": "2tNN74CcxhxJwWE8VvfyRj",
+  "itunesId": 282366146,
   "genres": [
-    "novacanco",
-    "spanishprog"
+    {
+      "genreName": "nova canco",
+      "positioning": {
+        "top": 18060,
+        "left": 760
+      },
+      "style": {
+        "color": "#5c9621",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e7870271cb7e1e20adb5aa78edb4be20b69fcf6f",
+        "title": "e.g. Ovidi Montllor \"Perquè Vull\"",
+        "trackId": "4SSmMEnCKgFskYnzxCKwKH"
+      },
+      "elementId": "item2847",
+      "href": "https://everynoise.com/engenremap-novacanco.html"
+    },
+    {
+      "genreName": "spanish prog",
+      "positioning": {
+        "top": 13096,
+        "left": 479
+      },
+      "style": {
+        "color": "#9d8024",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d85d0f922473f49ea29141f0bf8f8aa0936ed0ad",
+        "title": "e.g. Gualberto \"Terraplén (feat. Enrique Morente)\"",
+        "trackId": "7oiMqZxCPoejdiNICTXOP8"
+      },
+      "elementId": "item3948",
+      "href": "https://everynoise.com/engenremap-spanishprog.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item99",
   "href": "https://everynoise.com/artistprofile.html?id=0MGh53azHRLHTJ1flx9KGs",
-  "id": "0MGh53azHRLHTJ1flx9KGs",
+  "spotifyId": "0MGh53azHRLHTJ1flx9KGs",
+  "itunesId": null,
   "genres": [
-    "soulfulhouse",
-    "detroithouse"
+    {
+      "genreName": "soulful house",
+      "positioning": {
+        "top": 994,
+        "left": 1258
+      },
+      "style": {
+        "color": "#b68678",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3fa4f959782b2873d3b559520f88293c467e0792",
+        "title": "e.g. Reelsoul \"It Seems To Hang On - Groove N' Soul Classic Radio Mix\"",
+        "trackId": "2tW3WYEKQ9RHeNmX2f6P6H"
+      },
+      "elementId": "item2820",
+      "href": "https://everynoise.com/engenremap-soulfulhouse.html"
+    },
+    {
+      "genreName": "detroit house",
+      "positioning": {
+        "top": 1048,
+        "left": 1266
+      },
+      "style": {
+        "color": "#b188a6",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6f4fe54b05846f8f78e9cb3ea0d19112818a16af",
+        "title": "e.g. Delano Smith \"A Message For the DJ - Jimpster Red Light Remix\"",
+        "trackId": "6IpWhdNOksYp84IaGFhS77"
+      },
+      "elementId": "item3442",
+      "href": "https://everynoise.com/engenremap-detroithouse.html"
+    }
   ]
 }

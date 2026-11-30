@@ -15,9 +15,44 @@
   },
   "elementId": "item27",
   "href": "https://everynoise.com/artistprofile.html?id=3JRwPj9nOqa7Ch61QtEFMp",
-  "id": "3JRwPj9nOqa7Ch61QtEFMp",
+  "spotifyId": "3JRwPj9nOqa7Ch61QtEFMp",
+  "itunesId": null,
   "genres": [
-    "spanishfolkmetal",
-    "metalcatala"
+    {
+      "genreName": "spanish folk metal",
+      "positioning": {
+        "top": 7915,
+        "left": 229
+      },
+      "style": {
+        "color": "#cd6a27",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3edc97340e7b73ddad2e9552a699be57c47cf8e1",
+        "title": "e.g. Salduie \"Los Fuegos de Belenus\"",
+        "trackId": "7dFWF94Tp1es3dKkZ5N46a"
+      },
+      "elementId": "item1543",
+      "href": "https://everynoise.com/engenremap-spanishfolkmetal.html"
+    },
+    {
+      "genreName": "metal catala",
+      "positioning": {
+        "top": 6248,
+        "left": 258
+      },
+      "style": {
+        "color": "#d75c4e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c28e78dfa5194677e310d54f3bfe1020a0921a67",
+        "title": "e.g. Crisix \"Ultra Thrash\"",
+        "trackId": "02DBrXnHrruEV5SvswEAqA"
+      },
+      "elementId": "item4786",
+      "href": "https://everynoise.com/engenremap-metalcatala.html"
+    }
   ]
 }

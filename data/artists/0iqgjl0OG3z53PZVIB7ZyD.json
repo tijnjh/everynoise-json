@@ -15,9 +15,44 @@
   },
   "elementId": "item1",
   "href": "https://everynoise.com/artistprofile.html?id=0iqgjl0OG3z53PZVIB7ZyD",
-  "id": "0iqgjl0OG3z53PZVIB7ZyD",
+  "spotifyId": "0iqgjl0OG3z53PZVIB7ZyD",
+  "itunesId": 438968401,
   "genres": [
-    "classicalpiano",
-    "nordicclassicalpiano"
+    {
+      "genreName": "classical piano",
+      "positioning": {
+        "top": 22297,
+        "left": 515
+      },
+      "style": {
+        "color": "#20a2d5",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/83e86903458eda0bd082214175d2bb75ceffdc64",
+        "title": "e.g. Arcadi Volodos \"Sechs Klavierstücke, Op. 118: II. Intermezzo in A Major\"",
+        "trackId": "1Oo7XEqkrwifJn17aA0ocF"
+      },
+      "elementId": "item2471",
+      "href": "https://everynoise.com/engenremap-classicalpiano.html"
+    },
+    {
+      "genreName": "nordic classical piano",
+      "positioning": {
+        "top": 21804,
+        "left": 501
+      },
+      "style": {
+        "color": "#1da6cb",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9bdbda238da1b6ffb4b2614d874c1ef6ae312627",
+        "title": "e.g. Einar Steen-Nøkleberg \"Lyric Pieces, Book 1, Op. 12: Arietta\"",
+        "trackId": "2YIaZvqivJGIFvyeDR2YUr"
+      },
+      "elementId": "item4524",
+      "href": "https://everynoise.com/engenremap-nordicclassicalpiano.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item84",
   "href": "https://everynoise.com/artistprofile.html?id=5HCemgHHTymxPLEktBdmhN",
-  "id": "5HCemgHHTymxPLEktBdmhN",
+  "spotifyId": "5HCemgHHTymxPLEktBdmhN",
+  "itunesId": null,
   "genres": [
-    "zimurbangroove",
-    "mbira"
+    {
+      "genreName": "zim urban groove",
+      "positioning": {
+        "top": 12166,
+        "left": 929
+      },
+      "style": {
+        "color": "#a28b19",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b37ec32a0b47121a8072f816d2dbba9b13ce7dc0",
+        "title": "e.g. James Chimombe \"Zvaitika\"",
+        "trackId": "7y0BjOFoE3NNTQ90DCwmQA"
+      },
+      "elementId": "item3666",
+      "href": "https://everynoise.com/engenremap-zimurbangroove.html"
+    },
+    {
+      "genreName": "mbira",
+      "positioning": {
+        "top": 12475,
+        "left": 975
+      },
+      "style": {
+        "color": "#979020",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/20b4b102b32aedfad9fbc0e7294ca972f707d865",
+        "title": "e.g. Matemai Mbira Group \"Shanda Ugarike (Work Hard)\"",
+        "trackId": "6soCYfeYp9cAkCGbh93AS6"
+      },
+      "elementId": "item4165",
+      "href": "https://everynoise.com/engenremap-mbira.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item70",
   "href": "https://everynoise.com/artistprofile.html?id=0jBsu2RUTQVslW4waEqEwP",
-  "id": "0jBsu2RUTQVslW4waEqEwP",
+  "spotifyId": "0jBsu2RUTQVslW4waEqEwP",
+  "itunesId": null,
   "genres": [
-    "classicturkishpop",
-    "turkishmodernjazz"
+    {
+      "genreName": "classic turkish pop",
+      "positioning": {
+        "top": 15324,
+        "left": 581
+      },
+      "style": {
+        "color": "#808a0e",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2e0e5e48cde9048675e54b4440029774a29fd179",
+        "title": "e.g. Rezzan Yücel \"Bu Gece\"",
+        "trackId": "6FfxuCfXOtwb2HMKWrDunF"
+      },
+      "elementId": "item1436",
+      "href": "https://everynoise.com/engenremap-classicturkishpop.html"
+    },
+    {
+      "genreName": "turkish modern jazz",
+      "positioning": {
+        "top": 14872,
+        "left": 716
+      },
+      "style": {
+        "color": "#719359",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9ac368fffd089ac5133dd897c82d4891c6758df9",
+        "title": "e.g. Ediz Hafızoğlu \"Kül\"",
+        "trackId": "3csoWNQueCQyuLEcOCTTi5"
+      },
+      "elementId": "item2161",
+      "href": "https://everynoise.com/engenremap-turkishmodernjazz.html"
+    }
   ]
 }

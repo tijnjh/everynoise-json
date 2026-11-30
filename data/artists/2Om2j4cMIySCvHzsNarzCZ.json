@@ -15,10 +15,62 @@
   },
   "elementId": "item110",
   "href": "https://everynoise.com/artistprofile.html?id=2Om2j4cMIySCvHzsNarzCZ",
-  "id": "2Om2j4cMIySCvHzsNarzCZ",
+  "spotifyId": "2Om2j4cMIySCvHzsNarzCZ",
+  "itunesId": null,
   "genres": [
-    "skatepunk",
-    "melodichardcore",
-    "deeporgcore"
+    {
+      "genreName": "skate punk",
+      "positioning": {
+        "top": 7409,
+        "left": 342
+      },
+      "style": {
+        "color": "#e5530d",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/239ca6e880cb7edd95afd8e5e36c49b51bf26ad5",
+        "title": "e.g. Lagwagon \"May 16\"",
+        "trackId": "2y2E0ix0iJWQWUMmlbTWjg"
+      },
+      "elementId": "item428",
+      "href": "https://everynoise.com/engenremap-skatepunk.html"
+    },
+    {
+      "genreName": "melodic hardcore",
+      "positioning": {
+        "top": 8693,
+        "left": 245
+      },
+      "style": {
+        "color": "#e74e15",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a013b987d3c93c8a6073acb358d47d07b0c5b0ce",
+        "title": "e.g. Strike Anywhere \"I'm Your Opposite Number\"",
+        "trackId": "4eFitXM5sj5S708388O7D3"
+      },
+      "elementId": "item2006",
+      "href": "https://everynoise.com/engenremap-melodichardcore.html"
+    },
+    {
+      "genreName": "deep orgcore",
+      "positioning": {
+        "top": 10061,
+        "left": 242
+      },
+      "style": {
+        "color": "#dc512b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/df0c3d49a366106d13ccefdd4f314c0364ab183a",
+        "title": "e.g. China Drum \"Wuthering Heights\"",
+        "trackId": "6oTzPWjsdtaNG0og9b1nGR"
+      },
+      "elementId": "item6021",
+      "href": "https://everynoise.com/engenremap-deeporgcore.html"
+    }
   ]
 }

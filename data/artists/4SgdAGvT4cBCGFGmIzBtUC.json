@@ -15,9 +15,44 @@
   },
   "elementId": "item16",
   "href": "https://everynoise.com/artistprofile.html?id=4SgdAGvT4cBCGFGmIzBtUC",
-  "id": "4SgdAGvT4cBCGFGmIzBtUC",
+  "spotifyId": "4SgdAGvT4cBCGFGmIzBtUC",
+  "itunesId": null,
   "genres": [
-    "britishblackmetal",
-    "rabm"
+    {
+      "genreName": "british black metal",
+      "positioning": {
+        "top": 9831,
+        "left": 92
+      },
+      "style": {
+        "color": "#d44373",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4691156d54ddaac0a9c19ae388164ac4df2e42db",
+        "title": "e.g. Ninkharsag \"The Dread March of Solemn Gods\"",
+        "trackId": "42DjC6DsZfy4CUXpQtGWAa"
+      },
+      "elementId": "item3296",
+      "href": "https://everynoise.com/engenremap-britishblackmetal.html"
+    },
+    {
+      "genreName": "rabm",
+      "positioning": {
+        "top": 9385,
+        "left": 47
+      },
+      "style": {
+        "color": "#c942a7",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5767574fa467b6e198862564bfd4a6318bce5e05",
+        "title": "e.g. Trespasser \"Forward Into the Light!\"",
+        "trackId": "5KeK0E61THcUMj2OlXfdDn"
+      },
+      "elementId": "item5950",
+      "href": "https://everynoise.com/engenremap-rabm.html"
+    }
   ]
 }

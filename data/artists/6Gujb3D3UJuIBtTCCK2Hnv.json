@@ -15,10 +15,62 @@
   },
   "elementId": "item22",
   "href": "https://everynoise.com/artistprofile.html?id=6Gujb3D3UJuIBtTCCK2Hnv",
-  "id": "6Gujb3D3UJuIBtTCCK2Hnv",
+  "spotifyId": "6Gujb3D3UJuIBtTCCK2Hnv",
+  "itunesId": null,
   "genres": [
-    "afrobeat",
-    "britishjazz",
-    "psychedelicjazzfusion"
+    {
+      "genreName": "afrobeat",
+      "positioning": {
+        "top": 13034,
+        "left": 1038
+      },
+      "style": {
+        "color": "#a97b50",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4543c3010b7a3459ffde4693eb0f8e9d435b2b7e",
+        "title": "e.g. Antibalas \"Tattletale, Pt. 2\"",
+        "trackId": "2Ixq1C9vBHDMyHkIb4LdXQ"
+      },
+      "elementId": "item1600",
+      "href": "https://everynoise.com/engenremap-afrobeat.html"
+    },
+    {
+      "genreName": "british jazz",
+      "positioning": {
+        "top": 16540,
+        "left": 736
+      },
+      "style": {
+        "color": "#6d8b7a",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4ffa7e0b768e1ab5d17d078df367f74f199f3a49",
+        "title": "e.g. Ezra Collective \"What Am I to Do?\"",
+        "trackId": "7CLzqUggnD6KW5q8GG95ja"
+      },
+      "elementId": "item2172",
+      "href": "https://everynoise.com/engenremap-britishjazz.html"
+    },
+    {
+      "genreName": "psychedelic jazz fusion",
+      "positioning": {
+        "top": 12044,
+        "left": 521
+      },
+      "style": {
+        "color": "#958199",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/25acba0b095fb636f212d52c029bb930d03cb2ad",
+        "title": "e.g. Karl Hector & The Malcouns \"Kingdom of D'mt\"",
+        "trackId": "15Cv0RFfDJQwAeZKcgQjrf"
+      },
+      "elementId": "item4309",
+      "href": "https://everynoise.com/engenremap-psychedelicjazzfusion.html"
+    }
   ]
 }

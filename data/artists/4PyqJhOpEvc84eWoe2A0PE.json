@@ -15,9 +15,44 @@
   },
   "elementId": "item102",
   "href": "https://everynoise.com/artistprofile.html?id=4PyqJhOpEvc84eWoe2A0PE",
-  "id": "4PyqJhOpEvc84eWoe2A0PE",
+  "spotifyId": "4PyqJhOpEvc84eWoe2A0PE",
+  "itunesId": 117416725,
   "genres": [
-    "classicpersianpop",
-    "sinhalarap"
+    {
+      "genreName": "classic persian pop",
+      "positioning": {
+        "top": 15796,
+        "left": 596
+      },
+      "style": {
+        "color": "#6f9429",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/87581146af1065a1e2e7044fb7e9f7deee991a37",
+        "title": "e.g. Sattar \"Shazdeh Khanoom\"",
+        "trackId": "6eco7d0bNN7iQWTaUW3qdf"
+      },
+      "elementId": "item1949",
+      "href": "https://everynoise.com/engenremap-classicpersianpop.html"
+    },
+    {
+      "genreName": "sinhala rap",
+      "positioning": {
+        "top": 9369,
+        "left": 1025
+      },
+      "style": {
+        "color": "#9d9410",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f583e27b9c99902890117a6c93319b091f718cb1",
+        "title": "e.g. Dr.BSKing \"Hangi Muththu Hangiyo\"",
+        "trackId": "0GfdSu5oeH7lksfSXFG8AG"
+      },
+      "elementId": "item3354",
+      "href": "https://everynoise.com/engenremap-sinhalarap.html"
+    }
   ]
 }

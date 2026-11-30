@@ -15,10 +15,62 @@
   },
   "elementId": "item55",
   "href": "https://everynoise.com/artistprofile.html?id=2CR3phISm4GRBJ8YtqV4bn",
-  "id": "2CR3phISm4GRBJ8YtqV4bn",
+  "spotifyId": "2CR3phISm4GRBJ8YtqV4bn",
+  "itunesId": null,
   "genres": [
-    "raplatina",
-    "tontipop",
-    "spanishelectropop"
+    {
+      "genreName": "rap latina",
+      "positioning": {
+        "top": 5401,
+        "left": 1148
+      },
+      "style": {
+        "color": "#ad8f06",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b58e83d7ff00c1f727481d953d9edc5ae0e7ab56",
+        "title": "e.g. Sara Hebe \"Tuve que quemar\"",
+        "trackId": "0FT8y5P1ju2dsFMaM3XtMd"
+      },
+      "elementId": "item336",
+      "href": "https://everynoise.com/engenremap-raplatina.html"
+    },
+    {
+      "genreName": "tontipop",
+      "positioning": {
+        "top": 5582,
+        "left": 551
+      },
+      "style": {
+        "color": "#b2841d",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/511d9e0ca8b9f79fda50bcafb80138a1b8e3f03b",
+        "title": "e.g. Confeti de Odio \"Viernes Siento Amor\"",
+        "trackId": "5RoHs6F9G5eH1kl488diEu"
+      },
+      "elementId": "item1288",
+      "href": "https://everynoise.com/engenremap-tontipop.html"
+    },
+    {
+      "genreName": "spanish electropop",
+      "positioning": {
+        "top": 2030,
+        "left": 925
+      },
+      "style": {
+        "color": "#c47b2e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/85913f754c81b42818780105d02d7d4a44169cc3",
+        "title": "e.g. La Prohibida \"Baloncesto\"",
+        "trackId": "3kKZjk2p2j3O7iARjoxeam"
+      },
+      "elementId": "item4948",
+      "href": "https://everynoise.com/engenremap-spanishelectropop.html"
+    }
   ]
 }

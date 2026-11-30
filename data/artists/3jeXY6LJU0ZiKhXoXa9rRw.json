@@ -15,9 +15,44 @@
   },
   "elementId": "item58",
   "href": "https://everynoise.com/artistprofile.html?id=3jeXY6LJU0ZiKhXoXa9rRw",
-  "id": "3jeXY6LJU0ZiKhXoXa9rRw",
+  "spotifyId": "3jeXY6LJU0ZiKhXoXa9rRw",
+  "itunesId": null,
   "genres": [
-    "pixel",
-    "indiehiphop"
+    {
+      "genreName": "pixel",
+      "positioning": {
+        "top": 7103,
+        "left": 860
+      },
+      "style": {
+        "color": "#8f8f77",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f0035907fef89569c5c272a045d27362f9178190",
+        "title": "e.g. Jay Breeze \"Starless Night\"",
+        "trackId": "4tKaIT5VBpjsCC7l09Cenx"
+      },
+      "elementId": "item225",
+      "href": "https://everynoise.com/engenremap-pixel.html"
+    },
+    {
+      "genreName": "indie hip hop",
+      "positioning": {
+        "top": 11107,
+        "left": 1032
+      },
+      "style": {
+        "color": "#978d07",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/10d771cbcb255a9ff256fb843f2f7699c3a01964",
+        "title": "e.g. femdot. \"94 Camry Music\"",
+        "trackId": "29BXvdSR0ucyQ4m6WwdHRh"
+      },
+      "elementId": "item595",
+      "href": "https://everynoise.com/engenremap-indiehiphop.html"
+    }
   ]
 }

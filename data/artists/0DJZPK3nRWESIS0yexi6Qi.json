@@ -15,9 +15,44 @@
   },
   "elementId": "item21",
   "href": "https://everynoise.com/artistprofile.html?id=0DJZPK3nRWESIS0yexi6Qi",
-  "id": "0DJZPK3nRWESIS0yexi6Qi",
+  "spotifyId": "0DJZPK3nRWESIS0yexi6Qi",
+  "itunesId": null,
   "genres": [
-    "orchestra",
-    "russianorchestra"
+    {
+      "genreName": "orchestra",
+      "positioning": {
+        "top": 19871,
+        "left": 227
+      },
+      "style": {
+        "color": "#38989f",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a6c28591834f8bc48d9dfb84e07ba3e383a892d5",
+        "title": "e.g. Staatskapelle Dresden \"Tristan und Isolde, WWV 90: Prelude\"",
+        "trackId": "6OY34zgO90pHfk4g54zIHr"
+      },
+      "elementId": "item2177",
+      "href": "https://everynoise.com/engenremap-orchestra.html"
+    },
+    {
+      "genreName": "russian orchestra",
+      "positioning": {
+        "top": 21328,
+        "left": 258
+      },
+      "style": {
+        "color": "#309ab6",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d258fd1d0d1f18d739db33f9953408cc758c58dd",
+        "title": "e.g. Russian State Symphony Orchestra \"Jazz Suite No. 2: VI. Waltz 2\"",
+        "trackId": "0pjCsB0XNSyqM9UazlTODC"
+      },
+      "elementId": "item5300",
+      "href": "https://everynoise.com/engenremap-russianorchestra.html"
+    }
   ]
 }

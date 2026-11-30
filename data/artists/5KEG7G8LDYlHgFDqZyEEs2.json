@@ -15,9 +15,44 @@
   },
   "elementId": "item87",
   "href": "https://everynoise.com/artistprofile.html?id=5KEG7G8LDYlHgFDqZyEEs2",
-  "id": "5KEG7G8LDYlHgFDqZyEEs2",
+  "spotifyId": "5KEG7G8LDYlHgFDqZyEEs2",
+  "itunesId": 771239,
   "genres": [
-    "softrock",
-    "sophistipop"
+    {
+      "genreName": "soft rock",
+      "positioning": {
+        "top": 10613,
+        "left": 630
+      },
+      "style": {
+        "color": "#97800f",
+        "fontSize": "121%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0408c4e5f1d51b6b605429205342fde6930d96ea",
+        "title": "e.g. Kenny Loggins \"Footloose\"",
+        "trackId": "4O4Z8VFczL8MxIOmqVWc1b"
+      },
+      "elementId": "item26",
+      "href": "https://everynoise.com/engenremap-softrock.html"
+    },
+    {
+      "genreName": "sophisti-pop",
+      "positioning": {
+        "top": 5961,
+        "left": 748
+      },
+      "style": {
+        "color": "#a2801e",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ad9ef06d5f0b61e72c9e2b2fc9ecdb385b47b522",
+        "title": "e.g. ABC \"The Look Of Love, Pt.1\"",
+        "trackId": "6HvUtPLqkP0t6zd6YNdWby"
+      },
+      "elementId": "item302",
+      "href": "https://everynoise.com/engenremap-sophistipop.html"
+    }
   ]
 }

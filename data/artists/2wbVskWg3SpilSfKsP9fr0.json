@@ -15,9 +15,44 @@
   },
   "elementId": "item65",
   "href": "https://everynoise.com/artistprofile.html?id=2wbVskWg3SpilSfKsP9fr0",
-  "id": "2wbVskWg3SpilSfKsP9fr0",
+  "spotifyId": "2wbVskWg3SpilSfKsP9fr0",
+  "itunesId": null,
   "genres": [
-    "afrofunk",
-    "burkinabepop"
+    {
+      "genreName": "afro-funk",
+      "positioning": {
+        "top": 9443,
+        "left": 1036
+      },
+      "style": {
+        "color": "#ba7a38",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1e8e6608a09e5021ff6a3f47d93fde00b7bfa497",
+        "title": "e.g. Ebo Taylor \"Love and Death\"",
+        "trackId": "2EdcEOJf2V8xMOTO7q2gCN"
+      },
+      "elementId": "item3678",
+      "href": "https://everynoise.com/engenremap-afrofunk.html"
+    },
+    {
+      "genreName": "burkinabe pop",
+      "positioning": {
+        "top": 11541,
+        "left": 1032
+      },
+      "style": {
+        "color": "#ae890d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6f45b525729df0e800317c8dfbe3b58c1ed53476",
+        "title": "e.g. Greg Burkimbila \"Halaalé\"",
+        "trackId": "11FiscFPX4w2ze1p6yTNSO"
+      },
+      "elementId": "item5057",
+      "href": "https://everynoise.com/engenremap-burkinabepop.html"
+    }
   ]
 }

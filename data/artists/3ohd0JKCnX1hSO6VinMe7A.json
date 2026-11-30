@@ -15,9 +15,44 @@
   },
   "elementId": "item40",
   "href": "https://everynoise.com/artistprofile.html?id=3ohd0JKCnX1hSO6VinMe7A",
-  "id": "3ohd0JKCnX1hSO6VinMe7A",
+  "spotifyId": "3ohd0JKCnX1hSO6VinMe7A",
+  "itunesId": null,
   "genres": [
-    "rockkapak",
-    "pacificislandspop"
+    {
+      "genreName": "rock kapak",
+      "positioning": {
+        "top": 7630,
+        "left": 566
+      },
+      "style": {
+        "color": "#a5841a",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/29b015536fee3d3ad6b1b5cf1bb3df00eac9abde",
+        "title": "e.g. U-Topia \"Maya Percintaan\"",
+        "trackId": "7Mysh3wHHtEKe5AQnNIFks"
+      },
+      "elementId": "item1124",
+      "href": "https://everynoise.com/engenremap-rockkapak.html"
+    },
+    {
+      "genreName": "pacific islands pop",
+      "positioning": {
+        "top": 5643,
+        "left": 982
+      },
+      "style": {
+        "color": "#9d8b0b",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/71e150e447a14816db0e28ddf11d265ab9b82ad7",
+        "title": "e.g. Three Houses Down \"Love & Affection\"",
+        "trackId": "1OXATK0lfZlyz5B3a0xoGd"
+      },
+      "elementId": "item1355",
+      "href": "https://everynoise.com/engenremap-pacificislandspop.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item85",
   "href": "https://everynoise.com/artistprofile.html?id=2SDhhpsgQNWg2bbcNxJcLB",
-  "id": "2SDhhpsgQNWg2bbcNxJcLB",
+  "spotifyId": "2SDhhpsgQNWg2bbcNxJcLB",
+  "itunesId": null,
   "genres": [
-    "hardvapour",
-    "vancouvermetal"
+    {
+      "genreName": "hardvapour",
+      "positioning": {
+        "top": 11043,
+        "left": 700
+      },
+      "style": {
+        "color": "#7d8bad",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7040a05cefb6815100996441e7216dc843947d27",
+        "title": "e.g. ２８１４ \"恢复\"",
+        "trackId": "2dFUtZtpWydAU4QMmUOK47"
+      },
+      "elementId": "item2204",
+      "href": "https://everynoise.com/engenremap-hardvapour.html"
+    },
+    {
+      "genreName": "vancouver metal",
+      "positioning": {
+        "top": 8013,
+        "left": 229
+      },
+      "style": {
+        "color": "#cf595a",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4e986b86d942e87846ff6429e342ef045f6a12fd",
+        "title": "e.g. Neck of the Woods \"Bloodletting A Phantom Limb\"",
+        "trackId": "51QefLSI5YDkWcDtFtUtGc"
+      },
+      "elementId": "item2998",
+      "href": "https://everynoise.com/engenremap-vancouvermetal.html"
+    }
   ]
 }

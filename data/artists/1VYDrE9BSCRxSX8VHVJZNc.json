@@ -15,9 +15,44 @@
   },
   "elementId": "item12",
   "href": "https://everynoise.com/artistprofile.html?id=1VYDrE9BSCRxSX8VHVJZNc",
-  "id": "1VYDrE9BSCRxSX8VHVJZNc",
+  "spotifyId": "1VYDrE9BSCRxSX8VHVJZNc",
+  "itunesId": null,
   "genres": [
-    "arabelectronic",
-    "progressivetrancehouse"
+    {
+      "genreName": "arab electronic",
+      "positioning": {
+        "top": 2015,
+        "left": 1126
+      },
+      "style": {
+        "color": "#ac91a1",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a727a6c97d4602c1205206480f6de952c3e838e0",
+        "title": "e.g. Recham \"Yasameen\"",
+        "trackId": "47bVE60Uy0ocuG1przWZh4"
+      },
+      "elementId": "item1612",
+      "href": "https://everynoise.com/engenremap-arabelectronic.html"
+    },
+    {
+      "genreName": "progressive trance house",
+      "positioning": {
+        "top": 1430,
+        "left": 1041
+      },
+      "style": {
+        "color": "#b48fb1",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/45abcadc7ba8c3bd37ef07ae5d22410005ce4e3d",
+        "title": "e.g. Jacob Henry \"Hopeful Romantic - Johan Vilborg Remix\"",
+        "trackId": "0cJRPQtwOAnZqLNx5MhuvI"
+      },
+      "elementId": "item2558",
+      "href": "https://everynoise.com/engenremap-progressivetrancehouse.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item62",
   "href": "https://everynoise.com/artistprofile.html?id=1thYLv9PEanRxq8KxUf0mA",
-  "id": "1thYLv9PEanRxq8KxUf0mA",
+  "spotifyId": "1thYLv9PEanRxq8KxUf0mA",
+  "itunesId": null,
   "genres": [
-    "spanishfolk",
-    "folkcantabria"
+    {
+      "genreName": "spanish folk",
+      "positioning": {
+        "top": 14648,
+        "left": 618
+      },
+      "style": {
+        "color": "#799222",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a799333c848ec416cda8fd6f68810e261af284a4",
+        "title": "e.g. Leilia \"Verde - Gaio\"",
+        "trackId": "5nDZo301OsXJGhH45Qiu59"
+      },
+      "elementId": "item3376",
+      "href": "https://everynoise.com/engenremap-spanishfolk.html"
+    },
+    {
+      "genreName": "folk cantabria",
+      "positioning": {
+        "top": 15722,
+        "left": 627
+      },
+      "style": {
+        "color": "#788f16",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/75880e9852abb457f42976dd54de325e18d7d72a",
+        "title": "e.g. Alegría Cántabra \"Dónde Vas Morenuca\"",
+        "trackId": "1dsdmoZjTb6xPolDsXI98h"
+      },
+      "elementId": "item5631",
+      "href": "https://everynoise.com/engenremap-folkcantabria.html"
+    }
   ]
 }

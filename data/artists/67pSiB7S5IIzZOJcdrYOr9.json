@@ -15,10 +15,62 @@
   },
   "elementId": "item165",
   "href": "https://everynoise.com/artistprofile.html?id=67pSiB7S5IIzZOJcdrYOr9",
-  "id": "67pSiB7S5IIzZOJcdrYOr9",
+  "spotifyId": "67pSiB7S5IIzZOJcdrYOr9",
+  "itunesId": null,
   "genres": [
-    "classicrussianpop",
-    "russianromance",
-    "russianjazz"
+    {
+      "genreName": "classic russian pop",
+      "positioning": {
+        "top": 8651,
+        "left": 821
+      },
+      "style": {
+        "color": "#9c820a",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4da500af403c3221a992ae5e83ea0c2d9380cda0",
+        "title": "e.g. Alexander Buinov \"Пусть\"",
+        "trackId": "16EATs4npJbeIrBnO5WZnv"
+      },
+      "elementId": "item1135",
+      "href": "https://everynoise.com/engenremap-classicrussianpop.html"
+    },
+    {
+      "genreName": "russian romance",
+      "positioning": {
+        "top": 18469,
+        "left": 599
+      },
+      "style": {
+        "color": "#5a910e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b7ac77d82a0ae65c211c863ba6d42fbcc3fd4b2a",
+        "title": "e.g. Valentina Ponomaryova \"Любовь - волшебная страна\"",
+        "trackId": "6I1mTKxLwLldptUn0cjbNQ"
+      },
+      "elementId": "item4749",
+      "href": "https://everynoise.com/engenremap-russianromance.html"
+    },
+    {
+      "genreName": "russian jazz",
+      "positioning": {
+        "top": 18189,
+        "left": 765
+      },
+      "style": {
+        "color": "#5a8d54",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/89e88876f989f38510c2fb237b3eecec3e13de93",
+        "title": "e.g. Leonid Utyosov \"Первым делом - самолёты\"",
+        "trackId": "0YdUlCEsbI1OXxzkivfMc1"
+      },
+      "elementId": "item5716",
+      "href": "https://everynoise.com/engenremap-russianjazz.html"
+    }
   ]
 }

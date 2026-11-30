@@ -15,9 +15,44 @@
   },
   "elementId": "item12",
   "href": "https://everynoise.com/artistprofile.html?id=0xHa28taiElkcQf9o3z76g",
-  "id": "0xHa28taiElkcQf9o3z76g",
+  "spotifyId": "0xHa28taiElkcQf9o3z76g",
+  "itunesId": 1211594301,
   "genres": [
-    "israelipop",
-    "jewishpop"
+    {
+      "genreName": "israeli pop",
+      "positioning": {
+        "top": 8828,
+        "left": 621
+      },
+      "style": {
+        "color": "#998f0a",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/682829d47beb2117e8935949c93e6345ed567891",
+        "title": "e.g. Harel Skaat \"משהו ממני\"",
+        "trackId": "7D9SA930v2PGOEmQEBYwrs"
+      },
+      "elementId": "item732",
+      "href": "https://everynoise.com/engenremap-israelipop.html"
+    },
+    {
+      "genreName": "jewish pop",
+      "positioning": {
+        "top": 9365,
+        "left": 583
+      },
+      "style": {
+        "color": "#a5850b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/02765bc4ad60d0a4c48b9a03a2556974d74d11e1",
+        "title": "e.g. Tzvi Silberstein \"Poseach\"",
+        "trackId": "5yVWXdY719nWtEK8JuMtKI"
+      },
+      "elementId": "item1913",
+      "href": "https://everynoise.com/engenremap-jewishpop.html"
+    }
   ]
 }

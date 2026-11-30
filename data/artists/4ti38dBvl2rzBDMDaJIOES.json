@@ -15,9 +15,44 @@
   },
   "elementId": "item16",
   "href": "https://everynoise.com/artistprofile.html?id=4ti38dBvl2rzBDMDaJIOES",
-  "id": "4ti38dBvl2rzBDMDaJIOES",
+  "spotifyId": "4ti38dBvl2rzBDMDaJIOES",
+  "itunesId": null,
   "genres": [
-    "faroeserock",
-    "icelandicblackmetal"
+    {
+      "genreName": "faroese rock",
+      "positioning": {
+        "top": 6469,
+        "left": 325
+      },
+      "style": {
+        "color": "#c66946",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5b7e4ba31ea656ca8e4c99f948ddb4bccaf1b9cf",
+        "title": "e.g. Týr \"Blood of Heroes\"",
+        "trackId": "4qgDlkfqsbZ0q5tOSp0nqE"
+      },
+      "elementId": "item5027",
+      "href": "https://everynoise.com/engenremap-faroeserock.html"
+    },
+    {
+      "genreName": "icelandic black metal",
+      "positioning": {
+        "top": 9154,
+        "left": 52
+      },
+      "style": {
+        "color": "#c4579a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/28ff369c9914eae73633def9db6566de5cdf279d",
+        "title": "e.g. Sinmara \"Apparitions\"",
+        "trackId": "4b5bGF3tZzMjAntjFx451y"
+      },
+      "elementId": "item5030",
+      "href": "https://everynoise.com/engenremap-icelandicblackmetal.html"
+    }
   ]
 }

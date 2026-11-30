@@ -15,9 +15,44 @@
   },
   "elementId": "item151",
   "href": "https://everynoise.com/artistprofile.html?id=04N0yIGe01uExTzIWzL73B",
-  "id": "04N0yIGe01uExTzIWzL73B",
+  "spotifyId": "04N0yIGe01uExTzIWzL73B",
+  "itunesId": null,
   "genres": [
-    "atmosphericblackmetal",
-    "turkishmetal"
+    {
+      "genreName": "atmospheric black metal",
+      "positioning": {
+        "top": 10342,
+        "left": 50
+      },
+      "style": {
+        "color": "#b658b9",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/23b1b42c8e08f3bb6d457dcc9a79a2c725118ad1",
+        "title": "e.g. Fen \"The Dead Light, Pt. 2\"",
+        "trackId": "2F2N5KXgqg4bimIjdoMCGa"
+      },
+      "elementId": "item2248",
+      "href": "https://everynoise.com/engenremap-atmosphericblackmetal.html"
+    },
+    {
+      "genreName": "turkish metal",
+      "positioning": {
+        "top": 6802,
+        "left": 339
+      },
+      "style": {
+        "color": "#c76648",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e527499785f8ad95a19173c0f4fbee02184c60be",
+        "title": "e.g. Asafated \"Bileklerimi Keserken\"",
+        "trackId": "5vTZyxQFpV8wrFT11oF00s"
+      },
+      "elementId": "item3224",
+      "href": "https://everynoise.com/engenremap-turkishmetal.html"
+    }
   ]
 }

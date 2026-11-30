@@ -15,9 +15,44 @@
   },
   "elementId": "item110",
   "href": "https://everynoise.com/artistprofile.html?id=3es4NU18dY6lhqsdWEOG9a",
-  "id": "3es4NU18dY6lhqsdWEOG9a",
+  "spotifyId": "3es4NU18dY6lhqsdWEOG9a",
+  "itunesId": null,
   "genres": [
-    "deepprogressivehouse",
-    "progressivebreaks"
+    {
+      "genreName": "deep progressive house",
+      "positioning": {
+        "top": 351,
+        "left": 1240
+      },
+      "style": {
+        "color": "#b998d6",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/906106a0896e6e66dcfe53dd0164e3377087465c",
+        "title": "e.g. Ewan Rill \"10 Targets\"",
+        "trackId": "5NUcDaruWLp3eYlQO485ry"
+      },
+      "elementId": "item4024",
+      "href": "https://everynoise.com/engenremap-deepprogressivehouse.html"
+    },
+    {
+      "genreName": "progressive breaks",
+      "positioning": {
+        "top": 947,
+        "left": 1041
+      },
+      "style": {
+        "color": "#c08ec4",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e52786e40dfabcf096a22dc103d91f2c434ab628",
+        "title": "e.g. Rick Tedesco \"Inner Light\"",
+        "trackId": "2MC3Et6N1cuHnUrCr2FhCa"
+      },
+      "elementId": "item4273",
+      "href": "https://everynoise.com/engenremap-progressivebreaks.html"
+    }
   ]
 }

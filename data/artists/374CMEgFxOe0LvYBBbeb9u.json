@@ -15,9 +15,44 @@
   },
   "elementId": "item35",
   "href": "https://everynoise.com/artistprofile.html?id=374CMEgFxOe0LvYBBbeb9u",
-  "id": "374CMEgFxOe0LvYBBbeb9u",
+  "spotifyId": "374CMEgFxOe0LvYBBbeb9u",
+  "itunesId": null,
   "genres": [
-    "euskalrock",
-    "spanishprog"
+    {
+      "genreName": "euskal rock",
+      "positioning": {
+        "top": 8346,
+        "left": 512
+      },
+      "style": {
+        "color": "#b37913",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b7a56a3f4594f5e301771a160eb17f1e3cb1e80f",
+        "title": "e.g. EH Sukarra \"Aspaldiko loreak\"",
+        "trackId": "4eOmK9BReSB6edyjWvasPS"
+      },
+      "elementId": "item2145",
+      "href": "https://everynoise.com/engenremap-euskalrock.html"
+    },
+    {
+      "genreName": "spanish prog",
+      "positioning": {
+        "top": 13096,
+        "left": 479
+      },
+      "style": {
+        "color": "#9d8024",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d85d0f922473f49ea29141f0bf8f8aa0936ed0ad",
+        "title": "e.g. Gualberto \"Terraplén (feat. Enrique Morente)\"",
+        "trackId": "7oiMqZxCPoejdiNICTXOP8"
+      },
+      "elementId": "item3948",
+      "href": "https://everynoise.com/engenremap-spanishprog.html"
+    }
   ]
 }

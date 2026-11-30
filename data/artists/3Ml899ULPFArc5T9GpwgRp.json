@@ -15,9 +15,44 @@
   },
   "elementId": "item54",
   "href": "https://everynoise.com/artistprofile.html?id=3Ml899ULPFArc5T9GpwgRp",
-  "id": "3Ml899ULPFArc5T9GpwgRp",
+  "spotifyId": "3Ml899ULPFArc5T9GpwgRp",
+  "itunesId": null,
   "genres": [
-    "fourthworld",
-    "australianambient"
+    {
+      "genreName": "fourth world",
+      "positioning": {
+        "top": 16248,
+        "left": 386
+      },
+      "style": {
+        "color": "#4c99b2",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3985acee9036419ab6048fbfd1d643a28f352099",
+        "title": "e.g. Jon Hassell \"Caracas Night September 11, 1975\"",
+        "trackId": "7dUACqKWi92PQti04r4cLO"
+      },
+      "elementId": "item1632",
+      "href": "https://everynoise.com/engenremap-fourthworld.html"
+    },
+    {
+      "genreName": "australian ambient",
+      "positioning": {
+        "top": 15488,
+        "left": 360
+      },
+      "style": {
+        "color": "#5194c8",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4b340067c78299dd861d2c44b305c761a65e0a52",
+        "title": "e.g. Alex Albrecht pres. Melquíades \"Forest from the trees\"",
+        "trackId": "4560D3Uz2A50H6oLQoS4N3"
+      },
+      "elementId": "item3719",
+      "href": "https://everynoise.com/engenremap-australianambient.html"
+    }
   ]
 }

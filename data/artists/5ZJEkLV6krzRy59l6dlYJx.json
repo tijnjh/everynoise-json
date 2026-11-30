@@ -15,9 +15,44 @@
   },
   "elementId": "item178",
   "href": "https://everynoise.com/artistprofile.html?id=5ZJEkLV6krzRy59l6dlYJx",
-  "id": "5ZJEkLV6krzRy59l6dlYJx",
+  "spotifyId": "5ZJEkLV6krzRy59l6dlYJx",
+  "itunesId": null,
   "genres": [
-    "minimaltechno",
-    "detroithouse"
+    {
+      "genreName": "minimal techno",
+      "positioning": {
+        "top": 964,
+        "left": 1261
+      },
+      "style": {
+        "color": "#ae91c7",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a2b5c546aa604c205ddbada01421a9f938e542c8",
+        "title": "e.g. Ricardo Villalobos \"Recat\"",
+        "trackId": "5AxF9GFsJIMZMBgvxhazMi"
+      },
+      "elementId": "item809",
+      "href": "https://everynoise.com/engenremap-minimaltechno.html"
+    },
+    {
+      "genreName": "detroit house",
+      "positioning": {
+        "top": 1048,
+        "left": 1266
+      },
+      "style": {
+        "color": "#b188a6",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6f4fe54b05846f8f78e9cb3ea0d19112818a16af",
+        "title": "e.g. Delano Smith \"A Message For the DJ - Jimpster Red Light Remix\"",
+        "trackId": "6IpWhdNOksYp84IaGFhS77"
+      },
+      "elementId": "item3442",
+      "href": "https://everynoise.com/engenremap-detroithouse.html"
+    }
   ]
 }

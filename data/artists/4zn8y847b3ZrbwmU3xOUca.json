@@ -15,10 +15,62 @@
   },
   "elementId": "item210",
   "href": "https://everynoise.com/artistprofile.html?id=4zn8y847b3ZrbwmU3xOUca",
-  "id": "4zn8y847b3ZrbwmU3xOUca",
+  "spotifyId": "4zn8y847b3ZrbwmU3xOUca",
+  "itunesId": 22709076,
   "genres": [
-    "blackmetal",
-    "postblackmetal",
-    "usbm"
+    {
+      "genreName": "black metal",
+      "positioning": {
+        "top": 10538,
+        "left": 85
+      },
+      "style": {
+        "color": "#db3d80",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4ce024462ad73817d5c7d61bb0134ebbc4eba6ec",
+        "title": "e.g. Taake \"Myr\"",
+        "trackId": "45zV1C4nVWMRz7yLcQ5Rmo"
+      },
+      "elementId": "item1154",
+      "href": "https://everynoise.com/engenremap-blackmetal.html"
+    },
+    {
+      "genreName": "post-black metal",
+      "positioning": {
+        "top": 10624,
+        "left": 50
+      },
+      "style": {
+        "color": "#b753b3",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/31a5b000a36543b48101654969a6b5dc33872f45",
+        "title": "e.g. Unreqvited \"The Autumn Fire\"",
+        "trackId": "1CozvCK8fTsXnI4M30dEUe"
+      },
+      "elementId": "item3191",
+      "href": "https://everynoise.com/engenremap-postblackmetal.html"
+    },
+    {
+      "genreName": "usbm",
+      "positioning": {
+        "top": 11551,
+        "left": 50
+      },
+      "style": {
+        "color": "#c840aa",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/487a016fa7b4f87ca780ae2f51ea3678b584c464",
+        "title": "e.g. Judas Iscariot \"Bathed in Clouds of Blood\"",
+        "trackId": "2Mt2Ts76CDUtBqcYCwFdlz"
+      },
+      "elementId": "item3727",
+      "href": "https://everynoise.com/engenremap-usbm.html"
+    }
   ]
 }

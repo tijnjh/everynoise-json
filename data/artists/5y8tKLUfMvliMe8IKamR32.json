@@ -15,9 +15,44 @@
   },
   "elementId": "item3",
   "href": "https://everynoise.com/artistprofile.html?id=5y8tKLUfMvliMe8IKamR32",
-  "id": "5y8tKLUfMvliMe8IKamR32",
+  "spotifyId": "5y8tKLUfMvliMe8IKamR32",
+  "itunesId": 1599361691,
   "genres": [
-    "bedroompop",
-    "bedroomrb"
+    {
+      "genreName": "bedroom pop",
+      "positioning": {
+        "top": 9805,
+        "left": 716
+      },
+      "style": {
+        "color": "#809424",
+        "fontSize": "112%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8b7ebeab31351c105a4136630edc77238cfb2959",
+        "title": "e.g. Jakob \"You Might Be Sleeping\"",
+        "trackId": "2KvbRojbZGMsWr1Nuj5n2f"
+      },
+      "elementId": "item101",
+      "href": "https://everynoise.com/engenremap-bedroompop.html"
+    },
+    {
+      "genreName": "bedroom r&b",
+      "positioning": {
+        "top": 7128,
+        "left": 828
+      },
+      "style": {
+        "color": "#8c990c",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8d87e94c903f33da7daf9d2dc6c7b57039cc87c1",
+        "title": "e.g. starfall \"tied up\"",
+        "trackId": "7nfwBCf8nDmMMLwZF8PfJr"
+      },
+      "elementId": "item262",
+      "href": "https://everynoise.com/engenremap-bedroomrb.html"
+    }
   ]
 }

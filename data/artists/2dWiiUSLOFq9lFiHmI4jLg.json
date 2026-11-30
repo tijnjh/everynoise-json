@@ -15,9 +15,44 @@
   },
   "elementId": "item30",
   "href": "https://everynoise.com/artistprofile.html?id=2dWiiUSLOFq9lFiHmI4jLg",
-  "id": "2dWiiUSLOFq9lFiHmI4jLg",
+  "spotifyId": "2dWiiUSLOFq9lFiHmI4jLg",
+  "itunesId": null,
   "genres": [
-    "bostonmetal",
-    "psychedelicdoom"
+    {
+      "genreName": "boston metal",
+      "positioning": {
+        "top": 9303,
+        "left": 167
+      },
+      "style": {
+        "color": "#d75057",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a723deb644338717f2180129e45e3382c1131676",
+        "title": "e.g. Killswitch Engage \"My Curse\"",
+        "trackId": "6zKF4293k44ItKWJJgrhXv"
+      },
+      "elementId": "item2205",
+      "href": "https://everynoise.com/engenremap-bostonmetal.html"
+    },
+    {
+      "genreName": "psychedelic doom",
+      "positioning": {
+        "top": 10990,
+        "left": 214
+      },
+      "style": {
+        "color": "#bd7366",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/536caaba0c8fa5cd530a2a82a8c7c112b4042ae4",
+        "title": "e.g. Mothership \"High Strangeness\"",
+        "trackId": "7BwH9joPpvHIVyFnghQ5h1"
+      },
+      "elementId": "item2496",
+      "href": "https://everynoise.com/engenremap-psychedelicdoom.html"
+    }
   ]
 }

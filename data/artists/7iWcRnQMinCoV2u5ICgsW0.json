@@ -15,9 +15,44 @@
   },
   "elementId": "item19",
   "href": "https://everynoise.com/artistprofile.html?id=7iWcRnQMinCoV2u5ICgsW0",
-  "id": "7iWcRnQMinCoV2u5ICgsW0",
+  "spotifyId": "7iWcRnQMinCoV2u5ICgsW0",
+  "itunesId": null,
   "genres": [
-    "germanpop",
-    "germanrock"
+    {
+      "genreName": "german pop",
+      "positioning": {
+        "top": 6804,
+        "left": 795
+      },
+      "style": {
+        "color": "#a4850b",
+        "fontSize": "111%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6b4c397203176cc18b0b8939996c37bfc55c75a1",
+        "title": "e.g. Juli \"Perfekte Welle\"",
+        "trackId": "2LV5joNDrsyuXEh4FBARVK"
+      },
+      "elementId": "item128",
+      "href": "https://everynoise.com/engenremap-germanpop.html"
+    },
+    {
+      "genreName": "german rock",
+      "positioning": {
+        "top": 8236,
+        "left": 621
+      },
+      "style": {
+        "color": "#ad730b",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/02aa55629a354795469a22482175e388449acb92",
+        "title": "e.g. BAP \"Verdamp lang her\"",
+        "trackId": "12Gf7Ffl7pxj7mQF1ehRBy"
+      },
+      "elementId": "item431",
+      "href": "https://everynoise.com/engenremap-germanrock.html"
+    }
   ]
 }

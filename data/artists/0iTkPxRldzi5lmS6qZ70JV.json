@@ -15,10 +15,62 @@
   },
   "elementId": "item99",
   "href": "https://everynoise.com/artistprofile.html?id=0iTkPxRldzi5lmS6qZ70JV",
-  "id": "0iTkPxRldzi5lmS6qZ70JV",
+  "spotifyId": "0iTkPxRldzi5lmS6qZ70JV",
+  "itunesId": null,
   "genres": [
-    "countryrock",
-    "classiccountrypop",
-    "truckdrivingcountry"
+    {
+      "genreName": "country rock",
+      "positioning": {
+        "top": 13862,
+        "left": 680
+      },
+      "style": {
+        "color": "#878213",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/13d49e04b9b549cf258c142773f90c2e457dd392",
+        "title": "e.g. Pure Prairie League \"Amie - Remastered January 1992\"",
+        "trackId": "0jxcw9bsXmHbPUSZqscNai"
+      },
+      "elementId": "item142",
+      "href": "https://everynoise.com/engenremap-countryrock.html"
+    },
+    {
+      "genreName": "classic country pop",
+      "positioning": {
+        "top": 15448,
+        "left": 772
+      },
+      "style": {
+        "color": "#67910b",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/918a64c4ba003f7f57a3df6ca37d781dded15b92",
+        "title": "e.g. Donna Fargo \"The Happiest Girl In The Whole U.S.A.\"",
+        "trackId": "60ut42dYikYXfCZQcvVXYV"
+      },
+      "elementId": "item377",
+      "href": "https://everynoise.com/engenremap-classiccountrypop.html"
+    },
+    {
+      "genreName": "truck-driving country",
+      "positioning": {
+        "top": 13761,
+        "left": 883
+      },
+      "style": {
+        "color": "#7b8813",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8a9d5ea2a483015a463eb3ad3a960f28c5afda10",
+        "title": "e.g. Dave Dudley \"Six Days on the Road\"",
+        "trackId": "1tswBQlL2Bklbb82GHxKoW"
+      },
+      "elementId": "item3485",
+      "href": "https://everynoise.com/engenremap-truckdrivingcountry.html"
+    }
   ]
 }

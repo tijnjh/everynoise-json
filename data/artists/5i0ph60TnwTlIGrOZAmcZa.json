@@ -15,11 +15,80 @@
   },
   "elementId": "item170",
   "href": "https://everynoise.com/artistprofile.html?id=5i0ph60TnwTlIGrOZAmcZa",
-  "id": "5i0ph60TnwTlIGrOZAmcZa",
+  "spotifyId": "5i0ph60TnwTlIGrOZAmcZa",
+  "itunesId": null,
   "genres": [
-    "hardrock",
-    "metal",
-    "thrashmetal",
-    "danishmetal"
+    {
+      "genreName": "hard rock",
+      "positioning": {
+        "top": 10110,
+        "left": 368
+      },
+      "style": {
+        "color": "#c26220",
+        "fontSize": "120%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ad97ce828e504498e211b6525c5ccee86642786b",
+        "title": "e.g. Blue Öyster Cult \"(Don't Fear) The Reaper\"",
+        "trackId": "5QTxFnGygVM4jFQiBovmRo"
+      },
+      "elementId": "item30",
+      "href": "https://everynoise.com/engenremap-hardrock.html"
+    },
+    {
+      "genreName": "metal",
+      "positioning": {
+        "top": 8923,
+        "left": 214
+      },
+      "style": {
+        "color": "#dc4e3c",
+        "fontSize": "112%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2121bedf135b44a9f49cce6f4c8b003959c16826",
+        "title": "e.g. King Diamond \"Abigail - Reissue\"",
+        "trackId": "27jgTMFbx4HZhwVVpK0tOC"
+      },
+      "elementId": "item99",
+      "href": "https://everynoise.com/engenremap-metal.html"
+    },
+    {
+      "genreName": "thrash metal",
+      "positioning": {
+        "top": 10007,
+        "left": 221
+      },
+      "style": {
+        "color": "#e64349",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/018e926df98287b0e47c5d7abcfe0c57fca235dd",
+        "title": "e.g. Nuclear Assault \"Critical Mass\"",
+        "trackId": "4uOq76srFzt94o98QrCVRO"
+      },
+      "elementId": "item323",
+      "href": "https://everynoise.com/engenremap-thrashmetal.html"
+    },
+    {
+      "genreName": "danish metal",
+      "positioning": {
+        "top": 6444,
+        "left": 181
+      },
+      "style": {
+        "color": "#e1534f",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ff603264bf7ec7ed2172bd6f2ea6ac95baa30caa",
+        "title": "e.g. LIVLØS \"The Purest Black\"",
+        "trackId": "2vcgPCi588diKfqe21iVkf"
+      },
+      "elementId": "item1367",
+      "href": "https://everynoise.com/engenremap-danishmetal.html"
+    }
   ]
 }

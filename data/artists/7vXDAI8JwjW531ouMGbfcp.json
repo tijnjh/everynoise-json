@@ -15,10 +15,62 @@
   },
   "elementId": "item7",
   "href": "https://everynoise.com/artistprofile.html?id=7vXDAI8JwjW531ouMGbfcp",
-  "id": "7vXDAI8JwjW531ouMGbfcp",
+  "spotifyId": "7vXDAI8JwjW531ouMGbfcp",
+  "itunesId": 1093346777,
   "genres": [
-    "latinpop",
-    "latinviralpop",
-    "popargentino"
+    {
+      "genreName": "latin pop",
+      "positioning": {
+        "top": 6316,
+        "left": 826
+      },
+      "style": {
+        "color": "#ae8a03",
+        "fontSize": "126%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3829c17a7890155b43266bc3097cdddd8099a511",
+        "title": "e.g. La Quinta Estacion \"El Sol No Regresa\"",
+        "trackId": "2awKQgW88iq9jFM54VaCAp"
+      },
+      "elementId": "item13",
+      "href": "https://everynoise.com/engenremap-latinpop.html"
+    },
+    {
+      "genreName": "latin viral pop",
+      "positioning": {
+        "top": 4186,
+        "left": 949
+      },
+      "style": {
+        "color": "#b48d02",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c6b2cae3c5701c5403e3fa0cb752b8ae24c6d0d6",
+        "title": "e.g. Javier Ramirez \"Me Atrapó\"",
+        "trackId": "0SPTQh7DWNo5RDyoXr8bOm"
+      },
+      "elementId": "item138",
+      "href": "https://everynoise.com/engenremap-latinviralpop.html"
+    },
+    {
+      "genreName": "pop argentino",
+      "positioning": {
+        "top": 5742,
+        "left": 845
+      },
+      "style": {
+        "color": "#ab8b04",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/53bc9a1d933c4ff4bba5201e06b6e2bb443340d6",
+        "title": "e.g. Natalie Perez \"Algo Tiene\"",
+        "trackId": "40n1j3nwbuF44QZOiKDsQ3"
+      },
+      "elementId": "item293",
+      "href": "https://everynoise.com/engenremap-popargentino.html"
+    }
   ]
 }

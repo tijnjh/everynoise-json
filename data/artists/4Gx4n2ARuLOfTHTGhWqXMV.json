@@ -15,9 +15,44 @@
   },
   "elementId": "item22",
   "href": "https://everynoise.com/artistprofile.html?id=4Gx4n2ARuLOfTHTGhWqXMV",
-  "id": "4Gx4n2ARuLOfTHTGhWqXMV",
+  "spotifyId": "4Gx4n2ARuLOfTHTGhWqXMV",
+  "itunesId": null,
   "genres": [
-    "pittsburghmetal",
-    "technicalbrutaldeathmetal"
+    {
+      "genreName": "pittsburgh metal",
+      "positioning": {
+        "top": 11186,
+        "left": 187
+      },
+      "style": {
+        "color": "#d8485a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/655ced05b316f7389c56e4d7f942d1b87c461b07",
+        "title": "e.g. Lady Beast \"Metal Machine\"",
+        "trackId": "7BXz7i9rFoE5LQThw4vAyL"
+      },
+      "elementId": "item4008",
+      "href": "https://everynoise.com/engenremap-pittsburghmetal.html"
+    },
+    {
+      "genreName": "technical brutal death metal",
+      "positioning": {
+        "top": 8185,
+        "left": 169
+      },
+      "style": {
+        "color": "#e84396",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0a3e191fce07ba7f313f3691d1a5233ae51f17e9",
+        "title": "e.g. Dysmorphic \"Bathos\"",
+        "trackId": "0noMXFUZq8ahal4dXPe9OQ"
+      },
+      "elementId": "item4178",
+      "href": "https://everynoise.com/engenremap-technicalbrutaldeathmetal.html"
+    }
   ]
 }

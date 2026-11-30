@@ -15,10 +15,62 @@
   },
   "elementId": "item9",
   "href": "https://everynoise.com/artistprofile.html?id=4Z2QXZRqTdguBQrM8pr4eD",
-  "id": "4Z2QXZRqTdguBQrM8pr4eD",
+  "spotifyId": "4Z2QXZRqTdguBQrM8pr4eD",
+  "itunesId": null,
   "genres": [
-    "classicrussianpop",
-    "classicrussianrock",
-    "russianfolkrock"
+    {
+      "genreName": "classic russian pop",
+      "positioning": {
+        "top": 8651,
+        "left": 821
+      },
+      "style": {
+        "color": "#9c820a",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4da500af403c3221a992ae5e83ea0c2d9380cda0",
+        "title": "e.g. Alexander Buinov \"Пусть\"",
+        "trackId": "16EATs4npJbeIrBnO5WZnv"
+      },
+      "elementId": "item1135",
+      "href": "https://everynoise.com/engenremap-classicrussianpop.html"
+    },
+    {
+      "genreName": "classic russian rock",
+      "positioning": {
+        "top": 10664,
+        "left": 703
+      },
+      "style": {
+        "color": "#987c16",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f16a250c1bee9d19f662ecb791b04077f97a5aad",
+        "title": "e.g. Чиж & Co \"О любви\"",
+        "trackId": "4NBi5vc4d6xz9qi6rArART"
+      },
+      "elementId": "item1186",
+      "href": "https://everynoise.com/engenremap-classicrussianrock.html"
+    },
+    {
+      "genreName": "russian folk rock",
+      "positioning": {
+        "top": 11069,
+        "left": 581
+      },
+      "style": {
+        "color": "#96870f",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/25b74ff6d307e2566309473eb50fe891b653131c",
+        "title": "e.g. Хелависа \"Бродяга\"",
+        "trackId": "1KMIFNwpTrOa9W4l9i99Ll"
+      },
+      "elementId": "item2316",
+      "href": "https://everynoise.com/engenremap-russianfolkrock.html"
+    }
   ]
 }

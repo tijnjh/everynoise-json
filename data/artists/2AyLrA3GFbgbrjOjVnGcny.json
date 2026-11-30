@@ -15,9 +15,44 @@
   },
   "elementId": "item33",
   "href": "https://everynoise.com/artistprofile.html?id=2AyLrA3GFbgbrjOjVnGcny",
-  "id": "2AyLrA3GFbgbrjOjVnGcny",
+  "spotifyId": "2AyLrA3GFbgbrjOjVnGcny",
+  "itunesId": null,
   "genres": [
-    "neoclassical",
-    "newtribe"
+    {
+      "genreName": "neo-classical",
+      "positioning": {
+        "top": 20923,
+        "left": 512
+      },
+      "style": {
+        "color": "#27abda",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/619f2e72c100b8f8fbc45c0ed96cd0f457054132",
+        "title": "e.g. Jesse Brown \"Under A Tree\"",
+        "trackId": "4NdYGPJgcPBMYhHea8oCVg"
+      },
+      "elementId": "item411",
+      "href": "https://everynoise.com/engenremap-neoclassical.html"
+    },
+    {
+      "genreName": "new tribe",
+      "positioning": {
+        "top": 14021,
+        "left": 758
+      },
+      "style": {
+        "color": "#619ea9",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b6fa29a8b21bc707b637fbfd8c05b94bb030796c",
+        "title": "e.g. Dante Bucci \"Swing\"",
+        "trackId": "4z2i0TktkIk8WNNC8YuDAC"
+      },
+      "elementId": "item2519",
+      "href": "https://everynoise.com/engenremap-newtribe.html"
+    }
   ]
 }

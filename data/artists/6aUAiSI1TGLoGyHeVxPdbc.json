@@ -15,9 +15,44 @@
   },
   "elementId": "item24",
   "href": "https://everynoise.com/artistprofile.html?id=6aUAiSI1TGLoGyHeVxPdbc",
-  "id": "6aUAiSI1TGLoGyHeVxPdbc",
+  "spotifyId": "6aUAiSI1TGLoGyHeVxPdbc",
+  "itunesId": 157660363,
   "genres": [
-    "israelifolk",
-    "arabfolk"
+    {
+      "genreName": "israeli folk",
+      "positioning": {
+        "top": 15107,
+        "left": 519
+      },
+      "style": {
+        "color": "#5da160",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7e8e0a618d0affabf742d0fd38ddd6439e632ac0",
+        "title": "e.g. Alawan Ensemble \"Shahrazad\"",
+        "trackId": "3a9lHdoJq3kL8CE7gLVQCq"
+      },
+      "elementId": "item2503",
+      "href": "https://everynoise.com/engenremap-israelifolk.html"
+    },
+    {
+      "genreName": "arab folk",
+      "positioning": {
+        "top": 18757,
+        "left": 618
+      },
+      "style": {
+        "color": "#529c75",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b1bdeaa37d8ae165fb8fd2939b8e9836e97ba660",
+        "title": "e.g. Munir Bashir \"Taqsîm en maqâm : Nahawand-kabîr\"",
+        "trackId": "6UWZUL60UVWXE2CwbntY7B"
+      },
+      "elementId": "item2765",
+      "href": "https://everynoise.com/engenremap-arabfolk.html"
+    }
   ]
 }

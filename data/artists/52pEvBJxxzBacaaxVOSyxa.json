@@ -15,9 +15,44 @@
   },
   "elementId": "item15",
   "href": "https://everynoise.com/artistprofile.html?id=52pEvBJxxzBacaaxVOSyxa",
-  "id": "52pEvBJxxzBacaaxVOSyxa",
+  "spotifyId": "52pEvBJxxzBacaaxVOSyxa",
+  "itunesId": null,
   "genres": [
-    "latintronica",
-    "ethnotronica"
+    {
+      "genreName": "latintronica",
+      "positioning": {
+        "top": 4413,
+        "left": 1038
+      },
+      "style": {
+        "color": "#9a9168",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a8b742f455e623ecf82300941eee420950a0df15",
+        "title": "e.g. CERO39 \"Hipnótico\"",
+        "trackId": "4jo8s0TQGVHnmZ2gjErAQ2"
+      },
+      "elementId": "item2093",
+      "href": "https://everynoise.com/engenremap-latintronica.html"
+    },
+    {
+      "genreName": "ethnotronica",
+      "positioning": {
+        "top": 1453,
+        "left": 1285
+      },
+      "style": {
+        "color": "#a19dc4",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a1e86461677ed796014556564c3cea606d35791b",
+        "title": "e.g. Zuma Dionys \"As Time Goes By\"",
+        "trackId": "4e9UIKY0dESrEdVGlxeVRW"
+      },
+      "elementId": "item2134",
+      "href": "https://everynoise.com/engenremap-ethnotronica.html"
+    }
   ]
 }

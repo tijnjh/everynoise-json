@@ -15,9 +15,44 @@
   },
   "elementId": "item33",
   "href": "https://everynoise.com/artistprofile.html?id=6alI0NXWBVryqxHQrrl9A0",
-  "id": "6alI0NXWBVryqxHQrrl9A0",
+  "spotifyId": "6alI0NXWBVryqxHQrrl9A0",
+  "itunesId": null,
   "genres": [
-    "swing",
-    "bigband"
+    {
+      "genreName": "swing",
+      "positioning": {
+        "top": 19842,
+        "left": 925
+      },
+      "style": {
+        "color": "#4e884f",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fd100903c46606aa6e9340df85ef87bdb8dd8eeb",
+        "title": "e.g. Benny Goodman \"Sing, Sing, Sing\"",
+        "trackId": "61znp1Iy11bdJ2YAbwaqw7"
+      },
+      "elementId": "item478",
+      "href": "https://everynoise.com/engenremap-swing.html"
+    },
+    {
+      "genreName": "big band",
+      "positioning": {
+        "top": 19608,
+        "left": 935
+      },
+      "style": {
+        "color": "#5a7f6c",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8fe76bb3ca0b93d16e4654b2c39b43b7c4b44b70",
+        "title": "e.g. Tommy Dorsey Orchestra \"Swanee River\"",
+        "trackId": "54mhWzphzXhNi5dNaIh8KY"
+      },
+      "elementId": "item1735",
+      "href": "https://everynoise.com/engenremap-bigband.html"
+    }
   ]
 }

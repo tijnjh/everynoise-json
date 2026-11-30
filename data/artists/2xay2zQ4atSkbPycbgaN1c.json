@@ -15,9 +15,44 @@
   },
   "elementId": "item42",
   "href": "https://everynoise.com/artistprofile.html?id=2xay2zQ4atSkbPycbgaN1c",
-  "id": "2xay2zQ4atSkbPycbgaN1c",
+  "spotifyId": "2xay2zQ4atSkbPycbgaN1c",
+  "itunesId": null,
   "genres": [
-    "ukrainianelectronic",
-    "deepliquidbass"
+    {
+      "genreName": "ukrainian electronic",
+      "positioning": {
+        "top": 1183,
+        "left": 1126
+      },
+      "style": {
+        "color": "#bc8db9",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cd8bd6692383cda1b1d495d7377bd49b3d58c320",
+        "title": "e.g. Spartaque \"Eyes Hidden\"",
+        "trackId": "0p6xBnrIJtWjD4QeYE4cue"
+      },
+      "elementId": "item2514",
+      "href": "https://everynoise.com/engenremap-ukrainianelectronic.html"
+    },
+    {
+      "genreName": "deep liquid bass",
+      "positioning": {
+        "top": 1826,
+        "left": 1105
+      },
+      "style": {
+        "color": "#c68bae",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c0ddef74d1b5acf2c1cd25fd9190cee030c4aa94",
+        "title": "e.g. DLR \"Leave Behind\"",
+        "trackId": "1MISoNwbShEnBfwdp7qUJE"
+      },
+      "elementId": "item4101",
+      "href": "https://everynoise.com/engenremap-deepliquidbass.html"
+    }
   ]
 }

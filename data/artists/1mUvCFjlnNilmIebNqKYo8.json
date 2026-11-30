@@ -15,9 +15,44 @@
   },
   "elementId": "item222",
   "href": "https://everynoise.com/artistprofile.html?id=1mUvCFjlnNilmIebNqKYo8",
-  "id": "1mUvCFjlnNilmIebNqKYo8",
+  "spotifyId": "1mUvCFjlnNilmIebNqKYo8",
+  "itunesId": null,
   "genres": [
-    "altz",
-    "laindie"
+    {
+      "genreName": "alt z",
+      "positioning": {
+        "top": 8689,
+        "left": 834
+      },
+      "style": {
+        "color": "#899503",
+        "fontSize": "115%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/dd93e63fb8dc92be561a59c12da03a281629cfef",
+        "title": "e.g. FLETCHER \"Bitter\"",
+        "trackId": "2M92oXk1TaeT6diExjKtVw"
+      },
+      "elementId": "item53",
+      "href": "https://everynoise.com/engenremap-altz.html"
+    },
+    {
+      "genreName": "la indie",
+      "positioning": {
+        "top": 7149,
+        "left": 492
+      },
+      "style": {
+        "color": "#a8812d",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6082516f3c05520cc2cf8cecd17e4ce8667c459e",
+        "title": "e.g. GROUPLOVE \"Tongue Tied\"",
+        "trackId": "0GO8y8jQk1PkHzS31d699N"
+      },
+      "elementId": "item343",
+      "href": "https://everynoise.com/engenremap-laindie.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item48",
   "href": "https://everynoise.com/artistprofile.html?id=4TgyUzoXH8qQjMZftjsTuo",
-  "id": "4TgyUzoXH8qQjMZftjsTuo",
+  "spotifyId": "4TgyUzoXH8qQjMZftjsTuo",
+  "itunesId": null,
   "genres": [
-    "dungeonsynth",
-    "ukrainianblackmetal"
+    {
+      "genreName": "dungeon synth",
+      "positioning": {
+        "top": 13267,
+        "left": 145
+      },
+      "style": {
+        "color": "#6e86c2",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d2b61c369dea027de776f2e6856892ee0749912d",
+        "title": "e.g. Draped in Shadows \"Arrival of the Hunted\"",
+        "trackId": "6Xm95TTEJABNspohluk20m"
+      },
+      "elementId": "item2790",
+      "href": "https://everynoise.com/engenremap-dungeonsynth.html"
+    },
+    {
+      "genreName": "ukrainian black metal",
+      "positioning": {
+        "top": 9500,
+        "left": 64
+      },
+      "style": {
+        "color": "#b657a8",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/37275338f98ea4b83f546615f4158a1075f2ad1d",
+        "title": "e.g. Dead Christ Cult \"Я Син України\"",
+        "trackId": "0L7aLtIa1MV6KykW4mr12b"
+      },
+      "elementId": "item4684",
+      "href": "https://everynoise.com/engenremap-ukrainianblackmetal.html"
+    }
   ]
 }

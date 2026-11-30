@@ -15,9 +15,44 @@
   },
   "elementId": "item160",
   "href": "https://everynoise.com/artistprofile.html?id=34iizXl7oXappF8Fpl27ST",
-  "id": "34iizXl7oXappF8Fpl27ST",
+  "spotifyId": "34iizXl7oXappF8Fpl27ST",
+  "itunesId": null,
   "genres": [
-    "modernbluesrock",
-    "memphisindie"
+    {
+      "genreName": "modern blues rock",
+      "positioning": {
+        "top": 11442,
+        "left": 484
+      },
+      "style": {
+        "color": "#b67324",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6da5342d447bb2bbf372cf64d8f321d6e8e0c72d",
+        "title": "e.g. The Stone Foxes \"I'm A King Bee\"",
+        "trackId": "01RPOnIW38TuFv0CvHdVmz"
+      },
+      "elementId": "item330",
+      "href": "https://everynoise.com/engenremap-modernbluesrock.html"
+    },
+    {
+      "genreName": "memphis indie",
+      "positioning": {
+        "top": 10993,
+        "left": 384
+      },
+      "style": {
+        "color": "#ad7734",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f210e756306ed806fc319e86aaefc08dcf939b46",
+        "title": "e.g. Reigning Sound \"Stormy Weather\"",
+        "trackId": "1g0M6MolOlyTNpkmrpFN4w"
+      },
+      "elementId": "item3980",
+      "href": "https://everynoise.com/engenremap-memphisindie.html"
+    }
   ]
 }

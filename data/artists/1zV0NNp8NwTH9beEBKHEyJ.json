@@ -15,9 +15,44 @@
   },
   "elementId": "item164",
   "href": "https://everynoise.com/artistprofile.html?id=1zV0NNp8NwTH9beEBKHEyJ",
-  "id": "1zV0NNp8NwTH9beEBKHEyJ",
+  "spotifyId": "1zV0NNp8NwTH9beEBKHEyJ",
+  "itunesId": null,
   "genres": [
-    "afghanpop",
-    "tajikpop"
+    {
+      "genreName": "afghan pop",
+      "positioning": {
+        "top": 12476,
+        "left": 808
+      },
+      "style": {
+        "color": "#b87b15",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/48994a8155e39631c16d978dffefdfbe1cafbdde",
+        "title": "e.g. Ajmal Zahin \"Khalona\"",
+        "trackId": "51N4fhSLVjuHjWgKJDB8I3"
+      },
+      "elementId": "item1195",
+      "href": "https://everynoise.com/engenremap-afghanpop.html"
+    },
+    {
+      "genreName": "tajik pop",
+      "positioning": {
+        "top": 7582,
+        "left": 872
+      },
+      "style": {
+        "color": "#b28607",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c90a21848af379a5498a5bbfee543af14d32a9fe",
+        "title": "e.g. Nigina Amonqulova \"Chadar Mashi\"",
+        "trackId": "1I2KCtzZSIuQdxGJXkuQup"
+      },
+      "elementId": "item5228",
+      "href": "https://everynoise.com/engenremap-tajikpop.html"
+    }
   ]
 }

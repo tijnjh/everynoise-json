@@ -15,10 +15,62 @@
   },
   "elementId": "item234",
   "href": "https://everynoise.com/artistprofile.html?id=1W8O3VMkoLKHlnPtojVU8l",
-  "id": "1W8O3VMkoLKHlnPtojVU8l",
+  "spotifyId": "1W8O3VMkoLKHlnPtojVU8l",
+  "itunesId": null,
   "genres": [
-    "modernbollywood",
-    "sufi",
-    "marathipop"
+    {
+      "genreName": "modern bollywood",
+      "positioning": {
+        "top": 8901,
+        "left": 783
+      },
+      "style": {
+        "color": "#a68308",
+        "fontSize": "119%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/330e51578b83cabf38fdffb11d7308bc86bad29a",
+        "title": "e.g. Amaal Mallik \"Soch Na Sake\"",
+        "trackId": "6mTvwBzWTGDOVeCNQEqtOE"
+      },
+      "elementId": "item35",
+      "href": "https://everynoise.com/engenremap-modernbollywood.html"
+    },
+    {
+      "genreName": "sufi",
+      "positioning": {
+        "top": 12872,
+        "left": 731
+      },
+      "style": {
+        "color": "#9b8010",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/723158708c1b681c5c7e13df9a6e067d0eb1c5b5",
+        "title": "e.g. Abida Parveen \"Chaap Tilak\"",
+        "trackId": "2mVqfKbKGmxVXlVswhlI5T"
+      },
+      "elementId": "item416",
+      "href": "https://everynoise.com/engenremap-sufi.html"
+    },
+    {
+      "genreName": "marathi pop",
+      "positioning": {
+        "top": 10873,
+        "left": 872
+      },
+      "style": {
+        "color": "#9f8305",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/704d2ee8e0060629f0d1d9c8131507d077c0fdd3",
+        "title": "e.g. Amitraj \"Tola Tola\"",
+        "trackId": "7FjnFOfObgTCHsfrSVEfQO"
+      },
+      "elementId": "item1712",
+      "href": "https://everynoise.com/engenremap-marathipop.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item11",
   "href": "https://everynoise.com/artistprofile.html?id=5eZt3BjzxKJPAVm0OJX0Ar",
-  "id": "5eZt3BjzxKJPAVm0OJX0Ar",
+  "spotifyId": "5eZt3BjzxKJPAVm0OJX0Ar",
+  "itunesId": null,
   "genres": [
-    "musicapotosina",
-    "cumbiaeditada"
+    {
+      "genreName": "musica potosina",
+      "positioning": {
+        "top": 12562,
+        "left": 1081
+      },
+      "style": {
+        "color": "#b48808",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7d3763e354ccdc440ca857789976298853748a95",
+        "title": "e.g. Los Halcones De San Luis \"Que Al Cabo Y Que\"",
+        "trackId": "28y67ZTqtwa7BrRc5sPeaq"
+      },
+      "elementId": "item1893",
+      "href": "https://everynoise.com/engenremap-musicapotosina.html"
+    },
+    {
+      "genreName": "cumbia editada",
+      "positioning": {
+        "top": 2594,
+        "left": 1203
+      },
+      "style": {
+        "color": "#aa9236",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/eb95039f3b46290a1628d4248d6c096ec2268874",
+        "title": "e.g. Wepas \"Fuiste Mi Gran Amor\"",
+        "trackId": "2McAKFYLWYxIyPCoqAcagE"
+      },
+      "elementId": "item2589",
+      "href": "https://everynoise.com/engenremap-cumbiaeditada.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item103",
   "href": "https://everynoise.com/artistprofile.html?id=2aMQh6qRTdDzSjWWT8SDUJ",
-  "id": "2aMQh6qRTdDzSjWWT8SDUJ",
+  "spotifyId": "2aMQh6qRTdDzSjWWT8SDUJ",
+  "itunesId": 1752539588,
   "genres": [
-    "melodicmetal",
-    "swedishheavymetal"
+    {
+      "genreName": "melodic metal",
+      "positioning": {
+        "top": 4562,
+        "left": 187
+      },
+      "style": {
+        "color": "#db5e17",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f648aa7336ad4684af910a5d59baed2c4babf339",
+        "title": "e.g. Veonity \"Altar of Power\"",
+        "trackId": "0VwzxtkLcWVsFwdLSHfHfX"
+      },
+      "elementId": "item1503",
+      "href": "https://everynoise.com/engenremap-melodicmetal.html"
+    },
+    {
+      "genreName": "swedish heavy metal",
+      "positioning": {
+        "top": 5777,
+        "left": 218
+      },
+      "style": {
+        "color": "#e05920",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cfb1cfbcc213765543ab1fac512d6abd01632735",
+        "title": "e.g. Air Raid \"Entering the Zone Zero\"",
+        "trackId": "4U3ZldRN77YHc23gx7sW9c"
+      },
+      "elementId": "item2562",
+      "href": "https://everynoise.com/engenremap-swedishheavymetal.html"
+    }
   ]
 }

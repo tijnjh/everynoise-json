@@ -15,9 +15,44 @@
   },
   "elementId": "item81",
   "href": "https://everynoise.com/artistprofile.html?id=3U1HJVYm4Z3G59ldoODMmA",
-  "id": "3U1HJVYm4Z3G59ldoODMmA",
+  "spotifyId": "3U1HJVYm4Z3G59ldoODMmA",
+  "itunesId": null,
   "genres": [
-    "countryquebecois",
-    "newbrunswickindie"
+    {
+      "genreName": "country quebecois",
+      "positioning": {
+        "top": 10552,
+        "left": 615
+      },
+      "style": {
+        "color": "#928f05",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4ee16beb7b74787a30f05727cf8b2a8390b85609",
+        "title": "e.g. Véronique Labbé \"Fermez les Honky Tonks\"",
+        "trackId": "7x3vsh68CUYueJMPfj46HA"
+      },
+      "elementId": "item2840",
+      "href": "https://everynoise.com/engenremap-countryquebecois.html"
+    },
+    {
+      "genreName": "new brunswick indie",
+      "positioning": {
+        "top": 11808,
+        "left": 571
+      },
+      "style": {
+        "color": "#8d8b1d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6cd98a551f55034f7e8447da71f3b8d15c19ca04",
+        "title": "e.g. Les Hay Babies \"Fil de téléphone\"",
+        "trackId": "2Szm55IWCjLF1Z4EGBKkSP"
+      },
+      "elementId": "item5508",
+      "href": "https://everynoise.com/engenremap-newbrunswickindie.html"
+    }
   ]
 }

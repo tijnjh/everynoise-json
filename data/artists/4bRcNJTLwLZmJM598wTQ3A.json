@@ -15,10 +15,62 @@
   },
   "elementId": "item34",
   "href": "https://everynoise.com/artistprofile.html?id=4bRcNJTLwLZmJM598wTQ3A",
-  "id": "4bRcNJTLwLZmJM598wTQ3A",
+  "spotifyId": "4bRcNJTLwLZmJM598wTQ3A",
+  "itunesId": null,
   "genres": [
-    "baroque",
-    "germanbaroque",
-    "classicalguitar"
+    {
+      "genreName": "baroque",
+      "positioning": {
+        "top": 20573,
+        "left": 394
+      },
+      "style": {
+        "color": "#2ba479",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1fdcd5a816088700d4180db1f57c68cdcbdb2a3b",
+        "title": "e.g. Giovanni Legrenzi \"Lumi, potete piangere\"",
+        "trackId": "6b68ZFSmSx94TfV3K6kDie"
+      },
+      "elementId": "item488",
+      "href": "https://everynoise.com/engenremap-baroque.html"
+    },
+    {
+      "genreName": "german baroque",
+      "positioning": {
+        "top": 20702,
+        "left": 406
+      },
+      "style": {
+        "color": "#2ca488",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/18c61a61ce430b63c4797ca74039c3a06f7628c7",
+        "title": "e.g. Johann Gottlieb Graun \"Concerto a violono e viola da gamba in C Minor, GraunWV A:XIII:3: III. Allegro\"",
+        "trackId": "4jLINyOktrkrajW6xBk1Yu"
+      },
+      "elementId": "item726",
+      "href": "https://everynoise.com/engenremap-germanbaroque.html"
+    },
+    {
+      "genreName": "classical guitar",
+      "positioning": {
+        "top": 21946,
+        "left": 866
+      },
+      "style": {
+        "color": "#20acd0",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cf6bf593f1e19427f785571ca08c55dc15b3e5c3",
+        "title": "e.g. Lorenzo Micheli \"Romanza\"",
+        "trackId": "1ezqle0CLSBPjjZcjKhFuh"
+      },
+      "elementId": "item2729",
+      "href": "https://everynoise.com/engenremap-classicalguitar.html"
+    }
   ]
 }

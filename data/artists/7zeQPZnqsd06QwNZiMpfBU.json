@@ -15,9 +15,44 @@
   },
   "elementId": "item100",
   "href": "https://everynoise.com/artistprofile.html?id=7zeQPZnqsd06QwNZiMpfBU",
-  "id": "7zeQPZnqsd06QwNZiMpfBU",
+  "spotifyId": "7zeQPZnqsd06QwNZiMpfBU",
+  "itunesId": null,
   "genres": [
-    "appalachianfolk",
-    "stringband"
+    {
+      "genreName": "appalachian folk",
+      "positioning": {
+        "top": 19095,
+        "left": 957
+      },
+      "style": {
+        "color": "#529820",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/33b4e571ff0ef7f3ccc0f85b2ed4033572389ee4",
+        "title": "e.g. Frank Proffitt \"Going Across the Mountain\"",
+        "trackId": "3akEzCj6bZtwG4LDKPWgCF"
+      },
+      "elementId": "item3707",
+      "href": "https://everynoise.com/engenremap-appalachianfolk.html"
+    },
+    {
+      "genreName": "string band",
+      "positioning": {
+        "top": 15951,
+        "left": 849
+      },
+      "style": {
+        "color": "#6f9a32",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/674dbe8dd763c26ede6e81d96730b7159f627658",
+        "title": "e.g. Chance McCoy & The Appalachian String Band \"Gospel Plow\"",
+        "trackId": "0hUZgmSn4b0cviQjl2tqAN"
+      },
+      "elementId": "item4394",
+      "href": "https://everynoise.com/engenremap-stringband.html"
+    }
   ]
 }

@@ -15,10 +15,62 @@
   },
   "elementId": "item35",
   "href": "https://everynoise.com/artistprofile.html?id=3yg8VEfEzpr8T9NkiEsycS",
-  "id": "3yg8VEfEzpr8T9NkiEsycS",
+  "spotifyId": "3yg8VEfEzpr8T9NkiEsycS",
+  "itunesId": 737950640,
   "genres": [
-    "indiesoul",
-    "indiejazz",
-    "lofihouse"
+    {
+      "genreName": "indie soul",
+      "positioning": {
+        "top": 7210,
+        "left": 949
+      },
+      "style": {
+        "color": "#928d4a",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/632d6c82c76df12239b31e81936f7ca316a3d45b",
+        "title": "e.g. Tom Misch \"It Runs Through Me\"",
+        "trackId": "0vMctOnb4YNIvbqgkbWNDy"
+      },
+      "elementId": "item186",
+      "href": "https://everynoise.com/engenremap-indiesoul.html"
+    },
+    {
+      "genreName": "indie jazz",
+      "positioning": {
+        "top": 9468,
+        "left": 868
+      },
+      "style": {
+        "color": "#898c79",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4d0f70c99316d90aa824a680604e0d07ed86a685",
+        "title": "e.g. Makaya McCraven \"Autumn In New York\"",
+        "trackId": "2G6rigRT2zK9yV2Xkbopnn"
+      },
+      "elementId": "item1378",
+      "href": "https://everynoise.com/engenremap-indiejazz.html"
+    },
+    {
+      "genreName": "lo-fi house",
+      "positioning": {
+        "top": 2703,
+        "left": 1139
+      },
+      "style": {
+        "color": "#ad89b2",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e43cfca7ec58ad359bb1e8d4caa8a9e4a522a784",
+        "title": "e.g. Route 8 \"Relaxed\"",
+        "trackId": "3WeBHZ8z5YVdyDojUAARjs"
+      },
+      "elementId": "item1552",
+      "href": "https://everynoise.com/engenremap-lofihouse.html"
+    }
   ]
 }

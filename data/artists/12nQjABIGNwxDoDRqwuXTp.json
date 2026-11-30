@@ -15,10 +15,62 @@
   },
   "elementId": "item43",
   "href": "https://everynoise.com/artistprofile.html?id=12nQjABIGNwxDoDRqwuXTp",
-  "id": "12nQjABIGNwxDoDRqwuXTp",
+  "spotifyId": "12nQjABIGNwxDoDRqwuXTp",
+  "itunesId": null,
   "genres": [
-    "rockandaluz",
-    "italianprogressiverock",
-    "spanishprog"
+    {
+      "genreName": "rock andaluz",
+      "positioning": {
+        "top": 10628,
+        "left": 650
+      },
+      "style": {
+        "color": "#b67a0f",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f0326fa645f4ab00b3302cf143f5dd4ff72becad",
+        "title": "e.g. MARTIRES DEL COMPAS \"Colores\"",
+        "trackId": "7DuGsuSO82wJJLSrVS1Mqe"
+      },
+      "elementId": "item1595",
+      "href": "https://everynoise.com/engenremap-rockandaluz.html"
+    },
+    {
+      "genreName": "italian progressive rock",
+      "positioning": {
+        "top": 13676,
+        "left": 420
+      },
+      "style": {
+        "color": "#898748",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/37afba02946e328f1bcf507ee34db8ecfc2d36b5",
+        "title": "e.g. Latte E Miele \"Menestrello\"",
+        "trackId": "4j4JFpQ7dHBQyYt1cF1fws"
+      },
+      "elementId": "item2773",
+      "href": "https://everynoise.com/engenremap-italianprogressiverock.html"
+    },
+    {
+      "genreName": "spanish prog",
+      "positioning": {
+        "top": 13096,
+        "left": 479
+      },
+      "style": {
+        "color": "#9d8024",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d85d0f922473f49ea29141f0bf8f8aa0936ed0ad",
+        "title": "e.g. Gualberto \"Terraplén (feat. Enrique Morente)\"",
+        "trackId": "7oiMqZxCPoejdiNICTXOP8"
+      },
+      "elementId": "item3948",
+      "href": "https://everynoise.com/engenremap-spanishprog.html"
+    }
   ]
 }

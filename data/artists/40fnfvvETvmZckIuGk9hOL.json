@@ -15,9 +15,44 @@
   },
   "elementId": "item86",
   "href": "https://everynoise.com/artistprofile.html?id=40fnfvvETvmZckIuGk9hOL",
-  "id": "40fnfvvETvmZckIuGk9hOL",
+  "spotifyId": "40fnfvvETvmZckIuGk9hOL",
+  "itunesId": null,
   "genres": [
-    "latinfunk",
-    "indiecordoba"
+    {
+      "genreName": "latin funk",
+      "positioning": {
+        "top": 7459,
+        "left": 984
+      },
+      "style": {
+        "color": "#ad7c27",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/78e2c1a013641970b7983569edd6ed4435346588",
+        "title": "e.g. Papanegro \"Wokman\"",
+        "trackId": "0TPQWYK1iElqqSusi4tBSA"
+      },
+      "elementId": "item2007",
+      "href": "https://everynoise.com/engenremap-latinfunk.html"
+    },
+    {
+      "genreName": "indie cordoba",
+      "positioning": {
+        "top": 10538,
+        "left": 772
+      },
+      "style": {
+        "color": "#8e9018",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9760dd8c005c6d41e0961177e0a2ca4bfd301a9c",
+        "title": "e.g. TOCH \"Milonga del Mar\"",
+        "trackId": "0ykjgDytqNVP2VXACJR5xr"
+      },
+      "elementId": "item2753",
+      "href": "https://everynoise.com/engenremap-indiecordoba.html"
+    }
   ]
 }

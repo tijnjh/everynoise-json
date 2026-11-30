@@ -15,9 +15,44 @@
   },
   "elementId": "item5",
   "href": "https://everynoise.com/artistprofile.html?id=27M9shmwhIjRo7WntpT9Rp",
-  "id": "27M9shmwhIjRo7WntpT9Rp",
+  "spotifyId": "27M9shmwhIjRo7WntpT9Rp",
+  "itunesId": 108696785,
   "genres": [
-    "folkpunk",
-    "acousticrock"
+    {
+      "genreName": "folk punk",
+      "positioning": {
+        "top": 12909,
+        "left": 581
+      },
+      "style": {
+        "color": "#99800d",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/83d2ea614b844c7b93e8fc669876fd6cd9cc4615",
+        "title": "e.g. Mischief Brew \"Coffee, God, And Cigarettes\"",
+        "trackId": "0SQmgir2AkvVKa3snPcn2z"
+      },
+      "elementId": "item1196",
+      "href": "https://everynoise.com/engenremap-folkpunk.html"
+    },
+    {
+      "genreName": "acoustic rock",
+      "positioning": {
+        "top": 13700,
+        "left": 624
+      },
+      "style": {
+        "color": "#8b8b41",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fd7b36550ae408d09076675fb4e0096d51254706",
+        "title": "e.g. Scorpios \"Lifer\"",
+        "trackId": "0ubdyjIX6nWhNl8IEBGkA0"
+      },
+      "elementId": "item1804",
+      "href": "https://everynoise.com/engenremap-acousticrock.html"
+    }
   ]
 }

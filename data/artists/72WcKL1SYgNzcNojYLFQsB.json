@@ -15,9 +15,44 @@
   },
   "elementId": "item3",
   "href": "https://everynoise.com/artistprofile.html?id=72WcKL1SYgNzcNojYLFQsB",
-  "id": "72WcKL1SYgNzcNojYLFQsB",
+  "spotifyId": "72WcKL1SYgNzcNojYLFQsB",
+  "itunesId": 383304301,
   "genres": [
-    "popping",
-    "purplesound"
+    {
+      "genreName": "popping",
+      "positioning": {
+        "top": 4267,
+        "left": 1146
+      },
+      "style": {
+        "color": "#a77a31",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6e44403c6799fb2d667a2d9e70177af7df584b0d",
+        "title": "e.g. Kay-Bee \"Kali (feat. Tinman)\"",
+        "trackId": "6CtKf7zJKvJjg00mUJWjFN"
+      },
+      "elementId": "item1986",
+      "href": "https://everynoise.com/engenremap-popping.html"
+    },
+    {
+      "genreName": "purple sound",
+      "positioning": {
+        "top": 3054,
+        "left": 933
+      },
+      "style": {
+        "color": "#ae8b85",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/87e7b6625909b6651690cf74c78a22cf818da5de",
+        "title": "e.g. Joker \"Midnight - Bassnectar Remix\"",
+        "trackId": "6FOW4afZzzl8eqNKnvNTsV"
+      },
+      "elementId": "item4175",
+      "href": "https://everynoise.com/engenremap-purplesound.html"
+    }
   ]
 }

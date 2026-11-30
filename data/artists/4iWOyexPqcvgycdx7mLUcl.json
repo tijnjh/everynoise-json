@@ -15,10 +15,62 @@
   },
   "elementId": "item65",
   "href": "https://everynoise.com/artistprofile.html?id=4iWOyexPqcvgycdx7mLUcl",
-  "id": "4iWOyexPqcvgycdx7mLUcl",
+  "spotifyId": "4iWOyexPqcvgycdx7mLUcl",
+  "itunesId": null,
   "genres": [
-    "crankwave",
-    "ukpostpunkrevival",
-    "londonindie"
+    {
+      "genreName": "crank wave",
+      "positioning": {
+        "top": 7423,
+        "left": 466
+      },
+      "style": {
+        "color": "#ba7449",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ed29cf8b3c43e352168516177322c98fc035c04c",
+        "title": "e.g. Squid \"Swing (In A Dream)\"",
+        "trackId": "3L7aQYaKfELkdsoMUAv8zN"
+      },
+      "elementId": "item1035",
+      "href": "https://everynoise.com/engenremap-crankwave.html"
+    },
+    {
+      "genreName": "uk post-punk revival",
+      "positioning": {
+        "top": 6468,
+        "left": 431
+      },
+      "style": {
+        "color": "#c47046",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2d4594d2571d39e73f36720e80e1d3b93d9b1f5b",
+        "title": "e.g. Egyptian Blue \"Nylon Wire\"",
+        "trackId": "2RJ09beMYDH7bup3cw95NA"
+      },
+      "elementId": "item2162",
+      "href": "https://everynoise.com/engenremap-ukpostpunkrevival.html"
+    },
+    {
+      "genreName": "london indie",
+      "positioning": {
+        "top": 7866,
+        "left": 506
+      },
+      "style": {
+        "color": "#a78220",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4a9e9651f00a874c5ec9965d3aef6fc5409ab73e",
+        "title": "e.g. The Big Moon \"Your Light\"",
+        "trackId": "1oA9hE3IxT8moluIvq9Uc8"
+      },
+      "elementId": "item2656",
+      "href": "https://everynoise.com/engenremap-londonindie.html"
+    }
   ]
 }

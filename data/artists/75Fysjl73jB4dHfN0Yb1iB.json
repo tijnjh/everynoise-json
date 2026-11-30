@@ -15,9 +15,44 @@
   },
   "elementId": "item127",
   "href": "https://everynoise.com/artistprofile.html?id=75Fysjl73jB4dHfN0Yb1iB",
-  "id": "75Fysjl73jB4dHfN0Yb1iB",
+  "spotifyId": "75Fysjl73jB4dHfN0Yb1iB",
+  "itunesId": null,
   "genres": [
-    "modernblues",
-    "britishblues"
+    {
+      "genreName": "modern blues",
+      "positioning": {
+        "top": 12338,
+        "left": 703
+      },
+      "style": {
+        "color": "#9f7d21",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/61c77b7511b425011035164f239e10a1f3393daa",
+        "title": "e.g. Ana Popovic \"Slow Dance\"",
+        "trackId": "1GwzJMfSqoNDptZA5GHKqp"
+      },
+      "elementId": "item785",
+      "href": "https://everynoise.com/engenremap-modernblues.html"
+    },
+    {
+      "genreName": "british blues",
+      "positioning": {
+        "top": 12154,
+        "left": 586
+      },
+      "style": {
+        "color": "#a27824",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7158555616ff08c18b474500d258817bde01c08b",
+        "title": "e.g. Savoy Brown \"Hellbound Train\"",
+        "trackId": "3IPpgcViKQ2E81XgMnT3yw"
+      },
+      "elementId": "item795",
+      "href": "https://everynoise.com/engenremap-britishblues.html"
+    }
   ]
 }

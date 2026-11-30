@@ -15,9 +15,44 @@
   },
   "elementId": "item49",
   "href": "https://everynoise.com/artistprofile.html?id=2y3cNK7s1jzciV78v3Xei3",
-  "id": "2y3cNK7s1jzciV78v3Xei3",
+  "spotifyId": "2y3cNK7s1jzciV78v3Xei3",
+  "itunesId": null,
   "genres": [
-    "westcoastflow",
-    "sandiegorap"
+    {
+      "genreName": "westcoast flow",
+      "positioning": {
+        "top": 8433,
+        "left": 1134
+      },
+      "style": {
+        "color": "#8e9401",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c31e3bc751409495942e80fcd867111544707f06",
+        "title": "e.g. 1takeocho \"LA Life\"",
+        "trackId": "4rGTobl1lh2sUGVEI0N4nI"
+      },
+      "elementId": "item1095",
+      "href": "https://everynoise.com/engenremap-westcoastflow.html"
+    },
+    {
+      "genreName": "san diego rap",
+      "positioning": {
+        "top": 8164,
+        "left": 1097
+      },
+      "style": {
+        "color": "#a58403",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6cf3488c3f6b18e7c7d6dba043f8c32d93457be5",
+        "title": "e.g. Big June \"Piruin\"",
+        "trackId": "5tUruu0oBvwvv8pFm1NQUp"
+      },
+      "elementId": "item2191",
+      "href": "https://everynoise.com/engenremap-sandiegorap.html"
+    }
   ]
 }

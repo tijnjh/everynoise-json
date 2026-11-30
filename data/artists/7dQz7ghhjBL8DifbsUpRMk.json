@@ -15,9 +15,44 @@
   },
   "elementId": "item18",
   "href": "https://everynoise.com/artistprofile.html?id=7dQz7ghhjBL8DifbsUpRMk",
-  "id": "7dQz7ghhjBL8DifbsUpRMk",
+  "spotifyId": "7dQz7ghhjBL8DifbsUpRMk",
+  "itunesId": 405914997,
   "genres": [
-    "papuri",
-    "pinoypraise"
+    {
+      "genreName": "papuri",
+      "positioning": {
+        "top": 12130,
+        "left": 466
+      },
+      "style": {
+        "color": "#78950f",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5f5d4f101bcb662dc2bedbb28aecb3d159413dd9",
+        "title": "e.g. Rommel Guevara \"Napakabuti Mo (Live)\"",
+        "trackId": "3ky6qMODPBohCG0n4b6SaY"
+      },
+      "elementId": "item2102",
+      "href": "https://everynoise.com/engenremap-papuri.html"
+    },
+    {
+      "genreName": "pinoy praise",
+      "positioning": {
+        "top": 12240,
+        "left": 443
+      },
+      "style": {
+        "color": "#74980b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e8a44a56d07628ea16ba1fb89c94a8099c186baa",
+        "title": "e.g. Jayson Fernandez \"Purihin Ka Ng Aking Luha\"",
+        "trackId": "1oyQ838I2uQd3eEKocX09D"
+      },
+      "elementId": "item3333",
+      "href": "https://everynoise.com/engenremap-pinoypraise.html"
+    }
   ]
 }

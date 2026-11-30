@@ -15,9 +15,44 @@
   },
   "elementId": "item120",
   "href": "https://everynoise.com/artistprofile.html?id=5v5c1zBRKBwkDh4sQEHcMx",
-  "id": "5v5c1zBRKBwkDh4sQEHcMx",
+  "spotifyId": "5v5c1zBRKBwkDh4sQEHcMx",
+  "itunesId": null,
   "genres": [
-    "compositionalambient",
-    "ukrainianexperimental"
+    {
+      "genreName": "compositional ambient",
+      "positioning": {
+        "top": 20317,
+        "left": 366
+      },
+      "style": {
+        "color": "#29a5be",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cdf16706e57a63373e0969bf6b1de5a0cfa47550",
+        "title": "e.g. Jóhann Jóhannsson \"A Model of the Universe\"",
+        "trackId": "5ay0cvjtVAbMLOe8gTadFh"
+      },
+      "elementId": "item314",
+      "href": "https://everynoise.com/engenremap-compositionalambient.html"
+    },
+    {
+      "genreName": "ukrainian experimental",
+      "positioning": {
+        "top": 8521,
+        "left": 670
+      },
+      "style": {
+        "color": "#888bb6",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3323ddd321c4850a3c621762bf4ea31c898dd0b5",
+        "title": "e.g. Zavoloka \"Stezhka\"",
+        "trackId": "3NxcasG86BWXEFJNDbWGTx"
+      },
+      "elementId": "item4523",
+      "href": "https://everynoise.com/engenremap-ukrainianexperimental.html"
+    }
   ]
 }

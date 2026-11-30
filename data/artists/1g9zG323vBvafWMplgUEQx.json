@@ -15,9 +15,44 @@
   },
   "elementId": "item32",
   "href": "https://everynoise.com/artistprofile.html?id=1g9zG323vBvafWMplgUEQx",
-  "id": "1g9zG323vBvafWMplgUEQx",
+  "spotifyId": "1g9zG323vBvafWMplgUEQx",
+  "itunesId": 74995555,
   "genres": [
-    "jacoustic",
-    "japanesevocaljazz"
+    {
+      "genreName": "j-acoustic",
+      "positioning": {
+        "top": 12252,
+        "left": 639
+      },
+      "style": {
+        "color": "#82911e",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e7190bf01a499a2e58ab52a106b5ff0d52864a92",
+        "title": "e.g. Predawn \"紫陽花の庭\"",
+        "trackId": "6akOpGJcktIeKmtqK8LXdh"
+      },
+      "elementId": "item899",
+      "href": "https://everynoise.com/engenremap-jacoustic.html"
+    },
+    {
+      "genreName": "japanese vocal jazz",
+      "positioning": {
+        "top": 16927,
+        "left": 790
+      },
+      "style": {
+        "color": "#5a9a0e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c35e6eb36ea81212c258145a7af3f0206586b53d",
+        "title": "e.g. Keiko Lee \"あまく危険な香り\"",
+        "trackId": "20zUGh2zhpcSFm68IVA2Ti"
+      },
+      "elementId": "item3113",
+      "href": "https://everynoise.com/engenremap-japanesevocaljazz.html"
+    }
   ]
 }

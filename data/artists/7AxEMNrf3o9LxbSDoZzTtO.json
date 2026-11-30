@@ -15,9 +15,44 @@
   },
   "elementId": "item241",
   "href": "https://everynoise.com/artistprofile.html?id=7AxEMNrf3o9LxbSDoZzTtO",
-  "id": "7AxEMNrf3o9LxbSDoZzTtO",
+  "spotifyId": "7AxEMNrf3o9LxbSDoZzTtO",
+  "itunesId": null,
   "genres": [
-    "classicalperformance",
-    "harpsichord"
+    {
+      "genreName": "classical performance",
+      "positioning": {
+        "top": 21596,
+        "left": 362
+      },
+      "style": {
+        "color": "#279a7d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e64ae1b6e789c754036bfd2db6630fe93250b688",
+        "title": "e.g. René Jacobs \"Le Nozze di Figaro, K. 492: Sinfonia\"",
+        "trackId": "4rjnWmrSRqXVkFWdKMG3pV"
+      },
+      "elementId": "item2340",
+      "href": "https://everynoise.com/engenremap-classicalperformance.html"
+    },
+    {
+      "genreName": "harpsichord",
+      "positioning": {
+        "top": 18915,
+        "left": 400
+      },
+      "style": {
+        "color": "#409f7b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d9741c3431bc71e6ffebc89e03a6ae92c8c86859",
+        "title": "e.g. Richard Egarr \"Organ Concertos, Op. 4, Concerto No. 6 in B-Flat Major, HWV 294: I. Andante allegro\"",
+        "trackId": "2hRO0WN2Goxy4NWaQW58XB"
+      },
+      "elementId": "item2664",
+      "href": "https://everynoise.com/engenremap-harpsichord.html"
+    }
   ]
 }

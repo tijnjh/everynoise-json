@@ -15,9 +15,44 @@
   },
   "elementId": "item104",
   "href": "https://everynoise.com/artistprofile.html?id=5qqF66HxLRcWRhGsfY62qm",
-  "id": "5qqF66HxLRcWRhGsfY62qm",
+  "spotifyId": "5qqF66HxLRcWRhGsfY62qm",
+  "itunesId": null,
   "genres": [
-    "cumbiaecuatoriana",
-    "folkloreecuatoriano"
+    {
+      "genreName": "cumbia ecuatoriana",
+      "positioning": {
+        "top": 11754,
+        "left": 1062
+      },
+      "style": {
+        "color": "#9a9115",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/719e78becc181f8a390bd2a6ad9d198c32a28488",
+        "title": "e.g. Juanita Burbano \"Cuando Florezca El Amor\"",
+        "trackId": "4eAmRG2h8QPbsfq7zSJwTA"
+      },
+      "elementId": "item2137",
+      "href": "https://everynoise.com/engenremap-cumbiaecuatoriana.html"
+    },
+    {
+      "genreName": "folklore ecuatoriano",
+      "positioning": {
+        "top": 15517,
+        "left": 1126
+      },
+      "style": {
+        "color": "#6e9a1d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4b5190773075aaa9a2dc6b8aa819a789637ce1d0",
+        "title": "e.g. Melida Jaramillo \"Alma Lojana\"",
+        "trackId": "2i4KOnnbjjKt2u2r7PdKoo"
+      },
+      "elementId": "item2296",
+      "href": "https://everynoise.com/engenremap-folkloreecuatoriano.html"
+    }
   ]
 }

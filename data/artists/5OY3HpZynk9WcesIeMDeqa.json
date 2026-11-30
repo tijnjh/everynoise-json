@@ -15,9 +15,44 @@
   },
   "elementId": "item62",
   "href": "https://everynoise.com/artistprofile.html?id=5OY3HpZynk9WcesIeMDeqa",
-  "id": "5OY3HpZynk9WcesIeMDeqa",
+  "spotifyId": "5OY3HpZynk9WcesIeMDeqa",
+  "itunesId": null,
   "genres": [
-    "torontoindie",
-    "garagerockrevival"
+    {
+      "genreName": "toronto indie",
+      "positioning": {
+        "top": 9798,
+        "left": 443
+      },
+      "style": {
+        "color": "#998430",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d46b76a3887bc80ea67b6eeeb51c532405ba9f18",
+        "title": "e.g. The Beaches \"Blame Brett\"",
+        "trackId": "6twjuBZfRJIZnoHrghzWLk"
+      },
+      "elementId": "item987",
+      "href": "https://everynoise.com/engenremap-torontoindie.html"
+    },
+    {
+      "genreName": "garage rock revival",
+      "positioning": {
+        "top": 8493,
+        "left": 358
+      },
+      "style": {
+        "color": "#c86722",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cb001a47c4a06f5e3d9cd986e60fabd388efacfb",
+        "title": "e.g. Black Rebel Motorcycle Club \"Beat the Devil's Tattoo\"",
+        "trackId": "61OOEzfcJvTLHhFiLZOGRN"
+      },
+      "elementId": "item1244",
+      "href": "https://everynoise.com/engenremap-garagerockrevival.html"
+    }
   ]
 }

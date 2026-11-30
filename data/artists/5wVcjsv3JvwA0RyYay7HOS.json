@@ -15,9 +15,44 @@
   },
   "elementId": "item22",
   "href": "https://everynoise.com/artistprofile.html?id=5wVcjsv3JvwA0RyYay7HOS",
-  "id": "5wVcjsv3JvwA0RyYay7HOS",
+  "spotifyId": "5wVcjsv3JvwA0RyYay7HOS",
+  "itunesId": null,
   "genres": [
-    "turkishinstrumental",
-    "baglama"
+    {
+      "genreName": "turkish instrumental",
+      "positioning": {
+        "top": 14700,
+        "left": 554
+      },
+      "style": {
+        "color": "#749981",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b03198ec1171eb7668b3c65bbd437c7120de1c69",
+        "title": "e.g. Tolga Sunter \"Dilek Taşı\"",
+        "trackId": "2w894u0meEcy2wT6xe8hzg"
+      },
+      "elementId": "item1501",
+      "href": "https://everynoise.com/engenremap-turkishinstrumental.html"
+    },
+    {
+      "genreName": "baglama",
+      "positioning": {
+        "top": 16699,
+        "left": 718
+      },
+      "style": {
+        "color": "#6f9822",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/825252ac370846dd8c2d1f104705501095cdf79a",
+        "title": "e.g. Cem Dogan \"Melullenme Deli Gönül\"",
+        "trackId": "7u0qjqm3CvAd713hCnEniw"
+      },
+      "elementId": "item2219",
+      "href": "https://everynoise.com/engenremap-baglama.html"
+    }
   ]
 }

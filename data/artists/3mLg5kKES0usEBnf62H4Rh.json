@@ -15,10 +15,62 @@
   },
   "elementId": "item3",
   "href": "https://everynoise.com/artistprofile.html?id=3mLg5kKES0usEBnf62H4Rh",
-  "id": "3mLg5kKES0usEBnf62H4Rh",
+  "spotifyId": "3mLg5kKES0usEBnf62H4Rh",
+  "itunesId": 1456032678,
   "genres": [
-    "huaynopopular",
-    "musicaayacuchana",
-    "bandaperuana"
+    {
+      "genreName": "huayno popular",
+      "positioning": {
+        "top": 13287,
+        "left": 911
+      },
+      "style": {
+        "color": "#bd8d04",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c3ac1d1fa1aa2394b377e5e36bfb27a4b2ac34bc",
+        "title": "e.g. Los Pukas Del Perú \"Agua del Olvido\"",
+        "trackId": "4KgJgPeNyJhEU888Nw9Qtp"
+      },
+      "elementId": "item2856",
+      "href": "https://everynoise.com/engenremap-huaynopopular.html"
+    },
+    {
+      "genreName": "musica ayacuchana",
+      "positioning": {
+        "top": 14168,
+        "left": 1007
+      },
+      "style": {
+        "color": "#a3900a",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/dfedeb6180c4a140957d478113dd471dc9addc6c",
+        "title": "e.g. Trio Ayacucho \"Adiós Pueblo De Ayacucho\"",
+        "trackId": "43qqoWGmOa8UAXJZtScAfe"
+      },
+      "elementId": "item2969",
+      "href": "https://everynoise.com/engenremap-musicaayacuchana.html"
+    },
+    {
+      "genreName": "banda peruana",
+      "positioning": {
+        "top": 13603,
+        "left": 925
+      },
+      "style": {
+        "color": "#ae862a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fdadb477ff5e44fcf3d6d24939acaced7e21be7e",
+        "title": "e.g. Santa Cecilia de Catac \"Interesada\"",
+        "trackId": "4QW00vEmTfYiuyByEgEsdQ"
+      },
+      "elementId": "item4335",
+      "href": "https://everynoise.com/engenremap-bandaperuana.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item56",
   "href": "https://everynoise.com/artistprofile.html?id=23TIk45a0EumQgVir5CgS7",
-  "id": "23TIk45a0EumQgVir5CgS7",
+  "spotifyId": "23TIk45a0EumQgVir5CgS7",
+  "itunesId": null,
   "genres": [
-    "deepsmoothjazz",
-    "jazzflute"
+    {
+      "genreName": "deep smooth jazz",
+      "positioning": {
+        "top": 8088,
+        "left": 941
+      },
+      "style": {
+        "color": "#929481",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/af7ad2c55441aef76845a9499613598391b0a2ed",
+        "title": "e.g. Nate Harasim \"Love's Taken Over\"",
+        "trackId": "1rP7abCi6jOI1ZU7CmNKAo"
+      },
+      "elementId": "item2593",
+      "href": "https://everynoise.com/engenremap-deepsmoothjazz.html"
+    },
+    {
+      "genreName": "jazz flute",
+      "positioning": {
+        "top": 17780,
+        "left": 939
+      },
+      "style": {
+        "color": "#599659",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7e933299a5162082cc881382cb3609230ec1cac8",
+        "title": "e.g. Herbie Mann \"Comin' Home Baby\"",
+        "trackId": "6OH7UCFY7SEJxxQkaYfAv8"
+      },
+      "elementId": "item4762",
+      "href": "https://everynoise.com/engenremap-jazzflute.html"
+    }
   ]
 }

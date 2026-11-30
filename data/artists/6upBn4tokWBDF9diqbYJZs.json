@@ -15,11 +15,80 @@
   },
   "elementId": "item102",
   "href": "https://everynoise.com/artistprofile.html?id=6upBn4tokWBDF9diqbYJZs",
-  "id": "6upBn4tokWBDF9diqbYJZs",
+  "spotifyId": "6upBn4tokWBDF9diqbYJZs",
+  "itunesId": 62488809,
   "genres": [
-    "21stcenturyclassical",
-    "american21stcenturyclassical",
-    "classicalpercussion",
-    "experimentalpercussion"
+    {
+      "genreName": "21st century classical",
+      "positioning": {
+        "top": 21303,
+        "left": 272
+      },
+      "style": {
+        "color": "#219b79",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8bdd921b862a94ac918984e3eb71710d036b2e0f",
+        "title": "e.g. Thomas Adès \"Arcadiana, Op. 12: VI. O Albion\"",
+        "trackId": "5qU2ayuH27qR9pN8YzzOo4"
+      },
+      "elementId": "item2382",
+      "href": "https://everynoise.com/engenremap-21stcenturyclassical.html"
+    },
+    {
+      "genreName": "american 21st century classical",
+      "positioning": {
+        "top": 20809,
+        "left": 310
+      },
+      "style": {
+        "color": "#29a080",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0d0e7c5442fe91032f5dfb484e68d4bed73f4359",
+        "title": "e.g. Caroline Shaw \"Partita for 8 Singers: 3. Courante\"",
+        "trackId": "2wOAeV7IE1vxJDn6LsaywO"
+      },
+      "elementId": "item3876",
+      "href": "https://everynoise.com/engenremap-american21stcenturyclassical.html"
+    },
+    {
+      "genreName": "classical percussion",
+      "positioning": {
+        "top": 19170,
+        "left": 677
+      },
+      "style": {
+        "color": "#34a0aa",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f45d44a6e29e53fadd6cda467a689d24c9f21439",
+        "title": "e.g. Chin Cheng Lin \"Cappuccino Lovely: No. 2. Milk\"",
+        "trackId": "0c0JQue8R16oT72mDIPmFk"
+      },
+      "elementId": "item5649",
+      "href": "https://everynoise.com/engenremap-classicalpercussion.html"
+    },
+    {
+      "genreName": "experimental percussion",
+      "positioning": {
+        "top": 15249,
+        "left": 561
+      },
+      "style": {
+        "color": "#6e7b92",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/73a316253e21dab7125d882ac3c562f6e4a44de6",
+        "title": "e.g. Valentina Magaletti \"Rumours of Bread\"",
+        "trackId": "3gfHadzT6UhT1CxBBCDOuH"
+      },
+      "elementId": "item5743",
+      "href": "https://everynoise.com/engenremap-experimentalpercussion.html"
+    }
   ]
 }

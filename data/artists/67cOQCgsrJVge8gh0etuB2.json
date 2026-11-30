@@ -15,9 +15,44 @@
   },
   "elementId": "item81",
   "href": "https://everynoise.com/artistprofile.html?id=67cOQCgsrJVge8gh0etuB2",
-  "id": "67cOQCgsrJVge8gh0etuB2",
+  "spotifyId": "67cOQCgsrJVge8gh0etuB2",
+  "itunesId": null,
   "genres": [
-    "louvor",
-    "coralgospel"
+    {
+      "genreName": "louvor",
+      "positioning": {
+        "top": 14574,
+        "left": 566
+      },
+      "style": {
+        "color": "#5b9d24",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2893bd2a303885efe4c6ff15bc4fc7c186ea6623",
+        "title": "e.g. Joyce Carnassale \"Eu Sou Teu\"",
+        "trackId": "4OQdGBmCltQW6YaDgarOl3"
+      },
+      "elementId": "item1821",
+      "href": "https://everynoise.com/engenremap-louvor.html"
+    },
+    {
+      "genreName": "coral gospel",
+      "positioning": {
+        "top": 12623,
+        "left": 388
+      },
+      "style": {
+        "color": "#709619",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/322c207ccea8307447112967599dfd2f36fb4d25",
+        "title": "e.g. Coral Unasp \"Nada Se Compara\"",
+        "trackId": "7n7uvCFKSs9bO3Vsf4efTo"
+      },
+      "elementId": "item2976",
+      "href": "https://everynoise.com/engenremap-coralgospel.html"
+    }
   ]
 }

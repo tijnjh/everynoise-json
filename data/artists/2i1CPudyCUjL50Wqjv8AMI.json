@@ -15,9 +15,44 @@
   },
   "elementId": "item70",
   "href": "https://everynoise.com/artistprofile.html?id=2i1CPudyCUjL50Wqjv8AMI",
-  "id": "2i1CPudyCUjL50Wqjv8AMI",
+  "spotifyId": "2i1CPudyCUjL50Wqjv8AMI",
+  "itunesId": 636155596,
   "genres": [
-    "indiesoul",
-    "britishjazz"
+    {
+      "genreName": "indie soul",
+      "positioning": {
+        "top": 7210,
+        "left": 949
+      },
+      "style": {
+        "color": "#928d4a",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/632d6c82c76df12239b31e81936f7ca316a3d45b",
+        "title": "e.g. Tom Misch \"It Runs Through Me\"",
+        "trackId": "0vMctOnb4YNIvbqgkbWNDy"
+      },
+      "elementId": "item186",
+      "href": "https://everynoise.com/engenremap-indiesoul.html"
+    },
+    {
+      "genreName": "british jazz",
+      "positioning": {
+        "top": 16540,
+        "left": 736
+      },
+      "style": {
+        "color": "#6d8b7a",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4ffa7e0b768e1ab5d17d078df367f74f199f3a49",
+        "title": "e.g. Ezra Collective \"What Am I to Do?\"",
+        "trackId": "7CLzqUggnD6KW5q8GG95ja"
+      },
+      "elementId": "item2172",
+      "href": "https://everynoise.com/engenremap-britishjazz.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item296",
   "href": "https://everynoise.com/artistprofile.html?id=62CcVzIaV3dNGEmE12YAL9",
-  "id": "62CcVzIaV3dNGEmE12YAL9",
+  "spotifyId": "62CcVzIaV3dNGEmE12YAL9",
+  "itunesId": 1608543832,
   "genres": [
-    "kpop",
-    "koreanworship"
+    {
+      "genreName": "k-pop",
+      "positioning": {
+        "top": 5326,
+        "left": 777
+      },
+      "style": {
+        "color": "#ba8414",
+        "fontSize": "123%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/33e5ec94a2f425d6b83a045a760be6bc90bba335",
+        "title": "e.g. EXID \"Up & Down\"",
+        "trackId": "6BKOhvRPY54uvfqWwg7MKi"
+      },
+      "elementId": "item19",
+      "href": "https://everynoise.com/engenremap-kpop.html"
+    },
+    {
+      "genreName": "korean worship",
+      "positioning": {
+        "top": 14475,
+        "left": 477
+      },
+      "style": {
+        "color": "#629e40",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bf749d7189aee8dc80fd9ca5660c9180bf94ea6c",
+        "title": "e.g. 염평안 \"요게벳의 노래 (Feat. 조찬미)\"",
+        "trackId": "7DIpS6dBdAaM4fiscSVi2z"
+      },
+      "elementId": "item3316",
+      "href": "https://everynoise.com/engenremap-koreanworship.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item38",
   "href": "https://everynoise.com/artistprofile.html?id=5hpBysnp54w1yxvpw2WhAF",
-  "id": "5hpBysnp54w1yxvpw2WhAF",
+  "spotifyId": "5hpBysnp54w1yxvpw2WhAF",
+  "itunesId": null,
   "genres": [
-    "danishelectronic",
-    "danishelectropop"
+    {
+      "genreName": "danish electronic",
+      "positioning": {
+        "top": 1863,
+        "left": 1026
+      },
+      "style": {
+        "color": "#bd8475",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5dba0d704dc36acbe60347b6bef82775f46f2f74",
+        "title": "e.g. Morten Hampenberg \"Easy\"",
+        "trackId": "5sDsJTZWHoXZfLgVXzW6fb"
+      },
+      "elementId": "item1542",
+      "href": "https://everynoise.com/engenremap-danishelectronic.html"
+    },
+    {
+      "genreName": "danish electropop",
+      "positioning": {
+        "top": 5063,
+        "left": 830
+      },
+      "style": {
+        "color": "#959351",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0e36cb0063e062f6993401a8ef0c4c6d854634dc",
+        "title": "e.g. Liss \"Vibrations\"",
+        "trackId": "51QhYFGDDbyNXKzlqcCRbN"
+      },
+      "elementId": "item2929",
+      "href": "https://everynoise.com/engenremap-danishelectropop.html"
+    }
   ]
 }

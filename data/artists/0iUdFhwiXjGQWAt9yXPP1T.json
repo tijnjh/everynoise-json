@@ -15,9 +15,44 @@
   },
   "elementId": "item49",
   "href": "https://everynoise.com/artistprofile.html?id=0iUdFhwiXjGQWAt9yXPP1T",
-  "id": "0iUdFhwiXjGQWAt9yXPP1T",
+  "spotifyId": "0iUdFhwiXjGQWAt9yXPP1T",
+  "itunesId": 426448824,
   "genres": [
-    "brazilianhiphop",
-    "manguebeat"
+    {
+      "genreName": "brazilian hip hop",
+      "positioning": {
+        "top": 11377,
+        "left": 1066
+      },
+      "style": {
+        "color": "#a3860e",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/11cdc638ff43a7945ef9d05e26474428f8ee724a",
+        "title": "e.g. Edi Rock \"That's My Way\"",
+        "trackId": "4M7bbRsVNB8iWQaX8Sbfln"
+      },
+      "elementId": "item235",
+      "href": "https://everynoise.com/engenremap-brazilianhiphop.html"
+    },
+    {
+      "genreName": "manguebeat",
+      "positioning": {
+        "top": 9180,
+        "left": 870
+      },
+      "style": {
+        "color": "#a97f16",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/095dc809b2f0273b9e55cb2ce5f6dd74c41d8cd4",
+        "title": "e.g. Mundo Livre S/A \"Meu Esquema\"",
+        "trackId": "5hO3HgwIygwqjkGsw6wdP3"
+      },
+      "elementId": "item923",
+      "href": "https://everynoise.com/engenremap-manguebeat.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item43",
   "href": "https://everynoise.com/artistprofile.html?id=2LGtmtUpyENNDmntPhczyl",
-  "id": "2LGtmtUpyENNDmntPhczyl",
+  "spotifyId": "2LGtmtUpyENNDmntPhczyl",
+  "itunesId": null,
   "genres": [
-    "scottishfolk",
-    "accordion"
+    {
+      "genreName": "scottish folk",
+      "positioning": {
+        "top": 16051,
+        "left": 490
+      },
+      "style": {
+        "color": "#62a238",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e205dc9dc0b1ccdb7003cb5070cebfbbf924d5b5",
+        "title": "e.g. Breabach \"Knees Up\"",
+        "trackId": "49RXdBY5e5w0iutd2OwloU"
+      },
+      "elementId": "item2618",
+      "href": "https://everynoise.com/engenremap-scottishfolk.html"
+    },
+    {
+      "genreName": "accordion",
+      "positioning": {
+        "top": 15576,
+        "left": 817
+      },
+      "style": {
+        "color": "#7d894d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/06a6ac802a697d62b9c668759424087b0b27f2cf",
+        "title": "e.g. Richard Galliano \"Shostakovich: Jazz Suite No. 2 - Arr. for Accordion R. Galliano - Waltz No. 2\"",
+        "trackId": "1scMU67ywT0Z6HC007hqhh"
+      },
+      "elementId": "item2857",
+      "href": "https://everynoise.com/engenremap-accordion.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item58",
   "href": "https://everynoise.com/artistprofile.html?id=6Kw21dnG79nv0ZCIOlmVPL",
-  "id": "6Kw21dnG79nv0ZCIOlmVPL",
+  "spotifyId": "6Kw21dnG79nv0ZCIOlmVPL",
+  "itunesId": null,
   "genres": [
-    "jazzcubano",
-    "jazzviolin"
+    {
+      "genreName": "jazz cubano",
+      "positioning": {
+        "top": 16832,
+        "left": 959
+      },
+      "style": {
+        "color": "#85846f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/898a76dd5d3befa4ad1efec4f40a8f588677729d",
+        "title": "e.g. Gonzalo Rubalcaba \"Rumba Callejera - En Vivo\"",
+        "trackId": "4TjXXjrJ58bpAzctqozBci"
+      },
+      "elementId": "item3317",
+      "href": "https://everynoise.com/engenremap-jazzcubano.html"
+    },
+    {
+      "genreName": "jazz violin",
+      "positioning": {
+        "top": 18293,
+        "left": 808
+      },
+      "style": {
+        "color": "#5c9269",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b74030db0313f034b93b6cf8cece096ac6b45947",
+        "title": "e.g. Stéphane Grappelli \"Les Valseuses\"",
+        "trackId": "0iPBmj4tOQjQv1k20vVf77"
+      },
+      "elementId": "item4346",
+      "href": "https://everynoise.com/engenremap-jazzviolin.html"
+    }
   ]
 }

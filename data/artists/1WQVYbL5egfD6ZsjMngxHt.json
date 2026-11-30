@@ -15,9 +15,44 @@
   },
   "elementId": "item17",
   "href": "https://everynoise.com/artistprofile.html?id=1WQVYbL5egfD6ZsjMngxHt",
-  "id": "1WQVYbL5egfD6ZsjMngxHt",
+  "spotifyId": "1WQVYbL5egfD6ZsjMngxHt",
+  "itunesId": null,
   "genres": [
-    "reggaemaghreb",
-    "gnawa"
+    {
+      "genreName": "reggae maghreb",
+      "positioning": {
+        "top": 7864,
+        "left": 885
+      },
+      "style": {
+        "color": "#ad8517",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e2fa46d1a6c19c071cfc15c5a0a943dffba8f425",
+        "title": "e.g. Djmawi Africa \"Hchiche & pois chiche\"",
+        "trackId": "5V7EotvGDNireKAENkDlRt"
+      },
+      "elementId": "item3263",
+      "href": "https://everynoise.com/engenremap-reggaemaghreb.html"
+    },
+    {
+      "genreName": "gnawa",
+      "positioning": {
+        "top": 13945,
+        "left": 965
+      },
+      "style": {
+        "color": "#a5792e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c4a9d8a3b01c07624421059a62478bc0fe230d4b",
+        "title": "e.g. Maalem Said Damir & Gnawa Allstars \"Soudani Manayou\"",
+        "trackId": "2erBxmWBvqxXqQiGo4Sp8q"
+      },
+      "elementId": "item4509",
+      "href": "https://everynoise.com/engenremap-gnawa.html"
+    }
   ]
 }

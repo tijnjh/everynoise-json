@@ -15,9 +15,44 @@
   },
   "elementId": "item118",
   "href": "https://everynoise.com/artistprofile.html?id=5Lw9Bb9pSE2pR7ML40Ar0r",
-  "id": "5Lw9Bb9pSE2pR7ML40Ar0r",
+  "spotifyId": "5Lw9Bb9pSE2pR7ML40Ar0r",
+  "itunesId": 433418216,
   "genres": [
-    "tolkienmetal",
-    "croatianmetal"
+    {
+      "genreName": "tolkien metal",
+      "positioning": {
+        "top": 8074,
+        "left": 142
+      },
+      "style": {
+        "color": "#cf5666",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/21199322e9e7fa6f32d695e925002b4bd0390b83",
+        "title": "e.g. Emyn Muil \"Turin Son of Hurin\"",
+        "trackId": "7L35B0BIyyiMBAUDkifqUX"
+      },
+      "elementId": "item2058",
+      "href": "https://everynoise.com/engenremap-tolkienmetal.html"
+    },
+    {
+      "genreName": "croatian metal",
+      "positioning": {
+        "top": 5468,
+        "left": 285
+      },
+      "style": {
+        "color": "#db5d31",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0ed49140a29f970e83f76d5ded2e4746d4e38e43",
+        "title": "e.g. Manntra \"Ori Ori\"",
+        "trackId": "7xl2RRRKy0Q7oldxpPpfVK"
+      },
+      "elementId": "item5461",
+      "href": "https://everynoise.com/engenremap-croatianmetal.html"
+    }
   ]
 }

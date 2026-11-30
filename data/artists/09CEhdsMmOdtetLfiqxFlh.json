@@ -15,9 +15,44 @@
   },
   "elementId": "item111",
   "href": "https://everynoise.com/artistprofile.html?id=09CEhdsMmOdtetLfiqxFlh",
-  "id": "09CEhdsMmOdtetLfiqxFlh",
+  "spotifyId": "09CEhdsMmOdtetLfiqxFlh",
+  "itunesId": null,
   "genres": [
-    "minimaldub",
-    "hypnotictechno"
+    {
+      "genreName": "minimal dub",
+      "positioning": {
+        "top": 1306,
+        "left": 1095
+      },
+      "style": {
+        "color": "#c08ad7",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/568bdc9e87c690add84ddacc7a9add23bb7a9a71",
+        "title": "e.g. Tensal \"ZOY.AYN - Original\"",
+        "trackId": "4DZdgHxftinsAKFXCSiEvb"
+      },
+      "elementId": "item3370",
+      "href": "https://everynoise.com/engenremap-minimaldub.html"
+    },
+    {
+      "genreName": "hypnotic techno",
+      "positioning": {
+        "top": 2131,
+        "left": 1011
+      },
+      "style": {
+        "color": "#ab94db",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/320d17f05c12d5e125a4f716bdb59211d79957d0",
+        "title": "e.g. Kontinum \"Tardigrades - Original Mix\"",
+        "trackId": "4b50mQ2JktGe4gQDDO8D9t"
+      },
+      "elementId": "item5076",
+      "href": "https://everynoise.com/engenremap-hypnotictechno.html"
+    }
   ]
 }

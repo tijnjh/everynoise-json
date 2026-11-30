@@ -15,9 +15,44 @@
   },
   "elementId": "item167",
   "href": "https://everynoise.com/artistprofile.html?id=3XTBhVPdr0HTw2bOzK0am0",
-  "id": "3XTBhVPdr0HTw2bOzK0am0",
+  "spotifyId": "3XTBhVPdr0HTw2bOzK0am0",
+  "itunesId": null,
   "genres": [
-    "stonermetal",
-    "jmetal"
+    {
+      "genreName": "stoner metal",
+      "positioning": {
+        "top": 11173,
+        "left": 234
+      },
+      "style": {
+        "color": "#c36963",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6e603f4447af04fd67c4bd91a72ab39118f8f2fb",
+        "title": "e.g. Goatsnake \"Innocent\"",
+        "trackId": "3fzDxRXvN39hxFyGosiUiT"
+      },
+      "elementId": "item859",
+      "href": "https://everynoise.com/engenremap-stonermetal.html"
+    },
+    {
+      "genreName": "j-metal",
+      "positioning": {
+        "top": 5664,
+        "left": 234
+      },
+      "style": {
+        "color": "#df572f",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5a950b85d96ec72bddb316029891cb6d67ea002b",
+        "title": "e.g. lynch. \"DEVIL\"",
+        "trackId": "4PZTh5kZJuGEJ4T2Dgq1K3"
+      },
+      "elementId": "item1346",
+      "href": "https://everynoise.com/engenremap-jmetal.html"
+    }
   ]
 }

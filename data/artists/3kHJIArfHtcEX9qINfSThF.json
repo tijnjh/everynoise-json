@@ -15,10 +15,62 @@
   },
   "elementId": "item180",
   "href": "https://everynoise.com/artistprofile.html?id=3kHJIArfHtcEX9qINfSThF",
-  "id": "3kHJIArfHtcEX9qINfSThF",
+  "spotifyId": "3kHJIArfHtcEX9qINfSThF",
+  "itunesId": null,
   "genres": [
-    "chinesetraditional",
-    "pipa",
-    "cantonesetraditional"
+    {
+      "genreName": "chinese traditional",
+      "positioning": {
+        "top": 19345,
+        "left": 181
+      },
+      "style": {
+        "color": "#27a1b7",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fae68aa5880aa717ae489853f8830b1b2a911cbe",
+        "title": "e.g. Xiang Sihua \"The Lofty Mountain And Running Water\"",
+        "trackId": "1igZdImTTMlFTk69hQRrVI"
+      },
+      "elementId": "item3098",
+      "href": "https://everynoise.com/engenremap-chinesetraditional.html"
+    },
+    {
+      "genreName": "pipa",
+      "positioning": {
+        "top": 20310,
+        "left": 847
+      },
+      "style": {
+        "color": "#39a4af",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/71750ed2fc80f312346aa264231dddb81043ae6a",
+        "title": "e.g. Liu Fang \"Lotus Emerging On the Surface of Water\"",
+        "trackId": "1Avs4MJOQbQ0TPpWUE47ns"
+      },
+      "elementId": "item5783",
+      "href": "https://everynoise.com/engenremap-pipa.html"
+    },
+    {
+      "genreName": "cantonese traditional",
+      "positioning": {
+        "top": 19533,
+        "left": 360
+      },
+      "style": {
+        "color": "#479c67",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cf3b2a9f0ee12a6913c8dfebb475c89045d8ab74",
+        "title": "e.g. 蓋鳴暉 \"新三笑姻緣 (廟遇求神)\"",
+        "trackId": "5jmmWXjQ6F2XM3y0prDBJc"
+      },
+      "elementId": "item6233",
+      "href": "https://everynoise.com/engenremap-cantonesetraditional.html"
+    }
   ]
 }

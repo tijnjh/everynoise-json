@@ -15,9 +15,44 @@
   },
   "elementId": "item123",
   "href": "https://everynoise.com/artistprofile.html?id=4BMv5TsBZ1EJ4uynEp2vI0",
-  "id": "4BMv5TsBZ1EJ4uynEp2vI0",
+  "spotifyId": "4BMv5TsBZ1EJ4uynEp2vI0",
+  "itunesId": 1973734,
   "genres": [
-    "modernblues",
-    "nativeamericancontemporary"
+    {
+      "genreName": "modern blues",
+      "positioning": {
+        "top": 12338,
+        "left": 703
+      },
+      "style": {
+        "color": "#9f7d21",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/61c77b7511b425011035164f239e10a1f3393daa",
+        "title": "e.g. Ana Popovic \"Slow Dance\"",
+        "trackId": "1GwzJMfSqoNDptZA5GHKqp"
+      },
+      "elementId": "item785",
+      "href": "https://everynoise.com/engenremap-modernblues.html"
+    },
+    {
+      "genreName": "native american contemporary",
+      "positioning": {
+        "top": 11820,
+        "left": 731
+      },
+      "style": {
+        "color": "#84881d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9c61314795f294d5c2d525404be2934ecda22093",
+        "title": "e.g. Keith Secola \"NDN Kars\"",
+        "trackId": "11bbzZXXlHYIm6gKtDDt1P"
+      },
+      "elementId": "item2648",
+      "href": "https://everynoise.com/engenremap-nativeamericancontemporary.html"
+    }
   ]
 }

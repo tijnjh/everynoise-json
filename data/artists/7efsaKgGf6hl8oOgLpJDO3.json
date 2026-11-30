@@ -15,10 +15,62 @@
   },
   "elementId": "item84",
   "href": "https://everynoise.com/artistprofile.html?id=7efsaKgGf6hl8oOgLpJDO3",
-  "id": "7efsaKgGf6hl8oOgLpJDO3",
+  "spotifyId": "7efsaKgGf6hl8oOgLpJDO3",
+  "itunesId": null,
   "genres": [
-    "argentineindie",
-    "folkloreargentino",
-    "folklorenuevoargentino"
+    {
+      "genreName": "argentine indie",
+      "positioning": {
+        "top": 9193,
+        "left": 655
+      },
+      "style": {
+        "color": "#968a2b",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cd242912b9b2e9bd7d247e6ffc2a78e8ac6207f0",
+        "title": "e.g. Los Besos \"Helados Verdes\"",
+        "trackId": "1RfqoUWIhPB7hCwMAC65CD"
+      },
+      "elementId": "item599",
+      "href": "https://everynoise.com/engenremap-argentineindie.html"
+    },
+    {
+      "genreName": "folklore argentino",
+      "positioning": {
+        "top": 16465,
+        "left": 933
+      },
+      "style": {
+        "color": "#6f9318",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2e2545e44d68612a1ceeafde889349a8ef7a69bb",
+        "title": "e.g. Peteco Carabajal \"Bajo la Sombra de un Árbol\"",
+        "trackId": "3qJoxHKIggEiseJWAALdbU"
+      },
+      "elementId": "item879",
+      "href": "https://everynoise.com/engenremap-folkloreargentino.html"
+    },
+    {
+      "genreName": "folklore nuevo argentino",
+      "positioning": {
+        "top": 14601,
+        "left": 897
+      },
+      "style": {
+        "color": "#7f9314",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5e2381f1f44609880b7071a068484f866e76fd5d",
+        "title": "e.g. Los Chaza \"La Morocha\"",
+        "trackId": "63XApGGmSQzaZmyixfpxaU"
+      },
+      "elementId": "item2909",
+      "href": "https://everynoise.com/engenremap-folklorenuevoargentino.html"
+    }
   ]
 }

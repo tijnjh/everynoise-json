@@ -15,9 +15,44 @@
   },
   "elementId": "item59",
   "href": "https://everynoise.com/artistprofile.html?id=5d2ENU74iADNuhZYQyNAsp",
-  "id": "5d2ENU74iADNuhZYQyNAsp",
+  "spotifyId": "5d2ENU74iADNuhZYQyNAsp",
+  "itunesId": null,
   "genres": [
-    "microtonal",
-    "xenharmonic"
+    {
+      "genreName": "microtonal",
+      "positioning": {
+        "top": 16260,
+        "left": 429
+      },
+      "style": {
+        "color": "#718b61",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/91d666dd211411ac08d9effbe366c876310f7c0b",
+        "title": "e.g. King Gizzard & The Lizard Wizard \"Gila Monster\"",
+        "trackId": "3M48swVS1NBX5V4SLESekp"
+      },
+      "elementId": "item2136",
+      "href": "https://everynoise.com/engenremap-microtonal.html"
+    },
+    {
+      "genreName": "xenharmonic",
+      "positioning": {
+        "top": 20748,
+        "left": 396
+      },
+      "style": {
+        "color": "#259c89",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/32015f1be5d154b258e7d981d6640cba5e5bee3f",
+        "title": "e.g. Harry Partch \"Eleven Intrusions I: Study on Olympos' Pentatonic\"",
+        "trackId": "76GsjRyhDKVkw98G3y56I4"
+      },
+      "elementId": "item5550",
+      "href": "https://everynoise.com/engenremap-xenharmonic.html"
+    }
   ]
 }

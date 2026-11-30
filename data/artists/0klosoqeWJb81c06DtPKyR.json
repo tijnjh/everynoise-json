@@ -15,9 +15,44 @@
   },
   "elementId": "item31",
   "href": "https://everynoise.com/artistprofile.html?id=0klosoqeWJb81c06DtPKyR",
-  "id": "0klosoqeWJb81c06DtPKyR",
+  "spotifyId": "0klosoqeWJb81c06DtPKyR",
+  "itunesId": 977306235,
   "genres": [
-    "swisspop",
-    "swissindie"
+    {
+      "genreName": "swiss pop",
+      "positioning": {
+        "top": 4583,
+        "left": 802
+      },
+      "style": {
+        "color": "#af862e",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/89c637542e866829aa063294f67a5c6daaa3c1d7",
+        "title": "e.g. jan SEVEN dettwyler \"Kurz auf Stop\"",
+        "trackId": "2yOJY26UYeoTLEjEr7dlBU"
+      },
+      "elementId": "item1999",
+      "href": "https://everynoise.com/engenremap-swisspop.html"
+    },
+    {
+      "genreName": "swiss indie",
+      "positioning": {
+        "top": 8224,
+        "left": 703
+      },
+      "style": {
+        "color": "#918d23",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cae16e6b52e35f910ab6b8c14f2d18e1507f34ab",
+        "title": "e.g. Jeans for Jesus \"Wosch no chli blibä\"",
+        "trackId": "2TM3OJa7OdmGOPyDOo4OwW"
+      },
+      "elementId": "item2180",
+      "href": "https://everynoise.com/engenremap-swissindie.html"
+    }
   ]
 }

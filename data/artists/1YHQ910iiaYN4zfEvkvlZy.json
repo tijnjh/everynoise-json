@@ -15,9 +15,44 @@
   },
   "elementId": "item33",
   "href": "https://everynoise.com/artistprofile.html?id=1YHQ910iiaYN4zfEvkvlZy",
-  "id": "1YHQ910iiaYN4zfEvkvlZy",
+  "spotifyId": "1YHQ910iiaYN4zfEvkvlZy",
+  "itunesId": null,
   "genres": [
-    "chicagoindie",
-    "midwestemo"
+    {
+      "genreName": "chicago indie",
+      "positioning": {
+        "top": 11527,
+        "left": 517
+      },
+      "style": {
+        "color": "#9a8135",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/997436e511c40119ff2c16659261d576dfcb6e62",
+        "title": "e.g. Wilco \"Jesus, Etc. - 2022 Remaster\"",
+        "trackId": "5JuYLzlxsSewBjO4v9a04U"
+      },
+      "elementId": "item801",
+      "href": "https://everynoise.com/engenremap-chicagoindie.html"
+    },
+    {
+      "genreName": "midwest emo",
+      "positioning": {
+        "top": 9871,
+        "left": 333
+      },
+      "style": {
+        "color": "#b87430",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4b116b496f898e4b8f03d4e5dc7a2acba70bedc7",
+        "title": "e.g. Brave Bird \"Scared Enough\"",
+        "trackId": "6iw9Lzmdseky8d3BNerzB9"
+      },
+      "elementId": "item1475",
+      "href": "https://everynoise.com/engenremap-midwestemo.html"
+    }
   ]
 }

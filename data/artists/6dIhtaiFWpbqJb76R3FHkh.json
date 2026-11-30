@@ -15,9 +15,44 @@
   },
   "elementId": "item99",
   "href": "https://everynoise.com/artistprofile.html?id=6dIhtaiFWpbqJb76R3FHkh",
-  "id": "6dIhtaiFWpbqJb76R3FHkh",
+  "spotifyId": "6dIhtaiFWpbqJb76R3FHkh",
+  "itunesId": null,
   "genres": [
-    "skramz",
-    "deepgermanpunk"
+    {
+      "genreName": "skramz",
+      "positioning": {
+        "top": 11551,
+        "left": 174
+      },
+      "style": {
+        "color": "#ca5777",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/62ae9bf66d340e4f09647b6dd16264c2446dca0b",
+        "title": "e.g. Kodan Armada \"No Has Never Had Three Letters\"",
+        "trackId": "74cdoePVKeptDlk85Y3aR6"
+      },
+      "elementId": "item3345",
+      "href": "https://everynoise.com/engenremap-skramz.html"
+    },
+    {
+      "genreName": "deep german punk",
+      "positioning": {
+        "top": 7310,
+        "left": 341
+      },
+      "style": {
+        "color": "#d5621f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/845683883ede085bf6b624c5a47585b30997ba5c",
+        "title": "e.g. Escapado \"Verbindung\"",
+        "trackId": "5BehYnnG38bH4x3nRDRLIM"
+      },
+      "elementId": "item4377",
+      "href": "https://everynoise.com/engenremap-deepgermanpunk.html"
+    }
   ]
 }

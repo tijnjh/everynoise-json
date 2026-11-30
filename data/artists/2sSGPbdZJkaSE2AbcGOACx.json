@@ -15,9 +15,44 @@
   },
   "elementId": "item10",
   "href": "https://everynoise.com/artistprofile.html?id=2sSGPbdZJkaSE2AbcGOACx",
-  "id": "2sSGPbdZJkaSE2AbcGOACx",
+  "spotifyId": "2sSGPbdZJkaSE2AbcGOACx",
+  "itunesId": 1244878938,
   "genres": [
-    "bedroompop",
-    "laindie"
+    {
+      "genreName": "bedroom pop",
+      "positioning": {
+        "top": 9805,
+        "left": 716
+      },
+      "style": {
+        "color": "#809424",
+        "fontSize": "112%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8b7ebeab31351c105a4136630edc77238cfb2959",
+        "title": "e.g. Jakob \"You Might Be Sleeping\"",
+        "trackId": "2KvbRojbZGMsWr1Nuj5n2f"
+      },
+      "elementId": "item101",
+      "href": "https://everynoise.com/engenremap-bedroompop.html"
+    },
+    {
+      "genreName": "la indie",
+      "positioning": {
+        "top": 7149,
+        "left": 492
+      },
+      "style": {
+        "color": "#a8812d",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6082516f3c05520cc2cf8cecd17e4ce8667c459e",
+        "title": "e.g. GROUPLOVE \"Tongue Tied\"",
+        "trackId": "0GO8y8jQk1PkHzS31d699N"
+      },
+      "elementId": "item343",
+      "href": "https://everynoise.com/engenremap-laindie.html"
+    }
   ]
 }

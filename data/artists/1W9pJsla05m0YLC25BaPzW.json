@@ -15,9 +15,44 @@
   },
   "elementId": "item203",
   "href": "https://everynoise.com/artistprofile.html?id=1W9pJsla05m0YLC25BaPzW",
-  "id": "1W9pJsla05m0YLC25BaPzW",
+  "spotifyId": "1W9pJsla05m0YLC25BaPzW",
+  "itunesId": null,
   "genres": [
-    "techhouse",
-    "braziliantechhouse"
+    {
+      "genreName": "tech house",
+      "positioning": {
+        "top": 555,
+        "left": 1347
+      },
+      "style": {
+        "color": "#d47b9b",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0113b58da8f8013fcf266f86819c2ac73e9b17be",
+        "title": "e.g. Deeper Purpose \"Up N' Down (feat. JmNPR)\"",
+        "trackId": "0XT1NN2f0Zb3vjW4Z46Bmi"
+      },
+      "elementId": "item408",
+      "href": "https://everynoise.com/engenremap-techhouse.html"
+    },
+    {
+      "genreName": "brazilian tech house",
+      "positioning": {
+        "top": 307,
+        "left": 1407
+      },
+      "style": {
+        "color": "#c880a0",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2916c0cd5db4f812d730c7e0e7ccbb6a91f5e269",
+        "title": "e.g. Bruno Furlan \"Bongoloco\"",
+        "trackId": "3k45oaugo4fin6M1KrtO8f"
+      },
+      "elementId": "item4145",
+      "href": "https://everynoise.com/engenremap-braziliantechhouse.html"
+    }
   ]
 }

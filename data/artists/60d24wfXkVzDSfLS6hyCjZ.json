@@ -15,12 +15,98 @@
   },
   "elementId": "item92",
   "href": "https://everynoise.com/artistprofile.html?id=60d24wfXkVzDSfLS6hyCjZ",
-  "id": "60d24wfXkVzDSfLS6hyCjZ",
+  "spotifyId": "60d24wfXkVzDSfLS6hyCjZ",
+  "itunesId": null,
   "genres": [
-    "pop",
-    "popdance",
-    "edm",
-    "progressivehouse",
-    "dutchedm"
+    {
+      "genreName": "pop",
+      "positioning": {
+        "top": 4997,
+        "left": 783
+      },
+      "style": {
+        "color": "#ad8907",
+        "fontSize": "160%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/17fa164b977074dd1b1869bfb10b08cfd513e53b",
+        "title": "e.g. Demi Lovato \"Heart Attack\"",
+        "trackId": "1V6gIisPpYqgFeWbMLI0bA"
+      },
+      "elementId": "item1",
+      "href": "https://everynoise.com/engenremap-pop.html"
+    },
+    {
+      "genreName": "pop dance",
+      "positioning": {
+        "top": 2608,
+        "left": 779
+      },
+      "style": {
+        "color": "#ca8136",
+        "fontSize": "121%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1164c378d1a70ec8cfa42a28dc108503e8f62768",
+        "title": "e.g. Alesso \"Words (feat. Zara Larsson)\"",
+        "trackId": "1bgKMxPQU7JIZEhNsM1vFs"
+      },
+      "elementId": "item27",
+      "href": "https://everynoise.com/engenremap-popdance.html"
+    },
+    {
+      "genreName": "edm",
+      "positioning": {
+        "top": 2647,
+        "left": 767
+      },
+      "style": {
+        "color": "#ca803d",
+        "fontSize": "121%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/89dff34e3b51bd0aaa6c3910debda6476fe66e4a",
+        "title": "e.g. Sebastian Ingrosso \"Reload - Radio Edit\"",
+        "trackId": "5jyUBKpmaH670zrXrE0wmO"
+      },
+      "elementId": "item29",
+      "href": "https://everynoise.com/engenremap-edm.html"
+    },
+    {
+      "genreName": "progressive house",
+      "positioning": {
+        "top": 2089,
+        "left": 721
+      },
+      "style": {
+        "color": "#cf7d6f",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9f18c46f531313e319ff8db9554268e7bb1c586a",
+        "title": "e.g. Maor Levi \"Let You Go\"",
+        "trackId": "3VAL6L8LabUNGKt6ng0LfH"
+      },
+      "elementId": "item153",
+      "href": "https://everynoise.com/engenremap-progressivehouse.html"
+    },
+    {
+      "genreName": "dutch edm",
+      "positioning": {
+        "top": 1999,
+        "left": 868
+      },
+      "style": {
+        "color": "#d17e56",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/80d72fb7608fd4c389aa0dc73b6fab3c8b2ee046",
+        "title": "e.g. Mesto \"Leyla\"",
+        "trackId": "4pEylyftELdaYfRROnRhFs"
+      },
+      "elementId": "item357",
+      "href": "https://everynoise.com/engenremap-dutchedm.html"
+    }
   ]
 }

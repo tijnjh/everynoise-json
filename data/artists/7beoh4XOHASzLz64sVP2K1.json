@@ -15,9 +15,44 @@
   },
   "elementId": "item9",
   "href": "https://everynoise.com/artistprofile.html?id=7beoh4XOHASzLz64sVP2K1",
-  "id": "7beoh4XOHASzLz64sVP2K1",
+  "spotifyId": "7beoh4XOHASzLz64sVP2K1",
+  "itunesId": 216382812,
   "genres": [
-    "japanesedub",
-    "ainufolk"
+    {
+      "genreName": "japanese dub",
+      "positioning": {
+        "top": 4369,
+        "left": 1000
+      },
+      "style": {
+        "color": "#9c8f8b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ea246ac1c83ab63389eba68cae5305ddb7dade32",
+        "title": "e.g. DRY&HEAVY \"Love Explosion\"",
+        "trackId": "52aj920Nd9VlhlehQVsfwS"
+      },
+      "elementId": "item5268",
+      "href": "https://everynoise.com/engenremap-japanesedub.html"
+    },
+    {
+      "genreName": "ainu folk",
+      "positioning": {
+        "top": 14094,
+        "left": 971
+      },
+      "style": {
+        "color": "#6a9338",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/dba21a2da14b7585d5400434a052617b96889c85",
+        "title": "e.g. OKI \"Yaykatekar Dub (Love Dub)\"",
+        "trackId": "6RAt5KUqAzW3XT8pVHTuTT"
+      },
+      "elementId": "item6019",
+      "href": "https://everynoise.com/engenremap-ainufolk.html"
+    }
   ]
 }

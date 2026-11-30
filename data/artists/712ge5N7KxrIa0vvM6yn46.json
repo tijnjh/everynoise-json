@@ -15,9 +15,44 @@
   },
   "elementId": "item102",
   "href": "https://everynoise.com/artistprofile.html?id=712ge5N7KxrIa0vvM6yn46",
-  "id": "712ge5N7KxrIa0vvM6yn46",
+  "spotifyId": "712ge5N7KxrIa0vvM6yn46",
+  "itunesId": 191618442,
   "genres": [
-    "melbourneindie",
-    "australianexperimental"
+    {
+      "genreName": "melbourne indie",
+      "positioning": {
+        "top": 12314,
+        "left": 486
+      },
+      "style": {
+        "color": "#918a37",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f7521cecb91f7c40504e4be1161ad51ce606e5ec",
+        "title": "e.g. Scott & Charlene's Wedding \"Don't Bother Me\"",
+        "trackId": "1p6MvXoeviiEN6aKW0lNuH"
+      },
+      "elementId": "item2540",
+      "href": "https://everynoise.com/engenremap-melbourneindie.html"
+    },
+    {
+      "genreName": "australian experimental",
+      "positioning": {
+        "top": 13874,
+        "left": 339
+      },
+      "style": {
+        "color": "#6b8aa8",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4bd2b8df7632137467f534620de695f0dd07ebe1",
+        "title": "e.g. HTRK \"Bio\"",
+        "trackId": "7kq0K3sJywhA3J4MCh8s8z"
+      },
+      "elementId": "item4146",
+      "href": "https://everynoise.com/engenremap-australianexperimental.html"
+    }
   ]
 }

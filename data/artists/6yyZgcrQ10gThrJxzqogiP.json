@@ -15,9 +15,44 @@
   },
   "elementId": "item45",
   "href": "https://everynoise.com/artistprofile.html?id=6yyZgcrQ10gThrJxzqogiP",
-  "id": "6yyZgcrQ10gThrJxzqogiP",
+  "spotifyId": "6yyZgcrQ10gThrJxzqogiP",
+  "itunesId": 1000415492,
   "genres": [
-    "grunge",
-    "industrialrock"
+    {
+      "genreName": "grunge",
+      "positioning": {
+        "top": 10489,
+        "left": 308
+      },
+      "style": {
+        "color": "#c36437",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1bc6b4e391d3d3f093a3b236bcf3ff91170c3e43",
+        "title": "e.g. Mudhoney \"Touch Me I'm Sick\"",
+        "trackId": "2x5FYXo5rL4Phmn3UPdkK3"
+      },
+      "elementId": "item193",
+      "href": "https://everynoise.com/engenremap-grunge.html"
+    },
+    {
+      "genreName": "industrial rock",
+      "positioning": {
+        "top": 3390,
+        "left": 508
+      },
+      "style": {
+        "color": "#c16660",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e775a13fabb5c7172b542fe7b7aabd2005c166db",
+        "title": "e.g. KMFDM \"Megalomaniac\"",
+        "trackId": "1d3iQh4fTm5D6iRtgrZPZ9"
+      },
+      "elementId": "item380",
+      "href": "https://everynoise.com/engenremap-industrialrock.html"
+    }
   ]
 }

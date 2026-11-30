@@ -15,9 +15,44 @@
   },
   "elementId": "item59",
   "href": "https://everynoise.com/artistprofile.html?id=3YZk696FUdIQzppLwVu6u1",
-  "id": "3YZk696FUdIQzppLwVu6u1",
+  "spotifyId": "3YZk696FUdIQzppLwVu6u1",
+  "itunesId": null,
   "genres": [
-    "technorave",
-    "hardgroove"
+    {
+      "genreName": "techno rave",
+      "positioning": {
+        "top": 611,
+        "left": 963
+      },
+      "style": {
+        "color": "#e26ac9",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f17aac00718c65fc0d69038da4b997b77c7029c7",
+        "title": "e.g. YÅ \"Come On Venoms - Original Mix\"",
+        "trackId": "22lYJk7vHxm25sudl8tAq8"
+      },
+      "elementId": "item2602",
+      "href": "https://everynoise.com/engenremap-technorave.html"
+    },
+    {
+      "genreName": "hardgroove",
+      "positioning": {
+        "top": 801,
+        "left": 1240
+      },
+      "style": {
+        "color": "#d383d9",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b80f2fc56c584117fb0a13cc0d1c75c0930f92a0",
+        "title": "e.g. Nicolas Vogler \"Warehouse Jazz\"",
+        "trackId": "7qp2NFrzqmarNPDK6YvMMI"
+      },
+      "elementId": "item3708",
+      "href": "https://everynoise.com/engenremap-hardgroove.html"
+    }
   ]
 }

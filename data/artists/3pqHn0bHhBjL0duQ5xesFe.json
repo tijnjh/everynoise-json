@@ -15,9 +15,44 @@
   },
   "elementId": "item22",
   "href": "https://everynoise.com/artistprofile.html?id=3pqHn0bHhBjL0duQ5xesFe",
-  "id": "3pqHn0bHhBjL0duQ5xesFe",
+  "spotifyId": "3pqHn0bHhBjL0duQ5xesFe",
+  "itunesId": null,
   "genres": [
-    "deeptechno",
-    "minimaldub"
+    {
+      "genreName": "deep techno",
+      "positioning": {
+        "top": 902,
+        "left": 1256
+      },
+      "style": {
+        "color": "#af96cc",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f2fa880b1f502ddde4f2776eb735329a142ba6e8",
+        "title": "e.g. Woo York \"Samum - 8Kays Remix\"",
+        "trackId": "1h7E73gjm0VELmrT4TcLHo"
+      },
+      "elementId": "item3157",
+      "href": "https://everynoise.com/engenremap-deeptechno.html"
+    },
+    {
+      "genreName": "minimal dub",
+      "positioning": {
+        "top": 1306,
+        "left": 1095
+      },
+      "style": {
+        "color": "#c08ad7",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/568bdc9e87c690add84ddacc7a9add23bb7a9a71",
+        "title": "e.g. Tensal \"ZOY.AYN - Original\"",
+        "trackId": "4DZdgHxftinsAKFXCSiEvb"
+      },
+      "elementId": "item3370",
+      "href": "https://everynoise.com/engenremap-minimaldub.html"
+    }
   ]
 }

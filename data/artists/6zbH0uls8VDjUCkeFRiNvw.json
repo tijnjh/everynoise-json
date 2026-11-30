@@ -15,11 +15,80 @@
   },
   "elementId": "item124",
   "href": "https://everynoise.com/artistprofile.html?id=6zbH0uls8VDjUCkeFRiNvw",
-  "id": "6zbH0uls8VDjUCkeFRiNvw",
+  "spotifyId": "6zbH0uls8VDjUCkeFRiNvw",
+  "itunesId": null,
   "genres": [
-    "swedishdeathmetal",
-    "grislydeathmetal",
-    "swedishgrindcore",
-    "belfastmetal"
+    {
+      "genreName": "swedish death metal",
+      "positioning": {
+        "top": 8527,
+        "left": 143
+      },
+      "style": {
+        "color": "#e64576",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/28188fe75b8550b089b59c9ba9d92fff7bfcbae3",
+        "title": "e.g. Desultory \"Life Shatters\"",
+        "trackId": "5sPe4QfWUL7Vmz3vhl2SdE"
+      },
+      "elementId": "item1320",
+      "href": "https://everynoise.com/engenremap-swedishdeathmetal.html"
+    },
+    {
+      "genreName": "grisly death metal",
+      "positioning": {
+        "top": 8322,
+        "left": 147
+      },
+      "style": {
+        "color": "#e94189",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3d2c5233139e062e98bc25c54c65a9760379d90d",
+        "title": "e.g. Skeletal Remains \"Void of Despair\"",
+        "trackId": "7KfqeyqviGbEwOKDziI4Ay"
+      },
+      "elementId": "item5510",
+      "href": "https://everynoise.com/engenremap-grislydeathmetal.html"
+    },
+    {
+      "genreName": "swedish grindcore",
+      "positioning": {
+        "top": 10526,
+        "left": 81
+      },
+      "style": {
+        "color": "#eb237d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b8638db23fb37f4750e779a7f9ecd5863b3520dc",
+        "title": "e.g. Gadget \"Intenso\"",
+        "trackId": "6Ei3KEZdfmU7gAzof4MiOe"
+      },
+      "elementId": "item5513",
+      "href": "https://everynoise.com/engenremap-swedishgrindcore.html"
+    },
+    {
+      "genreName": "belfast metal",
+      "positioning": {
+        "top": 8210,
+        "left": 165
+      },
+      "style": {
+        "color": "#d65d44",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/dc8e484f9d092467322eab4f842f8095511bfaeb",
+        "title": "e.g. The Crawling \"March of the Worm\"",
+        "trackId": "732QLUxaqT2ZoxdKvL5okh"
+      },
+      "elementId": "item5960",
+      "href": "https://everynoise.com/engenremap-belfastmetal.html"
+    }
   ]
 }

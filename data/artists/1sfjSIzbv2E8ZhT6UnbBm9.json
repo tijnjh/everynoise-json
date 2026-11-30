@@ -15,9 +15,44 @@
   },
   "elementId": "item2",
   "href": "https://everynoise.com/artistprofile.html?id=1sfjSIzbv2E8ZhT6UnbBm9",
-  "id": "1sfjSIzbv2E8ZhT6UnbBm9",
+  "spotifyId": "1sfjSIzbv2E8ZhT6UnbBm9",
+  "itunesId": null,
   "genres": [
-    "greekindie",
-    "greekdowntempo"
+    {
+      "genreName": "greek indie",
+      "positioning": {
+        "top": 8571,
+        "left": 576
+      },
+      "style": {
+        "color": "#928e58",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/99ec3f20eec16fe10702e74a8fa2b2d85d4c405f",
+        "title": "e.g. K. BHTA \"Tyxero Asteri\"",
+        "trackId": "5AvyefDkaRgDajjqbfN8vv"
+      },
+      "elementId": "item2566",
+      "href": "https://everynoise.com/engenremap-greekindie.html"
+    },
+    {
+      "genreName": "greek downtempo",
+      "positioning": {
+        "top": 3632,
+        "left": 951
+      },
+      "style": {
+        "color": "#998f94",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9ca57cf661b97e4957c197c0ce68e7155faf669b",
+        "title": "e.g. Kill Emil \"Lala\"",
+        "trackId": "0RRxzZrSZoNKWExqAhYhu8"
+      },
+      "elementId": "item3186",
+      "href": "https://everynoise.com/engenremap-greekdowntempo.html"
+    }
   ]
 }

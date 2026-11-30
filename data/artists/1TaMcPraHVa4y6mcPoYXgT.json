@@ -15,10 +15,62 @@
   },
   "elementId": "item121",
   "href": "https://everynoise.com/artistprofile.html?id=1TaMcPraHVa4y6mcPoYXgT",
-  "id": "1TaMcPraHVa4y6mcPoYXgT",
+  "spotifyId": "1TaMcPraHVa4y6mcPoYXgT",
+  "itunesId": null,
   "genres": [
-    "modernbluesrock",
-    "dutchindie",
-    "dutchblues"
+    {
+      "genreName": "modern blues rock",
+      "positioning": {
+        "top": 11442,
+        "left": 484
+      },
+      "style": {
+        "color": "#b67324",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6da5342d447bb2bbf372cf64d8f321d6e8e0c72d",
+        "title": "e.g. The Stone Foxes \"I'm A King Bee\"",
+        "trackId": "01RPOnIW38TuFv0CvHdVmz"
+      },
+      "elementId": "item330",
+      "href": "https://everynoise.com/engenremap-modernbluesrock.html"
+    },
+    {
+      "genreName": "dutch indie",
+      "positioning": {
+        "top": 11031,
+        "left": 547
+      },
+      "style": {
+        "color": "#928825",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/39179debe2740f6e86a711cc7c18935dc45d9bf1",
+        "title": "e.g. Spinvis \"Voor Ik Vergeet\"",
+        "trackId": "5lQozZo5ESEJ1g2cWjetba"
+      },
+      "elementId": "item1243",
+      "href": "https://everynoise.com/engenremap-dutchindie.html"
+    },
+    {
+      "genreName": "dutch blues",
+      "positioning": {
+        "top": 12474,
+        "left": 593
+      },
+      "style": {
+        "color": "#978221",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5b096c6ff67cd122fdca06e9a8a50869f9dcc337",
+        "title": "e.g. Cuby & The Blizzards \"Window Of My Eyes - From \"The American\" Soundtrack\"",
+        "trackId": "5sTFozFnwuXbWyw0Qaj4LX"
+      },
+      "elementId": "item4208",
+      "href": "https://everynoise.com/engenremap-dutchblues.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item194",
   "href": "https://everynoise.com/artistprofile.html?id=2XKBOnP3qXHP2FpzKplAYh",
-  "id": "2XKBOnP3qXHP2FpzKplAYh",
+  "spotifyId": "2XKBOnP3qXHP2FpzKplAYh",
+  "itunesId": 44972964,
   "genres": [
-    "softrock",
-    "classicopm"
+    {
+      "genreName": "soft rock",
+      "positioning": {
+        "top": 10613,
+        "left": 630
+      },
+      "style": {
+        "color": "#97800f",
+        "fontSize": "121%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0408c4e5f1d51b6b605429205342fde6930d96ea",
+        "title": "e.g. Kenny Loggins \"Footloose\"",
+        "trackId": "4O4Z8VFczL8MxIOmqVWc1b"
+      },
+      "elementId": "item26",
+      "href": "https://everynoise.com/engenremap-softrock.html"
+    },
+    {
+      "genreName": "classic opm",
+      "positioning": {
+        "top": 13441,
+        "left": 559
+      },
+      "style": {
+        "color": "#719710",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8a27521dd44bab80640dff0c90518dcd6eb06fad",
+        "title": "e.g. Leah Navarro \"Ang Pag-Ibig Kong Ito\"",
+        "trackId": "2rPuNCmYXiAwYxChgZpamG"
+      },
+      "elementId": "item689",
+      "href": "https://everynoise.com/engenremap-classicopm.html"
+    }
   ]
 }

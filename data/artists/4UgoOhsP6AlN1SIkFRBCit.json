@@ -15,10 +15,62 @@
   },
   "elementId": "item71",
   "href": "https://everynoise.com/artistprofile.html?id=4UgoOhsP6AlN1SIkFRBCit",
-  "id": "4UgoOhsP6AlN1SIkFRBCit",
+  "spotifyId": "4UgoOhsP6AlN1SIkFRBCit",
+  "itunesId": null,
   "genres": [
-    "classiccitypop",
-    "classicjapanesejazz",
-    "japanesevocaljazz"
+    {
+      "genreName": "classic city pop",
+      "positioning": {
+        "top": 7956,
+        "left": 734
+      },
+      "style": {
+        "color": "#9f8418",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f7292a164a3bf9d63efc5367d30c84dacb70137d",
+        "title": "e.g. Yu Hayami \"夏色のナンシー\"",
+        "trackId": "2sBR4bPZoFmvZzpz1O8NlJ"
+      },
+      "elementId": "item1132",
+      "href": "https://everynoise.com/engenremap-classiccitypop.html"
+    },
+    {
+      "genreName": "classic japanese jazz",
+      "positioning": {
+        "top": 14847,
+        "left": 736
+      },
+      "style": {
+        "color": "#708d7d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7d9b430325223f7d8756d9d0903121cba18c9423",
+        "title": "e.g. TAKAO UEMATSU \"Invitation\"",
+        "trackId": "0cUwc8zyR080D1XEBBsl7J"
+      },
+      "elementId": "item2667",
+      "href": "https://everynoise.com/engenremap-classicjapanesejazz.html"
+    },
+    {
+      "genreName": "japanese vocal jazz",
+      "positioning": {
+        "top": 16927,
+        "left": 790
+      },
+      "style": {
+        "color": "#5a9a0e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c35e6eb36ea81212c258145a7af3f0206586b53d",
+        "title": "e.g. Keiko Lee \"あまく危険な香り\"",
+        "trackId": "20zUGh2zhpcSFm68IVA2Ti"
+      },
+      "elementId": "item3113",
+      "href": "https://everynoise.com/engenremap-japanesevocaljazz.html"
+    }
   ]
 }

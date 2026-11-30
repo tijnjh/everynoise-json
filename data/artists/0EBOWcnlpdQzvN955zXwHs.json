@@ -15,10 +15,62 @@
   },
   "elementId": "item83",
   "href": "https://everynoise.com/artistprofile.html?id=0EBOWcnlpdQzvN955zXwHs",
-  "id": "0EBOWcnlpdQzvN955zXwHs",
+  "spotifyId": "0EBOWcnlpdQzvN955zXwHs",
+  "itunesId": null,
   "genres": [
-    "canadianmetal",
-    "deathrash",
-    "vancouvermetal"
+    {
+      "genreName": "canadian metal",
+      "positioning": {
+        "top": 8122,
+        "left": 232
+      },
+      "style": {
+        "color": "#da533e",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2a9701ee77a836a0e77310babdc7b3899dabd6a4",
+        "title": "e.g. Beyond Creation \"Omnipresent Perception\"",
+        "trackId": "37tmFNDLCoe1U9zfZqQ1Qf"
+      },
+      "elementId": "item606",
+      "href": "https://everynoise.com/engenremap-canadianmetal.html"
+    },
+    {
+      "genreName": "deathrash",
+      "positioning": {
+        "top": 9512,
+        "left": 205
+      },
+      "style": {
+        "color": "#ea3e54",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/993c1c4134727fed2ce73a4cbdde6efec37b91ae",
+        "title": "e.g. Demolition Hammer \"Infectious Hospital Waste\"",
+        "trackId": "1JtlCg0HnOiwTlIEVoHk62"
+      },
+      "elementId": "item2393",
+      "href": "https://everynoise.com/engenremap-deathrash.html"
+    },
+    {
+      "genreName": "vancouver metal",
+      "positioning": {
+        "top": 8013,
+        "left": 229
+      },
+      "style": {
+        "color": "#cf595a",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4e986b86d942e87846ff6429e342ef045f6a12fd",
+        "title": "e.g. Neck of the Woods \"Bloodletting A Phantom Limb\"",
+        "trackId": "51QefLSI5YDkWcDtFtUtGc"
+      },
+      "elementId": "item2998",
+      "href": "https://everynoise.com/engenremap-vancouvermetal.html"
+    }
   ]
 }

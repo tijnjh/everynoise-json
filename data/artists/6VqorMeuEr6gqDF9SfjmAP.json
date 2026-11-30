@@ -15,9 +15,44 @@
   },
   "elementId": "item90",
   "href": "https://everynoise.com/artistprofile.html?id=6VqorMeuEr6gqDF9SfjmAP",
-  "id": "6VqorMeuEr6gqDF9SfjmAP",
+  "spotifyId": "6VqorMeuEr6gqDF9SfjmAP",
+  "itunesId": null,
   "genres": [
-    "soulblues",
-    "memphisblues"
+    {
+      "genreName": "soul blues",
+      "positioning": {
+        "top": 16423,
+        "left": 854
+      },
+      "style": {
+        "color": "#728412",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e2d93ca798309a135b8e9a687b738f26e2c936fa",
+        "title": "e.g. John Primer \"Pay the Price\"",
+        "trackId": "7wWH5g020mkyhjo0zzL3ty"
+      },
+      "elementId": "item579",
+      "href": "https://everynoise.com/engenremap-soulblues.html"
+    },
+    {
+      "genreName": "memphis blues",
+      "positioning": {
+        "top": 18177,
+        "left": 1023
+      },
+      "style": {
+        "color": "#6c821d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/dfa4feaac048e4cf4ae62ac928959ad1d785f941",
+        "title": "e.g. Sleepy John Estes \"Little Laura Blues\"",
+        "trackId": "5oh9VZzYQcr1DW5cAOFZjV"
+      },
+      "elementId": "item2426",
+      "href": "https://everynoise.com/engenremap-memphisblues.html"
+    }
   ]
 }

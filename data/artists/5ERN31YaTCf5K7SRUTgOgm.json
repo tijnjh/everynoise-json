@@ -15,9 +15,44 @@
   },
   "elementId": "item42",
   "href": "https://everynoise.com/artistprofile.html?id=5ERN31YaTCf5K7SRUTgOgm",
-  "id": "5ERN31YaTCf5K7SRUTgOgm",
+  "spotifyId": "5ERN31YaTCf5K7SRUTgOgm",
+  "itunesId": null,
   "genres": [
-    "antiviralpop",
-    "parody"
+    {
+      "genreName": "antiviral pop",
+      "positioning": {
+        "top": 6433,
+        "left": 824
+      },
+      "style": {
+        "color": "#ae7d27",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3178c29241ec4f6ec3fc56198bf353323a47f7c5",
+        "title": "e.g. Brad Knauber \"Don't Mine At Night - Minecraft Parody\"",
+        "trackId": "68qjS7DsWSTfxuaKLcPc3j"
+      },
+      "elementId": "item1023",
+      "href": "https://everynoise.com/engenremap-antiviralpop.html"
+    },
+    {
+      "genreName": "parody",
+      "positioning": {
+        "top": 12055,
+        "left": 945
+      },
+      "style": {
+        "color": "#917707",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0b516801ec0a770edee38f4436ae26cbbc3c0e5f",
+        "title": "e.g. Tenacious D \"Tribute\"",
+        "trackId": "6crBy2sODw2HS53xquM6us"
+      },
+      "elementId": "item1725",
+      "href": "https://everynoise.com/engenremap-parody.html"
+    }
   ]
 }

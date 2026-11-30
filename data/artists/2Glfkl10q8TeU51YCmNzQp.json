@@ -15,9 +15,44 @@
   },
   "elementId": "item28",
   "href": "https://everynoise.com/artistprofile.html?id=2Glfkl10q8TeU51YCmNzQp",
-  "id": "2Glfkl10q8TeU51YCmNzQp",
+  "spotifyId": "2Glfkl10q8TeU51YCmNzQp",
+  "itunesId": null,
   "genres": [
-    "polyphony",
-    "womenschoir"
+    {
+      "genreName": "polyphony",
+      "positioning": {
+        "top": 19825,
+        "left": 258
+      },
+      "style": {
+        "color": "#3d9f12",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/960dc5bac6dae8387ca80850f333919c60a1e3aa",
+        "title": "e.g. Voci di a Gravona \"Sucietà\"",
+        "trackId": "6Bbdmt1zcZb1yDNW455cht"
+      },
+      "elementId": "item3789",
+      "href": "https://everynoise.com/engenremap-polyphony.html"
+    },
+    {
+      "genreName": "women's choir",
+      "positioning": {
+        "top": 19608,
+        "left": 272
+      },
+      "style": {
+        "color": "#489136",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/84f55a414bf8b5609b547803e4f87691ba3cab94",
+        "title": "e.g. Bulgarian Voices Angelite \"Legend\"",
+        "trackId": "7hAK6BNmKkuH4TukUoGgFY"
+      },
+      "elementId": "item5128",
+      "href": "https://everynoise.com/engenremap-womenschoir.html"
+    }
   ]
 }

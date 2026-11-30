@@ -15,9 +15,44 @@
   },
   "elementId": "item226",
   "href": "https://everynoise.com/artistprofile.html?id=2wDZiOSGlVZbHYSqAeJRW9",
-  "id": "2wDZiOSGlVZbHYSqAeJRW9",
+  "spotifyId": "2wDZiOSGlVZbHYSqAeJRW9",
+  "itunesId": null,
   "genres": [
-    "jrock",
-    "jpunk"
+    {
+      "genreName": "j-rock",
+      "positioning": {
+        "top": 6062,
+        "left": 404
+      },
+      "style": {
+        "color": "#c66e17",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5324f9b2323a3b870768c91249d4ef0e195fc9dd",
+        "title": "e.g. Fujifabric \"若者のすべて\"",
+        "trackId": "5dH4asCl80Mvbsoz6zJVyZ"
+      },
+      "elementId": "item163",
+      "href": "https://everynoise.com/engenremap-jrock.html"
+    },
+    {
+      "genreName": "j-punk",
+      "positioning": {
+        "top": 7383,
+        "left": 312
+      },
+      "style": {
+        "color": "#df532a",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7c0ec7f5e4c9576e974ccdf9e00b60039581df72",
+        "title": "e.g. 54 Nude Honeys \"Drop the Gun\"",
+        "trackId": "4g69NE1oNcYW1ThetOB1ay"
+      },
+      "elementId": "item2192",
+      "href": "https://everynoise.com/engenremap-jpunk.html"
+    }
   ]
 }

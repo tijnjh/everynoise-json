@@ -15,9 +15,44 @@
   },
   "elementId": "item14",
   "href": "https://everynoise.com/artistprofile.html?id=0IQalWuw5NBk1xXG5GK0Bv",
-  "id": "0IQalWuw5NBk1xXG5GK0Bv",
+  "spotifyId": "0IQalWuw5NBk1xXG5GK0Bv",
+  "itunesId": null,
   "genres": [
-    "shibuyakei",
-    "osharekei"
+    {
+      "genreName": "shibuya-kei",
+      "positioning": {
+        "top": 5314,
+        "left": 770
+      },
+      "style": {
+        "color": "#ae7f44",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b343bd2d2672b0612d43c00da07848965f2a9ffb",
+        "title": "e.g. Flipper's Guitar \"恋とマシンガン -Young,Alive,in Love-\"",
+        "trackId": "2fF0kALSrXVJj1H1jJM69G"
+      },
+      "elementId": "item2231",
+      "href": "https://everynoise.com/engenremap-shibuyakei.html"
+    },
+    {
+      "genreName": "oshare kei",
+      "positioning": {
+        "top": 4179,
+        "left": 325
+      },
+      "style": {
+        "color": "#db6111",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/02a379772a0fe0ebe78cc439f125522f2bab56ba",
+        "title": "e.g. D=OUT \"感電18号\"",
+        "trackId": "2j9I2qUBhFTZorhuTlLjBi"
+      },
+      "elementId": "item3049",
+      "href": "https://everynoise.com/engenremap-osharekei.html"
+    }
   ]
 }

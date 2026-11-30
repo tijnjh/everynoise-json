@@ -15,9 +15,44 @@
   },
   "elementId": "item39",
   "href": "https://everynoise.com/artistprofile.html?id=3qUMmh5biaB5hqpF4LqS3m",
-  "id": "3qUMmh5biaB5hqpF4LqS3m",
+  "spotifyId": "3qUMmh5biaB5hqpF4LqS3m",
+  "itunesId": null,
   "genres": [
-    "vocaljazz",
-    "torchsong"
+    {
+      "genreName": "vocal jazz",
+      "positioning": {
+        "top": 19562,
+        "left": 795
+      },
+      "style": {
+        "color": "#4b912d",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7a59310caa3447875d61882e5d5eda6ce150018c",
+        "title": "e.g. Dinah Washington \"What A Diff'rence A Day Made\"",
+        "trackId": "66iKqUazBbTlAEjcZrpDkD"
+      },
+      "elementId": "item150",
+      "href": "https://everynoise.com/engenremap-vocaljazz.html"
+    },
+    {
+      "genreName": "torch song",
+      "positioning": {
+        "top": 20222,
+        "left": 756
+      },
+      "style": {
+        "color": "#41960d",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f5bc3359cb3bedf2c683b66f445e79239c521c28",
+        "title": "e.g. Dinah Shore \"My Melancholy Baby\"",
+        "trackId": "5I6Z43PxKiAJv5qnJ7UYOb"
+      },
+      "elementId": "item640",
+      "href": "https://everynoise.com/engenremap-torchsong.html"
+    }
   ]
 }

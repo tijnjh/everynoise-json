@@ -15,9 +15,44 @@
   },
   "elementId": "item102",
   "href": "https://everynoise.com/artistprofile.html?id=5hf8SlK6IiMbd1lqQwMgVB",
-  "id": "5hf8SlK6IiMbd1lqQwMgVB",
+  "spotifyId": "5hf8SlK6IiMbd1lqQwMgVB",
+  "itunesId": null,
   "genres": [
-    "fingerstyle",
-    "bahamianfolk"
+    {
+      "genreName": "fingerstyle",
+      "positioning": {
+        "top": 18030,
+        "left": 969
+      },
+      "style": {
+        "color": "#4fa6b4",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8d6750f7a93ebc556cd183b1c71c799cc2ecd6b4",
+        "title": "e.g. Isato Nakagawa \"Sky Scraper\"",
+        "trackId": "7hmfnWD66xxYHXyhG5QyXN"
+      },
+      "elementId": "item2290",
+      "href": "https://everynoise.com/engenremap-fingerstyle.html"
+    },
+    {
+      "genreName": "bahamian folk",
+      "positioning": {
+        "top": 17767,
+        "left": 1114
+      },
+      "style": {
+        "color": "#62882d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6c4e8787192ac09d453bcf6f5b093d5a242b6b49",
+        "title": "e.g. Andre Toussaint \"Perfida\"",
+        "trackId": "2FCUiTKBqqf51hJvPOljZP"
+      },
+      "elementId": "item5558",
+      "href": "https://everynoise.com/engenremap-bahamianfolk.html"
+    }
   ]
 }

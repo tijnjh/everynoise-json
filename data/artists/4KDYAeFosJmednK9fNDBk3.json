@@ -15,9 +15,44 @@
   },
   "elementId": "item100",
   "href": "https://everynoise.com/artistprofile.html?id=4KDYAeFosJmednK9fNDBk3",
-  "id": "4KDYAeFosJmednK9fNDBk3",
+  "spotifyId": "4KDYAeFosJmednK9fNDBk3",
+  "itunesId": null,
   "genres": [
-    "neonpoppunk",
-    "popemo"
+    {
+      "genreName": "neon pop punk",
+      "positioning": {
+        "top": 4483,
+        "left": 344
+      },
+      "style": {
+        "color": "#cb6f06",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6e23fcc4affb471e1a2077e1b23cc7ff240c0060",
+        "title": "e.g. Every Avenue \"Tell Me I'm A Wreck\"",
+        "trackId": "203zTFd1zbfG0fiOG9OREv"
+      },
+      "elementId": "item252",
+      "href": "https://everynoise.com/engenremap-neonpoppunk.html"
+    },
+    {
+      "genreName": "pop emo",
+      "positioning": {
+        "top": 3887,
+        "left": 325
+      },
+      "style": {
+        "color": "#cc7006",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/118cb13c2f198282acc8b52ce475fbb739d1c5c9",
+        "title": "e.g. We Are The In Crowd \"The Best Thing (That Never Happened)\"",
+        "trackId": "5H4nCAMT63jW86e8s81VV4"
+      },
+      "elementId": "item395",
+      "href": "https://everynoise.com/engenremap-popemo.html"
+    }
   ]
 }

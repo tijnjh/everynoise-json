@@ -15,9 +15,44 @@
   },
   "elementId": "item59",
   "href": "https://everynoise.com/artistprofile.html?id=5sDZDEB6nIDz1O4kk4iyTq",
-  "id": "5sDZDEB6nIDz1O4kk4iyTq",
+  "spotifyId": "5sDZDEB6nIDz1O4kk4iyTq",
+  "itunesId": 4345368,
   "genres": [
-    "classicaltrumpet",
-    "baroquebrass"
+    {
+      "genreName": "classical trumpet",
+      "positioning": {
+        "top": 18686,
+        "left": 576
+      },
+      "style": {
+        "color": "#43999c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3cc6c9f2a67c8bf6b8fb7afb0caae48f4ea93e79",
+        "title": "e.g. Philip Smith \"Someone to Watch Over Me (arr. Joseph Turrin)\"",
+        "trackId": "1M0BoZPz7PLmZ3yudl0Vo9"
+      },
+      "elementId": "item4654",
+      "href": "https://everynoise.com/engenremap-classicaltrumpet.html"
+    },
+    {
+      "genreName": "baroque brass",
+      "positioning": {
+        "top": 21169,
+        "left": 464
+      },
+      "style": {
+        "color": "#27a4c8",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/486da717ad72439dfd3bc80580ece35a642e574c",
+        "title": "e.g. Niklas Eklund \"Trumpet Concerto in D Major, G. 28: I. Allegro\"",
+        "trackId": "5T5k4XS2s6xeKZz1eIv8sD"
+      },
+      "elementId": "item6282",
+      "href": "https://everynoise.com/engenremap-baroquebrass.html"
+    }
   ]
 }

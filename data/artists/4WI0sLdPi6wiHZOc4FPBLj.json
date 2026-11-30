@@ -15,9 +15,44 @@
   },
   "elementId": "item21",
   "href": "https://everynoise.com/artistprofile.html?id=4WI0sLdPi6wiHZOc4FPBLj",
-  "id": "4WI0sLdPi6wiHZOc4FPBLj",
+  "spotifyId": "4WI0sLdPi6wiHZOc4FPBLj",
+  "itunesId": null,
   "genres": [
-    "psychedelicjazzfusion",
-    "deepspacerock"
+    {
+      "genreName": "psychedelic jazz fusion",
+      "positioning": {
+        "top": 12044,
+        "left": 521
+      },
+      "style": {
+        "color": "#958199",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/25acba0b095fb636f212d52c029bb930d03cb2ad",
+        "title": "e.g. Karl Hector & The Malcouns \"Kingdom of D'mt\"",
+        "trackId": "15Cv0RFfDJQwAeZKcgQjrf"
+      },
+      "elementId": "item4309",
+      "href": "https://everynoise.com/engenremap-psychedelicjazzfusion.html"
+    },
+    {
+      "genreName": "deep space rock",
+      "positioning": {
+        "top": 10232,
+        "left": 289
+      },
+      "style": {
+        "color": "#aa7583",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0ffcd27cc2a28181bb665d7b85ae5e57c448f74f",
+        "title": "e.g. Dave Brock \"Bring It on Home - 1996 Remaster\"",
+        "trackId": "5uxaPhsdottQSnLLi12zlG"
+      },
+      "elementId": "item5905",
+      "href": "https://everynoise.com/engenremap-deepspacerock.html"
+    }
   ]
 }

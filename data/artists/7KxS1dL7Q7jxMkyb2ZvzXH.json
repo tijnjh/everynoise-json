@@ -15,9 +15,44 @@
   },
   "elementId": "item31",
   "href": "https://everynoise.com/artistprofile.html?id=7KxS1dL7Q7jxMkyb2ZvzXH",
-  "id": "7KxS1dL7Q7jxMkyb2ZvzXH",
+  "spotifyId": "7KxS1dL7Q7jxMkyb2ZvzXH",
+  "itunesId": null,
   "genres": [
-    "synthwave",
-    "futurerock"
+    {
+      "genreName": "synthwave",
+      "positioning": {
+        "top": 2450,
+        "left": 573
+      },
+      "style": {
+        "color": "#b491a3",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/18cfb6baa649686f000e3de0d1c7eea698a358a9",
+        "title": "e.g. Phaserland \"Kissing in Berlin\"",
+        "trackId": "1BfhVwH9qy1BYIT8Ernu9x"
+      },
+      "elementId": "item1048",
+      "href": "https://everynoise.com/engenremap-synthwave.html"
+    },
+    {
+      "genreName": "future rock",
+      "positioning": {
+        "top": 2482,
+        "left": 390
+      },
+      "style": {
+        "color": "#d97065",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/34ea920800494cea6df2dbcda64aab915e53b749",
+        "title": "e.g. Circle of Dust \"Contagion\"",
+        "trackId": "6LMjSt9vwT4Q827avd4y8E"
+      },
+      "elementId": "item1728",
+      "href": "https://everynoise.com/engenremap-futurerock.html"
+    }
   ]
 }

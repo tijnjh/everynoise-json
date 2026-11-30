@@ -15,11 +15,80 @@
   },
   "elementId": "item159",
   "href": "https://everynoise.com/artistprofile.html?id=3S3T7zQ5vPdxH6vvh4ipxm",
-  "id": "3S3T7zQ5vPdxH6vvh4ipxm",
+  "spotifyId": "3S3T7zQ5vPdxH6vvh4ipxm",
+  "itunesId": null,
   "genres": [
-    "afrobeats",
-    "nigerianpop",
-    "igbopop",
-    "igborap"
+    {
+      "genreName": "afrobeats",
+      "positioning": {
+        "top": 8601,
+        "left": 1066
+      },
+      "style": {
+        "color": "#b88806",
+        "fontSize": "112%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d9b97825d2fd155ef58cc5d3693b6e3b09ca8b42",
+        "title": "e.g. Ice Prince \"KOLO (feat. Oxlade)\"",
+        "trackId": "1UM3RVanAaakxcx9GkfNTL"
+      },
+      "elementId": "item105",
+      "href": "https://everynoise.com/engenremap-afrobeats.html"
+    },
+    {
+      "genreName": "nigerian pop",
+      "positioning": {
+        "top": 9344,
+        "left": 1068
+      },
+      "style": {
+        "color": "#b48906",
+        "fontSize": "111%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1bb47d08b57daaa52ed24ee384a386107cf260fb",
+        "title": "e.g. WurlD \"Sarafina\"",
+        "trackId": "0ihzl8eB3WzXt0dJm00iwN"
+      },
+      "elementId": "item135",
+      "href": "https://everynoise.com/engenremap-nigerianpop.html"
+    },
+    {
+      "genreName": "igbo pop",
+      "positioning": {
+        "top": 12512,
+        "left": 1053
+      },
+      "style": {
+        "color": "#c08011",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3847d9e0c133db3f782cb88d652ace204db8fc3a",
+        "title": "e.g. Zoro \"M.A.D (feat. MohBad)\"",
+        "trackId": "40q38o0RyEBtbidicwvfhm"
+      },
+      "elementId": "item2527",
+      "href": "https://everynoise.com/engenremap-igbopop.html"
+    },
+    {
+      "genreName": "igbo rap",
+      "positioning": {
+        "top": 11778,
+        "left": 1077
+      },
+      "style": {
+        "color": "#c18407",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a114a4885b0b1e1677038b05d215d2d5e8346427",
+        "title": "e.g. Nuno Zigi \"Free Spirit\"",
+        "trackId": "6wNPEjPMuGBt74nZia9gdt"
+      },
+      "elementId": "item3264",
+      "href": "https://everynoise.com/engenremap-igborap.html"
+    }
   ]
 }

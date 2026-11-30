@@ -15,9 +15,44 @@
   },
   "elementId": "item40",
   "href": "https://everynoise.com/artistprofile.html?id=2LQeYKxQ99Y844Y2fxCGQn",
-  "id": "2LQeYKxQ99Y844Y2fxCGQn",
+  "spotifyId": "2LQeYKxQ99Y844Y2fxCGQn",
+  "itunesId": null,
   "genres": [
-    "cooljazz",
-    "jazzvibraphone"
+    {
+      "genreName": "cool jazz",
+      "positioning": {
+        "top": 19328,
+        "left": 860
+      },
+      "style": {
+        "color": "#4d965c",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1406b9eeedd7756cba6e52040aaa75f4461e2d25",
+        "title": "e.g. Lee Konitz \"Someone To Watch Over Me\"",
+        "trackId": "3Gcpi1CwKoQtc8B3H2ZOIX"
+      },
+      "elementId": "item891",
+      "href": "https://everynoise.com/engenremap-cooljazz.html"
+    },
+    {
+      "genreName": "jazz vibraphone",
+      "positioning": {
+        "top": 17767,
+        "left": 931
+      },
+      "style": {
+        "color": "#5a965d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b9a7493f1f377fe981d81677c320f0cd5f4fc057",
+        "title": "e.g. Bobby Hutcherson \"Stardust\"",
+        "trackId": "6QqXTZUL8O3y46rgDEWnsm"
+      },
+      "elementId": "item3688",
+      "href": "https://everynoise.com/engenremap-jazzvibraphone.html"
+    }
   ]
 }

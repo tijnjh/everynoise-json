@@ -15,9 +15,44 @@
   },
   "elementId": "item161",
   "href": "https://everynoise.com/artistprofile.html?id=23RFcFPH5M1VujqME8ykHK",
-  "id": "23RFcFPH5M1VujqME8ykHK",
+  "spotifyId": "23RFcFPH5M1VujqME8ykHK",
+  "itunesId": null,
   "genres": [
-    "renaissance",
-    "portugueseearlymusic"
+    {
+      "genreName": "renaissance",
+      "positioning": {
+        "top": 21852,
+        "left": 244
+      },
+      "style": {
+        "color": "#20a65b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/54c100ee480cfbf28970502441b02c4042ffbb1c",
+        "title": "e.g. Jacob Obrecht \"Salve Regina\"",
+        "trackId": "0bDp3oq2bu2DM696YPAAdE"
+      },
+      "elementId": "item2682",
+      "href": "https://everynoise.com/engenremap-renaissance.html"
+    },
+    {
+      "genreName": "portuguese early music",
+      "positioning": {
+        "top": 21364,
+        "left": 287
+      },
+      "style": {
+        "color": "#2da25c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/130881a588ddf6dde606f76e57cb40a571829589",
+        "title": "e.g. Francisco António de Almeida \"Il trionfo d'amore, Introduzione: Introduzione: Sinfonia: Andante\"",
+        "trackId": "32OVVEsCddMUoQKoCmiI0r"
+      },
+      "elementId": "item6060",
+      "href": "https://everynoise.com/engenremap-portugueseearlymusic.html"
+    }
   ]
 }

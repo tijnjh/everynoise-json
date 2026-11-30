@@ -15,9 +15,44 @@
   },
   "elementId": "item82",
   "href": "https://everynoise.com/artistprofile.html?id=3SQmCZ7JwrS6uSpjAtNzEn",
-  "id": "3SQmCZ7JwrS6uSpjAtNzEn",
+  "spotifyId": "3SQmCZ7JwrS6uSpjAtNzEn",
+  "itunesId": null,
   "genres": [
-    "sami",
-    "yoik"
+    {
+      "genreName": "sami",
+      "positioning": {
+        "top": 13108,
+        "left": 568
+      },
+      "style": {
+        "color": "#6d9621",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/349a7e23ef0c78933a64311426b7049ae6c237a2",
+        "title": "e.g. Inger Marie Nilut \"Min duovdagat\"",
+        "trackId": "0J4uwk3YZjvBY3nsayJMCT"
+      },
+      "elementId": "item3684",
+      "href": "https://everynoise.com/engenremap-sami.html"
+    },
+    {
+      "genreName": "yoik",
+      "positioning": {
+        "top": 15529,
+        "left": 526
+      },
+      "style": {
+        "color": "#549a2c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/16fa00d8d3d58c97f42208cf2e233d69b5371939",
+        "title": "e.g. Anders P. Bongo \"Beassásmárkaniid\"",
+        "trackId": "1T0yaqtHSPAii0Eq0FQG8W"
+      },
+      "elementId": "item5286",
+      "href": "https://everynoise.com/engenremap-yoik.html"
+    }
   ]
 }

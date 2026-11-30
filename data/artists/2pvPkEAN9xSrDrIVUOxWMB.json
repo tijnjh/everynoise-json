@@ -15,9 +15,44 @@
   },
   "elementId": "item101",
   "href": "https://everynoise.com/artistprofile.html?id=2pvPkEAN9xSrDrIVUOxWMB",
-  "id": "2pvPkEAN9xSrDrIVUOxWMB",
+  "spotifyId": "2pvPkEAN9xSrDrIVUOxWMB",
+  "itunesId": null,
   "genres": [
-    "classiccountrypop",
-    "nashvillesound"
+    {
+      "genreName": "classic country pop",
+      "positioning": {
+        "top": 15448,
+        "left": 772
+      },
+      "style": {
+        "color": "#67910b",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/918a64c4ba003f7f57a3df6ca37d781dded15b92",
+        "title": "e.g. Donna Fargo \"The Happiest Girl In The Whole U.S.A.\"",
+        "trackId": "60ut42dYikYXfCZQcvVXYV"
+      },
+      "elementId": "item377",
+      "href": "https://everynoise.com/engenremap-classiccountrypop.html"
+    },
+    {
+      "genreName": "nashville sound",
+      "positioning": {
+        "top": 16394,
+        "left": 774
+      },
+      "style": {
+        "color": "#609417",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e02121c18cea7884d32fc8e9c63b1ff163054ad8",
+        "title": "e.g. Ferlin Husky \"Wings Of A Dove\"",
+        "trackId": "7HnhPu7mOMIpouuosKBdg6"
+      },
+      "elementId": "item713",
+      "href": "https://everynoise.com/engenremap-nashvillesound.html"
+    }
   ]
 }

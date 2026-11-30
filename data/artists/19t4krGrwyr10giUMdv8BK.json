@@ -15,9 +15,44 @@
   },
   "elementId": "item94",
   "href": "https://everynoise.com/artistprofile.html?id=19t4krGrwyr10giUMdv8BK",
-  "id": "19t4krGrwyr10giUMdv8BK",
+  "spotifyId": "19t4krGrwyr10giUMdv8BK",
+  "itunesId": null,
   "genres": [
-    "britpop",
-    "birminghamindie"
+    {
+      "genreName": "britpop",
+      "positioning": {
+        "top": 6827,
+        "left": 374
+      },
+      "style": {
+        "color": "#b97620",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/965410f1ef2fedb9474077ae8c6f4de167493863",
+        "title": "e.g. The Bluetones \"Slight Return\"",
+        "trackId": "3SyPTIK2xO4UhlpmKPsnK6"
+      },
+      "elementId": "item288",
+      "href": "https://everynoise.com/engenremap-britpop.html"
+    },
+    {
+      "genreName": "birmingham indie",
+      "positioning": {
+        "top": 7568,
+        "left": 433
+      },
+      "style": {
+        "color": "#a7821e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4722cf4f039aa1782030f23fd851f9102c0ba43d",
+        "title": "e.g. Peace \"Lovesick\"",
+        "trackId": "2NqVgVZstbhxp3FF8RieCa"
+      },
+      "elementId": "item3430",
+      "href": "https://everynoise.com/engenremap-birminghamindie.html"
+    }
   ]
 }

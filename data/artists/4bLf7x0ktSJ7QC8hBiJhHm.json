@@ -15,9 +15,44 @@
   },
   "elementId": "item15",
   "href": "https://everynoise.com/artistprofile.html?id=4bLf7x0ktSJ7QC8hBiJhHm",
-  "id": "4bLf7x0ktSJ7QC8hBiJhHm",
+  "spotifyId": "4bLf7x0ktSJ7QC8hBiJhHm",
+  "itunesId": null,
   "genres": [
-    "deathindustrial",
-    "powerelectronics"
+    {
+      "genreName": "death industrial",
+      "positioning": {
+        "top": 12899,
+        "left": 104
+      },
+      "style": {
+        "color": "#935eac",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c5da7de514a0af34cf28f374f3e7bb6918995e9a",
+        "title": "e.g. Trepaneringsritualen \"Black Egg\"",
+        "trackId": "5w7GitjVyqmiIWA71Pzzae"
+      },
+      "elementId": "item5178",
+      "href": "https://everynoise.com/engenremap-deathindustrial.html"
+    },
+    {
+      "genreName": "power electronics",
+      "positioning": {
+        "top": 13355,
+        "left": 122
+      },
+      "style": {
+        "color": "#a43eaa",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/87e5db3a27a9cfa4111bc18e64b3a1dada3bf073",
+        "title": "e.g. Anenzephalia \"Infarkt\"",
+        "trackId": "2eEn2cNUx1Cw5ktqz9e75S"
+      },
+      "elementId": "item5231",
+      "href": "https://everynoise.com/engenremap-powerelectronics.html"
+    }
   ]
 }

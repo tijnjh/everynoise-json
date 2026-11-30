@@ -15,9 +15,44 @@
   },
   "elementId": "item107",
   "href": "https://everynoise.com/artistprofile.html?id=1MMx79M5R1TLPK79krEpPK",
-  "id": "1MMx79M5R1TLPK79krEpPK",
+  "spotifyId": "1MMx79M5R1TLPK79krEpPK",
+  "itunesId": null,
   "genres": [
-    "meditation",
-    "healing"
+    {
+      "genreName": "meditation",
+      "positioning": {
+        "top": 19521,
+        "left": 87
+      },
+      "style": {
+        "color": "#4270d0",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/32f3164533b69a3dd621f42f5c81b2bf38a09b16",
+        "title": "e.g. Steven Halpern \"Om Zone 2.0 - I\"",
+        "trackId": "0mUambukVp9jZNQtdlnH0s"
+      },
+      "elementId": "item503",
+      "href": "https://everynoise.com/engenremap-meditation.html"
+    },
+    {
+      "genreName": "healing",
+      "positioning": {
+        "top": 16891,
+        "left": 151
+      },
+      "style": {
+        "color": "#801aa8",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/39b808e0e5e1f8032f13883c26fdec2bf674511a",
+        "title": "e.g. Sacred Earth \"Breathing Space\"",
+        "trackId": "53hZ7K9FClYjkTtrm6t1NK"
+      },
+      "elementId": "item1312",
+      "href": "https://everynoise.com/engenremap-healing.html"
+    }
   ]
 }

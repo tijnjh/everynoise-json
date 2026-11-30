@@ -15,9 +15,44 @@
   },
   "elementId": "item15",
   "href": "https://everynoise.com/artistprofile.html?id=3kCG4giKb7h5623JYYWIyy",
-  "id": "3kCG4giKb7h5623JYYWIyy",
+  "spotifyId": "3kCG4giKb7h5623JYYWIyy",
+  "itunesId": null,
   "genres": [
-    "thaitrap",
-    "thaipoprap"
+    {
+      "genreName": "thai trap",
+      "positioning": {
+        "top": 6060,
+        "left": 1077
+      },
+      "style": {
+        "color": "#949706",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bbdfd2aca45b189370eb1845092dc7c6f64d2375",
+        "title": "e.g. NAMEMT \"เมืองทอง\"",
+        "trackId": "4r534CDSukycIyCN2Sv5VE"
+      },
+      "elementId": "item1351",
+      "href": "https://everynoise.com/engenremap-thaitrap.html"
+    },
+    {
+      "genreName": "thai pop rap",
+      "positioning": {
+        "top": 10599,
+        "left": 1002
+      },
+      "style": {
+        "color": "#809d0b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/de40a1fc51b5db9aa032ddc667dd61a541451908",
+        "title": "e.g. Legendboy \"กฎของคนแพ้\"",
+        "trackId": "6bDgUsayxbE6r8Vs2URM6Z"
+      },
+      "elementId": "item2987",
+      "href": "https://everynoise.com/engenremap-thaipoprap.html"
+    }
   ]
 }

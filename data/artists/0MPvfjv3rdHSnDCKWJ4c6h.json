@@ -15,10 +15,62 @@
   },
   "elementId": "item43",
   "href": "https://everynoise.com/artistprofile.html?id=0MPvfjv3rdHSnDCKWJ4c6h",
-  "id": "0MPvfjv3rdHSnDCKWJ4c6h",
+  "spotifyId": "0MPvfjv3rdHSnDCKWJ4c6h",
+  "itunesId": 41622395,
   "genres": [
-    "musicatradicionalcubana",
-    "puertoricanfolk",
-    "bombayplena"
+    {
+      "genreName": "musica tradicional cubana",
+      "positioning": {
+        "top": 16745,
+        "left": 1023
+      },
+      "style": {
+        "color": "#868331",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7e6da4424bc9db17120a5b13add904ca74862c18",
+        "title": "e.g. Ñico Saquito \"Maria Cristina\"",
+        "trackId": "3hqjYthxFa5f21ISWn9xdN"
+      },
+      "elementId": "item1268",
+      "href": "https://everynoise.com/engenremap-musicatradicionalcubana.html"
+    },
+    {
+      "genreName": "puerto rican folk",
+      "positioning": {
+        "top": 15119,
+        "left": 994
+      },
+      "style": {
+        "color": "#8f880d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/28e48566905ca882aa24a983d2c56e77ff81bdc2",
+        "title": "e.g. Chuito El De Bayamon \"El Zorzal\"",
+        "trackId": "4Kqj0NL7XhyPdyk6BEhImO"
+      },
+      "elementId": "item2948",
+      "href": "https://everynoise.com/engenremap-puertoricanfolk.html"
+    },
+    {
+      "genreName": "bomba y plena",
+      "positioning": {
+        "top": 14835,
+        "left": 1023
+      },
+      "style": {
+        "color": "#a4800d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/37368965a94232febb775cc018845ec2f1a46921",
+        "title": "e.g. Los Pleneros de la 23 Abajo \"Golpe de Plena\"",
+        "trackId": "4aHrUycaCAPVKm1wNK3TS7"
+      },
+      "elementId": "item3651",
+      "href": "https://everynoise.com/engenremap-bombayplena.html"
+    }
   ]
 }

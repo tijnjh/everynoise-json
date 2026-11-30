@@ -15,9 +15,44 @@
   },
   "elementId": "item27",
   "href": "https://everynoise.com/artistprofile.html?id=7opQBzUd3mv4GsxSIveDB3",
-  "id": "7opQBzUd3mv4GsxSIveDB3",
+  "spotifyId": "7opQBzUd3mv4GsxSIveDB3",
+  "itunesId": null,
   "genres": [
-    "popfolk",
-    "newcastleindie"
+    {
+      "genreName": "pop folk",
+      "positioning": {
+        "top": 14611,
+        "left": 540
+      },
+      "style": {
+        "color": "#5aa11e",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/554f372205af6554ac0399d275294b2f94809fd0",
+        "title": "e.g. Old Sea Brigade \"Tidal Wave - Acoustic\"",
+        "trackId": "1iATdcjG0srMD9p9PDdLq3"
+      },
+      "elementId": "item1121",
+      "href": "https://everynoise.com/engenremap-popfolk.html"
+    },
+    {
+      "genreName": "newcastle indie",
+      "positioning": {
+        "top": 9676,
+        "left": 366
+      },
+      "style": {
+        "color": "#a87c2b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/143be084bea93fffd22cbc9b1eed7ee576707649",
+        "title": "e.g. The Pale White \"That Dress - Demo\"",
+        "trackId": "0Owkb88GE9Zp1NQex6vpaj"
+      },
+      "elementId": "item3818",
+      "href": "https://everynoise.com/engenremap-newcastleindie.html"
+    }
   ]
 }

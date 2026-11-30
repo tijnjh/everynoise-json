@@ -15,10 +15,62 @@
   },
   "elementId": "item36",
   "href": "https://everynoise.com/artistprofile.html?id=3lHXm91pKLq9Sxi6CoRKWu",
-  "id": "3lHXm91pKLq9Sxi6CoRKWu",
+  "spotifyId": "3lHXm91pKLq9Sxi6CoRKWu",
+  "itunesId": null,
   "genres": [
-    "artrock",
-    "progressiverock",
-    "symphonicrock"
+    {
+      "genreName": "art rock",
+      "positioning": {
+        "top": 12934,
+        "left": 521
+      },
+      "style": {
+        "color": "#917d29",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c82f78cdb980913052039da865227c934160df33",
+        "title": "e.g. Yes \"Owner of a Lonely Heart\"",
+        "trackId": "0GTK6TesV108Jj5D3MHsYb"
+      },
+      "elementId": "item154",
+      "href": "https://everynoise.com/engenremap-artrock.html"
+    },
+    {
+      "genreName": "progressive rock",
+      "positioning": {
+        "top": 12672,
+        "left": 412
+      },
+      "style": {
+        "color": "#947e3a",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/057d5caf3148d48d357f5cce33f1e01cf1de2a0a",
+        "title": "e.g. Steve Hackett \"Spectral Mornings - Remastered 2005\"",
+        "trackId": "45c7mjTXPfjuaB1QoZfRbx"
+      },
+      "elementId": "item247",
+      "href": "https://everynoise.com/engenremap-progressiverock.html"
+    },
+    {
+      "genreName": "symphonic rock",
+      "positioning": {
+        "top": 12884,
+        "left": 435
+      },
+      "style": {
+        "color": "#8d8036",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6edfb135549e2fc92671e8c8a4dd365155fa06ad",
+        "title": "e.g. Emerson, Lake & Palmer \"Lucky Man\"",
+        "trackId": "4hToeA1JqbZYM6sONocroe"
+      },
+      "elementId": "item319",
+      "href": "https://everynoise.com/engenremap-symphonicrock.html"
+    }
   ]
 }

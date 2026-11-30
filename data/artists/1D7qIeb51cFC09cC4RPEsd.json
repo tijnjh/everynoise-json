@@ -15,9 +15,44 @@
   },
   "elementId": "item27",
   "href": "https://everynoise.com/artistprofile.html?id=1D7qIeb51cFC09cC4RPEsd",
-  "id": "1D7qIeb51cFC09cC4RPEsd",
+  "spotifyId": "1D7qIeb51cFC09cC4RPEsd",
+  "itunesId": null,
   "genres": [
-    "emomexicano",
-    "indiemichoacano"
+    {
+      "genreName": "emo mexicano",
+      "positioning": {
+        "top": 6210,
+        "left": 339
+      },
+      "style": {
+        "color": "#c77020",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4928cd5a81b73d7f7942525b8a70cc26b15168f9",
+        "title": "e.g. Sureste \"Empezar, Pt. 2\"",
+        "trackId": "2wbpmuS49PoYDfmjETmK0v"
+      },
+      "elementId": "item1872",
+      "href": "https://everynoise.com/engenremap-emomexicano.html"
+    },
+    {
+      "genreName": "indie michoacano",
+      "positioning": {
+        "top": 7237,
+        "left": 581
+      },
+      "style": {
+        "color": "#988b27",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9acfafb9c11331f891e97385481c3c8e1926dfd5",
+        "title": "e.g. Axel Catalán \"Valer Verga\"",
+        "trackId": "5UoXtlTJjEfotk1I0fRME0"
+      },
+      "elementId": "item4875",
+      "href": "https://everynoise.com/engenremap-indiemichoacano.html"
+    }
   ]
 }

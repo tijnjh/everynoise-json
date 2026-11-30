@@ -15,9 +15,44 @@
   },
   "elementId": "item9",
   "href": "https://everynoise.com/artistprofile.html?id=5EnRYHrlhjPbdyS9cCoxMS",
-  "id": "5EnRYHrlhjPbdyS9cCoxMS",
+  "spotifyId": "5EnRYHrlhjPbdyS9cCoxMS",
+  "itunesId": 2798979,
   "genres": [
-    "austrianclassicalpiano",
-    "historicalkeyboard"
+    {
+      "genreName": "austrian classical piano",
+      "positioning": {
+        "top": 22350,
+        "left": 571
+      },
+      "style": {
+        "color": "#20a2cb",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/31d36178770bbf91924d0ce1215c8294c3ffd628",
+        "title": "e.g. Alfred Brendel \"Fantasia in D Minor, K. 397\"",
+        "trackId": "7IHEJdJhju1F2rhIiwgawx"
+      },
+      "elementId": "item5993",
+      "href": "https://everynoise.com/engenremap-austrianclassicalpiano.html"
+    },
+    {
+      "genreName": "historical keyboard",
+      "positioning": {
+        "top": 20953,
+        "left": 521
+      },
+      "style": {
+        "color": "#3898a4",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/289b81d7c9a13d5bc6eeed30a67ef61b471e4cf2",
+        "title": "e.g. Andreas Staier \"Variations on an Original Theme in A-Flat Major, D. 813: VI. Variation V\"",
+        "trackId": "2PNQn586IZGtwOAKwtEFBn"
+      },
+      "elementId": "item6131",
+      "href": "https://everynoise.com/engenremap-historicalkeyboard.html"
+    }
   ]
 }

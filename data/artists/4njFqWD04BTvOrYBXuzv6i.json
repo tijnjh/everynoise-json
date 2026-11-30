@@ -15,9 +15,44 @@
   },
   "elementId": "item22",
   "href": "https://everynoise.com/artistprofile.html?id=4njFqWD04BTvOrYBXuzv6i",
-  "id": "4njFqWD04BTvOrYBXuzv6i",
+  "spotifyId": "4njFqWD04BTvOrYBXuzv6i",
+  "itunesId": null,
   "genres": [
-    "sacramentoindie",
-    "darkpostpunk"
+    {
+      "genreName": "sacramento indie",
+      "positioning": {
+        "top": 8321,
+        "left": 406
+      },
+      "style": {
+        "color": "#b77431",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d0fca1a516d07cea609f8f259faf940af456cdfa",
+        "title": "e.g. Deftones \"Change (In the House of Flies)\"",
+        "trackId": "51c94ac31swyDQj9B3Lzs3"
+      },
+      "elementId": "item565",
+      "href": "https://everynoise.com/engenremap-sacramentoindie.html"
+    },
+    {
+      "genreName": "dark post-punk",
+      "positioning": {
+        "top": 2440,
+        "left": 408
+      },
+      "style": {
+        "color": "#c27d8a",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7ea74a9b0c5ea930936c5751114fd823af70b3fd",
+        "title": "e.g. Undertheskin \"Drown\"",
+        "trackId": "3AFKSIXELjQGDLOeNeBoDi"
+      },
+      "elementId": "item1881",
+      "href": "https://everynoise.com/engenremap-darkpostpunk.html"
+    }
   ]
 }

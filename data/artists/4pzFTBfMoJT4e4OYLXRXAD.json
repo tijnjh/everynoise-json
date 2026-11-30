@@ -15,9 +15,44 @@
   },
   "elementId": "item85",
   "href": "https://everynoise.com/artistprofile.html?id=4pzFTBfMoJT4e4OYLXRXAD",
-  "id": "4pzFTBfMoJT4e4OYLXRXAD",
+  "spotifyId": "4pzFTBfMoJT4e4OYLXRXAD",
+  "itunesId": null,
   "genres": [
-    "latinviralpop",
-    "latinviralrap"
+    {
+      "genreName": "latin viral pop",
+      "positioning": {
+        "top": 4186,
+        "left": 949
+      },
+      "style": {
+        "color": "#b48d02",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c6b2cae3c5701c5403e3fa0cb752b8ae24c6d0d6",
+        "title": "e.g. Javier Ramirez \"Me Atrapó\"",
+        "trackId": "0SPTQh7DWNo5RDyoXr8bOm"
+      },
+      "elementId": "item138",
+      "href": "https://everynoise.com/engenremap-latinviralpop.html"
+    },
+    {
+      "genreName": "latin viral rap",
+      "positioning": {
+        "top": 10420,
+        "left": 1021
+      },
+      "style": {
+        "color": "#c1810c",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/219e1a7bec457132388e465a9455c85a09a36185",
+        "title": "e.g. Jay-F \"Alto Voltaje\"",
+        "trackId": "12E7UI8NKPPHH3aoW8YnkZ"
+      },
+      "elementId": "item1784",
+      "href": "https://everynoise.com/engenremap-latinviralrap.html"
+    }
   ]
 }

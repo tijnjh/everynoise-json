@@ -15,9 +15,44 @@
   },
   "elementId": "item3",
   "href": "https://everynoise.com/artistprofile.html?id=69MEO1AADKg1IZrq2XLzo5",
-  "id": "69MEO1AADKg1IZrq2XLzo5",
+  "spotifyId": "69MEO1AADKg1IZrq2XLzo5",
+  "itunesId": null,
   "genres": [
-    "reggaefusion",
-    "ukreggae"
+    {
+      "genreName": "reggae fusion",
+      "positioning": {
+        "top": 10020,
+        "left": 1090
+      },
+      "style": {
+        "color": "#b28605",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/eb1302e4ee382e29bd9b3bb053ba05fd8f0831b1",
+        "title": "e.g. Bounty Killer \"Slow Motion\"",
+        "trackId": "61sacjOcCfP3tlOa1INCKz"
+      },
+      "elementId": "item285",
+      "href": "https://everynoise.com/engenremap-reggaefusion.html"
+    },
+    {
+      "genreName": "uk reggae",
+      "positioning": {
+        "top": 4124,
+        "left": 1166
+      },
+      "style": {
+        "color": "#988f1c",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e7d34836eba2dc4fb455db6b1190c0cab22c5ade",
+        "title": "e.g. Jah Shaka \"Jah Shall Reign Dub\"",
+        "trackId": "4W9vnsbTJuSNFQeSsRWfK5"
+      },
+      "elementId": "item1311",
+      "href": "https://everynoise.com/engenremap-ukreggae.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item48",
   "href": "https://everynoise.com/artistprofile.html?id=1WwbeoBx6dJwo5boWPdLGS",
-  "id": "1WwbeoBx6dJwo5boWPdLGS",
+  "spotifyId": "1WwbeoBx6dJwo5boWPdLGS",
+  "itunesId": null,
   "genres": [
-    "fojing",
-    "shanghaiindie"
+    {
+      "genreName": "fo jing",
+      "positioning": {
+        "top": 14477,
+        "left": 376
+      },
+      "style": {
+        "color": "#55a63c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d577b6df68e65162425aaf7a2f900fa5cd7b3430",
+        "title": "e.g. 陳雙 \"南無阿彌陀佛\"",
+        "trackId": "6FZf5MSrwhYhxZux0X4eYk"
+      },
+      "elementId": "item4413",
+      "href": "https://everynoise.com/engenremap-fojing.html"
+    },
+    {
+      "genreName": "shanghai indie",
+      "positioning": {
+        "top": 12056,
+        "left": 469
+      },
+      "style": {
+        "color": "#977d4f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/205bd594fe800c854b65b324ab7eb64891d703c5",
+        "title": "e.g. 脏手指 \"我也喜欢你的女朋友\"",
+        "trackId": "4Domt9nWrxJ19xmg6hhpH4"
+      },
+      "elementId": "item5079",
+      "href": "https://everynoise.com/engenremap-shanghaiindie.html"
+    }
   ]
 }

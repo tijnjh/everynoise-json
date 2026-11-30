@@ -15,9 +15,44 @@
   },
   "elementId": "item90",
   "href": "https://everynoise.com/artistprofile.html?id=14uVJsPC4DByeuD0cq36ez",
-  "id": "14uVJsPC4DByeuD0cq36ez",
+  "spotifyId": "14uVJsPC4DByeuD0cq36ez",
+  "itunesId": 253954951,
   "genres": [
-    "indiesoul",
-    "chillhop"
+    {
+      "genreName": "indie soul",
+      "positioning": {
+        "top": 7210,
+        "left": 949
+      },
+      "style": {
+        "color": "#928d4a",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/632d6c82c76df12239b31e81936f7ca316a3d45b",
+        "title": "e.g. Tom Misch \"It Runs Through Me\"",
+        "trackId": "0vMctOnb4YNIvbqgkbWNDy"
+      },
+      "elementId": "item186",
+      "href": "https://everynoise.com/engenremap-indiesoul.html"
+    },
+    {
+      "genreName": "chillhop",
+      "positioning": {
+        "top": 10969,
+        "left": 1060
+      },
+      "style": {
+        "color": "#769098",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e45bc3a30a3664f22b8b11c9d9957e216d0284c5",
+        "title": "e.g. FloFilz \"Inside Out\"",
+        "trackId": "6ZwlLE1Z7PKjx80do9HwCP"
+      },
+      "elementId": "item554",
+      "href": "https://everynoise.com/engenremap-chillhop.html"
+    }
   ]
 }

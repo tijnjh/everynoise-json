@@ -15,9 +15,44 @@
   },
   "elementId": "item123",
   "href": "https://everynoise.com/artistprofile.html?id=5PBanZ2GL5iLXvhPCzQaJJ",
-  "id": "5PBanZ2GL5iLXvhPCzQaJJ",
+  "spotifyId": "5PBanZ2GL5iLXvhPCzQaJJ",
+  "itunesId": null,
   "genres": [
-    "magyaralternative",
-    "hungarianindie"
+    {
+      "genreName": "magyar alternative",
+      "positioning": {
+        "top": 6891,
+        "left": 519
+      },
+      "style": {
+        "color": "#ba7526",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c5e95dff1572fc24dd1d5b70af18c2528828dcff",
+        "title": "e.g. Isten Háta Mögött \"Jósolni bélből\"",
+        "trackId": "3fn2PgsIlsYMmaBHimeLFF"
+      },
+      "elementId": "item2037",
+      "href": "https://everynoise.com/engenremap-magyaralternative.html"
+    },
+    {
+      "genreName": "hungarian indie",
+      "positioning": {
+        "top": 7211,
+        "left": 486
+      },
+      "style": {
+        "color": "#ac8438",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2f7a11a6bd6b64627b598df88490d7e7e5487a91",
+        "title": "e.g. Barkóczi Noémi \"Köd A Nappaliban\"",
+        "trackId": "6QTkK81w3MiQeYGLC8ZPKX"
+      },
+      "elementId": "item4084",
+      "href": "https://everynoise.com/engenremap-hungarianindie.html"
+    }
   ]
 }

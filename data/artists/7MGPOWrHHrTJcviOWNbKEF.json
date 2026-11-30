@@ -15,9 +15,44 @@
   },
   "elementId": "item126",
   "href": "https://everynoise.com/artistprofile.html?id=7MGPOWrHHrTJcviOWNbKEF",
-  "id": "7MGPOWrHHrTJcviOWNbKEF",
+  "spotifyId": "7MGPOWrHHrTJcviOWNbKEF",
+  "itunesId": 19032758,
   "genres": [
-    "modernblues",
-    "countryblues"
+    {
+      "genreName": "modern blues",
+      "positioning": {
+        "top": 12338,
+        "left": 703
+      },
+      "style": {
+        "color": "#9f7d21",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/61c77b7511b425011035164f239e10a1f3393daa",
+        "title": "e.g. Ana Popovic \"Slow Dance\"",
+        "trackId": "1GwzJMfSqoNDptZA5GHKqp"
+      },
+      "elementId": "item785",
+      "href": "https://everynoise.com/engenremap-modernblues.html"
+    },
+    {
+      "genreName": "country blues",
+      "positioning": {
+        "top": 20193,
+        "left": 1092
+      },
+      "style": {
+        "color": "#4d9226",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/515b6e0a268fa4ee926cfaae1190f4a80e6a1910",
+        "title": "e.g. Mance Lipscomb \"Sugar Babe\"",
+        "trackId": "4Er5rZBXn4DHdSRpnyLgRb"
+      },
+      "elementId": "item2066",
+      "href": "https://everynoise.com/engenremap-countryblues.html"
+    }
   ]
 }

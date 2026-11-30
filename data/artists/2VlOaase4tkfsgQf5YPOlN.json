@@ -15,9 +15,44 @@
   },
   "elementId": "item34",
   "href": "https://everynoise.com/artistprofile.html?id=2VlOaase4tkfsgQf5YPOlN",
-  "id": "2VlOaase4tkfsgQf5YPOlN",
+  "spotifyId": "2VlOaase4tkfsgQf5YPOlN",
+  "itunesId": null,
   "genres": [
-    "doomcore",
-    "industrialhardcore"
+    {
+      "genreName": "doomcore",
+      "positioning": {
+        "top": 2463,
+        "left": 561
+      },
+      "style": {
+        "color": "#e15493",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/154218dd6a0f1422636e5038149391df981339a7",
+        "title": "e.g. Embrionyc \"What This Music Used to Be\"",
+        "trackId": "3lArQPe5hvjEyT5Zc5LivW"
+      },
+      "elementId": "item4783",
+      "href": "https://everynoise.com/engenremap-doomcore.html"
+    },
+    {
+      "genreName": "industrial hardcore",
+      "positioning": {
+        "top": 2557,
+        "left": 544
+      },
+      "style": {
+        "color": "#e94c70",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2a8e9c51927d41f555f03a210d06b57569a154ea",
+        "title": "e.g. Tymon \"Dead Evil\"",
+        "trackId": "2mlHBE1CLf0SgSofgLQHvs"
+      },
+      "elementId": "item5466",
+      "href": "https://everynoise.com/engenremap-industrialhardcore.html"
+    }
   ]
 }

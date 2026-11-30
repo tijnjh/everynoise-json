@@ -15,9 +15,44 @@
   },
   "elementId": "item45",
   "href": "https://everynoise.com/artistprofile.html?id=5SvEUoy2mhYvlEmD22EVlc",
-  "id": "5SvEUoy2mhYvlEmD22EVlc",
+  "spotifyId": "5SvEUoy2mhYvlEmD22EVlc",
+  "itunesId": null,
   "genres": [
-    "ukdoommetal",
-    "progressivedoom"
+    {
+      "genreName": "uk doom metal",
+      "positioning": {
+        "top": 11563,
+        "left": 172
+      },
+      "style": {
+        "color": "#b26d65",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7e6c349684540bd20f9b9812a32542f7218ea904",
+        "title": "e.g. Slomatics \"Seven Echoes\"",
+        "trackId": "3wgxqqklJjngKStA5K3nls"
+      },
+      "elementId": "item1089",
+      "href": "https://everynoise.com/engenremap-ukdoommetal.html"
+    },
+    {
+      "genreName": "progressive doom",
+      "positioning": {
+        "top": 9525,
+        "left": 158
+      },
+      "style": {
+        "color": "#b27558",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ffa3e027e2278b725671296393dd189be8acb511",
+        "title": "e.g. Anathema \"One Last Goodbye - Remastered\"",
+        "trackId": "0jQxDAN0CBuIdAqbR4OnzV"
+      },
+      "elementId": "item3401",
+      "href": "https://everynoise.com/engenremap-progressivedoom.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item24",
   "href": "https://everynoise.com/artistprofile.html?id=1RZClS7xAqogFrhEckHy5G",
-  "id": "1RZClS7xAqogFrhEckHy5G",
+  "spotifyId": "1RZClS7xAqogFrhEckHy5G",
+  "itunesId": null,
   "genres": [
-    "hungarianblackmetal",
-    "instrumentalblackmetal"
+    {
+      "genreName": "hungarian black metal",
+      "positioning": {
+        "top": 8086,
+        "left": 85
+      },
+      "style": {
+        "color": "#ce4c9b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b6381dca376d79e1124dd71d32d7d33c7cc3d87a",
+        "title": "e.g. Christian Epidemic \"Újjászületett\"",
+        "trackId": "5riDf5kBRoSQfQVuGH2ZDF"
+      },
+      "elementId": "item5760",
+      "href": "https://everynoise.com/engenremap-hungarianblackmetal.html"
+    },
+    {
+      "genreName": "instrumental black metal",
+      "positioning": {
+        "top": 9475,
+        "left": 27
+      },
+      "style": {
+        "color": "#9c67c6",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/338786174d57097f30638697a3f95a396998a473",
+        "title": "e.g. Lustre \"The First Snow\"",
+        "trackId": "6vzi2VdyRFaD70XSNXTAo1"
+      },
+      "elementId": "item5855",
+      "href": "https://everynoise.com/engenremap-instrumentalblackmetal.html"
+    }
   ]
 }

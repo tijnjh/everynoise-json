@@ -15,9 +15,44 @@
   },
   "elementId": "item83",
   "href": "https://everynoise.com/artistprofile.html?id=4Qz9OgdlxVjgUPFHT2oGzR",
-  "id": "4Qz9OgdlxVjgUPFHT2oGzR",
+  "spotifyId": "4Qz9OgdlxVjgUPFHT2oGzR",
+  "itunesId": null,
   "genres": [
-    "canadianindie",
-    "torontoindie"
+    {
+      "genreName": "canadian indie",
+      "positioning": {
+        "top": 9999,
+        "left": 477
+      },
+      "style": {
+        "color": "#9b851c",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cb7b63d0a19596bde811d5936955472cc5fe177e",
+        "title": "e.g. Hawksley Workman \"Jealous of Your Cigarette\"",
+        "trackId": "72TUTgcTgjei16kKNBRrcR"
+      },
+      "elementId": "item634",
+      "href": "https://everynoise.com/engenremap-canadianindie.html"
+    },
+    {
+      "genreName": "toronto indie",
+      "positioning": {
+        "top": 9798,
+        "left": 443
+      },
+      "style": {
+        "color": "#998430",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d46b76a3887bc80ea67b6eeeb51c532405ba9f18",
+        "title": "e.g. The Beaches \"Blame Brett\"",
+        "trackId": "6twjuBZfRJIZnoHrghzWLk"
+      },
+      "elementId": "item987",
+      "href": "https://everynoise.com/engenremap-torontoindie.html"
+    }
   ]
 }

@@ -15,10 +15,62 @@
   },
   "elementId": "item109",
   "href": "https://everynoise.com/artistprofile.html?id=5S2qz9t9m2OSBtSLZz4tMx",
-  "id": "5S2qz9t9m2OSBtSLZz4tMx",
+  "spotifyId": "5S2qz9t9m2OSBtSLZz4tMx",
+  "itunesId": null,
   "genres": [
-    "contemporaryjazz",
-    "progressivejazzfusion",
-    "jazzcore"
+    {
+      "genreName": "contemporary jazz",
+      "positioning": {
+        "top": 17315,
+        "left": 642
+      },
+      "style": {
+        "color": "#58969b",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/66b5a0b90a8ca545cd398628caf30b5b72830a56",
+        "title": "e.g. Aaron Parks \"Doors Open\"",
+        "trackId": "5Bbz9Zy8xRLCzd2AjsXU4R"
+      },
+      "elementId": "item1526",
+      "href": "https://everynoise.com/engenremap-contemporaryjazz.html"
+    },
+    {
+      "genreName": "progressive jazz fusion",
+      "positioning": {
+        "top": 11771,
+        "left": 510
+      },
+      "style": {
+        "color": "#a08293",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/29fb3d8c3ee92eb0550b8d14101c6375ee96cf80",
+        "title": "e.g. Mestís \"Gentle Giant\"",
+        "trackId": "3KUzngWbwJ5a38toqxM1HY"
+      },
+      "elementId": "item1996",
+      "href": "https://everynoise.com/engenremap-progressivejazzfusion.html"
+    },
+    {
+      "genreName": "jazzcore",
+      "positioning": {
+        "top": 12338,
+        "left": 462
+      },
+      "style": {
+        "color": "#b7627e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8c66c73ef677d311339662a6420462bd1ac7d4d7",
+        "title": "e.g. Zu \"Carbon\"",
+        "trackId": "2gLPb0qvByFYlL6HAkaToU"
+      },
+      "elementId": "item5044",
+      "href": "https://everynoise.com/engenremap-jazzcore.html"
+    }
   ]
 }

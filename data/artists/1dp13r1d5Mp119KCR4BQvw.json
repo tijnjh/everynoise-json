@@ -15,9 +15,44 @@
   },
   "elementId": "item5",
   "href": "https://everynoise.com/artistprofile.html?id=1dp13r1d5Mp119KCR4BQvw",
-  "id": "1dp13r1d5Mp119KCR4BQvw",
+  "spotifyId": "1dp13r1d5Mp119KCR4BQvw",
+  "itunesId": 172377404,
   "genres": [
-    "deepturkishpop",
-    "turkishreggae"
+    {
+      "genreName": "deep turkish pop",
+      "positioning": {
+        "top": 5009,
+        "left": 862
+      },
+      "style": {
+        "color": "#b8820c",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8a3e540648ac0b817be3de813c796937c25f95a1",
+        "title": "e.g. Yeşim Erçetin \"Banane\"",
+        "trackId": "3qrEVGdufyYa4K9l1fBt5V"
+      },
+      "elementId": "item1524",
+      "href": "https://everynoise.com/engenremap-deepturkishpop.html"
+    },
+    {
+      "genreName": "turkish reggae",
+      "positioning": {
+        "top": 4763,
+        "left": 943
+      },
+      "style": {
+        "color": "#ae851e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a2b5d92cb72479ba9b148e390dcf2a805e94ca29",
+        "title": "e.g. Komik Günler \"Kanayana Kadar\"",
+        "trackId": "4s61ceqEqPfCMki5bXc5RR"
+      },
+      "elementId": "item4215",
+      "href": "https://everynoise.com/engenremap-turkishreggae.html"
+    }
   ]
 }

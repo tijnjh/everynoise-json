@@ -15,10 +15,62 @@
   },
   "elementId": "item133",
   "href": "https://everynoise.com/artistprofile.html?id=4Qbu3Rdnc5fWvgbP3DKuNx",
-  "id": "4Qbu3Rdnc5fWvgbP3DKuNx",
+  "spotifyId": "4Qbu3Rdnc5fWvgbP3DKuNx",
+  "itunesId": null,
   "genres": [
-    "progressiverock",
-    "italianprogressiverock",
-    "canterburyscene"
+    {
+      "genreName": "progressive rock",
+      "positioning": {
+        "top": 12672,
+        "left": 412
+      },
+      "style": {
+        "color": "#947e3a",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/057d5caf3148d48d357f5cce33f1e01cf1de2a0a",
+        "title": "e.g. Steve Hackett \"Spectral Mornings - Remastered 2005\"",
+        "trackId": "45c7mjTXPfjuaB1QoZfRbx"
+      },
+      "elementId": "item247",
+      "href": "https://everynoise.com/engenremap-progressiverock.html"
+    },
+    {
+      "genreName": "italian progressive rock",
+      "positioning": {
+        "top": 13676,
+        "left": 420
+      },
+      "style": {
+        "color": "#898748",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/37afba02946e328f1bcf507ee34db8ecfc2d36b5",
+        "title": "e.g. Latte E Miele \"Menestrello\"",
+        "trackId": "4j4JFpQ7dHBQyYt1cF1fws"
+      },
+      "elementId": "item2773",
+      "href": "https://everynoise.com/engenremap-italianprogressiverock.html"
+    },
+    {
+      "genreName": "canterbury scene",
+      "positioning": {
+        "top": 13800,
+        "left": 420
+      },
+      "style": {
+        "color": "#8b7d49",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7e4abce82534f849f2c1e14b3466d4898513ccc4",
+        "title": "e.g. Egg \"While Growing My Hair\"",
+        "trackId": "2Z10DheUv1fDPuHoMrh40Q"
+      },
+      "elementId": "item3103",
+      "href": "https://everynoise.com/engenremap-canterburyscene.html"
+    }
   ]
 }

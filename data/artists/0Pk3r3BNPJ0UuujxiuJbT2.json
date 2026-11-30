@@ -15,9 +15,44 @@
   },
   "elementId": "item78",
   "href": "https://everynoise.com/artistprofile.html?id=0Pk3r3BNPJ0UuujxiuJbT2",
-  "id": "0Pk3r3BNPJ0UuujxiuJbT2",
+  "spotifyId": "0Pk3r3BNPJ0UuujxiuJbT2",
+  "itunesId": null,
   "genres": [
-    "ballroom",
-    "salonmusic"
+    {
+      "genreName": "ballroom",
+      "positioning": {
+        "top": 12820,
+        "left": 716
+      },
+      "style": {
+        "color": "#73947e",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3581b8b91d20fa87eb5003e13a907587aaec403d",
+        "title": "e.g. Tony Evans and His Orchestra \"Spanish Gypsy Dance - Paso Doble\"",
+        "trackId": "0mwCuuRz3IVfCHiNJx9IE0"
+      },
+      "elementId": "item2605",
+      "href": "https://everynoise.com/engenremap-ballroom.html"
+    },
+    {
+      "genreName": "salon music",
+      "positioning": {
+        "top": 18995,
+        "left": 454
+      },
+      "style": {
+        "color": "#3ba380",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fec63e6db05c4c337a2672ba81af19ea72894b37",
+        "title": "e.g. I Salonisti \"Nearer My God to Thee\"",
+        "trackId": "0ec2mSg0FETGe5qDiOvUBR"
+      },
+      "elementId": "item5753",
+      "href": "https://everynoise.com/engenremap-salonmusic.html"
+    }
   ]
 }

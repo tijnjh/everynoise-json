@@ -15,9 +15,44 @@
   },
   "elementId": "item95",
   "href": "https://everynoise.com/artistprofile.html?id=6MuQ2tUYe8A6B0Nb4vVtuv",
-  "id": "6MuQ2tUYe8A6B0Nb4vVtuv",
+  "spotifyId": "6MuQ2tUYe8A6B0Nb4vVtuv",
+  "itunesId": null,
   "genres": [
-    "christmasinstrumental",
-    "villancicos"
+    {
+      "genreName": "christmas instrumental",
+      "positioning": {
+        "top": 17266,
+        "left": 864
+      },
+      "style": {
+        "color": "#35acc9",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/51b419ebac1665b378c7fe2cf0812246d253cedc",
+        "title": "e.g. John Bladh \"See Amidst The Winter's Snow\"",
+        "trackId": "3JWJdn9hTC9IumZx6bUoQM"
+      },
+      "elementId": "item2297",
+      "href": "https://everynoise.com/engenremap-christmasinstrumental.html"
+    },
+    {
+      "genreName": "villancicos",
+      "positioning": {
+        "top": 14340,
+        "left": 677
+      },
+      "style": {
+        "color": "#549683",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/210ff1bd602c8c9e79132c647211556ac750fd87",
+        "title": "e.g. Papa Noel \"Villancicos\" \"Alivio De Estrés Para Gatos\"",
+        "trackId": "5wV7RNKBek2dKbEGay8G3t"
+      },
+      "elementId": "item3261",
+      "href": "https://everynoise.com/engenremap-villancicos.html"
+    }
   ]
 }

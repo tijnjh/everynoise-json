@@ -15,9 +15,44 @@
   },
   "elementId": "item369",
   "href": "https://everynoise.com/artistprofile.html?id=4COHrDhEKUpSUD8UDSHy20",
-  "id": "4COHrDhEKUpSUD8UDSHy20",
+  "spotifyId": "4COHrDhEKUpSUD8UDSHy20",
+  "itunesId": null,
   "genres": [
-    "whitenoise",
-    "shush"
+    {
+      "genreName": "white noise",
+      "positioning": {
+        "top": 17985,
+        "left": 0
+      },
+      "style": {
+        "color": "#6e00c7",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/33a9df76283fb2b0ef8a43cdb5acd77b3cd8f803",
+        "title": "e.g. Fizzonaut \"Scandinavian Air\"",
+        "trackId": "7c0H5pm4XvkhYyyxk4Ifm3"
+      },
+      "elementId": "item189",
+      "href": "https://everynoise.com/engenremap-whitenoise.html"
+    },
+    {
+      "genreName": "shush",
+      "positioning": {
+        "top": 17621,
+        "left": 21
+      },
+      "style": {
+        "color": "#8f00cd",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/57ce235228540dc261732b10d2218424a0dcbb66",
+        "title": "e.g. Ocean Waves Radiance \"Ocean Waves Sound for Sleeping, Pt. 12 (Continuous No Gaps)\"",
+        "trackId": "32htA2SNLockkuRhSUbGjb"
+      },
+      "elementId": "item648",
+      "href": "https://everynoise.com/engenremap-shush.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item94",
   "href": "https://everynoise.com/artistprofile.html?id=32oibaulTRXBNhcsM51zkU",
-  "id": "32oibaulTRXBNhcsM51zkU",
+  "spotifyId": "32oibaulTRXBNhcsM51zkU",
+  "itunesId": null,
   "genres": [
-    "modernjazztrio",
-    "jazzcubano"
+    {
+      "genreName": "modern jazz trio",
+      "positioning": {
+        "top": 17546,
+        "left": 891
+      },
+      "style": {
+        "color": "#44a1b8",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e8e70321444e0eae0b9d8a72f797c20e0dd2a36c",
+        "title": "e.g. Helge Lien Trio \"Après Un Rêve\"",
+        "trackId": "5eutZvqI6vZqKcRA0H5UNV"
+      },
+      "elementId": "item2428",
+      "href": "https://everynoise.com/engenremap-modernjazztrio.html"
+    },
+    {
+      "genreName": "jazz cubano",
+      "positioning": {
+        "top": 16832,
+        "left": 959
+      },
+      "style": {
+        "color": "#85846f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/898a76dd5d3befa4ad1efec4f40a8f588677729d",
+        "title": "e.g. Gonzalo Rubalcaba \"Rumba Callejera - En Vivo\"",
+        "trackId": "4TjXXjrJ58bpAzctqozBci"
+      },
+      "elementId": "item3317",
+      "href": "https://everynoise.com/engenremap-jazzcubano.html"
+    }
   ]
 }

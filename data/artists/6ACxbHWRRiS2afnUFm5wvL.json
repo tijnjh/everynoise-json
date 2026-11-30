@@ -15,10 +15,62 @@
   },
   "elementId": "item9",
   "href": "https://everynoise.com/artistprofile.html?id=6ACxbHWRRiS2afnUFm5wvL",
-  "id": "6ACxbHWRRiS2afnUFm5wvL",
+  "spotifyId": "6ACxbHWRRiS2afnUFm5wvL",
+  "itunesId": 624614755,
   "genres": [
-    "ramonescore",
-    "austrianpunk",
-    "diypoppunk"
+    {
+      "genreName": "ramonescore",
+      "positioning": {
+        "top": 5455,
+        "left": 294
+      },
+      "style": {
+        "color": "#e45819",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/21d8831f9399fde4a542a907303d124eeb5c63fe",
+        "title": "e.g. The Mugwumps \"Love Is Out\"",
+        "trackId": "0Kus8w8HvjYPQN5Cqemfr6"
+      },
+      "elementId": "item3585",
+      "href": "https://everynoise.com/engenremap-ramonescore.html"
+    },
+    {
+      "genreName": "austrian punk",
+      "positioning": {
+        "top": 5443,
+        "left": 325
+      },
+      "style": {
+        "color": "#de5d18",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bed8d9ea6c8cb1f9239407d2f49f0530100411c7",
+        "title": "e.g. TURBOBIER \"Arbeitslos durch den Tag\"",
+        "trackId": "3oMvVA0abhrBqnzI4jbkWk"
+      },
+      "elementId": "item5377",
+      "href": "https://everynoise.com/engenremap-austrianpunk.html"
+    },
+    {
+      "genreName": "diy pop punk",
+      "positioning": {
+        "top": 6309,
+        "left": 327
+      },
+      "style": {
+        "color": "#de5a19",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/53c51394e935e25d0ae7d04de7adb90d8638e6a9",
+        "title": "e.g. Jagger Holly \"Automatic\"",
+        "trackId": "5nfExA4ImHba4OtrsGOx1z"
+      },
+      "elementId": "item5409",
+      "href": "https://everynoise.com/engenremap-diypoppunk.html"
+    }
   ]
 }

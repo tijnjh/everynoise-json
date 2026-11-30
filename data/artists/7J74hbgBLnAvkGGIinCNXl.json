@@ -15,9 +15,44 @@
   },
   "elementId": "item10",
   "href": "https://everynoise.com/artistprofile.html?id=7J74hbgBLnAvkGGIinCNXl",
-  "id": "7J74hbgBLnAvkGGIinCNXl",
+  "spotifyId": "7J74hbgBLnAvkGGIinCNXl",
+  "itunesId": null,
   "genres": [
-    "italohouse",
-    "pianohouse"
+    {
+      "genreName": "italo house",
+      "positioning": {
+        "top": 4793,
+        "left": 860
+      },
+      "style": {
+        "color": "#9b8784",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4aaa5ad4d63e54bed250fcf14330073245f68730",
+        "title": "e.g. Don Carlos \"Alone - Paradise\"",
+        "trackId": "2kZdKCN82ds6hIhBRtmHox"
+      },
+      "elementId": "item3593",
+      "href": "https://everynoise.com/engenremap-italohouse.html"
+    },
+    {
+      "genreName": "piano house",
+      "positioning": {
+        "top": 1232,
+        "left": 1170
+      },
+      "style": {
+        "color": "#c77f85",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0e6fd0671bb2e0c033f4497f68b57b47c7ff572b",
+        "title": "e.g. N Joi \"Anthem\"",
+        "trackId": "5czNuIU6g7l5jpefJRcPR4"
+      },
+      "elementId": "item4376",
+      "href": "https://everynoise.com/engenremap-pianohouse.html"
+    }
   ]
 }

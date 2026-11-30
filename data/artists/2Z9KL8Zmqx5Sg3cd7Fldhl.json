@@ -15,9 +15,44 @@
   },
   "elementId": "item49",
   "href": "https://everynoise.com/artistprofile.html?id=2Z9KL8Zmqx5Sg3cd7Fldhl",
-  "id": "2Z9KL8Zmqx5Sg3cd7Fldhl",
+  "spotifyId": "2Z9KL8Zmqx5Sg3cd7Fldhl",
+  "itunesId": null,
   "genres": [
-    "germanhiphop",
-    "germandrill"
+    {
+      "genreName": "german hip hop",
+      "positioning": {
+        "top": 9579,
+        "left": 1070
+      },
+      "style": {
+        "color": "#a68e12",
+        "fontSize": "115%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fde79b7f740702c6e292119e6ece55764b247d5d",
+        "title": "e.g. Jamule \"Liege wieder wach\"",
+        "trackId": "2knDuFWczh1Wv92eBAdPTa"
+      },
+      "elementId": "item63",
+      "href": "https://everynoise.com/engenremap-germanhiphop.html"
+    },
+    {
+      "genreName": "german drill",
+      "positioning": {
+        "top": 7273,
+        "left": 1128
+      },
+      "style": {
+        "color": "#a28e11",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/81da3f48d920eee7d4b4b6ccab2e451c1744e838",
+        "title": "e.g. OSAMA \"Wax\"",
+        "trackId": "3Bx6mOeuVQy7tyzgBC4pDG"
+      },
+      "elementId": "item506",
+      "href": "https://everynoise.com/engenremap-germandrill.html"
+    }
   ]
 }

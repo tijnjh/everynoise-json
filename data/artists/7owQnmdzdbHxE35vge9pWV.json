@@ -15,11 +15,80 @@
   },
   "elementId": "item114",
   "href": "https://everynoise.com/artistprofile.html?id=7owQnmdzdbHxE35vge9pWV",
-  "id": "7owQnmdzdbHxE35vge9pWV",
+  "spotifyId": "7owQnmdzdbHxE35vge9pWV",
+  "itunesId": null,
   "genres": [
-    "instrumentalrock",
-    "dissonantdeathmetal",
-    "jazzmetal",
-    "nycmetal"
+    {
+      "genreName": "instrumental rock",
+      "positioning": {
+        "top": 11343,
+        "left": 404
+      },
+      "style": {
+        "color": "#ae7085",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/76e8776be2f4c4f3352fa7bb091b25271746aa04",
+        "title": "e.g. Tony MacAlpine \"Chrome Castles\"",
+        "trackId": "38DzeSvpFtWlBVleELTTKp"
+      },
+      "elementId": "item1002",
+      "href": "https://everynoise.com/engenremap-instrumentalrock.html"
+    },
+    {
+      "genreName": "dissonant death metal",
+      "positioning": {
+        "top": 11685,
+        "left": 94
+      },
+      "style": {
+        "color": "#dd3ba1",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/801a8392c256ce0dff24c2862aad0517d40223eb",
+        "title": "e.g. Artificial Brain \"Celestial Cyst\"",
+        "trackId": "3m758NcN0GwiZN5WqvAzgF"
+      },
+      "elementId": "item3128",
+      "href": "https://everynoise.com/engenremap-dissonantdeathmetal.html"
+    },
+    {
+      "genreName": "jazz metal",
+      "positioning": {
+        "top": 10428,
+        "left": 308
+      },
+      "style": {
+        "color": "#b46a78",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/17523d7babdd6a3defa13c8dac2408d2a35fbe09",
+        "title": "e.g. Exivious \"Entrust\"",
+        "trackId": "4bieJtAzd1p1GaDgYTjNUJ"
+      },
+      "elementId": "item3171",
+      "href": "https://everynoise.com/engenremap-jazzmetal.html"
+    },
+    {
+      "genreName": "nyc metal",
+      "positioning": {
+        "top": 10055,
+        "left": 122
+      },
+      "style": {
+        "color": "#cd5390",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f180c836ef7be24d3e1d1188437ea8cce1479c8e",
+        "title": "e.g. Krallice \"IIIIIII\"",
+        "trackId": "50x1mJ6S8hShxdl7MdKwmY"
+      },
+      "elementId": "item4674",
+      "href": "https://everynoise.com/engenremap-nycmetal.html"
+    }
   ]
 }

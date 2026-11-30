@@ -15,9 +15,44 @@
   },
   "elementId": "item11",
   "href": "https://everynoise.com/artistprofile.html?id=3l3XARibk2XvvNHqRgKmLo",
-  "id": "3l3XARibk2XvvNHqRgKmLo",
+  "spotifyId": "3l3XARibk2XvvNHqRgKmLo",
+  "itunesId": null,
   "genres": [
-    "albanianalternative",
-    "kosovanindie"
+    {
+      "genreName": "albanian alternative",
+      "positioning": {
+        "top": 6061,
+        "left": 779
+      },
+      "style": {
+        "color": "#9a8e5d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/976f1480c665725d044c6c262469cad1b38716b5",
+        "title": "e.g. por-nó \"Nuk Di Cka Me Të Thanë\"",
+        "trackId": "2Vq06FeJywdA0IjUV8PLBx"
+      },
+      "elementId": "item4964",
+      "href": "https://everynoise.com/engenremap-albanianalternative.html"
+    },
+    {
+      "genreName": "kosovan indie",
+      "positioning": {
+        "top": 11132,
+        "left": 547
+      },
+      "style": {
+        "color": "#8e892c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8a15ec52bac23887e511adca9704be574931f6dd",
+        "title": "e.g. Oborri \"Gjuj Me Dritë\"",
+        "trackId": "7AqThzW7zFJmFffoRU9nYV"
+      },
+      "elementId": "item5642",
+      "href": "https://everynoise.com/engenremap-kosovanindie.html"
+    }
   ]
 }

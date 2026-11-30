@@ -15,9 +15,44 @@
   },
   "elementId": "item29",
   "href": "https://everynoise.com/artistprofile.html?id=0YLISmIIlcE9HoYQkpZjG9",
-  "id": "0YLISmIIlcE9HoYQkpZjG9",
+  "spotifyId": "0YLISmIIlcE9HoYQkpZjG9",
+  "itunesId": 305024378,
   "genres": [
-    "nerdcore",
-    "geekrock"
+    {
+      "genreName": "nerdcore",
+      "positioning": {
+        "top": 6575,
+        "left": 1011
+      },
+      "style": {
+        "color": "#b3791c",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f9322c274cf0b68287bc42a3b9f24897b4c30e2b",
+        "title": "e.g. Beefy \"Game Store Girl\"",
+        "trackId": "3ESfTgqBuA8rUR1APQ97Zh"
+      },
+      "elementId": "item2655",
+      "href": "https://everynoise.com/engenremap-nerdcore.html"
+    },
+    {
+      "genreName": "geek rock",
+      "positioning": {
+        "top": 8538,
+        "left": 849
+      },
+      "style": {
+        "color": "#9e7c0b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4314dabb709efa8392ad74a399f8d750257e9fbd",
+        "title": "e.g. Worm Quartet \"10 Goto 10\"",
+        "trackId": "0g1ug4dw6OP8zN6bNnGlzY"
+      },
+      "elementId": "item3247",
+      "href": "https://everynoise.com/engenremap-geekrock.html"
+    }
   ]
 }

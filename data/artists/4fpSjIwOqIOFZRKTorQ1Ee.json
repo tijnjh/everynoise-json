@@ -15,9 +15,44 @@
   },
   "elementId": "item201",
   "href": "https://everynoise.com/artistprofile.html?id=4fpSjIwOqIOFZRKTorQ1Ee",
-  "id": "4fpSjIwOqIOFZRKTorQ1Ee",
+  "spotifyId": "4fpSjIwOqIOFZRKTorQ1Ee",
+  "itunesId": 1142856312,
   "genres": [
-    "goregrind",
-    "canadiandeathmetal"
+    {
+      "genreName": "goregrind",
+      "positioning": {
+        "top": 10843,
+        "left": 165
+      },
+      "style": {
+        "color": "#e13390",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ac1aef4ebeb4468ecb1241f646aeef2b6eeea3fc",
+        "title": "e.g. Dead Infection \"From the Anatomical Deeps\"",
+        "trackId": "5zFZWe9jezCSSEeKEr8oGE"
+      },
+      "elementId": "item2803",
+      "href": "https://everynoise.com/engenremap-goregrind.html"
+    },
+    {
+      "genreName": "canadian death metal",
+      "positioning": {
+        "top": 6991,
+        "left": 160
+      },
+      "style": {
+        "color": "#e6437b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f7c10b3d4b2daca636c65d20ade6402f7f6fad92",
+        "title": "e.g. Eye Of Horus \"Modern Meat Grinder\"",
+        "trackId": "3gyx4L35P5IWinIssCq7XD"
+      },
+      "elementId": "item4532",
+      "href": "https://everynoise.com/engenremap-canadiandeathmetal.html"
+    }
   ]
 }

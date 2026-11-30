@@ -15,9 +15,44 @@
   },
   "elementId": "item120",
   "href": "https://everynoise.com/artistprofile.html?id=4oRwGBzHRaXVDm2cVerVIj",
-  "id": "4oRwGBzHRaXVDm2cVerVIj",
+  "spotifyId": "4oRwGBzHRaXVDm2cVerVIj",
+  "itunesId": null,
   "genres": [
-    "classiccolombianpop",
-    "vintagetango"
+    {
+      "genreName": "classic colombian pop",
+      "positioning": {
+        "top": 13794,
+        "left": 1126
+      },
+      "style": {
+        "color": "#85960c",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b2125b1b36c7b405cecb1fb20366eec385d0467e",
+        "title": "e.g. Los medicos \"El Aguacate\"",
+        "trackId": "5wbykas8g2Kn3SGUklWTAe"
+      },
+      "elementId": "item1113",
+      "href": "https://everynoise.com/engenremap-classiccolombianpop.html"
+    },
+    {
+      "genreName": "vintage tango",
+      "positioning": {
+        "top": 20544,
+        "left": 961
+      },
+      "style": {
+        "color": "#4f934b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/82bb52b7004d5cd14f82564cea5fadf383670dbb",
+        "title": "e.g. Enrique Campos \"Una Emoción\"",
+        "trackId": "67XNoYO6rbBDXPPsngft1t"
+      },
+      "elementId": "item3013",
+      "href": "https://everynoise.com/engenremap-vintagetango.html"
+    }
   ]
 }

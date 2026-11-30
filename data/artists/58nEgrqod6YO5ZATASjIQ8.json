@@ -15,9 +15,44 @@
   },
   "elementId": "item36",
   "href": "https://everynoise.com/artistprofile.html?id=58nEgrqod6YO5ZATASjIQ8",
-  "id": "58nEgrqod6YO5ZATASjIQ8",
+  "spotifyId": "58nEgrqod6YO5ZATASjIQ8",
+  "itunesId": 2034256,
   "genres": [
-    "torchsong",
-    "vaudeville"
+    {
+      "genreName": "torch song",
+      "positioning": {
+        "top": 20222,
+        "left": 756
+      },
+      "style": {
+        "color": "#41960d",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f5bc3359cb3bedf2c683b66f445e79239c521c28",
+        "title": "e.g. Dinah Shore \"My Melancholy Baby\"",
+        "trackId": "5I6Z43PxKiAJv5qnJ7UYOb"
+      },
+      "elementId": "item640",
+      "href": "https://everynoise.com/engenremap-torchsong.html"
+    },
+    {
+      "genreName": "vaudeville",
+      "positioning": {
+        "top": 20807,
+        "left": 860
+      },
+      "style": {
+        "color": "#488e3a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8a9501e12ec5be0f2dd004c7cb1ab4032c51375e",
+        "title": "e.g. Arthur Collins \"Alexander's Ragtime Band\"",
+        "trackId": "44LCoJXUG6Kc7geNWgjhGt"
+      },
+      "elementId": "item4367",
+      "href": "https://everynoise.com/engenremap-vaudeville.html"
+    }
   ]
 }

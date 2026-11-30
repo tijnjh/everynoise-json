@@ -15,9 +15,44 @@
   },
   "elementId": "item12",
   "href": "https://everynoise.com/artistprofile.html?id=34ezOg9ZEcpw8lAFDQgmcO",
-  "id": "34ezOg9ZEcpw8lAFDQgmcO",
+  "spotifyId": "34ezOg9ZEcpw8lAFDQgmcO",
+  "itunesId": null,
   "genres": [
-    "folkmetallatinoamericano",
-    "blackmetalargentino"
+    {
+      "genreName": "folk metal latinoamericano",
+      "positioning": {
+        "top": 8776,
+        "left": 242
+      },
+      "style": {
+        "color": "#ce6734",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c44004e8752188db56b664035f317e669cc67bad",
+        "title": "e.g. Cemican \"Itlach In Mictlantecuhtli\"",
+        "trackId": "34GRaNwJWPza6cDVimRI4F"
+      },
+      "elementId": "item5242",
+      "href": "https://everynoise.com/engenremap-folkmetallatinoamericano.html"
+    },
+    {
+      "genreName": "black metal argentino",
+      "positioning": {
+        "top": 9081,
+        "left": 140
+      },
+      "style": {
+        "color": "#cb5382",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e6708e9ac38a487acbe4eb674d0cda5e4f1b20f7",
+        "title": "e.g. Wolves' Winter \"The Splendour of Sulphurous Knowledge\"",
+        "trackId": "4PST55xrqgygMLuiNOv0g9"
+      },
+      "elementId": "item6108",
+      "href": "https://everynoise.com/engenremap-blackmetalargentino.html"
+    }
   ]
 }

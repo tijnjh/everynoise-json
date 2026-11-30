@@ -15,9 +15,44 @@
   },
   "elementId": "item90",
   "href": "https://everynoise.com/artistprofile.html?id=6PcVJArk29XdBBuO9IPnKq",
-  "id": "6PcVJArk29XdBBuO9IPnKq",
+  "spotifyId": "6PcVJArk29XdBBuO9IPnKq",
+  "itunesId": null,
   "genres": [
-    "glitch",
-    "lowercase"
+    {
+      "genreName": "glitch",
+      "positioning": {
+        "top": 10664,
+        "left": 646
+      },
+      "style": {
+        "color": "#7f829d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/dce521b6eeb19252ae7c0127956cefc83184d7fa",
+        "title": "e.g. Frank Bretschneider \"A soft throbbing of time\"",
+        "trackId": "1IRR93lVJMvpGYSeGSyIAl"
+      },
+      "elementId": "item1987",
+      "href": "https://everynoise.com/engenremap-glitch.html"
+    },
+    {
+      "genreName": "lowercase",
+      "positioning": {
+        "top": 16774,
+        "left": 229
+      },
+      "style": {
+        "color": "#4b75b7",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a0e85b1841447cb8072694aefe1acad3b00012db",
+        "title": "e.g. Steve Roden \"On Recycled Paper\"",
+        "trackId": "7xE2Aj5NPCfUJhPd3K659o"
+      },
+      "elementId": "item5170",
+      "href": "https://everynoise.com/engenremap-lowercase.html"
+    }
   ]
 }

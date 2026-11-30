@@ -15,10 +15,62 @@
   },
   "elementId": "item161",
   "href": "https://everynoise.com/artistprofile.html?id=0ZUvK7zGdXLd78mQr3t1Tw",
-  "id": "0ZUvK7zGdXLd78mQr3t1Tw",
+  "spotifyId": "0ZUvK7zGdXLd78mQr3t1Tw",
+  "itunesId": null,
   "genres": [
-    "pop",
-    "povindie",
-    "laindie"
+    {
+      "genreName": "pop",
+      "positioning": {
+        "top": 4997,
+        "left": 783
+      },
+      "style": {
+        "color": "#ad8907",
+        "fontSize": "160%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/17fa164b977074dd1b1869bfb10b08cfd513e53b",
+        "title": "e.g. Demi Lovato \"Heart Attack\"",
+        "trackId": "1V6gIisPpYqgFeWbMLI0bA"
+      },
+      "elementId": "item1",
+      "href": "https://everynoise.com/engenremap-pop.html"
+    },
+    {
+      "genreName": "pov: indie",
+      "positioning": {
+        "top": 7866,
+        "left": 615
+      },
+      "style": {
+        "color": "#9c8717",
+        "fontSize": "126%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/53c0dac3cd40e29fb0b9b6a22f03879a744f7105",
+        "title": "e.g. Cavetown \"Devil Town\"",
+        "trackId": "0vf2eBw2inhl8y61cYQMv2"
+      },
+      "elementId": "item11",
+      "href": "https://everynoise.com/engenremap-povindie.html"
+    },
+    {
+      "genreName": "la indie",
+      "positioning": {
+        "top": 7149,
+        "left": 492
+      },
+      "style": {
+        "color": "#a8812d",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6082516f3c05520cc2cf8cecd17e4ce8667c459e",
+        "title": "e.g. GROUPLOVE \"Tongue Tied\"",
+        "trackId": "0GO8y8jQk1PkHzS31d699N"
+      },
+      "elementId": "item343",
+      "href": "https://everynoise.com/engenremap-laindie.html"
+    }
   ]
 }

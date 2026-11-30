@@ -15,9 +15,44 @@
   },
   "elementId": "item68",
   "href": "https://everynoise.com/artistprofile.html?id=5e3c6VMl3y9UImw5ozU3z6",
-  "id": "5e3c6VMl3y9UImw5ozU3z6",
+  "spotifyId": "5e3c6VMl3y9UImw5ozU3z6",
+  "itunesId": null,
   "genres": [
-    "traditionalenglishfolk",
-    "yorkshirefolk"
+    {
+      "genreName": "traditional english folk",
+      "positioning": {
+        "top": 17955,
+        "left": 781
+      },
+      "style": {
+        "color": "#47a114",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/de387b2253dd3dd07d23d4a98e5d9abd0e361ffa",
+        "title": "e.g. Fay Hield \"Hare Spell\"",
+        "trackId": "6T4z6YNlwJVyBHyO4HXYap"
+      },
+      "elementId": "item4531",
+      "href": "https://everynoise.com/engenremap-traditionalenglishfolk.html"
+    },
+    {
+      "genreName": "yorkshire folk",
+      "positioning": {
+        "top": 17241,
+        "left": 729
+      },
+      "style": {
+        "color": "#50a020",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7ffbd6c341fca7e7d9642f82dfbb42adafd1b81c",
+        "title": "e.g. The Watersons \"Country Life\"",
+        "trackId": "2keizhE9fm9uVzuxyIoYXE"
+      },
+      "elementId": "item4949",
+      "href": "https://everynoise.com/engenremap-yorkshirefolk.html"
+    }
   ]
 }

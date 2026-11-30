@@ -15,9 +15,44 @@
   },
   "elementId": "item61",
   "href": "https://everynoise.com/artistprofile.html?id=3CEdEF8RsuL3hAFJaujvr0",
-  "id": "3CEdEF8RsuL3hAFJaujvr0",
+  "spotifyId": "3CEdEF8RsuL3hAFJaujvr0",
+  "itunesId": null,
   "genres": [
-    "adultstandards",
-    "vocaljazz"
+    {
+      "genreName": "adult standards",
+      "positioning": {
+        "top": 18832,
+        "left": 700
+      },
+      "style": {
+        "color": "#508f1b",
+        "fontSize": "112%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5d608551226ae776c0f90d719b0efc6486368b7b",
+        "title": "e.g. Perry Como \"Papa Loves Mambo\"",
+        "trackId": "62eAoNfrrS84177LOzJMQx"
+      },
+      "elementId": "item106",
+      "href": "https://everynoise.com/engenremap-adultstandards.html"
+    },
+    {
+      "genreName": "vocal jazz",
+      "positioning": {
+        "top": 19562,
+        "left": 795
+      },
+      "style": {
+        "color": "#4b912d",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7a59310caa3447875d61882e5d5eda6ce150018c",
+        "title": "e.g. Dinah Washington \"What A Diff'rence A Day Made\"",
+        "trackId": "66iKqUazBbTlAEjcZrpDkD"
+      },
+      "elementId": "item150",
+      "href": "https://everynoise.com/engenremap-vocaljazz.html"
+    }
   ]
 }

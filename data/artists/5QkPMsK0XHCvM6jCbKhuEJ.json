@@ -15,9 +15,44 @@
   },
   "elementId": "item20",
   "href": "https://everynoise.com/artistprofile.html?id=5QkPMsK0XHCvM6jCbKhuEJ",
-  "id": "5QkPMsK0XHCvM6jCbKhuEJ",
+  "spotifyId": "5QkPMsK0XHCvM6jCbKhuEJ",
+  "itunesId": null,
   "genres": [
-    "popcostarricense",
-    "reggaetico"
+    {
+      "genreName": "pop costarricense",
+      "positioning": {
+        "top": 10758,
+        "left": 1036
+      },
+      "style": {
+        "color": "#a98e09",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/60ed5498a422621b721818b2ee3e6cec807d019d",
+        "title": "e.g. DEEIKEL \"Secreto (feat. KAVVO)\"",
+        "trackId": "3jAQP8MjpZprJYbHVXXWmU"
+      },
+      "elementId": "item3104",
+      "href": "https://everynoise.com/engenremap-popcostarricense.html"
+    },
+    {
+      "genreName": "reggae tico",
+      "positioning": {
+        "top": 6817,
+        "left": 1117
+      },
+      "style": {
+        "color": "#ab890e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5cfe7ccaeea4b0732198806b448e8b20223a7241",
+        "title": "e.g. Un Rojo Reggae Band \"Easy\"",
+        "trackId": "3v8VwQ1fjh2DmWUowQDcIB"
+      },
+      "elementId": "item4710",
+      "href": "https://everynoise.com/engenremap-reggaetico.html"
+    }
   ]
 }

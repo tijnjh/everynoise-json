@@ -15,9 +15,44 @@
   },
   "elementId": "item40",
   "href": "https://everynoise.com/artistprofile.html?id=4jQpZOjIXzSPBnojwkWKjr",
-  "id": "4jQpZOjIXzSPBnojwkWKjr",
+  "spotifyId": "4jQpZOjIXzSPBnojwkWKjr",
+  "itunesId": 207206327,
   "genres": [
-    "musicaandina",
-    "musicaandinachilena"
+    {
+      "genreName": "musica andina",
+      "positioning": {
+        "top": 15285,
+        "left": 929
+      },
+      "style": {
+        "color": "#759438",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/42263de837e848d832d010b2c98457c09427bf3e",
+        "title": "e.g. Mallku De Los Andes \"Flor Hermosa\"",
+        "trackId": "0zXR77X03NKuehNjDpiPxm"
+      },
+      "elementId": "item1842",
+      "href": "https://everynoise.com/engenremap-musicaandina.html"
+    },
+    {
+      "genreName": "musica andina chilena",
+      "positioning": {
+        "top": 15361,
+        "left": 813
+      },
+      "style": {
+        "color": "#798f21",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7359eb996df5a9dd98896d8956f1ddb7d5746bca",
+        "title": "e.g. Arak Pacha \"Paloma\"",
+        "trackId": "4HupXAmMfU7iIHHBbIl6tA"
+      },
+      "elementId": "item2670",
+      "href": "https://everynoise.com/engenremap-musicaandinachilena.html"
+    }
   ]
 }

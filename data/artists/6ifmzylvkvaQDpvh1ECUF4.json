@@ -15,9 +15,44 @@
   },
   "elementId": "item68",
   "href": "https://everynoise.com/artistprofile.html?id=6ifmzylvkvaQDpvh1ECUF4",
-  "id": "6ifmzylvkvaQDpvh1ECUF4",
+  "spotifyId": "6ifmzylvkvaQDpvh1ECUF4",
+  "itunesId": null,
   "genres": [
-    "nordicambient",
-    "umeaindie"
+    {
+      "genreName": "nordic ambient",
+      "positioning": {
+        "top": 15371,
+        "left": 234
+      },
+      "style": {
+        "color": "#5195cb",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f0ed18b4f8e70e9052b0f0d6dd3e9f306c401018",
+        "title": "e.g. Biosphere \"Poa Alpina\"",
+        "trackId": "4K4kedXFAuW6gn8iwgGFTw"
+      },
+      "elementId": "item4130",
+      "href": "https://everynoise.com/engenremap-nordicambient.html"
+    },
+    {
+      "genreName": "umea indie",
+      "positioning": {
+        "top": 9218,
+        "left": 362
+      },
+      "style": {
+        "color": "#a97d30",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3aa3844e0616bb92b453000fd187e8200a616940",
+        "title": "e.g. Honungsvägen \"Istid\"",
+        "trackId": "466sCpPXWh5a5xmN6P7YO8"
+      },
+      "elementId": "item5685",
+      "href": "https://everynoise.com/engenremap-umeaindie.html"
+    }
   ]
 }

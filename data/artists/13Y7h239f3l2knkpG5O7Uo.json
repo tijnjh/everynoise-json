@@ -15,10 +15,62 @@
   },
   "elementId": "item33",
   "href": "https://everynoise.com/artistprofile.html?id=13Y7h239f3l2knkpG5O7Uo",
-  "id": "13Y7h239f3l2knkpG5O7Uo",
+  "spotifyId": "13Y7h239f3l2knkpG5O7Uo",
+  "itunesId": 79142857,
   "genres": [
-    "classicjpop",
-    "supereurobeat",
-    "eurobeat"
+    {
+      "genreName": "classic j-pop",
+      "positioning": {
+        "top": 4676,
+        "left": 556
+      },
+      "style": {
+        "color": "#b97c1a",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9c35b5ec9d6b1b9ab93297bf29081b72a60c8620",
+        "title": "e.g. Tomomi Kahara \"I’m proud 2005\"",
+        "trackId": "2SOBdW0Uph4Bz1r9ss8Nee"
+      },
+      "elementId": "item469",
+      "href": "https://everynoise.com/engenremap-classicjpop.html"
+    },
+    {
+      "genreName": "super eurobeat",
+      "positioning": {
+        "top": 2411,
+        "left": 795
+      },
+      "style": {
+        "color": "#c97a39",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/357a9dc8004dc6f3d117ee294ea5ac0428e08eb8",
+        "title": "e.g. KING & QUEEN \"DANCING QUEEN\"",
+        "trackId": "6R9Xt492OU5ZCpScqh4l1K"
+      },
+      "elementId": "item1976",
+      "href": "https://everynoise.com/engenremap-supereurobeat.html"
+    },
+    {
+      "genreName": "eurobeat",
+      "positioning": {
+        "top": 1885,
+        "left": 583
+      },
+      "style": {
+        "color": "#d6772c",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ec438683381fc39ead644324955f7b328ef00ba9",
+        "title": "e.g. MATT LAND \"City Lover City Rider - Extended Mix\"",
+        "trackId": "3S4RuTfGUbOm461wET6zBF"
+      },
+      "elementId": "item2004",
+      "href": "https://everynoise.com/engenremap-eurobeat.html"
+    }
   ]
 }

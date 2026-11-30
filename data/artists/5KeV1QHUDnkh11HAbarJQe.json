@@ -15,9 +15,44 @@
   },
   "elementId": "item50",
   "href": "https://everynoise.com/artistprofile.html?id=5KeV1QHUDnkh11HAbarJQe",
-  "id": "5KeV1QHUDnkh11HAbarJQe",
+  "spotifyId": "5KeV1QHUDnkh11HAbarJQe",
+  "itunesId": 263798192,
   "genres": [
-    "funkmelody",
-    "funkevangelico"
+    {
+      "genreName": "funk melody",
+      "positioning": {
+        "top": 2977,
+        "left": 1071
+      },
+      "style": {
+        "color": "#c07d07",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d8d06e9b5b1776c2b73ff1981fce8d3738b45d18",
+        "title": "e.g. MC Marcinho \"Glamurosa\"",
+        "trackId": "5z2heUCSTRdGHWPy2gaOhs"
+      },
+      "elementId": "item2246",
+      "href": "https://everynoise.com/engenremap-funkmelody.html"
+    },
+    {
+      "genreName": "funk evangelico",
+      "positioning": {
+        "top": 5655,
+        "left": 1053
+      },
+      "style": {
+        "color": "#b28406",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f7e03284a7508b9fca70254a48a360bc19ba1f07",
+        "title": "e.g. Decão Renovado \"Sem Desespero\"",
+        "trackId": "78PoQsGCYdXE8bSuLQmODM"
+      },
+      "elementId": "item3082",
+      "href": "https://everynoise.com/engenremap-funkevangelico.html"
+    }
   ]
 }

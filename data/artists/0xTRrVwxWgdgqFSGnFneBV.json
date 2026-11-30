@@ -15,9 +15,44 @@
   },
   "elementId": "item109",
   "href": "https://everynoise.com/artistprofile.html?id=0xTRrVwxWgdgqFSGnFneBV",
-  "id": "0xTRrVwxWgdgqFSGnFneBV",
+  "spotifyId": "0xTRrVwxWgdgqFSGnFneBV",
+  "itunesId": null,
   "genres": [
-    "deepchristianrock",
-    "deepsoftrock"
+    {
+      "genreName": "deep christian rock",
+      "positioning": {
+        "top": 9131,
+        "left": 566
+      },
+      "style": {
+        "color": "#8f8114",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/786a4ed55e07622ce3eb84d8b843f953504bb526",
+        "title": "e.g. Daniel Amos \"Shotgun Angel\"",
+        "trackId": "4eSMEn7XUPJjWU7HCJv96d"
+      },
+      "elementId": "item3226",
+      "href": "https://everynoise.com/engenremap-deepchristianrock.html"
+    },
+    {
+      "genreName": "deep soft rock",
+      "positioning": {
+        "top": 9957,
+        "left": 731
+      },
+      "style": {
+        "color": "#818d20",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1ef8c2796ebefeb834b205bc21ce914a1c1d2c8e",
+        "title": "e.g. David Roberts \"Boys of Autumn\"",
+        "trackId": "0pDCVNozy0RLEfQpJ6bPYJ"
+      },
+      "elementId": "item3274",
+      "href": "https://everynoise.com/engenremap-deepsoftrock.html"
+    }
   ]
 }

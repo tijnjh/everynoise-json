@@ -15,9 +15,44 @@
   },
   "elementId": "item34",
   "href": "https://everynoise.com/artistprofile.html?id=1hAiThqHvch6NulBAYgdpl",
-  "id": "1hAiThqHvch6NulBAYgdpl",
+  "spotifyId": "1hAiThqHvch6NulBAYgdpl",
+  "itunesId": 917972766,
   "genres": [
-    "romantico",
-    "mansorchestra"
+    {
+      "genreName": "romantico",
+      "positioning": {
+        "top": 15132,
+        "left": 971
+      },
+      "style": {
+        "color": "#44aabd",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3fcdaf78801d51dd7f8f6878d34f53f5c62d6635",
+        "title": "e.g. François Gilbert \"Sigamos Pecando\"",
+        "trackId": "2zPJiZNdo5TqajLpZmpu1A"
+      },
+      "elementId": "item1339",
+      "href": "https://everynoise.com/engenremap-romantico.html"
+    },
+    {
+      "genreName": "man's orchestra",
+      "positioning": {
+        "top": 18819,
+        "left": 689
+      },
+      "style": {
+        "color": "#568981",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/72ecc3e688c150592f2fa303e68b0f6741b91b23",
+        "title": "e.g. Percy Faith & His Orchestra \"Rags to Riches\"",
+        "trackId": "5fyquqvQv2slhc5AqzhCWf"
+      },
+      "elementId": "item2828",
+      "href": "https://everynoise.com/engenremap-mansorchestra.html"
+    }
   ]
 }

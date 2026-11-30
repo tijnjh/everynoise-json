@@ -15,9 +15,44 @@
   },
   "elementId": "item79",
   "href": "https://everynoise.com/artistprofile.html?id=3nzEXHMRFWTw4zt3pVRv6V",
-  "id": "3nzEXHMRFWTw4zt3pVRv6V",
+  "spotifyId": "3nzEXHMRFWTw4zt3pVRv6V",
+  "itunesId": null,
   "genres": [
-    "gospel",
-    "gospelrap"
+    {
+      "genreName": "gospel",
+      "positioning": {
+        "top": 14512,
+        "left": 537
+      },
+      "style": {
+        "color": "#828306",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/41fd64b70921bcba131296234e20870d2e5c24bf",
+        "title": "e.g. Kurt Carr & The Kurt Carr Singers \"In the Sanctuary - Live\"",
+        "trackId": "7hZRgQiZEKf1e8KTEVIkQN"
+      },
+      "elementId": "item847",
+      "href": "https://everynoise.com/engenremap-gospel.html"
+    },
+    {
+      "genreName": "gospel rap",
+      "positioning": {
+        "top": 8000,
+        "left": 1034
+      },
+      "style": {
+        "color": "#b0800f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/85418a4b00d0806b2e4daa3cedc8eb4810232574",
+        "title": "e.g. True 2 Society \"Let's Do It\"",
+        "trackId": "2haFkbZ7bRF4Pjdv3sz9RH"
+      },
+      "elementId": "item3492",
+      "href": "https://everynoise.com/engenremap-gospelrap.html"
+    }
   ]
 }

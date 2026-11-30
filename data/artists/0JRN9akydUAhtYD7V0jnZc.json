@@ -15,9 +15,44 @@
   },
   "elementId": "item10",
   "href": "https://everynoise.com/artistprofile.html?id=0JRN9akydUAhtYD7V0jnZc",
-  "id": "0JRN9akydUAhtYD7V0jnZc",
+  "spotifyId": "0JRN9akydUAhtYD7V0jnZc",
+  "itunesId": 1165761020,
   "genres": [
-    "bergamoindie",
-    "punkrockitaliano"
+    {
+      "genreName": "bergamo indie",
+      "positioning": {
+        "top": 7780,
+        "left": 528
+      },
+      "style": {
+        "color": "#af7f29",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2946bf49329e8a430a329c9275d58e3d8fae84a4",
+        "title": "e.g. Verdena \"Valvonauta\"",
+        "trackId": "0GMnES4HiZpPOAham6DiH9"
+      },
+      "elementId": "item1551",
+      "href": "https://everynoise.com/engenremap-bergamoindie.html"
+    },
+    {
+      "genreName": "punk rock italiano",
+      "positioning": {
+        "top": 6223,
+        "left": 396
+      },
+      "style": {
+        "color": "#df5c0f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e17be0ec94398744cf78f80b6b5f16817e0e2759",
+        "title": "e.g. Derozer \"Branca day\"",
+        "trackId": "5MCoYdHsPwS9tJab1L9wji"
+      },
+      "elementId": "item3880",
+      "href": "https://everynoise.com/engenremap-punkrockitaliano.html"
+    }
   ]
 }

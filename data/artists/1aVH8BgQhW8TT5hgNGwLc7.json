@@ -15,9 +15,44 @@
   },
   "elementId": "item59",
   "href": "https://everynoise.com/artistprofile.html?id=1aVH8BgQhW8TT5hgNGwLc7",
-  "id": "1aVH8BgQhW8TT5hgNGwLc7",
+  "spotifyId": "1aVH8BgQhW8TT5hgNGwLc7",
+  "itunesId": 119267225,
   "genres": [
-    "canadianpop",
-    "popquebecois"
+    {
+      "genreName": "canadian pop",
+      "positioning": {
+        "top": 9390,
+        "left": 646
+      },
+      "style": {
+        "color": "#988a05",
+        "fontSize": "122%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/be044054206fc8cfabbcf3689f5cbbba32aabf76",
+        "title": "e.g. Shawn Desman \"Electric\"",
+        "trackId": "1O7h8bA4FHqZEi2y9xCDtK"
+      },
+      "elementId": "item22",
+      "href": "https://everynoise.com/engenremap-canadianpop.html"
+    },
+    {
+      "genreName": "pop quebecois",
+      "positioning": {
+        "top": 9278,
+        "left": 612
+      },
+      "style": {
+        "color": "#928f0d",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4271d79c7be5804465165ba95edc622b1e9b8863",
+        "title": "e.g. Andréanne A. Malette \"Fou\"",
+        "trackId": "3rOZqce1BxTwNZW92Ojtzn"
+      },
+      "elementId": "item1670",
+      "href": "https://everynoise.com/engenremap-popquebecois.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item111",
   "href": "https://everynoise.com/artistprofile.html?id=5erc8Dr6fyYJSoIXJKlFZV",
-  "id": "5erc8Dr6fyYJSoIXJKlFZV",
+  "spotifyId": "5erc8Dr6fyYJSoIXJKlFZV",
+  "itunesId": null,
   "genres": [
-    "ranchera",
-    "tropical"
+    {
+      "genreName": "ranchera",
+      "positioning": {
+        "top": 14637,
+        "left": 834
+      },
+      "style": {
+        "color": "#769507",
+        "fontSize": "115%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c854bfb4703a1edc834234811c4d89119b6ae116",
+        "title": "e.g. Lucha Villa \"No Discutamos\"",
+        "trackId": "1kEWmwBPNkG1LtMb1H0xtZ"
+      },
+      "elementId": "item60",
+      "href": "https://everynoise.com/engenremap-ranchera.html"
+    },
+    {
+      "genreName": "tropical",
+      "positioning": {
+        "top": 12948,
+        "left": 1066
+      },
+      "style": {
+        "color": "#b08805",
+        "fontSize": "111%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/19ec22ff7f245ccbf63467252bc04e0074ceefcc",
+        "title": "e.g. Jerry Rivera \"Amores Como el Nuestro\"",
+        "trackId": "3WLXf7K7mIGEBtFq41afce"
+      },
+      "elementId": "item132",
+      "href": "https://everynoise.com/engenremap-tropical.html"
+    }
   ]
 }

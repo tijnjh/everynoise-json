@@ -15,9 +15,44 @@
   },
   "elementId": "item6",
   "href": "https://everynoise.com/artistprofile.html?id=5UvcXvhAizntaKn34sJH8v",
-  "id": "5UvcXvhAizntaKn34sJH8v",
+  "spotifyId": "5UvcXvhAizntaKn34sJH8v",
+  "itunesId": 1239728514,
   "genres": [
-    "musicadefondo",
-    "brainwaves"
+    {
+      "genreName": "musica de fondo",
+      "positioning": {
+        "top": 18878,
+        "left": 127
+      },
+      "style": {
+        "color": "#4370d0",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9eceba227fde7cffdb26a8e5eb5d87e22bf610d8",
+        "title": "e.g. Relajación: Por Rosa \"Brisa del Océano\"",
+        "trackId": "0V1e7A9XozoLItqebFm3K9"
+      },
+      "elementId": "item618",
+      "href": "https://everynoise.com/engenremap-musicadefondo.html"
+    },
+    {
+      "genreName": "brain waves",
+      "positioning": {
+        "top": 17855,
+        "left": 161
+      },
+      "style": {
+        "color": "#2670d4",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8583aa3c82007def630ac32b940184487e510092",
+        "title": "e.g. Clark Hamilton \"Clear Your Mind\"",
+        "trackId": "7sPyO6J2SUYQBEzFN4rsmC"
+      },
+      "elementId": "item1609",
+      "href": "https://everynoise.com/engenremap-brainwaves.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item124",
   "href": "https://everynoise.com/artistprofile.html?id=7zZXtJnOF6ELtkorYNEuCi",
-  "id": "7zZXtJnOF6ELtkorYNEuCi",
+  "spotifyId": "7zZXtJnOF6ELtkorYNEuCi",
+  "itunesId": null,
   "genres": [
-    "modernjazztrio",
-    "swissjazz"
+    {
+      "genreName": "modern jazz trio",
+      "positioning": {
+        "top": 17546,
+        "left": 891
+      },
+      "style": {
+        "color": "#44a1b8",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e8e70321444e0eae0b9d8a72f797c20e0dd2a36c",
+        "title": "e.g. Helge Lien Trio \"Après Un Rêve\"",
+        "trackId": "5eutZvqI6vZqKcRA0H5UNV"
+      },
+      "elementId": "item2428",
+      "href": "https://everynoise.com/engenremap-modernjazztrio.html"
+    },
+    {
+      "genreName": "swiss jazz",
+      "positioning": {
+        "top": 16777,
+        "left": 815
+      },
+      "style": {
+        "color": "#5d8c92",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b26de951e3e2edbf798b62c2636aea48bd481c66",
+        "title": "e.g. Erik Truffaz \"In Heaven\"",
+        "trackId": "3YjDLKrBH1u30LCnT2l1gt"
+      },
+      "elementId": "item4930",
+      "href": "https://everynoise.com/engenremap-swissjazz.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item193",
   "href": "https://everynoise.com/artistprofile.html?id=0Dkn5BPJ7vofyyCoZR2X5C",
-  "id": "0Dkn5BPJ7vofyyCoZR2X5C",
+  "spotifyId": "0Dkn5BPJ7vofyyCoZR2X5C",
+  "itunesId": null,
   "genres": [
-    "hiphopquebecois",
-    "montrealindie"
+    {
+      "genreName": "hip hop quebecois",
+      "positioning": {
+        "top": 10258,
+        "left": 1032
+      },
+      "style": {
+        "color": "#a78706",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/43cb80c1f720285e7841ce83f33b0e2b9b575a27",
+        "title": "e.g. Rymz \"Krève\"",
+        "trackId": "08jHhrkEDsMwHWIDEI7jD7"
+      },
+      "elementId": "item1696",
+      "href": "https://everynoise.com/engenremap-hiphopquebecois.html"
+    },
+    {
+      "genreName": "montreal indie",
+      "positioning": {
+        "top": 9776,
+        "left": 646
+      },
+      "style": {
+        "color": "#8b8d4c",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6f42d02b060c72f3cc7847d73f4d86355fa0a793",
+        "title": "e.g. Laurence-Anne \"Polymorphe\"",
+        "trackId": "2A8mCfjcGkxaAqnSEhCkwJ"
+      },
+      "elementId": "item2200",
+      "href": "https://everynoise.com/engenremap-montrealindie.html"
+    }
   ]
 }

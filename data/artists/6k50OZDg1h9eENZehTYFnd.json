@@ -15,9 +15,44 @@
   },
   "elementId": "item36",
   "href": "https://everynoise.com/artistprofile.html?id=6k50OZDg1h9eENZehTYFnd",
-  "id": "6k50OZDg1h9eENZehTYFnd",
+  "spotifyId": "6k50OZDg1h9eENZehTYFnd",
+  "itunesId": null,
   "genres": [
-    "euroska",
-    "traditionalska"
+    {
+      "genreName": "euroska",
+      "positioning": {
+        "top": 6304,
+        "left": 907
+      },
+      "style": {
+        "color": "#c37b15",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fe548d6d2866779609e7f47841dde380e66060fe",
+        "title": "e.g. El Bosso & Die Ping Pongs \"Immer nur Ska!\"",
+        "trackId": "5ZANohwd8LJOlLTfadRoKG"
+      },
+      "elementId": "item4356",
+      "href": "https://everynoise.com/engenremap-euroska.html"
+    },
+    {
+      "genreName": "traditional ska",
+      "positioning": {
+        "top": 9995,
+        "left": 1060
+      },
+      "style": {
+        "color": "#a68935",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d7c961a19e991b2009f5428ebe9ad6a9346ff651",
+        "title": "e.g. The Void Union \"Trick or Trump\"",
+        "trackId": "40fcAhIIUypdARt5aOcetA"
+      },
+      "elementId": "item4526",
+      "href": "https://everynoise.com/engenremap-traditionalska.html"
+    }
   ]
 }

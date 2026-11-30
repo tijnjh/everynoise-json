@@ -15,10 +15,62 @@
   },
   "elementId": "item63",
   "href": "https://everynoise.com/artistprofile.html?id=5CE7PcyVcEKMSuQA4IHF7d",
-  "id": "5CE7PcyVcEKMSuQA4IHF7d",
+  "spotifyId": "5CE7PcyVcEKMSuQA4IHF7d",
+  "itunesId": null,
   "genres": [
-    "chileanrock",
-    "cumbiachilena",
-    "latinafrobeat"
+    {
+      "genreName": "chilean rock",
+      "positioning": {
+        "top": 9468,
+        "left": 741
+      },
+      "style": {
+        "color": "#9f8214",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/10b9fe41861ae4e48d1473422041d2754ecb95c0",
+        "title": "e.g. Javiera & Los Imposibles \"Compromiso\"",
+        "trackId": "2gzyjld8IfmojwVxyRWOib"
+      },
+      "elementId": "item614",
+      "href": "https://everynoise.com/engenremap-chileanrock.html"
+    },
+    {
+      "genreName": "cumbia chilena",
+      "positioning": {
+        "top": 7298,
+        "left": 927
+      },
+      "style": {
+        "color": "#bc8504",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/035e617243ce6cd43a2e9d7ad958f6a579cee305",
+        "title": "e.g. Garras de Amor \"Báilalo\"",
+        "trackId": "6alTFoL40Dus2VxxlDDuIP"
+      },
+      "elementId": "item771",
+      "href": "https://everynoise.com/engenremap-cumbiachilena.html"
+    },
+    {
+      "genreName": "latin afrobeat",
+      "positioning": {
+        "top": 6641,
+        "left": 979
+      },
+      "style": {
+        "color": "#b58048",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/436b7f81a5c8776944738e1bfc5bb25a618d58ad",
+        "title": "e.g. Abayomy Afrobeat Orquestra \"Malunguinho\"",
+        "trackId": "6s15msjreg2553uO47iWz2"
+      },
+      "elementId": "item1112",
+      "href": "https://everynoise.com/engenremap-latinafrobeat.html"
+    }
   ]
 }

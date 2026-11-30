@@ -15,9 +15,44 @@
   },
   "elementId": "item1",
   "href": "https://everynoise.com/artistprofile.html?id=7vHAcPVlEDksRsCfkez2CD",
-  "id": "7vHAcPVlEDksRsCfkez2CD",
+  "spotifyId": "7vHAcPVlEDksRsCfkez2CD",
+  "itunesId": 719511253,
   "genres": [
-    "chillhouse",
-    "popedm"
+    {
+      "genreName": "chill house",
+      "positioning": {
+        "top": 6855,
+        "left": 756
+      },
+      "style": {
+        "color": "#ab5d5a",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/384d17770032349d215edaf8b3771e9139349d8d",
+        "title": "e.g. BOURI \"Fall in Love\"",
+        "trackId": "2SJztoDFY8VqrF1yTrMy9a"
+      },
+      "elementId": "item350",
+      "href": "https://everynoise.com/engenremap-chillhouse.html"
+    },
+    {
+      "genreName": "pop edm",
+      "positioning": {
+        "top": 3390,
+        "left": 713
+      },
+      "style": {
+        "color": "#c18727",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0456afe2a4276b3aac6a0d0a67e2c5775dde1885",
+        "title": "e.g. The Him \"Always\"",
+        "trackId": "5poevcmYCOZ8uZQnUuOPxC"
+      },
+      "elementId": "item402",
+      "href": "https://everynoise.com/engenremap-popedm.html"
+    }
   ]
 }

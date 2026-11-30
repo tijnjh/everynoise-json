@@ -15,10 +15,62 @@
   },
   "elementId": "item2",
   "href": "https://everynoise.com/artistprofile.html?id=11YbY0pwLfcWTRJTkEctRH",
-  "id": "11YbY0pwLfcWTRJTkEctRH",
+  "spotifyId": "11YbY0pwLfcWTRJTkEctRH",
+  "itunesId": 916044,
   "genres": [
-    "vintagecountryfolk",
-    "vintagegospel",
-    "deepdeltablues"
+    {
+      "genreName": "vintage country folk",
+      "positioning": {
+        "top": 20894,
+        "left": 984
+      },
+      "style": {
+        "color": "#54912a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/93866f05a97b173b71e738ca0243b521b8ed372f",
+        "title": "e.g. Prince Albert Hunt's Texas Ramblers \"Wake Up Jacob - 2020 Remaster\"",
+        "trackId": "6ht487v7RBVw7W4RBrensd"
+      },
+      "elementId": "item5267",
+      "href": "https://everynoise.com/engenremap-vintagecountryfolk.html"
+    },
+    {
+      "genreName": "vintage gospel",
+      "positioning": {
+        "top": 21859,
+        "left": 847
+      },
+      "style": {
+        "color": "#46841c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/09cc29a30e0f33d41f135308eacd2a3c176fea48",
+        "title": "e.g. Washington Phillips \"Mother's Last Word To Her Son\"",
+        "trackId": "4BYNmRwujD9Fi6j3bpGCez"
+      },
+      "elementId": "item5971",
+      "href": "https://everynoise.com/engenremap-vintagegospel.html"
+    },
+    {
+      "genreName": "deep delta blues",
+      "positioning": {
+        "top": 21216,
+        "left": 891
+      },
+      "style": {
+        "color": "#409438",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/61928596ef75fffa106f96d7f85b4a87949adba0",
+        "title": "e.g. William Harris \"O what their joy and their glory must be (Regnator Orbis)\"",
+        "trackId": "6uI7v3FS0bNKuH5iXXHsnr"
+      },
+      "elementId": "item6127",
+      "href": "https://everynoise.com/engenremap-deepdeltablues.html"
+    }
   ]
 }

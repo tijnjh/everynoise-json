@@ -15,9 +15,44 @@
   },
   "elementId": "item8",
   "href": "https://everynoise.com/artistprofile.html?id=4lFmHaaR3XATl9yVLqWuhz",
-  "id": "4lFmHaaR3XATl9yVLqWuhz",
+  "spotifyId": "4lFmHaaR3XATl9yVLqWuhz",
+  "itunesId": null,
   "genres": [
-    "dronescape",
-    "slovakelectronic"
+    {
+      "genreName": "dronescape",
+      "positioning": {
+        "top": 17358,
+        "left": 40
+      },
+      "style": {
+        "color": "#4a7dda",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5050f79985739acbf24361bd561f38859906c638",
+        "title": "e.g. Cryobiosis \"An Opening\"",
+        "trackId": "3DjsM7DTuifShVYvBE9BQI"
+      },
+      "elementId": "item3993",
+      "href": "https://everynoise.com/engenremap-dronescape.html"
+    },
+    {
+      "genreName": "slovak electronic",
+      "positioning": {
+        "top": 1527,
+        "left": 1170
+      },
+      "style": {
+        "color": "#b98daf",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5446c449230c8ec4320143ac9938b3983174fbf8",
+        "title": "e.g. Jimmy Pé \"Get ON\"",
+        "trackId": "4bzzY3i7mkNDGjMpdAf6Sq"
+      },
+      "elementId": "item4646",
+      "href": "https://everynoise.com/engenremap-slovakelectronic.html"
+    }
   ]
 }

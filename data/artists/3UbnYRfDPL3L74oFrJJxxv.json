@@ -15,9 +15,44 @@
   },
   "elementId": "item38",
   "href": "https://everynoise.com/artistprofile.html?id=3UbnYRfDPL3L74oFrJJxxv",
-  "id": "3UbnYRfDPL3L74oFrJJxxv",
+  "spotifyId": "3UbnYRfDPL3L74oFrJJxxv",
+  "itunesId": null,
   "genres": [
-    "funktronica",
-    "brokenbeat"
+    {
+      "genreName": "funktronica",
+      "positioning": {
+        "top": 2688,
+        "left": 957
+      },
+      "style": {
+        "color": "#b28345",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/88180417f28a9d63ca31a4d8fc8a45b7245dc15c",
+        "title": "e.g. Breakbot \"Baby I'm Yours\"",
+        "trackId": "0tZkVZ9DeAa0MNK2gY5NtV"
+      },
+      "elementId": "item2189",
+      "href": "https://everynoise.com/engenremap-funktronica.html"
+    },
+    {
+      "genreName": "broken beat",
+      "positioning": {
+        "top": 2859,
+        "left": 1097
+      },
+      "style": {
+        "color": "#a88567",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b0dfbb6146114d5dc7a00c3088709ddcdb1f10a5",
+        "title": "e.g. 4hero \"Les Fleur\"",
+        "trackId": "4eLKvHDNx4BrJqcAPKerjo"
+      },
+      "elementId": "item4068",
+      "href": "https://everynoise.com/engenremap-brokenbeat.html"
+    }
   ]
 }

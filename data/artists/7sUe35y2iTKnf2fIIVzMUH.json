@@ -15,10 +15,62 @@
   },
   "elementId": "item2",
   "href": "https://everynoise.com/artistprofile.html?id=7sUe35y2iTKnf2fIIVzMUH",
-  "id": "7sUe35y2iTKnf2fIIVzMUH",
+  "spotifyId": "7sUe35y2iTKnf2fIIVzMUH",
+  "itunesId": 151785090,
   "genres": [
-    "canadianclassical",
-    "choral",
-    "canadiancontemporaryclassical"
+    {
+      "genreName": "canadian classical",
+      "positioning": {
+        "top": 21145,
+        "left": 255
+      },
+      "style": {
+        "color": "#219f94",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/658ac43bd5b153c75eeb104fbb67a5f0498b4762",
+        "title": "e.g. Jocelyn Morlock \"Halcyon\"",
+        "trackId": "7BFDQcga8BeOhV3UgHeilj"
+      },
+      "elementId": "item1886",
+      "href": "https://everynoise.com/engenremap-canadianclassical.html"
+    },
+    {
+      "genreName": "choral",
+      "positioning": {
+        "top": 21864,
+        "left": 147
+      },
+      "style": {
+        "color": "#219f4d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e233d69c5322017aebc4ddcde71260446b41e6d5",
+        "title": "e.g. Stile Antico \"Retire My Soul\"",
+        "trackId": "3Exm7AbsGA7TLRvTjSrnxI"
+      },
+      "elementId": "item2944",
+      "href": "https://everynoise.com/engenremap-choral.html"
+    },
+    {
+      "genreName": "canadian contemporary classical",
+      "positioning": {
+        "top": 21182,
+        "left": 304
+      },
+      "style": {
+        "color": "#259e83",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6536dbd02d921f03eae803007388c5ba5a5d77fa",
+        "title": "e.g. Marjan Mozetich \"Violin Concerto \"Affairs of the Heart\": Affairs of the Heart - Concerto for Violin and String Orchestra\"",
+        "trackId": "33kmFf0aTq32ZqmwhiHcsB"
+      },
+      "elementId": "item5699",
+      "href": "https://everynoise.com/engenremap-canadiancontemporaryclassical.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item4",
   "href": "https://everynoise.com/artistprofile.html?id=1BOlQSV8XJgH0adrCt1wUx",
-  "id": "1BOlQSV8XJgH0adrCt1wUx",
+  "spotifyId": "1BOlQSV8XJgH0adrCt1wUx",
+  "itunesId": null,
   "genres": [
-    "italianreggae",
-    "rapitalianooldschool"
+    {
+      "genreName": "italian reggae",
+      "positioning": {
+        "top": 4425,
+        "left": 1075
+      },
+      "style": {
+        "color": "#b7850f",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/980ed9c8f020611aa5d9e2b3b249fb8555cc8cdb",
+        "title": "e.g. Africa Unite \"Sotto Pressione\"",
+        "trackId": "4N3mImzE5fRlAmzt91O41h"
+      },
+      "elementId": "item2147",
+      "href": "https://everynoise.com/engenremap-italianreggae.html"
+    },
+    {
+      "genreName": "rap italiano old school",
+      "positioning": {
+        "top": 9102,
+        "left": 1049
+      },
+      "style": {
+        "color": "#b67715",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/602dd2840d072c5105501ba1f2914c65fcec38ae",
+        "title": "e.g. Ice One \"Lettera d'amore\"",
+        "trackId": "1dMaGCrwI2iiauJ8qp5lF3"
+      },
+      "elementId": "item2779",
+      "href": "https://everynoise.com/engenremap-rapitalianooldschool.html"
+    }
   ]
 }

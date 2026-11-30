@@ -15,10 +15,62 @@
   },
   "elementId": "item7",
   "href": "https://everynoise.com/artistprofile.html?id=0K9pSmFx0kWESA9jqx8aCW",
-  "id": "0K9pSmFx0kWESA9jqx8aCW",
+  "spotifyId": "0K9pSmFx0kWESA9jqx8aCW",
+  "itunesId": null,
   "genres": [
-    "latinxalternative",
-    "rockchapin",
-    "guatemalanpop"
+    {
+      "genreName": "latinx alternative",
+      "positioning": {
+        "top": 7470,
+        "left": 849
+      },
+      "style": {
+        "color": "#ab8517",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/28b43adac1fecfe7b4b8ec252d8b7729b71939da",
+        "title": "e.g. Chicano Batman \"Black Lipstick\"",
+        "trackId": "2wsW7FXHByxfP6Qzwf4iaj"
+      },
+      "elementId": "item1559",
+      "href": "https://everynoise.com/engenremap-latinxalternative.html"
+    },
+    {
+      "genreName": "rock chapin",
+      "positioning": {
+        "top": 7323,
+        "left": 535
+      },
+      "style": {
+        "color": "#b07d18",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f2bc8e555b75d695ab2183d78cce62c7d243d54f",
+        "title": "e.g. Fabulas Aticas \"Sin Tocarte\"",
+        "trackId": "6Dq0vDQM4f7zUOlEaYwXOE"
+      },
+      "elementId": "item3059",
+      "href": "https://everynoise.com/engenremap-rockchapin.html"
+    },
+    {
+      "genreName": "guatemalan pop",
+      "positioning": {
+        "top": 6717,
+        "left": 982
+      },
+      "style": {
+        "color": "#a98c0f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/02ff728696ae4f87a2b663e5649d24e091b198a7",
+        "title": "e.g. Kontra Marin \"Déjate Llevar (feat. Cynthia Fión)\"",
+        "trackId": "39YsYPUTtZcdNZiPkwsUHR"
+      },
+      "elementId": "item3464",
+      "href": "https://everynoise.com/engenremap-guatemalanpop.html"
+    }
   ]
 }

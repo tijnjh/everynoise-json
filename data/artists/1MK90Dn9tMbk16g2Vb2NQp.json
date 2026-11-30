@@ -15,9 +15,44 @@
   },
   "elementId": "item37",
   "href": "https://everynoise.com/artistprofile.html?id=1MK90Dn9tMbk16g2Vb2NQp",
-  "id": "1MK90Dn9tMbk16g2Vb2NQp",
+  "spotifyId": "1MK90Dn9tMbk16g2Vb2NQp",
+  "itunesId": null,
   "genres": [
-    "modernfolkrock",
-    "garagepsych"
+    {
+      "genreName": "modern folk rock",
+      "positioning": {
+        "top": 13170,
+        "left": 515
+      },
+      "style": {
+        "color": "#848e1b",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6f3778b6bbbcf8517b820501da1d5ef05cd4c89b",
+        "title": "e.g. Deer Tick \"Baltimore Blues No. 1\"",
+        "trackId": "14irPxTJLePlTfUd9U5hWL"
+      },
+      "elementId": "item497",
+      "href": "https://everynoise.com/engenremap-modernfolkrock.html"
+    },
+    {
+      "genreName": "garage psych",
+      "positioning": {
+        "top": 9169,
+        "left": 325
+      },
+      "style": {
+        "color": "#ad7c65",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/44483751dafb4a8935a4569c67955d7b26ef9a4e",
+        "title": "e.g. Preoccupations \"Unconscious Melody\"",
+        "trackId": "7HbwnIlS0PIGHUackivPQs"
+      },
+      "elementId": "item3973",
+      "href": "https://everynoise.com/engenremap-garagepsych.html"
+    }
   ]
 }

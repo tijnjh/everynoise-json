@@ -15,9 +15,44 @@
   },
   "elementId": "item59",
   "href": "https://everynoise.com/artistprofile.html?id=1Iz70BDe1vtYvGXnz7AFVq",
-  "id": "1Iz70BDe1vtYvGXnz7AFVq",
+  "spotifyId": "1Iz70BDe1vtYvGXnz7AFVq",
+  "itunesId": null,
   "genres": [
-    "transpop",
-    "melbourneindie"
+    {
+      "genreName": "transpop",
+      "positioning": {
+        "top": 8187,
+        "left": 713
+      },
+      "style": {
+        "color": "#9b8a24",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/55e835276522183b10e48bb17733e5fe33a9f66a",
+        "title": "e.g. Ah-Mer-Ah-Su \"Heartbeats - Radio Version\"",
+        "trackId": "3xWbWX5XpSUgFXelefhpoQ"
+      },
+      "elementId": "item1407",
+      "href": "https://everynoise.com/engenremap-transpop.html"
+    },
+    {
+      "genreName": "melbourne indie",
+      "positioning": {
+        "top": 12314,
+        "left": 486
+      },
+      "style": {
+        "color": "#918a37",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f7521cecb91f7c40504e4be1161ad51ce606e5ec",
+        "title": "e.g. Scott & Charlene's Wedding \"Don't Bother Me\"",
+        "trackId": "1p6MvXoeviiEN6aKW0lNuH"
+      },
+      "elementId": "item2540",
+      "href": "https://everynoise.com/engenremap-melbourneindie.html"
+    }
   ]
 }

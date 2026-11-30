@@ -15,9 +15,44 @@
   },
   "elementId": "item22",
   "href": "https://everynoise.com/artistprofile.html?id=6mZOIX7NzdJvWeXocQOsb8",
-  "id": "6mZOIX7NzdJvWeXocQOsb8",
+  "spotifyId": "6mZOIX7NzdJvWeXocQOsb8",
+  "itunesId": null,
   "genres": [
-    "chineseindie",
-    "chinesesingersongwriter"
+    {
+      "genreName": "chinese indie",
+      "positioning": {
+        "top": 10907,
+        "left": 530
+      },
+      "style": {
+        "color": "#84901a",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/351018fa875b16cc7a377726c753c60fb53b73fa",
+        "title": "e.g. 黃小楨 \"just like you\"",
+        "trackId": "41Rk18JqD8CbBcWM8VH0kk"
+      },
+      "elementId": "item1608",
+      "href": "https://everynoise.com/engenremap-chineseindie.html"
+    },
+    {
+      "genreName": "chinese singer-songwriter",
+      "positioning": {
+        "top": 10527,
+        "left": 563
+      },
+      "style": {
+        "color": "#7e9718",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2287655b03671d641fd279f403cc15aed57d6e6b",
+        "title": "e.g. 陳粒 \"小半\"",
+        "trackId": "3QxWTqyIT4O9bokIZlNDpo"
+      },
+      "elementId": "item1611",
+      "href": "https://everynoise.com/engenremap-chinesesingersongwriter.html"
+    }
   ]
 }

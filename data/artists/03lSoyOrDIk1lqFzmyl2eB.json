@@ -15,9 +15,44 @@
   },
   "elementId": "item46",
   "href": "https://everynoise.com/artistprofile.html?id=03lSoyOrDIk1lqFzmyl2eB",
-  "id": "03lSoyOrDIk1lqFzmyl2eB",
+  "spotifyId": "03lSoyOrDIk1lqFzmyl2eB",
+  "itunesId": null,
   "genres": [
-    "newjerseyrap",
-    "newjerseyhardcore"
+    {
+      "genreName": "new jersey rap",
+      "positioning": {
+        "top": 9907,
+        "left": 1047
+      },
+      "style": {
+        "color": "#ac7907",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f5eac67146e7d66b8247651baf074bdebdf6495d",
+        "title": "e.g. El Da Sensei \"Crowd Pleasa\"",
+        "trackId": "2FOZLOCBPbreUdYehvaEDh"
+      },
+      "elementId": "item739",
+      "href": "https://everynoise.com/engenremap-newjerseyrap.html"
+    },
+    {
+      "genreName": "new jersey hardcore",
+      "positioning": {
+        "top": 10868,
+        "left": 304
+      },
+      "style": {
+        "color": "#d85523",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e6c230f8c0fd63bae02b456958fac037a2b4376e",
+        "title": "e.g. Floorpunch \"Intro / Changes\"",
+        "trackId": "27GXSDl8uDYZWaOoAqucPy"
+      },
+      "elementId": "item1506",
+      "href": "https://everynoise.com/engenremap-newjerseyhardcore.html"
+    }
   ]
 }

@@ -15,10 +15,62 @@
   },
   "elementId": "item61",
   "href": "https://everynoise.com/artistprofile.html?id=0xVhbm22AMG0DhCE2MUQBP",
-  "id": "0xVhbm22AMG0DhCE2MUQBP",
+  "spotifyId": "0xVhbm22AMG0DhCE2MUQBP",
+  "itunesId": 254487583,
   "genres": [
-    "laiko",
-    "classicgreekpop",
-    "rebetiko"
+    {
+      "genreName": "laiko",
+      "positioning": {
+        "top": 12400,
+        "left": 772
+      },
+      "style": {
+        "color": "#948c04",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1fd1c8de8c08a8c90fdb4d908e17887a643ed8a5",
+        "title": "e.g. Peggy Zina \"Ime Kala\"",
+        "trackId": "3xXKrYAUTDFvI1wbqXpBAD"
+      },
+      "elementId": "item702",
+      "href": "https://everynoise.com/engenremap-laiko.html"
+    },
+    {
+      "genreName": "classic greek pop",
+      "positioning": {
+        "top": 15398,
+        "left": 736
+      },
+      "style": {
+        "color": "#789116",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0d35b23c56128df2a306d706ddeb91f9b0f8fe73",
+        "title": "e.g. Dakis \"Tosa Kalokeria\"",
+        "trackId": "3JqG2J1IZfXc6T5Ly86n0u"
+      },
+      "elementId": "item2081",
+      "href": "https://everynoise.com/engenremap-classicgreekpop.html"
+    },
+    {
+      "genreName": "rebetiko",
+      "positioning": {
+        "top": 17008,
+        "left": 866
+      },
+      "style": {
+        "color": "#759314",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/554307dd7d70a7190fb3e7dbe571c223871eed77",
+        "title": "e.g. Stellakis Perpiniadis \"Αραπίνες\"",
+        "trackId": "5oRZdVTDHe9mqY9XYpOfR8"
+      },
+      "elementId": "item2704",
+      "href": "https://everynoise.com/engenremap-rebetiko.html"
+    }
   ]
 }

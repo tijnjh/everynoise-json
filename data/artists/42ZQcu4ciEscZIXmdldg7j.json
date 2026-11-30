@@ -15,9 +15,44 @@
   },
   "elementId": "item76",
   "href": "https://everynoise.com/artistprofile.html?id=42ZQcu4ciEscZIXmdldg7j",
-  "id": "42ZQcu4ciEscZIXmdldg7j",
+  "spotifyId": "42ZQcu4ciEscZIXmdldg7j",
+  "itunesId": null,
   "genres": [
-    "progressivemetal",
-    "progressivealternative"
+    {
+      "genreName": "progressive metal",
+      "positioning": {
+        "top": 7878,
+        "left": 247
+      },
+      "style": {
+        "color": "#b67433",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/406f6564097438e1b5a6a54760ba4e3c0e97da72",
+        "title": "e.g. Pain of Salvation \"Undertow\"",
+        "trackId": "3ihYW3baWXEULD5ecp5ggn"
+      },
+      "elementId": "item605",
+      "href": "https://everynoise.com/engenremap-progressivemetal.html"
+    },
+    {
+      "genreName": "progressive alternative",
+      "positioning": {
+        "top": 7707,
+        "left": 344
+      },
+      "style": {
+        "color": "#b37b30",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d2dd84eb14d504ea8d87845f2de8dbbd277f6d4e",
+        "title": "e.g. boil \"Sleepwalker\"",
+        "trackId": "5uh5i7QHU90oZOevYv5Fi8"
+      },
+      "elementId": "item3472",
+      "href": "https://everynoise.com/engenremap-progressivealternative.html"
+    }
   ]
 }

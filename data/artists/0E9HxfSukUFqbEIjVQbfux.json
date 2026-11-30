@@ -15,9 +15,44 @@
   },
   "elementId": "item143",
   "href": "https://everynoise.com/artistprofile.html?id=0E9HxfSukUFqbEIjVQbfux",
-  "id": "0E9HxfSukUFqbEIjVQbfux",
+  "spotifyId": "0E9HxfSukUFqbEIjVQbfux",
+  "itunesId": 275756519,
   "genres": [
-    "folkmusik",
-    "nyckelharpa"
+    {
+      "genreName": "folkmusik",
+      "positioning": {
+        "top": 17358,
+        "left": 561
+      },
+      "style": {
+        "color": "#579f33",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8ef825c47435f77515e20b62719825a436ec195c",
+        "title": "e.g. Per Gudmundson \"Hökpers Vals\"",
+        "trackId": "211ajaDf6My6nRhPTFmlwy"
+      },
+      "elementId": "item3014",
+      "href": "https://everynoise.com/engenremap-folkmusik.html"
+    },
+    {
+      "genreName": "nyckelharpa",
+      "positioning": {
+        "top": 17475,
+        "left": 382
+      },
+      "style": {
+        "color": "#4eaa4f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f0eb167842b4d84effd9f2b385d105e51a313e25",
+        "title": "e.g. Rydvall Mjelva \"Jubileumspolska\"",
+        "trackId": "1CNFfpn54Y5kvgdKzztcYJ"
+      },
+      "elementId": "item5195",
+      "href": "https://everynoise.com/engenremap-nyckelharpa.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item7",
   "href": "https://everynoise.com/artistprofile.html?id=1vVcWrAI5GcT8A2c9KZS2j",
-  "id": "1vVcWrAI5GcT8A2c9KZS2j",
+  "spotifyId": "1vVcWrAI5GcT8A2c9KZS2j",
+  "itunesId": 1514755142,
   "genres": [
-    "pragueindie",
-    "czechpsychedelic"
+    {
+      "genreName": "prague indie",
+      "positioning": {
+        "top": 8947,
+        "left": 526
+      },
+      "style": {
+        "color": "#958630",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2d526286987a8451d0739205b45d4202811151b5",
+        "title": "e.g. Metastavy \"Národní\"",
+        "trackId": "6Xa06ysYizyhOrW2aa79rS"
+      },
+      "elementId": "item5494",
+      "href": "https://everynoise.com/engenremap-pragueindie.html"
+    },
+    {
+      "genreName": "czech psychedelic",
+      "positioning": {
+        "top": 10956,
+        "left": 313
+      },
+      "style": {
+        "color": "#9d8272",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0e4010c05c6e90ff48f9e62f8afae5c25667d515",
+        "title": "e.g. Madhouse Express \"Drip Off\"",
+        "trackId": "5HemKPZuyjhmr46CnwIawk"
+      },
+      "elementId": "item6010",
+      "href": "https://everynoise.com/engenremap-czechpsychedelic.html"
+    }
   ]
 }

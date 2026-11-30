@@ -15,9 +15,44 @@
   },
   "elementId": "item253",
   "href": "https://everynoise.com/artistprofile.html?id=2CJQeY8CGTTLTJC8OvntnR",
-  "id": "2CJQeY8CGTTLTJC8OvntnR",
+  "spotifyId": "2CJQeY8CGTTLTJC8OvntnR",
+  "itunesId": null,
   "genres": [
-    "stringquartet",
-    "quartettodarchi"
+    {
+      "genreName": "string quartet",
+      "positioning": {
+        "top": 21693,
+        "left": 350
+      },
+      "style": {
+        "color": "#20a77a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/979c5899005f4e035ca1cc7392c28d90634c2298",
+        "title": "e.g. Emerson String Quartet \"String Quartet in D minor, Op. 56 \"Voces intimae\": 1. Andante - Allegro molto moderato\"",
+        "trackId": "3w8AONFPWYKTuSymGGLwbP"
+      },
+      "elementId": "item4901",
+      "href": "https://everynoise.com/engenremap-stringquartet.html"
+    },
+    {
+      "genreName": "quartetto d'archi",
+      "positioning": {
+        "top": 18498,
+        "left": 429
+      },
+      "style": {
+        "color": "#34a45f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6a4250f0af83dedcccd7c5e55abba1ed57c039f0",
+        "title": "e.g. Quartetto Italiano \"String Quartet No. 13 in B flat, Op. 130: 5. Cavatina ( Adagio molto espressivo)\"",
+        "trackId": "5gAjopguYzMv6skjj1TBUD"
+      },
+      "elementId": "item6287",
+      "href": "https://everynoise.com/engenremap-quartettodarchi.html"
+    }
   ]
 }

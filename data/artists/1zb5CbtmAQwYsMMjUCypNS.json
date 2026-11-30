@@ -15,9 +15,44 @@
   },
   "elementId": "item219",
   "href": "https://everynoise.com/artistprofile.html?id=1zb5CbtmAQwYsMMjUCypNS",
-  "id": "1zb5CbtmAQwYsMMjUCypNS",
+  "spotifyId": "1zb5CbtmAQwYsMMjUCypNS",
+  "itunesId": null,
   "genres": [
-    "salsa",
-    "timba"
+    {
+      "genreName": "salsa",
+      "positioning": {
+        "top": 13887,
+        "left": 1049
+      },
+      "style": {
+        "color": "#a68616",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ccc6a1cc99620938ba32a8432b93c2bdd2e8d1d9",
+        "title": "e.g. Lalo Rodriguez \"Ven Devórame Otra Vez\"",
+        "trackId": "2HbmLkHkkI15eES8kpWRuI"
+      },
+      "elementId": "item196",
+      "href": "https://everynoise.com/engenremap-salsa.html"
+    },
+    {
+      "genreName": "timba",
+      "positioning": {
+        "top": 12822,
+        "left": 1040
+      },
+      "style": {
+        "color": "#bf8107",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0bf115f9c6e6858303667ac9385970878d441b23",
+        "title": "e.g. Giraldo Piloto y Klímax \"Si Te Descuidas\"",
+        "trackId": "6lTXZzzBzX04xSJIkHd9by"
+      },
+      "elementId": "item2207",
+      "href": "https://everynoise.com/engenremap-timba.html"
+    }
   ]
 }

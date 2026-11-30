@@ -15,9 +15,44 @@
   },
   "elementId": "item133",
   "href": "https://everynoise.com/artistprofile.html?id=3uGxqXPQNlg4kngeasGN2W",
-  "id": "3uGxqXPQNlg4kngeasGN2W",
+  "spotifyId": "3uGxqXPQNlg4kngeasGN2W",
+  "itunesId": null,
   "genres": [
-    "swedishmetal",
-    "grimdeathmetal"
+    {
+      "genreName": "swedish metal",
+      "positioning": {
+        "top": 7891,
+        "left": 156
+      },
+      "style": {
+        "color": "#d9515e",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b50626139688fb2d89577134403b88f96607c41d",
+        "title": "e.g. Necrophobic \"Black Moon Rising\"",
+        "trackId": "07joZaONeftWMUyrXi7F7a"
+      },
+      "elementId": "item731",
+      "href": "https://everynoise.com/engenremap-swedishmetal.html"
+    },
+    {
+      "genreName": "grim death metal",
+      "positioning": {
+        "top": 11636,
+        "left": 163
+      },
+      "style": {
+        "color": "#da4294",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1296d849e71f56eae5d6ccbb00e343468e978b52",
+        "title": "e.g. Inverted \"Diabolical Ceremonies\"",
+        "trackId": "596fAyhuQ6qq9sVeBkHARA"
+      },
+      "elementId": "item5663",
+      "href": "https://everynoise.com/engenremap-grimdeathmetal.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item75",
   "href": "https://everynoise.com/artistprofile.html?id=5QStDmCa5ChTLlyN3OmqSq",
-  "id": "5QStDmCa5ChTLlyN3OmqSq",
+  "spotifyId": "5QStDmCa5ChTLlyN3OmqSq",
+  "itunesId": null,
   "genres": [
-    "miamihiphop",
-    "gospelrap"
+    {
+      "genreName": "miami hip hop",
+      "positioning": {
+        "top": 4279,
+        "left": 1068
+      },
+      "style": {
+        "color": "#ad8706",
+        "fontSize": "111%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d527ddaab12b179d1cec2ad19d1514b8befe8fbf",
+        "title": "e.g. Desloc Piccalo \"Stick and Roll - Radio\"",
+        "trackId": "16iSDyieado0iDrn9cnpKv"
+      },
+      "elementId": "item129",
+      "href": "https://everynoise.com/engenremap-miamihiphop.html"
+    },
+    {
+      "genreName": "gospel rap",
+      "positioning": {
+        "top": 8000,
+        "left": 1034
+      },
+      "style": {
+        "color": "#b0800f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/85418a4b00d0806b2e4daa3cedc8eb4810232574",
+        "title": "e.g. True 2 Society \"Let's Do It\"",
+        "trackId": "2haFkbZ7bRF4Pjdv3sz9RH"
+      },
+      "elementId": "item3492",
+      "href": "https://everynoise.com/engenremap-gospelrap.html"
+    }
   ]
 }

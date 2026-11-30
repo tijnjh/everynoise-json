@@ -15,9 +15,44 @@
   },
   "elementId": "item7",
   "href": "https://everynoise.com/artistprofile.html?id=6LeoMxW390KknW3FfuTkA2",
-  "id": "6LeoMxW390KknW3FfuTkA2",
+  "spotifyId": "6LeoMxW390KknW3FfuTkA2",
+  "itunesId": 13509079,
   "genres": [
-    "slovenianindie",
-    "slovenianrock"
+    {
+      "genreName": "slovenian indie",
+      "positioning": {
+        "top": 8959,
+        "left": 521
+      },
+      "style": {
+        "color": "#9a7a57",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cefc3037f4cf2220cf178bedaf433a1459c8c04c",
+        "title": "e.g. Koala Voice \"Ker tu je vse tako lepo\"",
+        "trackId": "0vXjf74nuN6H8yPpSjXuy2"
+      },
+      "elementId": "item3712",
+      "href": "https://everynoise.com/engenremap-slovenianindie.html"
+    },
+    {
+      "genreName": "slovenian rock",
+      "positioning": {
+        "top": 9795,
+        "left": 551
+      },
+      "style": {
+        "color": "#a37d1d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/919f1b6b8b8d724b2fc059bb60b5a02db5d1fd1f",
+        "title": "e.g. Zmelkoow \"Bit\"",
+        "trackId": "0DVRk7eIMBFV5u7ARo6V4C"
+      },
+      "elementId": "item3989",
+      "href": "https://everynoise.com/engenremap-slovenianrock.html"
+    }
   ]
 }

@@ -15,11 +15,80 @@
   },
   "elementId": "item167",
   "href": "https://everynoise.com/artistprofile.html?id=1ZJbPwe4zKnUDRT7yi9dBC",
-  "id": "1ZJbPwe4zKnUDRT7yi9dBC",
+  "spotifyId": "1ZJbPwe4zKnUDRT7yi9dBC",
+  "itunesId": null,
   "genres": [
-    "rain",
-    "environmental",
-    "shush",
-    "ocean"
+    {
+      "genreName": "rain",
+      "positioning": {
+        "top": 16949,
+        "left": 45
+      },
+      "style": {
+        "color": "#a900c3",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/78526a03bdf71e1293c825f8f65b9bc54560d971",
+        "title": "e.g. The Wet \"Starting to rain\"",
+        "trackId": "7dkQRyEnWGmki1fGtkvGAW"
+      },
+      "elementId": "item197",
+      "href": "https://everynoise.com/engenremap-rain.html"
+    },
+    {
+      "genreName": "environmental",
+      "positioning": {
+        "top": 17154,
+        "left": 43
+      },
+      "style": {
+        "color": "#b000c8",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/97e27540c3030b12eb2a231dbaf186682ade7abd",
+        "title": "e.g. Forest FX \"Campfire Rain\"",
+        "trackId": "00dvgIjHF7R8OVfNTlEusF"
+      },
+      "elementId": "item445",
+      "href": "https://everynoise.com/engenremap-environmental.html"
+    },
+    {
+      "genreName": "shush",
+      "positioning": {
+        "top": 17621,
+        "left": 21
+      },
+      "style": {
+        "color": "#8f00cd",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/57ce235228540dc261732b10d2218424a0dcbb66",
+        "title": "e.g. Ocean Waves Radiance \"Ocean Waves Sound for Sleeping, Pt. 12 (Continuous No Gaps)\"",
+        "trackId": "32htA2SNLockkuRhSUbGjb"
+      },
+      "elementId": "item648",
+      "href": "https://everynoise.com/engenremap-shush.html"
+    },
+    {
+      "genreName": "ocean",
+      "positioning": {
+        "top": 17370,
+        "left": 10
+      },
+      "style": {
+        "color": "#a400c8",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/886160969faba60e3110c1b2b17d538ca94f383e",
+        "title": "e.g. Watertowers \"Waves on the Peninsula\"",
+        "trackId": "4rZmara2XLS46Lalxe1hCi"
+      },
+      "elementId": "item841",
+      "href": "https://everynoise.com/engenremap-ocean.html"
+    }
   ]
 }

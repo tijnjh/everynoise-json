@@ -15,9 +15,44 @@
   },
   "elementId": "item71",
   "href": "https://everynoise.com/artistprofile.html?id=12YHsVdrNT2gqQOGdQEK65",
-  "id": "12YHsVdrNT2gqQOGdQEK65",
+  "spotifyId": "12YHsVdrNT2gqQOGdQEK65",
+  "itunesId": null,
   "genres": [
-    "funkmetal",
-    "raprock"
+    {
+      "genreName": "funk metal",
+      "positioning": {
+        "top": 7273,
+        "left": 499
+      },
+      "style": {
+        "color": "#ca651d",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5a7418b48e2ce653e9f2fd5c68b74973d1ff18bf",
+        "title": "e.g. Faith No More \"Epic\"",
+        "trackId": "4ReyTz0y3TGkX48wO3Llot"
+      },
+      "elementId": "item192",
+      "href": "https://everynoise.com/engenremap-funkmetal.html"
+    },
+    {
+      "genreName": "rap rock",
+      "positioning": {
+        "top": 4632,
+        "left": 804
+      },
+      "style": {
+        "color": "#ca6912",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1fe67a55e303b9b5ba380d0bd8b4b63dbf85c230",
+        "title": "e.g. Crazy Town \"Butterfly\"",
+        "trackId": "6GQ3WTaNHMFlVmN4burGat"
+      },
+      "elementId": "item346",
+      "href": "https://everynoise.com/engenremap-raprock.html"
+    }
   ]
 }

@@ -15,11 +15,80 @@
   },
   "elementId": "item12",
   "href": "https://everynoise.com/artistprofile.html?id=1jqKz1ooFiqlj0j72Bz2zz",
-  "id": "1jqKz1ooFiqlj0j72Bz2zz",
+  "spotifyId": "1jqKz1ooFiqlj0j72Bz2zz",
+  "itunesId": 193507220,
   "genres": [
-    "progressivesludge",
-    "bulgarianrock",
-    "balkanfolkmetal",
-    "bulgarianmetal"
+    {
+      "genreName": "progressive sludge",
+      "positioning": {
+        "top": 9908,
+        "left": 158
+      },
+      "style": {
+        "color": "#c26588",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/725813129dfae3a525feba7ded7bbefbb8b08447",
+        "title": "e.g. Kylesa \"Scapegoat - 2022 Remaster\"",
+        "trackId": "1hxxOv1emWViNUdqB5Uxe4"
+      },
+      "elementId": "item2642",
+      "href": "https://everynoise.com/engenremap-progressivesludge.html"
+    },
+    {
+      "genreName": "bulgarian rock",
+      "positioning": {
+        "top": 8601,
+        "left": 642
+      },
+      "style": {
+        "color": "#a88018",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7f4a91d41a3a55702db0fc82a94062dfe018c7fa",
+        "title": "e.g. Poduene Blues Band \"Den Sled Den\"",
+        "trackId": "7MNhfZfDBe3P3Bp63rgZpT"
+      },
+      "elementId": "item3961",
+      "href": "https://everynoise.com/engenremap-bulgarianrock.html"
+    },
+    {
+      "genreName": "balkan folk metal",
+      "positioning": {
+        "top": 7347,
+        "left": 229
+      },
+      "style": {
+        "color": "#d06257",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ffcd1600457b55f1e2f06745e3503b3c375f7eb6",
+        "title": "e.g. An Theos \"Noaptea Sânzienelor\"",
+        "trackId": "7MPDpntEjkMR0cye0aT0hR"
+      },
+      "elementId": "item4825",
+      "href": "https://everynoise.com/engenremap-balkanfolkmetal.html"
+    },
+    {
+      "genreName": "bulgarian metal",
+      "positioning": {
+        "top": 7249,
+        "left": 255
+      },
+      "style": {
+        "color": "#ce634a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9600cb1d57be02890faa101a7ff8a6e59c82bff5",
+        "title": "e.g. Odd Crew \"In Silence\"",
+        "trackId": "4GDPKRiAbgHj43jllomgQc"
+      },
+      "elementId": "item5763",
+      "href": "https://everynoise.com/engenremap-bulgarianmetal.html"
+    }
   ]
 }

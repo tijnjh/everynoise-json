@@ -15,9 +15,44 @@
   },
   "elementId": "item91",
   "href": "https://everynoise.com/artistprofile.html?id=66i5ls7fovMhNt3IkZuWx8",
-  "id": "66i5ls7fovMhNt3IkZuWx8",
+  "spotifyId": "66i5ls7fovMhNt3IkZuWx8",
+  "itunesId": 287768943,
   "genres": [
-    "melodicmetal",
-    "finnishheavymetal"
+    {
+      "genreName": "melodic metal",
+      "positioning": {
+        "top": 4562,
+        "left": 187
+      },
+      "style": {
+        "color": "#db5e17",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f648aa7336ad4684af910a5d59baed2c4babf339",
+        "title": "e.g. Veonity \"Altar of Power\"",
+        "trackId": "0VwzxtkLcWVsFwdLSHfHfX"
+      },
+      "elementId": "item1503",
+      "href": "https://everynoise.com/engenremap-melodicmetal.html"
+    },
+    {
+      "genreName": "finnish heavy metal",
+      "positioning": {
+        "top": 4646,
+        "left": 227
+      },
+      "style": {
+        "color": "#d86329",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/82d3aff95d9d699a22a44b4dcd935f7aa1512cee",
+        "title": "e.g. Stam1na \"Vereen piirretty viiva\"",
+        "trackId": "1Gx9WNMMRQaDlfTs44OPmQ"
+      },
+      "elementId": "item1985",
+      "href": "https://everynoise.com/engenremap-finnishheavymetal.html"
+    }
   ]
 }

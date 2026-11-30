@@ -15,9 +15,44 @@
   },
   "elementId": "item35",
   "href": "https://everynoise.com/artistprofile.html?id=2IvELfRBHS2gyNPVaQeAUb",
-  "id": "2IvELfRBHS2gyNPVaQeAUb",
+  "spotifyId": "2IvELfRBHS2gyNPVaQeAUb",
+  "itunesId": null,
   "genres": [
-    "kentuckypunk",
-    "kentuckymetal"
+    {
+      "genreName": "kentucky punk",
+      "positioning": {
+        "top": 10110,
+        "left": 255
+      },
+      "style": {
+        "color": "#e24b38",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/93a752d6db9a913b0999ca5649552175dac135eb",
+        "title": "e.g. Knocked Loose \"Deep in the Willow\"",
+        "trackId": "7KbfKTMX3wbQW5OJvIGRdg"
+      },
+      "elementId": "item3149",
+      "href": "https://everynoise.com/engenremap-kentuckypunk.html"
+    },
+    {
+      "genreName": "kentucky metal",
+      "positioning": {
+        "top": 10306,
+        "left": 210
+      },
+      "style": {
+        "color": "#d1535d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d98df251e113cebd483aacb1106074dd0c0e621d",
+        "title": "e.g. ISOLATOR \"Cutting Teeth\"",
+        "trackId": "4FPbvrRAbAl1uxuK2G98Zc"
+      },
+      "elementId": "item3196",
+      "href": "https://everynoise.com/engenremap-kentuckymetal.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item86",
   "href": "https://everynoise.com/artistprofile.html?id=1m3jswEIBazYObuVL9NriQ",
-  "id": "1m3jswEIBazYObuVL9NriQ",
+  "spotifyId": "1m3jswEIBazYObuVL9NriQ",
+  "itunesId": null,
   "genres": [
-    "neosynthpop",
-    "australiandance"
+    {
+      "genreName": "neo-synthpop",
+      "positioning": {
+        "top": 2718,
+        "left": 734
+      },
+      "style": {
+        "color": "#b68447",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/551fa43f4dc5cf78435eb1ed2de49faa2bb1398e",
+        "title": "e.g. Rupesh Cartel \"Embers\"",
+        "trackId": "3pzeBXcv4FNQfVnnPbsTh9"
+      },
+      "elementId": "item241",
+      "href": "https://everynoise.com/engenremap-neosynthpop.html"
+    },
+    {
+      "genreName": "australian dance",
+      "positioning": {
+        "top": 2762,
+        "left": 839
+      },
+      "style": {
+        "color": "#bf803a",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0a867948616af8b4ac128bcf2010f03a3bdbdaba",
+        "title": "e.g. The Presets \"My People\"",
+        "trackId": "6EibHPCIskXUCnGwVB9zNC"
+      },
+      "elementId": "item251",
+      "href": "https://everynoise.com/engenremap-australiandance.html"
+    }
   ]
 }

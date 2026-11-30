@@ -15,10 +15,62 @@
   },
   "elementId": "item6",
   "href": "https://everynoise.com/artistprofile.html?id=5UMys4J8cnrIxYbTljgI8w",
-  "id": "5UMys4J8cnrIxYbTljgI8w",
+  "spotifyId": "5UMys4J8cnrIxYbTljgI8w",
+  "itunesId": 41997805,
   "genres": [
-    "japaneseclassicalperformance",
-    "japaneseorchestra",
-    "baroqueensemble"
+    {
+      "genreName": "japanese classical performance",
+      "positioning": {
+        "top": 21036,
+        "left": 382
+      },
+      "style": {
+        "color": "#29a0a4",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/09fb578e8b626c2b7809c2cbcdbb95dd802a7f8f",
+        "title": "e.g. Mariko Senju \"愛の挨拶\"",
+        "trackId": "1OHuOUHY1xJWdko2nnjCik"
+      },
+      "elementId": "item4706",
+      "href": "https://everynoise.com/engenremap-japaneseclassicalperformance.html"
+    },
+    {
+      "genreName": "japanese orchestra",
+      "positioning": {
+        "top": 18381,
+        "left": 216
+      },
+      "style": {
+        "color": "#518d95",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/53c93ac09402dce322b717fda024e0defc58d9b6",
+        "title": "e.g. Tokyo Symphony Orchestra \"ボレロ\"",
+        "trackId": "1PIMKmhi5Lk03HppNoyTt9"
+      },
+      "elementId": "item5272",
+      "href": "https://everynoise.com/engenremap-japaneseorchestra.html"
+    },
+    {
+      "genreName": "baroque ensemble",
+      "positioning": {
+        "top": 20468,
+        "left": 298
+      },
+      "style": {
+        "color": "#22a65e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/216cf72952910abff24563eb9b30297c4fc88af0",
+        "title": "e.g. Ensemble Zefiro \"Ouverture \"Wassermusik\" in C Major, TWV 55:C3: I. Ouverture\"",
+        "trackId": "1Na10M1YfOgXulc8bVZc3P"
+      },
+      "elementId": "item5298",
+      "href": "https://everynoise.com/engenremap-baroqueensemble.html"
+    }
   ]
 }

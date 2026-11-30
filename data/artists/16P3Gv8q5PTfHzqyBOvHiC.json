@@ -15,9 +15,44 @@
   },
   "elementId": "item136",
   "href": "https://everynoise.com/artistprofile.html?id=16P3Gv8q5PTfHzqyBOvHiC",
-  "id": "16P3Gv8q5PTfHzqyBOvHiC",
+  "spotifyId": "16P3Gv8q5PTfHzqyBOvHiC",
+  "itunesId": null,
   "genres": [
-    "classicalera",
-    "bohemianbaroque"
+    {
+      "genreName": "classical era",
+      "positioning": {
+        "top": 21693,
+        "left": 462
+      },
+      "style": {
+        "color": "#21a397",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/74ff1fa6b1b239b2207fdd3f5cf8a42e10dcd74e",
+        "title": "e.g. Christian Cannabich \"Symphony No. 51 in D Major: I. Allegro\"",
+        "trackId": "5mbRGo2Ur7SKGlzHp7t8Db"
+      },
+      "elementId": "item542",
+      "href": "https://everynoise.com/engenremap-classicalera.html"
+    },
+    {
+      "genreName": "bohemian baroque",
+      "positioning": {
+        "top": 20797,
+        "left": 333
+      },
+      "style": {
+        "color": "#24a864",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/edb3fd7ca716e381a4f378af5241bda7aa4ab469",
+        "title": "e.g. Jan Dismas Zelenka \"Miserere in C Minor Psalm 50, ZWV. 57\"",
+        "trackId": "2HlogpD3MSw6oaETL4hE6l"
+      },
+      "elementId": "item4937",
+      "href": "https://everynoise.com/engenremap-bohemianbaroque.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item109",
   "href": "https://everynoise.com/artistprofile.html?id=6S4WAihWktrOYeJdslsjcM",
-  "id": "6S4WAihWktrOYeJdslsjcM",
+  "spotifyId": "6S4WAihWktrOYeJdslsjcM",
+  "itunesId": 15064956,
   "genres": [
-    "chanson",
-    "auteurcompositeurinterpretequebecois"
+    {
+      "genreName": "chanson",
+      "positioning": {
+        "top": 16202,
+        "left": 756
+      },
+      "style": {
+        "color": "#6b9007",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8de86861b43512362a32d9e5afb72ae98a9a6a14",
+        "title": "e.g. Alain Souchon \"Foule sentimentale\"",
+        "trackId": "2W4ZxAHZAXOf6r65pCskGR"
+      },
+      "elementId": "item259",
+      "href": "https://everynoise.com/engenremap-chanson.html"
+    },
+    {
+      "genreName": "auteur-compositeur-interprete quebecois",
+      "positioning": {
+        "top": 14971,
+        "left": 729
+      },
+      "style": {
+        "color": "#70930f",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3be61150517df9cc879c86883764090564a2db36",
+        "title": "e.g. Luc De Larochellière \"Si fragile\"",
+        "trackId": "1LTXnatIwSDf8mfhOOwpF0"
+      },
+      "elementId": "item2583",
+      "href": "https://everynoise.com/engenremap-auteurcompositeurinterpretequebecois.html"
+    }
   ]
 }

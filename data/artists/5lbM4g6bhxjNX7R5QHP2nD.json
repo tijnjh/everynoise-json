@@ -15,9 +15,44 @@
   },
   "elementId": "item3",
   "href": "https://everynoise.com/artistprofile.html?id=5lbM4g6bhxjNX7R5QHP2nD",
-  "id": "5lbM4g6bhxjNX7R5QHP2nD",
+  "spotifyId": "5lbM4g6bhxjNX7R5QHP2nD",
+  "itunesId": null,
   "genres": [
-    "australianindiefolk",
-    "australianreggaefusion"
+    {
+      "genreName": "australian indie folk",
+      "positioning": {
+        "top": 12634,
+        "left": 627
+      },
+      "style": {
+        "color": "#779619",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/36958794d2804e76d7a72066be3bc3b5f366113d",
+        "title": "e.g. Kyle Lionhart \"Sorry I'm Gone\"",
+        "trackId": "60r0gseRNjgAfF3EiiRFXL"
+      },
+      "elementId": "item878",
+      "href": "https://everynoise.com/engenremap-australianindiefolk.html"
+    },
+    {
+      "genreName": "australian reggae fusion",
+      "positioning": {
+        "top": 9039,
+        "left": 832
+      },
+      "style": {
+        "color": "#9d8b21",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6e51356d2db91a5e012b7d63642235201e1e2dc7",
+        "title": "e.g. Kingfisha \"Left It\"",
+        "trackId": "1iBVlClhPGswV9QcW1i88r"
+      },
+      "elementId": "item1041",
+      "href": "https://everynoise.com/engenremap-australianreggaefusion.html"
+    }
   ]
 }

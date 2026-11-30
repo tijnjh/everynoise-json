@@ -15,17 +15,188 @@
   },
   "elementId": "item150",
   "href": "https://everynoise.com/artistprofile.html?id=4OAddazJM576euUnFSvXSL",
-  "id": "4OAddazJM576euUnFSvXSL",
+  "spotifyId": "4OAddazJM576euUnFSvXSL",
+  "itunesId": 18030160,
   "genres": [
-    "alternativemetal",
-    "numetal",
-    "industrialmetal",
-    "symphonicmetal",
-    "gothicmetal",
-    "gothicsymphonicmetal",
-    "slayer",
-    "italianmetal",
-    "italiangothic",
-    "italiangothicmetal"
+    {
+      "genreName": "alternative metal",
+      "positioning": {
+        "top": 6864,
+        "left": 306
+      },
+      "style": {
+        "color": "#d65c23",
+        "fontSize": "124%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5efe16cd96fbb2c320332c1ba8f120909db22d21",
+        "title": "e.g. Drowning Pool \"Bodies\"",
+        "trackId": "7CpbhqKUedOIrcvc94p60Y"
+      },
+      "elementId": "item18",
+      "href": "https://everynoise.com/engenremap-alternativemetal.html"
+    },
+    {
+      "genreName": "nu metal",
+      "positioning": {
+        "top": 5839,
+        "left": 335
+      },
+      "style": {
+        "color": "#d75e20",
+        "fontSize": "118%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/902dacc92715211e588270b1f4e62fd3681e218e",
+        "title": "e.g. Mudvayne \"Happy?\"",
+        "trackId": "0INUE1K7cEiE8VH63Rv5RJ"
+      },
+      "elementId": "item41",
+      "href": "https://everynoise.com/engenremap-numetal.html"
+    },
+    {
+      "genreName": "industrial metal",
+      "positioning": {
+        "top": 2657,
+        "left": 447
+      },
+      "style": {
+        "color": "#d6624d",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/38a15a5372657e385d7481dcfd28a37f7ca666c7",
+        "title": "e.g. Orgy \"Blue Monday\"",
+        "trackId": "5267gVdYWrLoz6ClOhlqmE"
+      },
+      "elementId": "item290",
+      "href": "https://everynoise.com/engenremap-industrialmetal.html"
+    },
+    {
+      "genreName": "symphonic metal",
+      "positioning": {
+        "top": 6100,
+        "left": 192
+      },
+      "style": {
+        "color": "#ce662b",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/775dd0346e770ded19dc7228efd9c2e3552e5e08",
+        "title": "e.g. Edenbridge \"Higher\"",
+        "trackId": "5nc1VsBQKLMX7ozuTlwaj5"
+      },
+      "elementId": "item504",
+      "href": "https://everynoise.com/engenremap-symphonicmetal.html"
+    },
+    {
+      "genreName": "gothic metal",
+      "positioning": {
+        "top": 6210,
+        "left": 209
+      },
+      "style": {
+        "color": "#c47035",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6f0d41467195d023b8ef9b283c4495d13c87123a",
+        "title": "e.g. Tristania \"My Lost Lenore\"",
+        "trackId": "6TtbLnu83juDQgXcJyzNvI"
+      },
+      "elementId": "item764",
+      "href": "https://everynoise.com/engenremap-gothicmetal.html"
+    },
+    {
+      "genreName": "gothic symphonic metal",
+      "positioning": {
+        "top": 5915,
+        "left": 210
+      },
+      "style": {
+        "color": "#c67023",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5f11c5a8f84a1ec2204500cece832cfc313b81c5",
+        "title": "e.g. Amberian Dawn \"Lay All Your Love On Me\"",
+        "trackId": "30uAChStbIUgI2170pVBP5"
+      },
+      "elementId": "item811",
+      "href": "https://everynoise.com/engenremap-gothicsymphonicmetal.html"
+    },
+    {
+      "genreName": "slayer",
+      "positioning": {
+        "top": 4725,
+        "left": 232
+      },
+      "style": {
+        "color": "#d66321",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8e7eac205eb437de3cce28d05f490ac977e6af55",
+        "title": "e.g. Synlakross \"Dark Seed\"",
+        "trackId": "1E3zOBwEqZJrQdJOfgPJrf"
+      },
+      "elementId": "item1426",
+      "href": "https://everynoise.com/engenremap-slayer.html"
+    },
+    {
+      "genreName": "italian metal",
+      "positioning": {
+        "top": 11088,
+        "left": 115
+      },
+      "style": {
+        "color": "#b10d88",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/151193ef9991660e217cb42e7f89931dbdc0b317",
+        "title": "e.g. Secret Sphere \"Confession\"",
+        "trackId": "7nZDuRo8xpSM7RRqczZH8A"
+      },
+      "elementId": "item2411",
+      "href": "https://everynoise.com/engenremap-italianmetal.html"
+    },
+    {
+      "genreName": "italian gothic",
+      "positioning": {
+        "top": 6198,
+        "left": 277
+      },
+      "style": {
+        "color": "#b37d54",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a20974b25e1dc3f473ac2444a45a2ff6c2f22cc2",
+        "title": "e.g. Christine Plays Viola \"Permutations\"",
+        "trackId": "6qQLWm2YHKkTEUrTSdHQLX"
+      },
+      "elementId": "item3539",
+      "href": "https://everynoise.com/engenremap-italiangothic.html"
+    },
+    {
+      "genreName": "italian gothic metal",
+      "positioning": {
+        "top": 6161,
+        "left": 185
+      },
+      "style": {
+        "color": "#c96e3a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/35ec729232d6f451be9fc3e1a0d78e1c30c81815",
+        "title": "e.g. Theatres Des Vampires \"Figlio Della Luna\"",
+        "trackId": "4H8Z0npsgVOADyp1B0foVD"
+      },
+      "elementId": "item3540",
+      "href": "https://everynoise.com/engenremap-italiangothicmetal.html"
+    }
   ]
 }

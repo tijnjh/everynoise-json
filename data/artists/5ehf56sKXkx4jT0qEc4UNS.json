@@ -15,9 +15,44 @@
   },
   "elementId": "item89",
   "href": "https://everynoise.com/artistprofile.html?id=5ehf56sKXkx4jT0qEc4UNS",
-  "id": "5ehf56sKXkx4jT0qEc4UNS",
+  "spotifyId": "5ehf56sKXkx4jT0qEc4UNS",
+  "itunesId": 4258261,
   "genres": [
-    "nerdcore",
-    "c64"
+    {
+      "genreName": "nerdcore",
+      "positioning": {
+        "top": 6575,
+        "left": 1011
+      },
+      "style": {
+        "color": "#b3791c",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f9322c274cf0b68287bc42a3b9f24897b4c30e2b",
+        "title": "e.g. Beefy \"Game Store Girl\"",
+        "trackId": "3ESfTgqBuA8rUR1APQ97Zh"
+      },
+      "elementId": "item2655",
+      "href": "https://everynoise.com/engenremap-nerdcore.html"
+    },
+    {
+      "genreName": "c64",
+      "positioning": {
+        "top": 3025,
+        "left": 765
+      },
+      "style": {
+        "color": "#b089a2",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f659dfce98e5d4bcc10d7b1bee9040a658e28327",
+        "title": "e.g. Thomas Detert \"Another World - Endtitle\"",
+        "trackId": "16TakZM9Tne9v8pE4a6YdI"
+      },
+      "elementId": "item5222",
+      "href": "https://everynoise.com/engenremap-c64.html"
+    }
   ]
 }

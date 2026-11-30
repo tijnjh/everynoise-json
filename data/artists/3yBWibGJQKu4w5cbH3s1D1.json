@@ -15,9 +15,44 @@
   },
   "elementId": "item57",
   "href": "https://everynoise.com/artistprofile.html?id=3yBWibGJQKu4w5cbH3s1D1",
-  "id": "3yBWibGJQKu4w5cbH3s1D1",
+  "spotifyId": "3yBWibGJQKu4w5cbH3s1D1",
+  "itunesId": null,
   "genres": [
-    "britishindustrial",
-    "britishexperimental"
+    {
+      "genreName": "british industrial",
+      "positioning": {
+        "top": 9181,
+        "left": 568
+      },
+      "style": {
+        "color": "#937385",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5da2b6aebe6028e831017c54d48569ff068afc6a",
+        "title": "e.g. Test Dept \"Fuckhead\"",
+        "trackId": "1szqZQKw2uaCtqJaVWDpl0"
+      },
+      "elementId": "item3881",
+      "href": "https://everynoise.com/engenremap-britishindustrial.html"
+    },
+    {
+      "genreName": "british experimental",
+      "positioning": {
+        "top": 13158,
+        "left": 503
+      },
+      "style": {
+        "color": "#7e7496",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c617d7c4e5b3e66570dd20a46751ad518bebaa59",
+        "title": "e.g. Coil \"Tattooed Man - Remastered\"",
+        "trackId": "6YMkdLrYm6jyOn6xq6GqgY"
+      },
+      "elementId": "item3883",
+      "href": "https://everynoise.com/engenremap-britishexperimental.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item84",
   "href": "https://everynoise.com/artistprofile.html?id=2aW2IpIV5G9ulEPHKyWUnj",
-  "id": "2aW2IpIV5G9ulEPHKyWUnj",
+  "spotifyId": "2aW2IpIV5G9ulEPHKyWUnj",
+  "itunesId": null,
   "genres": [
-    "musicaoaxaquena",
-    "oaxacaindie"
+    {
+      "genreName": "musica oaxaquena",
+      "positioning": {
+        "top": 13096,
+        "left": 1028
+      },
+      "style": {
+        "color": "#a48b20",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b626a212fa18777e51f5074024c8c7a925403ae9",
+        "title": "e.g. Los Grandes de Oaxaca \"Sones Alegres\"",
+        "trackId": "0jfG8C38og9YqEDQn3EWnq"
+      },
+      "elementId": "item2449",
+      "href": "https://everynoise.com/engenremap-musicaoaxaquena.html"
+    },
+    {
+      "genreName": "oaxaca indie",
+      "positioning": {
+        "top": 10788,
+        "left": 797
+      },
+      "style": {
+        "color": "#8b911d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d6ddaaffa703723bf81d6b7169883baaed572495",
+        "title": "e.g. Lila Downs \"Cariñito\"",
+        "trackId": "03dzTYCKFMjo7qwbYec61S"
+      },
+      "elementId": "item3645",
+      "href": "https://everynoise.com/engenremap-oaxacaindie.html"
+    }
   ]
 }

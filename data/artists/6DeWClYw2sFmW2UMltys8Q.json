@@ -15,11 +15,80 @@
   },
   "elementId": "item226",
   "href": "https://everynoise.com/artistprofile.html?id=6DeWClYw2sFmW2UMltys8Q",
-  "id": "6DeWClYw2sFmW2UMltys8Q",
+  "spotifyId": "6DeWClYw2sFmW2UMltys8Q",
+  "itunesId": 42269713,
   "genres": [
-    "indianclassical",
-    "carnatic",
-    "indianpercussion",
-    "carnaticinstrumental"
+    {
+      "genreName": "indian classical",
+      "positioning": {
+        "top": 18673,
+        "left": 694
+      },
+      "style": {
+        "color": "#798b41",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c754e0b9fa9a6e669cb95e2853bc0bcf25d368b3",
+        "title": "e.g. Shahid Parvez \"Dhun In Raga Bhairavi\"",
+        "trackId": "3iYuSL6nIf7mVNx5vjINin"
+      },
+      "elementId": "item1497",
+      "href": "https://everynoise.com/engenremap-indianclassical.html"
+    },
+    {
+      "genreName": "carnatic",
+      "positioning": {
+        "top": 19048,
+        "left": 765
+      },
+      "style": {
+        "color": "#7f8930",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8ce2ad144915aed744efe9da2af34e10b6566f46",
+        "title": "e.g. Lalgudi G. Jayaraman \"Krishnanee Begane - Ragam: Yaman / Talam: Mishra Chapu (Purandaradasa)\"",
+        "trackId": "2drAAhn6C7ijUx3KlTbevR"
+      },
+      "elementId": "item1922",
+      "href": "https://everynoise.com/engenremap-carnatic.html"
+    },
+    {
+      "genreName": "indian percussion",
+      "positioning": {
+        "top": 13900,
+        "left": 1043
+      },
+      "style": {
+        "color": "#a27673",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f238f1c96b03d0e39216ce9267af8675342fcaf2",
+        "title": "e.g. Bickram Ghosh \"Lost Innocence\"",
+        "trackId": "2v52DIkeA5AHjTmmc3rNKC"
+      },
+      "elementId": "item4004",
+      "href": "https://everynoise.com/engenremap-indianpercussion.html"
+    },
+    {
+      "genreName": "carnatic instrumental",
+      "positioning": {
+        "top": 17896,
+        "left": 851
+      },
+      "style": {
+        "color": "#898686",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b6f693f0c8db68ca9cb6bf886277501192c2dd2e",
+        "title": "e.g. U. Srinivas \"Kaliyugavaradana\"",
+        "trackId": "7JiPoVDTmteJ0USnow2C1p"
+      },
+      "elementId": "item4878",
+      "href": "https://everynoise.com/engenremap-carnaticinstrumental.html"
+    }
   ]
 }

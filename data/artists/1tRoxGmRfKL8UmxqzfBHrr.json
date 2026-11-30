@@ -15,9 +15,44 @@
   },
   "elementId": "item30",
   "href": "https://everynoise.com/artistprofile.html?id=1tRoxGmRfKL8UmxqzfBHrr",
-  "id": "1tRoxGmRfKL8UmxqzfBHrr",
+  "spotifyId": "1tRoxGmRfKL8UmxqzfBHrr",
+  "itunesId": null,
   "genres": [
-    "sambajazz",
-    "jazzdrums"
+    {
+      "genreName": "samba-jazz",
+      "positioning": {
+        "top": 18819,
+        "left": 856
+      },
+      "style": {
+        "color": "#519a68",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a19d55f3cab01548d0eed6593920764c36cd73e3",
+        "title": "e.g. Milton Banana Trio \"Cidade Vazia\"",
+        "trackId": "6IY2P99JNJXMYEPCEUoXRy"
+      },
+      "elementId": "item1618",
+      "href": "https://everynoise.com/engenremap-sambajazz.html"
+    },
+    {
+      "genreName": "jazz drums",
+      "positioning": {
+        "top": 17909,
+        "left": 887
+      },
+      "style": {
+        "color": "#6e805f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bf3a45bb82830f8d0b885a32531b247691810d38",
+        "title": "e.g. Roy Haynes \"Reflection\"",
+        "trackId": "0FIv9GZQLChK9vUXxTC9CB"
+      },
+      "elementId": "item3230",
+      "href": "https://everynoise.com/engenremap-jazzdrums.html"
+    }
   ]
 }

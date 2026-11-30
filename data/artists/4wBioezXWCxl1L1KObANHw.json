@@ -15,9 +15,44 @@
   },
   "elementId": "item50",
   "href": "https://everynoise.com/artistprofile.html?id=4wBioezXWCxl1L1KObANHw",
-  "id": "4wBioezXWCxl1L1KObANHw",
+  "spotifyId": "4wBioezXWCxl1L1KObANHw",
+  "itunesId": null,
   "genres": [
-    "folkloreveracruzano",
-    "sonjarocho"
+    {
+      "genreName": "folklore veracruzano",
+      "positioning": {
+        "top": 15985,
+        "left": 986
+      },
+      "style": {
+        "color": "#9a8b14",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/dfe2d7b44a42aca45c81557d8e604d6aab889f91",
+        "title": "e.g. Grupo Mono Blanco \"Chiles Verdes\"",
+        "trackId": "0RNh8CssbduCoXiNHlsHzf"
+      },
+      "elementId": "item4439",
+      "href": "https://everynoise.com/engenremap-folkloreveracruzano.html"
+    },
+    {
+      "genreName": "son jarocho",
+      "positioning": {
+        "top": 15149,
+        "left": 1038
+      },
+      "style": {
+        "color": "#948d18",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7d520ac3d7be7bf142eaac1c6f11c779c9651d25",
+        "title": "e.g. Son Del Vigía \"El Butaquito\"",
+        "trackId": "4750qQOpglhqxqLggNnHjI"
+      },
+      "elementId": "item5092",
+      "href": "https://everynoise.com/engenremap-sonjarocho.html"
+    }
   ]
 }

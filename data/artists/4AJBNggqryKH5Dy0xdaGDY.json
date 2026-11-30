@@ -15,9 +15,44 @@
   },
   "elementId": "item25",
   "href": "https://everynoise.com/artistprofile.html?id=4AJBNggqryKH5Dy0xdaGDY",
-  "id": "4AJBNggqryKH5Dy0xdaGDY",
+  "spotifyId": "4AJBNggqryKH5Dy0xdaGDY",
+  "itunesId": 561562804,
   "genres": [
-    "frenchpunk",
-    "neometal"
+    {
+      "genreName": "french punk",
+      "positioning": {
+        "top": 6591,
+        "left": 400
+      },
+      "style": {
+        "color": "#d95b17",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/31b1f996e4676a136ce46b3a8f129aa4bd035734",
+        "title": "e.g. Guerilla Poubelle \"Demain il pleut\"",
+        "trackId": "2h1aovvKPbIupnb8DQLPy6"
+      },
+      "elementId": "item3051",
+      "href": "https://everynoise.com/engenremap-frenchpunk.html"
+    },
+    {
+      "genreName": "neo metal",
+      "positioning": {
+        "top": 5322,
+        "left": 362
+      },
+      "style": {
+        "color": "#db5d29",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b7310c53dfd74f385e54e6815a514d9123cb399b",
+        "title": "e.g. Pleymo \"New Wave\"",
+        "trackId": "4AzGCoOKMsFx1ulnXNvtPm"
+      },
+      "elementId": "item3326",
+      "href": "https://everynoise.com/engenremap-neometal.html"
+    }
   ]
 }

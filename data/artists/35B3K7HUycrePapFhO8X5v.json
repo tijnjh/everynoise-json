@@ -15,9 +15,44 @@
   },
   "elementId": "item57",
   "href": "https://everynoise.com/artistprofile.html?id=35B3K7HUycrePapFhO8X5v",
-  "id": "35B3K7HUycrePapFhO8X5v",
+  "spotifyId": "35B3K7HUycrePapFhO8X5v",
+  "itunesId": null,
   "genres": [
-    "rapchileno",
-    "reggaeenespanol"
+    {
+      "genreName": "rap chileno",
+      "positioning": {
+        "top": 11815,
+        "left": 1090
+      },
+      "style": {
+        "color": "#ac8114",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/923cff1f59d2bbad3f246a39ca177a1bc63cd1a1",
+        "title": "e.g. Bufalo Dit \"Sin Diplomas\"",
+        "trackId": "5OtHwOHXIuIsv9tib1J1ZS"
+      },
+      "elementId": "item1096",
+      "href": "https://everynoise.com/engenremap-rapchileno.html"
+    },
+    {
+      "genreName": "reggae en espanol",
+      "positioning": {
+        "top": 5285,
+        "left": 1119
+      },
+      "style": {
+        "color": "#a98d08",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f825ba7c9e2b267a10b0be7c447822ff96166981",
+        "title": "e.g. La Muza \"Una Vez Mas\"",
+        "trackId": "4FfNa7HIrMUzHm3veqXr2i"
+      },
+      "elementId": "item1255",
+      "href": "https://everynoise.com/engenremap-reggaeenespanol.html"
+    }
   ]
 }

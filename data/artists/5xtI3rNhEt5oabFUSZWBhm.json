@@ -15,9 +15,44 @@
   },
   "elementId": "item20",
   "href": "https://everynoise.com/artistprofile.html?id=5xtI3rNhEt5oabFUSZWBhm",
-  "id": "5xtI3rNhEt5oabFUSZWBhm",
+  "spotifyId": "5xtI3rNhEt5oabFUSZWBhm",
+  "itunesId": 134847173,
   "genres": [
-    "bellydance",
-    "darbuka"
+    {
+      "genreName": "belly dance",
+      "positioning": {
+        "top": 8013,
+        "left": 943
+      },
+      "style": {
+        "color": "#ac7c59",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/eda2eb3f24c8053ec57034bc9394b0354820a2a5",
+        "title": "e.g. Issam Houshan \"Drum Solo Wassan Pharaoun - Bonus Track\"",
+        "trackId": "45pa8S1QOWgWKGvOcXHP8W"
+      },
+      "elementId": "item1389",
+      "href": "https://everynoise.com/engenremap-bellydance.html"
+    },
+    {
+      "genreName": "darbuka",
+      "positioning": {
+        "top": 5744,
+        "left": 1130
+      },
+      "style": {
+        "color": "#c07084",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/da08a2b0372df747908e609922218ea4b508eaae",
+        "title": "e.g. Amir Sofi \"Talk to Me (Solo Percussion)\"",
+        "trackId": "6SZf8KCH49WYJaPG6s6WGg"
+      },
+      "elementId": "item4488",
+      "href": "https://everynoise.com/engenremap-darbuka.html"
+    }
   ]
 }

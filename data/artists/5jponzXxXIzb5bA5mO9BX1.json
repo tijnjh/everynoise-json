@@ -15,10 +15,62 @@
   },
   "elementId": "item62",
   "href": "https://everynoise.com/artistprofile.html?id=5jponzXxXIzb5bA5mO9BX1",
-  "id": "5jponzXxXIzb5bA5mO9BX1",
+  "spotifyId": "5jponzXxXIzb5bA5mO9BX1",
+  "itunesId": null,
   "genres": [
-    "polishindie",
-    "polishindierock",
-    "poznanindie"
+    {
+      "genreName": "polish indie",
+      "positioning": {
+        "top": 7594,
+        "left": 618
+      },
+      "style": {
+        "color": "#948d34",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1348edc3a54bbe963e0ec509c48cf6954e1ca43c",
+        "title": "e.g. SKUBAS \"Co i tak nadejdzie\"",
+        "trackId": "5HCKfxiRdjw6Zbr8VorNhY"
+      },
+      "elementId": "item1680",
+      "href": "https://everynoise.com/engenremap-polishindie.html"
+    },
+    {
+      "genreName": "polish indie rock",
+      "positioning": {
+        "top": 6579,
+        "left": 416
+      },
+      "style": {
+        "color": "#b07d34",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e8819332c7be8007c70dcea1abaa8ad1a440da47",
+        "title": "e.g. Myslovitz \"Dlugość dźwięku samotności\"",
+        "trackId": "5ytkHKps6RVVDFZwAqVDCB"
+      },
+      "elementId": "item3323",
+      "href": "https://everynoise.com/engenremap-polishindierock.html"
+    },
+    {
+      "genreName": "poznan indie",
+      "positioning": {
+        "top": 7224,
+        "left": 469
+      },
+      "style": {
+        "color": "#b37934",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/526d2aacb0db3d7a007d3c793a8de319a21b1eac",
+        "title": "e.g. Muchy \"22 godziny\"",
+        "trackId": "0jbaVDk5DhYgSrpohVXUmk"
+      },
+      "elementId": "item5083",
+      "href": "https://everynoise.com/engenremap-poznanindie.html"
+    }
   ]
 }

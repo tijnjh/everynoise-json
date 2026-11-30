@@ -15,9 +15,44 @@
   },
   "elementId": "item67",
   "href": "https://everynoise.com/artistprofile.html?id=5OPNYwuIto3q4ac46rIIZC",
-  "id": "5OPNYwuIto3q4ac46rIIZC",
+  "spotifyId": "5OPNYwuIto3q4ac46rIIZC",
+  "itunesId": null,
   "genres": [
-    "souljazz",
-    "jazzsaxophone"
+    {
+      "genreName": "soul jazz",
+      "positioning": {
+        "top": 17809,
+        "left": 843
+      },
+      "style": {
+        "color": "#628f4e",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/51fd0dd0c17e352d7f8a6f6c4da689525b5ad415",
+        "title": "e.g. Big John Patton \"Let 'Em Roll\"",
+        "trackId": "1f2hIPiAT870zgTAr7o1Jp"
+      },
+      "elementId": "item912",
+      "href": "https://everynoise.com/engenremap-souljazz.html"
+    },
+    {
+      "genreName": "jazz saxophone",
+      "positioning": {
+        "top": 18790,
+        "left": 868
+      },
+      "style": {
+        "color": "#588f5e",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0b8bbc608840e1ba6853a854d6f7c3c62cb0c608",
+        "title": "e.g. Sonny Stitt \"Alone Together\"",
+        "trackId": "7lApnj6eswDJvT8mqGrut6"
+      },
+      "elementId": "item927",
+      "href": "https://everynoise.com/engenremap-jazzsaxophone.html"
+    }
   ]
 }

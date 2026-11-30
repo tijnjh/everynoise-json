@@ -15,9 +15,44 @@
   },
   "elementId": "item7",
   "href": "https://everynoise.com/artistprofile.html?id=3yzRiNMZdTsSUgplcyYZ4i",
-  "id": "3yzRiNMZdTsSUgplcyYZ4i",
+  "spotifyId": "3yzRiNMZdTsSUgplcyYZ4i",
+  "itunesId": null,
   "genres": [
-    "countryrap",
-    "blackamericana"
+    {
+      "genreName": "country rap",
+      "positioning": {
+        "top": 4620,
+        "left": 945
+      },
+      "style": {
+        "color": "#b48405",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8d8a4b1af722253f65b66a49200e59a53e1ec411",
+        "title": "e.g. Cypress Spring \"Way of Life\"",
+        "trackId": "3ZSQnPonsWW70HwNkeADRg"
+      },
+      "elementId": "item492",
+      "href": "https://everynoise.com/engenremap-countryrap.html"
+    },
+    {
+      "genreName": "black americana",
+      "positioning": {
+        "top": 11618,
+        "left": 763
+      },
+      "style": {
+        "color": "#8d8d0b",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1369c10db836b0f2d89b01429c622c09e275a078",
+        "title": "e.g. Amythyst Kiah \"Black Myself\"",
+        "trackId": "2BbFd78ykW1pnR5vZreQkr"
+      },
+      "elementId": "item754",
+      "href": "https://everynoise.com/engenremap-blackamericana.html"
+    }
   ]
 }

@@ -15,10 +15,62 @@
   },
   "elementId": "item42",
   "href": "https://everynoise.com/artistprofile.html?id=2wXY32lIjUjY4nYdlhfXy7",
-  "id": "2wXY32lIjUjY4nYdlhfXy7",
+  "spotifyId": "2wXY32lIjUjY4nYdlhfXy7",
+  "itunesId": 151215126,
   "genres": [
-    "svenskprogg",
-    "hammondorgan",
-    "swedishprog"
+    {
+      "genreName": "svensk progg",
+      "positioning": {
+        "top": 14192,
+        "left": 724
+      },
+      "style": {
+        "color": "#858824",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/12ab05ae4ce34bedb4d6cdee6c5659843330f332",
+        "title": "e.g. Nynningen \"För full hals\"",
+        "trackId": "6uSE9eulNuUzTaNdJasByL"
+      },
+      "elementId": "item2986",
+      "href": "https://everynoise.com/engenremap-svenskprogg.html"
+    },
+    {
+      "genreName": "hammond organ",
+      "positioning": {
+        "top": 14662,
+        "left": 893
+      },
+      "style": {
+        "color": "#82877a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/99f2f8044d9d2391d598619e6f2a7b83ed995805",
+        "title": "e.g. Jimmy Smith \"Midnight Special - Remastered 2007/Rudy Van Gelder Edition\"",
+        "trackId": "6oWhUfePc5h9r5pfw7wvPN"
+      },
+      "elementId": "item3125",
+      "href": "https://everynoise.com/engenremap-hammondorgan.html"
+    },
+    {
+      "genreName": "swedish prog",
+      "positioning": {
+        "top": 14538,
+        "left": 566
+      },
+      "style": {
+        "color": "#808b36",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c20c454c685682f6192e7e885340f5f5c8bb72bc",
+        "title": "e.g. Kebnekajse \"Barkbrödslåten\"",
+        "trackId": "4gEkzCGvWNQkT6sVGqChuu"
+      },
+      "elementId": "item3970",
+      "href": "https://everynoise.com/engenremap-swedishprog.html"
+    }
   ]
 }

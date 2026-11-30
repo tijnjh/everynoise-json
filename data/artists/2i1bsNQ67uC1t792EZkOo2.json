@@ -15,9 +15,44 @@
   },
   "elementId": "item37",
   "href": "https://everynoise.com/artistprofile.html?id=2i1bsNQ67uC1t792EZkOo2",
-  "id": "2i1bsNQ67uC1t792EZkOo2",
+  "spotifyId": "2i1bsNQ67uC1t792EZkOo2",
+  "itunesId": null,
   "genres": [
-    "frenchsynthpop",
-    "minimalwave"
+    {
+      "genreName": "french synthpop",
+      "positioning": {
+        "top": 5319,
+        "left": 607
+      },
+      "style": {
+        "color": "#9f8d48",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/efedfba82d81ac898dddc76777397e19bab37b60",
+        "title": "e.g. Flavien Berger \"La fête noire\"",
+        "trackId": "0zHTtxEVQhE643OzB3XI1U"
+      },
+      "elementId": "item762",
+      "href": "https://everynoise.com/engenremap-frenchsynthpop.html"
+    },
+    {
+      "genreName": "minimal wave",
+      "positioning": {
+        "top": 3064,
+        "left": 781
+      },
+      "style": {
+        "color": "#b0807a",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/af27f0b7c1dd071094e0042a1c85de11513c132c",
+        "title": "e.g. Linear Movement \"Night in June\"",
+        "trackId": "4YtEA63UG4trqJ6MZoBZsc"
+      },
+      "elementId": "item2586",
+      "href": "https://everynoise.com/engenremap-minimalwave.html"
+    }
   ]
 }

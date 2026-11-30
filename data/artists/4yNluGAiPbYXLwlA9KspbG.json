@@ -15,9 +15,44 @@
   },
   "elementId": "item1",
   "href": "https://everynoise.com/artistprofile.html?id=4yNluGAiPbYXLwlA9KspbG",
-  "id": "4yNluGAiPbYXLwlA9KspbG",
+  "spotifyId": "4yNluGAiPbYXLwlA9KspbG",
+  "itunesId": null,
   "genres": [
-    "russianfolk",
-    "musiquemilitaire"
+    {
+      "genreName": "russian folk",
+      "positioning": {
+        "top": 19608,
+        "left": 530
+      },
+      "style": {
+        "color": "#638423",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/257380fd6fc53cb6879a056f52b456a7cfab041b",
+        "title": "e.g. Balalaika Ensemble Wolga \"Kalakoltschik (The little bell)\"",
+        "trackId": "6tpbkSiwtcycjByOTDBFL0"
+      },
+      "elementId": "item3189",
+      "href": "https://everynoise.com/engenremap-russianfolk.html"
+    },
+    {
+      "genreName": "musique militaire",
+      "positioning": {
+        "top": 20410,
+        "left": 517
+      },
+      "style": {
+        "color": "#677451",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5c7297e4e4bb609a87ecc7cbde91b8bf3b707802",
+        "title": "e.g. Musique Principale De La Région Militaire De Défense Nord-Est \"Louis Xiv\"",
+        "trackId": "7H3XQnInLdDCD8wro1hslF"
+      },
+      "elementId": "item3473",
+      "href": "https://everynoise.com/engenremap-musiquemilitaire.html"
+    }
   ]
 }

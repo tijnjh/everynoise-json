@@ -15,10 +15,62 @@
   },
   "elementId": "item81",
   "href": "https://everynoise.com/artistprofile.html?id=2KfBYCCYdiDcKLqQ1Z961j",
-  "id": "2KfBYCCYdiDcKLqQ1Z961j",
+  "spotifyId": "2KfBYCCYdiDcKLqQ1Z961j",
+  "itunesId": 293789397,
   "genres": [
-    "hoerspiel",
-    "writing",
-    "swedishclassical"
+    {
+      "genreName": "hoerspiel",
+      "positioning": {
+        "top": 16131,
+        "left": 1325
+      },
+      "style": {
+        "color": "#5e6700",
+        "fontSize": "112%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bf6f16f3fd476f2bdc730f533a2ccb98f5c69a5a",
+        "title": "e.g. Die Originale \"076 - Die Bremer Stadtmusikanten - Teil 01\"",
+        "trackId": "5xBTZ0lcvIGxCOrOMIjJBj"
+      },
+      "elementId": "item104",
+      "href": "https://everynoise.com/engenremap-hoerspiel.html"
+    },
+    {
+      "genreName": "writing",
+      "positioning": {
+        "top": 16540,
+        "left": 1372
+      },
+      "style": {
+        "color": "#487000",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/20a5bff3fd52fa506f57a7473c0411fe3fbf92ee",
+        "title": "e.g. Arthur Conan Doyle \"Chapter 1.1 - Skandál v Čechách\"",
+        "trackId": "1c3k8RKGjBDlA79xwt4CnF"
+      },
+      "elementId": "item661",
+      "href": "https://everynoise.com/engenremap-writing.html"
+    },
+    {
+      "genreName": "swedish classical",
+      "positioning": {
+        "top": 20836,
+        "left": 596
+      },
+      "style": {
+        "color": "#22925a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/37b649a6cf184e6da48cec08a0a5c4c0b436afb0",
+        "title": "e.g. Wilhelm Stenhammar \"Sången, Op. 44: Interlude\"",
+        "trackId": "6yQzbmfKXuzncC5ZaN7By8"
+      },
+      "elementId": "item5142",
+      "href": "https://everynoise.com/engenremap-swedishclassical.html"
+    }
   ]
 }

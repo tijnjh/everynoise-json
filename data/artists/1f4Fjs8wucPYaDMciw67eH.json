@@ -15,9 +15,44 @@
   },
   "elementId": "item64",
   "href": "https://everynoise.com/artistprofile.html?id=1f4Fjs8wucPYaDMciw67eH",
-  "id": "1f4Fjs8wucPYaDMciw67eH",
+  "spotifyId": "1f4Fjs8wucPYaDMciw67eH",
+  "itunesId": null,
   "genres": [
-    "frenchdeathmetal",
-    "frenchblackmetal"
+    {
+      "genreName": "french death metal",
+      "positioning": {
+        "top": 8491,
+        "left": 167
+      },
+      "style": {
+        "color": "#e04c74",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7c153b1c254c73fe348016ce9b56c5f18a1b8f19",
+        "title": "e.g. Gojira \"Stranded\"",
+        "trackId": "60fUDmIWuKhngaeBIVhqIV"
+      },
+      "elementId": "item2234",
+      "href": "https://everynoise.com/engenremap-frenchdeathmetal.html"
+    },
+    {
+      "genreName": "french black metal",
+      "positioning": {
+        "top": 10477,
+        "left": 43
+      },
+      "style": {
+        "color": "#cd4491",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/20a43920a85529e5ead1949c1edd2d7d6bb9bfcd",
+        "title": "e.g. Aorlhac \"Au travers de nos cris\"",
+        "trackId": "1LtlkepWPnQFXdf31wKdmY"
+      },
+      "elementId": "item3907",
+      "href": "https://everynoise.com/engenremap-frenchblackmetal.html"
+    }
   ]
 }

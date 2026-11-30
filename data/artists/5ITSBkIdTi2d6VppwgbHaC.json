@@ -15,9 +15,44 @@
   },
   "elementId": "item30",
   "href": "https://everynoise.com/artistprofile.html?id=5ITSBkIdTi2d6VppwgbHaC",
-  "id": "5ITSBkIdTi2d6VppwgbHaC",
+  "spotifyId": "5ITSBkIdTi2d6VppwgbHaC",
+  "itunesId": null,
   "genres": [
-    "louvor",
-    "hinosccb"
+    {
+      "genreName": "louvor",
+      "positioning": {
+        "top": 14574,
+        "left": 566
+      },
+      "style": {
+        "color": "#5b9d24",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2893bd2a303885efe4c6ff15bc4fc7c186ea6623",
+        "title": "e.g. Joyce Carnassale \"Eu Sou Teu\"",
+        "trackId": "4OQdGBmCltQW6YaDgarOl3"
+      },
+      "elementId": "item1821",
+      "href": "https://everynoise.com/engenremap-louvor.html"
+    },
+    {
+      "genreName": "hinos ccb",
+      "positioning": {
+        "top": 16038,
+        "left": 515
+      },
+      "style": {
+        "color": "#50a545",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d1fd5a317a8decf77616b0f72685ec14fbec3189",
+        "title": "e.g. Ygor Sales \"Filho, Eu Amo Você...\"",
+        "trackId": "3VoQTZhErAO4wGHq5fJ2Eh"
+      },
+      "elementId": "item2356",
+      "href": "https://everynoise.com/engenremap-hinosccb.html"
+    }
   ]
 }

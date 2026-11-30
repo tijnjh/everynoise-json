@@ -15,9 +15,44 @@
   },
   "elementId": "item91",
   "href": "https://everynoise.com/artistprofile.html?id=5ZLrUYtJDZYWQXicVVO8On",
-  "id": "5ZLrUYtJDZYWQXicVVO8On",
+  "spotifyId": "5ZLrUYtJDZYWQXicVVO8On",
+  "itunesId": null,
   "genres": [
-    "indonesianpop",
-    "yogyakartaindie"
+    {
+      "genreName": "indonesian pop",
+      "positioning": {
+        "top": 9650,
+        "left": 568
+      },
+      "style": {
+        "color": "#8f9109",
+        "fontSize": "115%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1ea7ef6bda7fc8f4510440e442102bb912695aad",
+        "title": "e.g. Jaz \"Bersamamu\"",
+        "trackId": "2GUp5FWzjfs422g45y16HQ"
+      },
+      "elementId": "item58",
+      "href": "https://everynoise.com/engenremap-indonesianpop.html"
+    },
+    {
+      "genreName": "yogyakarta indie",
+      "positioning": {
+        "top": 8739,
+        "left": 384
+      },
+      "style": {
+        "color": "#aa8024",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/42d61ea64dd6c2ef0ef41c14eb231487c37c6b29",
+        "title": "e.g. Jenny \"Menangisi Akhir Pekan\"",
+        "trackId": "5IqEcSpcNQ8Mb3XEe1s2iw"
+      },
+      "elementId": "item2272",
+      "href": "https://everynoise.com/engenremap-yogyakartaindie.html"
+    }
   ]
 }

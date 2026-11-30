@@ -15,9 +15,44 @@
   },
   "elementId": "item35",
   "href": "https://everynoise.com/artistprofile.html?id=1uXKQUZkkDAQ89OPXLMtw2",
-  "id": "1uXKQUZkkDAQ89OPXLMtw2",
+  "spotifyId": "1uXKQUZkkDAQ89OPXLMtw2",
+  "itunesId": 121937610,
   "genres": [
-    "cello",
-    "canadianpostrock"
+    {
+      "genreName": "cello",
+      "positioning": {
+        "top": 14565,
+        "left": 344
+      },
+      "style": {
+        "color": "#619886",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ba94018ac068dceb6776510a44933f751c2f02f4",
+        "title": "e.g. Break of Reality \"Rains of Castamere\"",
+        "trackId": "4bQ2vYWDwA7KgWg1HNHJBk"
+      },
+      "elementId": "item1861",
+      "href": "https://everynoise.com/engenremap-cello.html"
+    },
+    {
+      "genreName": "canadian post-rock",
+      "positioning": {
+        "top": 13141,
+        "left": 302
+      },
+      "style": {
+        "color": "#7f87a1",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0b4eb44227102cd41c22246fa61baab019835e5c",
+        "title": "e.g. Silver Mt. Zion \"13 Angels Standing Guard 'Round The Side Of Your Bed\"",
+        "trackId": "7jbLjvNlKbfCRUoFWKo5TR"
+      },
+      "elementId": "item4484",
+      "href": "https://everynoise.com/engenremap-canadianpostrock.html"
+    }
   ]
 }

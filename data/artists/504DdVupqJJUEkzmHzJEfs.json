@@ -15,9 +15,44 @@
   },
   "elementId": "item1",
   "href": "https://everynoise.com/artistprofile.html?id=504DdVupqJJUEkzmHzJEfs",
-  "id": "504DdVupqJJUEkzmHzJEfs",
+  "spotifyId": "504DdVupqJJUEkzmHzJEfs",
+  "itunesId": 24019511,
   "genres": [
-    "comedy",
-    "blackcomedy"
+    {
+      "genreName": "comedy",
+      "positioning": {
+        "top": 19638,
+        "left": 1004
+      },
+      "style": {
+        "color": "#a24304",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/12efa223973566a01345d3b8159082d5cfb0978a",
+        "title": "e.g. Patton Oswalt \"The Parking Ticket\"",
+        "trackId": "4JaUEaiwj4IQgBwabo5fa1"
+      },
+      "elementId": "item1639",
+      "href": "https://everynoise.com/engenremap-comedy.html"
+    },
+    {
+      "genreName": "black comedy",
+      "positioning": {
+        "top": 18878,
+        "left": 1075
+      },
+      "style": {
+        "color": "#9e4807",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/40c715ebf9e82b23fdfe8fdb6f96f1f051199093",
+        "title": "e.g. Michael Colyar \"Cracker Barrel\"",
+        "trackId": "3Sfb1HGIHn8RIKDL7cAqyE"
+      },
+      "elementId": "item3524",
+      "href": "https://everynoise.com/engenremap-blackcomedy.html"
+    }
   ]
 }

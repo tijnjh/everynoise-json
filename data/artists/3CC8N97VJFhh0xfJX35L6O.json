@@ -15,9 +15,44 @@
   },
   "elementId": "item143",
   "href": "https://everynoise.com/artistprofile.html?id=3CC8N97VJFhh0xfJX35L6O",
-  "id": "3CC8N97VJFhh0xfJX35L6O",
+  "spotifyId": "3CC8N97VJFhh0xfJX35L6O",
+  "itunesId": null,
   "genres": [
-    "djent",
-    "instrumentalprogressivemetal"
+    {
+      "genreName": "djent",
+      "positioning": {
+        "top": 5602,
+        "left": 232
+      },
+      "style": {
+        "color": "#da5c68",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5841015c4b3b3c246af99d1082f8e31c9e525838",
+        "title": "e.g. Uneven Structure \"Delusions of Grandeur\"",
+        "trackId": "1MWkY3WaCq0QppyfBqTEeH"
+      },
+      "elementId": "item1077",
+      "href": "https://everynoise.com/engenremap-djent.html"
+    },
+    {
+      "genreName": "instrumental progressive metal",
+      "positioning": {
+        "top": 5517,
+        "left": 262
+      },
+      "style": {
+        "color": "#cb6ebe",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5c308edde72e1b7306bbcb5129a61d2072e13d57",
+        "title": "e.g. Joel Lindfors \"Dawn\"",
+        "trackId": "3k2GFOQmJK4vUMS6IBG9Pr"
+      },
+      "elementId": "item3586",
+      "href": "https://everynoise.com/engenremap-instrumentalprogressivemetal.html"
+    }
   ]
 }

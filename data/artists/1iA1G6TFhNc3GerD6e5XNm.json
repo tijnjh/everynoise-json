@@ -15,9 +15,44 @@
   },
   "elementId": "item111",
   "href": "https://everynoise.com/artistprofile.html?id=1iA1G6TFhNc3GerD6e5XNm",
-  "id": "1iA1G6TFhNc3GerD6e5XNm",
+  "spotifyId": "1iA1G6TFhNc3GerD6e5XNm",
+  "itunesId": null,
   "genres": [
-    "drone",
-    "noise"
+    {
+      "genreName": "drone",
+      "positioning": {
+        "top": 16745,
+        "left": 194
+      },
+      "style": {
+        "color": "#4e8cc0",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/38364f218cbfee55d902e28e585386ad593dbf55",
+        "title": "e.g. Tim Hecker \"Trade Winds, White Heat\"",
+        "trackId": "56DtANH92Wh0BE7cUrb7hy"
+      },
+      "elementId": "item1371",
+      "href": "https://everynoise.com/engenremap-drone.html"
+    },
+    {
+      "genreName": "noise",
+      "positioning": {
+        "top": 12887,
+        "left": 167
+      },
+      "style": {
+        "color": "#ac39a4",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7ccef224aea1d9f7b3d194999b2d0857796dc036",
+        "title": "e.g. John Wiese \"Atural Magic\"",
+        "trackId": "3hpFCrNeCL4bHrKDiHjnCd"
+      },
+      "elementId": "item5197",
+      "href": "https://everynoise.com/engenremap-noise.html"
+    }
   ]
 }

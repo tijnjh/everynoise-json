@@ -15,10 +15,62 @@
   },
   "elementId": "item98",
   "href": "https://everynoise.com/artistprofile.html?id=1jf3CssdtSksxNa3uIpPzS",
-  "id": "1jf3CssdtSksxNa3uIpPzS",
+  "spotifyId": "1jf3CssdtSksxNa3uIpPzS",
+  "itunesId": 2893118,
   "genres": [
-    "downtempo",
-    "indieelectronica",
-    "experimentalsynth"
+    {
+      "genreName": "downtempo",
+      "positioning": {
+        "top": 4888,
+        "left": 802
+      },
+      "style": {
+        "color": "#9b8b78",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f146deae97241ece5e4f6c08b9acc8404882f0f8",
+        "title": "e.g. Nightmares On Wax \"You Wish\"",
+        "trackId": "6G6M4fl2I0eqEQnzyTwR8m"
+      },
+      "elementId": "item300",
+      "href": "https://everynoise.com/engenremap-downtempo.html"
+    },
+    {
+      "genreName": "indie electronica",
+      "positioning": {
+        "top": 6830,
+        "left": 815
+      },
+      "style": {
+        "color": "#8a929d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3828dfa701de8b35312e77fa771390a7ed8c1e85",
+        "title": "e.g. B. Fleischmann \"Composure\"",
+        "trackId": "5t3x4ZyaDgxwC6AfYrNokO"
+      },
+      "elementId": "item4018",
+      "href": "https://everynoise.com/engenremap-indieelectronica.html"
+    },
+    {
+      "genreName": "experimental synth",
+      "positioning": {
+        "top": 13971,
+        "left": 388
+      },
+      "style": {
+        "color": "#6493b8",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1a0003a4402fb275011fa4d2911eb6e4249ba5b6",
+        "title": "e.g. Sarah Davachi \"Or Something\"",
+        "trackId": "07qI32Eu5hhWx54YOaxE1K"
+      },
+      "elementId": "item4090",
+      "href": "https://everynoise.com/engenremap-experimentalsynth.html"
+    }
   ]
 }

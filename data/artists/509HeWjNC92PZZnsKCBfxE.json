@@ -15,9 +15,44 @@
   },
   "elementId": "item8",
   "href": "https://everynoise.com/artistprofile.html?id=509HeWjNC92PZZnsKCBfxE",
-  "id": "509HeWjNC92PZZnsKCBfxE",
+  "spotifyId": "509HeWjNC92PZZnsKCBfxE",
+  "itunesId": null,
   "genres": [
-    "sambaderoda",
-    "coco"
+    {
+      "genreName": "samba de roda",
+      "positioning": {
+        "top": 15963,
+        "left": 860
+      },
+      "style": {
+        "color": "#6f8f0a",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ec44b70646827c8f946c40a31d383021e943bbfa",
+        "title": "e.g. Dona Edith Do Prato \"Marinheiro Só\"",
+        "trackId": "3aHUBffxda25lMOFHbVfmZ"
+      },
+      "elementId": "item1419",
+      "href": "https://everynoise.com/engenremap-sambaderoda.html"
+    },
+    {
+      "genreName": "coco",
+      "positioning": {
+        "top": 12116,
+        "left": 1030
+      },
+      "style": {
+        "color": "#b07c06",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/81753bb7d5881e0f6dea51bac1c6a3ada7465929",
+        "title": "e.g. Samba de Coco Raizes de Arcoverde \"Godê Pavão\"",
+        "trackId": "5oj2s4QSf9z0lwr4SZEO3p"
+      },
+      "elementId": "item3118",
+      "href": "https://everynoise.com/engenremap-coco.html"
+    }
   ]
 }

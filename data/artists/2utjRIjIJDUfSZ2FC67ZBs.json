@@ -15,9 +15,44 @@
   },
   "elementId": "item60",
   "href": "https://everynoise.com/artistprofile.html?id=2utjRIjIJDUfSZ2FC67ZBs",
-  "id": "2utjRIjIJDUfSZ2FC67ZBs",
+  "spotifyId": "2utjRIjIJDUfSZ2FC67ZBs",
+  "itunesId": null,
   "genres": [
-    "norwegiandeathmetal",
-    "progressiveblackmetal"
+    {
+      "genreName": "norwegian death metal",
+      "positioning": {
+        "top": 10086,
+        "left": 108
+      },
+      "style": {
+        "color": "#e6367e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cbd2b961f1171aa3fc2a2335b5f60f8c17907b70",
+        "title": "e.g. Darkthrone \"Transilvanian Hunger - Studio\"",
+        "trackId": "2JIRtFAIUkd86PQD12Hm7r"
+      },
+      "elementId": "item4492",
+      "href": "https://everynoise.com/engenremap-norwegiandeathmetal.html"
+    },
+    {
+      "genreName": "progressive black metal",
+      "positioning": {
+        "top": 9142,
+        "left": 111
+      },
+      "style": {
+        "color": "#d35376",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a26fd9e2f9dfc440fe480cab3028ba799ea5d95e",
+        "title": "e.g. Enslaved \"What Else Is There - Bonus Version\"",
+        "trackId": "6whmodY4ixeotqmVxwQOwL"
+      },
+      "elementId": "item4955",
+      "href": "https://everynoise.com/engenremap-progressiveblackmetal.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item100",
   "href": "https://everynoise.com/artistprofile.html?id=3bePxeph4fumKKuo7KHqVF",
-  "id": "3bePxeph4fumKKuo7KHqVF",
+  "spotifyId": "3bePxeph4fumKKuo7KHqVF",
+  "itunesId": null,
   "genres": [
-    "chicanorap",
-    "rapundergroundmexicano"
+    {
+      "genreName": "chicano rap",
+      "positioning": {
+        "top": 4571,
+        "left": 1143
+      },
+      "style": {
+        "color": "#a88208",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/95e96903e108903cdefb181cfe317ce380599c30",
+        "title": "e.g. Chino Grande \"Callin My Name\"",
+        "trackId": "0kZY4RAdyiKIdUISi3nR2K"
+      },
+      "elementId": "item746",
+      "href": "https://everynoise.com/engenremap-chicanorap.html"
+    },
+    {
+      "genreName": "rap underground mexicano",
+      "positioning": {
+        "top": 7496,
+        "left": 1106
+      },
+      "style": {
+        "color": "#ae7e0a",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a634ba0fce8b7af66ed38f39f05c511f240dc402",
+        "title": "e.g. Tankeone \"Sueño Eterno\"",
+        "trackId": "2qz7kDmufSCuAhfaye9ZMd"
+      },
+      "elementId": "item1651",
+      "href": "https://everynoise.com/engenremap-rapundergroundmexicano.html"
+    }
   ]
 }

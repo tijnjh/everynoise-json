@@ -15,9 +15,44 @@
   },
   "elementId": "item123",
   "href": "https://everynoise.com/artistprofile.html?id=6NwYl6JuXxC9H8T0hkNg6Q",
-  "id": "6NwYl6JuXxC9H8T0hkNg6Q",
+  "spotifyId": "6NwYl6JuXxC9H8T0hkNg6Q",
+  "itunesId": 270981920,
   "genres": [
-    "suomirock",
-    "finnishpostpunk"
+    {
+      "genreName": "suomi rock",
+      "positioning": {
+        "top": 8934,
+        "left": 599
+      },
+      "style": {
+        "color": "#a97e10",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cbdf284169459662d42bdb6a244dcaed53fe7029",
+        "title": "e.g. Ismo Alanko \"Taiteilijaelämää\"",
+        "trackId": "5Jrw5bbvh56dZVDwQGs23d"
+      },
+      "elementId": "item940",
+      "href": "https://everynoise.com/engenremap-suomirock.html"
+    },
+    {
+      "genreName": "finnish post-punk",
+      "positioning": {
+        "top": 7670,
+        "left": 306
+      },
+      "style": {
+        "color": "#c36b44",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/000be65c4785bc68a10578c5e5695ced72c7972e",
+        "title": "e.g. Musta Paraati \"Romanssi\"",
+        "trackId": "2zxC2TAoyDo0FHhzYswBsS"
+      },
+      "elementId": "item5181",
+      "href": "https://everynoise.com/engenremap-finnishpostpunk.html"
+    }
   ]
 }

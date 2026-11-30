@@ -15,9 +15,44 @@
   },
   "elementId": "item119",
   "href": "https://everynoise.com/artistprofile.html?id=02jSS37V9pYwfKyfQypW9E",
-  "id": "02jSS37V9pYwfKyfQypW9E",
+  "spotifyId": "02jSS37V9pYwfKyfQypW9E",
+  "itunesId": null,
   "genres": [
-    "rebetiko",
-    "neokyma"
+    {
+      "genreName": "rebetiko",
+      "positioning": {
+        "top": 17008,
+        "left": 866
+      },
+      "style": {
+        "color": "#759314",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/554307dd7d70a7190fb3e7dbe571c223871eed77",
+        "title": "e.g. Stellakis Perpiniadis \"Αραπίνες\"",
+        "trackId": "5oRZdVTDHe9mqY9XYpOfR8"
+      },
+      "elementId": "item2704",
+      "href": "https://everynoise.com/engenremap-rebetiko.html"
+    },
+    {
+      "genreName": "neo kyma",
+      "positioning": {
+        "top": 16598,
+        "left": 618
+      },
+      "style": {
+        "color": "#689826",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ad91bfc5de6c38815b77904147a31bdd8678751c",
+        "title": "e.g. Kaiti Homata \"Mia Agapi Gia To Kalokairi\"",
+        "trackId": "0Y12sZ2BwHHZZSAcaU2Bbr"
+      },
+      "elementId": "item3787",
+      "href": "https://everynoise.com/engenremap-neokyma.html"
+    }
   ]
 }

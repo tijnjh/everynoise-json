@@ -15,9 +15,44 @@
   },
   "elementId": "item151",
   "href": "https://everynoise.com/artistprofile.html?id=7rMV6jPWPq5XvmwkZHRJfh",
-  "id": "7rMV6jPWPq5XvmwkZHRJfh",
+  "spotifyId": "7rMV6jPWPq5XvmwkZHRJfh",
+  "itunesId": null,
   "genres": [
-    "volksmusik",
-    "tanzlmusi"
+    {
+      "genreName": "volksmusik",
+      "positioning": {
+        "top": 7817,
+        "left": 627
+      },
+      "style": {
+        "color": "#a9870a",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1f6bec2f925893652492041082f48a030d4301e6",
+        "title": "e.g. Alpentrio Tirol \"Rot sind die Rosen\"",
+        "trackId": "60h6S5vXboPU7iXj49u4Yi"
+      },
+      "elementId": "item1814",
+      "href": "https://everynoise.com/engenremap-volksmusik.html"
+    },
+    {
+      "genreName": "tanzlmusi",
+      "positioning": {
+        "top": 19287,
+        "left": 1058
+      },
+      "style": {
+        "color": "#47a89b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/18760f74bfb20ef09d8d0bc033a7e50f23bf06f7",
+        "title": "e.g. Rottacher Sänger \"S´Dirndl is wunderschee\"",
+        "trackId": "6oMAIL5332hLmgiYHdC1QJ"
+      },
+      "elementId": "item4499",
+      "href": "https://everynoise.com/engenremap-tanzlmusi.html"
+    }
   ]
 }

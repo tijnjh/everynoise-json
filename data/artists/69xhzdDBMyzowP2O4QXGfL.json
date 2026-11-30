@@ -15,9 +15,44 @@
   },
   "elementId": "item24",
   "href": "https://everynoise.com/artistprofile.html?id=69xhzdDBMyzowP2O4QXGfL",
-  "id": "69xhzdDBMyzowP2O4QXGfL",
+  "spotifyId": "69xhzdDBMyzowP2O4QXGfL",
+  "itunesId": null,
   "genres": [
-    "swamprock",
-    "zydeco"
+    {
+      "genreName": "swamp rock",
+      "positioning": {
+        "top": 12067,
+        "left": 788
+      },
+      "style": {
+        "color": "#a07914",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/08a2729cae813f8d91443a38944409725c61a2e4",
+        "title": "e.g. Little Feat \"Willin'\"",
+        "trackId": "0jMyU6bO52IYhAEoWbT4K9"
+      },
+      "elementId": "item540",
+      "href": "https://everynoise.com/engenremap-swamprock.html"
+    },
+    {
+      "genreName": "zydeco",
+      "positioning": {
+        "top": 11117,
+        "left": 872
+      },
+      "style": {
+        "color": "#a78116",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c1aebba03480401609c3536fb28044f40168a59c",
+        "title": "e.g. John Delafose \"Joe Pete Got Two Women\"",
+        "trackId": "0stDdXiPGJPamGJmPhq7Fm"
+      },
+      "elementId": "item4248",
+      "href": "https://everynoise.com/engenremap-zydeco.html"
+    }
   ]
 }

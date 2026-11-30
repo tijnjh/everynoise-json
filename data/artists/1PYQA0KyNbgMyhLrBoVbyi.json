@@ -15,9 +15,44 @@
   },
   "elementId": "item140",
   "href": "https://everynoise.com/artistprofile.html?id=1PYQA0KyNbgMyhLrBoVbyi",
-  "id": "1PYQA0KyNbgMyhLrBoVbyi",
+  "spotifyId": "1PYQA0KyNbgMyhLrBoVbyi",
+  "itunesId": null,
   "genres": [
-    "classicpraise",
-    "deepsoftrock"
+    {
+      "genreName": "classic praise",
+      "positioning": {
+        "top": 12947,
+        "left": 497
+      },
+      "style": {
+        "color": "#6b931e",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2d2768f3cbe2e3e4c6fc2c3aed3700440c2a48f0",
+        "title": "e.g. David Grothe \"How Excellent Is Thy Name\"",
+        "trackId": "1kAwdmRQ8yYCcb4Wh3FrxQ"
+      },
+      "elementId": "item1273",
+      "href": "https://everynoise.com/engenremap-classicpraise.html"
+    },
+    {
+      "genreName": "deep soft rock",
+      "positioning": {
+        "top": 9957,
+        "left": 731
+      },
+      "style": {
+        "color": "#818d20",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1ef8c2796ebefeb834b205bc21ce914a1c1d2c8e",
+        "title": "e.g. David Roberts \"Boys of Autumn\"",
+        "trackId": "0pDCVNozy0RLEfQpJ6bPYJ"
+      },
+      "elementId": "item3274",
+      "href": "https://everynoise.com/engenremap-deepsoftrock.html"
+    }
   ]
 }

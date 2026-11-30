@@ -15,9 +15,44 @@
   },
   "elementId": "item85",
   "href": "https://everynoise.com/artistprofile.html?id=0w2SI8O4I6tKgpxT1Cpv6Z",
-  "id": "0w2SI8O4I6tKgpxT1Cpv6Z",
+  "spotifyId": "0w2SI8O4I6tKgpxT1Cpv6Z",
+  "itunesId": null,
   "genres": [
-    "newjerseyindie",
-    "midwestemo"
+    {
+      "genreName": "new jersey indie",
+      "positioning": {
+        "top": 10831,
+        "left": 408
+      },
+      "style": {
+        "color": "#a57c32",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d83ea178c2e7601e5713c51551ff8422f5aa3b41",
+        "title": "e.g. ManDancing \"Coffer\"",
+        "trackId": "65QFjz3LgppgOEzJaXwDsa"
+      },
+      "elementId": "item970",
+      "href": "https://everynoise.com/engenremap-newjerseyindie.html"
+    },
+    {
+      "genreName": "midwest emo",
+      "positioning": {
+        "top": 9871,
+        "left": 333
+      },
+      "style": {
+        "color": "#b87430",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4b116b496f898e4b8f03d4e5dc7a2acba70bedc7",
+        "title": "e.g. Brave Bird \"Scared Enough\"",
+        "trackId": "6iw9Lzmdseky8d3BNerzB9"
+      },
+      "elementId": "item1475",
+      "href": "https://everynoise.com/engenremap-midwestemo.html"
+    }
   ]
 }

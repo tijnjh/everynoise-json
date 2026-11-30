@@ -15,9 +15,44 @@
   },
   "elementId": "item45",
   "href": "https://everynoise.com/artistprofile.html?id=1orKussYYUMDUHUFvfHl4L",
-  "id": "1orKussYYUMDUHUFvfHl4L",
+  "spotifyId": "1orKussYYUMDUHUFvfHl4L",
+  "itunesId": null,
   "genres": [
-    "frenchtechhouse",
-    "retechno"
+    {
+      "genreName": "french tech house",
+      "positioning": {
+        "top": 248,
+        "left": 1386
+      },
+      "style": {
+        "color": "#c288b8",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6817ef1cfed52d141d9ee1552af1b59d1b60e938",
+        "title": "e.g. Chicks Luv Us \"Connection\"",
+        "trackId": "31xfBrSXp1KhmVnSj34Joh"
+      },
+      "elementId": "item1686",
+      "href": "https://everynoise.com/engenremap-frenchtechhouse.html"
+    },
+    {
+      "genreName": "re:techno",
+      "positioning": {
+        "top": 44,
+        "left": 1162
+      },
+      "style": {
+        "color": "#e178d5",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5ac5f9e9bb02e2c24d56c1428f2f28ddbc4456a0",
+        "title": "e.g. Odessa Soundfreaks \"Euro Tour\"",
+        "trackId": "0KyeDfT2xOrEXRMGGqAAqg"
+      },
+      "elementId": "item5350",
+      "href": "https://everynoise.com/engenremap-retechno.html"
+    }
   ]
 }

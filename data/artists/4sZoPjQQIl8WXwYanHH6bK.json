@@ -15,9 +15,44 @@
   },
   "elementId": "item28",
   "href": "https://everynoise.com/artistprofile.html?id=4sZoPjQQIl8WXwYanHH6bK",
-  "id": "4sZoPjQQIl8WXwYanHH6bK",
+  "spotifyId": "4sZoPjQQIl8WXwYanHH6bK",
+  "itunesId": null,
   "genres": [
-    "karadenizturkuleri",
-    "turkishjazz"
+    {
+      "genreName": "karadeniz turkuleri",
+      "positioning": {
+        "top": 12712,
+        "left": 718
+      },
+      "style": {
+        "color": "#97850d",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b30fcd5356d3f8267e78beddf2144bbcbee4f596",
+        "title": "e.g. Selçuk Balcı \"Deniz Üstünde Fener\"",
+        "trackId": "4ubZtLpRW7cFkjjvBxhYcp"
+      },
+      "elementId": "item1055",
+      "href": "https://everynoise.com/engenremap-karadenizturkuleri.html"
+    },
+    {
+      "genreName": "turkish jazz",
+      "positioning": {
+        "top": 15208,
+        "left": 650
+      },
+      "style": {
+        "color": "#659650",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c2a93d9790458a32a9b28cbe100a1e7583f9cba0",
+        "title": "e.g. Birsen Tezer \"Sanki Rüya\"",
+        "trackId": "694a4ZvjAz7B1RKGEZFMrU"
+      },
+      "elementId": "item1287",
+      "href": "https://everynoise.com/engenremap-turkishjazz.html"
+    }
   ]
 }

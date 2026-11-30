@@ -15,9 +15,44 @@
   },
   "elementId": "item100",
   "href": "https://everynoise.com/artistprofile.html?id=3sVYJRi0MegX3bkwexcbQR",
-  "id": "3sVYJRi0MegX3bkwexcbQR",
+  "spotifyId": "3sVYJRi0MegX3bkwexcbQR",
+  "itunesId": 396512341,
   "genres": [
-    "electrofox",
-    "newcastleindie"
+    {
+      "genreName": "electrofox",
+      "positioning": {
+        "top": 2265,
+        "left": 877
+      },
+      "style": {
+        "color": "#b68662",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b0c50b6ea47305fd64f02454b0fd3158435f8666",
+        "title": "e.g. Yuksek \"Cadenza - Edit\"",
+        "trackId": "2eurAydCrpvsrW2nwaKDez"
+      },
+      "elementId": "item1661",
+      "href": "https://everynoise.com/engenremap-electrofox.html"
+    },
+    {
+      "genreName": "newcastle indie",
+      "positioning": {
+        "top": 9676,
+        "left": 366
+      },
+      "style": {
+        "color": "#a87c2b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/143be084bea93fffd22cbc9b1eed7ee576707649",
+        "title": "e.g. The Pale White \"That Dress - Demo\"",
+        "trackId": "0Owkb88GE9Zp1NQex6vpaj"
+      },
+      "elementId": "item3818",
+      "href": "https://everynoise.com/engenremap-newcastleindie.html"
+    }
   ]
 }

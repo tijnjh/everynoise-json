@@ -15,9 +15,44 @@
   },
   "elementId": "item13",
   "href": "https://everynoise.com/artistprofile.html?id=3xkZ4A3btzE9F5oVuY25UF",
-  "id": "3xkZ4A3btzE9F5oVuY25UF",
+  "spotifyId": "3xkZ4A3btzE9F5oVuY25UF",
+  "itunesId": null,
   "genres": [
-    "southernamericana",
-    "austinamericana"
+    {
+      "genreName": "southern americana",
+      "positioning": {
+        "top": 12770,
+        "left": 549
+      },
+      "style": {
+        "color": "#858f0c",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/076ae974fe925b68bf1d01ddf7025c8e462f50d1",
+        "title": "e.g. Arlo McKinley \"This Damn Town\"",
+        "trackId": "2B6bCiyST8M1RmixvRmXqr"
+      },
+      "elementId": "item1656",
+      "href": "https://everynoise.com/engenremap-southernamericana.html"
+    },
+    {
+      "genreName": "austin americana",
+      "positioning": {
+        "top": 12326,
+        "left": 667
+      },
+      "style": {
+        "color": "#848f0d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6eacdf4d452c25be8b4a5af9149845aad9af4611",
+        "title": "e.g. Slaid Cleaves \"Breakfast In Hell\"",
+        "trackId": "626aQqeBTpgQjuQyWirYtc"
+      },
+      "elementId": "item2143",
+      "href": "https://everynoise.com/engenremap-austinamericana.html"
+    }
   ]
 }

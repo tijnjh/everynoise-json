@@ -15,9 +15,44 @@
   },
   "elementId": "item1",
   "href": "https://everynoise.com/artistprofile.html?id=2h93pZq0e7k5yf4dywlkpM",
-  "id": "2h93pZq0e7k5yf4dywlkpM",
+  "spotifyId": "2h93pZq0e7k5yf4dywlkpM",
+  "itunesId": 442122051,
   "genres": [
-    "neosoul",
-    "lgbtqhiphop"
+    {
+      "genreName": "neo soul",
+      "positioning": {
+        "top": 13763,
+        "left": 772
+      },
+      "style": {
+        "color": "#7c8a0d",
+        "fontSize": "111%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/426cd317745626f2b0f3acd09f32bc986363084e",
+        "title": "e.g. Angie Stone \"Wish I Didn't Miss You\"",
+        "trackId": "3tZm76otWH20xzJC7icHCk"
+      },
+      "elementId": "item108",
+      "href": "https://everynoise.com/engenremap-neosoul.html"
+    },
+    {
+      "genreName": "lgbtq+ hip hop",
+      "positioning": {
+        "top": 5493,
+        "left": 1021
+      },
+      "style": {
+        "color": "#aa8414",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e1ca895f1408a9befc30d18f4cefe2ed19163ecb",
+        "title": "e.g. Mykki Blanco \"French Lessons\"",
+        "trackId": "7kivbAAHjxCOnBtkQzRO8p"
+      },
+      "elementId": "item199",
+      "href": "https://everynoise.com/engenremap-lgbtqhiphop.html"
+    }
   ]
 }

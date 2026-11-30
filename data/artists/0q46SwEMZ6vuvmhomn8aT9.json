@@ -15,9 +15,44 @@
   },
   "elementId": "item236",
   "href": "https://everynoise.com/artistprofile.html?id=0q46SwEMZ6vuvmhomn8aT9",
-  "id": "0q46SwEMZ6vuvmhomn8aT9",
+  "spotifyId": "0q46SwEMZ6vuvmhomn8aT9",
+  "itunesId": null,
   "genres": [
-    "ethiopianpop",
-    "ethiopianhiphop"
+    {
+      "genreName": "ethiopian pop",
+      "positioning": {
+        "top": 8778,
+        "left": 864
+      },
+      "style": {
+        "color": "#a48711",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bf0535a118ff3cffe9a651453a7b9f32e936f8f7",
+        "title": "e.g. Hibist Tiruneh \"Tagesegne\"",
+        "trackId": "3gCRg8SPI7BVIleirElqBo"
+      },
+      "elementId": "item2680",
+      "href": "https://everynoise.com/engenremap-ethiopianpop.html"
+    },
+    {
+      "genreName": "ethiopian hip hop",
+      "positioning": {
+        "top": 8515,
+        "left": 1097
+      },
+      "style": {
+        "color": "#9c8f05",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6df3399f05040c7be310e7aee1f12c0474835ce4",
+        "title": "e.g. Samon Zemas \"Kanchiga New\"",
+        "trackId": "16FHla7bVBdJRfLnLiHI0a"
+      },
+      "elementId": "item4795",
+      "href": "https://everynoise.com/engenremap-ethiopianhiphop.html"
+    }
   ]
 }

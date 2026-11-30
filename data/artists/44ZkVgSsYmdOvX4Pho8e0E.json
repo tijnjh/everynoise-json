@@ -15,9 +15,44 @@
   },
   "elementId": "item139",
   "href": "https://everynoise.com/artistprofile.html?id=44ZkVgSsYmdOvX4Pho8e0E",
-  "id": "44ZkVgSsYmdOvX4Pho8e0E",
+  "spotifyId": "44ZkVgSsYmdOvX4Pho8e0E",
+  "itunesId": null,
   "genres": [
-    "deathmetal",
-    "newwaveofosdm"
+    {
+      "genreName": "death metal",
+      "positioning": {
+        "top": 10465,
+        "left": 156
+      },
+      "style": {
+        "color": "#e83b6c",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/302849f471a91be89e5dba0e4dba24e889f37c19",
+        "title": "e.g. Immolation \"Fostering the Divide\"",
+        "trackId": "4F1yCWySqmR7FkMOfPuyIX"
+      },
+      "elementId": "item744",
+      "href": "https://everynoise.com/engenremap-deathmetal.html"
+    },
+    {
+      "genreName": "new wave of osdm",
+      "positioning": {
+        "top": 11076,
+        "left": 78
+      },
+      "style": {
+        "color": "#e23fb0",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/243456ddff307509b85d6955ae18962df1b1b62a",
+        "title": "e.g. Undergang \"Efter obduktionen\"",
+        "trackId": "35lgcjprv8qpvggT6hi9ql"
+      },
+      "elementId": "item4278",
+      "href": "https://everynoise.com/engenremap-newwaveofosdm.html"
+    }
   ]
 }

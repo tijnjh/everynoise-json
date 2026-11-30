@@ -15,9 +15,44 @@
   },
   "elementId": "item22",
   "href": "https://everynoise.com/artistprofile.html?id=4SmpLc2aX1YGPXfkVmWKNa",
-  "id": "4SmpLc2aX1YGPXfkVmWKNa",
+  "spotifyId": "4SmpLc2aX1YGPXfkVmWKNa",
+  "itunesId": null,
   "genres": [
-    "ambientsynth",
-    "indiecatracho"
+    {
+      "genreName": "ambient synth",
+      "positioning": {
+        "top": 18440,
+        "left": 199
+      },
+      "style": {
+        "color": "#3e9fce",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f9bd7603e291b39fa38d2aedf52bcc6d4bca146c",
+        "title": "e.g. Jogging House \"Flesh\"",
+        "trackId": "0oBxh0kIMMqPsaDg6hrSxM"
+      },
+      "elementId": "item3832",
+      "href": "https://everynoise.com/engenremap-ambientsynth.html"
+    },
+    {
+      "genreName": "indie catracho",
+      "positioning": {
+        "top": 8137,
+        "left": 770
+      },
+      "style": {
+        "color": "#978f46",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5c7c61c6d57665a18bb8e9c620736cc0a916149b",
+        "title": "e.g. Tux Lunan \"Alguien Que No Soy\"",
+        "trackId": "5Wd2Dio9hfmtRtdhRkqg15"
+      },
+      "elementId": "item5939",
+      "href": "https://everynoise.com/engenremap-indiecatracho.html"
+    }
   ]
 }

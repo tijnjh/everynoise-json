@@ -15,10 +15,62 @@
   },
   "elementId": "item145",
   "href": "https://everynoise.com/artistprofile.html?id=0mYPpM7VbKs7JpY6ZK6gnY",
-  "id": "0mYPpM7VbKs7JpY6ZK6gnY",
+  "spotifyId": "0mYPpM7VbKs7JpY6ZK6gnY",
+  "itunesId": 1264562030,
   "genres": [
-    "russianhiphop",
-    "russianaltpop",
-    "belarusianrock"
+    {
+      "genreName": "russian hip hop",
+      "positioning": {
+        "top": 8652,
+        "left": 1004
+      },
+      "style": {
+        "color": "#aa8808",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/698a4fff69e075d39d5a4cfe93cb8ff01ae21dcb",
+        "title": "e.g. Markul \"Стрелы\"",
+        "trackId": "2xKA5mKz7swl48YzRsw6d3"
+      },
+      "elementId": "item266",
+      "href": "https://everynoise.com/engenremap-russianhiphop.html"
+    },
+    {
+      "genreName": "russian alt pop",
+      "positioning": {
+        "top": 6843,
+        "left": 799
+      },
+      "style": {
+        "color": "#9b8d1c",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/417eeb0d6abbd1b2b8c6c4e8f86a2fd6cdfc4b9f",
+        "title": "e.g. Siuzanna \"На границе\"",
+        "trackId": "6yTVRw87aaNHc88rPKQyoo"
+      },
+      "elementId": "item799",
+      "href": "https://everynoise.com/engenremap-russianaltpop.html"
+    },
+    {
+      "genreName": "belarusian rock",
+      "positioning": {
+        "top": 6456,
+        "left": 563
+      },
+      "style": {
+        "color": "#bc7415",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1ea2eae90c0f20225abb0b20460c7bc480bea122",
+        "title": "e.g. КРАМА \"Будзь разам за намi\"",
+        "trackId": "4YN2sAqAToKgtLvSl4WeNh"
+      },
+      "elementId": "item3389",
+      "href": "https://everynoise.com/engenremap-belarusianrock.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item40",
   "href": "https://everynoise.com/artistprofile.html?id=7LEQYnnMXBnsQpqAqJKmz2",
-  "id": "7LEQYnnMXBnsQpqAqJKmz2",
+  "spotifyId": "7LEQYnnMXBnsQpqAqJKmz2",
+  "itunesId": null,
   "genres": [
-    "technicalmelodicdeathmetal",
-    "australianthrashmetal"
+    {
+      "genreName": "technical melodic death metal",
+      "positioning": {
+        "top": 7273,
+        "left": 203
+      },
+      "style": {
+        "color": "#ee3e5f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a2095403ed8902615e3c6ef8c4dfbf11b517cb06",
+        "title": "e.g. Enfold Darkness \"Lairs of the Ascended Masters\"",
+        "trackId": "1GyrY31gTo4RluMTZ6MCE8"
+      },
+      "elementId": "item3683",
+      "href": "https://everynoise.com/engenremap-technicalmelodicdeathmetal.html"
+    },
+    {
+      "genreName": "australian thrash metal",
+      "positioning": {
+        "top": 9255,
+        "left": 258
+      },
+      "style": {
+        "color": "#e64a4b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9ee232c9423be707ec3795290868851d143b3795",
+        "title": "e.g. Hidden Intent \"Dead End Destiny\"",
+        "trackId": "0RQXnHfM1gRnat6VhFRnhM"
+      },
+      "elementId": "item5534",
+      "href": "https://everynoise.com/engenremap-australianthrashmetal.html"
+    }
   ]
 }

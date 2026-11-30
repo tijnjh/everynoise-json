@@ -15,9 +15,44 @@
   },
   "elementId": "item41",
   "href": "https://everynoise.com/artistprofile.html?id=3hjgA2bJfvsFAbHNM60dvG",
-  "id": "3hjgA2bJfvsFAbHNM60dvG",
+  "spotifyId": "3hjgA2bJfvsFAbHNM60dvG",
+  "itunesId": 1117280299,
   "genres": [
-    "broadway",
-    "showtunes"
+    {
+      "genreName": "broadway",
+      "positioning": {
+        "top": 18218,
+        "left": 521
+      },
+      "style": {
+        "color": "#50942c",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/63d19d7e59df5f8e35e75f433d4d0f58c451dfd5",
+        "title": "e.g. Christian Borle \"Hard to Be the Bard\"",
+        "trackId": "7MV1c2eclBShziAJRf3Q0Q"
+      },
+      "elementId": "item405",
+      "href": "https://everynoise.com/engenremap-broadway.html"
+    },
+    {
+      "genreName": "show tunes",
+      "positioning": {
+        "top": 16435,
+        "left": 615
+      },
+      "style": {
+        "color": "#64920a",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3f07e5f8f3cf26552ae0fd452ace3ebf63697c31",
+        "title": "e.g. Jonathan Groff \"You'll Be Back\"",
+        "trackId": "6OG1S805gIrH5nAQbEOPY3"
+      },
+      "elementId": "item413",
+      "href": "https://everynoise.com/engenremap-showtunes.html"
+    }
   ]
 }

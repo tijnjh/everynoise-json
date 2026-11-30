@@ -15,10 +15,62 @@
   },
   "elementId": "item21",
   "href": "https://everynoise.com/artistprofile.html?id=7qAoXV4U0qDxQAUqhszjAA",
-  "id": "7qAoXV4U0qDxQAUqhszjAA",
+  "spotifyId": "7qAoXV4U0qDxQAUqhszjAA",
+  "itunesId": 20207179,
   "genres": [
-    "spanishpop",
-    "popflamenco",
-    "carnavalcadiz"
+    {
+      "genreName": "spanish pop",
+      "positioning": {
+        "top": 6665,
+        "left": 758
+      },
+      "style": {
+        "color": "#b58405",
+        "fontSize": "111%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/73b5ecb7b405bb04a7add957841a43022d4bf9aa",
+        "title": "e.g. El Canto Del Loco \"Zapatillas\"",
+        "trackId": "42VgiRyg0YjtRVLiPFNxPJ"
+      },
+      "elementId": "item113",
+      "href": "https://everynoise.com/engenremap-spanishpop.html"
+    },
+    {
+      "genreName": "pop flamenco",
+      "positioning": {
+        "top": 9955,
+        "left": 849
+      },
+      "style": {
+        "color": "#ac8408",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d477cfb6ce33eceb5e1c983e54fcab072f8b1eb5",
+        "title": "e.g. Decai \"En Una Calita\"",
+        "trackId": "42WqMWzEVa0BKYezO9IBHD"
+      },
+      "elementId": "item362",
+      "href": "https://everynoise.com/engenremap-popflamenco.html"
+    },
+    {
+      "genreName": "carnaval cadiz",
+      "positioning": {
+        "top": 12191,
+        "left": 837
+      },
+      "style": {
+        "color": "#ae6e08",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7fb386bb8b6533888271814cbead38cb439f43c2",
+        "title": "e.g. Comparsa La canción de la Laguna \"Nada mas que hago\"",
+        "trackId": "5FGvwr5v48gmsYz66ox7Jv"
+      },
+      "elementId": "item1802",
+      "href": "https://everynoise.com/engenremap-carnavalcadiz.html"
+    }
   ]
 }

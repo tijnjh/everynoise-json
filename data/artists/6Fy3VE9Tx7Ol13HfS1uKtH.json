@@ -15,9 +15,44 @@
   },
   "elementId": "item85",
   "href": "https://everynoise.com/artistprofile.html?id=6Fy3VE9Tx7Ol13HfS1uKtH",
-  "id": "6Fy3VE9Tx7Ol13HfS1uKtH",
+  "spotifyId": "6Fy3VE9Tx7Ol13HfS1uKtH",
+  "itunesId": null,
   "genres": [
-    "newjerseyhardcore",
-    "emocore"
+    {
+      "genreName": "new jersey hardcore",
+      "positioning": {
+        "top": 10868,
+        "left": 304
+      },
+      "style": {
+        "color": "#d85523",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e6c230f8c0fd63bae02b456958fac037a2b4376e",
+        "title": "e.g. Floorpunch \"Intro / Changes\"",
+        "trackId": "27GXSDl8uDYZWaOoAqucPy"
+      },
+      "elementId": "item1506",
+      "href": "https://everynoise.com/engenremap-newjerseyhardcore.html"
+    },
+    {
+      "genreName": "emocore",
+      "positioning": {
+        "top": 10349,
+        "left": 390
+      },
+      "style": {
+        "color": "#c66047",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f58b5019579ae2876244397c1566fe6b9b1fe53b",
+        "title": "e.g. Native Nod \"Bread\"",
+        "trackId": "3jik4N4rTwEJuJ5wHAftqC"
+      },
+      "elementId": "item4513",
+      "href": "https://everynoise.com/engenremap-emocore.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item13",
   "href": "https://everynoise.com/artistprofile.html?id=4OgLxelsX3F9vwM4JETwwM",
-  "id": "4OgLxelsX3F9vwM4JETwwM",
+  "spotifyId": "4OgLxelsX3F9vwM4JETwwM",
+  "itunesId": null,
   "genres": [
-    "folkrockitaliano",
-    "musicalombarda"
+    {
+      "genreName": "folk rock italiano",
+      "positioning": {
+        "top": 14254,
+        "left": 716
+      },
+      "style": {
+        "color": "#85890a",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6ebccfcadac442b1081ad8894d6384b5b74f6dc4",
+        "title": "e.g. Mercanti di Liquore \"Il viaggiatore\"",
+        "trackId": "6VWAWd0OK8wZHqruYbSPrX"
+      },
+      "elementId": "item1473",
+      "href": "https://everynoise.com/engenremap-folkrockitaliano.html"
+    },
+    {
+      "genreName": "musica lombarda",
+      "positioning": {
+        "top": 14909,
+        "left": 815
+      },
+      "style": {
+        "color": "#798d06",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/82a314ebea949731fd3726eb3017f57adc0d5276",
+        "title": "e.g. Nanni Svampa \"L'uselin della comare\"",
+        "trackId": "3hUN8kB37Jntfka1RlmMpC"
+      },
+      "elementId": "item3958",
+      "href": "https://everynoise.com/engenremap-musicalombarda.html"
+    }
   ]
 }

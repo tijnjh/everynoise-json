@@ -15,9 +15,44 @@
   },
   "elementId": "item14",
   "href": "https://everynoise.com/artistprofile.html?id=3vPXZZ7no2PKvWOVUUn3xL",
-  "id": "3vPXZZ7no2PKvWOVUUn3xL",
+  "spotifyId": "3vPXZZ7no2PKvWOVUUn3xL",
+  "itunesId": 986924399,
   "genres": [
-    "brazilianprogressivemetal",
-    "progressivedeathmetal"
+    {
+      "genreName": "brazilian progressive metal",
+      "positioning": {
+        "top": 6555,
+        "left": 220
+      },
+      "style": {
+        "color": "#d26326",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d5e31c56621378aee7902a7caa880b7eadc0d23b",
+        "title": "e.g. Almah \"Breathe\"",
+        "trackId": "3F2IjIBuXUBu8R8rEFhYYH"
+      },
+      "elementId": "item2761",
+      "href": "https://everynoise.com/engenremap-brazilianprogressivemetal.html"
+    },
+    {
+      "genreName": "progressive death metal",
+      "positioning": {
+        "top": 9737,
+        "left": 185
+      },
+      "style": {
+        "color": "#d05f6b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e7aa36b70ce09f47264065c0fc4e953a3664cef1",
+        "title": "e.g. Alkaloid \"The Cambrian Explosion\"",
+        "trackId": "532OzeMf9bEVxbMEkI156e"
+      },
+      "elementId": "item2823",
+      "href": "https://everynoise.com/engenremap-progressivedeathmetal.html"
+    }
   ]
 }

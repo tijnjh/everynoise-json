@@ -15,9 +15,44 @@
   },
   "elementId": "item60",
   "href": "https://everynoise.com/artistprofile.html?id=09At1EsdqAriqxKd9sQ2lj",
-  "id": "09At1EsdqAriqxKd9sQ2lj",
+  "spotifyId": "09At1EsdqAriqxKd9sQ2lj",
+  "itunesId": 1233924062,
   "genres": [
-    "russianccm",
-    "ukrainianccm"
+    {
+      "genreName": "russian ccm",
+      "positioning": {
+        "top": 9844,
+        "left": 542
+      },
+      "style": {
+        "color": "#8a930b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/350ceb6d8bbfd6b3e9e350b2cb8ebd69a2e026ef",
+        "title": "e.g. ПИРС \"Что Ты Скажешь Ему\"",
+        "trackId": "5dX4mcNkKQUwb5vrhlTobL"
+      },
+      "elementId": "item3732",
+      "href": "https://everynoise.com/engenremap-russianccm.html"
+    },
+    {
+      "genreName": "ukrainian ccm",
+      "positioning": {
+        "top": 9635,
+        "left": 499
+      },
+      "style": {
+        "color": "#92900e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d5db44b35d7cfec8f29b2036b0e970a783e530b9",
+        "title": "e.g. Andriy Hryfel \"Небеса\"",
+        "trackId": "7x3EwZmmymxvg6Ur6AQeOw"
+      },
+      "elementId": "item4921",
+      "href": "https://everynoise.com/engenremap-ukrainianccm.html"
+    }
   ]
 }

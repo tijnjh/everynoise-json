@@ -15,9 +15,44 @@
   },
   "elementId": "item101",
   "href": "https://everynoise.com/artistprofile.html?id=43NJEdCasDjCttH1AgahwO",
-  "id": "43NJEdCasDjCttH1AgahwO",
+  "spotifyId": "43NJEdCasDjCttH1AgahwO",
+  "itunesId": null,
   "genres": [
-    "dutchrock",
-    "nederpop"
+    {
+      "genreName": "dutch rock",
+      "positioning": {
+        "top": 10313,
+        "left": 551
+      },
+      "style": {
+        "color": "#97850c",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/088ac9456f01716dfe85e0b0fbcf7811642ddaa7",
+        "title": "e.g. Van Dik Hout \"Stil In Mij\"",
+        "trackId": "3xOiF0xnt47PgOwprICudF"
+      },
+      "elementId": "item644",
+      "href": "https://everynoise.com/engenremap-dutchrock.html"
+    },
+    {
+      "genreName": "nederpop",
+      "positioning": {
+        "top": 12338,
+        "left": 615
+      },
+      "style": {
+        "color": "#868713",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/25242b870979fd70243b80448294fc4b5f85b5fe",
+        "title": "e.g. Earth & Fire \"Weekend\"",
+        "trackId": "5COEZEGmgolCyrMZPvWviH"
+      },
+      "elementId": "item1188",
+      "href": "https://everynoise.com/engenremap-nederpop.html"
+    }
   ]
 }

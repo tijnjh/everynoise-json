@@ -15,10 +15,62 @@
   },
   "elementId": "item2",
   "href": "https://everynoise.com/artistprofile.html?id=5lEkQtWa3UKlI1hj7sktcd",
-  "id": "5lEkQtWa3UKlI1hj7sktcd",
+  "spotifyId": "5lEkQtWa3UKlI1hj7sktcd",
+  "itunesId": 1196040827,
   "genres": [
-    "czskhiphop",
-    "czechpop",
-    "czskemorap"
+    {
+      "genreName": "czsk hip hop",
+      "positioning": {
+        "top": 7140,
+        "left": 1028
+      },
+      "style": {
+        "color": "#a88c0a",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cb62c15b2201270ca031b05f284d54f15216a2bc",
+        "title": "e.g. Karlo \"Ticho\"",
+        "trackId": "56v5Aw4ZURFzVqET9aNfen"
+      },
+      "elementId": "item461",
+      "href": "https://everynoise.com/engenremap-czskhiphop.html"
+    },
+    {
+      "genreName": "czech pop",
+      "positioning": {
+        "top": 10489,
+        "left": 612
+      },
+      "style": {
+        "color": "#988806",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f565faa968e0554c6e55943c83942d69df7d9221",
+        "title": "e.g. Poetika \"PŮLNOC\"",
+        "trackId": "3VJmBjB4drnnze28oSBSCd"
+      },
+      "elementId": "item743",
+      "href": "https://everynoise.com/engenremap-czechpop.html"
+    },
+    {
+      "genreName": "czsk emo rap",
+      "positioning": {
+        "top": 6779,
+        "left": 977
+      },
+      "style": {
+        "color": "#979205",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c59b33d8c72cac9ea12ae4a108c88f4cd1893a96",
+        "title": "e.g. Totally Nothin \"10mg freestyle\"",
+        "trackId": "38VkdIxz5ieTsg2a6MaefJ"
+      },
+      "elementId": "item1780",
+      "href": "https://everynoise.com/engenremap-czskemorap.html"
+    }
   ]
 }

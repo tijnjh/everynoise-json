@@ -15,9 +15,44 @@
   },
   "elementId": "item45",
   "href": "https://everynoise.com/artistprofile.html?id=1YtbaDXlnc2YMDeOqO4lmq",
-  "id": "1YtbaDXlnc2YMDeOqO4lmq",
+  "spotifyId": "1YtbaDXlnc2YMDeOqO4lmq",
+  "itunesId": null,
   "genres": [
-    "dutchpop",
-    "italodisco"
+    {
+      "genreName": "dutch pop",
+      "positioning": {
+        "top": 9749,
+        "left": 708
+      },
+      "style": {
+        "color": "#8c8d09",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e58a6b3c59fd208fa3a7e1ffecd0fd22ede4baca",
+        "title": "e.g. Maan \"Stiekem\"",
+        "trackId": "4fWyBvLIPO68D2Ff87t1em"
+      },
+      "elementId": "item367",
+      "href": "https://everynoise.com/engenremap-dutchpop.html"
+    },
+    {
+      "genreName": "italo disco",
+      "positioning": {
+        "top": 2054,
+        "left": 977
+      },
+      "style": {
+        "color": "#ba823f",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/29cb5b8e51042c8c0704fcc7b41b456410404fab",
+        "title": "e.g. Miko Mission \"How old are you\"",
+        "trackId": "6hJHHOcgca3bZJsqPtg2og"
+      },
+      "elementId": "item1141",
+      "href": "https://everynoise.com/engenremap-italodisco.html"
+    }
   ]
 }

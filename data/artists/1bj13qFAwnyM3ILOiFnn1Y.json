@@ -15,9 +15,44 @@
   },
   "elementId": "item62",
   "href": "https://everynoise.com/artistprofile.html?id=1bj13qFAwnyM3ILOiFnn1Y",
-  "id": "1bj13qFAwnyM3ILOiFnn1Y",
+  "spotifyId": "1bj13qFAwnyM3ILOiFnn1Y",
+  "itunesId": null,
   "genres": [
-    "jrock",
-    "japaneseindiepop"
+    {
+      "genreName": "j-rock",
+      "positioning": {
+        "top": 6062,
+        "left": 404
+      },
+      "style": {
+        "color": "#c66e17",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5324f9b2323a3b870768c91249d4ef0e195fc9dd",
+        "title": "e.g. Fujifabric \"若者のすべて\"",
+        "trackId": "5dH4asCl80Mvbsoz6zJVyZ"
+      },
+      "elementId": "item163",
+      "href": "https://everynoise.com/engenremap-jrock.html"
+    },
+    {
+      "genreName": "japanese indie pop",
+      "positioning": {
+        "top": 9094,
+        "left": 633
+      },
+      "style": {
+        "color": "#978a40",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/294761c30b05ce0527abd8636695be66d6a22550",
+        "title": "e.g. Homecomings \"Lapse\"",
+        "trackId": "5TeGDq5gS3KBG88UvdAT5E"
+      },
+      "elementId": "item2276",
+      "href": "https://everynoise.com/engenremap-japaneseindiepop.html"
+    }
   ]
 }

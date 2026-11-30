@@ -15,9 +15,44 @@
   },
   "elementId": "item10",
   "href": "https://everynoise.com/artistprofile.html?id=5WzMeIF2uDfV0dVcSmIVYB",
-  "id": "5WzMeIF2uDfV0dVcSmIVYB",
+  "spotifyId": "5WzMeIF2uDfV0dVcSmIVYB",
+  "itunesId": 1177807778,
   "genres": [
-    "capebretonfolk",
-    "capebretonindie"
+    {
+      "genreName": "cape breton folk",
+      "positioning": {
+        "top": 16151,
+        "left": 563
+      },
+      "style": {
+        "color": "#829837",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/19a559277dc9b531fd0277c946ee44233e1a7730",
+        "title": "e.g. Natalie MacMaster \"Fingal's Cave\"",
+        "trackId": "4xFCMHRp0RdieQ1HkPaw4t"
+      },
+      "elementId": "item5101",
+      "href": "https://everynoise.com/engenremap-capebretonfolk.html"
+    },
+    {
+      "genreName": "cape breton indie",
+      "positioning": {
+        "top": 10687,
+        "left": 563
+      },
+      "style": {
+        "color": "#8f9009",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/dc091e2507f1694fdd9674387cfca8c014280c7e",
+        "title": "e.g. Pretty Archie \"Maritime\"",
+        "trackId": "558Ak8Q3GxOKDUFcxmvlKA"
+      },
+      "elementId": "item5648",
+      "href": "https://everynoise.com/engenremap-capebretonindie.html"
+    }
   ]
 }

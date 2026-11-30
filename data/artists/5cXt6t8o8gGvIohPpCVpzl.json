@@ -15,9 +15,44 @@
   },
   "elementId": "item53",
   "href": "https://everynoise.com/artistprofile.html?id=5cXt6t8o8gGvIohPpCVpzl",
-  "id": "5cXt6t8o8gGvIohPpCVpzl",
+  "spotifyId": "5cXt6t8o8gGvIohPpCVpzl",
+  "itunesId": null,
   "genres": [
-    "tekk",
-    "schranz"
+    {
+      "genreName": "tekk",
+      "positioning": {
+        "top": 2396,
+        "left": 925
+      },
+      "style": {
+        "color": "#d5734c",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c34ebe38fd190061af2656e8548e0e1d0577345d",
+        "title": "e.g. Tekktonikk \"Koks weg\"",
+        "trackId": "3lHwv3JiHZGSrYRBcyLTBn"
+      },
+      "elementId": "item1009",
+      "href": "https://everynoise.com/engenremap-tekk.html"
+    },
+    {
+      "genreName": "schranz",
+      "positioning": {
+        "top": 624,
+        "left": 992
+      },
+      "style": {
+        "color": "#e15dc7",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9ffdc5414c8b36315a82afa81dc595be41f784c6",
+        "title": "e.g. Boris S. \"Candyman\"",
+        "trackId": "3PI7OosNXjp5Tnpj7IbWXq"
+      },
+      "elementId": "item3409",
+      "href": "https://everynoise.com/engenremap-schranz.html"
+    }
   ]
 }

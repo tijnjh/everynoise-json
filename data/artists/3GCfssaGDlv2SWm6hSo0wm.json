@@ -15,10 +15,62 @@
   },
   "elementId": "item102",
   "href": "https://everynoise.com/artistprofile.html?id=3GCfssaGDlv2SWm6hSo0wm",
-  "id": "3GCfssaGDlv2SWm6hSo0wm",
+  "spotifyId": "3GCfssaGDlv2SWm6hSo0wm",
+  "itunesId": null,
   "genres": [
-    "frenchreggae",
-    "zoukriddim",
-    "musiqueguadeloupe"
+    {
+      "genreName": "french reggae",
+      "positioning": {
+        "top": 8878,
+        "left": 1041
+      },
+      "style": {
+        "color": "#ae860b",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/68a34df63a44519b46a3b3de68a44d2db5d4c47f",
+        "title": "e.g. Yaniss Odua \"Rouge jaune vert\"",
+        "trackId": "3wvfAvFNKkT0nMOMTAzSMk"
+      },
+      "elementId": "item1166",
+      "href": "https://everynoise.com/engenremap-frenchreggae.html"
+    },
+    {
+      "genreName": "zouk riddim",
+      "positioning": {
+        "top": 5375,
+        "left": 990
+      },
+      "style": {
+        "color": "#b79107",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/30b0592f9f6874ef6405f66f781d4278130da497",
+        "title": "e.g. Datcha Dollar'z \"Tek it to dem\"",
+        "trackId": "27f6eWhHn1Kl6PIWkrY7rK"
+      },
+      "elementId": "item2043",
+      "href": "https://everynoise.com/engenremap-zoukriddim.html"
+    },
+    {
+      "genreName": "musique guadeloupe",
+      "positioning": {
+        "top": 5040,
+        "left": 1032
+      },
+      "style": {
+        "color": "#bc870f",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b85936d1e437a6d96c2972cf38413f5cf211d3d5",
+        "title": "e.g. Misié Sadik \"Bab ankô\"",
+        "trackId": "2VSVqP3S7BYJwW5Rguf35k"
+      },
+      "elementId": "item2995",
+      "href": "https://everynoise.com/engenremap-musiqueguadeloupe.html"
+    }
   ]
 }

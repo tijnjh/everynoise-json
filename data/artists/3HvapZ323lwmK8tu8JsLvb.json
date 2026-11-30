@@ -15,9 +15,44 @@
   },
   "elementId": "item187",
   "href": "https://everynoise.com/artistprofile.html?id=3HvapZ323lwmK8tu8JsLvb",
-  "id": "3HvapZ323lwmK8tu8JsLvb",
+  "spotifyId": "3HvapZ323lwmK8tu8JsLvb",
+  "itunesId": null,
   "genres": [
-    "countryroad",
-    "countryrap"
+    {
+      "genreName": "country road",
+      "positioning": {
+        "top": 7385,
+        "left": 563
+      },
+      "style": {
+        "color": "#9e8902",
+        "fontSize": "115%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/63867b119633ebf0164c0790a426c8bb3a6a006d",
+        "title": "e.g. Randy Houser \"Note to Self\"",
+        "trackId": "3Qbjo8ezZdQg1NfPcCo4UV"
+      },
+      "elementId": "item54",
+      "href": "https://everynoise.com/engenremap-countryroad.html"
+    },
+    {
+      "genreName": "country rap",
+      "positioning": {
+        "top": 4620,
+        "left": 945
+      },
+      "style": {
+        "color": "#b48405",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8d8a4b1af722253f65b66a49200e59a53e1ec411",
+        "title": "e.g. Cypress Spring \"Way of Life\"",
+        "trackId": "3ZSQnPonsWW70HwNkeADRg"
+      },
+      "elementId": "item492",
+      "href": "https://everynoise.com/engenremap-countryrap.html"
+    }
   ]
 }

@@ -15,10 +15,62 @@
   },
   "elementId": "item49",
   "href": "https://everynoise.com/artistprofile.html?id=2GBzppia5YLmohYv2Y8OAG",
-  "id": "2GBzppia5YLmohYv2Y8OAG",
+  "spotifyId": "2GBzppia5YLmohYv2Y8OAG",
+  "itunesId": null,
   "genres": [
-    "brazilianpunk",
-    "brazilianhardcore",
-    "braziliandeathmetal"
+    {
+      "genreName": "brazilian punk",
+      "positioning": {
+        "top": 9908,
+        "left": 350
+      },
+      "style": {
+        "color": "#e14f1f",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/90ab3bd97da8bf6a491290ac142b2eee5dafca19",
+        "title": "e.g. Cólera \"Deixe a Terra em Paz!\"",
+        "trackId": "5bATWda5AHxMPZUND4X3BQ"
+      },
+      "elementId": "item1734",
+      "href": "https://everynoise.com/engenremap-brazilianpunk.html"
+    },
+    {
+      "genreName": "brazilian hardcore",
+      "positioning": {
+        "top": 8996,
+        "left": 285
+      },
+      "style": {
+        "color": "#e9491e",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c77c0c612ae901a29919e60a5458c1c188cb3023",
+        "title": "e.g. Plastic Fire \"Respirar\"",
+        "trackId": "3wpqgAnYLq0b2YZp1cx1AU"
+      },
+      "elementId": "item3060",
+      "href": "https://everynoise.com/engenremap-brazilianhardcore.html"
+    },
+    {
+      "genreName": "brazilian death metal",
+      "positioning": {
+        "top": 10733,
+        "left": 165
+      },
+      "style": {
+        "color": "#e93967",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ed4dbeeb769027b4afb0147df0df57a1e21af257",
+        "title": "e.g. Funeratus \"Accept the Death\"",
+        "trackId": "5hKKI9omQWQoO767XnXN8L"
+      },
+      "elementId": "item4630",
+      "href": "https://everynoise.com/engenremap-braziliandeathmetal.html"
+    }
   ]
 }

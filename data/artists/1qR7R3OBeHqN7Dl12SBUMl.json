@@ -15,9 +15,44 @@
   },
   "elementId": "item55",
   "href": "https://everynoise.com/artistprofile.html?id=1qR7R3OBeHqN7Dl12SBUMl",
-  "id": "1qR7R3OBeHqN7Dl12SBUMl",
+  "spotifyId": "1qR7R3OBeHqN7Dl12SBUMl",
+  "itunesId": null,
   "genres": [
-    "psychedelicsoul",
-    "finnishsoul"
+    {
+      "genreName": "psychedelic soul",
+      "positioning": {
+        "top": 11206,
+        "left": 819
+      },
+      "style": {
+        "color": "#9c7732",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ce0e839d1991c4a6d6d867d18bc13cf705a39000",
+        "title": "e.g. Shuggie Otis \"Strawberry Letter 23\"",
+        "trackId": "4W8IEREeLldaSQyGXcZQ2I"
+      },
+      "elementId": "item1257",
+      "href": "https://everynoise.com/engenremap-psychedelicsoul.html"
+    },
+    {
+      "genreName": "finnish soul",
+      "positioning": {
+        "top": 10159,
+        "left": 758
+      },
+      "style": {
+        "color": "#948813",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d549b12837028be173b916985a2c2127e472fb30",
+        "title": "e.g. Sami Saari \"Ainutkertainen\"",
+        "trackId": "6HilcMaxguS4i3E2FGf90i"
+      },
+      "elementId": "item4478",
+      "href": "https://everynoise.com/engenremap-finnishsoul.html"
+    }
   ]
 }

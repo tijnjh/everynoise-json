@@ -15,10 +15,62 @@
   },
   "elementId": "item13",
   "href": "https://everynoise.com/artistprofile.html?id=6knjcwxj7RtlisO0M1TFjY",
-  "id": "6knjcwxj7RtlisO0M1TFjY",
+  "spotifyId": "6knjcwxj7RtlisO0M1TFjY",
+  "itunesId": null,
   "genres": [
-    "qanun",
-    "nubiantraditional",
-    "egyptiantraditional"
+    {
+      "genreName": "qanun",
+      "positioning": {
+        "top": 16952,
+        "left": 810
+      },
+      "style": {
+        "color": "#6d9db8",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/00d09701c4e738766049a5909a0443663d58f80b",
+        "title": "e.g. Aytac Dogan \"Alışamadım - Live\"",
+        "trackId": "0wx4QWtTICeDB1NU3g1NpT"
+      },
+      "elementId": "item5269",
+      "href": "https://everynoise.com/engenremap-qanun.html"
+    },
+    {
+      "genreName": "nubian traditional",
+      "positioning": {
+        "top": 13528,
+        "left": 887
+      },
+      "style": {
+        "color": "#858833",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9a75e9cf4f2393b1e72af8d93188c626720d5dee",
+        "title": "e.g. Abdel Aziz El Mubarak \"Ahla Eyyoun\"",
+        "trackId": "5RAn1bHOuvsrFWSp8imdGh"
+      },
+      "elementId": "item5433",
+      "href": "https://everynoise.com/engenremap-nubiantraditional.html"
+    },
+    {
+      "genreName": "egyptian traditional",
+      "positioning": {
+        "top": 16940,
+        "left": 837
+      },
+      "style": {
+        "color": "#7d816c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8f4e2366345bb886378013d014d552938e3f088c",
+        "title": "e.g. Hamza El Din \"Mwashah\"",
+        "trackId": "5qmccL1z7kKuKj3S4L9NNr"
+      },
+      "elementId": "item5984",
+      "href": "https://everynoise.com/engenremap-egyptiantraditional.html"
+    }
   ]
 }

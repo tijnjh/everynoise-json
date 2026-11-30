@@ -15,9 +15,44 @@
   },
   "elementId": "item21",
   "href": "https://everynoise.com/artistprofile.html?id=2IXPWorf674FSnYvX6bASM",
-  "id": "2IXPWorf674FSnYvX6bASM",
+  "spotifyId": "2IXPWorf674FSnYvX6bASM",
+  "itunesId": 1046512496,
   "genres": [
-    "doujin",
-    "jcore"
+    {
+      "genreName": "doujin",
+      "positioning": {
+        "top": 4325,
+        "left": 544
+      },
+      "style": {
+        "color": "#c0794b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/485e66580e0c0a870760803e1e705ee4664b730c",
+        "title": "e.g. EastNewSound \"緋色月下、狂咲ノ絶 -1st Anniversary Remix-\"",
+        "trackId": "54BCBHVE768LRKC8W9b8tb"
+      },
+      "elementId": "item2571",
+      "href": "https://everynoise.com/engenremap-doujin.html"
+    },
+    {
+      "genreName": "j-core",
+      "positioning": {
+        "top": 1870,
+        "left": 479
+      },
+      "style": {
+        "color": "#ed656f",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/46f9284770289944711056d373a13bc3b3419835",
+        "title": "e.g. DJ Noriken \"Quon\"",
+        "trackId": "5ui9z0a7hZbieOSXwwzhBa"
+      },
+      "elementId": "item2936",
+      "href": "https://everynoise.com/engenremap-jcore.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item44",
   "href": "https://everynoise.com/artistprofile.html?id=3Hf08nPu2dPY3sdngyHQei",
-  "id": "3Hf08nPu2dPY3sdngyHQei",
+  "spotifyId": "3Hf08nPu2dPY3sdngyHQei",
+  "itunesId": null,
   "genres": [
-    "britishsoundtrack",
-    "classicsoundtrack"
+    {
+      "genreName": "british soundtrack",
+      "positioning": {
+        "top": 16598,
+        "left": 266
+      },
+      "style": {
+        "color": "#409ec1",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5a2b99a8876a41c334c35755c45d3267b0ebeb93",
+        "title": "e.g. Ilan Eshkeri \"47 Ronin\"",
+        "trackId": "6IhwFQi9EeKCTlqBRAEftl"
+      },
+      "elementId": "item730",
+      "href": "https://everynoise.com/engenremap-britishsoundtrack.html"
+    },
+    {
+      "genreName": "classic soundtrack",
+      "positioning": {
+        "top": 18902,
+        "left": 300
+      },
+      "style": {
+        "color": "#45979e",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3824a8a05295f15095bc642ebcd99cf5dffe8655",
+        "title": "e.g. Alfred Newman \"Airport Love Theme #2\"",
+        "trackId": "4ts4qtl704shlLJb1jkffh"
+      },
+      "elementId": "item1093",
+      "href": "https://everynoise.com/engenremap-classicsoundtrack.html"
+    }
   ]
 }

@@ -15,10 +15,62 @@
   },
   "elementId": "item91",
   "href": "https://everynoise.com/artistprofile.html?id=6qp6tNvcJu2yZuHxqe4Jls",
-  "id": "6qp6tNvcJu2yZuHxqe4Jls",
+  "spotifyId": "6qp6tNvcJu2yZuHxqe4Jls",
+  "itunesId": null,
   "genres": [
-    "jamband",
-    "progressivebluegrass",
-    "montanaroots"
+    {
+      "genreName": "jam band",
+      "positioning": {
+        "top": 12961,
+        "left": 677
+      },
+      "style": {
+        "color": "#9c7d3a",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/200e9d6f400bb3bbd51f880d78a7705b38ffbac6",
+        "title": "e.g. moe. \"In A Big Country\"",
+        "trackId": "11WtZDdbNlLxLyMo9xozCb"
+      },
+      "elementId": "item566",
+      "href": "https://everynoise.com/engenremap-jamband.html"
+    },
+    {
+      "genreName": "progressive bluegrass",
+      "positioning": {
+        "top": 15349,
+        "left": 751
+      },
+      "style": {
+        "color": "#779436",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/09b9ed261aaad519d1d29283fcbb96f0cf5a104a",
+        "title": "e.g. Sam Bush \"Play By Your Own Rules\"",
+        "trackId": "1ckFSTIyJECBMf9PX0Ezhc"
+      },
+      "elementId": "item900",
+      "href": "https://everynoise.com/engenremap-progressivebluegrass.html"
+    },
+    {
+      "genreName": "montana roots",
+      "positioning": {
+        "top": 12795,
+        "left": 667
+      },
+      "style": {
+        "color": "#799414",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/60e9391a01196a5d9aa44d4e3332ff195809fa67",
+        "title": "e.g. Tophouse \"The Mountain Song\"",
+        "trackId": "5Gp8wqt3egbYCBwazekLHl"
+      },
+      "elementId": "item4620",
+      "href": "https://everynoise.com/engenremap-montanaroots.html"
+    }
   ]
 }

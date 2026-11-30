@@ -15,9 +15,44 @@
   },
   "elementId": "item62",
   "href": "https://everynoise.com/artistprofile.html?id=1sylmUjlKYsLA49YtkNHW3",
-  "id": "1sylmUjlKYsLA49YtkNHW3",
+  "spotifyId": "1sylmUjlKYsLA49YtkNHW3",
+  "itunesId": null,
   "genres": [
-    "emo",
-    "omahaindie"
+    {
+      "genreName": "emo",
+      "positioning": {
+        "top": 7485,
+        "left": 333
+      },
+      "style": {
+        "color": "#c56b19",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3349afe908060946bd6a01a38267e49a70208b6d",
+        "title": "e.g. The Promise Ring \"Red & Blue Jeans\"",
+        "trackId": "0j3m9AfsZfanscT1uLrVk1"
+      },
+      "elementId": "item253",
+      "href": "https://everynoise.com/engenremap-emo.html"
+    },
+    {
+      "genreName": "omaha indie",
+      "positioning": {
+        "top": 10994,
+        "left": 484
+      },
+      "style": {
+        "color": "#9b8023",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/38b2623a790ff62bff491ec95fecbf2f148cb3e8",
+        "title": "e.g. Bright Eyes \"First Day of My Life\"",
+        "trackId": "0eBryM7ePQH3Klt3jz8xZd"
+      },
+      "elementId": "item3011",
+      "href": "https://everynoise.com/engenremap-omahaindie.html"
+    }
   ]
 }

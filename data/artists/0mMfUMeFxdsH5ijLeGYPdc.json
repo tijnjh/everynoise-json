@@ -15,9 +15,44 @@
   },
   "elementId": "item73",
   "href": "https://everynoise.com/artistprofile.html?id=0mMfUMeFxdsH5ijLeGYPdc",
-  "id": "0mMfUMeFxdsH5ijLeGYPdc",
+  "spotifyId": "0mMfUMeFxdsH5ijLeGYPdc",
+  "itunesId": null,
   "genres": [
-    "canadianrock",
-    "newbrunswickindie"
+    {
+      "genreName": "canadian rock",
+      "positioning": {
+        "top": 6124,
+        "left": 400
+      },
+      "style": {
+        "color": "#c07413",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/57c64f81c911bcc5ab8bf5061c95f18e69f6b54d",
+        "title": "e.g. Headstones \"Tweeter And The Monkey Man\"",
+        "trackId": "5Q1kDli74zvXpNYFhQKrxU"
+      },
+      "elementId": "item326",
+      "href": "https://everynoise.com/engenremap-canadianrock.html"
+    },
+    {
+      "genreName": "new brunswick indie",
+      "positioning": {
+        "top": 11808,
+        "left": 571
+      },
+      "style": {
+        "color": "#8d8b1d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6cd98a551f55034f7e8447da71f3b8d15c19ca04",
+        "title": "e.g. Les Hay Babies \"Fil de téléphone\"",
+        "trackId": "2Szm55IWCjLF1Z4EGBKkSP"
+      },
+      "elementId": "item5508",
+      "href": "https://everynoise.com/engenremap-newbrunswickindie.html"
+    }
   ]
 }

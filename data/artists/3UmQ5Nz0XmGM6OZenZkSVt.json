@@ -15,9 +15,44 @@
   },
   "elementId": "item58",
   "href": "https://everynoise.com/artistprofile.html?id=3UmQ5Nz0XmGM6OZenZkSVt",
-  "id": "3UmQ5Nz0XmGM6OZenZkSVt",
+  "spotifyId": "3UmQ5Nz0XmGM6OZenZkSVt",
+  "itunesId": null,
   "genres": [
-    "comedyrock",
-    "neoproto"
+    {
+      "genreName": "comedy rock",
+      "positioning": {
+        "top": 15546,
+        "left": 1171
+      },
+      "style": {
+        "color": "#589404",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/81798230c38131654a6a110cac530b08336d1247",
+        "title": "e.g. The Very Nice Interesting Singer Man \"The Butt Cheeks Song\"",
+        "trackId": "5WCXuVTL4FtaVQTiJHyaDw"
+      },
+      "elementId": "item1812",
+      "href": "https://everynoise.com/engenremap-comedyrock.html"
+    },
+    {
+      "genreName": "neo-proto",
+      "positioning": {
+        "top": 8924,
+        "left": 431
+      },
+      "style": {
+        "color": "#be6b21",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9d6e2fe770445af1c307f6ddc982aaf427b45e28",
+        "title": "e.g. Tim Timebomb \"She's Drunk All the Time\"",
+        "trackId": "4e1zMDodG6wG2gziv929tv"
+      },
+      "elementId": "item5665",
+      "href": "https://everynoise.com/engenremap-neoproto.html"
+    }
   ]
 }

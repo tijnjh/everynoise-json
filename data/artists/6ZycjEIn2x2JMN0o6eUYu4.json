@@ -15,9 +15,44 @@
   },
   "elementId": "item36",
   "href": "https://everynoise.com/artistprofile.html?id=6ZycjEIn2x2JMN0o6eUYu4",
-  "id": "6ZycjEIn2x2JMN0o6eUYu4",
+  "spotifyId": "6ZycjEIn2x2JMN0o6eUYu4",
+  "itunesId": null,
   "genres": [
-    "dusseldorfelectronic",
-    "acidtrance"
+    {
+      "genreName": "dusseldorf electronic",
+      "positioning": {
+        "top": 2411,
+        "left": 1132
+      },
+      "style": {
+        "color": "#ad84ab",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/518e6441a445e0ba18a211e91580e82c340ce216",
+        "title": "e.g. DAF \"Der Mussolini\"",
+        "trackId": "4sabJ9vyzJr4pQoc4Z6o8E"
+      },
+      "elementId": "item3093",
+      "href": "https://everynoise.com/engenremap-dusseldorfelectronic.html"
+    },
+    {
+      "genreName": "acid trance",
+      "positioning": {
+        "top": 1676,
+        "left": 1009
+      },
+      "style": {
+        "color": "#bd84c0",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4fec2f3f5315fc68591872afaffbf88a103da21a",
+        "title": "e.g. Nostrum \"Brilliant - Radio Edit\"",
+        "trackId": "0grpXmJ9N9GQosDzTfZMdj"
+      },
+      "elementId": "item4062",
+      "href": "https://everynoise.com/engenremap-acidtrance.html"
+    }
   ]
 }

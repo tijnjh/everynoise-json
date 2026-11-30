@@ -15,10 +15,62 @@
   },
   "elementId": "item50",
   "href": "https://everynoise.com/artistprofile.html?id=2bPoEM2WzMNKPYUMy1IHNl",
-  "id": "2bPoEM2WzMNKPYUMy1IHNl",
+  "spotifyId": "2bPoEM2WzMNKPYUMy1IHNl",
+  "itunesId": null,
   "genres": [
-    "birminghammetal",
-    "ukdoommetal",
-    "blacksludge"
+    {
+      "genreName": "birmingham metal",
+      "positioning": {
+        "top": 9920,
+        "left": 192
+      },
+      "style": {
+        "color": "#d14d4c",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/65f7a628ea029b7ca78825f3d050619f28fe043b",
+        "title": "e.g. Memoriam \"Undefeated\"",
+        "trackId": "3fh241Vermb9OusRhK8IEm"
+      },
+      "elementId": "item704",
+      "href": "https://everynoise.com/engenremap-birminghammetal.html"
+    },
+    {
+      "genreName": "uk doom metal",
+      "positioning": {
+        "top": 11563,
+        "left": 172
+      },
+      "style": {
+        "color": "#b26d65",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7e6c349684540bd20f9b9812a32542f7218ea904",
+        "title": "e.g. Slomatics \"Seven Echoes\"",
+        "trackId": "3wgxqqklJjngKStA5K3nls"
+      },
+      "elementId": "item1089",
+      "href": "https://everynoise.com/engenremap-ukdoommetal.html"
+    },
+    {
+      "genreName": "black sludge",
+      "positioning": {
+        "top": 11213,
+        "left": 147
+      },
+      "style": {
+        "color": "#c36290",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e551a98f385832abb2567526195ec6f5a03d90eb",
+        "title": "e.g. Inter Arma \"Purple Rain\"",
+        "trackId": "0tzfH5AOmKZElt7Q6me7Gb"
+      },
+      "elementId": "item5218",
+      "href": "https://everynoise.com/engenremap-blacksludge.html"
+    }
   ]
 }

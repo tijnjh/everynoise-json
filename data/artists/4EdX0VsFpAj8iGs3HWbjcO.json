@@ -15,9 +15,44 @@
   },
   "elementId": "item31",
   "href": "https://everynoise.com/artistprofile.html?id=4EdX0VsFpAj8iGs3HWbjcO",
-  "id": "4EdX0VsFpAj8iGs3HWbjcO",
+  "spotifyId": "4EdX0VsFpAj8iGs3HWbjcO",
+  "itunesId": null,
   "genres": [
-    "quebecdeathmetal",
-    "deepmelodicdeathmetal"
+    {
+      "genreName": "quebec death metal",
+      "positioning": {
+        "top": 8478,
+        "left": 207
+      },
+      "style": {
+        "color": "#ea415b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e0646e161ee0487ca806dd66207b2efdd215df74",
+        "title": "e.g. Quo Vadis \"Silence Calls The Storm\"",
+        "trackId": "5ZDOidQYwSMC1H6mctTcbE"
+      },
+      "elementId": "item3801",
+      "href": "https://everynoise.com/engenremap-quebecdeathmetal.html"
+    },
+    {
+      "genreName": "deep melodic death metal",
+      "positioning": {
+        "top": 4383,
+        "left": 220
+      },
+      "style": {
+        "color": "#df5657",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b089407ee20efd278555c5e01eaeaf985caf2cb5",
+        "title": "e.g. Kambrium \"Toss a Coin to Your Witcher\"",
+        "trackId": "47wOeolhTQqJnlVpEyipIP"
+      },
+      "elementId": "item4666",
+      "href": "https://everynoise.com/engenremap-deepmelodicdeathmetal.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item48",
   "href": "https://everynoise.com/artistprofile.html?id=2U2N2ha10I2YsHNGXXNxxO",
-  "id": "2U2N2ha10I2YsHNGXXNxxO",
+  "spotifyId": "2U2N2ha10I2YsHNGXXNxxO",
+  "itunesId": null,
   "genres": [
-    "hamburgelectronic",
-    "germandnb"
+    {
+      "genreName": "hamburg electronic",
+      "positioning": {
+        "top": 1257,
+        "left": 1152
+      },
+      "style": {
+        "color": "#bc8699",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a13be927760294938daa86aea498e942950ed218",
+        "title": "e.g. Kollektiv Turmstrasse \"Sorry I Am Late - Summer 2016 Version\"",
+        "trackId": "4HubaPJdFWVTWzgHCeeW2f"
+      },
+      "elementId": "item1321",
+      "href": "https://everynoise.com/engenremap-hamburgelectronic.html"
+    },
+    {
+      "genreName": "german dnb",
+      "positioning": {
+        "top": 1701,
+        "left": 982
+      },
+      "style": {
+        "color": "#d984a8",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/03747894f433860d76f2f5c539f119b2252a845a",
+        "title": "e.g. Zombie Cats \"No More\"",
+        "trackId": "6l5K015UvtXS170aLQvPtP"
+      },
+      "elementId": "item4042",
+      "href": "https://everynoise.com/engenremap-germandnb.html"
+    }
   ]
 }

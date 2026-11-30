@@ -15,10 +15,62 @@
   },
   "elementId": "item113",
   "href": "https://everynoise.com/artistprofile.html?id=7JCt851rHFWeQrgwm5dA3N",
-  "id": "7JCt851rHFWeQrgwm5dA3N",
+  "spotifyId": "7JCt851rHFWeQrgwm5dA3N",
+  "itunesId": 260386989,
   "genres": [
-    "jazztrio",
-    "italianjazz",
-    "italiancontemporaryjazz"
+    {
+      "genreName": "jazz trio",
+      "positioning": {
+        "top": 19328,
+        "left": 951
+      },
+      "style": {
+        "color": "#4b9b98",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9f724d8169f3b7d40bfe70255694f757c126acd4",
+        "title": "e.g. Bobo Stenson Trio \"Canción Contra La Indecisión\"",
+        "trackId": "6fTs9vrso7u7spinTkiauE"
+      },
+      "elementId": "item1294",
+      "href": "https://everynoise.com/engenremap-jazztrio.html"
+    },
+    {
+      "genreName": "italian jazz",
+      "positioning": {
+        "top": 18469,
+        "left": 729
+      },
+      "style": {
+        "color": "#4d9c80",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/632e6e5aaf97efa01c6fad522dce260585c6ec30",
+        "title": "e.g. Roberto Gatto \"Il cielo (feat. Max Gazzè)\"",
+        "trackId": "2oqkxndclVVZYsZvVrhZdC"
+      },
+      "elementId": "item2894",
+      "href": "https://everynoise.com/engenremap-italianjazz.html"
+    },
+    {
+      "genreName": "italian contemporary jazz",
+      "positioning": {
+        "top": 19504,
+        "left": 697
+      },
+      "style": {
+        "color": "#4a9d89",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b03263e1015d5cec840773f5cdf6b65eb0e1862b",
+        "title": "e.g. Enrico Pieranunzi \"Silk Threads\"",
+        "trackId": "06saP1KfOa0j93jO8XnCUT"
+      },
+      "elementId": "item4197",
+      "href": "https://everynoise.com/engenremap-italiancontemporaryjazz.html"
+    }
   ]
 }

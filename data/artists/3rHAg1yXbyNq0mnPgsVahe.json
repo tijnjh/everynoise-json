@@ -15,9 +15,44 @@
   },
   "elementId": "item161",
   "href": "https://everynoise.com/artistprofile.html?id=3rHAg1yXbyNq0mnPgsVahe",
-  "id": "3rHAg1yXbyNq0mnPgsVahe",
+  "spotifyId": "3rHAg1yXbyNq0mnPgsVahe",
+  "itunesId": null,
   "genres": [
-    "modernblues",
-    "classicfemaleblues"
+    {
+      "genreName": "modern blues",
+      "positioning": {
+        "top": 12338,
+        "left": 703
+      },
+      "style": {
+        "color": "#9f7d21",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/61c77b7511b425011035164f239e10a1f3393daa",
+        "title": "e.g. Ana Popovic \"Slow Dance\"",
+        "trackId": "1GwzJMfSqoNDptZA5GHKqp"
+      },
+      "elementId": "item785",
+      "href": "https://everynoise.com/engenremap-modernblues.html"
+    },
+    {
+      "genreName": "classic female blues",
+      "positioning": {
+        "top": 21070,
+        "left": 1032
+      },
+      "style": {
+        "color": "#3e931f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7154d93cee9eac243adb8d3d88ff691e77d5694f",
+        "title": "e.g. Eva Taylor \"Baby Won't You Please Come Home?\"",
+        "trackId": "72eLmAkk1xoJPYnvId5NtN"
+      },
+      "elementId": "item5613",
+      "href": "https://everynoise.com/engenremap-classicfemaleblues.html"
+    }
   ]
 }

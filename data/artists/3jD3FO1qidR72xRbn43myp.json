@@ -15,10 +15,62 @@
   },
   "elementId": "item24",
   "href": "https://everynoise.com/artistprofile.html?id=3jD3FO1qidR72xRbn43myp",
-  "id": "3jD3FO1qidR72xRbn43myp",
+  "spotifyId": "3jD3FO1qidR72xRbn43myp",
+  "itunesId": null,
   "genres": [
-    "israeliclassicalpiano",
-    "historicalkeyboard",
-    "belgianclassicalpiano"
+    {
+      "genreName": "israeli classical piano",
+      "positioning": {
+        "top": 22122,
+        "left": 501
+      },
+      "style": {
+        "color": "#1ca6dc",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4ab1c15237630e4731617f9f682387401300f03e",
+        "title": "e.g. Daniel Barenboim \"Nocturne No. 2 in E-Flat Major, Op. 9 No. 2\"",
+        "trackId": "1VNvsvEsUpuUCbHpVop1vo"
+      },
+      "elementId": "item3780",
+      "href": "https://everynoise.com/engenremap-israeliclassicalpiano.html"
+    },
+    {
+      "genreName": "historical keyboard",
+      "positioning": {
+        "top": 20953,
+        "left": 521
+      },
+      "style": {
+        "color": "#3898a4",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/289b81d7c9a13d5bc6eeed30a67ef61b471e4cf2",
+        "title": "e.g. Andreas Staier \"Variations on an Original Theme in A-Flat Major, D. 813: VI. Variation V\"",
+        "trackId": "2PNQn586IZGtwOAKwtEFBn"
+      },
+      "elementId": "item6131",
+      "href": "https://everynoise.com/engenremap-historicalkeyboard.html"
+    },
+    {
+      "genreName": "belgian classical piano",
+      "positioning": {
+        "top": 22543,
+        "left": 473
+      },
+      "style": {
+        "color": "#1aa5d3",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e8d282dd013a8cf3b5fa8e3377b0db566243b20e",
+        "title": "e.g. Jean-Claude Vanden Eynden \"« Dolly », 6 pièces pour piano à 4 mains, Op. 56: Berceuse\"",
+        "trackId": "3y8JVnoRGwFypqrr7pyn6C"
+      },
+      "elementId": "item6234",
+      "href": "https://everynoise.com/engenremap-belgianclassicalpiano.html"
+    }
   ]
 }

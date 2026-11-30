@@ -15,9 +15,44 @@
   },
   "elementId": "item58",
   "href": "https://everynoise.com/artistprofile.html?id=7AtVAkhspfZIuKDbMwURsA",
-  "id": "7AtVAkhspfZIuKDbMwURsA",
+  "spotifyId": "7AtVAkhspfZIuKDbMwURsA",
+  "itunesId": 302528536,
   "genres": [
-    "gregorianchant",
-    "gospelitaliano"
+    {
+      "genreName": "gregorian chant",
+      "positioning": {
+        "top": 20355,
+        "left": 408
+      },
+      "style": {
+        "color": "#2fa15d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0caa5652c6fa3479ed89aac5e746b7fb724b8a4d",
+        "title": "e.g. Cappella Musicale del Duomo di Milano \"Cantus Officiorum: Responsorium: Tenebrae factae sunt\"",
+        "trackId": "6KYnWycJiAg3w4cdNoXx3X"
+      },
+      "elementId": "item1833",
+      "href": "https://everynoise.com/engenremap-gregorianchant.html"
+    },
+    {
+      "genreName": "gospel italiano",
+      "positioning": {
+        "top": 12486,
+        "left": 429
+      },
+      "style": {
+        "color": "#78961f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/16cd242fba3f773dfd0946cb4e067c3f769061bf",
+        "title": "e.g. Eman \"Tu Sei La Forza\"",
+        "trackId": "0wsU8TdFYMw1dSqcbPc3Lo"
+      },
+      "elementId": "item3974",
+      "href": "https://everynoise.com/engenremap-gospelitaliano.html"
+    }
   ]
 }

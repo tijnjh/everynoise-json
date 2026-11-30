@@ -15,9 +15,44 @@
   },
   "elementId": "item65",
   "href": "https://everynoise.com/artistprofile.html?id=2YRr5obJRp49zcQSL7kRTf",
-  "id": "2YRr5obJRp49zcQSL7kRTf",
+  "spotifyId": "2YRr5obJRp49zcQSL7kRTf",
+  "itunesId": null,
   "genres": [
-    "glitchpop",
-    "stlindie"
+    {
+      "genreName": "glitch pop",
+      "positioning": {
+        "top": 7694,
+        "left": 760
+      },
+      "style": {
+        "color": "#90887c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0141d7ee8f2e1685af402b6d8aba8d54f50b190a",
+        "title": "e.g. Thom Yorke \"Hearing Damage\"",
+        "trackId": "1fTtPH0xGwFOXM5VlkxOX1"
+      },
+      "elementId": "item3107",
+      "href": "https://everynoise.com/engenremap-glitchpop.html"
+    },
+    {
+      "genreName": "stl indie",
+      "positioning": {
+        "top": 10386,
+        "left": 508
+      },
+      "style": {
+        "color": "#a0801b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/872cdda5d1fd7fb178950a042032d806fada4d02",
+        "title": "e.g. Beth Bombara \"I Only Cry When I'm Alone\"",
+        "trackId": "5uiuGyEnv9qlZto7R5hWCw"
+      },
+      "elementId": "item4207",
+      "href": "https://everynoise.com/engenremap-stlindie.html"
+    }
   ]
 }

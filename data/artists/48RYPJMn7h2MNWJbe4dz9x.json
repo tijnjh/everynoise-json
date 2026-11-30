@@ -15,9 +15,44 @@
   },
   "elementId": "item102",
   "href": "https://everynoise.com/artistprofile.html?id=48RYPJMn7h2MNWJbe4dz9x",
-  "id": "48RYPJMn7h2MNWJbe4dz9x",
+  "spotifyId": "48RYPJMn7h2MNWJbe4dz9x",
+  "itunesId": 1420183116,
   "genres": [
-    "psychedelicrock",
-    "classicpsychedelicrock"
+    {
+      "genreName": "psychedelic rock",
+      "positioning": {
+        "top": 13945,
+        "left": 604
+      },
+      "style": {
+        "color": "#917a1f",
+        "fontSize": "111%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f39a05b57be781d6f8fe5aaf2c1fa5de56ce45e6",
+        "title": "e.g. Jefferson Airplane \"White Rabbit\"",
+        "trackId": "4vpeKl0vMGdAXpZiQB2Dtd"
+      },
+      "elementId": "item120",
+      "href": "https://everynoise.com/engenremap-psychedelicrock.html"
+    },
+    {
+      "genreName": "classic psychedelic rock",
+      "positioning": {
+        "top": 13219,
+        "left": 477
+      },
+      "style": {
+        "color": "#977d31",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5e4b766063ed957416e257bb2389c0e265615534",
+        "title": "e.g. Sapphire Thinkers \"From Within\"",
+        "trackId": "3FjFfakeTvdL3octXxrQmB"
+      },
+      "elementId": "item5095",
+      "href": "https://everynoise.com/engenremap-classicpsychedelicrock.html"
+    }
   ]
 }

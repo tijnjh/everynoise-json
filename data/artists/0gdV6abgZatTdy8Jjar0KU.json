@@ -15,9 +15,44 @@
   },
   "elementId": "item49",
   "href": "https://everynoise.com/artistprofile.html?id=0gdV6abgZatTdy8Jjar0KU",
-  "id": "0gdV6abgZatTdy8Jjar0KU",
+  "spotifyId": "0gdV6abgZatTdy8Jjar0KU",
+  "itunesId": null,
   "genres": [
-    "gothenburgmetal",
-    "grimdeathmetal"
+    {
+      "genreName": "gothenburg metal",
+      "positioning": {
+        "top": 6432,
+        "left": 194
+      },
+      "style": {
+        "color": "#dd5457",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f4f4e646e4c0d2d5e284730b8eb703b2cfdc8e07",
+        "title": "e.g. In Flames \"Only for the Weak\"",
+        "trackId": "0JBQnLKfLXmlkquabLtAgd"
+      },
+      "elementId": "item1573",
+      "href": "https://everynoise.com/engenremap-gothenburgmetal.html"
+    },
+    {
+      "genreName": "grim death metal",
+      "positioning": {
+        "top": 11636,
+        "left": 163
+      },
+      "style": {
+        "color": "#da4294",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1296d849e71f56eae5d6ccbb00e343468e978b52",
+        "title": "e.g. Inverted \"Diabolical Ceremonies\"",
+        "trackId": "596fAyhuQ6qq9sVeBkHARA"
+      },
+      "elementId": "item5663",
+      "href": "https://everynoise.com/engenremap-grimdeathmetal.html"
+    }
   ]
 }

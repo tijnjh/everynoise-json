@@ -15,9 +15,44 @@
   },
   "elementId": "item65",
   "href": "https://everynoise.com/artistprofile.html?id=5xOij09NdE9HMecIAgmuaE",
-  "id": "5xOij09NdE9HMecIAgmuaE",
+  "spotifyId": "5xOij09NdE9HMecIAgmuaE",
+  "itunesId": null,
   "genres": [
-    "eggpunk",
-    "memphisindie"
+    {
+      "genreName": "egg punk",
+      "positioning": {
+        "top": 8026,
+        "left": 464
+      },
+      "style": {
+        "color": "#c1655d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5d3f2e1795ca526ace3b7e8fbe7f05bda37e3e64",
+        "title": "e.g. Erik Nervous \"Violent Dreams\"",
+        "trackId": "1fPb3w4VlXOEuqMvDmL4Dj"
+      },
+      "elementId": "item2742",
+      "href": "https://everynoise.com/engenremap-eggpunk.html"
+    },
+    {
+      "genreName": "memphis indie",
+      "positioning": {
+        "top": 10993,
+        "left": 384
+      },
+      "style": {
+        "color": "#ad7734",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f210e756306ed806fc319e86aaefc08dcf939b46",
+        "title": "e.g. Reigning Sound \"Stormy Weather\"",
+        "trackId": "1g0M6MolOlyTNpkmrpFN4w"
+      },
+      "elementId": "item3980",
+      "href": "https://everynoise.com/engenremap-memphisindie.html"
+    }
   ]
 }

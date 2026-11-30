@@ -15,9 +15,44 @@
   },
   "elementId": "item23",
   "href": "https://everynoise.com/artistprofile.html?id=28PDqea5oOJdXHGo0f1GOD",
-  "id": "28PDqea5oOJdXHGo0f1GOD",
+  "spotifyId": "28PDqea5oOJdXHGo0f1GOD",
+  "itunesId": 496235096,
   "genres": [
-    "magarap",
-    "horrorcore"
+    {
+      "genreName": "maga rap",
+      "positioning": {
+        "top": 6563,
+        "left": 1088
+      },
+      "style": {
+        "color": "#a69004",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3209530cc15f274344e7bfafda7334e11f71220b",
+        "title": "e.g. Gr!ff The GOP \"Votin' 4 Trump\"",
+        "trackId": "3tPx6FQhw7MHqRm4bpO7CK"
+      },
+      "elementId": "item1606",
+      "href": "https://everynoise.com/engenremap-magarap.html"
+    },
+    {
+      "genreName": "horrorcore",
+      "positioning": {
+        "top": 5237,
+        "left": 1000
+      },
+      "style": {
+        "color": "#ba790c",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f317664271bcfb1b2184b25e0b961e533a518056",
+        "title": "e.g. Troubled Mindz \"In Da Trunk - Feat. Mr. Stitchez\"",
+        "trackId": "6TWdK95CeDB6sN4AHeeZ8B"
+      },
+      "elementId": "item2377",
+      "href": "https://everynoise.com/engenremap-horrorcore.html"
+    }
   ]
 }

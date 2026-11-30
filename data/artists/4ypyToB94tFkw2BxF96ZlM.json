@@ -15,10 +15,62 @@
   },
   "elementId": "item34",
   "href": "https://everynoise.com/artistprofile.html?id=4ypyToB94tFkw2BxF96ZlM",
-  "id": "4ypyToB94tFkw2BxF96ZlM",
+  "spotifyId": "4ypyToB94tFkw2BxF96ZlM",
+  "itunesId": null,
   "genres": [
-    "nordicfolk",
-    "norwegianfolkrock",
-    "norwegianprog"
+    {
+      "genreName": "nordic folk",
+      "positioning": {
+        "top": 15196,
+        "left": 469
+      },
+      "style": {
+        "color": "#629c40",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e9271e9f2b81bba62d234fece60114f9aba5c8e8",
+        "title": "e.g. Hedningarna \"Räven\"",
+        "trackId": "1tzL0ZN9RGFPROrFikLVZk"
+      },
+      "elementId": "item2754",
+      "href": "https://everynoise.com/engenremap-nordicfolk.html"
+    },
+    {
+      "genreName": "norwegian folk rock",
+      "positioning": {
+        "top": 11685,
+        "left": 488
+      },
+      "style": {
+        "color": "#928c0b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/abae578e49a670a18b27a9dc6eb4a45c6ef7f74f",
+        "title": "e.g. Hellbillies \"Den finast eg veit\"",
+        "trackId": "3NQDZSM47zCMao3GFkcqaV"
+      },
+      "elementId": "item2931",
+      "href": "https://everynoise.com/engenremap-norwegianfolkrock.html"
+    },
+    {
+      "genreName": "norwegian prog",
+      "positioning": {
+        "top": 10794,
+        "left": 346
+      },
+      "style": {
+        "color": "#8d864f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/93cb952579a5d3f833e028a0ac62f2a5053169bb",
+        "title": "e.g. Ring Van Mobius \"Anitras Dans\"",
+        "trackId": "4svDWL3L8NLFiYTcSr3quy"
+      },
+      "elementId": "item4535",
+      "href": "https://everynoise.com/engenremap-norwegianprog.html"
+    }
   ]
 }

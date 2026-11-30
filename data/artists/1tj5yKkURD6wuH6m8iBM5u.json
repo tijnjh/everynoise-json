@@ -15,9 +15,44 @@
   },
   "elementId": "item217",
   "href": "https://everynoise.com/artistprofile.html?id=1tj5yKkURD6wuH6m8iBM5u",
-  "id": "1tj5yKkURD6wuH6m8iBM5u",
+  "spotifyId": "1tj5yKkURD6wuH6m8iBM5u",
+  "itunesId": null,
   "genres": [
-    "czechrock",
-    "slovakpop"
+    {
+      "genreName": "czech rock",
+      "positioning": {
+        "top": 9856,
+        "left": 573
+      },
+      "style": {
+        "color": "#aa7a10",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7125724b4d260322a87993956f0f55e3efd25e8c",
+        "title": "e.g. Vitacit \"Dragon\"",
+        "trackId": "4Q9JQC7KZl1UIwIu8msEaf"
+      },
+      "elementId": "item1026",
+      "href": "https://everynoise.com/engenremap-czechrock.html"
+    },
+    {
+      "genreName": "slovak pop",
+      "positioning": {
+        "top": 10288,
+        "left": 633
+      },
+      "style": {
+        "color": "#9c8610",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ae02bb412e8485619925f4b8cce00111d9394d32",
+        "title": "e.g. Jana Kirschner \"Modra\"",
+        "trackId": "6WfhZNzOioBmDUq4xb5kvz"
+      },
+      "elementId": "item2017",
+      "href": "https://everynoise.com/engenremap-slovakpop.html"
+    }
   ]
 }

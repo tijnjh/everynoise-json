@@ -15,9 +15,44 @@
   },
   "elementId": "item14",
   "href": "https://everynoise.com/artistprofile.html?id=5WHlD00zF0Dv2nR1CN24qI",
-  "id": "5WHlD00zF0Dv2nR1CN24qI",
+  "spotifyId": "5WHlD00zF0Dv2nR1CN24qI",
+  "itunesId": null,
   "genres": [
-    "slovakelectronic",
-    "slovakindie"
+    {
+      "genreName": "slovak electronic",
+      "positioning": {
+        "top": 1527,
+        "left": 1170
+      },
+      "style": {
+        "color": "#b98daf",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5446c449230c8ec4320143ac9938b3983174fbf8",
+        "title": "e.g. Jimmy Pé \"Get ON\"",
+        "trackId": "4bzzY3i7mkNDGjMpdAf6Sq"
+      },
+      "elementId": "item4646",
+      "href": "https://everynoise.com/engenremap-slovakelectronic.html"
+    },
+    {
+      "genreName": "slovak indie",
+      "positioning": {
+        "top": 9106,
+        "left": 571
+      },
+      "style": {
+        "color": "#938b41",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5e0f3cadafa0a37040da1afc9951f2bf41ec19b9",
+        "title": "e.g. Tolstoys \"Time in Space\"",
+        "trackId": "4ZIhcYSGkvybh4tAJChLBK"
+      },
+      "elementId": "item4715",
+      "href": "https://everynoise.com/engenremap-slovakindie.html"
+    }
   ]
 }

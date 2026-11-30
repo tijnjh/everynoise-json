@@ -15,9 +15,44 @@
   },
   "elementId": "item62",
   "href": "https://everynoise.com/artistprofile.html?id=7c7eRIcy66aTQDQwRZZsYw",
-  "id": "7c7eRIcy66aTQDQwRZZsYw",
+  "spotifyId": "7c7eRIcy66aTQDQwRZZsYw",
+  "itunesId": null,
   "genres": [
-    "irishmetal",
-    "belfastmetal"
+    {
+      "genreName": "irish metal",
+      "positioning": {
+        "top": 8334,
+        "left": 156
+      },
+      "style": {
+        "color": "#cf565a",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a656526d15fb6347c2a272910ed242255b52ed7e",
+        "title": "e.g. Ten Ton Slug \"Matriarch of Slime\"",
+        "trackId": "2LaqAG5yaeIADkmzZQLz9b"
+      },
+      "elementId": "item2517",
+      "href": "https://everynoise.com/engenremap-irishmetal.html"
+    },
+    {
+      "genreName": "belfast metal",
+      "positioning": {
+        "top": 8210,
+        "left": 165
+      },
+      "style": {
+        "color": "#d65d44",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/dc8e484f9d092467322eab4f842f8095511bfaeb",
+        "title": "e.g. The Crawling \"March of the Worm\"",
+        "trackId": "732QLUxaqT2ZoxdKvL5okh"
+      },
+      "elementId": "item5960",
+      "href": "https://everynoise.com/engenremap-belfastmetal.html"
+    }
   ]
 }

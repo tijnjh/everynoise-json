@@ -15,9 +15,44 @@
   },
   "elementId": "item131",
   "href": "https://everynoise.com/artistprofile.html?id=3aJZxbrbxP5qfQ755XurHS",
-  "id": "3aJZxbrbxP5qfQ755XurHS",
+  "spotifyId": "3aJZxbrbxP5qfQ755XurHS",
+  "itunesId": null,
   "genres": [
-    "experimentalambient",
-    "soundart"
+    {
+      "genreName": "experimental ambient",
+      "positioning": {
+        "top": 15751,
+        "left": 294
+      },
+      "style": {
+        "color": "#5298c0",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3e7eb35e936506a65cb32af75c02bf3399ea4b35",
+        "title": "e.g. Kaitlyn Aurelia Smith \"Stratus\"",
+        "trackId": "0DuKfzPUyHNS92DuruNqpK"
+      },
+      "elementId": "item1846",
+      "href": "https://everynoise.com/engenremap-experimentalambient.html"
+    },
+    {
+      "genreName": "sound art",
+      "positioning": {
+        "top": 16803,
+        "left": 220
+      },
+      "style": {
+        "color": "#5078b5",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/de9033c13238bb254902a6ef5e0f170b65f74c03",
+        "title": "e.g. William Basinski \"Melancholia II\"",
+        "trackId": "243SYVzBHECQf3paZxeHGd"
+      },
+      "elementId": "item3400",
+      "href": "https://everynoise.com/engenremap-soundart.html"
+    }
   ]
 }

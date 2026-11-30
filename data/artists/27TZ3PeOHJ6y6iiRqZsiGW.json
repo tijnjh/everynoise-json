@@ -15,9 +15,44 @@
   },
   "elementId": "item30",
   "href": "https://everynoise.com/artistprofile.html?id=27TZ3PeOHJ6y6iiRqZsiGW",
-  "id": "27TZ3PeOHJ6y6iiRqZsiGW",
+  "spotifyId": "27TZ3PeOHJ6y6iiRqZsiGW",
+  "itunesId": null,
   "genres": [
-    "britpoprevival",
-    "manchesterindie"
+    {
+      "genreName": "britpop revival",
+      "positioning": {
+        "top": 4997,
+        "left": 268
+      },
+      "style": {
+        "color": "#c3770d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/81e541db1645ca53878db677ea38c879e5b5ec0d",
+        "title": "e.g. Columbia \"This Life\"",
+        "trackId": "0QCL2h2EK22VHJDzE7O1Qk"
+      },
+      "elementId": "item2221",
+      "href": "https://everynoise.com/engenremap-britpoprevival.html"
+    },
+    {
+      "genreName": "manchester indie",
+      "positioning": {
+        "top": 6729,
+        "left": 380
+      },
+      "style": {
+        "color": "#b37d1d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/52582c5758e503674142b47854d8a0e886a8d292",
+        "title": "e.g. Dirty Laces \"These Days\"",
+        "trackId": "5uQy9S82q6Q6fzdVmpyrGU"
+      },
+      "elementId": "item2329",
+      "href": "https://everynoise.com/engenremap-manchesterindie.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item28",
   "href": "https://everynoise.com/artistprofile.html?id=2O8vbr4RYPpk6MRA4fio7u",
-  "id": "2O8vbr4RYPpk6MRA4fio7u",
+  "spotifyId": "2O8vbr4RYPpk6MRA4fio7u",
+  "itunesId": 105159875,
   "genres": [
-    "urbanolatino",
-    "urbanoespanol"
+    {
+      "genreName": "urbano latino",
+      "positioning": {
+        "top": 3456,
+        "left": 1170
+      },
+      "style": {
+        "color": "#bd9002",
+        "fontSize": "136%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/486bdd86843f0ac2f401859e84ba9b5472d115cb",
+        "title": "e.g. Darell \"Lollipop\"",
+        "trackId": "3cDyocF0Ibdfs1SFQk5cLZ"
+      },
+      "elementId": "item4",
+      "href": "https://everynoise.com/engenremap-urbanolatino.html"
+    },
+    {
+      "genreName": "urbano espanol",
+      "positioning": {
+        "top": 10083,
+        "left": 1047
+      },
+      "style": {
+        "color": "#a48f07",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/37c30a46efb9e88375f5b4c38345dd29ae423dd4",
+        "title": "e.g. Soto Asa \"Smartphone\"",
+        "trackId": "7Dhvtb3KnYj2KaRKhdLhMS"
+      },
+      "elementId": "item159",
+      "href": "https://everynoise.com/engenremap-urbanoespanol.html"
+    }
   ]
 }

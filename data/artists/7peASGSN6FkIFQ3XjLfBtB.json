@@ -15,10 +15,62 @@
   },
   "elementId": "item81",
   "href": "https://everynoise.com/artistprofile.html?id=7peASGSN6FkIFQ3XjLfBtB",
-  "id": "7peASGSN6FkIFQ3XjLfBtB",
+  "spotifyId": "7peASGSN6FkIFQ3XjLfBtB",
+  "itunesId": null,
   "genres": [
-    "psychedelicrock",
-    "protopunk",
-    "classicgaragerock"
+    {
+      "genreName": "psychedelic rock",
+      "positioning": {
+        "top": 13945,
+        "left": 604
+      },
+      "style": {
+        "color": "#917a1f",
+        "fontSize": "111%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f39a05b57be781d6f8fe5aaf2c1fa5de56ce45e6",
+        "title": "e.g. Jefferson Airplane \"White Rabbit\"",
+        "trackId": "4vpeKl0vMGdAXpZiQB2Dtd"
+      },
+      "elementId": "item120",
+      "href": "https://everynoise.com/engenremap-psychedelicrock.html"
+    },
+    {
+      "genreName": "protopunk",
+      "positioning": {
+        "top": 12276,
+        "left": 492
+      },
+      "style": {
+        "color": "#af6b27",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/68ef9b6372ef87e18db0f76354a4d252df7c02a1",
+        "title": "e.g. MC5 \"Kick Out the Jams\"",
+        "trackId": "1cLfXnBwTFuRngRZfQeLof"
+      },
+      "elementId": "item647",
+      "href": "https://everynoise.com/engenremap-protopunk.html"
+    },
+    {
+      "genreName": "classic garage rock",
+      "positioning": {
+        "top": 12413,
+        "left": 633
+      },
+      "style": {
+        "color": "#9a7716",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ace410a43c898c3a925b1bb33dd421adb870c7a6",
+        "title": "e.g. The Standells \"Dirty Water\"",
+        "trackId": "3NINDFPIYnyT26cWWRomOQ"
+      },
+      "elementId": "item1619",
+      "href": "https://everynoise.com/engenremap-classicgaragerock.html"
+    }
   ]
 }

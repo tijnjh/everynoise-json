@@ -15,9 +15,44 @@
   },
   "elementId": "item136",
   "href": "https://everynoise.com/artistprofile.html?id=6hV6oxGLeLFw17DGjIPkYD",
-  "id": "6hV6oxGLeLFw17DGjIPkYD",
+  "spotifyId": "6hV6oxGLeLFw17DGjIPkYD",
+  "itunesId": null,
   "genres": [
-    "povindie",
-    "ukpop"
+    {
+      "genreName": "pov: indie",
+      "positioning": {
+        "top": 7866,
+        "left": 615
+      },
+      "style": {
+        "color": "#9c8717",
+        "fontSize": "126%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/53c0dac3cd40e29fb0b9b6a22f03879a744f7105",
+        "title": "e.g. Cavetown \"Devil Town\"",
+        "trackId": "0vf2eBw2inhl8y61cYQMv2"
+      },
+      "elementId": "item11",
+      "href": "https://everynoise.com/engenremap-povindie.html"
+    },
+    {
+      "genreName": "uk pop",
+      "positioning": {
+        "top": 8311,
+        "left": 760
+      },
+      "style": {
+        "color": "#989104",
+        "fontSize": "119%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/28f56f19466d4fd09f4e791e0f40bd694c5c6cf9",
+        "title": "e.g. Griff \"Vertigo\"",
+        "trackId": "7KQejvX8GC4qMjB8vWSp2p"
+      },
+      "elementId": "item33",
+      "href": "https://everynoise.com/engenremap-ukpop.html"
+    }
   ]
 }

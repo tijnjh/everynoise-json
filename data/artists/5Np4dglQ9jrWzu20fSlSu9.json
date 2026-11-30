@@ -15,9 +15,44 @@
   },
   "elementId": "item1",
   "href": "https://everynoise.com/artistprofile.html?id=5Np4dglQ9jrWzu20fSlSu9",
-  "id": "5Np4dglQ9jrWzu20fSlSu9",
+  "spotifyId": "5Np4dglQ9jrWzu20fSlSu9",
+  "itunesId": null,
   "genres": [
-    "musicagauchatradicionalista",
-    "bandinhas"
+    {
+      "genreName": "musica gaucha tradicionalista",
+      "positioning": {
+        "top": 13429,
+        "left": 1009
+      },
+      "style": {
+        "color": "#a78409",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/33fdfc3b475884f62c4f0137e8de99b142890ab0",
+        "title": "e.g. Jorge Guedes \"Lida de Costeiro\"",
+        "trackId": "3wWLofxHOYm0ryhaHgBZMo"
+      },
+      "elementId": "item1439",
+      "href": "https://everynoise.com/engenremap-musicagauchatradicionalista.html"
+    },
+    {
+      "genreName": "bandinhas",
+      "positioning": {
+        "top": 5437,
+        "left": 923
+      },
+      "style": {
+        "color": "#d07b05",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a7c3fd62c84b54391b5014f106d8db6732b9bc88",
+        "title": "e.g. Danúbio Azul \"Caso Marcado\"",
+        "trackId": "0IXu7nrn9GI7RFa2eM8b79"
+      },
+      "elementId": "item1484",
+      "href": "https://everynoise.com/engenremap-bandinhas.html"
+    }
   ]
 }

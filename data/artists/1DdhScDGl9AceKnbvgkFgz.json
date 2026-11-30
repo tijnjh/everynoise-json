@@ -15,9 +15,44 @@
   },
   "elementId": "item45",
   "href": "https://everynoise.com/artistprofile.html?id=1DdhScDGl9AceKnbvgkFgz",
-  "id": "1DdhScDGl9AceKnbvgkFgz",
+  "spotifyId": "1DdhScDGl9AceKnbvgkFgz",
+  "itunesId": null,
   "genres": [
-    "videogamemusic",
-    "japanesevgm"
+    {
+      "genreName": "video game music",
+      "positioning": {
+        "top": 12423,
+        "left": 272
+      },
+      "style": {
+        "color": "#5f91c7",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2ee4bde1aba818882e17f66eab4f158b463faaff",
+        "title": "e.g. Inon Zur \"Fallout 4 Main Theme\"",
+        "trackId": "11wKe8bZjcb3npZX6aAcXi"
+      },
+      "elementId": "item410",
+      "href": "https://everynoise.com/engenremap-videogamemusic.html"
+    },
+    {
+      "genreName": "japanese vgm",
+      "positioning": {
+        "top": 11056,
+        "left": 427
+      },
+      "style": {
+        "color": "#788db5",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/efb1f6939f8dca92a8f2f41907b90b497a76591e",
+        "title": "e.g. Masashi Hamauzu \"Blinded By Light\"",
+        "trackId": "0WIAZIziAzAC52iyuZELn1"
+      },
+      "elementId": "item516",
+      "href": "https://everynoise.com/engenremap-japanesevgm.html"
+    }
   ]
 }

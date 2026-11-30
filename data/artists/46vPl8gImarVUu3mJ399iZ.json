@@ -15,9 +15,44 @@
   },
   "elementId": "item68",
   "href": "https://everynoise.com/artistprofile.html?id=46vPl8gImarVUu3mJ399iZ",
-  "id": "46vPl8gImarVUu3mJ399iZ",
+  "spotifyId": "46vPl8gImarVUu3mJ399iZ",
+  "itunesId": null,
   "genres": [
-    "ambientpop",
-    "russiansynthpop"
+    {
+      "genreName": "ambient pop",
+      "positioning": {
+        "top": 13335,
+        "left": 358
+      },
+      "style": {
+        "color": "#669590",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/abade2f5924c8a98e09defdcada49e20dda6981b",
+        "title": "e.g. Rain Tree Crow \"Blackwater - Remastered 2003\"",
+        "trackId": "7niezp6Y3ArlH4yypQ6sul"
+      },
+      "elementId": "item450",
+      "href": "https://everynoise.com/engenremap-ambientpop.html"
+    },
+    {
+      "genreName": "russian synthpop",
+      "positioning": {
+        "top": 2833,
+        "left": 772
+      },
+      "style": {
+        "color": "#b1884a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/93d7fe33d5ffc4f4e07c6db411eeaa7dea525c92",
+        "title": "e.g. Хадн дадн \"Мы сегодня дома\"",
+        "trackId": "1kgAhvQLNQ6epNgFb1k8ZN"
+      },
+      "elementId": "item3111",
+      "href": "https://everynoise.com/engenremap-russiansynthpop.html"
+    }
   ]
 }

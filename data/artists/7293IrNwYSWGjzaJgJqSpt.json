@@ -15,9 +15,44 @@
   },
   "elementId": "item25",
   "href": "https://everynoise.com/artistprofile.html?id=7293IrNwYSWGjzaJgJqSpt",
-  "id": "7293IrNwYSWGjzaJgJqSpt",
+  "spotifyId": "7293IrNwYSWGjzaJgJqSpt",
+  "itunesId": 1344866192,
   "genres": [
-    "balkanpunk",
-    "croatianmetal"
+    {
+      "genreName": "balkan punk",
+      "positioning": {
+        "top": 8824,
+        "left": 460
+      },
+      "style": {
+        "color": "#d06119",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/92be8a530f48f056baa384f9adeda59ad1aa4236",
+        "title": "e.g. Atheist Rap \"Wartburg limuzina\"",
+        "trackId": "37s7N46timjE82J8FonmrO"
+      },
+      "elementId": "item3831",
+      "href": "https://everynoise.com/engenremap-balkanpunk.html"
+    },
+    {
+      "genreName": "croatian metal",
+      "positioning": {
+        "top": 5468,
+        "left": 285
+      },
+      "style": {
+        "color": "#db5d31",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0ed49140a29f970e83f76d5ded2e4746d4e38e43",
+        "title": "e.g. Manntra \"Ori Ori\"",
+        "trackId": "7xl2RRRKy0Q7oldxpPpfVK"
+      },
+      "elementId": "item5461",
+      "href": "https://everynoise.com/engenremap-croatianmetal.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item44",
   "href": "https://everynoise.com/artistprofile.html?id=0SyeSgCr1kkZeYBbFr8CH4",
-  "id": "0SyeSgCr1kkZeYBbFr8CH4",
+  "spotifyId": "0SyeSgCr1kkZeYBbFr8CH4",
+  "itunesId": null,
   "genres": [
-    "oxfordindie",
-    "librarymusic"
+    {
+      "genreName": "oxford indie",
+      "positioning": {
+        "top": 8124,
+        "left": 437
+      },
+      "style": {
+        "color": "#a5823b",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/38827a35cd181ecc43dcaf2696de1f947a472c87",
+        "title": "e.g. Foals \"My Number\"",
+        "trackId": "04caEZhAsQKnWqKsMwk9ud"
+      },
+      "elementId": "item465",
+      "href": "https://everynoise.com/engenremap-oxfordindie.html"
+    },
+    {
+      "genreName": "library music",
+      "positioning": {
+        "top": 15868,
+        "left": 667
+      },
+      "style": {
+        "color": "#609093",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9545fd0bfa68d16ab60f2a2bdecd624a9a61cb0e",
+        "title": "e.g. Syd Dale \"Solo Theme\"",
+        "trackId": "1SQmnvbrEF8Ff0Arr78YZp"
+      },
+      "elementId": "item3032",
+      "href": "https://everynoise.com/engenremap-librarymusic.html"
+    }
   ]
 }

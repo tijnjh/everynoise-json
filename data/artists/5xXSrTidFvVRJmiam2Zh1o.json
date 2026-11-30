@@ -15,9 +15,44 @@
   },
   "elementId": "item105",
   "href": "https://everynoise.com/artistprofile.html?id=5xXSrTidFvVRJmiam2Zh1o",
-  "id": "5xXSrTidFvVRJmiam2Zh1o",
+  "spotifyId": "5xXSrTidFvVRJmiam2Zh1o",
+  "itunesId": null,
   "genres": [
-    "metropopolis",
-    "escaperoom"
+    {
+      "genreName": "metropopolis",
+      "positioning": {
+        "top": 5410,
+        "left": 535
+      },
+      "style": {
+        "color": "#a78926",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/60c0795cc706877dc802903376c2d3a2ac370644",
+        "title": "e.g. MS MR \"Hurricane\"",
+        "trackId": "4YLrDf8qrpEfGo8Btndj08"
+      },
+      "elementId": "item147",
+      "href": "https://everynoise.com/engenremap-metropopolis.html"
+    },
+    {
+      "genreName": "escape room",
+      "positioning": {
+        "top": 5526,
+        "left": 883
+      },
+      "style": {
+        "color": "#aa8729",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c78f2dab2f8f5a46d86513427f69bcf30f145028",
+        "title": "e.g. Junglepussy \"Trader Joe\"",
+        "trackId": "68UwqWt98BW1QdDnGV9DO1"
+      },
+      "elementId": "item279",
+      "href": "https://everynoise.com/engenremap-escaperoom.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item82",
   "href": "https://everynoise.com/artistprofile.html?id=7IJNGjdmrJT7BY9M2z4ZNK",
-  "id": "7IJNGjdmrJT7BY9M2z4ZNK",
+  "spotifyId": "7IJNGjdmrJT7BY9M2z4ZNK",
+  "itunesId": 160094658,
   "genres": [
-    "bayareaindie",
-    "janglerock"
+    {
+      "genreName": "bay area indie",
+      "positioning": {
+        "top": 11502,
+        "left": 484
+      },
+      "style": {
+        "color": "#a17f3a",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6a2aab5e4da1103bbc03aaa541a4313b3949eaeb",
+        "title": "e.g. Ty Segall \"My Lady's On Fire\"",
+        "trackId": "5EbTamOuKNYlEsOUGc51kE"
+      },
+      "elementId": "item1709",
+      "href": "https://everynoise.com/engenremap-bayareaindie.html"
+    },
+    {
+      "genreName": "jangle rock",
+      "positioning": {
+        "top": 9562,
+        "left": 425
+      },
+      "style": {
+        "color": "#8b913e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4ca92beed2ec70384a6c3d125302883da453b6fa",
+        "title": "e.g. Nyles Lannon \"Love Again\"",
+        "trackId": "5XJ8D5XCtNBwCzKQwTyiNH"
+      },
+      "elementId": "item6170",
+      "href": "https://everynoise.com/engenremap-janglerock.html"
+    }
   ]
 }

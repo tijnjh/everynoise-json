@@ -15,9 +15,44 @@
   },
   "elementId": "item127",
   "href": "https://everynoise.com/artistprofile.html?id=1QYVLuJNIIDHWAnlcHAvz3",
-  "id": "1QYVLuJNIIDHWAnlcHAvz3",
+  "spotifyId": "1QYVLuJNIIDHWAnlcHAvz3",
+  "itunesId": null,
   "genres": [
-    "vintagedutchpop",
-    "classicdutchpop"
+    {
+      "genreName": "vintage dutch pop",
+      "positioning": {
+        "top": 14823,
+        "left": 689
+      },
+      "style": {
+        "color": "#728f14",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/49471a0e80f7d958fbb8d8c299de46359183570f",
+        "title": "e.g. Annie De Reuver \"Kijk Eens In De Poppetjes Van Mijn Ogen\"",
+        "trackId": "5MVJfY1JctagK7EzeQMYUw"
+      },
+      "elementId": "item2802",
+      "href": "https://everynoise.com/engenremap-vintagedutchpop.html"
+    },
+    {
+      "genreName": "classic dutch pop",
+      "positioning": {
+        "top": 8509,
+        "left": 705
+      },
+      "style": {
+        "color": "#99861b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/391bc1fec14f2f8a1ef569cb88aaca5d8935a141",
+        "title": "e.g. De Tijdbrekers \"Wij Kunnen 't Niet Laten\"",
+        "trackId": "1ZrtmMwhGfjlwny98mWYNO"
+      },
+      "elementId": "item3214",
+      "href": "https://everynoise.com/engenremap-classicdutchpop.html"
+    }
   ]
 }

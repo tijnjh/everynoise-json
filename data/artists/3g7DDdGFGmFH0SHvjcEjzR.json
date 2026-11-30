@@ -15,9 +15,44 @@
   },
   "elementId": "item63",
   "href": "https://everynoise.com/artistprofile.html?id=3g7DDdGFGmFH0SHvjcEjzR",
-  "id": "3g7DDdGFGmFH0SHvjcEjzR",
+  "spotifyId": "3g7DDdGFGmFH0SHvjcEjzR",
+  "itunesId": null,
   "genres": [
-    "protopunk",
-    "punknroll"
+    {
+      "genreName": "protopunk",
+      "positioning": {
+        "top": 12276,
+        "left": 492
+      },
+      "style": {
+        "color": "#af6b27",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/68ef9b6372ef87e18db0f76354a4d252df7c02a1",
+        "title": "e.g. MC5 \"Kick Out the Jams\"",
+        "trackId": "1cLfXnBwTFuRngRZfQeLof"
+      },
+      "elementId": "item647",
+      "href": "https://everynoise.com/engenremap-protopunk.html"
+    },
+    {
+      "genreName": "punk 'n' roll",
+      "positioning": {
+        "top": 8161,
+        "left": 221
+      },
+      "style": {
+        "color": "#e64c1b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/93fdb7e0b13018a5335b9f59ae1ee569257ca3d6",
+        "title": "e.g. The Turbo A.C.'s \"Puff of Smoke\"",
+        "trackId": "14Mvv0Ge6Jewsmws80v2DT"
+      },
+      "elementId": "item2268",
+      "href": "https://everynoise.com/engenremap-punknroll.html"
+    }
   ]
 }

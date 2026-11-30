@@ -15,10 +15,62 @@
   },
   "elementId": "item13",
   "href": "https://everynoise.com/artistprofile.html?id=35yJOJwlZ36xiU1OWkPRAk",
-  "id": "35yJOJwlZ36xiU1OWkPRAk",
+  "spotifyId": "35yJOJwlZ36xiU1OWkPRAk",
+  "itunesId": null,
   "genres": [
-    "nantesindie",
-    "frenchpunk",
-    "neometal"
+    {
+      "genreName": "nantes indie",
+      "positioning": {
+        "top": 8063,
+        "left": 700
+      },
+      "style": {
+        "color": "#968d36",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f927027619e3f2e2a9fc6803324fa81cc083ecf4",
+        "title": "e.g. Mansfield.TYA \"Cavaliers\"",
+        "trackId": "3Nm61Yhwx49O6r3Tpy55Ae"
+      },
+      "elementId": "item2388",
+      "href": "https://everynoise.com/engenremap-nantesindie.html"
+    },
+    {
+      "genreName": "french punk",
+      "positioning": {
+        "top": 6591,
+        "left": 400
+      },
+      "style": {
+        "color": "#d95b17",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/31b1f996e4676a136ce46b3a8f129aa4bd035734",
+        "title": "e.g. Guerilla Poubelle \"Demain il pleut\"",
+        "trackId": "2h1aovvKPbIupnb8DQLPy6"
+      },
+      "elementId": "item3051",
+      "href": "https://everynoise.com/engenremap-frenchpunk.html"
+    },
+    {
+      "genreName": "neo metal",
+      "positioning": {
+        "top": 5322,
+        "left": 362
+      },
+      "style": {
+        "color": "#db5d29",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b7310c53dfd74f385e54e6815a514d9123cb399b",
+        "title": "e.g. Pleymo \"New Wave\"",
+        "trackId": "4AzGCoOKMsFx1ulnXNvtPm"
+      },
+      "elementId": "item3326",
+      "href": "https://everynoise.com/engenremap-neometal.html"
+    }
   ]
 }

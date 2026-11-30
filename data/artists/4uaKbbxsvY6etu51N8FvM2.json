@@ -15,9 +15,44 @@
   },
   "elementId": "item45",
   "href": "https://everynoise.com/artistprofile.html?id=4uaKbbxsvY6etu51N8FvM2",
-  "id": "4uaKbbxsvY6etu51N8FvM2",
+  "spotifyId": "4uaKbbxsvY6etu51N8FvM2",
+  "itunesId": null,
   "genres": [
-    "ecuadorianpop",
-    "cumbiaecuatoriana"
+    {
+      "genreName": "ecuadorian pop",
+      "positioning": {
+        "top": 8372,
+        "left": 975
+      },
+      "style": {
+        "color": "#a38c06",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ffa2409884a641befd6f29c4c5d03de971cefbfa",
+        "title": "e.g. Jorge Luis Del Hierro \"Prisionero\"",
+        "trackId": "0qo8ZKyyBPHoro6iTMjJL5"
+      },
+      "elementId": "item1797",
+      "href": "https://everynoise.com/engenremap-ecuadorianpop.html"
+    },
+    {
+      "genreName": "cumbia ecuatoriana",
+      "positioning": {
+        "top": 11754,
+        "left": 1062
+      },
+      "style": {
+        "color": "#9a9115",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/719e78becc181f8a390bd2a6ad9d198c32a28488",
+        "title": "e.g. Juanita Burbano \"Cuando Florezca El Amor\"",
+        "trackId": "4eAmRG2h8QPbsfq7zSJwTA"
+      },
+      "elementId": "item2137",
+      "href": "https://everynoise.com/engenremap-cumbiaecuatoriana.html"
+    }
   ]
 }

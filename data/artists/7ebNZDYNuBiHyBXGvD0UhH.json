@@ -15,9 +15,44 @@
   },
   "elementId": "item160",
   "href": "https://everynoise.com/artistprofile.html?id=7ebNZDYNuBiHyBXGvD0UhH",
-  "id": "7ebNZDYNuBiHyBXGvD0UhH",
+  "spotifyId": "7ebNZDYNuBiHyBXGvD0UhH",
+  "itunesId": null,
   "genres": [
-    "neopsychedelic",
-    "austindie"
+    {
+      "genreName": "neo-psychedelic",
+      "positioning": {
+        "top": 10600,
+        "left": 388
+      },
+      "style": {
+        "color": "#ab7c65",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a4fcfe4364bafc341fbfb186123b69b0eb1b9049",
+        "title": "e.g. Wooden Shjips \"Staring At The Sun\"",
+        "trackId": "0Ku9zP02uHYS4HH6jNLxV0"
+      },
+      "elementId": "item366",
+      "href": "https://everynoise.com/engenremap-neopsychedelic.html"
+    },
+    {
+      "genreName": "austindie",
+      "positioning": {
+        "top": 9500,
+        "left": 495
+      },
+      "style": {
+        "color": "#a28135",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f9630de79a5edc59b26238f75726ae184e169627",
+        "title": "e.g. Spoon \"The Underdog\"",
+        "trackId": "3G3EvGRQUgyhn5icKOiiFP"
+      },
+      "elementId": "item1310",
+      "href": "https://everynoise.com/engenremap-austindie.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item17",
   "href": "https://everynoise.com/artistprofile.html?id=593hETI5c2Yhcc0Tmdeq3z",
-  "id": "593hETI5c2Yhcc0Tmdeq3z",
+  "spotifyId": "593hETI5c2Yhcc0Tmdeq3z",
+  "itunesId": null,
   "genres": [
-    "sovietwave",
-    "slushwave"
+    {
+      "genreName": "sovietwave",
+      "positioning": {
+        "top": 4325,
+        "left": 596
+      },
+      "style": {
+        "color": "#a98d9b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2275ec182db65eccb7ac391124687ff3c4f3808e",
+        "title": "e.g. Протон-4 \"За пределами млечного пути\"",
+        "trackId": "2szDEc61pJd0T1alWOyUqt"
+      },
+      "elementId": "item2322",
+      "href": "https://everynoise.com/engenremap-sovietwave.html"
+    },
+    {
+      "genreName": "slushwave",
+      "positioning": {
+        "top": 10855,
+        "left": 364
+      },
+      "style": {
+        "color": "#8a81ae",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/354b6a3cd6c1885bb7c7f503e280ceddc01f63d6",
+        "title": "e.g. ネザーnether \"夢\"",
+        "trackId": "3R82H4zBozPc8yPYryLxGp"
+      },
+      "elementId": "item3871",
+      "href": "https://everynoise.com/engenremap-slushwave.html"
+    }
   ]
 }

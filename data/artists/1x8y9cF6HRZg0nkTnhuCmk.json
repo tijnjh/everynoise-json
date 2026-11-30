@@ -15,9 +15,44 @@
   },
   "elementId": "item43",
   "href": "https://everynoise.com/artistprofile.html?id=1x8y9cF6HRZg0nkTnhuCmk",
-  "id": "1x8y9cF6HRZg0nkTnhuCmk",
+  "spotifyId": "1x8y9cF6HRZg0nkTnhuCmk",
+  "itunesId": null,
   "genres": [
-    "atmosphericdoom",
-    "hungarianblackmetal"
+    {
+      "genreName": "atmospheric doom",
+      "positioning": {
+        "top": 10941,
+        "left": 138
+      },
+      "style": {
+        "color": "#a2777e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0abf2f5eee36ee100c75098070c12cf84aedd564",
+        "title": "e.g. Trees of Eternity \"My Requiem\"",
+        "trackId": "0HOzDQkixIbysuYXxonLTE"
+      },
+      "elementId": "item4455",
+      "href": "https://everynoise.com/engenremap-atmosphericdoom.html"
+    },
+    {
+      "genreName": "hungarian black metal",
+      "positioning": {
+        "top": 8086,
+        "left": 85
+      },
+      "style": {
+        "color": "#ce4c9b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b6381dca376d79e1124dd71d32d7d33c7cc3d87a",
+        "title": "e.g. Christian Epidemic \"Újjászületett\"",
+        "trackId": "5riDf5kBRoSQfQVuGH2ZDF"
+      },
+      "elementId": "item5760",
+      "href": "https://everynoise.com/engenremap-hungarianblackmetal.html"
+    }
   ]
 }

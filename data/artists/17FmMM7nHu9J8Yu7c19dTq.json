@@ -15,9 +15,44 @@
   },
   "elementId": "item6",
   "href": "https://everynoise.com/artistprofile.html?id=17FmMM7nHu9J8Yu7c19dTq",
-  "id": "17FmMM7nHu9J8Yu7c19dTq",
+  "spotifyId": "17FmMM7nHu9J8Yu7c19dTq",
+  "itunesId": 18701700,
   "genres": [
-    "jovemguarda",
-    "bregasaudade"
+    {
+      "genreName": "jovem guarda",
+      "positioning": {
+        "top": 12486,
+        "left": 667
+      },
+      "style": {
+        "color": "#8b8e0e",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/80cf34271e1fbab0f83c72bda1d5b8285f38f15a",
+        "title": "e.g. Os Vips \"A volta\"",
+        "trackId": "3ruFZOz4FEIeRHQsMjUSNR"
+      },
+      "elementId": "item1316",
+      "href": "https://everynoise.com/engenremap-jovemguarda.html"
+    },
+    {
+      "genreName": "brega saudade",
+      "positioning": {
+        "top": 7520,
+        "left": 843
+      },
+      "style": {
+        "color": "#a68d08",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fbedfcaa8da4054194ec65cb2b64b144d1e92aba",
+        "title": "e.g. Roberto Makassa \"Um Caso Especial\"",
+        "trackId": "1KKazYaoYPm0J1lwIdEqf8"
+      },
+      "elementId": "item2206",
+      "href": "https://everynoise.com/engenremap-bregasaudade.html"
+    }
   ]
 }

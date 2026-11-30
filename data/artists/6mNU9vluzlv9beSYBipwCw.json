@@ -15,9 +15,44 @@
   },
   "elementId": "item30",
   "href": "https://everynoise.com/artistprofile.html?id=6mNU9vluzlv9beSYBipwCw",
-  "id": "6mNU9vluzlv9beSYBipwCw",
+  "spotifyId": "6mNU9vluzlv9beSYBipwCw",
+  "itunesId": null,
   "genres": [
-    "rockchapin",
-    "guatemalanindie"
+    {
+      "genreName": "rock chapin",
+      "positioning": {
+        "top": 7323,
+        "left": 535
+      },
+      "style": {
+        "color": "#b07d18",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f2bc8e555b75d695ab2183d78cce62c7d243d54f",
+        "title": "e.g. Fabulas Aticas \"Sin Tocarte\"",
+        "trackId": "6Dq0vDQM4f7zUOlEaYwXOE"
+      },
+      "elementId": "item3059",
+      "href": "https://everynoise.com/engenremap-rockchapin.html"
+    },
+    {
+      "genreName": "guatemalan indie",
+      "positioning": {
+        "top": 9169,
+        "left": 599
+      },
+      "style": {
+        "color": "#968d2c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2eaf91278b2121a9b13ca873608d4f00a3769a74",
+        "title": "e.g. Filoxera \"Fuel\"",
+        "trackId": "6D5WEx6TEKfFDxFA7CGru8"
+      },
+      "elementId": "item5766",
+      "href": "https://everynoise.com/engenremap-guatemalanindie.html"
+    }
   ]
 }

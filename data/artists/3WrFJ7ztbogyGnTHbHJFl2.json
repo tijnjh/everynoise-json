@@ -15,12 +15,98 @@
   },
   "elementId": "item3",
   "href": "https://everynoise.com/artistprofile.html?id=3WrFJ7ztbogyGnTHbHJFl2",
-  "id": "3WrFJ7ztbogyGnTHbHJFl2",
+  "spotifyId": "3WrFJ7ztbogyGnTHbHJFl2",
+  "itunesId": 136975,
   "genres": [
-    "rock",
-    "classicrock",
-    "psychedelicrock",
-    "britishinvasion",
-    "merseybeat"
+    {
+      "genreName": "rock",
+      "positioning": {
+        "top": 11552,
+        "left": 563
+      },
+      "style": {
+        "color": "#ac7119",
+        "fontSize": "141%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c5efbed38649f0676181dc6bb6e3c8644925726e",
+        "title": "e.g. Black Sabbath \"Paranoid - 2012 - Remaster\"",
+        "trackId": "1Y373MqadDRtclJNdnUXVc"
+      },
+      "elementId": "item3",
+      "href": "https://everynoise.com/engenremap-rock.html"
+    },
+    {
+      "genreName": "classic rock",
+      "positioning": {
+        "top": 13282,
+        "left": 646
+      },
+      "style": {
+        "color": "#9a7917",
+        "fontSize": "125%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6c1f5377ae30c65577835dce021c23bcf198591f",
+        "title": "e.g. Steppenwolf \"Born To Be Wild\"",
+        "trackId": "63OFKbMaZSDZ4wtesuuq6f"
+      },
+      "elementId": "item14",
+      "href": "https://everynoise.com/engenremap-classicrock.html"
+    },
+    {
+      "genreName": "psychedelic rock",
+      "positioning": {
+        "top": 13945,
+        "left": 604
+      },
+      "style": {
+        "color": "#917a1f",
+        "fontSize": "111%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f39a05b57be781d6f8fe5aaf2c1fa5de56ce45e6",
+        "title": "e.g. Jefferson Airplane \"White Rabbit\"",
+        "trackId": "4vpeKl0vMGdAXpZiQB2Dtd"
+      },
+      "elementId": "item120",
+      "href": "https://everynoise.com/engenremap-psychedelicrock.html"
+    },
+    {
+      "genreName": "british invasion",
+      "positioning": {
+        "top": 12646,
+        "left": 642
+      },
+      "style": {
+        "color": "#987d20",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e9ef32f32f8ecd35001b0d4a9edcbf992330094e",
+        "title": "e.g. Billy J. Kramer \"Bad to Me\"",
+        "trackId": "5fSMV4bZ7qaSIdvUMlxDpR"
+      },
+      "elementId": "item184",
+      "href": "https://everynoise.com/engenremap-britishinvasion.html"
+    },
+    {
+      "genreName": "merseybeat",
+      "positioning": {
+        "top": 14847,
+        "left": 636
+      },
+      "style": {
+        "color": "#82840a",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e866ac247960d2e75abc4d644371f4c7ede6e229",
+        "title": "e.g. The Merseybeats \"I Think Of You\"",
+        "trackId": "65hu3hRDEi7kNWa9hDZJjY"
+      },
+      "elementId": "item284",
+      "href": "https://everynoise.com/engenremap-merseybeat.html"
+    }
   ]
 }

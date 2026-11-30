@@ -15,9 +15,44 @@
   },
   "elementId": "item26",
   "href": "https://everynoise.com/artistprofile.html?id=6VptBj8FGwldnfkvDQE8VU",
-  "id": "6VptBj8FGwldnfkvDQE8VU",
+  "spotifyId": "6VptBj8FGwldnfkvDQE8VU",
+  "itunesId": null,
   "genres": [
-    "germanreggae",
-    "liedermacher"
+    {
+      "genreName": "german reggae",
+      "positioning": {
+        "top": 7372,
+        "left": 1094
+      },
+      "style": {
+        "color": "#a7880e",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6b3c8333574febc418ac4136266559c78187d400",
+        "title": "e.g. Ganjaman \"Das Gleiche Alte Lied\"",
+        "trackId": "65x5ZEU7dvtmflYu6qnJ5q"
+      },
+      "elementId": "item1366",
+      "href": "https://everynoise.com/engenremap-germanreggae.html"
+    },
+    {
+      "genreName": "liedermacher",
+      "positioning": {
+        "top": 14847,
+        "left": 927
+      },
+      "style": {
+        "color": "#728408",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0b7b4898ed4f50c2c2bf44a4681a87c23cc22178",
+        "title": "e.g. Hannes Wader \"Heute hier, morgen dort\"",
+        "trackId": "2TTXOjntCIepJNboJtpbbD"
+      },
+      "elementId": "item1706",
+      "href": "https://everynoise.com/engenremap-liedermacher.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item126",
   "href": "https://everynoise.com/artistprofile.html?id=3GjceFIZHBhn1yyIQM7DJh",
-  "id": "3GjceFIZHBhn1yyIQM7DJh",
+  "spotifyId": "3GjceFIZHBhn1yyIQM7DJh",
+  "itunesId": null,
   "genres": [
-    "deepsmoothjazz",
-    "jazzworship"
+    {
+      "genreName": "deep smooth jazz",
+      "positioning": {
+        "top": 8088,
+        "left": 941
+      },
+      "style": {
+        "color": "#929481",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/af7ad2c55441aef76845a9499613598391b0a2ed",
+        "title": "e.g. Nate Harasim \"Love's Taken Over\"",
+        "trackId": "1rP7abCi6jOI1ZU7CmNKAo"
+      },
+      "elementId": "item2593",
+      "href": "https://everynoise.com/engenremap-deepsmoothjazz.html"
+    },
+    {
+      "genreName": "jazz worship",
+      "positioning": {
+        "top": 10652,
+        "left": 680
+      },
+      "style": {
+        "color": "#709a94",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1cee64b0556eb8bc2dfe3e497c25473f60e4a643",
+        "title": "e.g. Alexis Cruz \"What a Friend\"",
+        "trackId": "09hojCP6nsmUy8As2L0GrU"
+      },
+      "elementId": "item3346",
+      "href": "https://everynoise.com/engenremap-jazzworship.html"
+    }
   ]
 }

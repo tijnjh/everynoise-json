@@ -15,9 +15,44 @@
   },
   "elementId": "item123",
   "href": "https://everynoise.com/artistprofile.html?id=2OXOggi4gV4Pm5Eozeb4eS",
-  "id": "2OXOggi4gV4Pm5Eozeb4eS",
+  "spotifyId": "2OXOggi4gV4Pm5Eozeb4eS",
+  "itunesId": 1398760814,
   "genres": [
-    "autonomousblackmetal",
-    "africanmetal"
+    {
+      "genreName": "autonomous black metal",
+      "positioning": {
+        "top": 11014,
+        "left": 80
+      },
+      "style": {
+        "color": "#b253a7",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5f0c6216a7a62cc7d881f2fcf77de15dc08fc9c8",
+        "title": "e.g. ColdWorld \"Void\"",
+        "trackId": "0iohp09bQ5Y5pwVtQT9Jke"
+      },
+      "elementId": "item2934",
+      "href": "https://everynoise.com/engenremap-autonomousblackmetal.html"
+    },
+    {
+      "genreName": "african metal",
+      "positioning": {
+        "top": 6802,
+        "left": 236
+      },
+      "style": {
+        "color": "#d25e59",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/03ac9194ec99bae0552efa0c2567218845b8b3bc",
+        "title": "e.g. Skinflint \"Iron Pierced King\"",
+        "trackId": "3jITCCqckVgCffewSWb9Ku"
+      },
+      "elementId": "item5790",
+      "href": "https://everynoise.com/engenremap-africanmetal.html"
+    }
   ]
 }

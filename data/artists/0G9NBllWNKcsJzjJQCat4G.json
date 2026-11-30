@@ -15,9 +15,44 @@
   },
   "elementId": "item282",
   "href": "https://everynoise.com/artistprofile.html?id=0G9NBllWNKcsJzjJQCat4G",
-  "id": "0G9NBllWNKcsJzjJQCat4G",
+  "spotifyId": "0G9NBllWNKcsJzjJQCat4G",
+  "itunesId": null,
   "genres": [
-    "corrido",
-    "corridosbelicos"
+    {
+      "genreName": "corrido",
+      "positioning": {
+        "top": 13324,
+        "left": 1062
+      },
+      "style": {
+        "color": "#a28b01",
+        "fontSize": "122%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cdb979187e3efd6a89c8cd8d3688f5818d8adb48",
+        "title": "e.g. Código FN \"Mood Malandro\"",
+        "trackId": "0zhymr6RqNuvp0RMIvdpdA"
+      },
+      "elementId": "item21",
+      "href": "https://everynoise.com/engenremap-corrido.html"
+    },
+    {
+      "genreName": "corridos belicos",
+      "positioning": {
+        "top": 12798,
+        "left": 957
+      },
+      "style": {
+        "color": "#9d8f02",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3ffc6dd59b2ef656e0599e6230b3bbfa20543180",
+        "title": "e.g. Grupo Código Rojo \"Bella\"",
+        "trackId": "3zf80lHqZVAW3rydTew3DG"
+      },
+      "elementId": "item1794",
+      "href": "https://everynoise.com/engenremap-corridosbelicos.html"
+    }
   ]
 }

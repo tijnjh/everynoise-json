@@ -15,9 +15,44 @@
   },
   "elementId": "item74",
   "href": "https://everynoise.com/artistprofile.html?id=1a7I6XdHf9MBUUF6ltRV9e",
-  "id": "1a7I6XdHf9MBUUF6ltRV9e",
+  "spotifyId": "1a7I6XdHf9MBUUF6ltRV9e",
+  "itunesId": null,
   "genres": [
-    "norwegianpunkrock",
-    "norwegianhardcore"
+    {
+      "genreName": "norwegian punk rock",
+      "positioning": {
+        "top": 7200,
+        "left": 253
+      },
+      "style": {
+        "color": "#e0541d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/03e1dcc820fe222ce21815bd4dedd9974e1985aa",
+        "title": "e.g. Laarhöne \"Skål for Ingenting\"",
+        "trackId": "2aYDnstuEWws2T5r85cbgp"
+      },
+      "elementId": "item3945",
+      "href": "https://everynoise.com/engenremap-norwegianpunkrock.html"
+    },
+    {
+      "genreName": "norwegian hardcore",
+      "positioning": {
+        "top": 8382,
+        "left": 151
+      },
+      "style": {
+        "color": "#e04b56",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8f0a61abcd616a51461b2db3b81975f7f6ebd4b3",
+        "title": "e.g. Exploding Head Syndrome \"Beautiful Day\"",
+        "trackId": "1DFbJYNVSAtZEa3rqSLxdk"
+      },
+      "elementId": "item5127",
+      "href": "https://everynoise.com/engenremap-norwegianhardcore.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item156",
   "href": "https://everynoise.com/artistprofile.html?id=4pJKS5ZyZ7LFQm6Es6Bl6u",
-  "id": "4pJKS5ZyZ7LFQm6Es6Bl6u",
+  "spotifyId": "4pJKS5ZyZ7LFQm6Es6Bl6u",
+  "itunesId": null,
   "genres": [
-    "swisshiphop",
-    "schweizerrap"
+    {
+      "genreName": "swiss hip hop",
+      "positioning": {
+        "top": 8139,
+        "left": 1032
+      },
+      "style": {
+        "color": "#ab840e",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7230f519a6d260f64e663fe2f23409cc5f74c49c",
+        "title": "e.g. PVP \"Zrügg zum Glück\"",
+        "trackId": "0lKdNJTtG8J25gEimQyIGE"
+      },
+      "elementId": "item2478",
+      "href": "https://everynoise.com/engenremap-swisshiphop.html"
+    },
+    {
+      "genreName": "schweizer rap",
+      "positioning": {
+        "top": 7410,
+        "left": 1117
+      },
+      "style": {
+        "color": "#97920a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4613d4d8f390defc1707cffe3ce9b1a0b34ca23e",
+        "title": "e.g. Jamal \"Back 2 Back\"",
+        "trackId": "3ii19Yd0f1Mr2SDOTcgqCa"
+      },
+      "elementId": "item3514",
+      "href": "https://everynoise.com/engenremap-schweizerrap.html"
+    }
   ]
 }

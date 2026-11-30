@@ -15,9 +15,44 @@
   },
   "elementId": "item23",
   "href": "https://everynoise.com/artistprofile.html?id=0ZpIOvLXBgAdqQdG4FSOXc",
-  "id": "0ZpIOvLXBgAdqQdG4FSOXc",
+  "spotifyId": "0ZpIOvLXBgAdqQdG4FSOXc",
+  "itunesId": null,
   "genres": [
-    "swedishindierock",
-    "finlandssvenskamusik"
+    {
+      "genreName": "swedish indie rock",
+      "positioning": {
+        "top": 8800,
+        "left": 372
+      },
+      "style": {
+        "color": "#b17b2e",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7f694b866c507d3bb6d237055c246c433d7589f7",
+        "title": "e.g. Broder Daniel \"Shoreline\"",
+        "trackId": "77jVczOFXfbdugN4djsIqs"
+      },
+      "elementId": "item1357",
+      "href": "https://everynoise.com/engenremap-swedishindierock.html"
+    },
+    {
+      "genreName": "finlandssvenska musik",
+      "positioning": {
+        "top": 9869,
+        "left": 609
+      },
+      "style": {
+        "color": "#8f8f0c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d3c71a32f86531baaf10f3dad222eedfea7136a7",
+        "title": "e.g. KAJ \"Jåo Nåo E Ja Jåo Yolo Ja Nåo\"",
+        "trackId": "7rJBYtwM14rQDVMUAyLsHK"
+      },
+      "elementId": "item4512",
+      "href": "https://everynoise.com/engenremap-finlandssvenskamusik.html"
+    }
   ]
 }

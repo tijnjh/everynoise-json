@@ -15,9 +15,44 @@
   },
   "elementId": "item33",
   "href": "https://everynoise.com/artistprofile.html?id=4YqAJEaZKepyOgPxh7VgHO",
-  "id": "4YqAJEaZKepyOgPxh7VgHO",
+  "spotifyId": "4YqAJEaZKepyOgPxh7VgHO",
+  "itunesId": 601683024,
   "genres": [
-    "dutchblues",
-    "belgianblues"
+    {
+      "genreName": "dutch blues",
+      "positioning": {
+        "top": 12474,
+        "left": 593
+      },
+      "style": {
+        "color": "#978221",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5b096c6ff67cd122fdca06e9a8a50869f9dcc337",
+        "title": "e.g. Cuby & The Blizzards \"Window Of My Eyes - From \"The American\" Soundtrack\"",
+        "trackId": "5sTFozFnwuXbWyw0Qaj4LX"
+      },
+      "elementId": "item4208",
+      "href": "https://everynoise.com/engenremap-dutchblues.html"
+    },
+    {
+      "genreName": "belgian blues",
+      "positioning": {
+        "top": 11255,
+        "left": 716
+      },
+      "style": {
+        "color": "#967d1b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4cfdcde4a1ae74e13537c987a83fec2feed6abc0",
+        "title": "e.g. Arno \"Putain putain - Remix\"",
+        "trackId": "0ZehCGSYpPkYSperkquVF5"
+      },
+      "elementId": "item5028",
+      "href": "https://everynoise.com/engenremap-belgianblues.html"
+    }
   ]
 }

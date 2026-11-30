@@ -15,9 +15,44 @@
   },
   "elementId": "item10",
   "href": "https://everynoise.com/artistprofile.html?id=3ErxxoUDesXPMoyK842Z9M",
-  "id": "3ErxxoUDesXPMoyK842Z9M",
+  "spotifyId": "3ErxxoUDesXPMoyK842Z9M",
+  "itunesId": null,
   "genres": [
-    "accordion",
-    "traditionalscottishfolk"
+    {
+      "genreName": "accordion",
+      "positioning": {
+        "top": 15576,
+        "left": 817
+      },
+      "style": {
+        "color": "#7d894d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/06a6ac802a697d62b9c668759424087b0b27f2cf",
+        "title": "e.g. Richard Galliano \"Shostakovich: Jazz Suite No. 2 - Arr. for Accordion R. Galliano - Waltz No. 2\"",
+        "trackId": "1scMU67ywT0Z6HC007hqhh"
+      },
+      "elementId": "item2857",
+      "href": "https://everynoise.com/engenremap-accordion.html"
+    },
+    {
+      "genreName": "traditional scottish folk",
+      "positioning": {
+        "top": 14945,
+        "left": 578
+      },
+      "style": {
+        "color": "#6d9547",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/42ab774267e484e3b22d24f5c62184c24232c501",
+        "title": "e.g. Jimmy Shand \"Dashing White Sergeant (Reel) / Original Tune / Dornoch Links / The Rose Tree (Medley)\"",
+        "trackId": "3tWTiB1TtFpSQlr2iJxrRn"
+      },
+      "elementId": "item4260",
+      "href": "https://everynoise.com/engenremap-traditionalscottishfolk.html"
+    }
   ]
 }

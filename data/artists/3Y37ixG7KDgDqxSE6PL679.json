@@ -15,10 +15,62 @@
   },
   "elementId": "item16",
   "href": "https://everynoise.com/artistprofile.html?id=3Y37ixG7KDgDqxSE6PL679",
-  "id": "3Y37ixG7KDgDqxSE6PL679",
+  "spotifyId": "3Y37ixG7KDgDqxSE6PL679",
+  "itunesId": null,
   "genres": [
-    "sambajazz",
-    "novamusicapernambucana",
-    "pianompb"
+    {
+      "genreName": "samba-jazz",
+      "positioning": {
+        "top": 18819,
+        "left": 856
+      },
+      "style": {
+        "color": "#519a68",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a19d55f3cab01548d0eed6593920764c36cd73e3",
+        "title": "e.g. Milton Banana Trio \"Cidade Vazia\"",
+        "trackId": "6IY2P99JNJXMYEPCEUoXRy"
+      },
+      "elementId": "item1618",
+      "href": "https://everynoise.com/engenremap-sambajazz.html"
+    },
+    {
+      "genreName": "nova musica pernambucana",
+      "positioning": {
+        "top": 10448,
+        "left": 793
+      },
+      "style": {
+        "color": "#968b22",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7cf9b59d9bc89ce42e014d457eada2654d283457",
+        "title": "e.g. Siba \"Coruja Muda\"",
+        "trackId": "6p8icuHHSKO4U0QhIb89wU"
+      },
+      "elementId": "item1809",
+      "href": "https://everynoise.com/engenremap-novamusicapernambucana.html"
+    },
+    {
+      "genreName": "piano mpb",
+      "positioning": {
+        "top": 17992,
+        "left": 779
+      },
+      "style": {
+        "color": "#599d9d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/648ea5bb5522dd0e1f88927375a2aa49e86a2ab9",
+        "title": "e.g. Gilson Peranzzetta \"Com Que Roupa\"",
+        "trackId": "5ZrKovXoraoca4V1JIq8dr"
+      },
+      "elementId": "item3522",
+      "href": "https://everynoise.com/engenremap-pianompb.html"
+    }
   ]
 }

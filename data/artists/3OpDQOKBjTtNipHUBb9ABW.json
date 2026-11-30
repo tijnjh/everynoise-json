@@ -15,9 +15,44 @@
   },
   "elementId": "item124",
   "href": "https://everynoise.com/artistprofile.html?id=3OpDQOKBjTtNipHUBb9ABW",
-  "id": "3OpDQOKBjTtNipHUBb9ABW",
+  "spotifyId": "3OpDQOKBjTtNipHUBb9ABW",
+  "itunesId": null,
   "genres": [
-    "djent",
-    "portlandmetal"
+    {
+      "genreName": "djent",
+      "positioning": {
+        "top": 5602,
+        "left": 232
+      },
+      "style": {
+        "color": "#da5c68",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5841015c4b3b3c246af99d1082f8e31c9e525838",
+        "title": "e.g. Uneven Structure \"Delusions of Grandeur\"",
+        "trackId": "1MWkY3WaCq0QppyfBqTEeH"
+      },
+      "elementId": "item1077",
+      "href": "https://everynoise.com/engenremap-djent.html"
+    },
+    {
+      "genreName": "portland metal",
+      "positioning": {
+        "top": 10721,
+        "left": 127
+      },
+      "style": {
+        "color": "#d64d7e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fee584db137e244d6a4346346966b7118254b0ec",
+        "title": "e.g. Witch Vomit \"Buried Deep in a Bottomless Grave\"",
+        "trackId": "5w5TLZ5Nk8YZsWRWEmfaoa"
+      },
+      "elementId": "item3836",
+      "href": "https://everynoise.com/engenremap-portlandmetal.html"
+    }
   ]
 }

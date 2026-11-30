@@ -15,9 +15,44 @@
   },
   "elementId": "item72",
   "href": "https://everynoise.com/artistprofile.html?id=5qeHNlum7qknPvto41yLOv",
-  "id": "5qeHNlum7qknPvto41yLOv",
+  "spotifyId": "5qeHNlum7qknPvto41yLOv",
+  "itunesId": null,
   "genres": [
-    "deepturkishpop",
-    "turksanatmuzigi"
+    {
+      "genreName": "deep turkish pop",
+      "positioning": {
+        "top": 5009,
+        "left": 862
+      },
+      "style": {
+        "color": "#b8820c",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8a3e540648ac0b817be3de813c796937c25f95a1",
+        "title": "e.g. Yeşim Erçetin \"Banane\"",
+        "trackId": "3qrEVGdufyYa4K9l1fBt5V"
+      },
+      "elementId": "item1524",
+      "href": "https://everynoise.com/engenremap-deepturkishpop.html"
+    },
+    {
+      "genreName": "turk sanat muzigi",
+      "positioning": {
+        "top": 18060,
+        "left": 386
+      },
+      "style": {
+        "color": "#72941d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/103743ad706cb4c50d202ac2c1a680d9b36eefc8",
+        "title": "e.g. Serap Mutlu Akbulut \"Ben Seni Unutmak İçin Sevmedim\"",
+        "trackId": "6RdR1EeVBOr6YQBgIX6EXr"
+      },
+      "elementId": "item2128",
+      "href": "https://everynoise.com/engenremap-turksanatmuzigi.html"
+    }
   ]
 }

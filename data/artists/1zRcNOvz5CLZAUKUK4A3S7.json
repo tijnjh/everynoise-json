@@ -15,9 +15,44 @@
   },
   "elementId": "item87",
   "href": "https://everynoise.com/artistprofile.html?id=1zRcNOvz5CLZAUKUK4A3S7",
-  "id": "1zRcNOvz5CLZAUKUK4A3S7",
+  "spotifyId": "1zRcNOvz5CLZAUKUK4A3S7",
+  "itunesId": null,
   "genres": [
-    "folkbrasileiro",
-    "musicarondoniense"
+    {
+      "genreName": "folk brasileiro",
+      "positioning": {
+        "top": 12054,
+        "left": 721
+      },
+      "style": {
+        "color": "#739a0b",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/be549579009dda80d0b6aee0248bdd042599d73a",
+        "title": "e.g. Rubel \"Quando Bate Aquela Saudade\"",
+        "trackId": "6hFKP7kl22184msxWDhXLL"
+      },
+      "elementId": "item999",
+      "href": "https://everynoise.com/engenremap-folkbrasileiro.html"
+    },
+    {
+      "genreName": "musica rondoniense",
+      "positioning": {
+        "top": 7323,
+        "left": 689
+      },
+      "style": {
+        "color": "#998b1a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c512b3df145fd5ab3d061e79dfc7fe43ed92840e",
+        "title": "e.g. Gabriê \"Magia Leonina\"",
+        "trackId": "0wIA3vCMYsAmyRtyYkwFnI"
+      },
+      "elementId": "item5904",
+      "href": "https://everynoise.com/engenremap-musicarondoniense.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item27",
   "href": "https://everynoise.com/artistprofile.html?id=4hhB2oCbc4Sdxh7lbH0Dty",
-  "id": "4hhB2oCbc4Sdxh7lbH0Dty",
+  "spotifyId": "4hhB2oCbc4Sdxh7lbH0Dty",
+  "itunesId": null,
   "genres": [
-    "welshmetal",
-    "britishblackmetal"
+    {
+      "genreName": "welsh metal",
+      "positioning": {
+        "top": 7310,
+        "left": 240
+      },
+      "style": {
+        "color": "#d95b3a",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cbd4808277ab41fa02f6f90c2b0b9e3b0f15572a",
+        "title": "e.g. Skindred \"Nobody\"",
+        "trackId": "581mukhDjta60CCwpvnjL9"
+      },
+      "elementId": "item1700",
+      "href": "https://everynoise.com/engenremap-welshmetal.html"
+    },
+    {
+      "genreName": "british black metal",
+      "positioning": {
+        "top": 9831,
+        "left": 92
+      },
+      "style": {
+        "color": "#d44373",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4691156d54ddaac0a9c19ae388164ac4df2e42db",
+        "title": "e.g. Ninkharsag \"The Dread March of Solemn Gods\"",
+        "trackId": "42DjC6DsZfy4CUXpQtGWAa"
+      },
+      "elementId": "item3296",
+      "href": "https://everynoise.com/engenremap-britishblackmetal.html"
+    }
   ]
 }

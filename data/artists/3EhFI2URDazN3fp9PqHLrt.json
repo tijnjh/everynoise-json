@@ -15,12 +15,98 @@
   },
   "elementId": "item159",
   "href": "https://everynoise.com/artistprofile.html?id=3EhFI2URDazN3fp9PqHLrt",
-  "id": "3EhFI2URDazN3fp9PqHLrt",
+  "spotifyId": "3EhFI2URDazN3fp9PqHLrt",
+  "itunesId": null,
   "genres": [
-    "emo",
-    "posthardcore",
-    "slowcore",
-    "emopunk",
-    "indieemo"
+    {
+      "genreName": "emo",
+      "positioning": {
+        "top": 7485,
+        "left": 333
+      },
+      "style": {
+        "color": "#c56b19",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3349afe908060946bd6a01a38267e49a70208b6d",
+        "title": "e.g. The Promise Ring \"Red & Blue Jeans\"",
+        "trackId": "0j3m9AfsZfanscT1uLrVk1"
+      },
+      "elementId": "item253",
+      "href": "https://everynoise.com/engenremap-emo.html"
+    },
+    {
+      "genreName": "post-hardcore",
+      "positioning": {
+        "top": 9660,
+        "left": 281
+      },
+      "style": {
+        "color": "#cc5e36",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/06bbdf3653d4656e6014cc5cc39b367d04deb104",
+        "title": "e.g. Drive Like Jehu \"Here Come The Rome Plows\"",
+        "trackId": "2CWA9x0ahUkluLg7hfeSdD"
+      },
+      "elementId": "item718",
+      "href": "https://everynoise.com/engenremap-posthardcore.html"
+    },
+    {
+      "genreName": "slowcore",
+      "positioning": {
+        "top": 14119,
+        "left": 466
+      },
+      "style": {
+        "color": "#62966f",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0860f38e613a4e7983f60bb363724ec46f6b7e73",
+        "title": "e.g. Bedhead \"Bedside Table\"",
+        "trackId": "36OyhDiWgD0UrbhVobVJX1"
+      },
+      "elementId": "item733",
+      "href": "https://everynoise.com/engenremap-slowcore.html"
+    },
+    {
+      "genreName": "emo punk",
+      "positioning": {
+        "top": 10337,
+        "left": 339
+      },
+      "style": {
+        "color": "#bb702f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5a302a40d29d9bd4b082bad0604637eb93aacf32",
+        "title": "e.g. Pop Unknown \"Writing It Down For You\"",
+        "trackId": "0mAV7mZ7LwFoQmLFkBPY6x"
+      },
+      "elementId": "item3188",
+      "href": "https://everynoise.com/engenremap-emopunk.html"
+    },
+    {
+      "genreName": "indie emo",
+      "positioning": {
+        "top": 8812,
+        "left": 497
+      },
+      "style": {
+        "color": "#bd704b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/dd07d30bcf17f694ade87641f277b2f743c88e08",
+        "title": "e.g. Nuzzle \"The Sorting That Evens Things Out\"",
+        "trackId": "1Z1O0hbJ8s7A5I3gDkooqY"
+      },
+      "elementId": "item3219",
+      "href": "https://everynoise.com/engenremap-indieemo.html"
+    }
   ]
 }

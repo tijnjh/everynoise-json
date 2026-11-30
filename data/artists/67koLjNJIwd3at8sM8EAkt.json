@@ -15,9 +15,44 @@
   },
   "elementId": "item5",
   "href": "https://everynoise.com/artistprofile.html?id=67koLjNJIwd3at8sM8EAkt",
-  "id": "67koLjNJIwd3at8sM8EAkt",
+  "spotifyId": "67koLjNJIwd3at8sM8EAkt",
+  "itunesId": null,
   "genres": [
-    "acousticpunk",
-    "portlandpunk"
+    {
+      "genreName": "acoustic punk",
+      "positioning": {
+        "top": 12621,
+        "left": 721
+      },
+      "style": {
+        "color": "#8f8607",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/418925b73f7f6ef0fe4b7e7c2291b7dc43f25988",
+        "title": "e.g. Not Half Bad \"Armchair Anarchism\"",
+        "trackId": "3p7v07Sm6ItF5GFYMsQdkZ"
+      },
+      "elementId": "item2032",
+      "href": "https://everynoise.com/engenremap-acousticpunk.html"
+    },
+    {
+      "genreName": "portland punk",
+      "positioning": {
+        "top": 10575,
+        "left": 321
+      },
+      "style": {
+        "color": "#cf593a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3ed4afbb19c4016c7f90af184b3b99a88c717dcb",
+        "title": "e.g. Wipers \"Return of the Rat\"",
+        "trackId": "3obapaJgTQOm7ATIDBSm0c"
+      },
+      "elementId": "item3334",
+      "href": "https://everynoise.com/engenremap-portlandpunk.html"
+    }
   ]
 }

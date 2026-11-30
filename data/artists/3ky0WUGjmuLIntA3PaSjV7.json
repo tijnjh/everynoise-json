@@ -15,9 +15,44 @@
   },
   "elementId": "item39",
   "href": "https://everynoise.com/artistprofile.html?id=3ky0WUGjmuLIntA3PaSjV7",
-  "id": "3ky0WUGjmuLIntA3PaSjV7",
+  "spotifyId": "3ky0WUGjmuLIntA3PaSjV7",
+  "itunesId": null,
   "genres": [
-    "tecnobanda",
-    "musicanayarita"
+    {
+      "genreName": "tecnobanda",
+      "positioning": {
+        "top": 11553,
+        "left": 1114
+      },
+      "style": {
+        "color": "#a38005",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6052afbf8a198f21b56c9462c59194a60e946e81",
+        "title": "e.g. Vaquero's Musical \"El Ranchero Chido\"",
+        "trackId": "12wG2c9gS7pwSndBZTB4XI"
+      },
+      "elementId": "item691",
+      "href": "https://everynoise.com/engenremap-tecnobanda.html"
+    },
+    {
+      "genreName": "musica nayarita",
+      "positioning": {
+        "top": 12116,
+        "left": 1103
+      },
+      "style": {
+        "color": "#998608",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1efc9163725b1a01e015816d7d62855bc283f241",
+        "title": "e.g. Banda Kora \"El Toro Mambo\"",
+        "trackId": "1HJyoGurKRnVZRskBZsBow"
+      },
+      "elementId": "item2293",
+      "href": "https://everynoise.com/engenremap-musicanayarita.html"
+    }
   ]
 }

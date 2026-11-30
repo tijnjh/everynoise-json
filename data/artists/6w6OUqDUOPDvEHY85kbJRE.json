@@ -15,9 +15,44 @@
   },
   "elementId": "item92",
   "href": "https://everynoise.com/artistprofile.html?id=6w6OUqDUOPDvEHY85kbJRE",
-  "id": "6w6OUqDUOPDvEHY85kbJRE",
+  "spotifyId": "6w6OUqDUOPDvEHY85kbJRE",
+  "itunesId": 155747626,
   "genres": [
-    "movietunes",
-    "cartoon"
+    {
+      "genreName": "movie tunes",
+      "positioning": {
+        "top": 16335,
+        "left": 705
+      },
+      "style": {
+        "color": "#5d8e2b",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3994419c9a602c540f11b33ede826192599f5b42",
+        "title": "e.g. Robby Benson \"Something There\"",
+        "trackId": "7qQDSdhFkh0MMAE1LO5c3K"
+      },
+      "elementId": "item264",
+      "href": "https://everynoise.com/engenremap-movietunes.html"
+    },
+    {
+      "genreName": "cartoon",
+      "positioning": {
+        "top": 11665,
+        "left": 1203
+      },
+      "style": {
+        "color": "#7d8006",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/435ddf6013e10fc525cbc99f5ae74d3657a778b7",
+        "title": "e.g. Secunda Wood \"Spa Science (From Gabby's Dollhouse)\"",
+        "trackId": "7MSOKqfPJr8jrCC9CV1RJJ"
+      },
+      "elementId": "item659",
+      "href": "https://everynoise.com/engenremap-cartoon.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item118",
   "href": "https://everynoise.com/artistprofile.html?id=1AGzSswlstw5UfrFoPw60l",
-  "id": "1AGzSswlstw5UfrFoPw60l",
+  "spotifyId": "1AGzSswlstw5UfrFoPw60l",
+  "itunesId": null,
   "genres": [
-    "australianmetal",
-    "cosmicdeathmetal"
+    {
+      "genreName": "australian metal",
+      "positioning": {
+        "top": 8037,
+        "left": 176
+      },
+      "style": {
+        "color": "#d7505c",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b704a28539e46b7e321802ee3e0f8ccae676f0dd",
+        "title": "e.g. Psycroptic \"Ob(Servant)\"",
+        "trackId": "5kiTQa4zZbzWpinynTou1X"
+      },
+      "elementId": "item2951",
+      "href": "https://everynoise.com/engenremap-australianmetal.html"
+    },
+    {
+      "genreName": "cosmic death metal",
+      "positioning": {
+        "top": 10502,
+        "left": 138
+      },
+      "style": {
+        "color": "#e63fab",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4baecc798801c14dee061b04111bfd164c903824",
+        "title": "e.g. Cosmic Putrefaction \"The Acrimonious Darkness\"",
+        "trackId": "2Vam79C7arxbwrpwKMqXh5"
+      },
+      "elementId": "item3750",
+      "href": "https://everynoise.com/engenremap-cosmicdeathmetal.html"
+    }
   ]
 }

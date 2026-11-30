@@ -15,9 +15,44 @@
   },
   "elementId": "item18",
   "href": "https://everynoise.com/artistprofile.html?id=6uLJw2jVWJLmqBwQ7kAWtw",
-  "id": "6uLJw2jVWJLmqBwQ7kAWtw",
+  "spotifyId": "6uLJw2jVWJLmqBwQ7kAWtw",
+  "itunesId": null,
   "genres": [
-    "mapouka",
-    "baoule"
+    {
+      "genreName": "mapouka",
+      "positioning": {
+        "top": 3594,
+        "left": 1171
+      },
+      "style": {
+        "color": "#bb7d14",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8512eb09a3e39498f751e1e857d18663c8a76747",
+        "title": "e.g. Les Youles \"Tou petit\"",
+        "trackId": "5Dc6AdA5ReZ6BsvRRUOwNU"
+      },
+      "elementId": "item5820",
+      "href": "https://everynoise.com/engenremap-mapouka.html"
+    },
+    {
+      "genreName": "baoule",
+      "positioning": {
+        "top": 7447,
+        "left": 1115
+      },
+      "style": {
+        "color": "#bc7910",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/656f211eb9cee9d592bbcbd7abf79bc13fb6ce52",
+        "title": "e.g. Mossia \"Mowa\"",
+        "trackId": "0F0rhZ0PJlUdcsQPSqf3jQ"
+      },
+      "elementId": "item6051",
+      "href": "https://everynoise.com/engenremap-baoule.html"
+    }
   ]
 }

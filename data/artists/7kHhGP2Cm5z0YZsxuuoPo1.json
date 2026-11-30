@@ -15,10 +15,62 @@
   },
   "elementId": "item38",
   "href": "https://everynoise.com/artistprofile.html?id=7kHhGP2Cm5z0YZsxuuoPo1",
-  "id": "7kHhGP2Cm5z0YZsxuuoPo1",
+  "spotifyId": "7kHhGP2Cm5z0YZsxuuoPo1",
+  "itunesId": 4044722,
   "genres": [
-    "choral",
-    "norwegianchoir",
-    "icelandicchoir"
+    {
+      "genreName": "choral",
+      "positioning": {
+        "top": 21864,
+        "left": 147
+      },
+      "style": {
+        "color": "#219f4d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e233d69c5322017aebc4ddcde71260446b41e6d5",
+        "title": "e.g. Stile Antico \"Retire My Soul\"",
+        "trackId": "3Exm7AbsGA7TLRvTjSrnxI"
+      },
+      "elementId": "item2944",
+      "href": "https://everynoise.com/engenremap-choral.html"
+    },
+    {
+      "genreName": "norwegian choir",
+      "positioning": {
+        "top": 21023,
+        "left": 163
+      },
+      "style": {
+        "color": "#2c9f45",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/799a17081639d96fb0870bc7ab9936160354dc7d",
+        "title": "e.g. Den Norske Studentersangforening \"Folkefrelsar (Arr. for Choir by Kim Andre Arnesen)\"",
+        "trackId": "3DiFxOI3qtorV042lFpz25"
+      },
+      "elementId": "item5779",
+      "href": "https://everynoise.com/engenremap-norwegianchoir.html"
+    },
+    {
+      "genreName": "icelandic choir",
+      "positioning": {
+        "top": 20281,
+        "left": 264
+      },
+      "style": {
+        "color": "#36981b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c18e2d9fbae31e1c4df86fc54c8f9391534d27e4",
+        "title": "e.g. Karlakór Reykjavíkur \"Undir Dalanna sól\"",
+        "trackId": "5hmAuY5JF2q1t48JUiWSa0"
+      },
+      "elementId": "item5959",
+      "href": "https://everynoise.com/engenremap-icelandicchoir.html"
+    }
   ]
 }

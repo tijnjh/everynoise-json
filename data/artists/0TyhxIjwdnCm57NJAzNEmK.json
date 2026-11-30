@@ -15,10 +15,62 @@
   },
   "elementId": "item97",
   "href": "https://everynoise.com/artistprofile.html?id=0TyhxIjwdnCm57NJAzNEmK",
-  "id": "0TyhxIjwdnCm57NJAzNEmK",
+  "spotifyId": "0TyhxIjwdnCm57NJAzNEmK",
+  "itunesId": null,
   "genres": [
-    "industrialrock",
-    "industrial",
-    "electroindustrial"
+    {
+      "genreName": "industrial rock",
+      "positioning": {
+        "top": 3390,
+        "left": 508
+      },
+      "style": {
+        "color": "#c16660",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e775a13fabb5c7172b542fe7b7aabd2005c166db",
+        "title": "e.g. KMFDM \"Megalomaniac\"",
+        "trackId": "1d3iQh4fTm5D6iRtgrZPZ9"
+      },
+      "elementId": "item380",
+      "href": "https://everynoise.com/engenremap-industrialrock.html"
+    },
+    {
+      "genreName": "industrial",
+      "positioning": {
+        "top": 6075,
+        "left": 508
+      },
+      "style": {
+        "color": "#ae676c",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/427563d67617ed14441021b41b16e935751aa5f4",
+        "title": "e.g. Throbbing Gristle \"Hamburger Lady - Remastered\"",
+        "trackId": "7eAewwhDIvqRKaIuRp71Sv"
+      },
+      "elementId": "item481",
+      "href": "https://everynoise.com/engenremap-industrial.html"
+    },
+    {
+      "genreName": "electro-industrial",
+      "positioning": {
+        "top": 1593,
+        "left": 646
+      },
+      "style": {
+        "color": "#cf6e6c",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6f63f8569484579e47ba3f479a7b4c71c326c218",
+        "title": "e.g. Decoded Feedback \"Phoenix\"",
+        "trackId": "4PYpMLZwzqJbQBlUrz3j0J"
+      },
+      "elementId": "item2815",
+      "href": "https://everynoise.com/engenremap-electroindustrial.html"
+    }
   ]
 }

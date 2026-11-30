@@ -15,9 +15,44 @@
   },
   "elementId": "item30",
   "href": "https://everynoise.com/artistprofile.html?id=7LNEbd8qrjt24KZR5DjgQk",
-  "id": "7LNEbd8qrjt24KZR5DjgQk",
+  "spotifyId": "7LNEbd8qrjt24KZR5DjgQk",
+  "itunesId": null,
   "genres": [
-    "austrianmetal",
-    "grimdeathmetal"
+    {
+      "genreName": "austrian metal",
+      "positioning": {
+        "top": 6641,
+        "left": 207
+      },
+      "style": {
+        "color": "#d65945",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6c0558eea4f45a6eb4472762e4982bddd86b6140",
+        "title": "e.g. We Blame The Empire \"As I Fall\"",
+        "trackId": "0pgINHDWuYS5pPvYyGUsWA"
+      },
+      "elementId": "item3580",
+      "href": "https://everynoise.com/engenremap-austrianmetal.html"
+    },
+    {
+      "genreName": "grim death metal",
+      "positioning": {
+        "top": 11636,
+        "left": 163
+      },
+      "style": {
+        "color": "#da4294",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1296d849e71f56eae5d6ccbb00e343468e978b52",
+        "title": "e.g. Inverted \"Diabolical Ceremonies\"",
+        "trackId": "596fAyhuQ6qq9sVeBkHARA"
+      },
+      "elementId": "item5663",
+      "href": "https://everynoise.com/engenremap-grimdeathmetal.html"
+    }
   ]
 }

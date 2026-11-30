@@ -15,9 +15,44 @@
   },
   "elementId": "item144",
   "href": "https://everynoise.com/artistprofile.html?id=6qciBbmbIDojePKdKmGtiA",
-  "id": "6qciBbmbIDojePKdKmGtiA",
+  "spotifyId": "6qciBbmbIDojePKdKmGtiA",
+  "itunesId": null,
   "genres": [
-    "melancholia",
-    "etherpop"
+    {
+      "genreName": "melancholia",
+      "positioning": {
+        "top": 13589,
+        "left": 469
+      },
+      "style": {
+        "color": "#729133",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/48a0c49f1b9535c993aa10f214ebff14a3ceaef9",
+        "title": "e.g. Low \"Lullaby\"",
+        "trackId": "1De66xUavye2fNqhCwtgyo"
+      },
+      "elementId": "item211",
+      "href": "https://everynoise.com/engenremap-melancholia.html"
+    },
+    {
+      "genreName": "etherpop",
+      "positioning": {
+        "top": 10398,
+        "left": 512
+      },
+      "style": {
+        "color": "#829239",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0dc5e0eb19be75c6015e5f1fb3db15a6fd115fc5",
+        "title": "e.g. Bat For Lashes \"Daniel\"",
+        "trackId": "5VvsZvy1mwx4teyvI7O9rs"
+      },
+      "elementId": "item610",
+      "href": "https://everynoise.com/engenremap-etherpop.html"
+    }
   ]
 }

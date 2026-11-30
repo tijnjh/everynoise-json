@@ -15,9 +15,44 @@
   },
   "elementId": "item46",
   "href": "https://everynoise.com/artistprofile.html?id=13eicXrnZ97ce6LYVYMz0b",
-  "id": "13eicXrnZ97ce6LYVYMz0b",
+  "spotifyId": "13eicXrnZ97ce6LYVYMz0b",
+  "itunesId": null,
   "genres": [
-    "indiecordoba",
-    "reggaeboliviano"
+    {
+      "genreName": "indie cordoba",
+      "positioning": {
+        "top": 10538,
+        "left": 772
+      },
+      "style": {
+        "color": "#8e9018",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9760dd8c005c6d41e0961177e0a2ca4bfd301a9c",
+        "title": "e.g. TOCH \"Milonga del Mar\"",
+        "trackId": "0ykjgDytqNVP2VXACJR5xr"
+      },
+      "elementId": "item2753",
+      "href": "https://everynoise.com/engenremap-indiecordoba.html"
+    },
+    {
+      "genreName": "reggae boliviano",
+      "positioning": {
+        "top": 5051,
+        "left": 897
+      },
+      "style": {
+        "color": "#b18529",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ebf494b30e6aff36720ad61fb1eaabdf11e94f81",
+        "title": "e.g. Suyana \"Positiva Actitud\"",
+        "trackId": "6F9xxcIdosTJoUd6kRaKVp"
+      },
+      "elementId": "item5403",
+      "href": "https://everynoise.com/engenremap-reggaeboliviano.html"
+    }
   ]
 }

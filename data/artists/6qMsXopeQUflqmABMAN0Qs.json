@@ -15,9 +15,44 @@
   },
   "elementId": "item151",
   "href": "https://everynoise.com/artistprofile.html?id=6qMsXopeQUflqmABMAN0Qs",
-  "id": "6qMsXopeQUflqmABMAN0Qs",
+  "spotifyId": "6qMsXopeQUflqmABMAN0Qs",
+  "itunesId": null,
   "genres": [
-    "easylistening",
-    "lightmusic"
+    {
+      "genreName": "easy listening",
+      "positioning": {
+        "top": 18744,
+        "left": 519
+      },
+      "style": {
+        "color": "#519139",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f82e4e42d99db8c1808469d66b287c3f81dcc63f",
+        "title": "e.g. Percy Faith \"The Song from Moulin Rouge (Alternate Take)\"",
+        "trackId": "1fcGLyglvnCDoaZivomA0H"
+      },
+      "elementId": "item243",
+      "href": "https://everynoise.com/engenremap-easylistening.html"
+    },
+    {
+      "genreName": "light music",
+      "positioning": {
+        "top": 19813,
+        "left": 321
+      },
+      "style": {
+        "color": "#3f97a8",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f34b1ccde0d220653e21bcc960504614ee43505f",
+        "title": "e.g. Ernest Tomlinson \"Little Serenade\"",
+        "trackId": "0gVUeUB3G8BemW1AYxexGM"
+      },
+      "elementId": "item4023",
+      "href": "https://everynoise.com/engenremap-lightmusic.html"
+    }
   ]
 }

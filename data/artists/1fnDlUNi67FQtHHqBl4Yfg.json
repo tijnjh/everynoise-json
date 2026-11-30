@@ -15,9 +15,44 @@
   },
   "elementId": "item31",
   "href": "https://everynoise.com/artistprofile.html?id=1fnDlUNi67FQtHHqBl4Yfg",
-  "id": "1fnDlUNi67FQtHHqBl4Yfg",
+  "spotifyId": "1fnDlUNi67FQtHHqBl4Yfg",
+  "itunesId": null,
   "genres": [
-    "screamo",
-    "northcarolinaemo"
+    {
+      "genreName": "screamo",
+      "positioning": {
+        "top": 6702,
+        "left": 249
+      },
+      "style": {
+        "color": "#d65f17",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5fcd9fee75c15fcc3f4362f651101481f8cae998",
+        "title": "e.g. Scary Kids Scaring Kids \"My Darkest Hour\"",
+        "trackId": "7mV7vI17u8TRVnuE9YwkuY"
+      },
+      "elementId": "item325",
+      "href": "https://everynoise.com/engenremap-screamo.html"
+    },
+    {
+      "genreName": "north carolina emo",
+      "positioning": {
+        "top": 6766,
+        "left": 292
+      },
+      "style": {
+        "color": "#c76d1f",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4aee48c4f736cd237bc86c4b46d0c0fc08b18e8f",
+        "title": "e.g. Condado \"CHERRY GOJO\"",
+        "trackId": "5KyyeuAXoS27JdwMrJc7D5"
+      },
+      "elementId": "item2848",
+      "href": "https://everynoise.com/engenremap-northcarolinaemo.html"
+    }
   ]
 }

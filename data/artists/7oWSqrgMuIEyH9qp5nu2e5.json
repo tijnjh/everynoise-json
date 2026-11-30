@@ -15,10 +15,62 @@
   },
   "elementId": "item7",
   "href": "https://everynoise.com/artistprofile.html?id=7oWSqrgMuIEyH9qp5nu2e5",
-  "id": "7oWSqrgMuIEyH9qp5nu2e5",
+  "spotifyId": "7oWSqrgMuIEyH9qp5nu2e5",
+  "itunesId": 2477772,
   "genres": [
-    "childrensmusic",
-    "childrensfolk",
-    "canadianchildrensmusic"
+    {
+      "genreName": "children's music",
+      "positioning": {
+        "top": 12524,
+        "left": 1066
+      },
+      "style": {
+        "color": "#78920f",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e164782566f1fc73e8b9bf658ad0ae83b2a4a4ea",
+        "title": "e.g. Grover \"Old MacDonald Had a Farm\"",
+        "trackId": "6w9nu3LpQlk1l55WTW4jRh"
+      },
+      "elementId": "item274",
+      "href": "https://everynoise.com/engenremap-childrensmusic.html"
+    },
+    {
+      "genreName": "children's folk",
+      "positioning": {
+        "top": 13844,
+        "left": 1032
+      },
+      "style": {
+        "color": "#62940a",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f9b50fc0d88f0b0ffadb82ecbf516adc271dae74",
+        "title": "e.g. Frances England \"Honey\"",
+        "trackId": "5lLdRp4GpGKAvltZCZ7KRZ"
+      },
+      "elementId": "item1455",
+      "href": "https://everynoise.com/engenremap-childrensfolk.html"
+    },
+    {
+      "genreName": "canadian children's music",
+      "positioning": {
+        "top": 14107,
+        "left": 1062
+      },
+      "style": {
+        "color": "#6a8e06",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/989982b1fc482cdd1b18a323cd618831bbcc315b",
+        "title": "e.g. Raffi \"Baby Beluga\"",
+        "trackId": "7zQFM7bHcyMh4QQFdBkjrE"
+      },
+      "elementId": "item1956",
+      "href": "https://everynoise.com/engenremap-canadianchildrensmusic.html"
+    }
   ]
 }

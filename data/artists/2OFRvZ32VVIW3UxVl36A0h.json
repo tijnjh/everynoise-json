@@ -15,9 +15,44 @@
   },
   "elementId": "item16",
   "href": "https://everynoise.com/artistprofile.html?id=2OFRvZ32VVIW3UxVl36A0h",
-  "id": "2OFRvZ32VVIW3UxVl36A0h",
+  "spotifyId": "2OFRvZ32VVIW3UxVl36A0h",
+  "itunesId": null,
   "genres": [
-    "dutchdeathmetal",
-    "grislydeathmetal"
+    {
+      "genreName": "dutch death metal",
+      "positioning": {
+        "top": 10330,
+        "left": 138
+      },
+      "style": {
+        "color": "#e83e78",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fdb417c8c16a33f19f6e2604fed3955443a2b67b",
+        "title": "e.g. Asphyx \"Deathhammer\"",
+        "trackId": "2ksYrC3madk64jdG4XMt10"
+      },
+      "elementId": "item4778",
+      "href": "https://everynoise.com/engenremap-dutchdeathmetal.html"
+    },
+    {
+      "genreName": "grisly death metal",
+      "positioning": {
+        "top": 8322,
+        "left": 147
+      },
+      "style": {
+        "color": "#e94189",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3d2c5233139e062e98bc25c54c65a9760379d90d",
+        "title": "e.g. Skeletal Remains \"Void of Despair\"",
+        "trackId": "7KfqeyqviGbEwOKDziI4Ay"
+      },
+      "elementId": "item5510",
+      "href": "https://everynoise.com/engenremap-grislydeathmetal.html"
+    }
   ]
 }

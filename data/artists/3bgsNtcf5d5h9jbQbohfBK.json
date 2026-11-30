@@ -15,9 +15,44 @@
   },
   "elementId": "item5",
   "href": "https://everynoise.com/artistprofile.html?id=3bgsNtcf5d5h9jbQbohfBK",
-  "id": "3bgsNtcf5d5h9jbQbohfBK",
+  "spotifyId": "3bgsNtcf5d5h9jbQbohfBK",
+  "itunesId": 15036754,
   "genres": [
-    "spanishrock",
-    "indieextremena"
+    {
+      "genreName": "spanish rock",
+      "positioning": {
+        "top": 7556,
+        "left": 639
+      },
+      "style": {
+        "color": "#a8840b",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f4b7a980c526d552da9d1c6e192b053e3b011d87",
+        "title": "e.g. Pereza \"Princesas\"",
+        "trackId": "3hlWUNjAlbZ6nOjAbrivBv"
+      },
+      "elementId": "item420",
+      "href": "https://everynoise.com/engenremap-spanishrock.html"
+    },
+    {
+      "genreName": "indie extremena",
+      "positioning": {
+        "top": 6358,
+        "left": 512
+      },
+      "style": {
+        "color": "#bf760d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/76d32896255e365def993c8271a99af0e32eb55a",
+        "title": "e.g. Sinkope \"El Carro de la Vida - Versión Acústica\"",
+        "trackId": "7LVBTC1yuwJxoEm9kAyTbl"
+      },
+      "elementId": "item2170",
+      "href": "https://everynoise.com/engenremap-indieextremena.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item77",
   "href": "https://everynoise.com/artistprofile.html?id=3LVrIpoI33HLOMcQlxmIs5",
-  "id": "3LVrIpoI33HLOMcQlxmIs5",
+  "spotifyId": "3LVrIpoI33HLOMcQlxmIs5",
+  "itunesId": null,
   "genres": [
-    "americanmetalcore",
-    "mathcore"
+    {
+      "genreName": "american metalcore",
+      "positioning": {
+        "top": 5085,
+        "left": 225
+      },
+      "style": {
+        "color": "#e55023",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0ffccd1a419d83f193c6f0977620a692d8251a01",
+        "title": "e.g. Speaking With Ghosts \"Faint\"",
+        "trackId": "7CPYzk4nmFyDkKhRUFgUlo"
+      },
+      "elementId": "item850",
+      "href": "https://everynoise.com/engenremap-americanmetalcore.html"
+    },
+    {
+      "genreName": "mathcore",
+      "positioning": {
+        "top": 10477,
+        "left": 181
+      },
+      "style": {
+        "color": "#dd4564",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/085980fbbd0da7b80fa370ddf6dfdce85f08e7af",
+        "title": "e.g. Black Matter Device \"Buckshot Mouthwash\"",
+        "trackId": "1QXMjcNWf8YJUK3p8HtEck"
+      },
+      "elementId": "item2042",
+      "href": "https://everynoise.com/engenremap-mathcore.html"
+    }
   ]
 }

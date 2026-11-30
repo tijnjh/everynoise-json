@@ -15,9 +15,44 @@
   },
   "elementId": "item80",
   "href": "https://everynoise.com/artistprofile.html?id=2svXKZb2XyQHPE89I4GGDA",
-  "id": "2svXKZb2XyQHPE89I4GGDA",
+  "spotifyId": "2svXKZb2XyQHPE89I4GGDA",
+  "itunesId": null,
   "genres": [
-    "tennesseemetal",
-    "atmosphericpostmetal"
+    {
+      "genreName": "tennessee metal",
+      "positioning": {
+        "top": 9267,
+        "left": 196
+      },
+      "style": {
+        "color": "#d55366",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/377266d426c3911b03f7767b73cb7b8c1a387429",
+        "title": "e.g. Whitechapel \"The Saw Is the Law\"",
+        "trackId": "6rLEeo9rNT87t2xHry8xUl"
+      },
+      "elementId": "item3474",
+      "href": "https://everynoise.com/engenremap-tennesseemetal.html"
+    },
+    {
+      "genreName": "atmospheric post-metal",
+      "positioning": {
+        "top": 10806,
+        "left": 167
+      },
+      "style": {
+        "color": "#a972a6",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/01ac8d204ebe7a49a2de1316b4befe868f2a92ad",
+        "title": "e.g. ISIS \"So Did We\"",
+        "trackId": "4o4xa9HE2kvHrcLVSKCtn4"
+      },
+      "elementId": "item3611",
+      "href": "https://everynoise.com/engenremap-atmosphericpostmetal.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item30",
   "href": "https://everynoise.com/artistprofile.html?id=1xl4sy7NZQfzs3g1aRN6rt",
-  "id": "1xl4sy7NZQfzs3g1aRN6rt",
+  "spotifyId": "1xl4sy7NZQfzs3g1aRN6rt",
+  "itunesId": null,
   "genres": [
-    "chineseindie",
-    "southernchinaindie"
+    {
+      "genreName": "chinese indie",
+      "positioning": {
+        "top": 10907,
+        "left": 530
+      },
+      "style": {
+        "color": "#84901a",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/351018fa875b16cc7a377726c753c60fb53b73fa",
+        "title": "e.g. 黃小楨 \"just like you\"",
+        "trackId": "41Rk18JqD8CbBcWM8VH0kk"
+      },
+      "elementId": "item1608",
+      "href": "https://everynoise.com/engenremap-chineseindie.html"
+    },
+    {
+      "genreName": "southern china indie",
+      "positioning": {
+        "top": 7981,
+        "left": 533
+      },
+      "style": {
+        "color": "#9b8b37",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9617c6d782e9b0bf03f941e19802710b93bfa336",
+        "title": "e.g. 声音玩具 \"没有人能够比我们更接近对方\"",
+        "trackId": "1tl8zH0FNS6KsbwoOLWeNi"
+      },
+      "elementId": "item4201",
+      "href": "https://everynoise.com/engenremap-southernchinaindie.html"
+    }
   ]
 }

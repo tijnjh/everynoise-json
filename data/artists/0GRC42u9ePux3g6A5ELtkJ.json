@@ -15,9 +15,44 @@
   },
   "elementId": "item17",
   "href": "https://everynoise.com/artistprofile.html?id=0GRC42u9ePux3g6A5ELtkJ",
-  "id": "0GRC42u9ePux3g6A5ELtkJ",
+  "spotifyId": "0GRC42u9ePux3g6A5ELtkJ",
+  "itunesId": null,
   "genres": [
-    "jackinhouse",
-    "serbianelectronic"
+    {
+      "genreName": "jackin' house",
+      "positioning": {
+        "top": 640,
+        "left": 1296
+      },
+      "style": {
+        "color": "#d4738b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4f0d8dd2279113198344a93cfaea0bdc58cdb007",
+        "title": "e.g. Sammy Deuce \"All I Want - Edit\"",
+        "trackId": "0DcyKoeIQNDCeZfbVmqaOW"
+      },
+      "elementId": "item3257",
+      "href": "https://everynoise.com/engenremap-jackinhouse.html"
+    },
+    {
+      "genreName": "serbian electronic",
+      "positioning": {
+        "top": 395,
+        "left": 1303
+      },
+      "style": {
+        "color": "#c689c5",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/dd2b0398e596751f20f11ba3a7a855430aeb46fd",
+        "title": "e.g. Ilija Djokovic \"Vega\"",
+        "trackId": "7cEbICGWeFyBTmijsRtbjr"
+      },
+      "elementId": "item3873",
+      "href": "https://everynoise.com/engenremap-serbianelectronic.html"
+    }
   ]
 }

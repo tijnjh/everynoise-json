@@ -15,9 +15,44 @@
   },
   "elementId": "item107",
   "href": "https://everynoise.com/artistprofile.html?id=5NE9s37Cih423IW2nvFSrV",
-  "id": "5NE9s37Cih423IW2nvFSrV",
+  "spotifyId": "5NE9s37Cih423IW2nvFSrV",
+  "itunesId": null,
   "genres": [
-    "australianpop",
-    "boypop"
+    {
+      "genreName": "australian pop",
+      "positioning": {
+        "top": 6505,
+        "left": 694
+      },
+      "style": {
+        "color": "#a28910",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/803e0b2d3757f214588df21721da58a8425193b1",
+        "title": "e.g. Vanessa Amorosi \"Absolutely Everybody\"",
+        "trackId": "0DaOFUhUEc416QdUaW9paE"
+      },
+      "elementId": "item173",
+      "href": "https://everynoise.com/engenremap-australianpop.html"
+    },
+    {
+      "genreName": "boy pop",
+      "positioning": {
+        "top": 8546,
+        "left": 777
+      },
+      "style": {
+        "color": "#8f900a",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5adfd6e4c7d62038c7c95d354be1779f7429af7c",
+        "title": "e.g. Straalen McCallum \"Sometimes A Prayer Will Do\"",
+        "trackId": "3YLoxr7MVHTN329ovOgNVl"
+      },
+      "elementId": "item2800",
+      "href": "https://everynoise.com/engenremap-boypop.html"
+    }
   ]
 }

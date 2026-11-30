@@ -15,9 +15,44 @@
   },
   "elementId": "item8",
   "href": "https://everynoise.com/artistprofile.html?id=2wFdMI4XhoSczBqkoLmzrz",
-  "id": "2wFdMI4XhoSczBqkoLmzrz",
+  "spotifyId": "2wFdMI4XhoSczBqkoLmzrz",
+  "itunesId": null,
   "genres": [
-    "musicamaranhense",
-    "coco"
+    {
+      "genreName": "musica maranhense",
+      "positioning": {
+        "top": 11754,
+        "left": 881
+      },
+      "style": {
+        "color": "#9a8704",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/19c63795d18bc5da75eac542f1eb9d2f04020e7c",
+        "title": "e.g. Bumba Boi de Maracanã \"Tempo geral (Guarnecê)\"",
+        "trackId": "7stAk9BOwOBz2hnjTWfWq7"
+      },
+      "elementId": "item2476",
+      "href": "https://everynoise.com/engenremap-musicamaranhense.html"
+    },
+    {
+      "genreName": "coco",
+      "positioning": {
+        "top": 12116,
+        "left": 1030
+      },
+      "style": {
+        "color": "#b07c06",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/81753bb7d5881e0f6dea51bac1c6a3ada7465929",
+        "title": "e.g. Samba de Coco Raizes de Arcoverde \"Godê Pavão\"",
+        "trackId": "5oj2s4QSf9z0lwr4SZEO3p"
+      },
+      "elementId": "item3118",
+      "href": "https://everynoise.com/engenremap-coco.html"
+    }
   ]
 }

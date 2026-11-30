@@ -15,9 +15,44 @@
   },
   "elementId": "item35",
   "href": "https://everynoise.com/artistprofile.html?id=1jBFgqfCh0pz5eNIWFvJGQ",
-  "id": "1jBFgqfCh0pz5eNIWFvJGQ",
+  "spotifyId": "1jBFgqfCh0pz5eNIWFvJGQ",
+  "itunesId": null,
   "genres": [
-    "swedishelectropop",
-    "swedishindierock"
+    {
+      "genreName": "swedish electropop",
+      "positioning": {
+        "top": 3039,
+        "left": 783
+      },
+      "style": {
+        "color": "#af8a30",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e769e43b715b75d65b8a0c6a7bd11369c345b903",
+        "title": "e.g. Little Jinder \"Säg mig var du står\"",
+        "trackId": "492z4HhkIEmaKS7lbXzeDK"
+      },
+      "elementId": "item468",
+      "href": "https://everynoise.com/engenremap-swedishelectropop.html"
+    },
+    {
+      "genreName": "swedish indie rock",
+      "positioning": {
+        "top": 8800,
+        "left": 372
+      },
+      "style": {
+        "color": "#b17b2e",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7f694b866c507d3bb6d237055c246c433d7589f7",
+        "title": "e.g. Broder Daniel \"Shoreline\"",
+        "trackId": "77jVczOFXfbdugN4djsIqs"
+      },
+      "elementId": "item1357",
+      "href": "https://everynoise.com/engenremap-swedishindierock.html"
+    }
   ]
 }

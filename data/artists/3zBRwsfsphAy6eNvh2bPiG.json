@@ -15,10 +15,62 @@
   },
   "elementId": "item105",
   "href": "https://everynoise.com/artistprofile.html?id=3zBRwsfsphAy6eNvh2bPiG",
-  "id": "3zBRwsfsphAy6eNvh2bPiG",
+  "spotifyId": "3zBRwsfsphAy6eNvh2bPiG",
+  "itunesId": 446017087,
   "genres": [
-    "brutaldeathmetal",
-    "slamdeathmetal",
-    "germandeathmetal"
+    {
+      "genreName": "brutal death metal",
+      "positioning": {
+        "top": 10379,
+        "left": 152
+      },
+      "style": {
+        "color": "#eb3986",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4b6ffe8f318788e02298ce9ab71e2b43885e461b",
+        "title": "e.g. Defeated Sanity \"Into The Soil\"",
+        "trackId": "4yT7izc5UroQbDBTvtV0A0"
+      },
+      "elementId": "item1396",
+      "href": "https://everynoise.com/engenremap-brutaldeathmetal.html"
+    },
+    {
+      "genreName": "slam death metal",
+      "positioning": {
+        "top": 9291,
+        "left": 187
+      },
+      "style": {
+        "color": "#e741b5",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c7e28123086215b47180a2becb0f3890ccaa04d0",
+        "title": "e.g. Guttural Corpora Cavernosa \"See You in Disneyland\"",
+        "trackId": "5AzfwGNzOrQhfM1xOntRDY"
+      },
+      "elementId": "item3619",
+      "href": "https://everynoise.com/engenremap-slamdeathmetal.html"
+    },
+    {
+      "genreName": "german death metal",
+      "positioning": {
+        "top": 6579,
+        "left": 176
+      },
+      "style": {
+        "color": "#e64471",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/dc82ba63b9027063f5d392c8fc6ba490e5c26773",
+        "title": "e.g. Deserted Fear \"Reborn Paradise\"",
+        "trackId": "07LT9HPRxaw6ZbkPZ9f4Ti"
+      },
+      "elementId": "item4392",
+      "href": "https://everynoise.com/engenremap-germandeathmetal.html"
+    }
   ]
 }

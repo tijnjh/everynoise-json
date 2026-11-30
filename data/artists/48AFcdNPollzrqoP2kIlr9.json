@@ -15,9 +15,44 @@
   },
   "elementId": "item141",
   "href": "https://everynoise.com/artistprofile.html?id=48AFcdNPollzrqoP2kIlr9",
-  "id": "48AFcdNPollzrqoP2kIlr9",
+  "spotifyId": "48AFcdNPollzrqoP2kIlr9",
+  "itunesId": null,
   "genres": [
-    "vintagejazz",
-    "mansorchestra"
+    {
+      "genreName": "vintage jazz",
+      "positioning": {
+        "top": 20164,
+        "left": 1032
+      },
+      "style": {
+        "color": "#56847a",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/80f8c2ace00bb8b176a78707f0a4690e2d03e65d",
+        "title": "e.g. Aileen Stanley \"My Little Bimbo Down On the Bambo Isle (Recorded August 1920)\"",
+        "trackId": "0pQNrBhxJTO0JEA7JAIJUe"
+      },
+      "elementId": "item2284",
+      "href": "https://everynoise.com/engenremap-vintagejazz.html"
+    },
+    {
+      "genreName": "man's orchestra",
+      "positioning": {
+        "top": 18819,
+        "left": 689
+      },
+      "style": {
+        "color": "#568981",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/72ecc3e688c150592f2fa303e68b0f6741b91b23",
+        "title": "e.g. Percy Faith & His Orchestra \"Rags to Riches\"",
+        "trackId": "5fyquqvQv2slhc5AqzhCWf"
+      },
+      "elementId": "item2828",
+      "href": "https://everynoise.com/engenremap-mansorchestra.html"
+    }
   ]
 }

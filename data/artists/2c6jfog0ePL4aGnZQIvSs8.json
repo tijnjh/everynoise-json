@@ -15,10 +15,62 @@
   },
   "elementId": "item115",
   "href": "https://everynoise.com/artistprofile.html?id=2c6jfog0ePL4aGnZQIvSs8",
-  "id": "2c6jfog0ePL4aGnZQIvSs8",
+  "spotifyId": "2c6jfog0ePL4aGnZQIvSs8",
+  "itunesId": null,
   "genres": [
-    "tolkienmetal",
-    "progressivesludge",
-    "portlandmetal"
+    {
+      "genreName": "tolkien metal",
+      "positioning": {
+        "top": 8074,
+        "left": 142
+      },
+      "style": {
+        "color": "#cf5666",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/21199322e9e7fa6f32d695e925002b4bd0390b83",
+        "title": "e.g. Emyn Muil \"Turin Son of Hurin\"",
+        "trackId": "7L35B0BIyyiMBAUDkifqUX"
+      },
+      "elementId": "item2058",
+      "href": "https://everynoise.com/engenremap-tolkienmetal.html"
+    },
+    {
+      "genreName": "progressive sludge",
+      "positioning": {
+        "top": 9908,
+        "left": 158
+      },
+      "style": {
+        "color": "#c26588",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/725813129dfae3a525feba7ded7bbefbb8b08447",
+        "title": "e.g. Kylesa \"Scapegoat - 2022 Remaster\"",
+        "trackId": "1hxxOv1emWViNUdqB5Uxe4"
+      },
+      "elementId": "item2642",
+      "href": "https://everynoise.com/engenremap-progressivesludge.html"
+    },
+    {
+      "genreName": "portland metal",
+      "positioning": {
+        "top": 10721,
+        "left": 127
+      },
+      "style": {
+        "color": "#d64d7e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fee584db137e244d6a4346346966b7118254b0ec",
+        "title": "e.g. Witch Vomit \"Buried Deep in a Bottomless Grave\"",
+        "trackId": "5w5TLZ5Nk8YZsWRWEmfaoa"
+      },
+      "elementId": "item3836",
+      "href": "https://everynoise.com/engenremap-portlandmetal.html"
+    }
   ]
 }

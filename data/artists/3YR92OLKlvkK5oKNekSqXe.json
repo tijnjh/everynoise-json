@@ -15,9 +15,44 @@
   },
   "elementId": "item33",
   "href": "https://everynoise.com/artistprofile.html?id=3YR92OLKlvkK5oKNekSqXe",
-  "id": "3YR92OLKlvkK5oKNekSqXe",
+  "spotifyId": "3YR92OLKlvkK5oKNekSqXe",
+  "itunesId": 155948,
   "genres": [
-    "yachtrock",
-    "smoothjazz"
+    {
+      "genreName": "yacht rock",
+      "positioning": {
+        "top": 10904,
+        "left": 746
+      },
+      "style": {
+        "color": "#8d8418",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/881049d7c8b8c47468326b0b1a4c57e70ff28944",
+        "title": "e.g. Ambrosia \"Biggest Part of Me\"",
+        "trackId": "6JHXiRD1QjMK1N6AQEnL04"
+      },
+      "elementId": "item155",
+      "href": "https://everynoise.com/engenremap-yachtrock.html"
+    },
+    {
+      "genreName": "smooth jazz",
+      "positioning": {
+        "top": 9768,
+        "left": 931
+      },
+      "style": {
+        "color": "#889075",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0209574123491f729bff409733eafa90a1bcf5e5",
+        "title": "e.g. Joyce Cooling \"Third Wish\"",
+        "trackId": "6nrafhMBvaXH9srTIk5Y6U"
+      },
+      "elementId": "item649",
+      "href": "https://everynoise.com/engenremap-smoothjazz.html"
+    }
   ]
 }

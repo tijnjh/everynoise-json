@@ -15,9 +15,44 @@
   },
   "elementId": "item115",
   "href": "https://everynoise.com/artistprofile.html?id=6U7SNTat6WloKZ9ijdLQ26",
-  "id": "6U7SNTat6WloKZ9ijdLQ26",
+  "spotifyId": "6U7SNTat6WloKZ9ijdLQ26",
+  "itunesId": null,
   "genres": [
-    "vikingmetal",
-    "germanpaganmetal"
+    {
+      "genreName": "viking metal",
+      "positioning": {
+        "top": 6345,
+        "left": 160
+      },
+      "style": {
+        "color": "#dc5853",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f3441c219c3a5bba38565f917c5edb8a62b6b927",
+        "title": "e.g. Thyrfing \"Mjölner\"",
+        "trackId": "7mDMMw3CU4XyZGjfwRizVu"
+      },
+      "elementId": "item1383",
+      "href": "https://everynoise.com/engenremap-vikingmetal.html"
+    },
+    {
+      "genreName": "german pagan metal",
+      "positioning": {
+        "top": 5814,
+        "left": 147
+      },
+      "style": {
+        "color": "#dd5460",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4947110383c558fd6dd3f5e416e97866d77d34fb",
+        "title": "e.g. Gernotshagen \"Blinde Wut\"",
+        "trackId": "5dKLPDmX4yooG1qkU8IhGT"
+      },
+      "elementId": "item4007",
+      "href": "https://everynoise.com/engenremap-germanpaganmetal.html"
+    }
   ]
 }

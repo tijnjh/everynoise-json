@@ -15,9 +15,44 @@
   },
   "elementId": "item54",
   "href": "https://everynoise.com/artistprofile.html?id=0X79vh4a1pFyPKqDyeFKXx",
-  "id": "0X79vh4a1pFyPKqDyeFKXx",
+  "spotifyId": "0X79vh4a1pFyPKqDyeFKXx",
+  "itunesId": null,
   "genres": [
-    "indieemo",
-    "louisvilleunderground"
+    {
+      "genreName": "indie emo",
+      "positioning": {
+        "top": 8812,
+        "left": 497
+      },
+      "style": {
+        "color": "#bd704b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/dd07d30bcf17f694ade87641f277b2f743c88e08",
+        "title": "e.g. Nuzzle \"The Sorting That Evens Things Out\"",
+        "trackId": "1Z1O0hbJ8s7A5I3gDkooqY"
+      },
+      "elementId": "item3219",
+      "href": "https://everynoise.com/engenremap-indieemo.html"
+    },
+    {
+      "genreName": "louisville underground",
+      "positioning": {
+        "top": 11820,
+        "left": 484
+      },
+      "style": {
+        "color": "#b26961",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e03929adce0bbd625a2b1288edfe4e80d9820d71",
+        "title": "e.g. Rodan \"Bible Silver Corner\"",
+        "trackId": "2hnrhnMJDOTicuXZdDeWyY"
+      },
+      "elementId": "item4611",
+      "href": "https://everynoise.com/engenremap-louisvilleunderground.html"
+    }
   ]
 }

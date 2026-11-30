@@ -15,9 +15,44 @@
   },
   "elementId": "item57",
   "href": "https://everynoise.com/artistprofile.html?id=15ZPKVTqD5FD3P7n3m04KX",
-  "id": "15ZPKVTqD5FD3P7n3m04KX",
+  "spotifyId": "15ZPKVTqD5FD3P7n3m04KX",
+  "itunesId": null,
   "genres": [
-    "spanishmetal",
-    "spanishprog"
+    {
+      "genreName": "spanish metal",
+      "positioning": {
+        "top": 5940,
+        "left": 283
+      },
+      "style": {
+        "color": "#d7621d",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1040c4f003ddf0325ca6a7aaf079329fc45d4df5",
+        "title": "e.g. Sylvania \"Vivo en tu Memoria\"",
+        "trackId": "2GtR4SAXYT3hexO0TxJza2"
+      },
+      "elementId": "item1156",
+      "href": "https://everynoise.com/engenremap-spanishmetal.html"
+    },
+    {
+      "genreName": "spanish prog",
+      "positioning": {
+        "top": 13096,
+        "left": 479
+      },
+      "style": {
+        "color": "#9d8024",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d85d0f922473f49ea29141f0bf8f8aa0936ed0ad",
+        "title": "e.g. Gualberto \"Terraplén (feat. Enrique Morente)\"",
+        "trackId": "7oiMqZxCPoejdiNICTXOP8"
+      },
+      "elementId": "item3948",
+      "href": "https://everynoise.com/engenremap-spanishprog.html"
+    }
   ]
 }

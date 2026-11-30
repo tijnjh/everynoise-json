@@ -15,9 +15,44 @@
   },
   "elementId": "item144",
   "href": "https://everynoise.com/artistprofile.html?id=1sezwqaPBzlygtIlbnZ2kF",
-  "id": "1sezwqaPBzlygtIlbnZ2kF",
+  "spotifyId": "1sezwqaPBzlygtIlbnZ2kF",
+  "itunesId": null,
   "genres": [
-    "christianmusic",
-    "christianindie"
+    {
+      "genreName": "christian music",
+      "positioning": {
+        "top": 7136,
+        "left": 360
+      },
+      "style": {
+        "color": "#9f880d",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/68fdd2da7c8277320984e9397a7810dbebe5c23c",
+        "title": "e.g. Brandon Heath \"See Me Through It\"",
+        "trackId": "6ymBqDImXK5whaMxqynqX8"
+      },
+      "elementId": "item175",
+      "href": "https://everynoise.com/engenremap-christianmusic.html"
+    },
+    {
+      "genreName": "christian indie",
+      "positioning": {
+        "top": 11404,
+        "left": 439
+      },
+      "style": {
+        "color": "#7f940f",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e1331b07a34d5b2d82f11c611ab4afc6fae0302f",
+        "title": "e.g. John Lucas \"Time\"",
+        "trackId": "7A0KE0lgddnjGIOry9AjOT"
+      },
+      "elementId": "item780",
+      "href": "https://everynoise.com/engenremap-christianindie.html"
+    }
   ]
 }

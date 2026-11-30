@@ -15,9 +15,44 @@
   },
   "elementId": "item59",
   "href": "https://everynoise.com/artistprofile.html?id=4aglyvdJ7ApTfDC6aQ2LFf",
-  "id": "4aglyvdJ7ApTfDC6aQ2LFf",
+  "spotifyId": "4aglyvdJ7ApTfDC6aQ2LFf",
+  "itunesId": null,
   "genres": [
-    "deathgrind",
-    "grindcore"
+    {
+      "genreName": "deathgrind",
+      "positioning": {
+        "top": 10746,
+        "left": 136
+      },
+      "style": {
+        "color": "#e83381",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/91125255844f723b39e15aeaf60028430998f7d3",
+        "title": "e.g. Exhumed \"Necromaniac\"",
+        "trackId": "6E3CfnXv6GKVC9rBfGptp6"
+      },
+      "elementId": "item1744",
+      "href": "https://everynoise.com/engenremap-deathgrind.html"
+    },
+    {
+      "genreName": "grindcore",
+      "positioning": {
+        "top": 11319,
+        "left": 113
+      },
+      "style": {
+        "color": "#e72a8f",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e71c0f550ab39af146b0e712015d6e271e610a6d",
+        "title": "e.g. Phobia \"Beer, Bitches And Bulletbelts\"",
+        "trackId": "3z3iDXfzlPPFuHdmnxNiVJ"
+      },
+      "elementId": "item2407",
+      "href": "https://everynoise.com/engenremap-grindcore.html"
+    }
   ]
 }

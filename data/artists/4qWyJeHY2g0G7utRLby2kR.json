@@ -15,10 +15,62 @@
   },
   "elementId": "item25",
   "href": "https://everynoise.com/artistprofile.html?id=4qWyJeHY2g0G7utRLby2kR",
-  "id": "4qWyJeHY2g0G7utRLby2kR",
+  "spotifyId": "4qWyJeHY2g0G7utRLby2kR",
+  "itunesId": 343545376,
   "genres": [
-    "russianmetal",
-    "russianmetalcore",
-    "cybermetal"
+    {
+      "genreName": "russian metal",
+      "positioning": {
+        "top": 6149,
+        "left": 249
+      },
+      "style": {
+        "color": "#d16931",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b0280f682d6d9fcf264495bf850dce4f6ecf763f",
+        "title": "e.g. Артерия \"Один на один\"",
+        "trackId": "0QB5TnQBaEVLu7GGeCactC"
+      },
+      "elementId": "item1978",
+      "href": "https://everynoise.com/engenremap-russianmetal.html"
+    },
+    {
+      "genreName": "russian metalcore",
+      "positioning": {
+        "top": 4471,
+        "left": 234
+      },
+      "style": {
+        "color": "#e65a32",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ba60aec68f2f92ef6641e0ab7a901908afb6d28e",
+        "title": "e.g. Ауткаст \"Smack My Bitch Up\"",
+        "trackId": "5MmNRU4J5GzSkqUWHPtfYk"
+      },
+      "elementId": "item2748",
+      "href": "https://everynoise.com/engenremap-russianmetalcore.html"
+    },
+    {
+      "genreName": "cyber metal",
+      "positioning": {
+        "top": 2878,
+        "left": 216
+      },
+      "style": {
+        "color": "#e75747",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d7ac1613356dd328bfb551a086b10108ec8b58c1",
+        "title": "e.g. Sybreed \"Doomsday Party\"",
+        "trackId": "6VvmZqYbfJlO9RhKt3KfTF"
+      },
+      "elementId": "item3329",
+      "href": "https://everynoise.com/engenremap-cybermetal.html"
+    }
   ]
 }

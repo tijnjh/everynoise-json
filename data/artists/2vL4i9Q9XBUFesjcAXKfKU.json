@@ -15,9 +15,44 @@
   },
   "elementId": "item42",
   "href": "https://everynoise.com/artistprofile.html?id=2vL4i9Q9XBUFesjcAXKfKU",
-  "id": "2vL4i9Q9XBUFesjcAXKfKU",
+  "spotifyId": "2vL4i9Q9XBUFesjcAXKfKU",
+  "itunesId": null,
   "genres": [
-    "malaysianmandopop",
-    "chinesedramaost"
+    {
+      "genreName": "malaysian mandopop",
+      "positioning": {
+        "top": 11569,
+        "left": 588
+      },
+      "style": {
+        "color": "#839604",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/20f156e7aeb26b2903ac651be52b4411d2a5ae5e",
+        "title": "e.g. Victor Wong \"我以為\"",
+        "trackId": "6odiUPjUgSSdqTJEcF9uEs"
+      },
+      "elementId": "item1699",
+      "href": "https://everynoise.com/engenremap-malaysianmandopop.html"
+    },
+    {
+      "genreName": "chinese drama ost",
+      "positioning": {
+        "top": 10919,
+        "left": 540
+      },
+      "style": {
+        "color": "#7c9a2e",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/33bfb89547338e3f95579ad154817792de3793ae",
+        "title": "e.g. 叶炫清 \"归去来兮 - 网剧《双世宠妃2》主题曲\"",
+        "trackId": "1nxq1mZ8No27L4e5BAMrE3"
+      },
+      "elementId": "item2634",
+      "href": "https://everynoise.com/engenremap-chinesedramaost.html"
+    }
   ]
 }

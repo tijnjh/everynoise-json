@@ -15,9 +15,44 @@
   },
   "elementId": "item172",
   "href": "https://everynoise.com/artistprofile.html?id=7rctdm3Mx6mTUuoQukPzHM",
-  "id": "7rctdm3Mx6mTUuoQukPzHM",
+  "spotifyId": "7rctdm3Mx6mTUuoQukPzHM",
+  "itunesId": 17383833,
   "genres": [
-    "classicschlager",
-    "ostschlager"
+    {
+      "genreName": "classic schlager",
+      "positioning": {
+        "top": 10462,
+        "left": 686
+      },
+      "style": {
+        "color": "#9e8406",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b80181e4f53b820b7110a1a96bbc1667a9d1b0ed",
+        "title": "e.g. Katja Ebstein \"Wunder gibt es immer wieder\"",
+        "trackId": "68pun2nSn33MONTnLYKgpm"
+      },
+      "elementId": "item682",
+      "href": "https://everynoise.com/engenremap-classicschlager.html"
+    },
+    {
+      "genreName": "ostschlager",
+      "positioning": {
+        "top": 14860,
+        "left": 609
+      },
+      "style": {
+        "color": "#818d04",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b97a834ddb781251623c5c11cb058afc28c98b3a",
+        "title": "e.g. Andreas Holm \"Morgenrot - Abendrot\"",
+        "trackId": "62DntWgXDbB1fFBOqnSJg1"
+      },
+      "elementId": "item4806",
+      "href": "https://everynoise.com/engenremap-ostschlager.html"
+    }
   ]
 }

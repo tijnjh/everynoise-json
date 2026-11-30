@@ -15,9 +15,44 @@
   },
   "elementId": "item60",
   "href": "https://everynoise.com/artistprofile.html?id=1u7EB7U6Qs5RJK0hQJrfCn",
-  "id": "1u7EB7U6Qs5RJK0hQJrfCn",
+  "spotifyId": "1u7EB7U6Qs5RJK0hQJrfCn",
+  "itunesId": null,
   "genres": [
-    "mathcore",
-    "edinburghmetal"
+    {
+      "genreName": "mathcore",
+      "positioning": {
+        "top": 10477,
+        "left": 181
+      },
+      "style": {
+        "color": "#dd4564",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/085980fbbd0da7b80fa370ddf6dfdce85f08e7af",
+        "title": "e.g. Black Matter Device \"Buckshot Mouthwash\"",
+        "trackId": "1QXMjcNWf8YJUK3p8HtEck"
+      },
+      "elementId": "item2042",
+      "href": "https://everynoise.com/engenremap-mathcore.html"
+    },
+    {
+      "genreName": "edinburgh metal",
+      "positioning": {
+        "top": 9352,
+        "left": 178
+      },
+      "style": {
+        "color": "#d5576d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9f7361b225fee282f4238294bbe2686851f7eecd",
+        "title": "e.g. Dog Tired \"Eyes of the Divine\"",
+        "trackId": "3Y8OGYaOUoI2eTst1ISLmD"
+      },
+      "elementId": "item5764",
+      "href": "https://everynoise.com/engenremap-edinburghmetal.html"
+    }
   ]
 }

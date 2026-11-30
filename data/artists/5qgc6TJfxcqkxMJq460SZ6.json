@@ -15,9 +15,44 @@
   },
   "elementId": "item10",
   "href": "https://everynoise.com/artistprofile.html?id=5qgc6TJfxcqkxMJq460SZ6",
-  "id": "5qgc6TJfxcqkxMJq460SZ6",
+  "spotifyId": "5qgc6TJfxcqkxMJq460SZ6",
+  "itunesId": null,
   "genres": [
-    "thaifolkrock",
-    "thaifolkpop"
+    {
+      "genreName": "thai folk rock",
+      "positioning": {
+        "top": 7411,
+        "left": 686
+      },
+      "style": {
+        "color": "#9c8c06",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5a4dcce21e9e026f04751d59c62447a53803206f",
+        "title": "e.g. San Nakar \"ไม่มีอะไรจะคุยกับเธอ\"",
+        "trackId": "2YCiuFQumytPfSkdT38cSq"
+      },
+      "elementId": "item1754",
+      "href": "https://everynoise.com/engenremap-thaifolkrock.html"
+    },
+    {
+      "genreName": "thai folk pop",
+      "positioning": {
+        "top": 9945,
+        "left": 694
+      },
+      "style": {
+        "color": "#8e9605",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/02ad90a673ca93c8f26951876171e680502c1469",
+        "title": "e.g. Kantong Tungngern \"เคิงใจ\"",
+        "trackId": "71TT4blQ9rZ31qNlD0E3wn"
+      },
+      "elementId": "item2029",
+      "href": "https://everynoise.com/engenremap-thaifolkpop.html"
+    }
   ]
 }

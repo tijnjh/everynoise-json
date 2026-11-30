@@ -15,9 +15,44 @@
   },
   "elementId": "item214",
   "href": "https://everynoise.com/artistprofile.html?id=60f431EIEmwOfJJOJhdyQR",
-  "id": "60f431EIEmwOfJJOJhdyQR",
+  "spotifyId": "60f431EIEmwOfJJOJhdyQR",
+  "itunesId": 119222928,
   "genres": [
-    "filmi",
-    "marathitraditional"
+    {
+      "genreName": "filmi",
+      "positioning": {
+        "top": 15070,
+        "left": 772
+      },
+      "style": {
+        "color": "#8b8719",
+        "fontSize": "124%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2fae1d6e0e7a0c6ffdeb22472b8df6ddc9cef296",
+        "title": "e.g. Kavita Krishnamurthy \"Koi Mil Gaya\"",
+        "trackId": "5L9fLNHSj5SuGvJRljdWJb"
+      },
+      "elementId": "item15",
+      "href": "https://everynoise.com/engenremap-filmi.html"
+    },
+    {
+      "genreName": "marathi traditional",
+      "positioning": {
+        "top": 15851,
+        "left": 824
+      },
+      "style": {
+        "color": "#89822d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/dabdf0bcc228415a29c1741ff6b23f1846b5c642",
+        "title": "e.g. Vasantrao Deshpande \"Pratham Tula Vandito\"",
+        "trackId": "2gLpBn4nscBGaPwOtMsNQ2"
+      },
+      "elementId": "item2830",
+      "href": "https://everynoise.com/engenremap-marathitraditional.html"
+    }
   ]
 }

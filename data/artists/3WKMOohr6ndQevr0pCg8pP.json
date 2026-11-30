@@ -15,9 +15,44 @@
   },
   "elementId": "item121",
   "href": "https://everynoise.com/artistprofile.html?id=3WKMOohr6ndQevr0pCg8pP",
-  "id": "3WKMOohr6ndQevr0pCg8pP",
+  "spotifyId": "3WKMOohr6ndQevr0pCg8pP",
+  "itunesId": null,
   "genres": [
-    "chicagorap",
-    "undergroundrap"
+    {
+      "genreName": "chicago rap",
+      "positioning": {
+        "top": 6791,
+        "left": 1011
+      },
+      "style": {
+        "color": "#a58d08",
+        "fontSize": "114%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5e37e03c759ee2aecb93090018eb90aa9e2efb3d",
+        "title": "e.g. Edai \"War\"",
+        "trackId": "3I7TyZyuculDUCCe57K41z"
+      },
+      "elementId": "item71",
+      "href": "https://everynoise.com/engenremap-chicagorap.html"
+    },
+    {
+      "genreName": "underground rap",
+      "positioning": {
+        "top": 10345,
+        "left": 1017
+      },
+      "style": {
+        "color": "#b5771d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7df8083698f6ad4c2e6140392556a780ce2cf44b",
+        "title": "e.g. Sandpeople \"Face in the Clouds\"",
+        "trackId": "1NnQt95hx466iNuoj4KCRM"
+      },
+      "elementId": "item2781",
+      "href": "https://everynoise.com/engenremap-undergroundrap.html"
+    }
   ]
 }

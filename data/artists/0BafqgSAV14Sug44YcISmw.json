@@ -15,9 +15,44 @@
   },
   "elementId": "item160",
   "href": "https://everynoise.com/artistprofile.html?id=0BafqgSAV14Sug44YcISmw",
-  "id": "0BafqgSAV14Sug44YcISmw",
+  "spotifyId": "0BafqgSAV14Sug44YcISmw",
+  "itunesId": 406641231,
   "genres": [
-    "guineanpop",
-    "westafricanjazz"
+    {
+      "genreName": "guinean pop",
+      "positioning": {
+        "top": 12029,
+        "left": 1021
+      },
+      "style": {
+        "color": "#b6890d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/da0e828ab6cd3e042fb0021c81ba01a9303f432a",
+        "title": "e.g. Petit Kandia \"à l'ombre des baobabs\"",
+        "trackId": "6g0qPAjmJqMeMbbq3v0WeQ"
+      },
+      "elementId": "item3427",
+      "href": "https://everynoise.com/engenremap-guineanpop.html"
+    },
+    {
+      "genreName": "west african jazz",
+      "positioning": {
+        "top": 14045,
+        "left": 947
+      },
+      "style": {
+        "color": "#9e8b24",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f1b7dad37fd2be9c124ff7ee8c4114267221bd5f",
+        "title": "e.g. Horoya Band \"WèRè WèRè\"",
+        "trackId": "7ggJos2ObwOMqN7NbhCpLs"
+      },
+      "elementId": "item3877",
+      "href": "https://everynoise.com/engenremap-westafricanjazz.html"
+    }
   ]
 }

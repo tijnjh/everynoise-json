@@ -15,9 +15,44 @@
   },
   "elementId": "item24",
   "href": "https://everynoise.com/artistprofile.html?id=5Kq5O98jVKPRJgmdgOl20W",
-  "id": "5Kq5O98jVKPRJgmdgOl20W",
+  "spotifyId": "5Kq5O98jVKPRJgmdgOl20W",
+  "itunesId": null,
   "genres": [
-    "singaporeanmetal",
-    "lioncityhardcore"
+    {
+      "genreName": "singaporean metal",
+      "positioning": {
+        "top": 10904,
+        "left": 176
+      },
+      "style": {
+        "color": "#e33964",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/be46828388119d4de8f73b8353b5cf4e6e36d67e",
+        "title": "e.g. Wormrot \"Voiceless Choir\"",
+        "trackId": "2eouTbMFI4IiD08UmxKbNY"
+      },
+      "elementId": "item5445",
+      "href": "https://everynoise.com/engenremap-singaporeanmetal.html"
+    },
+    {
+      "genreName": "lion city hardcore",
+      "positioning": {
+        "top": 6790,
+        "left": 223
+      },
+      "style": {
+        "color": "#e05629",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/28a8993779ae438c900a26b2f0921d1c815b50b8",
+        "title": "e.g. Losing End \"In My Head\"",
+        "trackId": "1qGhtzZcEinOMM6xjr4sSN"
+      },
+      "elementId": "item5998",
+      "href": "https://everynoise.com/engenremap-lioncityhardcore.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item32",
   "href": "https://everynoise.com/artistprofile.html?id=7L4QbusVfrNYUiDqjWAAgD",
-  "id": "7L4QbusVfrNYUiDqjWAAgD",
+  "spotifyId": "7L4QbusVfrNYUiDqjWAAgD",
+  "itunesId": null,
   "genres": [
-    "chicagoindie",
-    "indiefuzzpop"
+    {
+      "genreName": "chicago indie",
+      "positioning": {
+        "top": 11527,
+        "left": 517
+      },
+      "style": {
+        "color": "#9a8135",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/997436e511c40119ff2c16659261d576dfcb6e62",
+        "title": "e.g. Wilco \"Jesus, Etc. - 2022 Remaster\"",
+        "trackId": "5JuYLzlxsSewBjO4v9a04U"
+      },
+      "elementId": "item801",
+      "href": "https://everynoise.com/engenremap-chicagoindie.html"
+    },
+    {
+      "genreName": "indie fuzzpop",
+      "positioning": {
+        "top": 9701,
+        "left": 537
+      },
+      "style": {
+        "color": "#998a30",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ddcefa116078f4df6dcf79236c4108963618a509",
+        "title": "e.g. The Just Joans \"What Do We Do Now?\"",
+        "trackId": "2tFIOBROA6R4rIsnWi0MyA"
+      },
+      "elementId": "item5236",
+      "href": "https://everynoise.com/engenremap-indiefuzzpop.html"
+    }
   ]
 }

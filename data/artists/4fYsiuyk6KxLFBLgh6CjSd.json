@@ -15,10 +15,62 @@
   },
   "elementId": "item152",
   "href": "https://everynoise.com/artistprofile.html?id=4fYsiuyk6KxLFBLgh6CjSd",
-  "id": "4fYsiuyk6KxLFBLgh6CjSd",
+  "spotifyId": "4fYsiuyk6KxLFBLgh6CjSd",
+  "itunesId": null,
   "genres": [
-    "symphonicdeathmetal",
-    "symphonicmelodicdeathmetal",
-    "cypriotmetal"
+    {
+      "genreName": "symphonic death metal",
+      "positioning": {
+        "top": 6260,
+        "left": 138
+      },
+      "style": {
+        "color": "#d75a65",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2ef2033513fc3393b39412ca3c27b503c8187eca",
+        "title": "e.g. Shade Empire \"Anti-Life Saviour\"",
+        "trackId": "6ZLvGsqHR5C5K230eFXDkb"
+      },
+      "elementId": "item3024",
+      "href": "https://everynoise.com/engenremap-symphonicdeathmetal.html"
+    },
+    {
+      "genreName": "symphonic melodic death metal",
+      "positioning": {
+        "top": 4746,
+        "left": 117
+      },
+      "style": {
+        "color": "#e05752",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/276ce294594d368f2d1579a5ef027659459467fd",
+        "title": "e.g. Brymir \"Wings of Fire\"",
+        "trackId": "56RoXmDGbC8YhSBdyRCzNn"
+      },
+      "elementId": "item4868",
+      "href": "https://everynoise.com/engenremap-symphonicmelodicdeathmetal.html"
+    },
+    {
+      "genreName": "cypriot metal",
+      "positioning": {
+        "top": 6505,
+        "left": 190
+      },
+      "style": {
+        "color": "#dc5e40",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b361b0d2d3365827ece3a83b4998bd6adf9f713c",
+        "title": "e.g. Zivanished \"Oi Oi Oi\"",
+        "trackId": "3Y4I7Y2zBgjQWWZQy6M0aU"
+      },
+      "elementId": "item6157",
+      "href": "https://everynoise.com/engenremap-cypriotmetal.html"
+    }
   ]
 }

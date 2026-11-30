@@ -15,9 +15,44 @@
   },
   "elementId": "item8",
   "href": "https://everynoise.com/artistprofile.html?id=64WsK4rMjSwnyuzTPFHVH4",
-  "id": "64WsK4rMjSwnyuzTPFHVH4",
+  "spotifyId": "64WsK4rMjSwnyuzTPFHVH4",
+  "itunesId": null,
   "genres": [
-    "swedishindierock",
-    "swedishamericana"
+    {
+      "genreName": "swedish indie rock",
+      "positioning": {
+        "top": 8800,
+        "left": 372
+      },
+      "style": {
+        "color": "#b17b2e",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7f694b866c507d3bb6d237055c246c433d7589f7",
+        "title": "e.g. Broder Daniel \"Shoreline\"",
+        "trackId": "77jVczOFXfbdugN4djsIqs"
+      },
+      "elementId": "item1357",
+      "href": "https://everynoise.com/engenremap-swedishindierock.html"
+    },
+    {
+      "genreName": "swedish americana",
+      "positioning": {
+        "top": 14020,
+        "left": 479
+      },
+      "style": {
+        "color": "#76951b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/940b47ac359f1be27a841f244fdb73ed9e910d1f",
+        "title": "e.g. Christian Kjellvander \"Disgust for the Poor\"",
+        "trackId": "7xU5i6qt7niIoGyB62rlg7"
+      },
+      "elementId": "item1888",
+      "href": "https://everynoise.com/engenremap-swedishamericana.html"
+    }
   ]
 }

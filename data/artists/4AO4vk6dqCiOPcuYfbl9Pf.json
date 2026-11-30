@@ -15,10 +15,62 @@
   },
   "elementId": "item125",
   "href": "https://everynoise.com/artistprofile.html?id=4AO4vk6dqCiOPcuYfbl9Pf",
-  "id": "4AO4vk6dqCiOPcuYfbl9Pf",
+  "spotifyId": "4AO4vk6dqCiOPcuYfbl9Pf",
+  "itunesId": null,
   "genres": [
-    "banjo",
-    "traditionalcountry",
-    "traditionalfolk"
+    {
+      "genreName": "banjo",
+      "positioning": {
+        "top": 16318,
+        "left": 885
+      },
+      "style": {
+        "color": "#709231",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7dc20a1799c5603653180febde3b68c49a1104e2",
+        "title": "e.g. J.D. Crowe & The New South \"Old Home Place\"",
+        "trackId": "4JQYyvk9dOqYNTyBzUoPxU"
+      },
+      "elementId": "item1851",
+      "href": "https://everynoise.com/engenremap-banjo.html"
+    },
+    {
+      "genreName": "traditional country",
+      "positioning": {
+        "top": 17926,
+        "left": 901
+      },
+      "style": {
+        "color": "#539411",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e65d9d027f74707829b248443bc657a716b232ef",
+        "title": "e.g. Roy Acuff \"Wabash Cannonball\"",
+        "trackId": "5RKPe1oN9lGayUCKn00fYi"
+      },
+      "elementId": "item1961",
+      "href": "https://everynoise.com/engenremap-traditionalcountry.html"
+    },
+    {
+      "genreName": "traditional folk",
+      "positioning": {
+        "top": 19930,
+        "left": 994
+      },
+      "style": {
+        "color": "#4c9821",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/897b8435b5ab05c4d93e07292f9e67c6ccc33476",
+        "title": "e.g. Hobart Smith \"Railroad Bill - Remastered\"",
+        "trackId": "1sDQzMh0QhLtyMyIWYkdyM"
+      },
+      "elementId": "item3101",
+      "href": "https://everynoise.com/engenremap-traditionalfolk.html"
+    }
   ]
 }

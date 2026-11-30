@@ -15,10 +15,62 @@
   },
   "elementId": "item28",
   "href": "https://everynoise.com/artistprofile.html?id=4rMUtWPGbE6waga7PQO0oQ",
-  "id": "4rMUtWPGbE6waga7PQO0oQ",
+  "spotifyId": "4rMUtWPGbE6waga7PQO0oQ",
+  "itunesId": null,
   "genres": [
-    "funkrock",
-    "jamband",
-    "neworleansfunk"
+    {
+      "genreName": "funk rock",
+      "positioning": {
+        "top": 7236,
+        "left": 774
+      },
+      "style": {
+        "color": "#b96925",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/32eb8ce9e7c32c8a90cc356ef418f4ccc4206d12",
+        "title": "e.g. Primus \"Jerry Was A Race Car Driver\"",
+        "trackId": "19C0LKY3DCcQtuviPJNy5d"
+      },
+      "elementId": "item242",
+      "href": "https://everynoise.com/engenremap-funkrock.html"
+    },
+    {
+      "genreName": "jam band",
+      "positioning": {
+        "top": 12961,
+        "left": 677
+      },
+      "style": {
+        "color": "#9c7d3a",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/200e9d6f400bb3bbd51f880d78a7705b38ffbac6",
+        "title": "e.g. moe. \"In A Big Country\"",
+        "trackId": "11WtZDdbNlLxLyMo9xozCb"
+      },
+      "elementId": "item566",
+      "href": "https://everynoise.com/engenremap-jamband.html"
+    },
+    {
+      "genreName": "new orleans funk",
+      "positioning": {
+        "top": 13286,
+        "left": 1021
+      },
+      "style": {
+        "color": "#9c7a29",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9509828644ede54b249d646c268df28db26f413d",
+        "title": "e.g. The Dirty Dozen Brass Band \"It's All Over Now\"",
+        "trackId": "5gIq1Qkrdw5bMbLGeaYw0q"
+      },
+      "elementId": "item2869",
+      "href": "https://everynoise.com/engenremap-neworleansfunk.html"
+    }
   ]
 }

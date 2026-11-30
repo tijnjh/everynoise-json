@@ -15,9 +15,44 @@
   },
   "elementId": "item13",
   "href": "https://everynoise.com/artistprofile.html?id=34pslHUmJcR1jUeI7gvOOG",
-  "id": "34pslHUmJcR1jUeI7gvOOG",
+  "spotifyId": "34pslHUmJcR1jUeI7gvOOG",
+  "itunesId": null,
   "genres": [
-    "deathnroll",
-    "belgianmetal"
+    {
+      "genreName": "death 'n' roll",
+      "positioning": {
+        "top": 10073,
+        "left": 176
+      },
+      "style": {
+        "color": "#e6476d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a36f77a328283e31661517f2a2784bb10ed76ac2",
+        "title": "e.g. Entombed \"Wolverine Blues\"",
+        "trackId": "6WBdwdLLif4kuG3s6ot8uB"
+      },
+      "elementId": "item3672",
+      "href": "https://everynoise.com/engenremap-deathnroll.html"
+    },
+    {
+      "genreName": "belgian metal",
+      "positioning": {
+        "top": 8197,
+        "left": 174
+      },
+      "style": {
+        "color": "#db5059",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/102295f7c5e91caf2da6f8300e6c841a19cec97b",
+        "title": "e.g. STAKE \"Dickhead\"",
+        "trackId": "34uwL0ulkK25wNFeilwXYa"
+      },
+      "elementId": "item3720",
+      "href": "https://everynoise.com/engenremap-belgianmetal.html"
+    }
   ]
 }

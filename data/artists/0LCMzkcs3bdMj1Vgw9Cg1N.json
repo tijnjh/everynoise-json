@@ -15,9 +15,44 @@
   },
   "elementId": "item81",
   "href": "https://everynoise.com/artistprofile.html?id=0LCMzkcs3bdMj1Vgw9Cg1N",
-  "id": "0LCMzkcs3bdMj1Vgw9Cg1N",
+  "spotifyId": "0LCMzkcs3bdMj1Vgw9Cg1N",
+  "itunesId": null,
   "genres": [
-    "sludgemetal",
-    "dubmetal"
+    {
+      "genreName": "sludge metal",
+      "positioning": {
+        "top": 11453,
+        "left": 163
+      },
+      "style": {
+        "color": "#c65d81",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2a89131aa28a33bffc4ce606d3ee7a44ca001b84",
+        "title": "e.g. High On Fire \"Snakes For The Divine\"",
+        "trackId": "4pFVqSDtIfdQGdPRImBbfN"
+      },
+      "elementId": "item1354",
+      "href": "https://everynoise.com/engenremap-sludgemetal.html"
+    },
+    {
+      "genreName": "dub metal",
+      "positioning": {
+        "top": 8644,
+        "left": 335
+      },
+      "style": {
+        "color": "#a76ca4",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a8e1e30fdae0dc29ecd35f1fb539335c2c12083e",
+        "title": "e.g. Scorn \"Exodus\"",
+        "trackId": "5r6RpYe7eKYBJH1jeVjG88"
+      },
+      "elementId": "item4695",
+      "href": "https://everynoise.com/engenremap-dubmetal.html"
+    }
   ]
 }

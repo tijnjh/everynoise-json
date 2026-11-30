@@ -15,9 +15,44 @@
   },
   "elementId": "item71",
   "href": "https://everynoise.com/artistprofile.html?id=0IZ32wJHbTodtJUfoWwCNw",
-  "id": "0IZ32wJHbTodtJUfoWwCNw",
+  "spotifyId": "0IZ32wJHbTodtJUfoWwCNw",
+  "itunesId": null,
   "genres": [
-    "dutchcabaret",
-    "vlaamsecabaret"
+    {
+      "genreName": "dutch cabaret",
+      "positioning": {
+        "top": 16436,
+        "left": 909
+      },
+      "style": {
+        "color": "#757604",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c615f69bc8eff35e9981fcb81151712ff0ef4fab",
+        "title": "e.g. Wilko Terwijn \"Bos En Lommer\"",
+        "trackId": "4oajzDsrzN1rImkPeWQXu2"
+      },
+      "elementId": "item1718",
+      "href": "https://everynoise.com/engenremap-dutchcabaret.html"
+    },
+    {
+      "genreName": "vlaamse cabaret",
+      "positioning": {
+        "top": 15496,
+        "left": 998
+      },
+      "style": {
+        "color": "#857207",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9b3d8e5139f4164b492d4152136ba3368479d51f",
+        "title": "e.g. Gunter Lamoot \"Imitaties\"",
+        "trackId": "2FhjXXIPbD1d8UwryI5sCx"
+      },
+      "elementId": "item4325",
+      "href": "https://everynoise.com/engenremap-vlaamsecabaret.html"
+    }
   ]
 }

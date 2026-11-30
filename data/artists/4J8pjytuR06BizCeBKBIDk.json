@@ -15,9 +15,44 @@
   },
   "elementId": "item19",
   "href": "https://everynoise.com/artistprofile.html?id=4J8pjytuR06BizCeBKBIDk",
-  "id": "4J8pjytuR06BizCeBKBIDk",
+  "spotifyId": "4J8pjytuR06BizCeBKBIDk",
+  "itunesId": null,
   "genres": [
-    "jazzboombap",
-    "undergroundrap"
+    {
+      "genreName": "jazz boom bap",
+      "positioning": {
+        "top": 4454,
+        "left": 1130
+      },
+      "style": {
+        "color": "#8c888e",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c5dd2f9cf7b2b824b16de5d979c2cba1af2a992a",
+        "title": "e.g. Figub Brazlevic \"Azisa - Instrumental\"",
+        "trackId": "6QGgUrvDvfQVeMlMuVKjQ6"
+      },
+      "elementId": "item1488",
+      "href": "https://everynoise.com/engenremap-jazzboombap.html"
+    },
+    {
+      "genreName": "underground rap",
+      "positioning": {
+        "top": 10345,
+        "left": 1017
+      },
+      "style": {
+        "color": "#b5771d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7df8083698f6ad4c2e6140392556a780ce2cf44b",
+        "title": "e.g. Sandpeople \"Face in the Clouds\"",
+        "trackId": "1NnQt95hx466iNuoj4KCRM"
+      },
+      "elementId": "item2781",
+      "href": "https://everynoise.com/engenremap-undergroundrap.html"
+    }
   ]
 }

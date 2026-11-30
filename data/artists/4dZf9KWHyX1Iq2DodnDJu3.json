@@ -15,9 +15,44 @@
   },
   "elementId": "item14",
   "href": "https://everynoise.com/artistprofile.html?id=4dZf9KWHyX1Iq2DodnDJu3",
-  "id": "4dZf9KWHyX1Iq2DodnDJu3",
+  "spotifyId": "4dZf9KWHyX1Iq2DodnDJu3",
+  "itunesId": null,
   "genres": [
-    "koreantraditional",
-    "koreanminyo"
+    {
+      "genreName": "korean traditional",
+      "positioning": {
+        "top": 18878,
+        "left": 870
+      },
+      "style": {
+        "color": "#3c9871",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d816dffb18db0c87b4dcfaaf9c74844fd26d0f48",
+        "title": "e.g. Seoul Music Ensemble \"The Blue House\"",
+        "trackId": "7FKX2xccLhO5BpWLr38Fkb"
+      },
+      "elementId": "item5839",
+      "href": "https://everynoise.com/engenremap-koreantraditional.html"
+    },
+    {
+      "genreName": "korean minyo",
+      "positioning": {
+        "top": 17767,
+        "left": 596
+      },
+      "style": {
+        "color": "#5b9317",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0e0de99aa42d08b8b1d888c84069410c1d719e79",
+        "title": "e.g. Song Sohee \"Sunshine in the rain\"",
+        "trackId": "1mXulrxHi8q1nt0RFJ1Pi7"
+      },
+      "elementId": "item6030",
+      "href": "https://everynoise.com/engenremap-koreanminyo.html"
+    }
   ]
 }

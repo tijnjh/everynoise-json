@@ -15,9 +15,44 @@
   },
   "elementId": "item29",
   "href": "https://everynoise.com/artistprofile.html?id=3NLukPbJ74ttn8VDwu65JM",
-  "id": "3NLukPbJ74ttn8VDwu65JM",
+  "spotifyId": "3NLukPbJ74ttn8VDwu65JM",
+  "itunesId": null,
   "genres": [
-    "britishdeathmetal",
-    "norwegiandeathmetal"
+    {
+      "genreName": "british death metal",
+      "positioning": {
+        "top": 10867,
+        "left": 138
+      },
+      "style": {
+        "color": "#e33988",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4b029a5e29b381c2e73706f2c55c5df66badddb9",
+        "title": "e.g. Benediction \"Stormcrow\"",
+        "trackId": "2vEU8DLZzKSiouUtL9UnZ9"
+      },
+      "elementId": "item3324",
+      "href": "https://everynoise.com/engenremap-britishdeathmetal.html"
+    },
+    {
+      "genreName": "norwegian death metal",
+      "positioning": {
+        "top": 10086,
+        "left": 108
+      },
+      "style": {
+        "color": "#e6367e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cbd2b961f1171aa3fc2a2335b5f60f8c17907b70",
+        "title": "e.g. Darkthrone \"Transilvanian Hunger - Studio\"",
+        "trackId": "2JIRtFAIUkd86PQD12Hm7r"
+      },
+      "elementId": "item4492",
+      "href": "https://everynoise.com/engenremap-norwegiandeathmetal.html"
+    }
   ]
 }

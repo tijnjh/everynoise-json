@@ -15,9 +15,44 @@
   },
   "elementId": "item158",
   "href": "https://everynoise.com/artistprofile.html?id=5aiaXK8lcIBT52N1WmN9BK",
-  "id": "5aiaXK8lcIBT52N1WmN9BK",
+  "spotifyId": "5aiaXK8lcIBT52N1WmN9BK",
+  "itunesId": null,
   "genres": [
-    "anime",
-    "jpixie"
+    {
+      "genreName": "anime",
+      "positioning": {
+        "top": 5555,
+        "left": 414
+      },
+      "style": {
+        "color": "#b9792d",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/65c332d8b05c373ab3bbee46ceafe2d1a55059da",
+        "title": "e.g. 亜咲花 \"SHINY DAYS\"",
+        "trackId": "3exMduVgbfvLO7FiKgO3tk"
+      },
+      "elementId": "item167",
+      "href": "https://everynoise.com/engenremap-anime.html"
+    },
+    {
+      "genreName": "j-pixie",
+      "positioning": {
+        "top": 3624,
+        "left": 364
+      },
+      "style": {
+        "color": "#d36d17",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/825d64da58e01c38a652978a24db3b2645e2b17f",
+        "title": "e.g. ASCA \"RESISTER\"",
+        "trackId": "5bsGv6kAydbH8VTW0xup9D"
+      },
+      "elementId": "item582",
+      "href": "https://everynoise.com/engenremap-jpixie.html"
+    }
   ]
 }

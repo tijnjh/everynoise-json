@@ -15,9 +15,44 @@
   },
   "elementId": "item11",
   "href": "https://everynoise.com/artistprofile.html?id=6UIsHrMMddC9hmkwI4J3Jr",
-  "id": "6UIsHrMMddC9hmkwI4J3Jr",
+  "spotifyId": "6UIsHrMMddC9hmkwI4J3Jr",
+  "itunesId": 210886448,
   "genres": [
-    "runefolk",
-    "dronescape"
+    {
+      "genreName": "rune folk",
+      "positioning": {
+        "top": 11392,
+        "left": 315
+      },
+      "style": {
+        "color": "#788f66",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bcd5f73d15edd613ab07518b159b5bd5e24164f8",
+        "title": "e.g. Hagalaz' Runedance \"The Dawning\"",
+        "trackId": "6XmOyhSg0cM62RycKuPJCr"
+      },
+      "elementId": "item1507",
+      "href": "https://everynoise.com/engenremap-runefolk.html"
+    },
+    {
+      "genreName": "dronescape",
+      "positioning": {
+        "top": 17358,
+        "left": 40
+      },
+      "style": {
+        "color": "#4a7dda",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5050f79985739acbf24361bd561f38859906c638",
+        "title": "e.g. Cryobiosis \"An Opening\"",
+        "trackId": "3DjsM7DTuifShVYvBE9BQI"
+      },
+      "elementId": "item3993",
+      "href": "https://everynoise.com/engenremap-dronescape.html"
+    }
   ]
 }

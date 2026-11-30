@@ -15,9 +15,44 @@
   },
   "elementId": "item147",
   "href": "https://everynoise.com/artistprofile.html?id=0a6rCwqcO5k3S6nHJFCRyn",
-  "id": "0a6rCwqcO5k3S6nHJFCRyn",
+  "spotifyId": "0a6rCwqcO5k3S6nHJFCRyn",
+  "itunesId": null,
   "genres": [
-    "classicswedishpop",
-    "swedishmelodicrock"
+    {
+      "genreName": "classic swedish pop",
+      "positioning": {
+        "top": 11193,
+        "left": 686
+      },
+      "style": {
+        "color": "#8f8809",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/82fd5159ca860623c820b252b2643087a4b4adf2",
+        "title": "e.g. Marie Fredriksson \"Ännu doftar kärlek\"",
+        "trackId": "2cvgUpzXjHLtoE6P8SccL6"
+      },
+      "elementId": "item538",
+      "href": "https://everynoise.com/engenremap-classicswedishpop.html"
+    },
+    {
+      "genreName": "swedish melodic rock",
+      "positioning": {
+        "top": 4734,
+        "left": 310
+      },
+      "style": {
+        "color": "#cb6c0d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b99d70d77f0655a796a71731391852896d485583",
+        "title": "e.g. Palace \"Way up Here\"",
+        "trackId": "54Sm4dFy8dzLyb0dVa7TAF"
+      },
+      "elementId": "item1889",
+      "href": "https://everynoise.com/engenremap-swedishmelodicrock.html"
+    }
   ]
 }

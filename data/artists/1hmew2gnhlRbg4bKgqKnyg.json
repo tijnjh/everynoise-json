@@ -15,9 +15,44 @@
   },
   "elementId": "item53",
   "href": "https://everynoise.com/artistprofile.html?id=1hmew2gnhlRbg4bKgqKnyg",
-  "id": "1hmew2gnhlRbg4bKgqKnyg",
+  "spotifyId": "1hmew2gnhlRbg4bKgqKnyg",
+  "itunesId": null,
   "genres": [
-    "deepliquidbass",
-    "polishambient"
+    {
+      "genreName": "deep liquid bass",
+      "positioning": {
+        "top": 1826,
+        "left": 1105
+      },
+      "style": {
+        "color": "#c68bae",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c0ddef74d1b5acf2c1cd25fd9190cee030c4aa94",
+        "title": "e.g. DLR \"Leave Behind\"",
+        "trackId": "1MISoNwbShEnBfwdp7qUJE"
+      },
+      "elementId": "item4101",
+      "href": "https://everynoise.com/engenremap-deepliquidbass.html"
+    },
+    {
+      "genreName": "polish ambient",
+      "positioning": {
+        "top": 13071,
+        "left": 335
+      },
+      "style": {
+        "color": "#6891c7",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6709f31d582cfcacbea3c73ba1c5dd83da21fbc7",
+        "title": "e.g. Wacław Zimpel \"Fen\"",
+        "trackId": "7bJCb3xNp7R3hwo1HDWTYx"
+      },
+      "elementId": "item5016",
+      "href": "https://everynoise.com/engenremap-polishambient.html"
+    }
   ]
 }

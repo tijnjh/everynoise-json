@@ -15,9 +15,44 @@
   },
   "elementId": "item77",
   "href": "https://everynoise.com/artistprofile.html?id=4Hvhiypk8Pfp505QGiWKuR",
-  "id": "4Hvhiypk8Pfp505QGiWKuR",
+  "spotifyId": "4Hvhiypk8Pfp505QGiWKuR",
+  "itunesId": null,
   "genres": [
-    "scottishnewwave",
-    "northernirishindie"
+    {
+      "genreName": "scottish new wave",
+      "positioning": {
+        "top": 7372,
+        "left": 521
+      },
+      "style": {
+        "color": "#ac7727",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/754cab9412c4bf5a258f6aeab067ff4a3d2dccc4",
+        "title": "e.g. Biff Bang Pow! \"There Must Be A Better Life\"",
+        "trackId": "1NG2yZppKNu5nOHuNKCFYK"
+      },
+      "elementId": "item1377",
+      "href": "https://everynoise.com/engenremap-scottishnewwave.html"
+    },
+    {
+      "genreName": "northern irish indie",
+      "positioning": {
+        "top": 6309,
+        "left": 425
+      },
+      "style": {
+        "color": "#ac7e28",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/debd7b34ecf7a150c86db1dd58dca6afbc819de9",
+        "title": "e.g. Brand New Friend \"Talk It Out\"",
+        "trackId": "1rJGbmt8LegCF1xKs6hqUd"
+      },
+      "elementId": "item1486",
+      "href": "https://everynoise.com/engenremap-northernirishindie.html"
+    }
   ]
 }

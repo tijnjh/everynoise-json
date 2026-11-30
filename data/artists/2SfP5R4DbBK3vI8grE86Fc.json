@@ -15,9 +15,44 @@
   },
   "elementId": "item87",
   "href": "https://everynoise.com/artistprofile.html?id=2SfP5R4DbBK3vI8grE86Fc",
-  "id": "2SfP5R4DbBK3vI8grE86Fc",
+  "spotifyId": "2SfP5R4DbBK3vI8grE86Fc",
+  "itunesId": null,
   "genres": [
-    "albuquerqueindie",
-    "hardglam"
+    {
+      "genreName": "albuquerque indie",
+      "positioning": {
+        "top": 9561,
+        "left": 621
+      },
+      "style": {
+        "color": "#92852f",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fe6304a496f32bcbe6f80974abd4cd6df52caffc",
+        "title": "e.g. The Shins \"New Slang - 2021 Remaster\"",
+        "trackId": "0NslHuacjxQYfUTOW3HCIV"
+      },
+      "elementId": "item1930",
+      "href": "https://everynoise.com/engenremap-albuquerqueindie.html"
+    },
+    {
+      "genreName": "hard glam",
+      "positioning": {
+        "top": 6297,
+        "left": 275
+      },
+      "style": {
+        "color": "#d6611d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f2a13a30dc539fdf13fecf1216c7924084a4bd47",
+        "title": "e.g. Miss Crazy \"The River\"",
+        "trackId": "2c2i1cC3tgYoEDS1vRf4Pn"
+      },
+      "elementId": "item5056",
+      "href": "https://everynoise.com/engenremap-hardglam.html"
+    }
   ]
 }

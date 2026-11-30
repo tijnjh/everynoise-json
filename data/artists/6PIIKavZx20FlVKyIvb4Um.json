@@ -15,9 +15,44 @@
   },
   "elementId": "item1",
   "href": "https://everynoise.com/artistprofile.html?id=6PIIKavZx20FlVKyIvb4Um",
-  "id": "6PIIKavZx20FlVKyIvb4Um",
+  "spotifyId": "6PIIKavZx20FlVKyIvb4Um",
+  "itunesId": 478888248,
   "genres": [
-    "portuguesepop",
-    "musicasantomense"
+    {
+      "genreName": "portuguese pop",
+      "positioning": {
+        "top": 8977,
+        "left": 870
+      },
+      "style": {
+        "color": "#92910f",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e86894e695e533d633cce240c2c3b93f8b0cd02a",
+        "title": "e.g. Virgul \"Rainha\"",
+        "trackId": "1ALqTZkiENayQhd1KXzDGP"
+      },
+      "elementId": "item1092",
+      "href": "https://everynoise.com/engenremap-portuguesepop.html"
+    },
+    {
+      "genreName": "musica santomense",
+      "positioning": {
+        "top": 5908,
+        "left": 996
+      },
+      "style": {
+        "color": "#b78b14",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f36342a5891c80ef703755e3017c0c4aa0ac2a8c",
+        "title": "e.g. Pépé lima \"Manguidala\"",
+        "trackId": "7MFBRL64EHugGKY51zDmWP"
+      },
+      "elementId": "item2957",
+      "href": "https://everynoise.com/engenremap-musicasantomense.html"
+    }
   ]
 }

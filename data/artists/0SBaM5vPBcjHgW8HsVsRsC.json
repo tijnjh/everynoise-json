@@ -15,9 +15,44 @@
   },
   "elementId": "item58",
   "href": "https://everynoise.com/artistprofile.html?id=0SBaM5vPBcjHgW8HsVsRsC",
-  "id": "0SBaM5vPBcjHgW8HsVsRsC",
+  "spotifyId": "0SBaM5vPBcjHgW8HsVsRsC",
+  "itunesId": null,
   "genres": [
-    "socalpoppunk",
-    "easycore"
+    {
+      "genreName": "socal pop punk",
+      "positioning": {
+        "top": 5665,
+        "left": 406
+      },
+      "style": {
+        "color": "#d9620f",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/57fdde57e91580d4acf94f690ae7b2239fdcc9fb",
+        "title": "e.g. Goldfinger \"Superman\"",
+        "trackId": "4X3qGigyU6ARi3HP4lWD95"
+      },
+      "elementId": "item305",
+      "href": "https://everynoise.com/engenremap-socalpoppunk.html"
+    },
+    {
+      "genreName": "easycore",
+      "positioning": {
+        "top": 3653,
+        "left": 258
+      },
+      "style": {
+        "color": "#e15d0b",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8bf5f54d8de6a679d337b12b071aebc95b2c757d",
+        "title": "e.g. Safe, so Simple \"Do or Do Not, There Is No Try\"",
+        "trackId": "0TRNicNIRtLYNFauC4zBGm"
+      },
+      "elementId": "item1461",
+      "href": "https://everynoise.com/engenremap-easycore.html"
+    }
   ]
 }

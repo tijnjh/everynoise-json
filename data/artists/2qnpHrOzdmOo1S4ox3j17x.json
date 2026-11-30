@@ -15,9 +15,44 @@
   },
   "elementId": "item2",
   "href": "https://everynoise.com/artistprofile.html?id=2qnpHrOzdmOo1S4ox3j17x",
-  "id": "2qnpHrOzdmOo1S4ox3j17x",
+  "spotifyId": "2qnpHrOzdmOo1S4ox3j17x",
+  "itunesId": 4472006,
   "genres": [
-    "hardcorepunk",
-    "modernmelodichardcore"
+    {
+      "genreName": "hardcore punk",
+      "positioning": {
+        "top": 10687,
+        "left": 287
+      },
+      "style": {
+        "color": "#df452d",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/dabdf303a572a3ed0a43df6061a21d7416a3878a",
+        "title": "e.g. Gang Green \"Alcohol\"",
+        "trackId": "3VLCU9gSkSHgmgXaLQ4I8I"
+      },
+      "elementId": "item796",
+      "href": "https://everynoise.com/engenremap-hardcorepunk.html"
+    },
+    {
+      "genreName": "modern melodic hardcore",
+      "positioning": {
+        "top": 7804,
+        "left": 227
+      },
+      "style": {
+        "color": "#e7501e",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/29a346d34c32d1799a994d30c1d50e29c4e8aaf2",
+        "title": "e.g. Mil-Spec \"The Days Don't End\"",
+        "trackId": "2UYWP1CkAdBOy6XMgzaUCA"
+      },
+      "elementId": "item2019",
+      "href": "https://everynoise.com/engenremap-modernmelodichardcore.html"
+    }
   ]
 }

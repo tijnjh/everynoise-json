@@ -15,9 +15,44 @@
   },
   "elementId": "item46",
   "href": "https://everynoise.com/artistprofile.html?id=5wPyyPDBkCDn554i6klScd",
-  "id": "5wPyyPDBkCDn554i6klScd",
+  "spotifyId": "5wPyyPDBkCDn554i6klScd",
+  "itunesId": null,
   "genres": [
-    "melbournepunk",
-    "australianpostpunk"
+    {
+      "genreName": "melbourne punk",
+      "positioning": {
+        "top": 9144,
+        "left": 335
+      },
+      "style": {
+        "color": "#ce5f39",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/15ce93cc3fa56fc87004d9fc5eb9a00d2ca27e77",
+        "title": "e.g. Dr Sure's Unusual Practice \"Outside Looking In\"",
+        "trackId": "4mycO9gJUqe67Lxd1lnaDx"
+      },
+      "elementId": "item3652",
+      "href": "https://everynoise.com/engenremap-melbournepunk.html"
+    },
+    {
+      "genreName": "australian post-punk",
+      "positioning": {
+        "top": 10391,
+        "left": 344
+      },
+      "style": {
+        "color": "#b46b50",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/196ead719c20d5edac34c7422e0204e2e2c103d1",
+        "title": "e.g. HEXDEBT \"Covenant\"",
+        "trackId": "7ltXi6sIuockLPPCuuCNmQ"
+      },
+      "elementId": "item4845",
+      "href": "https://everynoise.com/engenremap-australianpostpunk.html"
+    }
   ]
 }

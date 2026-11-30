@@ -15,9 +15,44 @@
   },
   "elementId": "item97",
   "href": "https://everynoise.com/artistprofile.html?id=6gLZHR1lfosx4paq2mc6rH",
-  "id": "6gLZHR1lfosx4paq2mc6rH",
+  "spotifyId": "6gLZHR1lfosx4paq2mc6rH",
+  "itunesId": null,
   "genres": [
-    "argentineindie",
-    "latinfunk"
+    {
+      "genreName": "argentine indie",
+      "positioning": {
+        "top": 9193,
+        "left": 655
+      },
+      "style": {
+        "color": "#968a2b",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cd242912b9b2e9bd7d247e6ffc2a78e8ac6207f0",
+        "title": "e.g. Los Besos \"Helados Verdes\"",
+        "trackId": "1RfqoUWIhPB7hCwMAC65CD"
+      },
+      "elementId": "item599",
+      "href": "https://everynoise.com/engenremap-argentineindie.html"
+    },
+    {
+      "genreName": "latin funk",
+      "positioning": {
+        "top": 7459,
+        "left": 984
+      },
+      "style": {
+        "color": "#ad7c27",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/78e2c1a013641970b7983569edd6ed4435346588",
+        "title": "e.g. Papanegro \"Wokman\"",
+        "trackId": "0TPQWYK1iElqqSusi4tBSA"
+      },
+      "elementId": "item2007",
+      "href": "https://everynoise.com/engenremap-latinfunk.html"
+    }
   ]
 }

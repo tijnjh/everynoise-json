@@ -15,9 +15,44 @@
   },
   "elementId": "item10",
   "href": "https://everynoise.com/artistprofile.html?id=5KYcfVCcUgV4d1KP3Wozyx",
-  "id": "5KYcfVCcUgV4d1KP3Wozyx",
+  "spotifyId": "5KYcfVCcUgV4d1KP3Wozyx",
+  "itunesId": null,
   "genres": [
-    "portlandhiphop",
-    "christianuplift"
+    {
+      "genreName": "portland hip hop",
+      "positioning": {
+        "top": 10746,
+        "left": 1009
+      },
+      "style": {
+        "color": "#9d8419",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/38344922a711ddbcb5bf9f013f32c20e9e409771",
+        "title": "e.g. Mic Capes \"RELOADED 2.0\"",
+        "trackId": "3MKWUl4PW57B4UyVyPLKje"
+      },
+      "elementId": "item1621",
+      "href": "https://everynoise.com/engenremap-portlandhiphop.html"
+    },
+    {
+      "genreName": "christian uplift",
+      "positioning": {
+        "top": 10944,
+        "left": 370
+      },
+      "style": {
+        "color": "#85901b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2e7a2d707587da052ad0277719640aff1a89f95b",
+        "title": "e.g. Loud Harp \"Hide Me Away\"",
+        "trackId": "3qnrGDjLD5R75uhQOHpzg3"
+      },
+      "elementId": "item1964",
+      "href": "https://everynoise.com/engenremap-christianuplift.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item121",
   "href": "https://everynoise.com/artistprofile.html?id=1Llzez777plMW31dzEyaxz",
-  "id": "1Llzez777plMW31dzEyaxz",
+  "spotifyId": "1Llzez777plMW31dzEyaxz",
+  "itunesId": null,
   "genres": [
-    "contemporaryclassical",
-    "koreancontemporaryclassical"
+    {
+      "genreName": "contemporary classical",
+      "positioning": {
+        "top": 21803,
+        "left": 329
+      },
+      "style": {
+        "color": "#1d9e96",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bffd59b41d8743374db2f2e44ca756d0ef02ce74",
+        "title": "e.g. Sofia Gubaidulina \"String Quartet No. 2\"",
+        "trackId": "0SmH4R3Crc2MjeKXZRWszq"
+      },
+      "elementId": "item1655",
+      "href": "https://everynoise.com/engenremap-contemporaryclassical.html"
+    },
+    {
+      "genreName": "korean contemporary classical",
+      "positioning": {
+        "top": 21779,
+        "left": 247
+      },
+      "style": {
+        "color": "#209d82",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/468390dfbd86d759fe87edcbd1607b4fc35719bf",
+        "title": "e.g. Unsuk Chin \"Piano Concerto: III.\"",
+        "trackId": "4SuBulVt2w8TiyZkJAsDH4"
+      },
+      "elementId": "item6065",
+      "href": "https://everynoise.com/engenremap-koreancontemporaryclassical.html"
+    }
   ]
 }

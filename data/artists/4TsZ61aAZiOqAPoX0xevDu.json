@@ -15,10 +15,62 @@
   },
   "elementId": "item103",
   "href": "https://everynoise.com/artistprofile.html?id=4TsZ61aAZiOqAPoX0xevDu",
-  "id": "4TsZ61aAZiOqAPoX0xevDu",
+  "spotifyId": "4TsZ61aAZiOqAPoX0xevDu",
+  "itunesId": 201828289,
   "genres": [
-    "canadianmetal",
-    "canadianposthardcore",
-    "kingstononindie"
+    {
+      "genreName": "canadian metal",
+      "positioning": {
+        "top": 8122,
+        "left": 232
+      },
+      "style": {
+        "color": "#da533e",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2a9701ee77a836a0e77310babdc7b3899dabd6a4",
+        "title": "e.g. Beyond Creation \"Omnipresent Perception\"",
+        "trackId": "37tmFNDLCoe1U9zfZqQ1Qf"
+      },
+      "elementId": "item606",
+      "href": "https://everynoise.com/engenremap-canadianmetal.html"
+    },
+    {
+      "genreName": "canadian post-hardcore",
+      "positioning": {
+        "top": 7584,
+        "left": 196
+      },
+      "style": {
+        "color": "#dc5825",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8e209c97865906ffe3f30a9da185d1e652d7a5ab",
+        "title": "e.g. Alexisonfire \"This Could Be Anywhere in the World\"",
+        "trackId": "4TnPmXU7KVmHZ51hXXn5Hv"
+      },
+      "elementId": "item2418",
+      "href": "https://everynoise.com/engenremap-canadianposthardcore.html"
+    },
+    {
+      "genreName": "kingston on indie",
+      "positioning": {
+        "top": 10464,
+        "left": 499
+      },
+      "style": {
+        "color": "#a67d27",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/662902ff898f115aa27fb1d9c8932c127ba3dcd1",
+        "title": "e.g. The Glorious Sons \"S.O.S. (Sawed Off Shotgun)\"",
+        "trackId": "1FjvK5qumqi0sMbw8yqmMX"
+      },
+      "elementId": "item2433",
+      "href": "https://everynoise.com/engenremap-kingstononindie.html"
+    }
   ]
 }

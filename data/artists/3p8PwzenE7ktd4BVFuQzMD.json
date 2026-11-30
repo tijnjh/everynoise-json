@@ -15,10 +15,62 @@
   },
   "elementId": "item50",
   "href": "https://everynoise.com/artistprofile.html?id=3p8PwzenE7ktd4BVFuQzMD",
-  "id": "3p8PwzenE7ktd4BVFuQzMD",
+  "spotifyId": "3p8PwzenE7ktd4BVFuQzMD",
+  "itunesId": 1570507661,
   "genres": [
-    "corrido",
-    "sierreno",
-    "musicasinaloense"
+    {
+      "genreName": "corrido",
+      "positioning": {
+        "top": 13324,
+        "left": 1062
+      },
+      "style": {
+        "color": "#a28b01",
+        "fontSize": "122%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cdb979187e3efd6a89c8cd8d3688f5818d8adb48",
+        "title": "e.g. Código FN \"Mood Malandro\"",
+        "trackId": "0zhymr6RqNuvp0RMIvdpdA"
+      },
+      "elementId": "item21",
+      "href": "https://everynoise.com/engenremap-corrido.html"
+    },
+    {
+      "genreName": "sierreno",
+      "positioning": {
+        "top": 13402,
+        "left": 1032
+      },
+      "style": {
+        "color": "#9f8d01",
+        "fontSize": "121%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3c714f7761f69f05e01a9ef084e6f31d2f4a643d",
+        "title": "e.g. Hijos De Barron \"Y Si Se Quiere Ir\"",
+        "trackId": "2qWX4mvuOfCvGgHAV1sWQO"
+      },
+      "elementId": "item24",
+      "href": "https://everynoise.com/engenremap-sierreno.html"
+    },
+    {
+      "genreName": "musica sinaloense",
+      "positioning": {
+        "top": 13479,
+        "left": 1062
+      },
+      "style": {
+        "color": "#a48a00",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/09f34adea5a827505cf0ec3607bc3281f18ec182",
+        "title": "e.g. Grupo Los Generales \"Comando FEDI\"",
+        "trackId": "0SZtiPnYCmMmC2r8hf9NkV"
+      },
+      "elementId": "item1811",
+      "href": "https://everynoise.com/engenremap-musicasinaloense.html"
+    }
   ]
 }

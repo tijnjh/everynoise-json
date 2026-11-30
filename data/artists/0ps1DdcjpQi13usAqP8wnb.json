@@ -15,9 +15,44 @@
   },
   "elementId": "item147",
   "href": "https://everynoise.com/artistprofile.html?id=0ps1DdcjpQi13usAqP8wnb",
-  "id": "0ps1DdcjpQi13usAqP8wnb",
+  "spotifyId": "0ps1DdcjpQi13usAqP8wnb",
+  "itunesId": null,
   "genres": [
-    "ethiopianpop",
-    "ethiopiantraditional"
+    {
+      "genreName": "ethiopian pop",
+      "positioning": {
+        "top": 8778,
+        "left": 864
+      },
+      "style": {
+        "color": "#a48711",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bf0535a118ff3cffe9a651453a7b9f32e936f8f7",
+        "title": "e.g. Hibist Tiruneh \"Tagesegne\"",
+        "trackId": "3gCRg8SPI7BVIleirElqBo"
+      },
+      "elementId": "item2680",
+      "href": "https://everynoise.com/engenremap-ethiopianpop.html"
+    },
+    {
+      "genreName": "ethiopian traditional",
+      "positioning": {
+        "top": 19475,
+        "left": 864
+      },
+      "style": {
+        "color": "#4a9530",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/61130a40cff05e4ca565a5af3d0666b42e32362b",
+        "title": "e.g. Asnaqètch Wèrqu \"Mengedegnaw lebe\"",
+        "trackId": "2ZaCx8fD2nTVmyhUVYnCYN"
+      },
+      "elementId": "item6053",
+      "href": "https://everynoise.com/engenremap-ethiopiantraditional.html"
+    }
   ]
 }

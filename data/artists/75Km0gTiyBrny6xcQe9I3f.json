@@ -15,10 +15,62 @@
   },
   "elementId": "item13",
   "href": "https://everynoise.com/artistprofile.html?id=75Km0gTiyBrny6xcQe9I3f",
-  "id": "75Km0gTiyBrny6xcQe9I3f",
+  "spotifyId": "75Km0gTiyBrny6xcQe9I3f",
+  "itunesId": null,
   "genres": [
-    "lezginka",
-    "circassianfolk",
-    "cerkesmuzikleri"
+    {
+      "genreName": "lezginka",
+      "positioning": {
+        "top": 4220,
+        "left": 788
+      },
+      "style": {
+        "color": "#d27907",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fe512ed4b0f020d682035000f2c81cbbc55c7a3c",
+        "title": "e.g. Шамхан Далдаев \"Кавказ\"",
+        "trackId": "2aAGRKyWbbkmJSpXHrFFUm"
+      },
+      "elementId": "item4204",
+      "href": "https://everynoise.com/engenremap-lezginka.html"
+    },
+    {
+      "genreName": "circassian folk",
+      "positioning": {
+        "top": 6704,
+        "left": 705
+      },
+      "style": {
+        "color": "#af872d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e9c8cadbaa4407801b36a53577e8614f6572d7e1",
+        "title": "e.g. Aslan Tlebzu \"Kafa-Chikh\"",
+        "trackId": "1p6F1AycLxAH6ownl6nn5t"
+      },
+      "elementId": "item5598",
+      "href": "https://everynoise.com/engenremap-circassianfolk.html"
+    },
+    {
+      "genreName": "cerkes muzikleri",
+      "positioning": {
+        "top": 6372,
+        "left": 758
+      },
+      "style": {
+        "color": "#ba8b23",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e9841d73194ab2a248aa3288e0db08e86143407c",
+        "title": "e.g. Betal Ivanov \"Batse tsyku\"",
+        "trackId": "2CDApHf6jRuizbWzMgw0cO"
+      },
+      "elementId": "item5784",
+      "href": "https://everynoise.com/engenremap-cerkesmuzikleri.html"
+    }
   ]
 }

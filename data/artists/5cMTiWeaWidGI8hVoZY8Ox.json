@@ -15,9 +15,44 @@
   },
   "elementId": "item17",
   "href": "https://everynoise.com/artistprofile.html?id=5cMTiWeaWidGI8hVoZY8Ox",
-  "id": "5cMTiWeaWidGI8hVoZY8Ox",
+  "spotifyId": "5cMTiWeaWidGI8hVoZY8Ox",
+  "itunesId": null,
   "genres": [
-    "argentineindie",
-    "nuevofolkloreargentino"
+    {
+      "genreName": "argentine indie",
+      "positioning": {
+        "top": 9193,
+        "left": 655
+      },
+      "style": {
+        "color": "#968a2b",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cd242912b9b2e9bd7d247e6ffc2a78e8ac6207f0",
+        "title": "e.g. Los Besos \"Helados Verdes\"",
+        "trackId": "1RfqoUWIhPB7hCwMAC65CD"
+      },
+      "elementId": "item599",
+      "href": "https://everynoise.com/engenremap-argentineindie.html"
+    },
+    {
+      "genreName": "nuevo folklore argentino",
+      "positioning": {
+        "top": 11968,
+        "left": 961
+      },
+      "style": {
+        "color": "#83964b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6730efb69491cb2766a6fc925ddcd4484871bba9",
+        "title": "e.g. Tonolec \"Ay Corazoncito\"",
+        "trackId": "2ozNgEixJAuQ9FqAY7y4An"
+      },
+      "elementId": "item2643",
+      "href": "https://everynoise.com/engenremap-nuevofolkloreargentino.html"
+    }
   ]
 }

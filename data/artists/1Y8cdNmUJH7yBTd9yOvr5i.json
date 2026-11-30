@@ -15,12 +15,98 @@
   },
   "elementId": "item132",
   "href": "https://everynoise.com/artistprofile.html?id=1Y8cdNmUJH7yBTd9yOvr5i",
-  "id": "1Y8cdNmUJH7yBTd9yOvr5i",
+  "spotifyId": "1Y8cdNmUJH7yBTd9yOvr5i",
+  "itunesId": null,
   "genres": [
-    "pop",
-    "dancepop",
-    "rb",
-    "urbancontemporary",
-    "girlgroup"
+    {
+      "genreName": "pop",
+      "positioning": {
+        "top": 4997,
+        "left": 783
+      },
+      "style": {
+        "color": "#ad8907",
+        "fontSize": "160%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/17fa164b977074dd1b1869bfb10b08cfd513e53b",
+        "title": "e.g. Demi Lovato \"Heart Attack\"",
+        "trackId": "1V6gIisPpYqgFeWbMLI0bA"
+      },
+      "elementId": "item1",
+      "href": "https://everynoise.com/engenremap-pop.html"
+    },
+    {
+      "genreName": "dance pop",
+      "positioning": {
+        "top": 3478,
+        "left": 862
+      },
+      "style": {
+        "color": "#b7840b",
+        "fontSize": "131%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6de2791f84c1d637a0e24734b6df3997cc742da4",
+        "title": "e.g. Britney Spears \"Toxic\"",
+        "trackId": "6I9VzXrHxO9rA9A5euc8Ak"
+      },
+      "elementId": "item8",
+      "href": "https://everynoise.com/engenremap-dancepop.html"
+    },
+    {
+      "genreName": "r&b",
+      "positioning": {
+        "top": 6238,
+        "left": 919
+      },
+      "style": {
+        "color": "#998b05",
+        "fontSize": "123%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6527596393b3ea9d71d6e58b9f08c67fe69eac9e",
+        "title": "e.g. Xscape \"Who Can I Run To\"",
+        "trackId": "0wdaPticLmmqJdhgLDJ9zI"
+      },
+      "elementId": "item20",
+      "href": "https://everynoise.com/engenremap-rb.html"
+    },
+    {
+      "genreName": "urban contemporary",
+      "positioning": {
+        "top": 5618,
+        "left": 937
+      },
+      "style": {
+        "color": "#9e8707",
+        "fontSize": "117%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6ff0fdd232b5d0434f1e30f1a86c47a3890c83aa",
+        "title": "e.g. Sisqo \"Thong Song\"",
+        "trackId": "5Mmk2ii6laakqfeCT7OnVD"
+      },
+      "elementId": "item45",
+      "href": "https://everynoise.com/engenremap-urbancontemporary.html"
+    },
+    {
+      "genreName": "girl group",
+      "positioning": {
+        "top": 2638,
+        "left": 913
+      },
+      "style": {
+        "color": "#b87f09",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f3ccf0ddca7297fc02c0e98dc45fe9538b587884",
+        "title": "e.g. Blaque \"Bring It All to Me (feat. *NSYNC)\"",
+        "trackId": "1cjBan0t4eBk2Y5j17hdyf"
+      },
+      "elementId": "item309",
+      "href": "https://everynoise.com/engenremap-girlgroup.html"
+    }
   ]
 }

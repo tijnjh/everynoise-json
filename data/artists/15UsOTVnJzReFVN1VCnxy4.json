@@ -15,9 +15,44 @@
   },
   "elementId": "item1",
   "href": "https://everynoise.com/artistprofile.html?id=15UsOTVnJzReFVN1VCnxy4",
-  "id": "15UsOTVnJzReFVN1VCnxy4",
+  "spotifyId": "15UsOTVnJzReFVN1VCnxy4",
+  "itunesId": 1082533559,
   "genres": [
-    "miamihiphop",
-    "emorap"
+    {
+      "genreName": "miami hip hop",
+      "positioning": {
+        "top": 4279,
+        "left": 1068
+      },
+      "style": {
+        "color": "#ad8706",
+        "fontSize": "111%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d527ddaab12b179d1cec2ad19d1514b8befe8fbf",
+        "title": "e.g. Desloc Piccalo \"Stick and Roll - Radio\"",
+        "trackId": "16iSDyieado0iDrn9cnpKv"
+      },
+      "elementId": "item129",
+      "href": "https://everynoise.com/engenremap-miamihiphop.html"
+    },
+    {
+      "genreName": "emo rap",
+      "positioning": {
+        "top": 6791,
+        "left": 758
+      },
+      "style": {
+        "color": "#909711",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7dfde7160ac2845663372b1da8fbf744326ef2fb",
+        "title": "e.g. 93FEETOFSMOKE \"TOOTHPASTE - DEDLINE PHONK REMIX\"",
+        "trackId": "6RZBBle1IHtR2TGIHRRhCI"
+      },
+      "elementId": "item195",
+      "href": "https://everynoise.com/engenremap-emorap.html"
+    }
   ]
 }

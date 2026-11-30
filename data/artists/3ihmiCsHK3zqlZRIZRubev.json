@@ -15,10 +15,62 @@
   },
   "elementId": "item101",
   "href": "https://everynoise.com/artistprofile.html?id=3ihmiCsHK3zqlZRIZRubev",
-  "id": "3ihmiCsHK3zqlZRIZRubev",
+  "spotifyId": "3ihmiCsHK3zqlZRIZRubev",
+  "itunesId": null,
   "genres": [
-    "neopsychedelic",
-    "doubledrumming",
-    "psychgaze"
+    {
+      "genreName": "neo-psychedelic",
+      "positioning": {
+        "top": 10600,
+        "left": 388
+      },
+      "style": {
+        "color": "#ab7c65",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a4fcfe4364bafc341fbfb186123b69b0eb1b9049",
+        "title": "e.g. Wooden Shjips \"Staring At The Sun\"",
+        "trackId": "0Ku9zP02uHYS4HH6jNLxV0"
+      },
+      "elementId": "item366",
+      "href": "https://everynoise.com/engenremap-neopsychedelic.html"
+    },
+    {
+      "genreName": "double drumming",
+      "positioning": {
+        "top": 11246,
+        "left": 358
+      },
+      "style": {
+        "color": "#b16c75",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d34ae4e87031fec082c29ae9d723ecc294dc6fc3",
+        "title": "e.g. Thee Oh Sees \"Toe Cutter - Thumb Buster\"",
+        "trackId": "4lZjHEJXzKCCTVPtgYcypv"
+      },
+      "elementId": "item1951",
+      "href": "https://everynoise.com/engenremap-doubledrumming.html"
+    },
+    {
+      "genreName": "psych gaze",
+      "positioning": {
+        "top": 8730,
+        "left": 196
+      },
+      "style": {
+        "color": "#ab7e80",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/10dbc2603aaa383462a27af9feb91a279522ea44",
+        "title": "e.g. Black Market Karma \"Looner\"",
+        "trackId": "1JNcxkr2wBGkoNMIMVJreN"
+      },
+      "elementId": "item3655",
+      "href": "https://everynoise.com/engenremap-psychgaze.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item75",
   "href": "https://everynoise.com/artistprofile.html?id=2F1DdCBEbSpUxdDUGmT1at",
-  "id": "2F1DdCBEbSpUxdDUGmT1at",
+  "spotifyId": "2F1DdCBEbSpUxdDUGmT1at",
+  "itunesId": null,
   "genres": [
-    "kiwirock",
-    "nzhardcore"
+    {
+      "genreName": "kiwi rock",
+      "positioning": {
+        "top": 7371,
+        "left": 437
+      },
+      "style": {
+        "color": "#b17728",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7e3536de4973c516cf421dd0db46a4f1e903c7ac",
+        "title": "e.g. Shihad \"Home Again\"",
+        "trackId": "3jYltnWyiZPeIrfl6iwQOQ"
+      },
+      "elementId": "item1605",
+      "href": "https://everynoise.com/engenremap-kiwirock.html"
+    },
+    {
+      "genreName": "nz hardcore",
+      "positioning": {
+        "top": 7633,
+        "left": 214
+      },
+      "style": {
+        "color": "#e35131",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/04b5331aa61a8d81a27b4c90a78073fb637842f1",
+        "title": "e.g. Seas of Conflict \"Eventide\"",
+        "trackId": "45ml9wDL7v7vm6UpLVfypC"
+      },
+      "elementId": "item4947",
+      "href": "https://everynoise.com/engenremap-nzhardcore.html"
+    }
   ]
 }

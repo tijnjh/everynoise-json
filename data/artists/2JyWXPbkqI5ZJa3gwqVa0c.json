@@ -15,9 +15,44 @@
   },
   "elementId": "item16",
   "href": "https://everynoise.com/artistprofile.html?id=2JyWXPbkqI5ZJa3gwqVa0c",
-  "id": "2JyWXPbkqI5ZJa3gwqVa0c",
+  "spotifyId": "2JyWXPbkqI5ZJa3gwqVa0c",
+  "itunesId": 772093,
   "genres": [
-    "talentshow",
-    "britishsoul"
+    {
+      "genreName": "talent show",
+      "positioning": {
+        "top": 4617,
+        "left": 683
+      },
+      "style": {
+        "color": "#b18405",
+        "fontSize": "111%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9569ed39233720069f71c9e0503af9b2862c33d6",
+        "title": "e.g. Olly Murs \"Troublemaker (feat. Flo Rida)\"",
+        "trackId": "6s8nHXTJVqFjXE4yVZPDHR"
+      },
+      "elementId": "item112",
+      "href": "https://everynoise.com/engenremap-talentshow.html"
+    },
+    {
+      "genreName": "british soul",
+      "positioning": {
+        "top": 6791,
+        "left": 847
+      },
+      "style": {
+        "color": "#998a0f",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7c85f376ca9618554d26d16c4768431da5ce20af",
+        "title": "e.g. GABRIELLE \"Out Of Reach\"",
+        "trackId": "0HKD13PLq2WicViBBhSrOl"
+      },
+      "elementId": "item171",
+      "href": "https://everynoise.com/engenremap-britishsoul.html"
+    }
   ]
 }

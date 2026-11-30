@@ -15,9 +15,44 @@
   },
   "elementId": "item67",
   "href": "https://everynoise.com/artistprofile.html?id=6dg6cTpjuKMqrEVZIDf9XI",
-  "id": "6dg6cTpjuKMqrEVZIDf9XI",
+  "spotifyId": "6dg6cTpjuKMqrEVZIDf9XI",
+  "itunesId": null,
   "genres": [
-    "hammondorgan",
-    "classicdanishrock"
+    {
+      "genreName": "hammond organ",
+      "positioning": {
+        "top": 14662,
+        "left": 893
+      },
+      "style": {
+        "color": "#82877a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/99f2f8044d9d2391d598619e6f2a7b83ed995805",
+        "title": "e.g. Jimmy Smith \"Midnight Special - Remastered 2007/Rudy Van Gelder Edition\"",
+        "trackId": "6oWhUfePc5h9r5pfw7wvPN"
+      },
+      "elementId": "item3125",
+      "href": "https://everynoise.com/engenremap-hammondorgan.html"
+    },
+    {
+      "genreName": "classic danish rock",
+      "positioning": {
+        "top": 11783,
+        "left": 612
+      },
+      "style": {
+        "color": "#94841c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f0c76bc08b00ef8c7a7a939e2d35032e6f5703b9",
+        "title": "e.g. Alrune Rod \"Natskyggevej\"",
+        "trackId": "3vVDlM0teYqCgxFVt8BJT4"
+      },
+      "elementId": "item4458",
+      "href": "https://everynoise.com/engenremap-classicdanishrock.html"
+    }
   ]
 }

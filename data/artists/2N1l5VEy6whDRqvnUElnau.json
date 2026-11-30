@@ -15,9 +15,44 @@
   },
   "elementId": "item111",
   "href": "https://everynoise.com/artistprofile.html?id=2N1l5VEy6whDRqvnUElnau",
-  "id": "2N1l5VEy6whDRqvnUElnau",
+  "spotifyId": "2N1l5VEy6whDRqvnUElnau",
+  "itunesId": null,
   "genres": [
-    "powermetal",
-    "speedmetal"
+    {
+      "genreName": "power metal",
+      "positioning": {
+        "top": 5740,
+        "left": 203
+      },
+      "style": {
+        "color": "#d75e24",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0dc965881b0f62cb47a2d2620b2018860fb48226",
+        "title": "e.g. Edguy \"King of Fools\"",
+        "trackId": "4wEtmW6jIuPQ8NTYHbkOGm"
+      },
+      "elementId": "item375",
+      "href": "https://everynoise.com/engenremap-powermetal.html"
+    },
+    {
+      "genreName": "speed metal",
+      "positioning": {
+        "top": 8222,
+        "left": 203
+      },
+      "style": {
+        "color": "#e24a31",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fef6939070f877d0d6670492eeb2b8ae253ecc1a",
+        "title": "e.g. Metal Church \"Metal Church\"",
+        "trackId": "34LXW73avo8xz0NLiVuiow"
+      },
+      "elementId": "item435",
+      "href": "https://everynoise.com/engenremap-speedmetal.html"
+    }
   ]
 }

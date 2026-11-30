@@ -15,9 +15,44 @@
   },
   "elementId": "item23",
   "href": "https://everynoise.com/artistprofile.html?id=3jHBxvZ9gbBkZ17wKUqVsO",
-  "id": "3jHBxvZ9gbBkZ17wKUqVsO",
+  "spotifyId": "3jHBxvZ9gbBkZ17wKUqVsO",
+  "itunesId": null,
   "genres": [
-    "miamihiphop",
-    "viraltrap"
+    {
+      "genreName": "miami hip hop",
+      "positioning": {
+        "top": 4279,
+        "left": 1068
+      },
+      "style": {
+        "color": "#ad8706",
+        "fontSize": "111%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d527ddaab12b179d1cec2ad19d1514b8befe8fbf",
+        "title": "e.g. Desloc Piccalo \"Stick and Roll - Radio\"",
+        "trackId": "16iSDyieado0iDrn9cnpKv"
+      },
+      "elementId": "item129",
+      "href": "https://everynoise.com/engenremap-miamihiphop.html"
+    },
+    {
+      "genreName": "viral trap",
+      "positioning": {
+        "top": 5052,
+        "left": 1108
+      },
+      "style": {
+        "color": "#9d8f24",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/923fd59aab5bfab7a3cf90e32fdb76d140ce309e",
+        "title": "e.g. Desiigner \"Tiimmy Turner\"",
+        "trackId": "3NJG6vMH1ZsectZkocMEm0"
+      },
+      "elementId": "item1481",
+      "href": "https://everynoise.com/engenremap-viraltrap.html"
+    }
   ]
 }

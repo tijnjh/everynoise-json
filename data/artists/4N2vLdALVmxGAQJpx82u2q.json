@@ -15,9 +15,44 @@
   },
   "elementId": "item136",
   "href": "https://everynoise.com/artistprofile.html?id=4N2vLdALVmxGAQJpx82u2q",
-  "id": "4N2vLdALVmxGAQJpx82u2q",
+  "spotifyId": "4N2vLdALVmxGAQJpx82u2q",
+  "itunesId": null,
   "genres": [
-    "germanmetal",
-    "blackthrash"
+    {
+      "genreName": "german metal",
+      "positioning": {
+        "top": 5890,
+        "left": 249
+      },
+      "style": {
+        "color": "#d95926",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f6857a2ec6f8e6d5950c8a93e956b04cc653e6a2",
+        "title": "e.g. Iron Savior \"Heavy Metal Never Dies\"",
+        "trackId": "4mJmi9z3o1B6k2vry39Ufh"
+      },
+      "elementId": "item397",
+      "href": "https://everynoise.com/engenremap-germanmetal.html"
+    },
+    {
+      "genreName": "black thrash",
+      "positioning": {
+        "top": 10018,
+        "left": 129
+      },
+      "style": {
+        "color": "#e43773",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2efe88664fd76358e3bc43e051fdd7a103135c56",
+        "title": "e.g. Deathhammer \"Warriors of Evil\"",
+        "trackId": "6jwaOZS3PhZk4SNxII4Uof"
+      },
+      "elementId": "item2650",
+      "href": "https://everynoise.com/engenremap-blackthrash.html"
+    }
   ]
 }

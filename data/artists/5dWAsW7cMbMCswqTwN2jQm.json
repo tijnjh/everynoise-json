@@ -15,11 +15,80 @@
   },
   "elementId": "item50",
   "href": "https://everynoise.com/artistprofile.html?id=5dWAsW7cMbMCswqTwN2jQm",
-  "id": "5dWAsW7cMbMCswqTwN2jQm",
+  "spotifyId": "5dWAsW7cMbMCswqTwN2jQm",
+  "itunesId": null,
   "genres": [
-    "celtic",
-    "irishfolk",
-    "uilleannpipes",
-    "irishbanjo"
+    {
+      "genreName": "celtic",
+      "positioning": {
+        "top": 16102,
+        "left": 501
+      },
+      "style": {
+        "color": "#6a982a",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9978210220f11fdd2ab9f8240cd7892e267c67c3",
+        "title": "e.g. Altan \"The Gap of Dreams / Nia’s Jig / The Beekeeper\"",
+        "trackId": "5MH17KACijBOpJZ6VGVibO"
+      },
+      "elementId": "item1008",
+      "href": "https://everynoise.com/engenremap-celtic.html"
+    },
+    {
+      "genreName": "irish folk",
+      "positioning": {
+        "top": 17278,
+        "left": 756
+      },
+      "style": {
+        "color": "#5e961c",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/53722244dc40c8dd95aed37eded2a3c604b31b0c",
+        "title": "e.g. De Dannan \"The Wren's Nest\"",
+        "trackId": "5dW0XRu5qb8sU6XsuIYlGk"
+      },
+      "elementId": "item1592",
+      "href": "https://everynoise.com/engenremap-irishfolk.html"
+    },
+    {
+      "genreName": "uilleann pipes",
+      "positioning": {
+        "top": 17061,
+        "left": 327
+      },
+      "style": {
+        "color": "#57a669",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/67433903b8229c41e494b879b42437b7311336e6",
+        "title": "e.g. Paddy Keenan \"Jutland\"",
+        "trackId": "5YZ0A6DLBMPijQDR7Am9h5"
+      },
+      "elementId": "item4408",
+      "href": "https://everynoise.com/engenremap-uilleannpipes.html"
+    },
+    {
+      "genreName": "irish banjo",
+      "positioning": {
+        "top": 16745,
+        "left": 877
+      },
+      "style": {
+        "color": "#789c62",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/231f587acca7bb0621307cf5623969f124c55993",
+        "title": "e.g. Peter Carberry and Angelina Carberry and John Blake \"Reels: Patsy Cambell's:Tie The Bonnet : Mick Finn's\"",
+        "trackId": "1y4rwW2PwLk6ukef9AxwIe"
+      },
+      "elementId": "item4683",
+      "href": "https://everynoise.com/engenremap-irishbanjo.html"
+    }
   ]
 }

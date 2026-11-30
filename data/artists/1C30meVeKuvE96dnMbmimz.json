@@ -15,9 +15,44 @@
   },
   "elementId": "item101",
   "href": "https://everynoise.com/artistprofile.html?id=1C30meVeKuvE96dnMbmimz",
-  "id": "1C30meVeKuvE96dnMbmimz",
+  "spotifyId": "1C30meVeKuvE96dnMbmimz",
+  "itunesId": null,
   "genres": [
-    "glitchhop",
-    "bristolelectronic"
+    {
+      "genreName": "glitch hop",
+      "positioning": {
+        "top": 3974,
+        "left": 893
+      },
+      "style": {
+        "color": "#b18777",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0647bf4aae0e39a358f85d68b0ebde89999bf682",
+        "title": "e.g. ill.gates \"Is You Is\"",
+        "trackId": "5sgvIBWsvTlzFGRezj6kvn"
+      },
+      "elementId": "item1152",
+      "href": "https://everynoise.com/engenremap-glitchhop.html"
+    },
+    {
+      "genreName": "bristol electronic",
+      "positioning": {
+        "top": 2765,
+        "left": 1011
+      },
+      "style": {
+        "color": "#b58799",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a32f31d51b80a0d7d3230ad5cb8ef3fe60aaec47",
+        "title": "e.g. Peverelist \"Roll with the Punches\"",
+        "trackId": "1DxvkBAExfcsgq8H916RUL"
+      },
+      "elementId": "item3320",
+      "href": "https://everynoise.com/engenremap-bristolelectronic.html"
+    }
   ]
 }

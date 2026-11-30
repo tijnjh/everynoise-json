@@ -15,9 +15,44 @@
   },
   "elementId": "item31",
   "href": "https://everynoise.com/artistprofile.html?id=44yZWwx4ud6rYJ7ZwtsgDy",
-  "id": "44yZWwx4ud6rYJ7ZwtsgDy",
+  "spotifyId": "44yZWwx4ud6rYJ7ZwtsgDy",
+  "itunesId": null,
   "genres": [
-    "deathdoom",
-    "australiandeathmetal"
+    {
+      "genreName": "death doom",
+      "positioning": {
+        "top": 10551,
+        "left": 74
+      },
+      "style": {
+        "color": "#c15ea3",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/522f14d6c674470bd6b9d6370cd2778f384bd3e4",
+        "title": "e.g. Mortiferum \"Eternal Procession\"",
+        "trackId": "6sWQO7NNedv8IHKUNZo6TO"
+      },
+      "elementId": "item4776",
+      "href": "https://everynoise.com/engenremap-deathdoom.html"
+    },
+    {
+      "genreName": "australian death metal",
+      "positioning": {
+        "top": 8972,
+        "left": 138
+      },
+      "style": {
+        "color": "#e14781",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/eb42ca2b16ce787ba1d0926e3c582ec10c12bced",
+        "title": "e.g. Disentomb \"Collapsing Skies\"",
+        "trackId": "06PxSbUUwFJwIvXBU4jC0i"
+      },
+      "elementId": "item4815",
+      "href": "https://everynoise.com/engenremap-australiandeathmetal.html"
+    }
   ]
 }

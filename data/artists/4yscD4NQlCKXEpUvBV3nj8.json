@@ -15,10 +15,62 @@
   },
   "elementId": "item110",
   "href": "https://everynoise.com/artistprofile.html?id=4yscD4NQlCKXEpUvBV3nj8",
-  "id": "4yscD4NQlCKXEpUvBV3nj8",
+  "spotifyId": "4yscD4NQlCKXEpUvBV3nj8",
+  "itunesId": 1785946558,
   "genres": [
-    "classicalperformance",
-    "baroqueensemble",
-    "historicallyinformedperformance"
+    {
+      "genreName": "classical performance",
+      "positioning": {
+        "top": 21596,
+        "left": 362
+      },
+      "style": {
+        "color": "#279a7d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e64ae1b6e789c754036bfd2db6630fe93250b688",
+        "title": "e.g. René Jacobs \"Le Nozze di Figaro, K. 492: Sinfonia\"",
+        "trackId": "4rjnWmrSRqXVkFWdKMG3pV"
+      },
+      "elementId": "item2340",
+      "href": "https://everynoise.com/engenremap-classicalperformance.html"
+    },
+    {
+      "genreName": "baroque ensemble",
+      "positioning": {
+        "top": 20468,
+        "left": 298
+      },
+      "style": {
+        "color": "#22a65e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/216cf72952910abff24563eb9b30297c4fc88af0",
+        "title": "e.g. Ensemble Zefiro \"Ouverture \"Wassermusik\" in C Major, TWV 55:C3: I. Ouverture\"",
+        "trackId": "1Na10M1YfOgXulc8bVZc3P"
+      },
+      "elementId": "item5298",
+      "href": "https://everynoise.com/engenremap-baroqueensemble.html"
+    },
+    {
+      "genreName": "historically informed performance",
+      "positioning": {
+        "top": 20342,
+        "left": 422
+      },
+      "style": {
+        "color": "#26a157",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bc7e8d7b89a853fcad13e675057855d23a030f49",
+        "title": "e.g. Akademie für Alte Musik Berlin \"Overture (Suite) No. 2 in B Minor, BWV 1067: V. Polonaise - Double\"",
+        "trackId": "0ojI1ZWoFx4F3yCHL1wMW6"
+      },
+      "elementId": "item5546",
+      "href": "https://everynoise.com/engenremap-historicallyinformedperformance.html"
+    }
   ]
 }

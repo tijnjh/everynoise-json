@@ -15,9 +15,44 @@
   },
   "elementId": "item55",
   "href": "https://everynoise.com/artistprofile.html?id=7ysGNWU37tHaPIG5QJLoX2",
-  "id": "7ysGNWU37tHaPIG5QJLoX2",
+  "spotifyId": "7ysGNWU37tHaPIG5QJLoX2",
+  "itunesId": null,
   "genres": [
-    "glamrock",
-    "artrock"
+    {
+      "genreName": "glam rock",
+      "positioning": {
+        "top": 11355,
+        "left": 528
+      },
+      "style": {
+        "color": "#ac711a",
+        "fontSize": "111%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/140ac147a161594b2af013c36f29ee52495df989",
+        "title": "e.g. T. Rex \"Get It On\"",
+        "trackId": "0LoQuiekvzqx7n8flgEKzF"
+      },
+      "elementId": "item133",
+      "href": "https://everynoise.com/engenremap-glamrock.html"
+    },
+    {
+      "genreName": "art rock",
+      "positioning": {
+        "top": 12934,
+        "left": 521
+      },
+      "style": {
+        "color": "#917d29",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c82f78cdb980913052039da865227c934160df33",
+        "title": "e.g. Yes \"Owner of a Lonely Heart\"",
+        "trackId": "0GTK6TesV108Jj5D3MHsYb"
+      },
+      "elementId": "item154",
+      "href": "https://everynoise.com/engenremap-artrock.html"
+    }
   ]
 }

@@ -15,10 +15,62 @@
   },
   "elementId": "item28",
   "href": "https://everynoise.com/artistprofile.html?id=6ygtSGdFH18miXSoJCRFCX",
-  "id": "6ygtSGdFH18miXSoJCRFCX",
+  "spotifyId": "6ygtSGdFH18miXSoJCRFCX",
+  "itunesId": null,
   "genres": [
-    "minimalism",
-    "contemporaryclassicalpiano",
-    "russiancontemporaryclassical"
+    {
+      "genreName": "minimalism",
+      "positioning": {
+        "top": 20923,
+        "left": 354
+      },
+      "style": {
+        "color": "#23a7af",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2ebf816cc705544460cc05dab25b874e149f624f",
+        "title": "e.g. Terry Riley \"A Rainbow in the Curved Air - Instrumental\"",
+        "trackId": "0aGvcIUEdMq9PelZIGJOBU"
+      },
+      "elementId": "item1716",
+      "href": "https://everynoise.com/engenremap-minimalism.html"
+    },
+    {
+      "genreName": "contemporary classical piano",
+      "positioning": {
+        "top": 21376,
+        "left": 581
+      },
+      "style": {
+        "color": "#1b9db6",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4d09cb0ff1f2d0982290b64883df3fb4de15b8bf",
+        "title": "e.g. Nicolas Hodges \"Adams: Hallelujah Junction: 1st Movement\"",
+        "trackId": "4A1VmZQ2rdCS07En1TLDNb"
+      },
+      "elementId": "item5206",
+      "href": "https://everynoise.com/engenremap-contemporaryclassicalpiano.html"
+    },
+    {
+      "genreName": "russian contemporary classical",
+      "positioning": {
+        "top": 21656,
+        "left": 335
+      },
+      "style": {
+        "color": "#229b8f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c317181ceca621478e88a8f86eb703e562cba381",
+        "title": "e.g. Vladimir Martynov \"Vladimir Martynov: The Beatitudes\"",
+        "trackId": "35bfCo1peMNIjrsrMPm7Aw"
+      },
+      "elementId": "item5289",
+      "href": "https://everynoise.com/engenremap-russiancontemporaryclassical.html"
+    }
   ]
 }

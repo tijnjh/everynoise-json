@@ -15,10 +15,62 @@
   },
   "elementId": "item71",
   "href": "https://everynoise.com/artistprofile.html?id=7gjqZ8coFZimZDtdk04WP1",
-  "id": "7gjqZ8coFZimZDtdk04WP1",
+  "spotifyId": "7gjqZ8coFZimZDtdk04WP1",
+  "itunesId": null,
   "genres": [
-    "italianpop",
-    "italianhiphop",
-    "funkcarioca"
+    {
+      "genreName": "italian pop",
+      "positioning": {
+        "top": 9338,
+        "left": 751
+      },
+      "style": {
+        "color": "#a28b06",
+        "fontSize": "114%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/28765fd9281f1c6ae3b1163a53f8c4564eb8fff2",
+        "title": "e.g. Takagi & Ketra \"EVERYDAY (feat. Shiva, ANNA, Geolier)\"",
+        "trackId": "20bTkdvyWZjO4ORHmzXQR4"
+      },
+      "elementId": "item72",
+      "href": "https://everynoise.com/engenremap-italianpop.html"
+    },
+    {
+      "genreName": "italian hip hop",
+      "positioning": {
+        "top": 8939,
+        "left": 973
+      },
+      "style": {
+        "color": "#b38a06",
+        "fontSize": "112%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/de40bf03511289536ab80dcf98587bad99079a28",
+        "title": "e.g. Izi \"Chic\"",
+        "trackId": "7jUJ2RmT4PFHHq4goMWqm3"
+      },
+      "elementId": "item103",
+      "href": "https://everynoise.com/engenremap-italianhiphop.html"
+    },
+    {
+      "genreName": "funk carioca",
+      "positioning": {
+        "top": 6550,
+        "left": 1205
+      },
+      "style": {
+        "color": "#b38605",
+        "fontSize": "111%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/00e6f782cba094089dc177063fe2db8cb0dcdc3b",
+        "title": "e.g. ZAAC \"Vai Embrazando\"",
+        "trackId": "41RtcX3L4Ee6AzgZEBkMFC"
+      },
+      "elementId": "item134",
+      "href": "https://everynoise.com/engenremap-funkcarioca.html"
+    }
   ]
 }

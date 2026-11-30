@@ -15,9 +15,44 @@
   },
   "elementId": "item38",
   "href": "https://everynoise.com/artistprofile.html?id=7xJVICbAWizNBKBD3mRWjF",
-  "id": "7xJVICbAWizNBKBD3mRWjF",
+  "spotifyId": "7xJVICbAWizNBKBD3mRWjF",
+  "itunesId": null,
   "genres": [
-    "electra",
-    "canadianelectronic"
+    {
+      "genreName": "electra",
+      "positioning": {
+        "top": 5202,
+        "left": 885
+      },
+      "style": {
+        "color": "#999192",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3094334e7322da567442f5e3e4a42c360a18eb8b",
+        "title": "e.g. Laurel Halo \"Atlas\"",
+        "trackId": "2fRj10zHMEuzwNCGOirFmb"
+      },
+      "elementId": "item628",
+      "href": "https://everynoise.com/engenremap-electra.html"
+    },
+    {
+      "genreName": "canadian electronic",
+      "positioning": {
+        "top": 2177,
+        "left": 986
+      },
+      "style": {
+        "color": "#bf846d",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/16a85b6dfa325f9e56d90784fef549e3cd02d04c",
+        "title": "e.g. Zeds Dead \"One Three Nine\"",
+        "trackId": "5WsSAyixmdLYcl3FRMjZM1"
+      },
+      "elementId": "item851",
+      "href": "https://everynoise.com/engenremap-canadianelectronic.html"
+    }
   ]
 }

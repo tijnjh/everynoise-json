@@ -15,10 +15,62 @@
   },
   "elementId": "item33",
   "href": "https://everynoise.com/artistprofile.html?id=3kHPonWAtuUyon3VzpwXkD",
-  "id": "3kHPonWAtuUyon3VzpwXkD",
+  "spotifyId": "3kHPonWAtuUyon3VzpwXkD",
+  "itunesId": null,
   "genres": [
-    "finnishpunk",
-    "finnishindie",
-    "musiikkialapista"
+    {
+      "genreName": "finnish punk",
+      "positioning": {
+        "top": 9587,
+        "left": 337
+      },
+      "style": {
+        "color": "#d6591a",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/63dfcd218e79c8b86ee63605ec8e2e3342a03b13",
+        "title": "e.g. Jätä Jämät \"Kela meidät pelastaa\"",
+        "trackId": "1AgA5zaySER3iRGz5a3vb5"
+      },
+      "elementId": "item2970",
+      "href": "https://everynoise.com/engenremap-finnishpunk.html"
+    },
+    {
+      "genreName": "finnish indie",
+      "positioning": {
+        "top": 8650,
+        "left": 621
+      },
+      "style": {
+        "color": "#918d5b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/af39bba99f6f5649f1aef44dafb89e986c7d9335",
+        "title": "e.g. Kynnet \"Helpommin sanottu kuin tehty\"",
+        "trackId": "6chRKYAV70uD2tCIs6VtzD"
+      },
+      "elementId": "item3086",
+      "href": "https://everynoise.com/engenremap-finnishindie.html"
+    },
+    {
+      "genreName": "musiikkia lapista",
+      "positioning": {
+        "top": 11305,
+        "left": 736
+      },
+      "style": {
+        "color": "#98761d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1d5ae46dd464ec806b27b0c6420da7836eab9916",
+        "title": "e.g. Puhelinseksi \"Haista Helena vittu (mä ryyppään taas)\"",
+        "trackId": "0x7LqJDkN5AbUldqMo5BVm"
+      },
+      "elementId": "item4873",
+      "href": "https://everynoise.com/engenremap-musiikkialapista.html"
+    }
   ]
 }

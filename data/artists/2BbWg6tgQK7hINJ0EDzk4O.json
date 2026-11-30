@@ -15,9 +15,44 @@
   },
   "elementId": "item186",
   "href": "https://everynoise.com/artistprofile.html?id=2BbWg6tgQK7hINJ0EDzk4O",
-  "id": "2BbWg6tgQK7hINJ0EDzk4O",
+  "spotifyId": "2BbWg6tgQK7hINJ0EDzk4O",
+  "itunesId": null,
   "genres": [
-    "frenchpop",
-    "cloudrapfrancais"
+    {
+      "genreName": "french pop",
+      "positioning": {
+        "top": 9855,
+        "left": 711
+      },
+      "style": {
+        "color": "#9e8708",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c4ea074194e84f4d281e0adebbcc21b660b4259b",
+        "title": "e.g. Amir \"Longtemps\"",
+        "trackId": "73yB2HMz9zu0VcueZ4P1UU"
+      },
+      "elementId": "item194",
+      "href": "https://everynoise.com/engenremap-frenchpop.html"
+    },
+    {
+      "genreName": "cloud rap francais",
+      "positioning": {
+        "top": 11315,
+        "left": 1047
+      },
+      "style": {
+        "color": "#8d9803",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d8775cc66d27d1bce8bed3d761798fee5f123354",
+        "title": "e.g. Roshi \"Journal de bord\"",
+        "trackId": "7ATSdSIJfgcaIiJz0U7WCT"
+      },
+      "elementId": "item452",
+      "href": "https://everynoise.com/engenremap-cloudrapfrancais.html"
+    }
   ]
 }

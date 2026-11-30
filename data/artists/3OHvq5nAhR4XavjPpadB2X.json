@@ -15,9 +15,44 @@
   },
   "elementId": "item30",
   "href": "https://everynoise.com/artistprofile.html?id=3OHvq5nAhR4XavjPpadB2X",
-  "id": "3OHvq5nAhR4XavjPpadB2X",
+  "spotifyId": "3OHvq5nAhR4XavjPpadB2X",
+  "itunesId": 75242751,
   "genres": [
-    "latvianpop",
-    "balticclassical"
+    {
+      "genreName": "latvian pop",
+      "positioning": {
+        "top": 7483,
+        "left": 726
+      },
+      "style": {
+        "color": "#9a891d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bc4a09c5c12cd56e07aa156638587b877c6b3068",
+        "title": "e.g. Autobuss debesis \"Lilioma dziesma\"",
+        "trackId": "3GuvLTH6JldBP7Ctk1B82Q"
+      },
+      "elementId": "item2809",
+      "href": "https://everynoise.com/engenremap-latvianpop.html"
+    },
+    {
+      "genreName": "baltic classical",
+      "positioning": {
+        "top": 21889,
+        "left": 221
+      },
+      "style": {
+        "color": "#1aa374",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/73fad68b4108659817910dbf3a08ea7c4a3b9086",
+        "title": "e.g. Arvo Pärt \"Spiegel im spiegel\"",
+        "trackId": "7zHd9LxIZB8WKosSWN9Umj"
+      },
+      "elementId": "item3689",
+      "href": "https://everynoise.com/engenremap-balticclassical.html"
+    }
   ]
 }

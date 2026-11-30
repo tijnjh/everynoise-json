@@ -15,9 +15,44 @@
   },
   "elementId": "item57",
   "href": "https://everynoise.com/artistprofile.html?id=3KrnIaNTFCYzjThFz60hbP",
-  "id": "3KrnIaNTFCYzjThFz60hbP",
+  "spotifyId": "3KrnIaNTFCYzjThFz60hbP",
+  "itunesId": null,
   "genres": [
-    "jazztronica",
-    "jazzdrums"
+    {
+      "genreName": "jazztronica",
+      "positioning": {
+        "top": 5705,
+        "left": 895
+      },
+      "style": {
+        "color": "#a2877f",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/75bffc08ffdcab989bf6dd535cd8d20d20b01153",
+        "title": "e.g. Fila Brazillia \"A Zed And Two L's\"",
+        "trackId": "0zaNoKovmrdck2PeLdGpeQ"
+      },
+      "elementId": "item1091",
+      "href": "https://everynoise.com/engenremap-jazztronica.html"
+    },
+    {
+      "genreName": "jazz drums",
+      "positioning": {
+        "top": 17909,
+        "left": 887
+      },
+      "style": {
+        "color": "#6e805f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bf3a45bb82830f8d0b885a32531b247691810d38",
+        "title": "e.g. Roy Haynes \"Reflection\"",
+        "trackId": "0FIv9GZQLChK9vUXxTC9CB"
+      },
+      "elementId": "item3230",
+      "href": "https://everynoise.com/engenremap-jazzdrums.html"
+    }
   ]
 }

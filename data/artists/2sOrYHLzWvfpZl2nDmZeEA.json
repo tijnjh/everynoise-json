@@ -15,10 +15,62 @@
   },
   "elementId": "item152",
   "href": "https://everynoise.com/artistprofile.html?id=2sOrYHLzWvfpZl2nDmZeEA",
-  "id": "2sOrYHLzWvfpZl2nDmZeEA",
+  "spotifyId": "2sOrYHLzWvfpZl2nDmZeEA",
+  "itunesId": null,
   "genres": [
-    "traditionalblues",
-    "countrygospel",
-    "jugband"
+    {
+      "genreName": "traditional blues",
+      "positioning": {
+        "top": 18815,
+        "left": 1032
+      },
+      "style": {
+        "color": "#628823",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1ef7d8ce578d449dd20f111e5cbd1c82cb93aaaa",
+        "title": "e.g. Blind Lemon Jefferson \"Match Box Blues\"",
+        "trackId": "1c676ThK6tHWNmCZw4yWGN"
+      },
+      "elementId": "item933",
+      "href": "https://everynoise.com/engenremap-traditionalblues.html"
+    },
+    {
+      "genreName": "country gospel",
+      "positioning": {
+        "top": 17329,
+        "left": 893
+      },
+      "style": {
+        "color": "#5a9410",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2de2e4f31487ded6459da89d8e816f98b62007c3",
+        "title": "e.g. The Carter Family \"Will the Circle Be Unbroken\"",
+        "trackId": "0QpactOWKs6d2vbTdDyVsS"
+      },
+      "elementId": "item1788",
+      "href": "https://everynoise.com/engenremap-countrygospel.html"
+    },
+    {
+      "genreName": "jug band",
+      "positioning": {
+        "top": 20514,
+        "left": 1038
+      },
+      "style": {
+        "color": "#518f28",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/772ad8a3e972b052d78b17492d0d99b33f08c72b",
+        "title": "e.g. Dixieland Jug Blowers \"Banjoreno\"",
+        "trackId": "4He1HxkLrgV3lxvG9dY954"
+      },
+      "elementId": "item5391",
+      "href": "https://everynoise.com/engenremap-jugband.html"
+    }
   ]
 }

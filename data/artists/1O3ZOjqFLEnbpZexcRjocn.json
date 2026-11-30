@@ -15,10 +15,62 @@
   },
   "elementId": "item75",
   "href": "https://everynoise.com/artistprofile.html?id=1O3ZOjqFLEnbpZexcRjocn",
-  "id": "1O3ZOjqFLEnbpZexcRjocn",
+  "spotifyId": "1O3ZOjqFLEnbpZexcRjocn",
+  "itunesId": null,
   "genres": [
-    "electronica",
-    "instrumentalhiphop",
-    "jazztronica"
+    {
+      "genreName": "electronica",
+      "positioning": {
+        "top": 4483,
+        "left": 817
+      },
+      "style": {
+        "color": "#9e8982",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/723823fc69400fdf4dd0ada971633170961b668e",
+        "title": "e.g. Caribou \"Can't Do Without You\"",
+        "trackId": "2f14cB0pXqhgQDeNmQDkXf"
+      },
+      "elementId": "item224",
+      "href": "https://everynoise.com/engenremap-electronica.html"
+    },
+    {
+      "genreName": "instrumental hip hop",
+      "positioning": {
+        "top": 6741,
+        "left": 909
+      },
+      "style": {
+        "color": "#a37f6c",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c9d184de5e261c556949600e030053f112dffbf1",
+        "title": "e.g. Madlib \"Distant Land\"",
+        "trackId": "41tBQExRZer0h3Gb4hAhSn"
+      },
+      "elementId": "item546",
+      "href": "https://everynoise.com/engenremap-instrumentalhiphop.html"
+    },
+    {
+      "genreName": "jazztronica",
+      "positioning": {
+        "top": 5705,
+        "left": 895
+      },
+      "style": {
+        "color": "#a2877f",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/75bffc08ffdcab989bf6dd535cd8d20d20b01153",
+        "title": "e.g. Fila Brazillia \"A Zed And Two L's\"",
+        "trackId": "0zaNoKovmrdck2PeLdGpeQ"
+      },
+      "elementId": "item1091",
+      "href": "https://everynoise.com/engenremap-jazztronica.html"
+    }
   ]
 }

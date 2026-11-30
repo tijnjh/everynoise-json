@@ -15,9 +15,44 @@
   },
   "elementId": "item59",
   "href": "https://everynoise.com/artistprofile.html?id=7pE6L7UH1Pqh7FAnCGZ4f8",
-  "id": "7pE6L7UH1Pqh7FAnCGZ4f8",
+  "spotifyId": "7pE6L7UH1Pqh7FAnCGZ4f8",
+  "itunesId": null,
   "genres": [
-    "nuevacancion",
-    "cancioninfantillatinoamericana"
+    {
+      "genreName": "nueva cancion",
+      "positioning": {
+        "top": 17709,
+        "left": 911
+      },
+      "style": {
+        "color": "#599a15",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1f3cdd51f44d4dd65628f01531f0f04000107ab2",
+        "title": "e.g. Quilapayún \"La Muralla\"",
+        "trackId": "0mVONIZXWCRXVueqDXZuUm"
+      },
+      "elementId": "item963",
+      "href": "https://everynoise.com/engenremap-nuevacancion.html"
+    },
+    {
+      "genreName": "cancion infantil latinoamericana",
+      "positioning": {
+        "top": 13807,
+        "left": 1030
+      },
+      "style": {
+        "color": "#709507",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/623fa8b245ff5cc9d5ef12402fc48348d7fd6f2b",
+        "title": "e.g. Mariana Baggio \"Luna Lanar\"",
+        "trackId": "5QmEL6ccPv9mSl6NmbBsPv"
+      },
+      "elementId": "item1253",
+      "href": "https://everynoise.com/engenremap-cancioninfantillatinoamericana.html"
+    }
   ]
 }

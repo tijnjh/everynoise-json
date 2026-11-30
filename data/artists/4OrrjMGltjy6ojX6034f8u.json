@@ -15,9 +15,44 @@
   },
   "elementId": "item33",
   "href": "https://everynoise.com/artistprofile.html?id=4OrrjMGltjy6ojX6034f8u",
-  "id": "4OrrjMGltjy6ojX6034f8u",
+  "spotifyId": "4OrrjMGltjy6ojX6034f8u",
+  "itunesId": 3221413,
   "genres": [
-    "celticrock",
-    "britishfolk"
+    {
+      "genreName": "celtic rock",
+      "positioning": {
+        "top": 10956,
+        "left": 439
+      },
+      "style": {
+        "color": "#a1811d",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ac2998ec85cf529f6ae6af384b756f92c9a4dbdc",
+        "title": "e.g. Young Dubliners \"Foggy Dew\"",
+        "trackId": "3P5xGbdRQxsCOAcrz9B6GN"
+      },
+      "elementId": "item592",
+      "href": "https://everynoise.com/engenremap-celticrock.html"
+    },
+    {
+      "genreName": "british folk",
+      "positioning": {
+        "top": 16565,
+        "left": 777
+      },
+      "style": {
+        "color": "#569b1c",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ed51c02cb2e8fc384dfc838869c9ec364d8eac3a",
+        "title": "e.g. Sandy Denny \"It'll Take A Long Time\"",
+        "trackId": "5Hc8WIK7qgBQ2vRSn19gG6"
+      },
+      "elementId": "item1004",
+      "href": "https://everynoise.com/engenremap-britishfolk.html"
+    }
   ]
 }

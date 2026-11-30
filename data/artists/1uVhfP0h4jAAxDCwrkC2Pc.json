@@ -15,9 +15,44 @@
   },
   "elementId": "item83",
   "href": "https://everynoise.com/artistprofile.html?id=1uVhfP0h4jAAxDCwrkC2Pc",
-  "id": "1uVhfP0h4jAAxDCwrkC2Pc",
+  "spotifyId": "1uVhfP0h4jAAxDCwrkC2Pc",
+  "itunesId": null,
   "genres": [
-    "northcarolinametal",
-    "slamdeathmetal"
+    {
+      "genreName": "north carolina metal",
+      "positioning": {
+        "top": 9798,
+        "left": 214
+      },
+      "style": {
+        "color": "#d05953",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3713c622594a7911d85533ebdd45be79ee14e197",
+        "title": "e.g. Corrosion Of Conformity \"Clean My Wounds\"",
+        "trackId": "6g48vpikqU2atsrDXdGzKo"
+      },
+      "elementId": "item3589",
+      "href": "https://everynoise.com/engenremap-northcarolinametal.html"
+    },
+    {
+      "genreName": "slam death metal",
+      "positioning": {
+        "top": 9291,
+        "left": 187
+      },
+      "style": {
+        "color": "#e741b5",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c7e28123086215b47180a2becb0f3890ccaa04d0",
+        "title": "e.g. Guttural Corpora Cavernosa \"See You in Disneyland\"",
+        "trackId": "5AzfwGNzOrQhfM1xOntRDY"
+      },
+      "elementId": "item3619",
+      "href": "https://everynoise.com/engenremap-slamdeathmetal.html"
+    }
   ]
 }

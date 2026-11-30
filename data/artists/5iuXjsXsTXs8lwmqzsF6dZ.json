@@ -15,10 +15,62 @@
   },
   "elementId": "item98",
   "href": "https://everynoise.com/artistprofile.html?id=5iuXjsXsTXs8lwmqzsF6dZ",
-  "id": "5iuXjsXsTXs8lwmqzsF6dZ",
+  "spotifyId": "5iuXjsXsTXs8lwmqzsF6dZ",
+  "itunesId": null,
   "genres": [
-    "dutchpop",
-    "dutchrock",
-    "dutchamericana"
+    {
+      "genreName": "dutch pop",
+      "positioning": {
+        "top": 9749,
+        "left": 708
+      },
+      "style": {
+        "color": "#8c8d09",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e58a6b3c59fd208fa3a7e1ffecd0fd22ede4baca",
+        "title": "e.g. Maan \"Stiekem\"",
+        "trackId": "4fWyBvLIPO68D2Ff87t1em"
+      },
+      "elementId": "item367",
+      "href": "https://everynoise.com/engenremap-dutchpop.html"
+    },
+    {
+      "genreName": "dutch rock",
+      "positioning": {
+        "top": 10313,
+        "left": 551
+      },
+      "style": {
+        "color": "#97850c",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/088ac9456f01716dfe85e0b0fbcf7811642ddaa7",
+        "title": "e.g. Van Dik Hout \"Stil In Mij\"",
+        "trackId": "3xOiF0xnt47PgOwprICudF"
+      },
+      "elementId": "item644",
+      "href": "https://everynoise.com/engenremap-dutchrock.html"
+    },
+    {
+      "genreName": "dutch americana",
+      "positioning": {
+        "top": 13121,
+        "left": 586
+      },
+      "style": {
+        "color": "#7e930e",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b02fcf3da4577d5faa39366992d7a4574aa0c493",
+        "title": "e.g. Douwe Bob \"This World Is Our Home\"",
+        "trackId": "0HUapsBY3CrGXtMzUrsOvY"
+      },
+      "elementId": "item2437",
+      "href": "https://everynoise.com/engenremap-dutchamericana.html"
+    }
   ]
 }

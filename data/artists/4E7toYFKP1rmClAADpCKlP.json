@@ -15,9 +15,44 @@
   },
   "elementId": "item141",
   "href": "https://everynoise.com/artistprofile.html?id=4E7toYFKP1rmClAADpCKlP",
-  "id": "4E7toYFKP1rmClAADpCKlP",
+  "spotifyId": "4E7toYFKP1rmClAADpCKlP",
+  "itunesId": null,
   "genres": [
-    "germanmetal",
-    "germanthrashmetal"
+    {
+      "genreName": "german metal",
+      "positioning": {
+        "top": 5890,
+        "left": 249
+      },
+      "style": {
+        "color": "#d95926",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f6857a2ec6f8e6d5950c8a93e956b04cc653e6a2",
+        "title": "e.g. Iron Savior \"Heavy Metal Never Dies\"",
+        "trackId": "4mJmi9z3o1B6k2vry39Ufh"
+      },
+      "elementId": "item397",
+      "href": "https://everynoise.com/engenremap-germanmetal.html"
+    },
+    {
+      "genreName": "german thrash metal",
+      "positioning": {
+        "top": 7297,
+        "left": 209
+      },
+      "style": {
+        "color": "#ec443d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6442e6c669dad0f28cf12cc310e5eae79e81d8bd",
+        "title": "e.g. Traitor \"Mad Dictator\"",
+        "trackId": "3WGMxrtnHowRRdmHctXfpW"
+      },
+      "elementId": "item3183",
+      "href": "https://everynoise.com/engenremap-germanthrashmetal.html"
+    }
   ]
 }

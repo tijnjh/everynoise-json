@@ -15,9 +15,44 @@
   },
   "elementId": "item42",
   "href": "https://everynoise.com/artistprofile.html?id=5OXxXSzmT3sRZVBcvgcrc6",
-  "id": "5OXxXSzmT3sRZVBcvgcrc6",
+  "spotifyId": "5OXxXSzmT3sRZVBcvgcrc6",
+  "itunesId": null,
   "genres": [
-    "cameroonianpop",
-    "cameroonianhiphop"
+    {
+      "genreName": "cameroonian pop",
+      "positioning": {
+        "top": 11078,
+        "left": 1011
+      },
+      "style": {
+        "color": "#b28909",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/07952be5f5bac3aa3d4bcd7d04476365a04c4a7f",
+        "title": "e.g. Magasco \"Sokoto\"",
+        "trackId": "42iyYaSatnU9JOFJ1MZ6Pv"
+      },
+      "elementId": "item3602",
+      "href": "https://everynoise.com/engenremap-cameroonianpop.html"
+    },
+    {
+      "genreName": "cameroonian hip hop",
+      "positioning": {
+        "top": 11365,
+        "left": 1053
+      },
+      "style": {
+        "color": "#b88704",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1c36bd20e5ae18562b00692afa818911ee968b36",
+        "title": "e.g. Ngoma \"LIBÉREZ LES TETONS\"",
+        "trackId": "1U8nmK03LuDWfzq63aGbQA"
+      },
+      "elementId": "item4494",
+      "href": "https://everynoise.com/engenremap-cameroonianhiphop.html"
+    }
   ]
 }

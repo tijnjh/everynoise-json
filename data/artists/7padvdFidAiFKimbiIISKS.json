@@ -15,9 +15,44 @@
   },
   "elementId": "item13",
   "href": "https://everynoise.com/artistprofile.html?id=7padvdFidAiFKimbiIISKS",
-  "id": "7padvdFidAiFKimbiIISKS",
+  "spotifyId": "7padvdFidAiFKimbiIISKS",
+  "itunesId": null,
   "genres": [
-    "musicasarda",
-    "polyphony"
+    {
+      "genreName": "musica sarda",
+      "positioning": {
+        "top": 14688,
+        "left": 642
+      },
+      "style": {
+        "color": "#7d8d13",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/eb9cca3e25393ef0911e2c4a360bf699caae6268",
+        "title": "e.g. Bertas \"Como cheria\"",
+        "trackId": "2L0BFA84Cg0myc4OokPovn"
+      },
+      "elementId": "item2784",
+      "href": "https://everynoise.com/engenremap-musicasarda.html"
+    },
+    {
+      "genreName": "polyphony",
+      "positioning": {
+        "top": 19825,
+        "left": 258
+      },
+      "style": {
+        "color": "#3d9f12",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/960dc5bac6dae8387ca80850f333919c60a1e3aa",
+        "title": "e.g. Voci di a Gravona \"Sucietà\"",
+        "trackId": "6Bbdmt1zcZb1yDNW455cht"
+      },
+      "elementId": "item3789",
+      "href": "https://everynoise.com/engenremap-polyphony.html"
+    }
   ]
 }

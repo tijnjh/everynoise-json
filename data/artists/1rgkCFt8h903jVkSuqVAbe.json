@@ -15,9 +15,44 @@
   },
   "elementId": "item113",
   "href": "https://everynoise.com/artistprofile.html?id=1rgkCFt8h903jVkSuqVAbe",
-  "id": "1rgkCFt8h903jVkSuqVAbe",
+  "spotifyId": "1rgkCFt8h903jVkSuqVAbe",
+  "itunesId": null,
   "genres": [
-    "germanindie",
-    "antideutsche"
+    {
+      "genreName": "german indie",
+      "positioning": {
+        "top": 8087,
+        "left": 703
+      },
+      "style": {
+        "color": "#9a8627",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/eae3ed34d540ce647c238fda91453a714c1ad8db",
+        "title": "e.g. Gisbert Zu Knyphausen \"Dreh dich nicht um\"",
+        "trackId": "2c9NNuOGFS3L9QOs0RdB9M"
+      },
+      "elementId": "item955",
+      "href": "https://everynoise.com/engenremap-germanindie.html"
+    },
+    {
+      "genreName": "antideutsche",
+      "positioning": {
+        "top": 6290,
+        "left": 781
+      },
+      "style": {
+        "color": "#bf7513",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f26418c8af7619111dcaae89882e95465caaa535",
+        "title": "e.g. Egotronic \"Rannte der Sonne hinterher\"",
+        "trackId": "7p342aXmnVq44ZTtTRdL7j"
+      },
+      "elementId": "item1566",
+      "href": "https://everynoise.com/engenremap-antideutsche.html"
+    }
   ]
 }

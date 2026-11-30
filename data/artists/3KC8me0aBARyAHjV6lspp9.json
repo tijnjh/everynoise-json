@@ -15,9 +15,44 @@
   },
   "elementId": "item65",
   "href": "https://everynoise.com/artistprofile.html?id=3KC8me0aBARyAHjV6lspp9",
-  "id": "3KC8me0aBARyAHjV6lspp9",
+  "spotifyId": "3KC8me0aBARyAHjV6lspp9",
+  "itunesId": 1435779274,
   "genres": [
-    "indieboliviano",
-    "jazzboliviano"
+    {
+      "genreName": "indie boliviano",
+      "positioning": {
+        "top": 7545,
+        "left": 739
+      },
+      "style": {
+        "color": "#948e3c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/900ab0061d8de8d961165379e324e2a26e0e7227",
+        "title": "e.g. Electroshock \"Esperame\"",
+        "trackId": "7KZWkHMMCwVnMFjqnq5UlI"
+      },
+      "elementId": "item5375",
+      "href": "https://everynoise.com/engenremap-indieboliviano.html"
+    },
+    {
+      "genreName": "jazz boliviano",
+      "positioning": {
+        "top": 14959,
+        "left": 802
+      },
+      "style": {
+        "color": "#739856",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/61cded1f9db37cd85e0fb5e195e9baf8d5081f72",
+        "title": "e.g. Efecto Mandarina \"Quiero Despertar\"",
+        "trackId": "0Smff0LZiFsycpdmEufbMI"
+      },
+      "elementId": "item5972",
+      "href": "https://everynoise.com/engenremap-jazzboliviano.html"
+    }
   ]
 }

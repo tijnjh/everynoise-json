@@ -15,10 +15,62 @@
   },
   "elementId": "item4",
   "href": "https://everynoise.com/artistprofile.html?id=3iSORLy7akvZ1g6QUMnM5f",
-  "id": "3iSORLy7akvZ1g6QUMnM5f",
+  "spotifyId": "3iSORLy7akvZ1g6QUMnM5f",
+  "itunesId": 992263953,
   "genres": [
-    "welshmetal",
-    "britishdeathmetal",
-    "veganstraightedge"
+    {
+      "genreName": "welsh metal",
+      "positioning": {
+        "top": 7310,
+        "left": 240
+      },
+      "style": {
+        "color": "#d95b3a",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cbd4808277ab41fa02f6f90c2b0b9e3b0f15572a",
+        "title": "e.g. Skindred \"Nobody\"",
+        "trackId": "581mukhDjta60CCwpvnjL9"
+      },
+      "elementId": "item1700",
+      "href": "https://everynoise.com/engenremap-welshmetal.html"
+    },
+    {
+      "genreName": "british death metal",
+      "positioning": {
+        "top": 10867,
+        "left": 138
+      },
+      "style": {
+        "color": "#e33988",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4b029a5e29b381c2e73706f2c55c5df66badddb9",
+        "title": "e.g. Benediction \"Stormcrow\"",
+        "trackId": "2vEU8DLZzKSiouUtL9UnZ9"
+      },
+      "elementId": "item3324",
+      "href": "https://everynoise.com/engenremap-britishdeathmetal.html"
+    },
+    {
+      "genreName": "vegan straight edge",
+      "positioning": {
+        "top": 11210,
+        "left": 313
+      },
+      "style": {
+        "color": "#d85636",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b31eb826e4016d065a52fef27846f3b38b413b2f",
+        "title": "e.g. Morning Again \"Turning Over\"",
+        "trackId": "6F3hr9gq8CWH6xuUFyWw1L"
+      },
+      "elementId": "item3845",
+      "href": "https://everynoise.com/engenremap-veganstraightedge.html"
+    }
   ]
 }

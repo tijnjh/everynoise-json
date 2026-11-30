@@ -15,9 +15,44 @@
   },
   "elementId": "item86",
   "href": "https://everynoise.com/artistprofile.html?id=2mm35IgIsk4NsPWnmLGbSF",
-  "id": "2mm35IgIsk4NsPWnmLGbSF",
+  "spotifyId": "2mm35IgIsk4NsPWnmLGbSF",
+  "itunesId": null,
   "genres": [
-    "scottishrock",
-    "dundeeindie"
+    {
+      "genreName": "scottish rock",
+      "positioning": {
+        "top": 7878,
+        "left": 406
+      },
+      "style": {
+        "color": "#ae7a25",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4c4e9445462a39692536aa21df72daef1d0a71d4",
+        "title": "e.g. Frightened Rabbit \"The Woodpile\"",
+        "trackId": "5Zt5q2j5OEdcR3HtwxivZQ"
+      },
+      "elementId": "item711",
+      "href": "https://everynoise.com/engenremap-scottishrock.html"
+    },
+    {
+      "genreName": "dundee indie",
+      "positioning": {
+        "top": 10060,
+        "left": 392
+      },
+      "style": {
+        "color": "#aa7936",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fb4119d57a0d1fbedf492496876fd0bf0ce37279",
+        "title": "e.g. The View \"Same Jeans\"",
+        "trackId": "5aUwnYLjQD7OfLMJDWSnsT"
+      },
+      "elementId": "item4818",
+      "href": "https://everynoise.com/engenremap-dundeeindie.html"
+    }
   ]
 }

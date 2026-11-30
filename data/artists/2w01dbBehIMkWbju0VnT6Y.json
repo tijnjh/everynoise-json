@@ -15,10 +15,62 @@
   },
   "elementId": "item129",
   "href": "https://everynoise.com/artistprofile.html?id=2w01dbBehIMkWbju0VnT6Y",
-  "id": "2w01dbBehIMkWbju0VnT6Y",
+  "spotifyId": "2w01dbBehIMkWbju0VnT6Y",
+  "itunesId": 17005118,
   "genres": [
-    "partyschlager",
-    "discofox",
-    "deepdiscofox"
+    {
+      "genreName": "partyschlager",
+      "positioning": {
+        "top": 1899,
+        "left": 799
+      },
+      "style": {
+        "color": "#ef5f01",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7d5c11f7517afbc04fa7b8b14afc4dba1bfdfe1d",
+        "title": "e.g. Sabbotage \"Wir versaufen unser Geld\"",
+        "trackId": "5l1ReQ4S8mfTQp1nCUO5vT"
+      },
+      "elementId": "item880",
+      "href": "https://everynoise.com/engenremap-partyschlager.html"
+    },
+    {
+      "genreName": "discofox",
+      "positioning": {
+        "top": 1914,
+        "left": 826
+      },
+      "style": {
+        "color": "#e56b04",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d04f1a18153fab4075d33dfd950930eb65fdb3f3",
+        "title": "e.g. Mike Bauhaus \"Nun sag schon Adieu\"",
+        "trackId": "1o11TKaZxsMTYvwb0aUsrn"
+      },
+      "elementId": "item1344",
+      "href": "https://everynoise.com/engenremap-discofox.html"
+    },
+    {
+      "genreName": "deep discofox",
+      "positioning": {
+        "top": 2060,
+        "left": 817
+      },
+      "style": {
+        "color": "#eb6508",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/53cf4bbac5e3817a8ace5fa65eb7a215e00739f8",
+        "title": "e.g. DJ Apres Ski \"Eine Insel mit zwei Bergen\"",
+        "trackId": "3uJqiCFZZENizsm39p188s"
+      },
+      "elementId": "item5006",
+      "href": "https://everynoise.com/engenremap-deepdiscofox.html"
+    }
   ]
 }

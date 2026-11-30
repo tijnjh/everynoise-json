@@ -15,9 +15,44 @@
   },
   "elementId": "item13",
   "href": "https://everynoise.com/artistprofile.html?id=6MKVdD3O0ntRA1kerdMDwL",
-  "id": "6MKVdD3O0ntRA1kerdMDwL",
+  "spotifyId": "6MKVdD3O0ntRA1kerdMDwL",
+  "itunesId": null,
   "genres": [
-    "indiecantabria",
-    "spanishblues"
+    {
+      "genreName": "indie cantabria",
+      "positioning": {
+        "top": 7485,
+        "left": 535
+      },
+      "style": {
+        "color": "#b57934",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5ccf329fb6d78640042544ef847fdae08cae5ea4",
+        "title": "e.g. Repion \"Barrio Somavilla\"",
+        "trackId": "2KsKYhvJI4bF3K5a7W5UIK"
+      },
+      "elementId": "item4943",
+      "href": "https://everynoise.com/engenremap-indiecantabria.html"
+    },
+    {
+      "genreName": "spanish blues",
+      "positioning": {
+        "top": 11106,
+        "left": 736
+      },
+      "style": {
+        "color": "#a38126",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/49c84822da33c0a48e340dadc426a05f5fb5edc0",
+        "title": "e.g. The Limboos \"Big Shot\"",
+        "trackId": "2WhllhN6szvZmZfE5jc7zh"
+      },
+      "elementId": "item5547",
+      "href": "https://everynoise.com/engenremap-spanishblues.html"
+    }
   ]
 }

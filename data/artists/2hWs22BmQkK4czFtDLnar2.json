@@ -15,9 +15,44 @@
   },
   "elementId": "item2",
   "href": "https://everynoise.com/artistprofile.html?id=2hWs22BmQkK4czFtDLnar2",
-  "id": "2hWs22BmQkK4czFtDLnar2",
+  "spotifyId": "2hWs22BmQkK4czFtDLnar2",
+  "itunesId": null,
   "genres": [
-    "viraltrap",
-    "sandiegorap"
+    {
+      "genreName": "viral trap",
+      "positioning": {
+        "top": 5052,
+        "left": 1108
+      },
+      "style": {
+        "color": "#9d8f24",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/923fd59aab5bfab7a3cf90e32fdb76d140ce309e",
+        "title": "e.g. Desiigner \"Tiimmy Turner\"",
+        "trackId": "3NJG6vMH1ZsectZkocMEm0"
+      },
+      "elementId": "item1481",
+      "href": "https://everynoise.com/engenremap-viraltrap.html"
+    },
+    {
+      "genreName": "san diego rap",
+      "positioning": {
+        "top": 8164,
+        "left": 1097
+      },
+      "style": {
+        "color": "#a58403",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6cf3488c3f6b18e7c7d6dba043f8c32d93457be5",
+        "title": "e.g. Big June \"Piruin\"",
+        "trackId": "5tUruu0oBvwvv8pFm1NQUp"
+      },
+      "elementId": "item2191",
+      "href": "https://everynoise.com/engenremap-sandiegorap.html"
+    }
   ]
 }

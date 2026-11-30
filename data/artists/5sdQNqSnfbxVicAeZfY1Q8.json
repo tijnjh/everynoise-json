@@ -15,10 +15,62 @@
   },
   "elementId": "item154",
   "href": "https://everynoise.com/artistprofile.html?id=5sdQNqSnfbxVicAeZfY1Q8",
-  "id": "5sdQNqSnfbxVicAeZfY1Q8",
+  "spotifyId": "5sdQNqSnfbxVicAeZfY1Q8",
+  "itunesId": null,
   "genres": [
-    "pinoyrock",
-    "pinoyindie",
-    "bisayaindie"
+    {
+      "genreName": "pinoy rock",
+      "positioning": {
+        "top": 8371,
+        "left": 561
+      },
+      "style": {
+        "color": "#a87e22",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ac2fdfba6e69a72e0cbcc9025d19b3d47d92f546",
+        "title": "e.g. Typecast \"Will You Ever Learn\"",
+        "trackId": "34MNaUHeSuFZ0gVAxg3uXb"
+      },
+      "elementId": "item1051",
+      "href": "https://everynoise.com/engenremap-pinoyrock.html"
+    },
+    {
+      "genreName": "pinoy indie",
+      "positioning": {
+        "top": 9982,
+        "left": 711
+      },
+      "style": {
+        "color": "#7f9427",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/85079710577a0197c8fe501dc389d7386b46e64b",
+        "title": "e.g. Oh, Flamingo! \"Sigurado\"",
+        "trackId": "1F8cTgBNmRxk6sqTA4n9QT"
+      },
+      "elementId": "item1538",
+      "href": "https://everynoise.com/engenremap-pinoyindie.html"
+    },
+    {
+      "genreName": "bisaya indie",
+      "positioning": {
+        "top": 9513,
+        "left": 495
+      },
+      "style": {
+        "color": "#9a8819",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f644d46a4d135e58e7dd2796dccb82355a8682d2",
+        "title": "e.g. Vincent Eco \"Ibog\"",
+        "trackId": "22HwWW6UWXawR3mA9VgywM"
+      },
+      "elementId": "item4506",
+      "href": "https://everynoise.com/engenremap-bisayaindie.html"
+    }
   ]
 }

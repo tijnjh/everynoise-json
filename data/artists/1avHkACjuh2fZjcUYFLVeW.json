@@ -15,9 +15,44 @@
   },
   "elementId": "item27",
   "href": "https://everynoise.com/artistprofile.html?id=1avHkACjuh2fZjcUYFLVeW",
-  "id": "1avHkACjuh2fZjcUYFLVeW",
+  "spotifyId": "1avHkACjuh2fZjcUYFLVeW",
+  "itunesId": 1234977248,
   "genres": [
-    "batidaoromantico",
-    "bregafunk"
+    {
+      "genreName": "batidao romantico",
+      "positioning": {
+        "top": 5706,
+        "left": 1196
+      },
+      "style": {
+        "color": "#a79802",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/92b3ca47c2c3fc1673e219f1afabb0e4651832ca",
+        "title": "e.g. Aldair Playboy \"Amor Falso\"",
+        "trackId": "00zzSEe82JTtz68XlARnh7"
+      },
+      "elementId": "item1074",
+      "href": "https://everynoise.com/engenremap-batidaoromantico.html"
+    },
+    {
+      "genreName": "brega funk",
+      "positioning": {
+        "top": 4518,
+        "left": 1275
+      },
+      "style": {
+        "color": "#be8904",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e6f0bbc1f424d1b0b557873d31d3fc0dce499580",
+        "title": "e.g. Mc Abalo \"Botadão\"",
+        "trackId": "3WE814w0H0JmRyUoBtHvyC"
+      },
+      "elementId": "item1719",
+      "href": "https://everynoise.com/engenremap-bregafunk.html"
+    }
   ]
 }

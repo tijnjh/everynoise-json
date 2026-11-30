@@ -15,9 +15,44 @@
   },
   "elementId": "item69",
   "href": "https://everynoise.com/artistprofile.html?id=6l2nuCGEXPwwoMk4nS7iwp",
-  "id": "6l2nuCGEXPwwoMk4nS7iwp",
+  "spotifyId": "6l2nuCGEXPwwoMk4nS7iwp",
+  "itunesId": null,
   "genres": [
-    "progressivemetalcore",
-    "swissmetal"
+    {
+      "genreName": "progressive metalcore",
+      "positioning": {
+        "top": 4124,
+        "left": 190
+      },
+      "style": {
+        "color": "#e5583e",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f76d9b4dd545927af3dd26dd9397966bc9532738",
+        "title": "e.g. Above, Below \"Scorpion\"",
+        "trackId": "1es5sIZAW1pfQEjkOSTDxj"
+      },
+      "elementId": "item1303",
+      "href": "https://everynoise.com/engenremap-progressivemetalcore.html"
+    },
+    {
+      "genreName": "swiss metal",
+      "positioning": {
+        "top": 6185,
+        "left": 203
+      },
+      "style": {
+        "color": "#d9554b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/479059fd22756ef4aa4994fa0ebccd1ae92dec91",
+        "title": "e.g. Comaniac \"Desolation Manifest\"",
+        "trackId": "4nr3X7JLDZ0LXw5xFQZ0Ub"
+      },
+      "elementId": "item2696",
+      "href": "https://everynoise.com/engenremap-swissmetal.html"
+    }
   ]
 }

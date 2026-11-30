@@ -15,9 +15,44 @@
   },
   "elementId": "item121",
   "href": "https://everynoise.com/artistprofile.html?id=1Z4Erxt5wSXH0gbOsVJUMv",
-  "id": "1Z4Erxt5wSXH0gbOsVJUMv",
+  "spotifyId": "1Z4Erxt5wSXH0gbOsVJUMv",
+  "itunesId": null,
   "genres": [
-    "noisepop",
-    "nugaze"
+    {
+      "genreName": "noise pop",
+      "positioning": {
+        "top": 10637,
+        "left": 337
+      },
+      "style": {
+        "color": "#ad725a",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3a8c27d8264a0a8de4ba68fd472e4bb490015214",
+        "title": "e.g. Deerhunter \"Revival\"",
+        "trackId": "2h1tUggJBTBYNbi2SqM4tK"
+      },
+      "elementId": "item434",
+      "href": "https://everynoise.com/engenremap-noisepop.html"
+    },
+    {
+      "genreName": "nu gaze",
+      "positioning": {
+        "top": 6419,
+        "left": 212
+      },
+      "style": {
+        "color": "#b17984",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/72e36e7f4181e7bb8a7d68a324a1b255c55b5534",
+        "title": "e.g. Ringo Deathstarr \"Kaleidoscope\"",
+        "trackId": "17djDdG4A6RaonAObaffsH"
+      },
+      "elementId": "item930",
+      "href": "https://everynoise.com/engenremap-nugaze.html"
+    }
   ]
 }

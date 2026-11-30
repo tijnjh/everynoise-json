@@ -15,10 +15,62 @@
   },
   "elementId": "item58",
   "href": "https://everynoise.com/artistprofile.html?id=1ICXA8JkOjxcujIQbI8S0Q",
-  "id": "1ICXA8JkOjxcujIQbI8S0Q",
+  "spotifyId": "1ICXA8JkOjxcujIQbI8S0Q",
+  "itunesId": null,
   "genres": [
-    "arabfolk",
-    "oud",
-    "turkishclassical"
+    {
+      "genreName": "arab folk",
+      "positioning": {
+        "top": 18757,
+        "left": 618
+      },
+      "style": {
+        "color": "#529c75",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b1bdeaa37d8ae165fb8fd2939b8e9836e97ba660",
+        "title": "e.g. Munir Bashir \"Taqsîm en maqâm : Nahawand-kabîr\"",
+        "trackId": "6UWZUL60UVWXE2CwbntY7B"
+      },
+      "elementId": "item2765",
+      "href": "https://everynoise.com/engenremap-arabfolk.html"
+    },
+    {
+      "genreName": "oud",
+      "positioning": {
+        "top": 18819,
+        "left": 815
+      },
+      "style": {
+        "color": "#569e88",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/013936ea37dd372394985a69b210fa992e566e95",
+        "title": "e.g. Simon Shaheen \"Longa Farahfaza\"",
+        "trackId": "6R8mQUQwnXNmC6QUlC1w5o"
+      },
+      "elementId": "item3292",
+      "href": "https://everynoise.com/engenremap-oud.html"
+    },
+    {
+      "genreName": "turkish classical",
+      "positioning": {
+        "top": 19901,
+        "left": 447
+      },
+      "style": {
+        "color": "#49a472",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1a6e0ee8a75497b5b94358f71f4fec59dfc40ef1",
+        "title": "e.g. Ihsan Özgen \"Hicazkar Peşrevi\"",
+        "trackId": "4wMMqnw9FAJRIgWSIK1iYP"
+      },
+      "elementId": "item4723",
+      "href": "https://everynoise.com/engenremap-turkishclassical.html"
+    }
   ]
 }

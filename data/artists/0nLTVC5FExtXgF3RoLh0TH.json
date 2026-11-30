@@ -15,9 +15,44 @@
   },
   "elementId": "item101",
   "href": "https://everynoise.com/artistprofile.html?id=0nLTVC5FExtXgF3RoLh0TH",
-  "id": "0nLTVC5FExtXgF3RoLh0TH",
+  "spotifyId": "0nLTVC5FExtXgF3RoLh0TH",
+  "itunesId": null,
   "genres": [
-    "downtempo",
-    "psychill"
+    {
+      "genreName": "downtempo",
+      "positioning": {
+        "top": 4888,
+        "left": 802
+      },
+      "style": {
+        "color": "#9b8b78",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f146deae97241ece5e4f6c08b9acc8404882f0f8",
+        "title": "e.g. Nightmares On Wax \"You Wish\"",
+        "trackId": "6G6M4fl2I0eqEQnzyTwR8m"
+      },
+      "elementId": "item300",
+      "href": "https://everynoise.com/engenremap-downtempo.html"
+    },
+    {
+      "genreName": "psychill",
+      "positioning": {
+        "top": 3828,
+        "left": 705
+      },
+      "style": {
+        "color": "#9c96c4",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/47407e04bb71382dee5d07f7c1ecdc9bb98906db",
+        "title": "e.g. Cell \"Calling\"",
+        "trackId": "2YooT5iUL2Wiy2jmGnBKi9"
+      },
+      "elementId": "item2311",
+      "href": "https://everynoise.com/engenremap-psychill.html"
+    }
   ]
 }

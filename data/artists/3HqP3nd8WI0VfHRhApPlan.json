@@ -15,9 +15,44 @@
   },
   "elementId": "item1",
   "href": "https://everynoise.com/artistprofile.html?id=3HqP3nd8WI0VfHRhApPlan",
-  "id": "3HqP3nd8WI0VfHRhApPlan",
+  "spotifyId": "3HqP3nd8WI0VfHRhApPlan",
+  "itunesId": 748118472,
   "genres": [
-    "newfrenchtouch",
-    "basstrap"
+    {
+      "genreName": "new french touch",
+      "positioning": {
+        "top": 2964,
+        "left": 955
+      },
+      "style": {
+        "color": "#a7925c",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6c3ee961bebf059f47afc6a120d61a12f2c4b03a",
+        "title": "e.g. Møme \"Aloha\"",
+        "trackId": "7IfOWyh4jTfkcGVrXKVNq0"
+      },
+      "elementId": "item480",
+      "href": "https://everynoise.com/engenremap-newfrenchtouch.html"
+    },
+    {
+      "genreName": "bass trap",
+      "positioning": {
+        "top": 3557,
+        "left": 897
+      },
+      "style": {
+        "color": "#ba8846",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/74b4106696802dec62b011af493f40521f221830",
+        "title": "e.g. Fabian Mazur \"Arena\"",
+        "trackId": "1i0cgkisuJoGZOzdupqf1v"
+      },
+      "elementId": "item983",
+      "href": "https://everynoise.com/engenremap-basstrap.html"
+    }
   ]
 }

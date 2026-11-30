@@ -15,9 +15,44 @@
   },
   "elementId": "item27",
   "href": "https://everynoise.com/artistprofile.html?id=76jkLH5Ul8dWE300EodRUr",
-  "id": "76jkLH5Ul8dWE300EodRUr",
+  "spotifyId": "76jkLH5Ul8dWE300EodRUr",
+  "itunesId": null,
   "genres": [
-    "womenschoir",
-    "ukrainianchoir"
+    {
+      "genreName": "women's choir",
+      "positioning": {
+        "top": 19608,
+        "left": 272
+      },
+      "style": {
+        "color": "#489136",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/84f55a414bf8b5609b547803e4f87691ba3cab94",
+        "title": "e.g. Bulgarian Voices Angelite \"Legend\"",
+        "trackId": "7hAK6BNmKkuH4TukUoGgFY"
+      },
+      "elementId": "item5128",
+      "href": "https://everynoise.com/engenremap-womenschoir.html"
+    },
+    {
+      "genreName": "ukrainian choir",
+      "positioning": {
+        "top": 22443,
+        "left": 81
+      },
+      "style": {
+        "color": "#329832",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e38a68a318116f700ffd6e27d841c1f2d6e48b67",
+        "title": "e.g. Kiev Chamber Choir \"Kyrie eleison (monody)\"",
+        "trackId": "41vx7lma0JEO5MaaNLVxTY"
+      },
+      "elementId": "item5843",
+      "href": "https://everynoise.com/engenremap-ukrainianchoir.html"
+    }
   ]
 }

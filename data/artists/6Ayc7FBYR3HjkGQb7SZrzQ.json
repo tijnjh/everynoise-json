@@ -15,9 +15,44 @@
   },
   "elementId": "item126",
   "href": "https://everynoise.com/artistprofile.html?id=6Ayc7FBYR3HjkGQb7SZrzQ",
-  "id": "6Ayc7FBYR3HjkGQb7SZrzQ",
+  "spotifyId": "6Ayc7FBYR3HjkGQb7SZrzQ",
+  "itunesId": null,
   "genres": [
-    "soundtrack",
-    "latinsoundtrack"
+    {
+      "genreName": "soundtrack",
+      "positioning": {
+        "top": 16511,
+        "left": 210
+      },
+      "style": {
+        "color": "#3a9cc5",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/65272decca1ff641e3491bc32ec076e891d08697",
+        "title": "e.g. Harry Gregson-Williams \"Only The Beginning of The Adventure\"",
+        "trackId": "7zY46aSULMG2pDG2fMlaI7"
+      },
+      "elementId": "item191",
+      "href": "https://everynoise.com/engenremap-soundtrack.html"
+    },
+    {
+      "genreName": "latin soundtrack",
+      "positioning": {
+        "top": 16657,
+        "left": 298
+      },
+      "style": {
+        "color": "#449dad",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7d2dbcfed96e04bda66877f73af982dc71277762",
+        "title": "e.g. Roque Baños \"The White Whale Chant\"",
+        "trackId": "74HyNj8O7ytIgrdZBeb7mW"
+      },
+      "elementId": "item2048",
+      "href": "https://everynoise.com/engenremap-latinsoundtrack.html"
+    }
   ]
 }

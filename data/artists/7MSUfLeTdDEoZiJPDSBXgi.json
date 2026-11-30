@@ -15,18 +15,206 @@
   },
   "elementId": "item22",
   "href": "https://everynoise.com/artistprofile.html?id=7MSUfLeTdDEoZiJPDSBXgi",
-  "id": "7MSUfLeTdDEoZiJPDSBXgi",
+  "spotifyId": "7MSUfLeTdDEoZiJPDSBXgi",
+  "itunesId": 38124,
   "genres": [
-    "artpop",
-    "singersongwriter",
-    "glamrock",
-    "artrock",
-    "compositionalambient",
-    "ambient",
-    "experimental",
-    "fourthworld",
-    "minimalism",
-    "experimentalambient",
-    "abstract"
+    {
+      "genreName": "art pop",
+      "positioning": {
+        "top": 9611,
+        "left": 599
+      },
+      "style": {
+        "color": "#8c8b3b",
+        "fontSize": "117%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/559376c76e6833bf834b2cd49190be0c1531a456",
+        "title": "e.g. Julia Holter \"Sun Girl\"",
+        "trackId": "0sMgwHapnEjJ7ixPHuvE8m"
+      },
+      "elementId": "item43",
+      "href": "https://everynoise.com/engenremap-artpop.html"
+    },
+    {
+      "genreName": "singer-songwriter",
+      "positioning": {
+        "top": 14451,
+        "left": 670
+      },
+      "style": {
+        "color": "#7b8813",
+        "fontSize": "116%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6a17ed2e1ee8d45a933c4a86dd268ba8f12299a4",
+        "title": "e.g. Paul Simon \"You Can Call Me Al\"",
+        "trackId": "0qxYx4F3vm1AOnfux6dDxP"
+      },
+      "elementId": "item48",
+      "href": "https://everynoise.com/engenremap-singersongwriter.html"
+    },
+    {
+      "genreName": "glam rock",
+      "positioning": {
+        "top": 11355,
+        "left": 528
+      },
+      "style": {
+        "color": "#ac711a",
+        "fontSize": "111%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/140ac147a161594b2af013c36f29ee52495df989",
+        "title": "e.g. T. Rex \"Get It On\"",
+        "trackId": "0LoQuiekvzqx7n8flgEKzF"
+      },
+      "elementId": "item133",
+      "href": "https://everynoise.com/engenremap-glamrock.html"
+    },
+    {
+      "genreName": "art rock",
+      "positioning": {
+        "top": 12934,
+        "left": 521
+      },
+      "style": {
+        "color": "#917d29",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c82f78cdb980913052039da865227c934160df33",
+        "title": "e.g. Yes \"Owner of a Lonely Heart\"",
+        "trackId": "0GTK6TesV108Jj5D3MHsYb"
+      },
+      "elementId": "item154",
+      "href": "https://everynoise.com/engenremap-artrock.html"
+    },
+    {
+      "genreName": "compositional ambient",
+      "positioning": {
+        "top": 20317,
+        "left": 366
+      },
+      "style": {
+        "color": "#29a5be",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cdf16706e57a63373e0969bf6b1de5a0cfa47550",
+        "title": "e.g. Jóhann Jóhannsson \"A Model of the Universe\"",
+        "trackId": "5ay0cvjtVAbMLOe8gTadFh"
+      },
+      "elementId": "item314",
+      "href": "https://everynoise.com/engenremap-compositionalambient.html"
+    },
+    {
+      "genreName": "ambient",
+      "positioning": {
+        "top": 15167,
+        "left": 234
+      },
+      "style": {
+        "color": "#4f94c4",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fa4c9f32b8a404941292e7a05f7156b04c6223b7",
+        "title": "e.g. Loscil \"Angle of List\"",
+        "trackId": "6lgDvkxcWNnCefaT2qeJPf"
+      },
+      "elementId": "item995",
+      "href": "https://everynoise.com/engenremap-ambient.html"
+    },
+    {
+      "genreName": "experimental",
+      "positioning": {
+        "top": 14587,
+        "left": 519
+      },
+      "style": {
+        "color": "#7b7861",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6a2fe231a3cc654cb08c07b03c6526d863714f1d",
+        "title": "e.g. Faust \"Jennifer - 2006 Digital Remaster\"",
+        "trackId": "71WhsFMZI3JhEczyfbaq9d"
+      },
+      "elementId": "item1412",
+      "href": "https://everynoise.com/engenremap-experimental.html"
+    },
+    {
+      "genreName": "fourth world",
+      "positioning": {
+        "top": 16248,
+        "left": 386
+      },
+      "style": {
+        "color": "#4c99b2",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3985acee9036419ab6048fbfd1d643a28f352099",
+        "title": "e.g. Jon Hassell \"Caracas Night September 11, 1975\"",
+        "trackId": "7dUACqKWi92PQti04r4cLO"
+      },
+      "elementId": "item1632",
+      "href": "https://everynoise.com/engenremap-fourthworld.html"
+    },
+    {
+      "genreName": "minimalism",
+      "positioning": {
+        "top": 20923,
+        "left": 354
+      },
+      "style": {
+        "color": "#23a7af",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2ebf816cc705544460cc05dab25b874e149f624f",
+        "title": "e.g. Terry Riley \"A Rainbow in the Curved Air - Instrumental\"",
+        "trackId": "0aGvcIUEdMq9PelZIGJOBU"
+      },
+      "elementId": "item1716",
+      "href": "https://everynoise.com/engenremap-minimalism.html"
+    },
+    {
+      "genreName": "experimental ambient",
+      "positioning": {
+        "top": 15751,
+        "left": 294
+      },
+      "style": {
+        "color": "#5298c0",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3e7eb35e936506a65cb32af75c02bf3399ea4b35",
+        "title": "e.g. Kaitlyn Aurelia Smith \"Stratus\"",
+        "trackId": "0DuKfzPUyHNS92DuruNqpK"
+      },
+      "elementId": "item1846",
+      "href": "https://everynoise.com/engenremap-experimentalambient.html"
+    },
+    {
+      "genreName": "abstract",
+      "positioning": {
+        "top": 9908,
+        "left": 663
+      },
+      "style": {
+        "color": "#7a88b3",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f0063fa63d78324e26636a2d8e75e4469299488c",
+        "title": "e.g. Squarepusher \"Beep Street\"",
+        "trackId": "6jqs2IgCLtSWwdip7QbUTp"
+      },
+      "elementId": "item2362",
+      "href": "https://everynoise.com/engenremap-abstract.html"
+    }
   ]
 }

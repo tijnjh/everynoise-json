@@ -15,9 +15,44 @@
   },
   "elementId": "item95",
   "href": "https://everynoise.com/artistprofile.html?id=69ZlW7tXeKqFgvuVkWL74O",
-  "id": "69ZlW7tXeKqFgvuVkWL74O",
+  "spotifyId": "69ZlW7tXeKqFgvuVkWL74O",
+  "itunesId": null,
   "genres": [
-    "neuedeutscheharte",
-    "oldschoolebm"
+    {
+      "genreName": "neue deutsche harte",
+      "positioning": {
+        "top": 2878,
+        "left": 433
+      },
+      "style": {
+        "color": "#ce6a2b",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/831e45955d26b089e2fda48820f4e957d4c26b14",
+        "title": "e.g. Unzucht \"Nein\"",
+        "trackId": "4glfnQrRrsQZtPVimVJipA"
+      },
+      "elementId": "item528",
+      "href": "https://everynoise.com/engenremap-neuedeutscheharte.html"
+    },
+    {
+      "genreName": "old school ebm",
+      "positioning": {
+        "top": 1417,
+        "left": 1045
+      },
+      "style": {
+        "color": "#d07269",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1f0853c1d455251149340f6584ba3df254d97397",
+        "title": "e.g. Darkmen \"Bodytalk (Sm Mix)\"",
+        "trackId": "4LtARa4qhFmqONHDpCvTHG"
+      },
+      "elementId": "item4913",
+      "href": "https://everynoise.com/engenremap-oldschoolebm.html"
+    }
   ]
 }

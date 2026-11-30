@@ -15,9 +15,44 @@
   },
   "elementId": "item19",
   "href": "https://everynoise.com/artistprofile.html?id=4YUasVCsdCmVzWLPNkrWkk",
-  "id": "4YUasVCsdCmVzWLPNkrWkk",
+  "spotifyId": "4YUasVCsdCmVzWLPNkrWkk",
+  "itunesId": 1894694254,
   "genres": [
-    "quran",
-    "islamicrecitation"
+    {
+      "genreName": "quran",
+      "positioning": {
+        "top": 21128,
+        "left": 674
+      },
+      "style": {
+        "color": "#38aa02",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/97cc9f51a5baa7803e73c5ebe55ad47570bf36dc",
+        "title": "e.g. Muhammad Rasyid Ridho \"Abasa\"",
+        "trackId": "44lfurst5TCJJ7rEkjkT3b"
+      },
+      "elementId": "item1435",
+      "href": "https://everynoise.com/engenremap-quran.html"
+    },
+    {
+      "genreName": "islamic recitation",
+      "positioning": {
+        "top": 21333,
+        "left": 808
+      },
+      "style": {
+        "color": "#3ca702",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/96983ed8c9b9ac2667ba28357b3a41d977bb420b",
+        "title": "e.g. Shirazad Taher \"Sourate Ach Chams\"",
+        "trackId": "7aieaLJqRXg43CXR1Mk4CV"
+      },
+      "elementId": "item1873",
+      "href": "https://everynoise.com/engenremap-islamicrecitation.html"
+    }
   ]
 }

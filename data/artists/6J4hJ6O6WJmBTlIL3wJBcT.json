@@ -15,9 +15,44 @@
   },
   "elementId": "item14",
   "href": "https://everynoise.com/artistprofile.html?id=6J4hJ6O6WJmBTlIL3wJBcT",
-  "id": "6J4hJ6O6WJmBTlIL3wJBcT",
+  "spotifyId": "6J4hJ6O6WJmBTlIL3wJBcT",
+  "itunesId": 401727160,
   "genres": [
-    "sambarock",
-    "braziliansoul"
+    {
+      "genreName": "samba-rock",
+      "positioning": {
+        "top": 11105,
+        "left": 905
+      },
+      "style": {
+        "color": "#a77d0d",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/842a23b5895863ebbda54ed7dfc9394bd9a82633",
+        "title": "e.g. Trio Mocoto \"Não Adianta\"",
+        "trackId": "7rud54XCjLv3AQbaUAtxU1"
+      },
+      "elementId": "item1644",
+      "href": "https://everynoise.com/engenremap-sambarock.html"
+    },
+    {
+      "genreName": "brazilian soul",
+      "positioning": {
+        "top": 10283,
+        "left": 891
+      },
+      "style": {
+        "color": "#9c8214",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/584ba5b66dd5fc400d3cf2b42163441497e733da",
+        "title": "e.g. Toni Tornado \"Me Libertei\"",
+        "trackId": "4WxaZp0YOf1xibRv0XMaeA"
+      },
+      "elementId": "item1952",
+      "href": "https://everynoise.com/engenremap-braziliansoul.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item36",
   "href": "https://everynoise.com/artistprofile.html?id=4MGk5SeDkxmYl24V2hyAaL",
-  "id": "4MGk5SeDkxmYl24V2hyAaL",
+  "spotifyId": "4MGk5SeDkxmYl24V2hyAaL",
+  "itunesId": null,
   "genres": [
-    "germanprog",
-    "crossoverprog"
+    {
+      "genreName": "german prog",
+      "positioning": {
+        "top": 10613,
+        "left": 364
+      },
+      "style": {
+        "color": "#978669",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7cbea5d39914d033296406c3e33d07391835915d",
+        "title": "e.g. Hoelderlin \"Waren wir - Remastered\"",
+        "trackId": "0cWEFVvle5bSl4hrbDNhJC"
+      },
+      "elementId": "item3654",
+      "href": "https://everynoise.com/engenremap-germanprog.html"
+    },
+    {
+      "genreName": "crossover prog",
+      "positioning": {
+        "top": 9933,
+        "left": 325
+      },
+      "style": {
+        "color": "#98892c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/42647e5275fb68a4287c2cfe881827d4e2843ab9",
+        "title": "e.g. Vienna Circle \"Envy\"",
+        "trackId": "4XsEbuh42ZERbmOHqfjMNO"
+      },
+      "elementId": "item4475",
+      "href": "https://everynoise.com/engenremap-crossoverprog.html"
+    }
   ]
 }

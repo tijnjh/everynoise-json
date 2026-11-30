@@ -15,10 +15,62 @@
   },
   "elementId": "item123",
   "href": "https://everynoise.com/artistprofile.html?id=4kLNR50wrWI1h9WPYg7K0V",
-  "id": "4kLNR50wrWI1h9WPYg7K0V",
+  "spotifyId": "4kLNR50wrWI1h9WPYg7K0V",
+  "itunesId": null,
   "genres": [
-    "electroswing",
-    "balkanbeats",
-    "balkanbrass"
+    {
+      "genreName": "electro swing",
+      "positioning": {
+        "top": 2937,
+        "left": 1123
+      },
+      "style": {
+        "color": "#b28351",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/dc894e1873f0c8d4585232be37bf640e75514195",
+        "title": "e.g. Lyre Le Temps \"Looking Like This\"",
+        "trackId": "4prKnlKzzw1O8KoxjqExdR"
+      },
+      "elementId": "item1117",
+      "href": "https://everynoise.com/engenremap-electroswing.html"
+    },
+    {
+      "genreName": "balkan beats",
+      "positioning": {
+        "top": 4148,
+        "left": 1015
+      },
+      "style": {
+        "color": "#b38249",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f4ebe0ec37ceaabc39654d8b8761e2d7fc40a4b4",
+        "title": "e.g. Shantel \"Disko Partizani\"",
+        "trackId": "4xuHvW7c6xg6RxCACapGn2"
+      },
+      "elementId": "item2346",
+      "href": "https://everynoise.com/engenremap-balkanbeats.html"
+    },
+    {
+      "genreName": "balkan brass",
+      "positioning": {
+        "top": 9282,
+        "left": 874
+      },
+      "style": {
+        "color": "#a38449",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4fb39b04fde84e534cbd1a876015d28f66277460",
+        "title": "e.g. Fanfare Ciocarlia \"Moliendo Café\"",
+        "trackId": "7eOtKm3fNAeAhAoIZmJuEY"
+      },
+      "elementId": "item2795",
+      "href": "https://everynoise.com/engenremap-balkanbrass.html"
+    }
   ]
 }

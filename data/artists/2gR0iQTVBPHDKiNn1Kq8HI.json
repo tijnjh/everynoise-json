@@ -15,11 +15,80 @@
   },
   "elementId": "item76",
   "href": "https://everynoise.com/artistprofile.html?id=2gR0iQTVBPHDKiNn1Kq8HI",
-  "id": "2gR0iQTVBPHDKiNn1Kq8HI",
+  "spotifyId": "2gR0iQTVBPHDKiNn1Kq8HI",
+  "itunesId": 331948495,
   "genres": [
-    "afropop",
-    "afrobeat",
-    "afrofunk",
-    "oldschoolhighlife"
+    {
+      "genreName": "afropop",
+      "positioning": {
+        "top": 11117,
+        "left": 967
+      },
+      "style": {
+        "color": "#a08616",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/da40b8a3933b0f36e8a05f48d53d7676f1f4f697",
+        "title": "e.g. KCee \"Ojapiano\"",
+        "trackId": "6WZVnqQ9OZRSGZmXyHHlV3"
+      },
+      "elementId": "item324",
+      "href": "https://everynoise.com/engenremap-afropop.html"
+    },
+    {
+      "genreName": "afrobeat",
+      "positioning": {
+        "top": 13034,
+        "left": 1038
+      },
+      "style": {
+        "color": "#a97b50",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4543c3010b7a3459ffde4693eb0f8e9d435b2b7e",
+        "title": "e.g. Antibalas \"Tattletale, Pt. 2\"",
+        "trackId": "2Ixq1C9vBHDMyHkIb4LdXQ"
+      },
+      "elementId": "item1600",
+      "href": "https://everynoise.com/engenremap-afrobeat.html"
+    },
+    {
+      "genreName": "afro-funk",
+      "positioning": {
+        "top": 9443,
+        "left": 1036
+      },
+      "style": {
+        "color": "#ba7a38",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1e8e6608a09e5021ff6a3f47d93fde00b7bfa497",
+        "title": "e.g. Ebo Taylor \"Love and Death\"",
+        "trackId": "2EdcEOJf2V8xMOTO7q2gCN"
+      },
+      "elementId": "item3678",
+      "href": "https://everynoise.com/engenremap-afrofunk.html"
+    },
+    {
+      "genreName": "old school highlife",
+      "positioning": {
+        "top": 10008,
+        "left": 1073
+      },
+      "style": {
+        "color": "#b7801c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/366f9858a1ba929f97c649ac3e2e5fc67ba24d61",
+        "title": "e.g. Nana Kwame Ampadu \"Oman Bo Adwo\"",
+        "trackId": "6HoJA7LWsV9kRWo6CUtFxz"
+      },
+      "elementId": "item4454",
+      "href": "https://everynoise.com/engenremap-oldschoolhighlife.html"
+    }
   ]
 }

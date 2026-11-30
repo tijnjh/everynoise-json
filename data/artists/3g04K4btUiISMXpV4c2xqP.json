@@ -15,9 +15,44 @@
   },
   "elementId": "item19",
   "href": "https://everynoise.com/artistprofile.html?id=3g04K4btUiISMXpV4c2xqP",
-  "id": "3g04K4btUiISMXpV4c2xqP",
+  "spotifyId": "3g04K4btUiISMXpV4c2xqP",
+  "itunesId": null,
   "genres": [
-    "indonesianmetal",
-    "indonesiandeathcore"
+    {
+      "genreName": "indonesian metal",
+      "positioning": {
+        "top": 7559,
+        "left": 253
+      },
+      "style": {
+        "color": "#e3484c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1fae3be98a55e9e0c739bf318506e0bfa8daecb0",
+        "title": "e.g. Beside \"Aku Adalah Tuhan\"",
+        "trackId": "68hvpu2SvGM6kkjytKtVwv"
+      },
+      "elementId": "item3921",
+      "href": "https://everynoise.com/engenremap-indonesianmetal.html"
+    },
+    {
+      "genreName": "indonesian deathcore",
+      "positioning": {
+        "top": 5272,
+        "left": 264
+      },
+      "style": {
+        "color": "#e54546",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/98d517895d72a8417b4f608846755ac4c0e5ba83",
+        "title": "e.g. Revenge The Fate \"Ambisi\"",
+        "trackId": "0pSYtboT7Q8Vq2SsLDKyUS"
+      },
+      "elementId": "item4700",
+      "href": "https://everynoise.com/engenremap-indonesiandeathcore.html"
+    }
   ]
 }

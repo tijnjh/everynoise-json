@@ -15,9 +15,44 @@
   },
   "elementId": "item140",
   "href": "https://everynoise.com/artistprofile.html?id=3TUNkjIHkcvEy9oeK2D4hU",
-  "id": "3TUNkjIHkcvEy9oeK2D4hU",
+  "spotifyId": "3TUNkjIHkcvEy9oeK2D4hU",
+  "itunesId": 570969690,
   "genres": [
-    "filmi",
-    "tamilpop"
+    {
+      "genreName": "filmi",
+      "positioning": {
+        "top": 15070,
+        "left": 772
+      },
+      "style": {
+        "color": "#8b8719",
+        "fontSize": "124%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2fae1d6e0e7a0c6ffdeb22472b8df6ddc9cef296",
+        "title": "e.g. Kavita Krishnamurthy \"Koi Mil Gaya\"",
+        "trackId": "5L9fLNHSj5SuGvJRljdWJb"
+      },
+      "elementId": "item15",
+      "href": "https://everynoise.com/engenremap-filmi.html"
+    },
+    {
+      "genreName": "tamil pop",
+      "positioning": {
+        "top": 8626,
+        "left": 921
+      },
+      "style": {
+        "color": "#9d8616",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3e52509dc6d6a15657128a9830fce17d43d38602",
+        "title": "e.g. Sam C.S. \"Neela Nilave\"",
+        "trackId": "0EihcrhIChYAfwnR60meff"
+      },
+      "elementId": "item307",
+      "href": "https://everynoise.com/engenremap-tamilpop.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item10",
   "href": "https://everynoise.com/artistprofile.html?id=0p6JvhHgeSuHELpktHzVPv",
-  "id": "0p6JvhHgeSuHELpktHzVPv",
+  "spotifyId": "0p6JvhHgeSuHELpktHzVPv",
+  "itunesId": null,
   "genres": [
-    "fadodecoimbra",
-    "fadoinstrumental"
+    {
+      "genreName": "fado de coimbra",
+      "positioning": {
+        "top": 20602,
+        "left": 697
+      },
+      "style": {
+        "color": "#41a312",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0b47476ab85ae6abe0317c255a298d2fd4321836",
+        "title": "e.g. Luiz Goes \"Fado Do Estudante\"",
+        "trackId": "1rhiHX0yLIUkH660U43zB9"
+      },
+      "elementId": "item4985",
+      "href": "https://everynoise.com/engenremap-fadodecoimbra.html"
+    },
+    {
+      "genreName": "fado instrumental",
+      "positioning": {
+        "top": 17291,
+        "left": 758
+      },
+      "style": {
+        "color": "#6ba18e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b5cd78bba0d157f8ffb6116bf519d9b831ca1ff6",
+        "title": "e.g. Francisco Carvalhinho \"Fado canção\"",
+        "trackId": "5rfUbqJcHSELq4BylpJJX3"
+      },
+      "elementId": "item5223",
+      "href": "https://everynoise.com/engenremap-fadoinstrumental.html"
+    }
   ]
 }

@@ -15,12 +15,98 @@
   },
   "elementId": "item123",
   "href": "https://everynoise.com/artistprofile.html?id=3Z7thZHrtFvqp8OpPffPKp",
-  "id": "3Z7thZHrtFvqp8OpPffPKp",
+  "spotifyId": "3Z7thZHrtFvqp8OpPffPKp",
+  "itunesId": 3444766,
   "genres": [
-    "electronica",
-    "triphop",
-    "bigbeat",
-    "breakbeat",
-    "funkybreaks"
+    {
+      "genreName": "electronica",
+      "positioning": {
+        "top": 4483,
+        "left": 817
+      },
+      "style": {
+        "color": "#9e8982",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/723823fc69400fdf4dd0ada971633170961b668e",
+        "title": "e.g. Caribou \"Can't Do Without You\"",
+        "trackId": "2f14cB0pXqhgQDeNmQDkXf"
+      },
+      "elementId": "item224",
+      "href": "https://everynoise.com/engenremap-electronica.html"
+    },
+    {
+      "genreName": "trip hop",
+      "positioning": {
+        "top": 4530,
+        "left": 868
+      },
+      "style": {
+        "color": "#9f876f",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/139744ebfb0f9be242465e337fab2d16b7992cb3",
+        "title": "e.g. The Herbaliser \"The Sensual Woman\"",
+        "trackId": "31U21fwH5izi4fVA2f1HKa"
+      },
+      "elementId": "item342",
+      "href": "https://everynoise.com/engenremap-triphop.html"
+    },
+    {
+      "genreName": "big beat",
+      "positioning": {
+        "top": 2119,
+        "left": 860
+      },
+      "style": {
+        "color": "#c37975",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f5116c8aefb7c756b56f933283d19eb59c14b7aa",
+        "title": "e.g. Propellerheads \"History Repeating - Knee Length Mix\"",
+        "trackId": "56jlrdCvA7Ih13L9OMcfDS"
+      },
+      "elementId": "item871",
+      "href": "https://everynoise.com/engenremap-bigbeat.html"
+    },
+    {
+      "genreName": "breakbeat",
+      "positioning": {
+        "top": 1688,
+        "left": 957
+      },
+      "style": {
+        "color": "#d2777c",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f5cde90aa22b17438153b658220847dc9c85fddd",
+        "title": "e.g. Drumattic Twins \"Feelin Kinda Strange\"",
+        "trackId": "3STDlaNlIQgSYsDtRXFL8B"
+      },
+      "elementId": "item1191",
+      "href": "https://everynoise.com/engenremap-breakbeat.html"
+    },
+    {
+      "genreName": "funky breaks",
+      "positioning": {
+        "top": 1636,
+        "left": 1150
+      },
+      "style": {
+        "color": "#c07f74",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b8ad02290df847241f047de86239e4a853b88c3e",
+        "title": "e.g. Quincy Jointz \"Blast - Valique Ghetto Disco Acid mix\"",
+        "trackId": "4cKQ7F2W289qXIO7wOmS7J"
+      },
+      "elementId": "item2863",
+      "href": "https://everynoise.com/engenremap-funkybreaks.html"
+    }
   ]
 }

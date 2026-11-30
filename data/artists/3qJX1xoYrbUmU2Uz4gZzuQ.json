@@ -15,9 +15,44 @@
   },
   "elementId": "item77",
   "href": "https://everynoise.com/artistprofile.html?id=3qJX1xoYrbUmU2Uz4gZzuQ",
-  "id": "3qJX1xoYrbUmU2Uz4gZzuQ",
+  "spotifyId": "3qJX1xoYrbUmU2Uz4gZzuQ",
+  "itunesId": null,
   "genres": [
-    "classicalguitar",
-    "lute"
+    {
+      "genreName": "classical guitar",
+      "positioning": {
+        "top": 21946,
+        "left": 866
+      },
+      "style": {
+        "color": "#20acd0",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cf6bf593f1e19427f785571ca08c55dc15b3e5c3",
+        "title": "e.g. Lorenzo Micheli \"Romanza\"",
+        "trackId": "1ezqle0CLSBPjjZcjKhFuh"
+      },
+      "elementId": "item2729",
+      "href": "https://everynoise.com/engenremap-classicalguitar.html"
+    },
+    {
+      "genreName": "lute",
+      "positioning": {
+        "top": 21391,
+        "left": 903
+      },
+      "style": {
+        "color": "#1da8bb",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a422a50cb23261185cd2d3e672526268707558ec",
+        "title": "e.g. Federico Marincola \"2ème livre de tabulature de leut: Fantaisie\"",
+        "trackId": "2L1qQGIWPNfMiCxmBXghL3"
+      },
+      "elementId": "item5374",
+      "href": "https://everynoise.com/engenremap-lute.html"
+    }
   ]
 }

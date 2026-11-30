@@ -15,9 +15,44 @@
   },
   "elementId": "item55",
   "href": "https://everynoise.com/artistprofile.html?id=3AlDJJUH0XjcHDAUFOEx9a",
-  "id": "3AlDJJUH0XjcHDAUFOEx9a",
+  "spotifyId": "3AlDJJUH0XjcHDAUFOEx9a",
+  "itunesId": null,
   "genres": [
-    "countrygospel",
-    "vintagecountryfolk"
+    {
+      "genreName": "country gospel",
+      "positioning": {
+        "top": 17329,
+        "left": 893
+      },
+      "style": {
+        "color": "#5a9410",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2de2e4f31487ded6459da89d8e816f98b62007c3",
+        "title": "e.g. The Carter Family \"Will the Circle Be Unbroken\"",
+        "trackId": "0QpactOWKs6d2vbTdDyVsS"
+      },
+      "elementId": "item1788",
+      "href": "https://everynoise.com/engenremap-countrygospel.html"
+    },
+    {
+      "genreName": "vintage country folk",
+      "positioning": {
+        "top": 20894,
+        "left": 984
+      },
+      "style": {
+        "color": "#54912a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/93866f05a97b173b71e738ca0243b521b8ed372f",
+        "title": "e.g. Prince Albert Hunt's Texas Ramblers \"Wake Up Jacob - 2020 Remaster\"",
+        "trackId": "6ht487v7RBVw7W4RBrensd"
+      },
+      "elementId": "item5267",
+      "href": "https://everynoise.com/engenremap-vintagecountryfolk.html"
+    }
   ]
 }

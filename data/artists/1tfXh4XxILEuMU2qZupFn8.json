@@ -15,11 +15,80 @@
   },
   "elementId": "item215",
   "href": "https://everynoise.com/artistprofile.html?id=1tfXh4XxILEuMU2qZupFn8",
-  "id": "1tfXh4XxILEuMU2qZupFn8",
+  "spotifyId": "1tfXh4XxILEuMU2qZupFn8",
+  "itunesId": null,
   "genres": [
-    "softrock",
-    "mellowgold",
-    "countryrock",
-    "southernrock"
+    {
+      "genreName": "soft rock",
+      "positioning": {
+        "top": 10613,
+        "left": 630
+      },
+      "style": {
+        "color": "#97800f",
+        "fontSize": "121%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0408c4e5f1d51b6b605429205342fde6930d96ea",
+        "title": "e.g. Kenny Loggins \"Footloose\"",
+        "trackId": "4O4Z8VFczL8MxIOmqVWc1b"
+      },
+      "elementId": "item26",
+      "href": "https://everynoise.com/engenremap-softrock.html"
+    },
+    {
+      "genreName": "mellow gold",
+      "positioning": {
+        "top": 12672,
+        "left": 621
+      },
+      "style": {
+        "color": "#8e820e",
+        "fontSize": "119%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/64de489763e2f6f83f1ea86152f322656fc494b6",
+        "title": "e.g. Carly Simon \"You're So Vain\"",
+        "trackId": "2DnJjbjNTV9Nd5NOa1KGba"
+      },
+      "elementId": "item32",
+      "href": "https://everynoise.com/engenremap-mellowgold.html"
+    },
+    {
+      "genreName": "country rock",
+      "positioning": {
+        "top": 13862,
+        "left": 680
+      },
+      "style": {
+        "color": "#878213",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/13d49e04b9b549cf258c142773f90c2e457dd392",
+        "title": "e.g. Pure Prairie League \"Amie - Remastered January 1992\"",
+        "trackId": "0jxcw9bsXmHbPUSZqscNai"
+      },
+      "elementId": "item142",
+      "href": "https://everynoise.com/engenremap-countryrock.html"
+    },
+    {
+      "genreName": "southern rock",
+      "positioning": {
+        "top": 12031,
+        "left": 547
+      },
+      "style": {
+        "color": "#ae741d",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cce2af85a8eb18fb3799d6e0329b6365e02e1585",
+        "title": "e.g. Rossington Collins Band \"Don't Misunderstand Me\"",
+        "trackId": "7uODrkf1XnlIGMyUSCLbLU"
+      },
+      "elementId": "item301",
+      "href": "https://everynoise.com/engenremap-southernrock.html"
+    }
   ]
 }

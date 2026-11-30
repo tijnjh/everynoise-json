@@ -15,10 +15,62 @@
   },
   "elementId": "item40",
   "href": "https://everynoise.com/artistprofile.html?id=673nUEedXxOIdNlPvxXLiM",
-  "id": "673nUEedXxOIdNlPvxXLiM",
+  "spotifyId": "673nUEedXxOIdNlPvxXLiM",
+  "itunesId": 3288415,
   "genres": [
-    "danishpoprock",
-    "danishjazz",
-    "jazzdoublebass"
+    {
+      "genreName": "danish pop rock",
+      "positioning": {
+        "top": 7582,
+        "left": 758
+      },
+      "style": {
+        "color": "#96890b",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/47c61fab1ed4067b5d9ca9dc3708d4e2106175cb",
+        "title": "e.g. TV-2 \"De Første Kærester På Månen\"",
+        "trackId": "1RGL48ceSL1dAgzCgmZTdj"
+      },
+      "elementId": "item1422",
+      "href": "https://everynoise.com/engenremap-danishpoprock.html"
+    },
+    {
+      "genreName": "danish jazz",
+      "positioning": {
+        "top": 17780,
+        "left": 731
+      },
+      "style": {
+        "color": "#4d987d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a10d55a91e114dfda007a35c1b88f4cf2ba13e85",
+        "title": "e.g. Hans Ulrik \"A Nightingale Sang In Berkeley Square\"",
+        "trackId": "2pGGumIHCqYldY5Q3W5jj9"
+      },
+      "elementId": "item2943",
+      "href": "https://everynoise.com/engenremap-danishjazz.html"
+    },
+    {
+      "genreName": "jazz double bass",
+      "positioning": {
+        "top": 18686,
+        "left": 795
+      },
+      "style": {
+        "color": "#4d9474",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3e9b95a5dc21a8cb3ccb12c1b73b945348e5520f",
+        "title": "e.g. Dave Holland \"Another Land\"",
+        "trackId": "4hXCLt55j8I2NGm9nhhglr"
+      },
+      "elementId": "item3215",
+      "href": "https://everynoise.com/engenremap-jazzdoublebass.html"
+    }
   ]
 }

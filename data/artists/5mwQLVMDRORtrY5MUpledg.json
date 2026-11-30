@@ -15,9 +15,44 @@
   },
   "elementId": "item83",
   "href": "https://everynoise.com/artistprofile.html?id=5mwQLVMDRORtrY5MUpledg",
-  "id": "5mwQLVMDRORtrY5MUpledg",
+  "spotifyId": "5mwQLVMDRORtrY5MUpledg",
+  "itunesId": null,
   "genres": [
-    "metalgaucho",
-    "metalparanaense"
+    {
+      "genreName": "metal gaucho",
+      "positioning": {
+        "top": 7707,
+        "left": 220
+      },
+      "style": {
+        "color": "#de4c49",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8357dceafb8c51d6dd7a8f1661a2fc2dc12918d5",
+        "title": "e.g. Hibria \"Tiger Punch\"",
+        "trackId": "3b2r68qapQGSdvIG5GuCNp"
+      },
+      "elementId": "item5278",
+      "href": "https://everynoise.com/engenremap-metalgaucho.html"
+    },
+    {
+      "genreName": "metal paranaense",
+      "positioning": {
+        "top": 8800,
+        "left": 214
+      },
+      "style": {
+        "color": "#d9505c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/63f6e3c11499f79d6b70b42ef65c4009e8f5efba",
+        "title": "e.g. Semblant \"What Lies Ahead\"",
+        "trackId": "0r1z4x797gTR4lf6z6UkXR"
+      },
+      "elementId": "item5352",
+      "href": "https://everynoise.com/engenremap-metalparanaense.html"
+    }
   ]
 }

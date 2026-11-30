@@ -15,9 +15,44 @@
   },
   "elementId": "item32",
   "href": "https://everynoise.com/artistprofile.html?id=5PTC90Djm2KBfRkxiZfCgh",
-  "id": "5PTC90Djm2KBfRkxiZfCgh",
+  "spotifyId": "5PTC90Djm2KBfRkxiZfCgh",
+  "itunesId": 1509107039,
   "genres": [
-    "classicdanishpop",
-    "greenlandicpop"
+    {
+      "genreName": "classic danish pop",
+      "positioning": {
+        "top": 11555,
+        "left": 774
+      },
+      "style": {
+        "color": "#8a890b",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e6ba7c15a366b2e035eb71cda6593e41cd9bc132",
+        "title": "e.g. Teddy Edelmann \"Himmelhunden\"",
+        "trackId": "4o9FXLyDxILghCSs0b75uG"
+      },
+      "elementId": "item1494",
+      "href": "https://everynoise.com/engenremap-classicdanishpop.html"
+    },
+    {
+      "genreName": "greenlandic pop",
+      "positioning": {
+        "top": 6429,
+        "left": 663
+      },
+      "style": {
+        "color": "#95911b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/84bfbe24d556f1a0701236406642a921b18476af",
+        "title": "e.g. Jenseeraq \"Tusaannga\"",
+        "trackId": "7FTTt3N1sZbpJZagG2aPnE"
+      },
+      "elementId": "item4348",
+      "href": "https://everynoise.com/engenremap-greenlandicpop.html"
+    }
   ]
 }

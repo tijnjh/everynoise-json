@@ -15,9 +15,44 @@
   },
   "elementId": "item29",
   "href": "https://everynoise.com/artistprofile.html?id=5635UYteSXvKOVZOQRejuO",
-  "id": "5635UYteSXvKOVZOQRejuO",
+  "spotifyId": "5635UYteSXvKOVZOQRejuO",
+  "itunesId": null,
   "genres": [
-    "lofiemo",
-    "midwestemo"
+    {
+      "genreName": "lo-fi emo",
+      "positioning": {
+        "top": 11612,
+        "left": 392
+      },
+      "style": {
+        "color": "#947d4c",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/63c065d7e073cf91ae27f685c0e6173e917ac4a2",
+        "title": "e.g. Your Arms Are My Cocoon \"Snowy!\"",
+        "trackId": "2eCfDUp3bPTS8gGSlfQBos"
+      },
+      "elementId": "item1215",
+      "href": "https://everynoise.com/engenremap-lofiemo.html"
+    },
+    {
+      "genreName": "midwest emo",
+      "positioning": {
+        "top": 9871,
+        "left": 333
+      },
+      "style": {
+        "color": "#b87430",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4b116b496f898e4b8f03d4e5dc7a2acba70bedc7",
+        "title": "e.g. Brave Bird \"Scared Enough\"",
+        "trackId": "6iw9Lzmdseky8d3BNerzB9"
+      },
+      "elementId": "item1475",
+      "href": "https://everynoise.com/engenremap-midwestemo.html"
+    }
   ]
 }

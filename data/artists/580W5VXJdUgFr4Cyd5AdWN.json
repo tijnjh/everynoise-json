@@ -15,9 +15,44 @@
   },
   "elementId": "item77",
   "href": "https://everynoise.com/artistprofile.html?id=580W5VXJdUgFr4Cyd5AdWN",
-  "id": "580W5VXJdUgFr4Cyd5AdWN",
+  "spotifyId": "580W5VXJdUgFr4Cyd5AdWN",
+  "itunesId": null,
   "genres": [
-    "spanishfolk",
-    "folclorecastillayleon"
+    {
+      "genreName": "spanish folk",
+      "positioning": {
+        "top": 14648,
+        "left": 618
+      },
+      "style": {
+        "color": "#799222",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a799333c848ec416cda8fd6f68810e261af284a4",
+        "title": "e.g. Leilia \"Verde - Gaio\"",
+        "trackId": "5nDZo301OsXJGhH45Qiu59"
+      },
+      "elementId": "item3376",
+      "href": "https://everynoise.com/engenremap-spanishfolk.html"
+    },
+    {
+      "genreName": "folclore castilla y leon",
+      "positioning": {
+        "top": 15485,
+        "left": 806
+      },
+      "style": {
+        "color": "#719424",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bd9d3bc76b37a2a09545d61ac28e88c0e1394185",
+        "title": "e.g. Hexacorde \"Boisan - Corrido Maragato\"",
+        "trackId": "3NfOKKGrPfjgNKL46tI2vB"
+      },
+      "elementId": "item5630",
+      "href": "https://everynoise.com/engenremap-folclorecastillayleon.html"
+    }
   ]
 }

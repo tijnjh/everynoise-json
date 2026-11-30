@@ -15,9 +15,44 @@
   },
   "elementId": "item68",
   "href": "https://everynoise.com/artistprofile.html?id=1qzS0Txu14VyMELnNLjspk",
-  "id": "1qzS0Txu14VyMELnNLjspk",
+  "spotifyId": "1qzS0Txu14VyMELnNLjspk",
+  "itunesId": null,
   "genres": [
-    "ambientindustrial",
-    "powerelectronics"
+    {
+      "genreName": "ambient industrial",
+      "positioning": {
+        "top": 14507,
+        "left": 212
+      },
+      "style": {
+        "color": "#726eb2",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c854b655a3a354df9c9f6b2bc9d5b0ca6be37955",
+        "title": "e.g. Nocturnal Emissions \"Sugar Can't Satisfy\"",
+        "trackId": "3hBNBKp0LlSMSZS9guuaaT"
+      },
+      "elementId": "item5102",
+      "href": "https://everynoise.com/engenremap-ambientindustrial.html"
+    },
+    {
+      "genreName": "power electronics",
+      "positioning": {
+        "top": 13355,
+        "left": 122
+      },
+      "style": {
+        "color": "#a43eaa",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/87e5db3a27a9cfa4111bc18e64b3a1dada3bf073",
+        "title": "e.g. Anenzephalia \"Infarkt\"",
+        "trackId": "2eEn2cNUx1Cw5ktqz9e75S"
+      },
+      "elementId": "item5231",
+      "href": "https://everynoise.com/engenremap-powerelectronics.html"
+    }
   ]
 }

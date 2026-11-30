@@ -15,10 +15,62 @@
   },
   "elementId": "item5",
   "href": "https://everynoise.com/artistprofile.html?id=7zFBW2JxM4bgTTKxCRcS8Q",
-  "id": "7zFBW2JxM4bgTTKxCRcS8Q",
+  "spotifyId": "7zFBW2JxM4bgTTKxCRcS8Q",
+  "itunesId": 908568830,
   "genres": [
-    "desihiphop",
-    "tamilhiphop",
-    "tamilpop"
+    {
+      "genreName": "desi hip hop",
+      "positioning": {
+        "top": 6488,
+        "left": 1056
+      },
+      "style": {
+        "color": "#ae8b0f",
+        "fontSize": "111%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b9c94b4e10a8e42716652ef0270e25b07a2e95d8",
+        "title": "e.g. Raga \"Rap Ka Mausam\"",
+        "trackId": "6C7cAEtIyaPbQC8IZFBlZp"
+      },
+      "elementId": "item123",
+      "href": "https://everynoise.com/engenremap-desihiphop.html"
+    },
+    {
+      "genreName": "tamil hip hop",
+      "positioning": {
+        "top": 6766,
+        "left": 915
+      },
+      "style": {
+        "color": "#a98719",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/03053e6b75209280db35ed3cebbcc9031b32fc71",
+        "title": "e.g. FSPROD Vithi \"Rosa\"",
+        "trackId": "5mnobkHwulbcIgts33NJmU"
+      },
+      "elementId": "item287",
+      "href": "https://everynoise.com/engenremap-tamilhiphop.html"
+    },
+    {
+      "genreName": "tamil pop",
+      "positioning": {
+        "top": 8626,
+        "left": 921
+      },
+      "style": {
+        "color": "#9d8616",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3e52509dc6d6a15657128a9830fce17d43d38602",
+        "title": "e.g. Sam C.S. \"Neela Nilave\"",
+        "trackId": "0EihcrhIChYAfwnR60meff"
+      },
+      "elementId": "item307",
+      "href": "https://everynoise.com/engenremap-tamilpop.html"
+    }
   ]
 }

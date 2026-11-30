@@ -15,9 +15,44 @@
   },
   "elementId": "item191",
   "href": "https://everynoise.com/artistprofile.html?id=4g3JlT9j18DeWH7gr1uF6L",
-  "id": "4g3JlT9j18DeWH7gr1uF6L",
+  "spotifyId": "4g3JlT9j18DeWH7gr1uF6L",
+  "itunesId": null,
   "genres": [
-    "metalcore",
-    "numetalcore"
+    {
+      "genreName": "metalcore",
+      "positioning": {
+        "top": 5143,
+        "left": 207
+      },
+      "style": {
+        "color": "#e65121",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8e092b34292c9e65ebb185de3e118d15bfd39093",
+        "title": "e.g. Kingdom Of Giants \"Wasted Space\"",
+        "trackId": "2swqb0ij8Xpksi4A7tqE6i"
+      },
+      "elementId": "item172",
+      "href": "https://everynoise.com/engenremap-metalcore.html"
+    },
+    {
+      "genreName": "nu-metalcore",
+      "positioning": {
+        "top": 3937,
+        "left": 296
+      },
+      "style": {
+        "color": "#e35723",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/25ab3edbf2de44fe9a478176fe95aa9748df68da",
+        "title": "e.g. VCTMS \"The Duality Of Suffering\"",
+        "trackId": "0F64ZLNFwud7JHbVQeh9ts"
+      },
+      "elementId": "item1058",
+      "href": "https://everynoise.com/engenremap-numetalcore.html"
+    }
   ]
 }

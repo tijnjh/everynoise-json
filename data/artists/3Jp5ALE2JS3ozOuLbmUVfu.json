@@ -15,9 +15,44 @@
   },
   "elementId": "item140",
   "href": "https://everynoise.com/artistprofile.html?id=3Jp5ALE2JS3ozOuLbmUVfu",
-  "id": "3Jp5ALE2JS3ozOuLbmUVfu",
+  "spotifyId": "3Jp5ALE2JS3ozOuLbmUVfu",
+  "itunesId": null,
   "genres": [
-    "greekindie",
-    "greekpsychedelicrock"
+    {
+      "genreName": "greek indie",
+      "positioning": {
+        "top": 8571,
+        "left": 576
+      },
+      "style": {
+        "color": "#928e58",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/99ec3f20eec16fe10702e74a8fa2b2d85d4c405f",
+        "title": "e.g. K. BHTA \"Tyxero Asteri\"",
+        "trackId": "5AvyefDkaRgDajjqbfN8vv"
+      },
+      "elementId": "item2566",
+      "href": "https://everynoise.com/engenremap-greekindie.html"
+    },
+    {
+      "genreName": "greek psychedelic rock",
+      "positioning": {
+        "top": 10073,
+        "left": 341
+      },
+      "style": {
+        "color": "#ac7c54",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/702d03e017feafb3ffa8af056a65f87c580a9bd3",
+        "title": "e.g. The Steams \"Fjordian Blue\"",
+        "trackId": "6AsD6C2NmZy1Wa1Q6ublec"
+      },
+      "elementId": "item4137",
+      "href": "https://everynoise.com/engenremap-greekpsychedelicrock.html"
+    }
   ]
 }

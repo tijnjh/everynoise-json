@@ -15,10 +15,62 @@
   },
   "elementId": "item34",
   "href": "https://everynoise.com/artistprofile.html?id=50O4F2FV8zyBRRSyeHRFrV",
-  "id": "50O4F2FV8zyBRRSyeHRFrV",
+  "spotifyId": "50O4F2FV8zyBRRSyeHRFrV",
+  "itunesId": null,
   "genres": [
-    "polishmetal",
-    "jazzmetal",
-    "progressivealternative"
+    {
+      "genreName": "polish metal",
+      "positioning": {
+        "top": 7645,
+        "left": 192
+      },
+      "style": {
+        "color": "#db4f48",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/01ddbd0991e9928e345e54df07a0c81af424cb65",
+        "title": "e.g. Kat & Roman Kostrzewski \"Łza dla cieniów minionych\"",
+        "trackId": "0sEc7dzGAYl5qoIYalwu94"
+      },
+      "elementId": "item2596",
+      "href": "https://everynoise.com/engenremap-polishmetal.html"
+    },
+    {
+      "genreName": "jazz metal",
+      "positioning": {
+        "top": 10428,
+        "left": 308
+      },
+      "style": {
+        "color": "#b46a78",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/17523d7babdd6a3defa13c8dac2408d2a35fbe09",
+        "title": "e.g. Exivious \"Entrust\"",
+        "trackId": "4bieJtAzd1p1GaDgYTjNUJ"
+      },
+      "elementId": "item3171",
+      "href": "https://everynoise.com/engenremap-jazzmetal.html"
+    },
+    {
+      "genreName": "progressive alternative",
+      "positioning": {
+        "top": 7707,
+        "left": 344
+      },
+      "style": {
+        "color": "#b37b30",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d2dd84eb14d504ea8d87845f2de8dbbd277f6d4e",
+        "title": "e.g. boil \"Sleepwalker\"",
+        "trackId": "5uh5i7QHU90oZOevYv5Fi8"
+      },
+      "elementId": "item3472",
+      "href": "https://everynoise.com/engenremap-progressivealternative.html"
+    }
   ]
 }

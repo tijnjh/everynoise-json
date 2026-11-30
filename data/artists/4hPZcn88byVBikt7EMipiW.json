@@ -15,9 +15,44 @@
   },
   "elementId": "item21",
   "href": "https://everynoise.com/artistprofile.html?id=4hPZcn88byVBikt7EMipiW",
-  "id": "4hPZcn88byVBikt7EMipiW",
+  "spotifyId": "4hPZcn88byVBikt7EMipiW",
+  "itunesId": null,
   "genres": [
-    "polishblackmetal",
-    "polishfolkmetal"
+    {
+      "genreName": "polish black metal",
+      "positioning": {
+        "top": 9328,
+        "left": 88
+      },
+      "style": {
+        "color": "#d64282",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c3ef79def8921e958a019524cea2bcb84734bc48",
+        "title": "e.g. Martwa Aura \"Ślepowidzenie\"",
+        "trackId": "29QGkYU8hC19PuhARX4BxP"
+      },
+      "elementId": "item3348",
+      "href": "https://everynoise.com/engenremap-polishblackmetal.html"
+    },
+    {
+      "genreName": "polish folk metal",
+      "positioning": {
+        "top": 9414,
+        "left": 209
+      },
+      "style": {
+        "color": "#bd5e66",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c96c20069de75a994a1a5348a7f750d2813de1c3",
+        "title": "e.g. Othalan \"Czarnobóg\"",
+        "trackId": "5s8fRpwcONTe3mtwn8GcH4"
+      },
+      "elementId": "item3932",
+      "href": "https://everynoise.com/engenremap-polishfolkmetal.html"
+    }
   ]
 }

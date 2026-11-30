@@ -15,9 +15,44 @@
   },
   "elementId": "item32",
   "href": "https://everynoise.com/artistprofile.html?id=4ot8iEVkzB5p3K18cnGRdZ",
-  "id": "4ot8iEVkzB5p3K18cnGRdZ",
+  "spotifyId": "4ot8iEVkzB5p3K18cnGRdZ",
+  "itunesId": null,
   "genres": [
-    "nuevotango",
-    "argentinejazz"
+    {
+      "genreName": "nuevo tango",
+      "positioning": {
+        "top": 19901,
+        "left": 633
+      },
+      "style": {
+        "color": "#4f9c73",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c8a017bf4c3cb02f2f67dbefcd11cd5b70c56501",
+        "title": "e.g. Orquesta Típica Andariega \"Gira Gira\"",
+        "trackId": "6GF1qgnO1LwPsOAiLRsawo"
+      },
+      "elementId": "item3653",
+      "href": "https://everynoise.com/engenremap-nuevotango.html"
+    },
+    {
+      "genreName": "argentine jazz",
+      "positioning": {
+        "top": 17738,
+        "left": 847
+      },
+      "style": {
+        "color": "#539b9a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ceae8cd37b3d9a58ba4e4263dd9ec6c077ed755a",
+        "title": "e.g. Hernán Jacinto \"Here, There And Everywhere\"",
+        "trackId": "56Uv8bzvUrNrbRspPjA7wv"
+      },
+      "elementId": "item4829",
+      "href": "https://everynoise.com/engenremap-argentinejazz.html"
+    }
   ]
 }

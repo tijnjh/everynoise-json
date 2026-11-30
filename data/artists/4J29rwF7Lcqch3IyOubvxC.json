@@ -15,9 +15,44 @@
   },
   "elementId": "item78",
   "href": "https://everynoise.com/artistprofile.html?id=4J29rwF7Lcqch3IyOubvxC",
-  "id": "4J29rwF7Lcqch3IyOubvxC",
+  "spotifyId": "4J29rwF7Lcqch3IyOubvxC",
+  "itunesId": null,
   "genres": [
-    "indiejazz",
-    "jazzhouse"
+    {
+      "genreName": "indie jazz",
+      "positioning": {
+        "top": 9468,
+        "left": 868
+      },
+      "style": {
+        "color": "#898c79",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4d0f70c99316d90aa824a680604e0d07ed86a685",
+        "title": "e.g. Makaya McCraven \"Autumn In New York\"",
+        "trackId": "2G6rigRT2zK9yV2Xkbopnn"
+      },
+      "elementId": "item1378",
+      "href": "https://everynoise.com/engenremap-indiejazz.html"
+    },
+    {
+      "genreName": "jazz house",
+      "positioning": {
+        "top": 1440,
+        "left": 1265
+      },
+      "style": {
+        "color": "#ae88af",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5f331286613eba71100da41c91986e470c1d050a",
+        "title": "e.g. Tour-Maubourg \"Floating on Silence\"",
+        "trackId": "0x29CeLQLR31LY4OtWkcPp"
+      },
+      "elementId": "item2289",
+      "href": "https://everynoise.com/engenremap-jazzhouse.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item38",
   "href": "https://everynoise.com/artistprofile.html?id=0RhwVQewjVG0jHaXtDQaqA",
-  "id": "0RhwVQewjVG0jHaXtDQaqA",
+  "spotifyId": "0RhwVQewjVG0jHaXtDQaqA",
+  "itunesId": null,
   "genres": [
-    "classicrussianrock",
-    "russianpostpunk"
+    {
+      "genreName": "classic russian rock",
+      "positioning": {
+        "top": 10664,
+        "left": 703
+      },
+      "style": {
+        "color": "#987c16",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f16a250c1bee9d19f662ecb791b04077f97a5aad",
+        "title": "e.g. Чиж & Co \"О любви\"",
+        "trackId": "4NBi5vc4d6xz9qi6rArART"
+      },
+      "elementId": "item1186",
+      "href": "https://everynoise.com/engenremap-classicrussianrock.html"
+    },
+    {
+      "genreName": "russian post-punk",
+      "positioning": {
+        "top": 7411,
+        "left": 542
+      },
+      "style": {
+        "color": "#ac7b60",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5fe00b2967639bbfa3e81d52b6b7b983c2196b31",
+        "title": "e.g. культодиночества \"25\"",
+        "trackId": "41Wq7tJmekvLQOsWLTFc2q"
+      },
+      "elementId": "item1358",
+      "href": "https://everynoise.com/engenremap-russianpostpunk.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item42",
   "href": "https://everynoise.com/artistprofile.html?id=3AmHkRVrEoFkfdWJZgch7a",
-  "id": "3AmHkRVrEoFkfdWJZgch7a",
+  "spotifyId": "3AmHkRVrEoFkfdWJZgch7a",
+  "itunesId": null,
   "genres": [
-    "classicpolishpop",
-    "polishpunk"
+    {
+      "genreName": "classic polish pop",
+      "positioning": {
+        "top": 15225,
+        "left": 741
+      },
+      "style": {
+        "color": "#718e07",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a9726889a2ff87b640b0d70fbea1a0df858fcbdd",
+        "title": "e.g. Zbigniew Zamachowski \"Kobiety jak te kwiaty\"",
+        "trackId": "0EUxk35x2a4KhZj9OE9uMC"
+      },
+      "elementId": "item1855",
+      "href": "https://everynoise.com/engenremap-classicpolishpop.html"
+    },
+    {
+      "genreName": "polish punk",
+      "positioning": {
+        "top": 7335,
+        "left": 427
+      },
+      "style": {
+        "color": "#d3621a",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c56679f961f5afc259c767c6e481f9c2dde9d470",
+        "title": "e.g. TZN Xenna \"Dzieci z Brudnej Ulicy\"",
+        "trackId": "2tFuQio2t5lVyCNqWudjkA"
+      },
+      "elementId": "item2135",
+      "href": "https://everynoise.com/engenremap-polishpunk.html"
+    }
   ]
 }

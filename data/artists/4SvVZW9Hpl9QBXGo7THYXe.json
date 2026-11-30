@@ -15,9 +15,44 @@
   },
   "elementId": "item19",
   "href": "https://everynoise.com/artistprofile.html?id=4SvVZW9Hpl9QBXGo7THYXe",
-  "id": "4SvVZW9Hpl9QBXGo7THYXe",
+  "spotifyId": "4SvVZW9Hpl9QBXGo7THYXe",
+  "itunesId": null,
   "genres": [
-    "northcarolinaroots",
-    "southernamericana"
+    {
+      "genreName": "north carolina roots",
+      "positioning": {
+        "top": 15098,
+        "left": 721
+      },
+      "style": {
+        "color": "#72961a",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e69e2cf4763795ae5a52dae3233b6a5d5c8da4b9",
+        "title": "e.g. Watchhouse \"Daylight\"",
+        "trackId": "5BlGmys9VqmHZbf7eswxG1"
+      },
+      "elementId": "item1546",
+      "href": "https://everynoise.com/engenremap-northcarolinaroots.html"
+    },
+    {
+      "genreName": "southern americana",
+      "positioning": {
+        "top": 12770,
+        "left": 549
+      },
+      "style": {
+        "color": "#858f0c",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/076ae974fe925b68bf1d01ddf7025c8e462f50d1",
+        "title": "e.g. Arlo McKinley \"This Damn Town\"",
+        "trackId": "2B6bCiyST8M1RmixvRmXqr"
+      },
+      "elementId": "item1656",
+      "href": "https://everynoise.com/engenremap-southernamericana.html"
+    }
   ]
 }

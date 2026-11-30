@@ -15,9 +15,44 @@
   },
   "elementId": "item83",
   "href": "https://everynoise.com/artistprofile.html?id=0wN7ALPeSqOb16sG7vl4RC",
-  "id": "0wN7ALPeSqOb16sG7vl4RC",
+  "spotifyId": "0wN7ALPeSqOb16sG7vl4RC",
+  "itunesId": null,
   "genres": [
-    "lofistudy",
-    "lofijazzhop"
+    {
+      "genreName": "lo-fi study",
+      "positioning": {
+        "top": 11717,
+        "left": 921
+      },
+      "style": {
+        "color": "#56a6cb",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5aa666ed1ef2e775957c6c2c4d2d5fca13d20968",
+        "title": "e.g. Claudia Lessing \"El Tiempo Corre\"",
+        "trackId": "1L2QXvcjvrnXeEW6Lx15Yp"
+      },
+      "elementId": "item376",
+      "href": "https://everynoise.com/engenremap-lofistudy.html"
+    },
+    {
+      "genreName": "lo-fi jazzhop",
+      "positioning": {
+        "top": 11603,
+        "left": 1055
+      },
+      "style": {
+        "color": "#709ab4",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4c8828b55002d0e7e2e88dd95a3f85aa52c68d2e",
+        "title": "e.g. Don Fizzy \"Mississippi\"",
+        "trackId": "2EL0bP3jl0NtWNxlv23fyd"
+      },
+      "elementId": "item663",
+      "href": "https://everynoise.com/engenremap-lofijazzhop.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item69",
   "href": "https://everynoise.com/artistprofile.html?id=3SQcJxIGUTZjNQaNx7vDZB",
-  "id": "3SQcJxIGUTZjNQaNx7vDZB",
+  "spotifyId": "3SQcJxIGUTZjNQaNx7vDZB",
+  "itunesId": null,
   "genres": [
-    "acappella",
-    "sdaacappella"
+    {
+      "genreName": "a cappella",
+      "positioning": {
+        "top": 13675,
+        "left": 609
+      },
+      "style": {
+        "color": "#769107",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/53ef0ab7280285de101be48bd7a0394bfea17707",
+        "title": "e.g. Tufts Beelzebubs \"Hey Juliet\"",
+        "trackId": "5sCrcqn74sRGARWDwI4llo"
+      },
+      "elementId": "item1027",
+      "href": "https://everynoise.com/engenremap-acappella.html"
+    },
+    {
+      "genreName": "sda a cappella",
+      "positioning": {
+        "top": 15784,
+        "left": 441
+      },
+      "style": {
+        "color": "#5f9602",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/48e9ff4ec3d23c85e097dd9fd7ae18dc1f23b6da",
+        "title": "e.g. Appeal Music \"At the Cross\"",
+        "trackId": "0v4jiGYObpqHu6cWuAmtLA"
+      },
+      "elementId": "item1420",
+      "href": "https://everynoise.com/engenremap-sdaacappella.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item63",
   "href": "https://everynoise.com/artistprofile.html?id=63zJsB0AsP9g1SPAut3UZp",
-  "id": "63zJsB0AsP9g1SPAut3UZp",
+  "spotifyId": "63zJsB0AsP9g1SPAut3UZp",
+  "itunesId": null,
   "genres": [
-    "griot",
-    "balafon"
+    {
+      "genreName": "griot",
+      "positioning": {
+        "top": 12227,
+        "left": 1002
+      },
+      "style": {
+        "color": "#9b8a2b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/afe276bf195782c43b93a40f0602dcf4647c6dc9",
+        "title": "e.g. Kassé-Mady Diabaté \"Kiriké\"",
+        "trackId": "5K5TnuDvCWDcbG73DHQ9Ne"
+      },
+      "elementId": "item3368",
+      "href": "https://everynoise.com/engenremap-griot.html"
+    },
+    {
+      "genreName": "balafon",
+      "positioning": {
+        "top": 15851,
+        "left": 1082
+      },
+      "style": {
+        "color": "#80966f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/52ee7e640a12397536883a4b72bde5ea32cdcc8f",
+        "title": "e.g. Kélétigui Diabaté \"Summertimebamako\"",
+        "trackId": "4W3Pi6hYCZ2YdIBQ9HJkK3"
+      },
+      "elementId": "item5578",
+      "href": "https://everynoise.com/engenremap-balafon.html"
+    }
   ]
 }

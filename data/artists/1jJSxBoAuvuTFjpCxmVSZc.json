@@ -15,10 +15,62 @@
   },
   "elementId": "item20",
   "href": "https://everynoise.com/artistprofile.html?id=1jJSxBoAuvuTFjpCxmVSZc",
-  "id": "1jJSxBoAuvuTFjpCxmVSZc",
+  "spotifyId": "1jJSxBoAuvuTFjpCxmVSZc",
+  "itunesId": null,
   "genres": [
-    "frenchblackmetal",
-    "musicaoccitana",
-    "medievalblackmetal"
+    {
+      "genreName": "french black metal",
+      "positioning": {
+        "top": 10477,
+        "left": 43
+      },
+      "style": {
+        "color": "#cd4491",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/20a43920a85529e5ead1949c1edd2d7d6bb9bfcd",
+        "title": "e.g. Aorlhac \"Au travers de nos cris\"",
+        "trackId": "1LtlkepWPnQFXdf31wKdmY"
+      },
+      "elementId": "item3907",
+      "href": "https://everynoise.com/engenremap-frenchblackmetal.html"
+    },
+    {
+      "genreName": "musica occitana",
+      "positioning": {
+        "top": 11366,
+        "left": 810
+      },
+      "style": {
+        "color": "#91880d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7adae4fefe121d6b09883262e653ee0f90b0c8df",
+        "title": "e.g. La Talvera \"Lo meu país\"",
+        "trackId": "6Kw7dmfWtu8JzxUq4WcumJ"
+      },
+      "elementId": "item4213",
+      "href": "https://everynoise.com/engenremap-musicaoccitana.html"
+    },
+    {
+      "genreName": "medieval black metal",
+      "positioning": {
+        "top": 11002,
+        "left": 83
+      },
+      "style": {
+        "color": "#cd419e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e775db4076f6fef3367ae58aaa6d7bb451583737",
+        "title": "e.g. Ungfell \"De Türst und s Wüetisheer\"",
+        "trackId": "5jmi7WrH1cMXhsSl01e1dL"
+      },
+      "elementId": "item4837",
+      "href": "https://everynoise.com/engenremap-medievalblackmetal.html"
+    }
   ]
 }

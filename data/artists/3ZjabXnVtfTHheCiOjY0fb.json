@@ -15,9 +15,44 @@
   },
   "elementId": "item21",
   "href": "https://everynoise.com/artistprofile.html?id=3ZjabXnVtfTHheCiOjY0fb",
-  "id": "3ZjabXnVtfTHheCiOjY0fb",
+  "spotifyId": "3ZjabXnVtfTHheCiOjY0fb",
+  "itunesId": 1072846972,
   "genres": [
-    "bostonindie",
-    "instrumentalmathrock"
+    {
+      "genreName": "boston indie",
+      "positioning": {
+        "top": 10907,
+        "left": 435
+      },
+      "style": {
+        "color": "#9b822f",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/766faf3442b882b6b3280068ff9faa1bb55f8fda",
+        "title": "e.g. Palehound \"Eye On The Bat\"",
+        "trackId": "7HRBGUCJQSjsPoYeB96OlM"
+      },
+      "elementId": "item1440",
+      "href": "https://everynoise.com/engenremap-bostonindie.html"
+    },
+    {
+      "genreName": "instrumental math rock",
+      "positioning": {
+        "top": 9884,
+        "left": 515
+      },
+      "style": {
+        "color": "#b677aa",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/05e5aa5d93b68fcaddfcfe47cf427fcfcd8d2f8c",
+        "title": "e.g. Floral \"Marsh Partition\"",
+        "trackId": "3NrmXanmUQKkbJEUQlgQUv"
+      },
+      "elementId": "item2504",
+      "href": "https://everynoise.com/engenremap-instrumentalmathrock.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item51",
   "href": "https://everynoise.com/artistprofile.html?id=3LlmlJNg1y4q1EJmk88MIb",
-  "id": "3LlmlJNg1y4q1EJmk88MIb",
+  "spotifyId": "3LlmlJNg1y4q1EJmk88MIb",
+  "itunesId": null,
   "genres": [
-    "progressivedoom",
-    "miamimetal"
+    {
+      "genreName": "progressive doom",
+      "positioning": {
+        "top": 9525,
+        "left": 158
+      },
+      "style": {
+        "color": "#b27558",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ffa3e027e2278b725671296393dd189be8acb511",
+        "title": "e.g. Anathema \"One Last Goodbye - Remastered\"",
+        "trackId": "0jQxDAN0CBuIdAqbR4OnzV"
+      },
+      "elementId": "item3401",
+      "href": "https://everynoise.com/engenremap-progressivedoom.html"
+    },
+    {
+      "genreName": "miami metal",
+      "positioning": {
+        "top": 8717,
+        "left": 231
+      },
+      "style": {
+        "color": "#d45858",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b65bf9bfe6706a70abb0770f3c450b9efe84d5f5",
+        "title": "e.g. Torche \"Healer\"",
+        "trackId": "3ku39O3x9l50jiWkkuMeO4"
+      },
+      "elementId": "item3422",
+      "href": "https://everynoise.com/engenremap-miamimetal.html"
+    }
   ]
 }

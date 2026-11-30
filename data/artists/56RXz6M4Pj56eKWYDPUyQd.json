@@ -15,9 +15,44 @@
   },
   "elementId": "item16",
   "href": "https://everynoise.com/artistprofile.html?id=56RXz6M4Pj56eKWYDPUyQd",
-  "id": "56RXz6M4Pj56eKWYDPUyQd",
+  "spotifyId": "56RXz6M4Pj56eKWYDPUyQd",
+  "itunesId": null,
   "genres": [
-    "irishpostpunk",
-    "galwayindie"
+    {
+      "genreName": "irish post-punk",
+      "positioning": {
+        "top": 7719,
+        "left": 350
+      },
+      "style": {
+        "color": "#b76e41",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5966b77ca2c6d81b4a81077fec3f34969ebaadb8",
+        "title": "e.g. SPRINTS \"Up and Comer\"",
+        "trackId": "1lWpfA8amG5s4BCryJAGkZ"
+      },
+      "elementId": "item2963",
+      "href": "https://everynoise.com/engenremap-irishpostpunk.html"
+    },
+    {
+      "genreName": "galway indie",
+      "positioning": {
+        "top": 13072,
+        "left": 515
+      },
+      "style": {
+        "color": "#7e8e25",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/18dd24ce4a37dc4e2c2dc95db16bc7a749dc2794",
+        "title": "e.g. The Clockworks \"Enough is Never Enough\"",
+        "trackId": "6H8z0N7iCbaYQUkb8yrI8r"
+      },
+      "elementId": "item5413",
+      "href": "https://everynoise.com/engenremap-galwayindie.html"
+    }
   ]
 }

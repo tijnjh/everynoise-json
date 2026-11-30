@@ -15,9 +15,44 @@
   },
   "elementId": "item196",
   "href": "https://everynoise.com/artistprofile.html?id=1KCG15gBLwpaEK8eymaqOO",
-  "id": "1KCG15gBLwpaEK8eymaqOO",
+  "spotifyId": "1KCG15gBLwpaEK8eymaqOO",
+  "itunesId": null,
   "genres": [
-    "basshouse",
-    "australianhouse"
+    {
+      "genreName": "bass house",
+      "positioning": {
+        "top": 1502,
+        "left": 1214
+      },
+      "style": {
+        "color": "#ce7b75",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/35c1ce0c71a6b5a81d093376507da8b3c429410f",
+        "title": "e.g. Bushbaby \"Woman's Touch\"",
+        "trackId": "0gCk62c74B2D5TF6cOrmBt"
+      },
+      "elementId": "item586",
+      "href": "https://everynoise.com/engenremap-basshouse.html"
+    },
+    {
+      "genreName": "australian house",
+      "positioning": {
+        "top": 1220,
+        "left": 1191
+      },
+      "style": {
+        "color": "#c7816d",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0323c427543b7edc219184e687f1721c3cda89cb",
+        "title": "e.g. Torren Foot \"Candy\"",
+        "trackId": "5YqKtfTxesXJdCfFu1Sh3F"
+      },
+      "elementId": "item1040",
+      "href": "https://everynoise.com/engenremap-australianhouse.html"
+    }
   ]
 }

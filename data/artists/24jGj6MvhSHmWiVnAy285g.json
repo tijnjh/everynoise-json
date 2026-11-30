@@ -15,9 +15,44 @@
   },
   "elementId": "item30",
   "href": "https://everynoise.com/artistprofile.html?id=24jGj6MvhSHmWiVnAy285g",
-  "id": "24jGj6MvhSHmWiVnAy285g",
+  "spotifyId": "24jGj6MvhSHmWiVnAy285g",
+  "itunesId": null,
   "genres": [
-    "texasmetal",
-    "progressivedeathmetal"
+    {
+      "genreName": "texas metal",
+      "positioning": {
+        "top": 10153,
+        "left": 249
+      },
+      "style": {
+        "color": "#e04b48",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a1984681cb2e738a03fe63eac69504eaf082fa07",
+        "title": "e.g. Crafting the Conspiracy \"Dimension Door\"",
+        "trackId": "0Z1rRHX1IKgw6SruS10tqx"
+      },
+      "elementId": "item1415",
+      "href": "https://everynoise.com/engenremap-texasmetal.html"
+    },
+    {
+      "genreName": "progressive death metal",
+      "positioning": {
+        "top": 9737,
+        "left": 185
+      },
+      "style": {
+        "color": "#d05f6b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e7aa36b70ce09f47264065c0fc4e953a3664cef1",
+        "title": "e.g. Alkaloid \"The Cambrian Explosion\"",
+        "trackId": "532OzeMf9bEVxbMEkI156e"
+      },
+      "elementId": "item2823",
+      "href": "https://everynoise.com/engenremap-progressivedeathmetal.html"
+    }
   ]
 }

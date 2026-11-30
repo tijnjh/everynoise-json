@@ -15,9 +15,44 @@
   },
   "elementId": "item12",
   "href": "https://everynoise.com/artistprofile.html?id=3EHSTkb1qOtOUqFSuvZDHH",
-  "id": "3EHSTkb1qOtOUqFSuvZDHH",
+  "spotifyId": "3EHSTkb1qOtOUqFSuvZDHH",
+  "itunesId": null,
   "genres": [
-    "oud",
-    "palestinianalternative"
+    {
+      "genreName": "oud",
+      "positioning": {
+        "top": 18819,
+        "left": 815
+      },
+      "style": {
+        "color": "#569e88",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/013936ea37dd372394985a69b210fa992e566e95",
+        "title": "e.g. Simon Shaheen \"Longa Farahfaza\"",
+        "trackId": "6R8mQUQwnXNmC6QUlC1w5o"
+      },
+      "elementId": "item3292",
+      "href": "https://everynoise.com/engenremap-oud.html"
+    },
+    {
+      "genreName": "palestinian alternative",
+      "positioning": {
+        "top": 11994,
+        "left": 799
+      },
+      "style": {
+        "color": "#878d1a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5025a08083accecc17cede294ca81c90fa6c2abb",
+        "title": "e.g. Walla'at \"دبرها\"",
+        "trackId": "1aFTIheXpBAbSf6ag1AfDl"
+      },
+      "elementId": "item3779",
+      "href": "https://everynoise.com/engenremap-palestinianalternative.html"
+    }
   ]
 }

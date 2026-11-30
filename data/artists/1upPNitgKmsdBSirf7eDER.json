@@ -15,9 +15,44 @@
   },
   "elementId": "item42",
   "href": "https://everynoise.com/artistprofile.html?id=1upPNitgKmsdBSirf7eDER",
-  "id": "1upPNitgKmsdBSirf7eDER",
+  "spotifyId": "1upPNitgKmsdBSirf7eDER",
+  "itunesId": null,
   "genres": [
-    "nucumbia",
-    "latinafrobeat"
+    {
+      "genreName": "nu-cumbia",
+      "positioning": {
+        "top": 4893,
+        "left": 1055
+      },
+      "style": {
+        "color": "#a9903c",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/560b9c5e4e2fb91191068d1e421ca0618ef6aa64",
+        "title": "e.g. El Hijo De La Cumbia \"Para Bailar - Alika Y Nueva Alianza Remix\"",
+        "trackId": "6j35G4WM4iU9yeJaKlL9C2"
+      },
+      "elementId": "item535",
+      "href": "https://everynoise.com/engenremap-nucumbia.html"
+    },
+    {
+      "genreName": "latin afrobeat",
+      "positioning": {
+        "top": 6641,
+        "left": 979
+      },
+      "style": {
+        "color": "#b58048",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/436b7f81a5c8776944738e1bfc5bb25a618d58ad",
+        "title": "e.g. Abayomy Afrobeat Orquestra \"Malunguinho\"",
+        "trackId": "6s15msjreg2553uO47iWz2"
+      },
+      "elementId": "item1112",
+      "href": "https://everynoise.com/engenremap-latinafrobeat.html"
+    }
   ]
 }

@@ -15,10 +15,62 @@
   },
   "elementId": "item11",
   "href": "https://everynoise.com/artistprofile.html?id=2hThsqaVEAWhWPBXnaOfB9",
-  "id": "2hThsqaVEAWhWPBXnaOfB9",
+  "spotifyId": "2hThsqaVEAWhWPBXnaOfB9",
+  "itunesId": null,
   "genres": [
-    "riotgrrrl",
-    "russianpunk",
-    "russianindie"
+    {
+      "genreName": "riot grrrl",
+      "positioning": {
+        "top": 9476,
+        "left": 416
+      },
+      "style": {
+        "color": "#c4652d",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/07e1574fcef234adf00b372bd8a1bce1b53d352f",
+        "title": "e.g. Bratmobile \"Cool Schmool\"",
+        "trackId": "1Ztdel2rhBxoPdRbp9km8z"
+      },
+      "elementId": "item1326",
+      "href": "https://everynoise.com/engenremap-riotgrrrl.html"
+    },
+    {
+      "genreName": "russian punk",
+      "positioning": {
+        "top": 6866,
+        "left": 540
+      },
+      "style": {
+        "color": "#c26e14",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d9fe6b3be1d03e363925b331509d52df26b3e45c",
+        "title": "e.g. НАИВ \"Часики\"",
+        "trackId": "1cLvUOtNSkQkXA7Avly67L"
+      },
+      "elementId": "item1433",
+      "href": "https://everynoise.com/engenremap-russianpunk.html"
+    },
+    {
+      "genreName": "russian indie",
+      "positioning": {
+        "top": 6148,
+        "left": 588
+      },
+      "style": {
+        "color": "#ac842a",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5df17d36e10963847a4a16eecb8fbc81eccefaf2",
+        "title": "e.g. Komsomolsk \"Мозги & деньги\"",
+        "trackId": "7HLeyx8jAgktClDe4BUbAA"
+      },
+      "elementId": "item2120",
+      "href": "https://everynoise.com/engenremap-russianindie.html"
+    }
   ]
 }

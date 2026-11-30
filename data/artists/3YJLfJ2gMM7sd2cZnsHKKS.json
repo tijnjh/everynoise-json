@@ -15,9 +15,44 @@
   },
   "elementId": "item56",
   "href": "https://everynoise.com/artistprofile.html?id=3YJLfJ2gMM7sd2cZnsHKKS",
-  "id": "3YJLfJ2gMM7sd2cZnsHKKS",
+  "spotifyId": "3YJLfJ2gMM7sd2cZnsHKKS",
+  "itunesId": null,
   "genres": [
-    "canzonenapoletana",
-    "vintageitalianpop"
+    {
+      "genreName": "canzone napoletana",
+      "positioning": {
+        "top": 17546,
+        "left": 526
+      },
+      "style": {
+        "color": "#639710",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e69a41315bf355413e12e655b97c20d77b21396a",
+        "title": "e.g. Mario Trevi \"Alla mia donna\"",
+        "trackId": "7ufqepBJuoO8ebRmR3gwLQ"
+      },
+      "elementId": "item1260",
+      "href": "https://everynoise.com/engenremap-canzonenapoletana.html"
+    },
+    {
+      "genreName": "vintage italian pop",
+      "positioning": {
+        "top": 19901,
+        "left": 718
+      },
+      "style": {
+        "color": "#4f9623",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/340f152ee8f7bcb76dbfaaf8e460c9a0f9d62831",
+        "title": "e.g. Dea Garbaccio \"La sedia a dondolo\"",
+        "trackId": "1HtMotkq1lM9Q30CJsdamD"
+      },
+      "elementId": "item4089",
+      "href": "https://everynoise.com/engenremap-vintageitalianpop.html"
+    }
   ]
 }

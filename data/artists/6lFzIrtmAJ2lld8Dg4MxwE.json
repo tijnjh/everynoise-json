@@ -15,9 +15,44 @@
   },
   "elementId": "item84",
   "href": "https://everynoise.com/artistprofile.html?id=6lFzIrtmAJ2lld8Dg4MxwE",
-  "id": "6lFzIrtmAJ2lld8Dg4MxwE",
+  "spotifyId": "6lFzIrtmAJ2lld8Dg4MxwE",
+  "itunesId": null,
   "genres": [
-    "goregrind",
-    "slamdeathmetal"
+    {
+      "genreName": "goregrind",
+      "positioning": {
+        "top": 10843,
+        "left": 165
+      },
+      "style": {
+        "color": "#e13390",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ac1aef4ebeb4468ecb1241f646aeef2b6eeea3fc",
+        "title": "e.g. Dead Infection \"From the Anatomical Deeps\"",
+        "trackId": "5zFZWe9jezCSSEeKEr8oGE"
+      },
+      "elementId": "item2803",
+      "href": "https://everynoise.com/engenremap-goregrind.html"
+    },
+    {
+      "genreName": "slam death metal",
+      "positioning": {
+        "top": 9291,
+        "left": 187
+      },
+      "style": {
+        "color": "#e741b5",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c7e28123086215b47180a2becb0f3890ccaa04d0",
+        "title": "e.g. Guttural Corpora Cavernosa \"See You in Disneyland\"",
+        "trackId": "5AzfwGNzOrQhfM1xOntRDY"
+      },
+      "elementId": "item3619",
+      "href": "https://everynoise.com/engenremap-slamdeathmetal.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item13",
   "href": "https://everynoise.com/artistprofile.html?id=0eNVBq4ee0qY2FCY3oSorx",
-  "id": "0eNVBq4ee0qY2FCY3oSorx",
+  "spotifyId": "0eNVBq4ee0qY2FCY3oSorx",
+  "itunesId": null,
   "genres": [
-    "danishtechno",
-    "danishexperimental"
+    {
+      "genreName": "danish techno",
+      "positioning": {
+        "top": 1564,
+        "left": 1137
+      },
+      "style": {
+        "color": "#b28bc3",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f915bae496e5e39161818045c775703c5d2ef7e0",
+        "title": "e.g. Sugar \"Candy from Strangers\"",
+        "trackId": "4E6D7ZDOloEH57f5mWrUBz"
+      },
+      "elementId": "item3647",
+      "href": "https://everynoise.com/engenremap-danishtechno.html"
+    },
+    {
+      "genreName": "danish experimental",
+      "positioning": {
+        "top": 13812,
+        "left": 410
+      },
+      "style": {
+        "color": "#6f88a4",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cdf8a9b0d1fefa5de548a5a872515eea619b7e73",
+        "title": "e.g. Croatian Amor \"LA Hills Burn At The Peak Of Winter\"",
+        "trackId": "3FlYQ4cpdpT1JObsSy0zy3"
+      },
+      "elementId": "item4928",
+      "href": "https://everynoise.com/engenremap-danishexperimental.html"
+    }
   ]
 }

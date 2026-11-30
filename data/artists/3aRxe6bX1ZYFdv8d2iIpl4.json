@@ -15,10 +15,62 @@
   },
   "elementId": "item25",
   "href": "https://everynoise.com/artistprofile.html?id=3aRxe6bX1ZYFdv8d2iIpl4",
-  "id": "3aRxe6bX1ZYFdv8d2iIpl4",
+  "spotifyId": "3aRxe6bX1ZYFdv8d2iIpl4",
+  "itunesId": 15871547,
   "genres": [
-    "cantautoraargentina",
-    "musicaindigenalatinoamericana",
-    "musicamapuche"
+    {
+      "genreName": "cantautora argentina",
+      "positioning": {
+        "top": 13920,
+        "left": 830
+      },
+      "style": {
+        "color": "#709a0d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b1dd3798491313c1e3fb71c109e9f957ff69ff1a",
+        "title": "e.g. Noelia Recalde \"Contacto Directo\"",
+        "trackId": "5dZ4bUdscVr4lr3iNVfvYW"
+      },
+      "elementId": "item2257",
+      "href": "https://everynoise.com/engenremap-cantautoraargentina.html"
+    },
+    {
+      "genreName": "musica indigena latinoamericana",
+      "positioning": {
+        "top": 13454,
+        "left": 913
+      },
+      "style": {
+        "color": "#8f8f0e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8d6283dda850d37e22edbe3cbad2a10f94d8c227",
+        "title": "e.g. Sara Curruchich \"Pueblos\"",
+        "trackId": "2ltzhhkOVknGFL1WPAxTP3"
+      },
+      "elementId": "item3208",
+      "href": "https://everynoise.com/engenremap-musicaindigenalatinoamericana.html"
+    },
+    {
+      "genreName": "musica mapuche",
+      "positioning": {
+        "top": 14021,
+        "left": 839
+      },
+      "style": {
+        "color": "#848a0f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b567a96757eb2b144ffc82c5f03f4a1f2c666ffe",
+        "title": "e.g. Joel Maripil \"Gülam\"",
+        "trackId": "1Zgv3sOmsOEOzpAUwoh4rH"
+      },
+      "elementId": "item4390",
+      "href": "https://everynoise.com/engenremap-musicamapuche.html"
+    }
   ]
 }

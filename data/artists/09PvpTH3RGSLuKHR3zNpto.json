@@ -15,9 +15,44 @@
   },
   "elementId": "item71",
   "href": "https://everynoise.com/artistprofile.html?id=09PvpTH3RGSLuKHR3zNpto",
-  "id": "09PvpTH3RGSLuKHR3zNpto",
+  "spotifyId": "09PvpTH3RGSLuKHR3zNpto",
+  "itunesId": null,
   "genres": [
-    "elektropunk",
-    "darkelectro"
+    {
+      "genreName": "elektropunk",
+      "positioning": {
+        "top": 3582,
+        "left": 885
+      },
+      "style": {
+        "color": "#b57c26",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fb313dd6f2f757fb2f550ab42c9dc30da1fdfbf5",
+        "title": "e.g. Saalschutz \"Ravepunk für eine bessere Welt\"",
+        "trackId": "6D59LnVAeqYiBRhwO60RTB"
+      },
+      "elementId": "item2539",
+      "href": "https://everynoise.com/engenremap-elektropunk.html"
+    },
+    {
+      "genreName": "dark electro",
+      "positioning": {
+        "top": 1300,
+        "left": 683
+      },
+      "style": {
+        "color": "#d07b55",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/02af8886fa44d9fd1cc6bc4249421fde6b640f07",
+        "title": "e.g. Elektrostaub \"Funeral of Love\"",
+        "trackId": "7GsdW3XxSwzxySkqY5Vj3V"
+      },
+      "elementId": "item4403",
+      "href": "https://everynoise.com/engenremap-darkelectro.html"
+    }
   ]
 }

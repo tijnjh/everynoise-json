@@ -15,9 +15,44 @@
   },
   "elementId": "item25",
   "href": "https://everynoise.com/artistprofile.html?id=6C81vSMobAZUiEdCytgolI",
-  "id": "6C81vSMobAZUiEdCytgolI",
+  "spotifyId": "6C81vSMobAZUiEdCytgolI",
+  "itunesId": null,
   "genres": [
-    "finnishindie",
-    "finnishsoul"
+    {
+      "genreName": "finnish indie",
+      "positioning": {
+        "top": 8650,
+        "left": 621
+      },
+      "style": {
+        "color": "#918d5b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/af39bba99f6f5649f1aef44dafb89e986c7d9335",
+        "title": "e.g. Kynnet \"Helpommin sanottu kuin tehty\"",
+        "trackId": "6chRKYAV70uD2tCIs6VtzD"
+      },
+      "elementId": "item3086",
+      "href": "https://everynoise.com/engenremap-finnishindie.html"
+    },
+    {
+      "genreName": "finnish soul",
+      "positioning": {
+        "top": 10159,
+        "left": 758
+      },
+      "style": {
+        "color": "#948813",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d549b12837028be173b916985a2c2127e472fb30",
+        "title": "e.g. Sami Saari \"Ainutkertainen\"",
+        "trackId": "6HilcMaxguS4i3E2FGf90i"
+      },
+      "elementId": "item4478",
+      "href": "https://everynoise.com/engenremap-finnishsoul.html"
+    }
   ]
 }

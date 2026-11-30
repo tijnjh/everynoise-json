@@ -15,9 +15,44 @@
   },
   "elementId": "item13",
   "href": "https://everynoise.com/artistprofile.html?id=3dZ9rVCmmqqn2lIWec80ZL",
-  "id": "3dZ9rVCmmqqn2lIWec80ZL",
+  "spotifyId": "3dZ9rVCmmqqn2lIWec80ZL",
+  "itunesId": 14661592,
   "genres": [
-    "birminghammetal",
-    "nwobhm"
+    {
+      "genreName": "birmingham metal",
+      "positioning": {
+        "top": 9920,
+        "left": 192
+      },
+      "style": {
+        "color": "#d14d4c",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/65f7a628ea029b7ca78825f3d050619f28fe043b",
+        "title": "e.g. Memoriam \"Undefeated\"",
+        "trackId": "3fh241Vermb9OusRhK8IEm"
+      },
+      "elementId": "item704",
+      "href": "https://everynoise.com/engenremap-birminghammetal.html"
+    },
+    {
+      "genreName": "nwobhm",
+      "positioning": {
+        "top": 9697,
+        "left": 232
+      },
+      "style": {
+        "color": "#db5029",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7e7dc7d44b6722b17eb772e6d5b1ece401cd7971",
+        "title": "e.g. Jaguar \"Axe Crazy\"",
+        "trackId": "1LPrDpGE0GhYUbC7749GDi"
+      },
+      "elementId": "item889",
+      "href": "https://everynoise.com/engenremap-nwobhm.html"
+    }
   ]
 }

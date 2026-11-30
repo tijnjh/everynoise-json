@@ -15,9 +15,44 @@
   },
   "elementId": "item67",
   "href": "https://everynoise.com/artistprofile.html?id=3aBpfBHux9vsTqJalh5b5t",
-  "id": "3aBpfBHux9vsTqJalh5b5t",
+  "spotifyId": "3aBpfBHux9vsTqJalh5b5t",
+  "itunesId": null,
   "genres": [
-    "arrocha",
-    "forro"
+    {
+      "genreName": "arrocha",
+      "positioning": {
+        "top": 8462,
+        "left": 961
+      },
+      "style": {
+        "color": "#bb8d00",
+        "fontSize": "116%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/125d70024c88bb1bf45666f6396dc21a181c416e",
+        "title": "e.g. Israel & Rodolffo \"Seu Brilho Sumiu - Ao Vivo\"",
+        "trackId": "3PH1nUysW7ybo3Yu8sqlPN"
+      },
+      "elementId": "item50",
+      "href": "https://everynoise.com/engenremap-arrocha.html"
+    },
+    {
+      "genreName": "forro",
+      "positioning": {
+        "top": 7729,
+        "left": 965
+      },
+      "style": {
+        "color": "#c78703",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3f796e5e22e265a6053dbecccbb20a0f0a191c56",
+        "title": "e.g. Avine Vinny \"Anota Aí - Ao Vivo\"",
+        "trackId": "5a2CIQaMW3Keqtx4BdXbEY"
+      },
+      "elementId": "item179",
+      "href": "https://everynoise.com/engenremap-forro.html"
+    }
   ]
 }

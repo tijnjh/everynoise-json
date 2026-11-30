@@ -15,9 +15,44 @@
   },
   "elementId": "item135",
   "href": "https://everynoise.com/artistprofile.html?id=4dtiIYPHTDAkzOECVtalw5",
-  "id": "4dtiIYPHTDAkzOECVtalw5",
+  "spotifyId": "4dtiIYPHTDAkzOECVtalw5",
+  "itunesId": null,
   "genres": [
-    "progressivebluegrass",
-    "banjo"
+    {
+      "genreName": "progressive bluegrass",
+      "positioning": {
+        "top": 15349,
+        "left": 751
+      },
+      "style": {
+        "color": "#779436",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/09b9ed261aaad519d1d29283fcbb96f0cf5a104a",
+        "title": "e.g. Sam Bush \"Play By Your Own Rules\"",
+        "trackId": "1ckFSTIyJECBMf9PX0Ezhc"
+      },
+      "elementId": "item900",
+      "href": "https://everynoise.com/engenremap-progressivebluegrass.html"
+    },
+    {
+      "genreName": "banjo",
+      "positioning": {
+        "top": 16318,
+        "left": 885
+      },
+      "style": {
+        "color": "#709231",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7dc20a1799c5603653180febde3b68c49a1104e2",
+        "title": "e.g. J.D. Crowe & The New South \"Old Home Place\"",
+        "trackId": "4JQYyvk9dOqYNTyBzUoPxU"
+      },
+      "elementId": "item1851",
+      "href": "https://everynoise.com/engenremap-banjo.html"
+    }
   ]
 }

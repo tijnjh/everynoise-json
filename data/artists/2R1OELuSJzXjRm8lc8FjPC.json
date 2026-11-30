@@ -15,10 +15,62 @@
   },
   "elementId": "item140",
   "href": "https://everynoise.com/artistprofile.html?id=2R1OELuSJzXjRm8lc8FjPC",
-  "id": "2R1OELuSJzXjRm8lc8FjPC",
+  "spotifyId": "2R1OELuSJzXjRm8lc8FjPC",
+  "itunesId": null,
   "genres": [
-    "russianhiphop",
-    "russiangangsterrap",
-    "kavkaz"
+    {
+      "genreName": "russian hip hop",
+      "positioning": {
+        "top": 8652,
+        "left": 1004
+      },
+      "style": {
+        "color": "#aa8808",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/698a4fff69e075d39d5a4cfe93cb8ff01ae21dcb",
+        "title": "e.g. Markul \"Стрелы\"",
+        "trackId": "2xKA5mKz7swl48YzRsw6d3"
+      },
+      "elementId": "item266",
+      "href": "https://everynoise.com/engenremap-russianhiphop.html"
+    },
+    {
+      "genreName": "russian gangster rap",
+      "positioning": {
+        "top": 8639,
+        "left": 1017
+      },
+      "style": {
+        "color": "#a28b10",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3d8944844dc6a9b670ce596ab1522be244d6f990",
+        "title": "e.g. НЕ.KURILI \"Пока не коснулось их\"",
+        "trackId": "0U1L5zUto9zoBwYjY4NOXt"
+      },
+      "elementId": "item1065",
+      "href": "https://everynoise.com/engenremap-russiangangsterrap.html"
+    },
+    {
+      "genreName": "kavkaz",
+      "positioning": {
+        "top": 4160,
+        "left": 905
+      },
+      "style": {
+        "color": "#c48009",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b174a6ce5bab7cabc95da303903b433f322612a3",
+        "title": "e.g. Азамат Пхешхов \"Роза\"",
+        "trackId": "4Go2WIMeY06Ri6NcB9Xkyt"
+      },
+      "elementId": "item1679",
+      "href": "https://everynoise.com/engenremap-kavkaz.html"
+    }
   ]
 }

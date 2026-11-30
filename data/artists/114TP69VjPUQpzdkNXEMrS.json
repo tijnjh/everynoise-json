@@ -15,9 +15,44 @@
   },
   "elementId": "item19",
   "href": "https://everynoise.com/artistprofile.html?id=114TP69VjPUQpzdkNXEMrS",
-  "id": "114TP69VjPUQpzdkNXEMrS",
+  "spotifyId": "114TP69VjPUQpzdkNXEMrS",
+  "itunesId": 407816106,
   "genres": [
-    "moderncello",
-    "celloensemble"
+    {
+      "genreName": "modern cello",
+      "positioning": {
+        "top": 17797,
+        "left": 272
+      },
+      "style": {
+        "color": "#3e9fac",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ec95d97a2707e3851a0ec2adb41ec70b603a65c7",
+        "title": "e.g. Julia Kent \"Sailing\"",
+        "trackId": "7hu77bBh7cXP1EkcwoepGO"
+      },
+      "elementId": "item3160",
+      "href": "https://everynoise.com/engenremap-moderncello.html"
+    },
+    {
+      "genreName": "cello ensemble",
+      "positioning": {
+        "top": 21206,
+        "left": 225
+      },
+      "style": {
+        "color": "#22a1bf",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/12d7047958e447ec1133a742e8b9de40e4b252fa",
+        "title": "e.g. Die 12 Cellisten der Berliner Philharmoniker \"Pavane\"",
+        "trackId": "0ZlaTyVqZN0qCMOOnWigr8"
+      },
+      "elementId": "item5357",
+      "href": "https://everynoise.com/engenremap-celloensemble.html"
+    }
   ]
 }

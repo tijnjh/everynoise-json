@@ -15,10 +15,62 @@
   },
   "elementId": "item99",
   "href": "https://everynoise.com/artistprofile.html?id=2LIbt6rXK8cLvUImb6Kpgm",
-  "id": "2LIbt6rXK8cLvUImb6Kpgm",
+  "spotifyId": "2LIbt6rXK8cLvUImb6Kpgm",
+  "itunesId": 1351048499,
   "genres": [
-    "midwestemo",
-    "5thwaveemo",
-    "russianemo"
+    {
+      "genreName": "midwest emo",
+      "positioning": {
+        "top": 9871,
+        "left": 333
+      },
+      "style": {
+        "color": "#b87430",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4b116b496f898e4b8f03d4e5dc7a2acba70bedc7",
+        "title": "e.g. Brave Bird \"Scared Enough\"",
+        "trackId": "6iw9Lzmdseky8d3BNerzB9"
+      },
+      "elementId": "item1475",
+      "href": "https://everynoise.com/engenremap-midwestemo.html"
+    },
+    {
+      "genreName": "5th wave emo",
+      "positioning": {
+        "top": 9045,
+        "left": 331
+      },
+      "style": {
+        "color": "#af7629",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/41b97774764a12b99de1bac4fda2fd8098cb97fd",
+        "title": "e.g. Oolong \"Roxies and Cigarettes\"",
+        "trackId": "2G1P7fzblRleUALoFmtJyD"
+      },
+      "elementId": "item1997",
+      "href": "https://everynoise.com/engenremap-5thwaveemo.html"
+    },
+    {
+      "genreName": "russian emo",
+      "positioning": {
+        "top": 6260,
+        "left": 348
+      },
+      "style": {
+        "color": "#c57631",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ebc4d169c65b689d7e46308533a1536fb1731ff9",
+        "title": "e.g. Те Дни Прошли \"Московские прятки\"",
+        "trackId": "6da40XpCo56akT3rV3yyyV"
+      },
+      "elementId": "item4597",
+      "href": "https://everynoise.com/engenremap-russianemo.html"
+    }
   ]
 }

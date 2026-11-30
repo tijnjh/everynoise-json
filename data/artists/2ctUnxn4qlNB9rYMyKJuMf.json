@@ -15,9 +15,44 @@
   },
   "elementId": "item3",
   "href": "https://everynoise.com/artistprofile.html?id=2ctUnxn4qlNB9rYMyKJuMf",
-  "id": "2ctUnxn4qlNB9rYMyKJuMf",
+  "spotifyId": "2ctUnxn4qlNB9rYMyKJuMf",
+  "itunesId": null,
   "genres": [
-    "partyschlager",
-    "oktoberfest"
+    {
+      "genreName": "partyschlager",
+      "positioning": {
+        "top": 1899,
+        "left": 799
+      },
+      "style": {
+        "color": "#ef5f01",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7d5c11f7517afbc04fa7b8b14afc4dba1bfdfe1d",
+        "title": "e.g. Sabbotage \"Wir versaufen unser Geld\"",
+        "trackId": "5l1ReQ4S8mfTQp1nCUO5vT"
+      },
+      "elementId": "item880",
+      "href": "https://everynoise.com/engenremap-partyschlager.html"
+    },
+    {
+      "genreName": "oktoberfest",
+      "positioning": {
+        "top": 4442,
+        "left": 763
+      },
+      "style": {
+        "color": "#d06a11",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/91fa4e4b53ba15d3b815f321916f8bccd7bfff68",
+        "title": "e.g. Original Oktoberfest Band \"Liechtensteiner Polka\"",
+        "trackId": "3vkzwjaoaPumPdSoFnSSbx"
+      },
+      "elementId": "item2131",
+      "href": "https://everynoise.com/engenremap-oktoberfest.html"
+    }
   ]
 }

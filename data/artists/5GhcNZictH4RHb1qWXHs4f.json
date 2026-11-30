@@ -15,9 +15,44 @@
   },
   "elementId": "item109",
   "href": "https://everynoise.com/artistprofile.html?id=5GhcNZictH4RHb1qWXHs4f",
-  "id": "5GhcNZictH4RHb1qWXHs4f",
+  "spotifyId": "5GhcNZictH4RHb1qWXHs4f",
+  "itunesId": null,
   "genres": [
-    "experimentalambient",
-    "jambient"
+    {
+      "genreName": "experimental ambient",
+      "positioning": {
+        "top": 15751,
+        "left": 294
+      },
+      "style": {
+        "color": "#5298c0",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3e7eb35e936506a65cb32af75c02bf3399ea4b35",
+        "title": "e.g. Kaitlyn Aurelia Smith \"Stratus\"",
+        "trackId": "0DuKfzPUyHNS92DuruNqpK"
+      },
+      "elementId": "item1846",
+      "href": "https://everynoise.com/engenremap-experimentalambient.html"
+    },
+    {
+      "genreName": "j-ambient",
+      "positioning": {
+        "top": 16014,
+        "left": 441
+      },
+      "style": {
+        "color": "#5498b1",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d6700c89578179c6744d9a16f4e45f5a7aab1495",
+        "title": "e.g. Daisuke Miyatani \"Memories of Furniture\"",
+        "trackId": "4rMUYNfP8tZGSr9oojyhGA"
+      },
+      "elementId": "item1850",
+      "href": "https://everynoise.com/engenremap-jambient.html"
+    }
   ]
 }

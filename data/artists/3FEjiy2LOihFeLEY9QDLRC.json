@@ -15,9 +15,44 @@
   },
   "elementId": "item34",
   "href": "https://everynoise.com/artistprofile.html?id=3FEjiy2LOihFeLEY9QDLRC",
-  "id": "3FEjiy2LOihFeLEY9QDLRC",
+  "spotifyId": "3FEjiy2LOihFeLEY9QDLRC",
+  "itunesId": null,
   "genres": [
-    "swedishalternativerock",
-    "varmlandrock"
+    {
+      "genreName": "swedish alternative rock",
+      "positioning": {
+        "top": 4296,
+        "left": 350
+      },
+      "style": {
+        "color": "#ce6c1f",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9d470db3b0782d8eda2db032b2a25996d0c1b4e7",
+        "title": "e.g. Takida \"Master\"",
+        "trackId": "53MixI5NFdw2HyRpgwsoGB"
+      },
+      "elementId": "item945",
+      "href": "https://everynoise.com/engenremap-swedishalternativerock.html"
+    },
+    {
+      "genreName": "varmland rock",
+      "positioning": {
+        "top": 7285,
+        "left": 396
+      },
+      "style": {
+        "color": "#bd7217",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9f581a6fa1eef5059b65b72dd72a2401437fc044",
+        "title": "e.g. Sven-Ingvars \"Två mörka ögon\"",
+        "trackId": "2hbEANVMzwrOparPvTy8iW"
+      },
+      "elementId": "item3604",
+      "href": "https://everynoise.com/engenremap-varmlandrock.html"
+    }
   ]
 }

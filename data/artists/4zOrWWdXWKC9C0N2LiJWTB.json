@@ -15,9 +15,44 @@
   },
   "elementId": "item31",
   "href": "https://everynoise.com/artistprofile.html?id=4zOrWWdXWKC9C0N2LiJWTB",
-  "id": "4zOrWWdXWKC9C0N2LiJWTB",
+  "spotifyId": "4zOrWWdXWKC9C0N2LiJWTB",
+  "itunesId": null,
   "genres": [
-    "greekfolk",
-    "nisiotika"
+    {
+      "genreName": "greek folk",
+      "positioning": {
+        "top": 15560,
+        "left": 741
+      },
+      "style": {
+        "color": "#689d58",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b8a766057441bcd5a0edb1dbd8028b85a1e2e734",
+        "title": "e.g. Christos Tsiamoulis \"Edo Ine O Kosmos (Here's the World)\"",
+        "trackId": "2yTxkx9nEpHHHucogTUT0I"
+      },
+      "elementId": "item4755",
+      "href": "https://everynoise.com/engenremap-greekfolk.html"
+    },
+    {
+      "genreName": "nisiotika",
+      "positioning": {
+        "top": 15070,
+        "left": 607
+      },
+      "style": {
+        "color": "#87920d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/56dd7a4669437bf022f1f8929fe37d695fa94c32",
+        "title": "e.g. Giorgos Konitopoulos \"Sousta\"",
+        "trackId": "3Zs2EpRaak8PBtMprvEYHO"
+      },
+      "elementId": "item4856",
+      "href": "https://everynoise.com/engenremap-nisiotika.html"
+    }
   ]
 }

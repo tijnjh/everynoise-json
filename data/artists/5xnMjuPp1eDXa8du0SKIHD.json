@@ -15,9 +15,44 @@
   },
   "elementId": "item1",
   "href": "https://everynoise.com/artistprofile.html?id=5xnMjuPp1eDXa8du0SKIHD",
-  "id": "5xnMjuPp1eDXa8du0SKIHD",
+  "spotifyId": "5xnMjuPp1eDXa8du0SKIHD",
+  "itunesId": 49253490,
   "genres": [
-    "novamusicapaulista",
-    "brazilianpercussion"
+    {
+      "genreName": "nova musica paulista",
+      "positioning": {
+        "top": 11230,
+        "left": 864
+      },
+      "style": {
+        "color": "#83912c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0de750012bec5fc34a1630541d25747215ca1965",
+        "title": "e.g. Metá Metá \"Obatalá\"",
+        "trackId": "4vPbleWBgbnRyw1E4TWxnC"
+      },
+      "elementId": "item3201",
+      "href": "https://everynoise.com/engenremap-novamusicapaulista.html"
+    },
+    {
+      "genreName": "brazilian percussion",
+      "positioning": {
+        "top": 12899,
+        "left": 1040
+      },
+      "style": {
+        "color": "#b07942",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8e5e65e176b48b68e4a74eaab099da2ace080404",
+        "title": "e.g. Quinta Feira \"carnaval\"",
+        "trackId": "3oWWOfUDi58nXstrcn75wY"
+      },
+      "elementId": "item3338",
+      "href": "https://everynoise.com/engenremap-brazilianpercussion.html"
+    }
   ]
 }

@@ -15,11 +15,80 @@
   },
   "elementId": "item11",
   "href": "https://everynoise.com/artistprofile.html?id=3TmaQHOfq1olDKHtE38zYT",
-  "id": "3TmaQHOfq1olDKHtE38zYT",
+  "spotifyId": "3TmaQHOfq1olDKHtE38zYT",
+  "itunesId": null,
   "genres": [
-    "sludgemetal",
-    "crossoverthrash",
-    "newwaveofthrashmetal",
-    "texashardcore"
+    {
+      "genreName": "sludge metal",
+      "positioning": {
+        "top": 11453,
+        "left": 163
+      },
+      "style": {
+        "color": "#c65d81",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2a89131aa28a33bffc4ce606d3ee7a44ca001b84",
+        "title": "e.g. High On Fire \"Snakes For The Divine\"",
+        "trackId": "4pFVqSDtIfdQGdPRImBbfN"
+      },
+      "elementId": "item1354",
+      "href": "https://everynoise.com/engenremap-sludgemetal.html"
+    },
+    {
+      "genreName": "crossover thrash",
+      "positioning": {
+        "top": 10855,
+        "left": 240
+      },
+      "style": {
+        "color": "#e73e38",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/40e1ab2159aad0f1dd6cd997c6e30eb631c62b43",
+        "title": "e.g. Cryptic Slaughter \"Lowlife\"",
+        "trackId": "5BPPlNliU7Ddz1uU20MQcG"
+      },
+      "elementId": "item1891",
+      "href": "https://everynoise.com/engenremap-crossoverthrash.html"
+    },
+    {
+      "genreName": "new wave of thrash metal",
+      "positioning": {
+        "top": 7088,
+        "left": 242
+      },
+      "style": {
+        "color": "#f1443a",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6a1478f0ad469b953e1202a22a4072146cf0d4aa",
+        "title": "e.g. Thrashback \"Night of the Sacrifice\"",
+        "trackId": "7tOhVCRwE93AodlnPuyKwA"
+      },
+      "elementId": "item2870",
+      "href": "https://everynoise.com/engenremap-newwaveofthrashmetal.html"
+    },
+    {
+      "genreName": "texas hardcore",
+      "positioning": {
+        "top": 9328,
+        "left": 240
+      },
+      "style": {
+        "color": "#e54b40",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/950cc1b9668cc64020080707a67171415d0d8e52",
+        "title": "e.g. Ballista \"1000 Stitches 2000 Cuts\"",
+        "trackId": "3XAvXYJXtktJl7dPed3C63"
+      },
+      "elementId": "item3404",
+      "href": "https://everynoise.com/engenremap-texashardcore.html"
+    }
   ]
 }

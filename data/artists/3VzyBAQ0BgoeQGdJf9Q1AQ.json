@@ -15,9 +15,44 @@
   },
   "elementId": "item100",
   "href": "https://everynoise.com/artistprofile.html?id=3VzyBAQ0BgoeQGdJf9Q1AQ",
-  "id": "3VzyBAQ0BgoeQGdJf9Q1AQ",
+  "spotifyId": "3VzyBAQ0BgoeQGdJf9Q1AQ",
+  "itunesId": null,
   "genres": [
-    "australianindierock",
-    "modernjanglepop"
+    {
+      "genreName": "australian indie rock",
+      "positioning": {
+        "top": 6952,
+        "left": 429
+      },
+      "style": {
+        "color": "#af8129",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/12e07d5336a7429893df329d5ccf433ecf065b38",
+        "title": "e.g. Death by Denim \"Cigarettes and Honey\"",
+        "trackId": "34lLL6GtDQhihPs0MHKwTX"
+      },
+      "elementId": "item1758",
+      "href": "https://everynoise.com/engenremap-australianindierock.html"
+    },
+    {
+      "genreName": "modern jangle pop",
+      "positioning": {
+        "top": 7162,
+        "left": 360
+      },
+      "style": {
+        "color": "#b18243",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cea5a24b7ad7ec07d0f89b5183d6ea42e5bf5941",
+        "title": "e.g. Stephen's Shore \"Midvert\"",
+        "trackId": "3PRVqqizmNGpHTQ7zsThH0"
+      },
+      "elementId": "item4556",
+      "href": "https://everynoise.com/engenremap-modernjanglepop.html"
+    }
   ]
 }

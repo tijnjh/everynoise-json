@@ -15,9 +15,44 @@
   },
   "elementId": "item15",
   "href": "https://everynoise.com/artistprofile.html?id=1xiRJ9BmPANAdtDDxSq1Il",
-  "id": "1xiRJ9BmPANAdtDDxSq1Il",
+  "spotifyId": "1xiRJ9BmPANAdtDDxSq1Il",
+  "itunesId": null,
   "genres": [
-    "rosary",
-    "britishchoir"
+    {
+      "genreName": "rosary",
+      "positioning": {
+        "top": 17154,
+        "left": 360
+      },
+      "style": {
+        "color": "#48a429",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3d4f25b0ca079e5cd255e0baa260214f76d7c444",
+        "title": "e.g. Michael Joncas \"Take and Eat\"",
+        "trackId": "2mOqngA1suSp5CHIHVlMLK"
+      },
+      "elementId": "item2867",
+      "href": "https://everynoise.com/engenremap-rosary.html"
+    },
+    {
+      "genreName": "british choir",
+      "positioning": {
+        "top": 21391,
+        "left": 142
+      },
+      "style": {
+        "color": "#269845",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a87a643ff80858b652135129620f062f40779519",
+        "title": "e.g. Gloucester Cathedral Choir \"God Save the Queen (Arr. T. Arne for Choir & Organ)\"",
+        "trackId": "0UpQaqjV00fhEAviF6xWPL"
+      },
+      "elementId": "item3566",
+      "href": "https://everynoise.com/engenremap-britishchoir.html"
+    }
   ]
 }

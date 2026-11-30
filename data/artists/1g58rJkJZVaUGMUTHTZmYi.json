@@ -15,9 +15,44 @@
   },
   "elementId": "item31",
   "href": "https://everynoise.com/artistprofile.html?id=1g58rJkJZVaUGMUTHTZmYi",
-  "id": "1g58rJkJZVaUGMUTHTZmYi",
+  "spotifyId": "1g58rJkJZVaUGMUTHTZmYi",
+  "itunesId": null,
   "genres": [
-    "vancouverindie",
-    "canadianpsychedelicrock"
+    {
+      "genreName": "vancouver indie",
+      "positioning": {
+        "top": 10374,
+        "left": 473
+      },
+      "style": {
+        "color": "#9c8331",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3bd265945183461bed93c8a3affb28e89d7fdc16",
+        "title": "e.g. The Zolas \"Ancient Mars\"",
+        "trackId": "07AG7Pg08JSUKIJEWuh20r"
+      },
+      "elementId": "item968",
+      "href": "https://everynoise.com/engenremap-vancouverindie.html"
+    },
+    {
+      "genreName": "canadian psychedelic rock",
+      "positioning": {
+        "top": 9550,
+        "left": 300
+      },
+      "style": {
+        "color": "#ad7d5c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/681c1dd2fb39b64fac754058a98677fff2d5b1a8",
+        "title": "e.g. Hot Garbage \"Sometimes I Go Down\"",
+        "trackId": "6QRuCtZQCpnnYua5GLJiO9"
+      },
+      "elementId": "item4040",
+      "href": "https://everynoise.com/engenremap-canadianpsychedelicrock.html"
+    }
   ]
 }

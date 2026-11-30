@@ -15,9 +15,44 @@
   },
   "elementId": "item59",
   "href": "https://everynoise.com/artistprofile.html?id=4bAzJm6q1bHkIyfKugzSSp",
-  "id": "4bAzJm6q1bHkIyfKugzSSp",
+  "spotifyId": "4bAzJm6q1bHkIyfKugzSSp",
+  "itunesId": null,
   "genres": [
-    "fussball",
-    "deepdiscofox"
+    {
+      "genreName": "fussball",
+      "positioning": {
+        "top": 10295,
+        "left": 899
+      },
+      "style": {
+        "color": "#a76e1d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/29024776b7eddd6559d75cc91727d9d01f7c64fe",
+        "title": "e.g. Andy Schade \"Am Borsigplatz geboren - Single Version\"",
+        "trackId": "6gIm2dsKKhj1rRUEXNLpIM"
+      },
+      "elementId": "item2757",
+      "href": "https://everynoise.com/engenremap-fussball.html"
+    },
+    {
+      "genreName": "deep discofox",
+      "positioning": {
+        "top": 2060,
+        "left": 817
+      },
+      "style": {
+        "color": "#eb6508",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/53cf4bbac5e3817a8ace5fa65eb7a215e00739f8",
+        "title": "e.g. DJ Apres Ski \"Eine Insel mit zwei Bergen\"",
+        "trackId": "3uJqiCFZZENizsm39p188s"
+      },
+      "elementId": "item5006",
+      "href": "https://everynoise.com/engenremap-deepdiscofox.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item56",
   "href": "https://everynoise.com/artistprofile.html?id=4w2iI5oVXgYX5ecY2QrNXn",
-  "id": "4w2iI5oVXgYX5ecY2QrNXn",
+  "spotifyId": "4w2iI5oVXgYX5ecY2QrNXn",
+  "itunesId": null,
   "genres": [
-    "canadianhouse",
-    "deepfunkhouse"
+    {
+      "genreName": "canadian house",
+      "positioning": {
+        "top": 1343,
+        "left": 1268
+      },
+      "style": {
+        "color": "#b38bb2",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/912015e3a5356ada9266f96d34c3fba87c741479",
+        "title": "e.g. Priori \"Think Not\"",
+        "trackId": "0t24mwfWtYG7Sv8rQpCx13"
+      },
+      "elementId": "item2854",
+      "href": "https://everynoise.com/engenremap-canadianhouse.html"
+    },
+    {
+      "genreName": "deep funk house",
+      "positioning": {
+        "top": 424,
+        "left": 1389
+      },
+      "style": {
+        "color": "#bc82a5",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/718ca9d68f75abf2b8c4bf454c903a59a0703820",
+        "title": "e.g. Stacy Kidd \"Music For You - MF\"",
+        "trackId": "4ysf1sA54FlCE6StBWFVGn"
+      },
+      "elementId": "item4421",
+      "href": "https://everynoise.com/engenremap-deepfunkhouse.html"
+    }
   ]
 }

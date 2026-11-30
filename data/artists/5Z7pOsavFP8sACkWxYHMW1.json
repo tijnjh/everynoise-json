@@ -15,9 +15,44 @@
   },
   "elementId": "item116",
   "href": "https://everynoise.com/artistprofile.html?id=5Z7pOsavFP8sACkWxYHMW1",
-  "id": "5Z7pOsavFP8sACkWxYHMW1",
+  "spotifyId": "5Z7pOsavFP8sACkWxYHMW1",
+  "itunesId": null,
   "genres": [
-    "australianrock",
-    "doubledrumming"
+    {
+      "genreName": "australian rock",
+      "positioning": {
+        "top": 9352,
+        "left": 542
+      },
+      "style": {
+        "color": "#ad7a12",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fa455b5b7cbb1d8346f3225579ec23b43e98301c",
+        "title": "e.g. Mental As Anything \"Live It Up - Remastered\"",
+        "trackId": "4El5PLBdC4klnDiyL0Sf8v"
+      },
+      "elementId": "item289",
+      "href": "https://everynoise.com/engenremap-australianrock.html"
+    },
+    {
+      "genreName": "double drumming",
+      "positioning": {
+        "top": 11246,
+        "left": 358
+      },
+      "style": {
+        "color": "#b16c75",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d34ae4e87031fec082c29ae9d723ecc294dc6fc3",
+        "title": "e.g. Thee Oh Sees \"Toe Cutter - Thumb Buster\"",
+        "trackId": "4lZjHEJXzKCCTVPtgYcypv"
+      },
+      "elementId": "item1951",
+      "href": "https://everynoise.com/engenremap-doubledrumming.html"
+    }
   ]
 }

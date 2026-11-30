@@ -15,9 +15,44 @@
   },
   "elementId": "item20",
   "href": "https://everynoise.com/artistprofile.html?id=16iBr8TYdeNxgwmuS6v3bL",
-  "id": "16iBr8TYdeNxgwmuS6v3bL",
+  "spotifyId": "16iBr8TYdeNxgwmuS6v3bL",
+  "itunesId": null,
   "genres": [
-    "nintendocore",
-    "chiptune"
+    {
+      "genreName": "nintendocore",
+      "positioning": {
+        "top": 6493,
+        "left": 323
+      },
+      "style": {
+        "color": "#ce6546",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6823124fa816ee9e0ecf6d64b4c729bfefc31c13",
+        "title": "e.g. Horse The Band \"Murder\"",
+        "trackId": "0BSEqyoDvHHl5M5H1BrmdA"
+      },
+      "elementId": "item1139",
+      "href": "https://everynoise.com/engenremap-nintendocore.html"
+    },
+    {
+      "genreName": "chiptune",
+      "positioning": {
+        "top": 4939,
+        "left": 591
+      },
+      "style": {
+        "color": "#a187a9",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a62e5d837fa8c3e3e97d79db47ad8820bfc9e36b",
+        "title": "e.g. Dubmood \"The Scene Is Dead (MASTER BOOT RECORD Remix)\"",
+        "trackId": "4WxmlI6IjRJJYcfRHU25BB"
+      },
+      "elementId": "item1568",
+      "href": "https://everynoise.com/engenremap-chiptune.html"
+    }
   ]
 }

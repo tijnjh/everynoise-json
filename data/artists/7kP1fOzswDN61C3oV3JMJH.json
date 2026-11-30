@@ -15,9 +15,44 @@
   },
   "elementId": "item55",
   "href": "https://everynoise.com/artistprofile.html?id=7kP1fOzswDN61C3oV3JMJH",
-  "id": "7kP1fOzswDN61C3oV3JMJH",
+  "spotifyId": "7kP1fOzswDN61C3oV3JMJH",
+  "itunesId": null,
   "genres": [
-    "acousticguitarcover",
-    "fingerstyle"
+    {
+      "genreName": "acoustic guitar cover",
+      "positioning": {
+        "top": 15272,
+        "left": 1004
+      },
+      "style": {
+        "color": "#60acc9",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/da37461994d7dfe58ec4765c858b0f2110cc6067",
+        "title": "e.g. Rick Cyge \"Here Comes the Sun\"",
+        "trackId": "3rOYNFV0jwpNhZ8gZmr31U"
+      },
+      "elementId": "item1282",
+      "href": "https://everynoise.com/engenremap-acousticguitarcover.html"
+    },
+    {
+      "genreName": "fingerstyle",
+      "positioning": {
+        "top": 18030,
+        "left": 969
+      },
+      "style": {
+        "color": "#4fa6b4",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8d6750f7a93ebc556cd183b1c71c799cc2ecd6b4",
+        "title": "e.g. Isato Nakagawa \"Sky Scraper\"",
+        "trackId": "7hmfnWD66xxYHXyhG5QyXN"
+      },
+      "elementId": "item2290",
+      "href": "https://everynoise.com/engenremap-fingerstyle.html"
+    }
   ]
 }

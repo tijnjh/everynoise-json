@@ -15,9 +15,44 @@
   },
   "elementId": "item53",
   "href": "https://everynoise.com/artistprofile.html?id=2c8RP5Oso8IGJhulqxtiVR",
-  "id": "2c8RP5Oso8IGJhulqxtiVR",
+  "spotifyId": "2c8RP5Oso8IGJhulqxtiVR",
+  "itunesId": null,
   "genres": [
-    "musicacampista",
-    "rocknacionalfeminino"
+    {
+      "genreName": "musica campista",
+      "positioning": {
+        "top": 9933,
+        "left": 650
+      },
+      "style": {
+        "color": "#9c8513",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4c3342c61769ce85a0193aaf82e4b071475bcfc7",
+        "title": "e.g. James Coroico \"Bonança\"",
+        "trackId": "1pz01SRcsqGzm6ouYdj57r"
+      },
+      "elementId": "item5484",
+      "href": "https://everynoise.com/engenremap-musicacampista.html"
+    },
+    {
+      "genreName": "rock nacional feminino",
+      "positioning": {
+        "top": 7224,
+        "left": 262
+      },
+      "style": {
+        "color": "#b17b28",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6ee05d8fed0ce58a23ce98de5a27a10a60013fb8",
+        "title": "e.g. Fenrir's Scar \"All Your Tears\"",
+        "trackId": "3utfS2lgkEltSX3fhu2jBu"
+      },
+      "elementId": "item6094",
+      "href": "https://everynoise.com/engenremap-rocknacionalfeminino.html"
+    }
   ]
 }

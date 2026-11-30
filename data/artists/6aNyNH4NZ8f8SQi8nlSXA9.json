@@ -15,9 +15,44 @@
   },
   "elementId": "item65",
   "href": "https://everynoise.com/artistprofile.html?id=6aNyNH4NZ8f8SQi8nlSXA9",
-  "id": "6aNyNH4NZ8f8SQi8nlSXA9",
+  "spotifyId": "6aNyNH4NZ8f8SQi8nlSXA9",
+  "itunesId": null,
   "genres": [
-    "minimalism",
-    "americancontemporaryclassical"
+    {
+      "genreName": "minimalism",
+      "positioning": {
+        "top": 20923,
+        "left": 354
+      },
+      "style": {
+        "color": "#23a7af",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2ebf816cc705544460cc05dab25b874e149f624f",
+        "title": "e.g. Terry Riley \"A Rainbow in the Curved Air - Instrumental\"",
+        "trackId": "0aGvcIUEdMq9PelZIGJOBU"
+      },
+      "elementId": "item1716",
+      "href": "https://everynoise.com/engenremap-minimalism.html"
+    },
+    {
+      "genreName": "american contemporary classical",
+      "positioning": {
+        "top": 21316,
+        "left": 384
+      },
+      "style": {
+        "color": "#1ea1a1",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a2aeaffc67625ec826307b8215ad569d085e35a6",
+        "title": "e.g. John Cage \"In a Landscape\"",
+        "trackId": "1qbrS9PKOzsack0g7LiBhh"
+      },
+      "elementId": "item2314",
+      "href": "https://everynoise.com/engenremap-americancontemporaryclassical.html"
+    }
   ]
 }

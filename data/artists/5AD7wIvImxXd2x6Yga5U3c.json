@@ -15,9 +15,44 @@
   },
   "elementId": "item11",
   "href": "https://everynoise.com/artistprofile.html?id=5AD7wIvImxXd2x6Yga5U3c",
-  "id": "5AD7wIvImxXd2x6Yga5U3c",
+  "spotifyId": "5AD7wIvImxXd2x6Yga5U3c",
+  "itunesId": 1317164656,
   "genres": [
-    "modernswing",
-    "lithuanianjazz"
+    {
+      "genreName": "modern swing",
+      "positioning": {
+        "top": 18293,
+        "left": 1062
+      },
+      "style": {
+        "color": "#5d885a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c927b90bc4b4437291a3499737b6e0532d4f3733",
+        "title": "e.g. Brooks Prumo Orchestra \"Tain't Like That\"",
+        "trackId": "578L6SuOmiIcGmg0GjAcb1"
+      },
+      "elementId": "item3872",
+      "href": "https://everynoise.com/engenremap-modernswing.html"
+    },
+    {
+      "genreName": "lithuanian jazz",
+      "positioning": {
+        "top": 16740,
+        "left": 758
+      },
+      "style": {
+        "color": "#5b9162",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b7f076a72a4ace4b9b29d322cbefbb9b98414cca",
+        "title": "e.g. Kedrostubùras \"Praplaukiantys\"",
+        "trackId": "3cvnHDEaNrbEeN6CnXEa0o"
+      },
+      "elementId": "item5955",
+      "href": "https://everynoise.com/engenremap-lithuanianjazz.html"
+    }
   ]
 }

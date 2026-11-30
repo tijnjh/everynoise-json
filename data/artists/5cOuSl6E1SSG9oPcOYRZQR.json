@@ -15,11 +15,80 @@
   },
   "elementId": "item9",
   "href": "https://everynoise.com/artistprofile.html?id=5cOuSl6E1SSG9oPcOYRZQR",
-  "id": "5cOuSl6E1SSG9oPcOYRZQR",
+  "spotifyId": "5cOuSl6E1SSG9oPcOYRZQR",
+  "itunesId": null,
   "genres": [
-    "latinclassical",
-    "classicalguitar",
-    "polcaparaguaya",
-    "guitarraclasica"
+    {
+      "genreName": "latin classical",
+      "positioning": {
+        "top": 20953,
+        "left": 748
+      },
+      "style": {
+        "color": "#3d9c7f",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5ab39045cf6947669f008767ede5cefdcdd5cc70",
+        "title": "e.g. Camargo Guarnieri \"Dansa brasileira\"",
+        "trackId": "1cLcL6WQY5wN92sHHGVZUu"
+      },
+      "elementId": "item1576",
+      "href": "https://everynoise.com/engenremap-latinclassical.html"
+    },
+    {
+      "genreName": "classical guitar",
+      "positioning": {
+        "top": 21946,
+        "left": 866
+      },
+      "style": {
+        "color": "#20acd0",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cf6bf593f1e19427f785571ca08c55dc15b3e5c3",
+        "title": "e.g. Lorenzo Micheli \"Romanza\"",
+        "trackId": "1ezqle0CLSBPjjZcjKhFuh"
+      },
+      "elementId": "item2729",
+      "href": "https://everynoise.com/engenremap-classicalguitar.html"
+    },
+    {
+      "genreName": "polca paraguaya",
+      "positioning": {
+        "top": 18013,
+        "left": 897
+      },
+      "style": {
+        "color": "#639d61",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5a98e5308868340596b08b264de6a9231f5263e4",
+        "title": "e.g. LosOrrego \"Es linda nuestra tierra - Version polca\"",
+        "trackId": "5KmgSc06oWQOpKHhOVWLZV"
+      },
+      "elementId": "item3526",
+      "href": "https://everynoise.com/engenremap-polcaparaguaya.html"
+    },
+    {
+      "genreName": "guitarra clasica",
+      "positioning": {
+        "top": 22005,
+        "left": 923
+      },
+      "style": {
+        "color": "#20abdc",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/28bd47f621f4b89e7f9a9b35b6efc3a65ce8cdea",
+        "title": "e.g. Ricardo Cobo \"Estudios sencillos: First Series: II\"",
+        "trackId": "3l0GoVyooi3TdpdNLg186c"
+      },
+      "elementId": "item4026",
+      "href": "https://everynoise.com/engenremap-guitarraclasica.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item31",
   "href": "https://everynoise.com/artistprofile.html?id=62S3RF9l0ResGis6eMzcND",
-  "id": "62S3RF9l0ResGis6eMzcND",
+  "spotifyId": "62S3RF9l0ResGis6eMzcND",
+  "itunesId": 259973314,
   "genres": [
-    "musicaandina",
-    "folkloreboliviano"
+    {
+      "genreName": "musica andina",
+      "positioning": {
+        "top": 15285,
+        "left": 929
+      },
+      "style": {
+        "color": "#759438",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/42263de837e848d832d010b2c98457c09427bf3e",
+        "title": "e.g. Mallku De Los Andes \"Flor Hermosa\"",
+        "trackId": "0zXR77X03NKuehNjDpiPxm"
+      },
+      "elementId": "item1842",
+      "href": "https://everynoise.com/engenremap-musicaandina.html"
+    },
+    {
+      "genreName": "folklore boliviano",
+      "positioning": {
+        "top": 13323,
+        "left": 897
+      },
+      "style": {
+        "color": "#9a8810",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7e089b8638a8d289c53b6ddcc46e6d4784cac78d",
+        "title": "e.g. Enriqueta Ulloa \"Morir Cantando\"",
+        "trackId": "5rzsRSaPppS0DklXtUQZ5a"
+      },
+      "elementId": "item2490",
+      "href": "https://everynoise.com/engenremap-folkloreboliviano.html"
+    }
   ]
 }

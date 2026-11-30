@@ -15,9 +15,44 @@
   },
   "elementId": "item142",
   "href": "https://everynoise.com/artistprofile.html?id=3hHAdG4gMD9GnqqWWST9D7",
-  "id": "3hHAdG4gMD9GnqqWWST9D7",
+  "spotifyId": "3hHAdG4gMD9GnqqWWST9D7",
+  "itunesId": null,
   "genres": [
-    "rhythmandblues",
-    "neworleanssoul"
+    {
+      "genreName": "rhythm and blues",
+      "positioning": {
+        "top": 16335,
+        "left": 854
+      },
+      "style": {
+        "color": "#797f0a",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8120af5f5f7f3c9da2d053342f101c184499545d",
+        "title": "e.g. Clyde McPhatter \"A Lover's Question\"",
+        "trackId": "6HBgCYResmsdmOufyHVoNB"
+      },
+      "elementId": "item1528",
+      "href": "https://everynoise.com/engenremap-rhythmandblues.html"
+    },
+    {
+      "genreName": "new orleans soul",
+      "positioning": {
+        "top": 14859,
+        "left": 945
+      },
+      "style": {
+        "color": "#8a7d24",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/82e8187ef956cb9067f76639ac7d3126a6d356ab",
+        "title": "e.g. Ernie K-Doe \"Mother-In-Law - Remastered\"",
+        "trackId": "7qEwxMKJu8EsjvOoxMJoTT"
+      },
+      "elementId": "item3210",
+      "href": "https://everynoise.com/engenremap-neworleanssoul.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item24",
   "href": "https://everynoise.com/artistprofile.html?id=0TFKMOUEgraksNXPGLUhIR",
-  "id": "0TFKMOUEgraksNXPGLUhIR",
+  "spotifyId": "0TFKMOUEgraksNXPGLUhIR",
+  "itunesId": null,
   "genres": [
-    "contrabass",
-    "deepfreejazz"
+    {
+      "genreName": "contrabass",
+      "positioning": {
+        "top": 21230,
+        "left": 488
+      },
+      "style": {
+        "color": "#249fa2",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c113661fa8d2ebb4970aa4bc0c42c8e00903284f",
+        "title": "e.g. Wies de Boevé \"Bottesini: Double Bass Concerto in B Minor: I. Allegro moderato\"",
+        "trackId": "5St6fgJTIbxXmTVJCbtAzS"
+      },
+      "elementId": "item4009",
+      "href": "https://everynoise.com/engenremap-contrabass.html"
+    },
+    {
+      "genreName": "deep free jazz",
+      "positioning": {
+        "top": 18732,
+        "left": 659
+      },
+      "style": {
+        "color": "#4b8d68",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fdf1ec65ef4ccc0a41ceb4b6eca6fd9522e33caa",
+        "title": "e.g. Roberto Musci \"Claudia, Wilhelm R And Me\"",
+        "trackId": "4jR8SmpJ76qsD1TlaD6TIY"
+      },
+      "elementId": "item5693",
+      "href": "https://everynoise.com/engenremap-deepfreejazz.html"
+    }
   ]
 }

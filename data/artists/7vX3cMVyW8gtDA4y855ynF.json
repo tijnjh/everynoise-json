@@ -15,9 +15,44 @@
   },
   "elementId": "item14",
   "href": "https://everynoise.com/artistprofile.html?id=7vX3cMVyW8gtDA4y855ynF",
-  "id": "7vX3cMVyW8gtDA4y855ynF",
+  "spotifyId": "7vX3cMVyW8gtDA4y855ynF",
+  "itunesId": null,
   "genres": [
-    "world",
-    "acousticrock"
+    {
+      "genreName": "world",
+      "positioning": {
+        "top": 13287,
+        "left": 843
+      },
+      "style": {
+        "color": "#8f8623",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/77892dd370309c6180876ae705496e8896288cf6",
+        "title": "e.g. Ali Farka Touré \"Ai Du (with Ry Cooder)\"",
+        "trackId": "5ksSzUpY892Gga1BlDN9ey"
+      },
+      "elementId": "item677",
+      "href": "https://everynoise.com/engenremap-world.html"
+    },
+    {
+      "genreName": "acoustic rock",
+      "positioning": {
+        "top": 13700,
+        "left": 624
+      },
+      "style": {
+        "color": "#8b8b41",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fd7b36550ae408d09076675fb4e0096d51254706",
+        "title": "e.g. Scorpios \"Lifer\"",
+        "trackId": "0ubdyjIX6nWhNl8IEBGkA0"
+      },
+      "elementId": "item1804",
+      "href": "https://everynoise.com/engenremap-acousticrock.html"
+    }
   ]
 }

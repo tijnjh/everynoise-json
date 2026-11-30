@@ -15,9 +15,44 @@
   },
   "elementId": "item201",
   "href": "https://everynoise.com/artistprofile.html?id=5nqTBNYQhCac1II4CizSPe",
-  "id": "5nqTBNYQhCac1II4CizSPe",
+  "spotifyId": "5nqTBNYQhCac1II4CizSPe",
+  "itunesId": null,
   "genres": [
-    "finnishpop",
-    "finnishdancepop"
+    {
+      "genreName": "finnish pop",
+      "positioning": {
+        "top": 5729,
+        "left": 670
+      },
+      "style": {
+        "color": "#a68807",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/848d042ad4698aaf51f82f8e9e8c47a89dcadbab",
+        "title": "e.g. Jannika B \"Paras osa\"",
+        "trackId": "6vKo37eHfd7O6uraCVtpiB"
+      },
+      "elementId": "item671",
+      "href": "https://everynoise.com/engenremap-finnishpop.html"
+    },
+    {
+      "genreName": "finnish dance pop",
+      "positioning": {
+        "top": 4413,
+        "left": 866
+      },
+      "style": {
+        "color": "#b58505",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3d71cd86a965444675ef4e25196591d638dfd238",
+        "title": "e.g. Nikke Ankara \"Rikkinäinen Prinsessa\"",
+        "trackId": "5eKpOnlRJC70PfzunR3UWO"
+      },
+      "elementId": "item836",
+      "href": "https://everynoise.com/engenremap-finnishdancepop.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item144",
   "href": "https://everynoise.com/artistprofile.html?id=5HvZ01tN2Tqp5B2147Z5rt",
-  "id": "5HvZ01tN2Tqp5B2147Z5rt",
+  "spotifyId": "5HvZ01tN2Tqp5B2147Z5rt",
+  "itunesId": null,
   "genres": [
-    "jazzguitar",
-    "frenchjazz"
+    {
+      "genreName": "jazz guitar",
+      "positioning": {
+        "top": 18644,
+        "left": 1009
+      },
+      "style": {
+        "color": "#52978b",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f5d819b6688ed2884408aec2b5e53ff37b75b3f4",
+        "title": "e.g. George Van Eps \"Cheek To Cheek\"",
+        "trackId": "2LVOU6LzhwTwEnwsGWEy7B"
+      },
+      "elementId": "item1105",
+      "href": "https://everynoise.com/engenremap-jazzguitar.html"
+    },
+    {
+      "genreName": "french jazz",
+      "positioning": {
+        "top": 18732,
+        "left": 971
+      },
+      "style": {
+        "color": "#589093",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c9f76f6ed608c9f36d84afd646001191257463e6",
+        "title": "e.g. Laurent De Wilde \"Easy come easy go - Edit\"",
+        "trackId": "0TPnEGIdWuqnW85mIVqoie"
+      },
+      "elementId": "item1822",
+      "href": "https://everynoise.com/engenremap-frenchjazz.html"
+    }
   ]
 }

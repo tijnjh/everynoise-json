@@ -15,9 +15,44 @@
   },
   "elementId": "item97",
   "href": "https://everynoise.com/artistprofile.html?id=2tgKJMqamZdH3g9QG7Gd3V",
-  "id": "2tgKJMqamZdH3g9QG7Gd3V",
+  "spotifyId": "2tgKJMqamZdH3g9QG7Gd3V",
+  "itunesId": null,
   "genres": [
-    "breakbeat",
-    "nuskoolbreaks"
+    {
+      "genreName": "breakbeat",
+      "positioning": {
+        "top": 1688,
+        "left": 957
+      },
+      "style": {
+        "color": "#d2777c",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f5cde90aa22b17438153b658220847dc9c85fddd",
+        "title": "e.g. Drumattic Twins \"Feelin Kinda Strange\"",
+        "trackId": "3STDlaNlIQgSYsDtRXFL8B"
+      },
+      "elementId": "item1191",
+      "href": "https://everynoise.com/engenremap-breakbeat.html"
+    },
+    {
+      "genreName": "nu skool breaks",
+      "positioning": {
+        "top": 1552,
+        "left": 1025
+      },
+      "style": {
+        "color": "#c87d89",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/49f2b61c782d6d3113e924ae6f39d2856cca6af9",
+        "title": "e.g. Freq Nasty \"Fresh\"",
+        "trackId": "2v2hQ1JsdevrwCPjwTpNEf"
+      },
+      "elementId": "item2725",
+      "href": "https://everynoise.com/engenremap-nuskoolbreaks.html"
+    }
   ]
 }

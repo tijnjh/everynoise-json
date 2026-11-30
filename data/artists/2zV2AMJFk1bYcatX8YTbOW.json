@@ -15,9 +15,44 @@
   },
   "elementId": "item26",
   "href": "https://everynoise.com/artistprofile.html?id=2zV2AMJFk1bYcatX8YTbOW",
-  "id": "2zV2AMJFk1bYcatX8YTbOW",
+  "spotifyId": "2zV2AMJFk1bYcatX8YTbOW",
+  "itunesId": null,
   "genres": [
-    "chineseinstrumental",
-    "chinesenewyear"
+    {
+      "genreName": "chinese instrumental",
+      "positioning": {
+        "top": 17212,
+        "left": 308
+      },
+      "style": {
+        "color": "#32b06d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/eec095263cd2849751546b2e7cc26034e423e25c",
+        "title": "e.g. 王森地 \"柳色新\"",
+        "trackId": "51GNY7tMbgK4B9gyLfapQB"
+      },
+      "elementId": "item4417",
+      "href": "https://everynoise.com/engenremap-chineseinstrumental.html"
+    },
+    {
+      "genreName": "chinese new year",
+      "positioning": {
+        "top": 8790,
+        "left": 703
+      },
+      "style": {
+        "color": "#9e8d0a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8b231a0524fb5ae56bc9dfdcab85d7ef87177f2e",
+        "title": "e.g. Queenzy Cheng 莊群施 \"大地回春\"",
+        "trackId": "6mGXc72WVrRDrO8D9OD0IO"
+      },
+      "elementId": "item5407",
+      "href": "https://everynoise.com/engenremap-chinesenewyear.html"
+    }
   ]
 }

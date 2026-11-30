@@ -15,10 +15,62 @@
   },
   "elementId": "item160",
   "href": "https://everynoise.com/artistprofile.html?id=5bNokIMvXCLuVIfItnzXVs",
-  "id": "5bNokIMvXCLuVIfItnzXVs",
+  "spotifyId": "5bNokIMvXCLuVIfItnzXVs",
+  "itunesId": null,
   "genres": [
-    "nugaze",
-    "swedishindierock",
-    "nordicshoegaze"
+    {
+      "genreName": "nu gaze",
+      "positioning": {
+        "top": 6419,
+        "left": 212
+      },
+      "style": {
+        "color": "#b17984",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/72e36e7f4181e7bb8a7d68a324a1b255c55b5534",
+        "title": "e.g. Ringo Deathstarr \"Kaleidoscope\"",
+        "trackId": "17djDdG4A6RaonAObaffsH"
+      },
+      "elementId": "item930",
+      "href": "https://everynoise.com/engenremap-nugaze.html"
+    },
+    {
+      "genreName": "swedish indie rock",
+      "positioning": {
+        "top": 8800,
+        "left": 372
+      },
+      "style": {
+        "color": "#b17b2e",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7f694b866c507d3bb6d237055c246c433d7589f7",
+        "title": "e.g. Broder Daniel \"Shoreline\"",
+        "trackId": "77jVczOFXfbdugN4djsIqs"
+      },
+      "elementId": "item1357",
+      "href": "https://everynoise.com/engenremap-swedishindierock.html"
+    },
+    {
+      "genreName": "nordic shoegaze",
+      "positioning": {
+        "top": 7100,
+        "left": 221
+      },
+      "style": {
+        "color": "#af8072",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f3052303088e4f9800eabc1d622b8a8c9856affb",
+        "title": "e.g. The Radio Dept. \"Pulling Our Weight\"",
+        "trackId": "5JfibYpOT2Rtw6a0iWHiNm"
+      },
+      "elementId": "item4300",
+      "href": "https://everynoise.com/engenremap-nordicshoegaze.html"
+    }
   ]
 }

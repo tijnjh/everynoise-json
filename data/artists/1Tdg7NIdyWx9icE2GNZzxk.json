@@ -15,9 +15,44 @@
   },
   "elementId": "item21",
   "href": "https://everynoise.com/artistprofile.html?id=1Tdg7NIdyWx9icE2GNZzxk",
-  "id": "1Tdg7NIdyWx9icE2GNZzxk",
+  "spotifyId": "1Tdg7NIdyWx9icE2GNZzxk",
+  "itunesId": null,
   "genres": [
-    "scottishrock",
-    "rebelblues"
+    {
+      "genreName": "scottish rock",
+      "positioning": {
+        "top": 7878,
+        "left": 406
+      },
+      "style": {
+        "color": "#ae7a25",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4c4e9445462a39692536aa21df72daef1d0a71d4",
+        "title": "e.g. Frightened Rabbit \"The Woodpile\"",
+        "trackId": "5Zt5q2j5OEdcR3HtwxivZQ"
+      },
+      "elementId": "item711",
+      "href": "https://everynoise.com/engenremap-scottishrock.html"
+    },
+    {
+      "genreName": "rebel blues",
+      "positioning": {
+        "top": 4951,
+        "left": 559
+      },
+      "style": {
+        "color": "#ab8447",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/26568a57fcd5719eddf13424a4cac3efa6c8645c",
+        "title": "e.g. JAXSON GAMBLE \"Let's Go\"",
+        "trackId": "6RSuGXM9GVMdXaI8ifGm8d"
+      },
+      "elementId": "item986",
+      "href": "https://everynoise.com/engenremap-rebelblues.html"
+    }
   ]
 }

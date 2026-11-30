@@ -15,9 +15,44 @@
   },
   "elementId": "item61",
   "href": "https://everynoise.com/artistprofile.html?id=6XkPidmVz4qRKNeCyzHjZz",
-  "id": "6XkPidmVz4qRKNeCyzHjZz",
+  "spotifyId": "6XkPidmVz4qRKNeCyzHjZz",
+  "itunesId": null,
   "genres": [
-    "dronefolk",
-    "maineindie"
+    {
+      "genreName": "drone folk",
+      "positioning": {
+        "top": 17400,
+        "left": 578
+      },
+      "style": {
+        "color": "#5a9f9e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/73a1f0a60b1d843480d3fa78d24fa81931998b8a",
+        "title": "e.g. Jack Rose \"Sunflower River Blues\"",
+        "trackId": "0kJFRbW5xTEuiYEKPaP8q3"
+      },
+      "elementId": "item3182",
+      "href": "https://everynoise.com/engenremap-dronefolk.html"
+    },
+    {
+      "genreName": "maine indie",
+      "positioning": {
+        "top": 12685,
+        "left": 521
+      },
+      "style": {
+        "color": "#8e892a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f16765d8d529d7fc3a785ab8591aee86236c83f5",
+        "title": "e.g. Lady Lamb \"Dear Arkansas Daughter\"",
+        "trackId": "4vrLJML3DDi4kzSslXBUfo"
+      },
+      "elementId": "item3468",
+      "href": "https://everynoise.com/engenremap-maineindie.html"
+    }
   ]
 }

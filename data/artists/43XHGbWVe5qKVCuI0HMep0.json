@@ -15,9 +15,44 @@
   },
   "elementId": "item106",
   "href": "https://everynoise.com/artistprofile.html?id=43XHGbWVe5qKVCuI0HMep0",
-  "id": "43XHGbWVe5qKVCuI0HMep0",
+  "spotifyId": "43XHGbWVe5qKVCuI0HMep0",
+  "itunesId": null,
   "genres": [
-    "jrock",
-    "japanesesingersongwriter"
+    {
+      "genreName": "j-rock",
+      "positioning": {
+        "top": 6062,
+        "left": 404
+      },
+      "style": {
+        "color": "#c66e17",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5324f9b2323a3b870768c91249d4ef0e195fc9dd",
+        "title": "e.g. Fujifabric \"若者のすべて\"",
+        "trackId": "5dH4asCl80Mvbsoz6zJVyZ"
+      },
+      "elementId": "item163",
+      "href": "https://everynoise.com/engenremap-jrock.html"
+    },
+    {
+      "genreName": "japanese singer-songwriter",
+      "positioning": {
+        "top": 10109,
+        "left": 591
+      },
+      "style": {
+        "color": "#908d12",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a44f6dddbe32486181c5eed398c68b9fc201904e",
+        "title": "e.g. Yo Hitoto \"ハナミズキ\"",
+        "trackId": "4PqDkR6YM80Sy590Qsy6mm"
+      },
+      "elementId": "item464",
+      "href": "https://everynoise.com/engenremap-japanesesingersongwriter.html"
+    }
   ]
 }

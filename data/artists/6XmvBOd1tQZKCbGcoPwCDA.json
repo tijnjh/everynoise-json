@@ -15,9 +15,44 @@
   },
   "elementId": "item16",
   "href": "https://everynoise.com/artistprofile.html?id=6XmvBOd1tQZKCbGcoPwCDA",
-  "id": "6XmvBOd1tQZKCbGcoPwCDA",
+  "spotifyId": "6XmvBOd1tQZKCbGcoPwCDA",
+  "itunesId": null,
   "genres": [
-    "indieextremena",
-    "skaespanol"
+    {
+      "genreName": "indie extremena",
+      "positioning": {
+        "top": 6358,
+        "left": 512
+      },
+      "style": {
+        "color": "#bf760d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/76d32896255e365def993c8271a99af0e32eb55a",
+        "title": "e.g. Sinkope \"El Carro de la Vida - Versión Acústica\"",
+        "trackId": "7LVBTC1yuwJxoEm9kAyTbl"
+      },
+      "elementId": "item2170",
+      "href": "https://everynoise.com/engenremap-indieextremena.html"
+    },
+    {
+      "genreName": "ska espanol",
+      "positioning": {
+        "top": 5448,
+        "left": 774
+      },
+      "style": {
+        "color": "#cc7514",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b21ed251ffae78d87d59e8f17731c5fc462202aa",
+        "title": "e.g. La Gran Orquesta Republicana \"Vida De Colores\"",
+        "trackId": "1bZp0wijHWNxDyk9W2wRsg"
+      },
+      "elementId": "item2972",
+      "href": "https://everynoise.com/engenremap-skaespanol.html"
+    }
   ]
 }

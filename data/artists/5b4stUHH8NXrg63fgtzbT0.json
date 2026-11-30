@@ -15,9 +15,44 @@
   },
   "elementId": "item63",
   "href": "https://everynoise.com/artistprofile.html?id=5b4stUHH8NXrg63fgtzbT0",
-  "id": "5b4stUHH8NXrg63fgtzbT0",
+  "spotifyId": "5b4stUHH8NXrg63fgtzbT0",
+  "itunesId": null,
   "genres": [
-    "futurefunk",
-    "funkmexicano"
+    {
+      "genreName": "future funk",
+      "positioning": {
+        "top": 2905,
+        "left": 866
+      },
+      "style": {
+        "color": "#b77b6d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/00264e6511ca3876df0a6c1b2b001127ce2c4470",
+        "title": "e.g. FIBRE \"Supernatural\"",
+        "trackId": "3byWsc0jCDhEcpl3w46lp4"
+      },
+      "elementId": "item1775",
+      "href": "https://everynoise.com/engenremap-futurefunk.html"
+    },
+    {
+      "genreName": "funk mexicano",
+      "positioning": {
+        "top": 4208,
+        "left": 909
+      },
+      "style": {
+        "color": "#ba7d55",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/35ea8864e67a74bd784debc6b4a21c86c09a5106",
+        "title": "e.g. Los Músicos De José \"Dirty Sunday\"",
+        "trackId": "6B3zM9GRGRx4o1NVd6nOqr"
+      },
+      "elementId": "item3392",
+      "href": "https://everynoise.com/engenremap-funkmexicano.html"
+    }
   ]
 }

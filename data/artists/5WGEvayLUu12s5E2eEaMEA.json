@@ -15,9 +15,44 @@
   },
   "elementId": "item100",
   "href": "https://everynoise.com/artistprofile.html?id=5WGEvayLUu12s5E2eEaMEA",
-  "id": "5WGEvayLUu12s5E2eEaMEA",
+  "spotifyId": "5WGEvayLUu12s5E2eEaMEA",
+  "itunesId": null,
   "genres": [
-    "progressiveblackmetal",
-    "folkmetallatinoamericano"
+    {
+      "genreName": "progressive black metal",
+      "positioning": {
+        "top": 9142,
+        "left": 111
+      },
+      "style": {
+        "color": "#d35376",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a26fd9e2f9dfc440fe480cab3028ba799ea5d95e",
+        "title": "e.g. Enslaved \"What Else Is There - Bonus Version\"",
+        "trackId": "6whmodY4ixeotqmVxwQOwL"
+      },
+      "elementId": "item4955",
+      "href": "https://everynoise.com/engenremap-progressiveblackmetal.html"
+    },
+    {
+      "genreName": "folk metal latinoamericano",
+      "positioning": {
+        "top": 8776,
+        "left": 242
+      },
+      "style": {
+        "color": "#ce6734",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c44004e8752188db56b664035f317e669cc67bad",
+        "title": "e.g. Cemican \"Itlach In Mictlantecuhtli\"",
+        "trackId": "34GRaNwJWPza6cDVimRI4F"
+      },
+      "elementId": "item5242",
+      "href": "https://everynoise.com/engenremap-folkmetallatinoamericano.html"
+    }
   ]
 }

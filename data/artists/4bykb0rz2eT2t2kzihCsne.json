@@ -15,9 +15,44 @@
   },
   "elementId": "item77",
   "href": "https://everynoise.com/artistprofile.html?id=4bykb0rz2eT2t2kzihCsne",
-  "id": "4bykb0rz2eT2t2kzihCsne",
+  "spotifyId": "4bykb0rz2eT2t2kzihCsne",
+  "itunesId": null,
   "genres": [
-    "otacore",
-    "jpoprock"
+    {
+      "genreName": "otacore",
+      "positioning": {
+        "top": 7261,
+        "left": 607
+      },
+      "style": {
+        "color": "#a48251",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/68f4a36446bd960ce5460109650ba4990d4e9dee",
+        "title": "e.g. PegasYs \"Hinterland (Rabbit Hole)\"",
+        "trackId": "1tNeldRcnAZt6oQnXju0qA"
+      },
+      "elementId": "item229",
+      "href": "https://everynoise.com/engenremap-otacore.html"
+    },
+    {
+      "genreName": "j-poprock",
+      "positioning": {
+        "top": 4413,
+        "left": 420
+      },
+      "style": {
+        "color": "#ca7315",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/96da553587a290f0ecaf2d45af4f1967d29d00c1",
+        "title": "e.g. SPYAIR \"イマジネーション\"",
+        "trackId": "1xc9r9pgQ3CG7iViKPf0cQ"
+      },
+      "elementId": "item650",
+      "href": "https://everynoise.com/engenremap-jpoprock.html"
+    }
   ]
 }

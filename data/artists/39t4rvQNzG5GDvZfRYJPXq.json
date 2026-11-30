@@ -15,9 +15,44 @@
   },
   "elementId": "item2",
   "href": "https://everynoise.com/artistprofile.html?id=39t4rvQNzG5GDvZfRYJPXq",
-  "id": "39t4rvQNzG5GDvZfRYJPXq",
+  "spotifyId": "39t4rvQNzG5GDvZfRYJPXq",
+  "itunesId": null,
   "genres": [
-    "musicaperbambini",
-    "childrenschoir"
+    {
+      "genreName": "musica per bambini",
+      "positioning": {
+        "top": 8248,
+        "left": 931
+      },
+      "style": {
+        "color": "#8f8d26",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c00b5aa7f4658726e14e40de7aeadead60ffcbfb",
+        "title": "e.g. Babies Singers \"Bia la sfida della magia\"",
+        "trackId": "1bzeVbbT35OrTs4RkN5987"
+      },
+      "elementId": "item1820",
+      "href": "https://everynoise.com/engenremap-musicaperbambini.html"
+    },
+    {
+      "genreName": "children's choir",
+      "positioning": {
+        "top": 16115,
+        "left": 547
+      },
+      "style": {
+        "color": "#51992b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3f2107152ef3fc2a84ba75c56eb46f2ad9b6633e",
+        "title": "e.g. Vienna Boys' Choir \"Kaiserwalzer, Op. 437 (Arr. Wirth) - Live\"",
+        "trackId": "7Mjox8YbydVoEDkmHNA55B"
+      },
+      "elementId": "item2531",
+      "href": "https://everynoise.com/engenremap-childrenschoir.html"
+    }
   ]
 }

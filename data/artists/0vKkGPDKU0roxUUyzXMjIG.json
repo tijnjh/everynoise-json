@@ -15,9 +15,44 @@
   },
   "elementId": "item138",
   "href": "https://everynoise.com/artistprofile.html?id=0vKkGPDKU0roxUUyzXMjIG",
-  "id": "0vKkGPDKU0roxUUyzXMjIG",
+  "spotifyId": "0vKkGPDKU0roxUUyzXMjIG",
+  "itunesId": null,
   "genres": [
-    "musicacostena",
-    "musicaguerrerense"
+    {
+      "genreName": "musica costena",
+      "positioning": {
+        "top": 10833,
+        "left": 1112
+      },
+      "style": {
+        "color": "#aa8b06",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/85c1ae75e4034e0cf116618f5635c3f7cec53630",
+        "title": "e.g. Raza Costeña \"Coyuyo\"",
+        "trackId": "5Ae6gz5x08Fnr3ryeahykN"
+      },
+      "elementId": "item1692",
+      "href": "https://everynoise.com/engenremap-musicacostena.html"
+    },
+    {
+      "genreName": "musica guerrerense",
+      "positioning": {
+        "top": 13540,
+        "left": 1086
+      },
+      "style": {
+        "color": "#8c8f09",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6f803cf662202701cb814f3474badb851ebd723b",
+        "title": "e.g. Dueto Bertin Y Lalo \"Quererte Jamás\"",
+        "trackId": "0EQ5gejWQvFc3m6bS3zQlV"
+      },
+      "elementId": "item3487",
+      "href": "https://everynoise.com/engenremap-musicaguerrerense.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item92",
   "href": "https://everynoise.com/artistprofile.html?id=4NPxziJsCX4Gc4wo7D8JqQ",
-  "id": "4NPxziJsCX4Gc4wo7D8JqQ",
+  "spotifyId": "4NPxziJsCX4Gc4wo7D8JqQ",
+  "itunesId": null,
   "genres": [
-    "belgianindie",
-    "indieelectronica"
+    {
+      "genreName": "belgian indie",
+      "positioning": {
+        "top": 8999,
+        "left": 526
+      },
+      "style": {
+        "color": "#908b32",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/47903639a5cc5a1cd69159a16a6e711712d169a2",
+        "title": "e.g. Admiral Freebee \"Coming Of The Light\"",
+        "trackId": "3JE4JOPxIe5xsOKfqjGHmt"
+      },
+      "elementId": "item1704",
+      "href": "https://everynoise.com/engenremap-belgianindie.html"
+    },
+    {
+      "genreName": "indie electronica",
+      "positioning": {
+        "top": 6830,
+        "left": 815
+      },
+      "style": {
+        "color": "#8a929d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3828dfa701de8b35312e77fa771390a7ed8c1e85",
+        "title": "e.g. B. Fleischmann \"Composure\"",
+        "trackId": "5t3x4ZyaDgxwC6AfYrNokO"
+      },
+      "elementId": "item4018",
+      "href": "https://everynoise.com/engenremap-indieelectronica.html"
+    }
   ]
 }

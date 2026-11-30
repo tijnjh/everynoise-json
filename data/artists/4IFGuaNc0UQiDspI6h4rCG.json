@@ -15,9 +15,44 @@
   },
   "elementId": "item89",
   "href": "https://everynoise.com/artistprofile.html?id=4IFGuaNc0UQiDspI6h4rCG",
-  "id": "4IFGuaNc0UQiDspI6h4rCG",
+  "spotifyId": "4IFGuaNc0UQiDspI6h4rCG",
+  "itunesId": null,
   "genres": [
-    "chamberchoir",
-    "australianchoir"
+    {
+      "genreName": "chamber choir",
+      "positioning": {
+        "top": 22151,
+        "left": 110
+      },
+      "style": {
+        "color": "#219c45",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/24df2c05eef7506802f54787cf3ec8ab06f698f1",
+        "title": "e.g. Tenebrae \"Miserere\"",
+        "trackId": "2ED1VZ53iRImo252U2PEsu"
+      },
+      "elementId": "item5238",
+      "href": "https://everynoise.com/engenremap-chamberchoir.html"
+    },
+    {
+      "genreName": "australian choir",
+      "positioning": {
+        "top": 22024,
+        "left": 174
+      },
+      "style": {
+        "color": "#249f43",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f69dbb37625429d9f0077d3abc0f3c07a73733bd",
+        "title": "e.g. The Choir of Trinity College, Melbourne \"Be Still, My Soul\"",
+        "trackId": "26cIqSFiVFP6rjHDtCifRE"
+      },
+      "elementId": "item6159",
+      "href": "https://everynoise.com/engenremap-australianchoir.html"
+    }
   ]
 }

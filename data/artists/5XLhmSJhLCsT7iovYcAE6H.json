@@ -15,11 +15,80 @@
   },
   "elementId": "item82",
   "href": "https://everynoise.com/artistprofile.html?id=5XLhmSJhLCsT7iovYcAE6H",
-  "id": "5XLhmSJhLCsT7iovYcAE6H",
+  "spotifyId": "5XLhmSJhLCsT7iovYcAE6H",
+  "itunesId": null,
   "genres": [
-    "croatianpop",
-    "yumex",
-    "tamburica",
-    "croatianfolk"
+    {
+      "genreName": "croatian pop",
+      "positioning": {
+        "top": 10386,
+        "left": 581
+      },
+      "style": {
+        "color": "#9b8804",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f27d1c4addccad2e72506bd993d1d1b41a0a56b9",
+        "title": "e.g. Danijela Martinovic \"Ovako Ne Mogu Dalje\"",
+        "trackId": "5D6lFSNDgp8OJhEvst4Qdj"
+      },
+      "elementId": "item1549",
+      "href": "https://everynoise.com/engenremap-croatianpop.html"
+    },
+    {
+      "genreName": "yu-mex",
+      "positioning": {
+        "top": 13726,
+        "left": 519
+      },
+      "style": {
+        "color": "#868d08",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/aaae40740c67cf9c4c747f12602a0023ddb6ce74",
+        "title": "e.g. Krunoslav-Kićo Slabinac \"Zbog Jedne Divne Crne Žene\"",
+        "trackId": "3TE77DQN7j4iZ8F7zaOk5F"
+      },
+      "elementId": "item5046",
+      "href": "https://everynoise.com/engenremap-yumex.html"
+    },
+    {
+      "genreName": "tamburica",
+      "positioning": {
+        "top": 14823,
+        "left": 506
+      },
+      "style": {
+        "color": "#88920c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a690d75e5c8fed58ae7ccf2e5d7a6caaa2fa9f62",
+        "title": "e.g. Slavonske lole \"Sve Je Ona Meni\"",
+        "trackId": "4KUjjQT5U6u1tZ5Fq3lgDC"
+      },
+      "elementId": "item5399",
+      "href": "https://everynoise.com/engenremap-tamburica.html"
+    },
+    {
+      "genreName": "croatian folk",
+      "positioning": {
+        "top": 16026,
+        "left": 515
+      },
+      "style": {
+        "color": "#709514",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7604564f82a683697e9ddbd22d9a02b9f75bb21c",
+        "title": "e.g. Zlatni Dukati \"Ne Dirajte Mi Ravnicu\"",
+        "trackId": "4stq71P2kSBLVodYrk3FhF"
+      },
+      "elementId": "item5658",
+      "href": "https://everynoise.com/engenremap-croatianfolk.html"
+    }
   ]
 }

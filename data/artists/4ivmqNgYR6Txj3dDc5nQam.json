@@ -15,10 +15,62 @@
   },
   "elementId": "item77",
   "href": "https://everynoise.com/artistprofile.html?id=4ivmqNgYR6Txj3dDc5nQam",
-  "id": "4ivmqNgYR6Txj3dDc5nQam",
+  "spotifyId": "4ivmqNgYR6Txj3dDc5nQam",
+  "itunesId": 954640549,
   "genres": [
-    "funkyhouse",
-    "musicaquintanarroense",
-    "funkmexicano"
+    {
+      "genreName": "funky house",
+      "positioning": {
+        "top": 684,
+        "left": 1285
+      },
+      "style": {
+        "color": "#ce7887",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a0db60a77d4986eb9a51587252f126f0df015e74",
+        "title": "e.g. Disko Junkie \"Just The Two Of Us - Radio Mix\"",
+        "trackId": "1svv06bLsgP8wMm7phcaAB"
+      },
+      "elementId": "item2213",
+      "href": "https://everynoise.com/engenremap-funkyhouse.html"
+    },
+    {
+      "genreName": "musica quintanarroense",
+      "positioning": {
+        "top": 4236,
+        "left": 967
+      },
+      "style": {
+        "color": "#c18139",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6bcbb33064ce95d017d5bb9503d721d7c6608f3e",
+        "title": "e.g. Korto Circuito \"Cerca de Ti\"",
+        "trackId": "5wXdRcK1CFSG4w44Mi5360"
+      },
+      "elementId": "item3279",
+      "href": "https://everynoise.com/engenremap-musicaquintanarroense.html"
+    },
+    {
+      "genreName": "funk mexicano",
+      "positioning": {
+        "top": 4208,
+        "left": 909
+      },
+      "style": {
+        "color": "#ba7d55",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/35ea8864e67a74bd784debc6b4a21c86c09a5106",
+        "title": "e.g. Los Músicos De José \"Dirty Sunday\"",
+        "trackId": "6B3zM9GRGRx4o1NVd6nOqr"
+      },
+      "elementId": "item3392",
+      "href": "https://everynoise.com/engenremap-funkmexicano.html"
+    }
   ]
 }

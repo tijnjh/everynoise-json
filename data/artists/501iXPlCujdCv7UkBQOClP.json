@@ -15,9 +15,44 @@
   },
   "elementId": "item106",
   "href": "https://everynoise.com/artistprofile.html?id=501iXPlCujdCv7UkBQOClP",
-  "id": "501iXPlCujdCv7UkBQOClP",
+  "spotifyId": "501iXPlCujdCv7UkBQOClP",
+  "itunesId": null,
   "genres": [
-    "frenchpunk",
-    "americanoi"
+    {
+      "genreName": "french punk",
+      "positioning": {
+        "top": 6591,
+        "left": 400
+      },
+      "style": {
+        "color": "#d95b17",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/31b1f996e4676a136ce46b3a8f129aa4bd035734",
+        "title": "e.g. Guerilla Poubelle \"Demain il pleut\"",
+        "trackId": "2h1aovvKPbIupnb8DQLPy6"
+      },
+      "elementId": "item3051",
+      "href": "https://everynoise.com/engenremap-frenchpunk.html"
+    },
+    {
+      "genreName": "american oi",
+      "positioning": {
+        "top": 8887,
+        "left": 376
+      },
+      "style": {
+        "color": "#e25120",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f59a02805cf05f81386021d619a888edb06bc10f",
+        "title": "e.g. Broken Heroes \"Smashing Hippies\"",
+        "trackId": "7bwHGrfPXJw8OCxLQsCxSR"
+      },
+      "elementId": "item4562",
+      "href": "https://everynoise.com/engenremap-americanoi.html"
+    }
   ]
 }

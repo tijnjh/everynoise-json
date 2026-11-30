@@ -15,9 +15,44 @@
   },
   "elementId": "item81",
   "href": "https://everynoise.com/artistprofile.html?id=1CuE092UR0MnsGFKEHZNgC",
-  "id": "1CuE092UR0MnsGFKEHZNgC",
+  "spotifyId": "1CuE092UR0MnsGFKEHZNgC",
+  "itunesId": 7432007,
   "genres": [
-    "kirtan",
-    "bansuri"
+    {
+      "genreName": "kirtan",
+      "positioning": {
+        "top": 14068,
+        "left": 495
+      },
+      "style": {
+        "color": "#5b9d41",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6002038fe9b0f2ea6a6a9a88176f10f900bec058",
+        "title": "e.g. Wah! \"Anusara Prayer\"",
+        "trackId": "70Wv2n3KvfDwPaqrh5PAo6"
+      },
+      "elementId": "item1251",
+      "href": "https://everynoise.com/engenremap-kirtan.html"
+    },
+    {
+      "genreName": "bansuri",
+      "positioning": {
+        "top": 19375,
+        "left": 495
+      },
+      "style": {
+        "color": "#53a290",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3c01614a9cbf86aa89dd1654c91245fff3060c07",
+        "title": "e.g. Rakesh Chaurasia \"Enchanting Flute\"",
+        "trackId": "0zqWV67DuqFzLXiLJsAk9Z"
+      },
+      "elementId": "item4135",
+      "href": "https://everynoise.com/engenremap-bansuri.html"
+    }
   ]
 }

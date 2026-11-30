@@ -15,9 +15,44 @@
   },
   "elementId": "item76",
   "href": "https://everynoise.com/artistprofile.html?id=3G7hYgL6GNPYYd4AKmhJuK",
-  "id": "3G7hYgL6GNPYYd4AKmhJuK",
+  "spotifyId": "3G7hYgL6GNPYYd4AKmhJuK",
+  "itunesId": null,
   "genres": [
-    "oxfordindie",
-    "britishpostrock"
+    {
+      "genreName": "oxford indie",
+      "positioning": {
+        "top": 8124,
+        "left": 437
+      },
+      "style": {
+        "color": "#a5823b",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/38827a35cd181ecc43dcaf2696de1f947a472c87",
+        "title": "e.g. Foals \"My Number\"",
+        "trackId": "04caEZhAsQKnWqKsMwk9ud"
+      },
+      "elementId": "item465",
+      "href": "https://everynoise.com/engenremap-oxfordindie.html"
+    },
+    {
+      "genreName": "british post-rock",
+      "positioning": {
+        "top": 11404,
+        "left": 275
+      },
+      "style": {
+        "color": "#7d91b5",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/941a2f1852d4c550697a15bdff97c0cc0c4559e0",
+        "title": "e.g. Maybeshewill \"He Films The Clouds Pt. 2\"",
+        "trackId": "07nYZZQT49i7yAIs3k3tOe"
+      },
+      "elementId": "item3687",
+      "href": "https://everynoise.com/engenremap-britishpostrock.html"
+    }
   ]
 }

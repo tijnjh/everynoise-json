@@ -15,9 +15,44 @@
   },
   "elementId": "item147",
   "href": "https://everynoise.com/artistprofile.html?id=6a2HcrBBLrhSq57wzuoXYr",
-  "id": "6a2HcrBBLrhSq57wzuoXYr",
+  "spotifyId": "6a2HcrBBLrhSq57wzuoXYr",
+  "itunesId": null,
   "genres": [
-    "classicisraelipop",
-    "belgiannewwave"
+    {
+      "genreName": "classic israeli pop",
+      "positioning": {
+        "top": 13789,
+        "left": 686
+      },
+      "style": {
+        "color": "#808e0a",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/516ff01d77ba03fa82dad37631d8a110bac4845c",
+        "title": "e.g. Efraim Shamir \"ערב של יום בהיר\"",
+        "trackId": "2jMgv2F3fWC8FKRueqia6z"
+      },
+      "elementId": "item1529",
+      "href": "https://everynoise.com/engenremap-classicisraelipop.html"
+    },
+    {
+      "genreName": "belgian new wave",
+      "positioning": {
+        "top": 3666,
+        "left": 777
+      },
+      "style": {
+        "color": "#ae794c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/eb3b616191473ff10eb0cdc0f1496521ba216da0",
+        "title": "e.g. TC Matic \"O La La La\"",
+        "trackId": "09uuSsYh4Gti5Ek6kUh17G"
+      },
+      "elementId": "item4193",
+      "href": "https://everynoise.com/engenremap-belgiannewwave.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item21",
   "href": "https://everynoise.com/artistprofile.html?id=5GeMh4YY04Q71E55hL6D9A",
-  "id": "5GeMh4YY04Q71E55hL6D9A",
+  "spotifyId": "5GeMh4YY04Q71E55hL6D9A",
+  "itunesId": 1188839145,
   "genres": [
-    "bowpop",
-    "celloensemble"
+    {
+      "genreName": "bow pop",
+      "positioning": {
+        "top": 14043,
+        "left": 378
+      },
+      "style": {
+        "color": "#61a07b",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5d137f6a6e3faf4342cbda7be10b44fd4dcd0da8",
+        "title": "e.g. Eklipse \"Bad Guy\"",
+        "trackId": "4LzDR9ArSfr065cLQgpuba"
+      },
+      "elementId": "item1046",
+      "href": "https://everynoise.com/engenremap-bowpop.html"
+    },
+    {
+      "genreName": "cello ensemble",
+      "positioning": {
+        "top": 21206,
+        "left": 225
+      },
+      "style": {
+        "color": "#22a1bf",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/12d7047958e447ec1133a742e8b9de40e4b252fa",
+        "title": "e.g. Die 12 Cellisten der Berliner Philharmoniker \"Pavane\"",
+        "trackId": "0ZlaTyVqZN0qCMOOnWigr8"
+      },
+      "elementId": "item5357",
+      "href": "https://everynoise.com/engenremap-celloensemble.html"
+    }
   ]
 }

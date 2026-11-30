@@ -15,9 +15,44 @@
   },
   "elementId": "item49",
   "href": "https://everynoise.com/artistprofile.html?id=6XbXIgfHxwdFUUzJAUy33D",
-  "id": "6XbXIgfHxwdFUUzJAUy33D",
+  "spotifyId": "6XbXIgfHxwdFUUzJAUy33D",
+  "itunesId": null,
   "genres": [
-    "musicacriolla",
-    "musicaafroperuana"
+    {
+      "genreName": "musica criolla",
+      "positioning": {
+        "top": 15254,
+        "left": 1130
+      },
+      "style": {
+        "color": "#8d8b0a",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e5142343d45dcd8e29b58d0d6a38a86cabf1fa06",
+        "title": "e.g. Rafael Matallana \"Alejandrina\"",
+        "trackId": "45bJc9tBuDmEn2zwWww6p4"
+      },
+      "elementId": "item2608",
+      "href": "https://everynoise.com/engenremap-musicacriolla.html"
+    },
+    {
+      "genreName": "musica afroperuana",
+      "positioning": {
+        "top": 13745,
+        "left": 1105
+      },
+      "style": {
+        "color": "#908b19",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1b04baa6b8488be84238be193d15ed4d13f71be0",
+        "title": "e.g. Lucila Campos \"Mayoral\"",
+        "trackId": "06v2OmtKReKin7AcjMtGrW"
+      },
+      "elementId": "item3301",
+      "href": "https://everynoise.com/engenremap-musicaafroperuana.html"
+    }
   ]
 }

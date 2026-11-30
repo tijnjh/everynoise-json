@@ -15,9 +15,44 @@
   },
   "elementId": "item36",
   "href": "https://everynoise.com/artistprofile.html?id=4hy5BJzbUtV8xYpJFOAbPj",
-  "id": "4hy5BJzbUtV8xYpJFOAbPj",
+  "spotifyId": "4hy5BJzbUtV8xYpJFOAbPj",
+  "itunesId": null,
   "genres": [
-    "louisianametal",
-    "usbm"
+    {
+      "genreName": "louisiana metal",
+      "positioning": {
+        "top": 11777,
+        "left": 172
+      },
+      "style": {
+        "color": "#d1575e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3c832163fd451ce1b205ae558c629a1a21dde0fd",
+        "title": "e.g. Eyehategod \"New Orleans Is the New Vietnam\"",
+        "trackId": "2O1cAE5g9CNU5j9JWQs1fD"
+      },
+      "elementId": "item3456",
+      "href": "https://everynoise.com/engenremap-louisianametal.html"
+    },
+    {
+      "genreName": "usbm",
+      "positioning": {
+        "top": 11551,
+        "left": 50
+      },
+      "style": {
+        "color": "#c840aa",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/487a016fa7b4f87ca780ae2f51ea3678b584c464",
+        "title": "e.g. Judas Iscariot \"Bathed in Clouds of Blood\"",
+        "trackId": "2Mt2Ts76CDUtBqcYCwFdlz"
+      },
+      "elementId": "item3727",
+      "href": "https://everynoise.com/engenremap-usbm.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item114",
   "href": "https://everynoise.com/artistprofile.html?id=1lqW59DUEKqvcHc8mVWBtH",
-  "id": "1lqW59DUEKqvcHc8mVWBtH",
+  "spotifyId": "1lqW59DUEKqvcHc8mVWBtH",
+  "itunesId": 475472,
   "genres": [
-    "postgrunge",
-    "canadianrock"
+    {
+      "genreName": "post-grunge",
+      "positioning": {
+        "top": 5075,
+        "left": 372
+      },
+      "style": {
+        "color": "#cc6c0f",
+        "fontSize": "118%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6056f92c7dcd49c7abfa4fd5454772861b2e17ba",
+        "title": "e.g. Seether \"Fake It\"",
+        "trackId": "4eAwB5pnKFTmsgc3zWoYO0"
+      },
+      "elementId": "item38",
+      "href": "https://everynoise.com/engenremap-postgrunge.html"
+    },
+    {
+      "genreName": "canadian rock",
+      "positioning": {
+        "top": 6124,
+        "left": 400
+      },
+      "style": {
+        "color": "#c07413",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/57c64f81c911bcc5ab8bf5061c95f18e69f6b54d",
+        "title": "e.g. Headstones \"Tweeter And The Monkey Man\"",
+        "trackId": "5Q1kDli74zvXpNYFhQKrxU"
+      },
+      "elementId": "item326",
+      "href": "https://everynoise.com/engenremap-canadianrock.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item65",
   "href": "https://everynoise.com/artistprofile.html?id=2FPY3ZlXF5n3x3ai5whfqE",
-  "id": "2FPY3ZlXF5n3x3ai5whfqE",
+  "spotifyId": "2FPY3ZlXF5n3x3ai5whfqE",
+  "itunesId": null,
   "genres": [
-    "vikingblackmetal",
-    "russianfolkmetal"
+    {
+      "genreName": "viking black metal",
+      "positioning": {
+        "top": 8656,
+        "left": 78
+      },
+      "style": {
+        "color": "#cd537b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/35f701eb5af62221a6ab423bfaaf9dcd7a7bd372",
+        "title": "e.g. Windir \"Journey to the End\"",
+        "trackId": "6heyQdo27FXSVTR0VS5F5H"
+      },
+      "elementId": "item3792",
+      "href": "https://everynoise.com/engenremap-vikingblackmetal.html"
+    },
+    {
+      "genreName": "russian folk metal",
+      "positioning": {
+        "top": 5990,
+        "left": 209
+      },
+      "style": {
+        "color": "#d06a45",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ded5ecf2b0708cd23179209b9398086541bc2ace",
+        "title": "e.g. Кот-Баюн \"Кот-Баюн\"",
+        "trackId": "1M41qUS7LNrkNPTkHK3ffC"
+      },
+      "elementId": "item5018",
+      "href": "https://everynoise.com/engenremap-russianfolkmetal.html"
+    }
   ]
 }

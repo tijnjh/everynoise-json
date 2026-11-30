@@ -15,9 +15,44 @@
   },
   "elementId": "item94",
   "href": "https://everynoise.com/artistprofile.html?id=1euZBWdZ1rhRhoty2GWPHv",
-  "id": "1euZBWdZ1rhRhoty2GWPHv",
+  "spotifyId": "1euZBWdZ1rhRhoty2GWPHv",
+  "itunesId": null,
   "genres": [
-    "emorap",
-    "sadrap"
+    {
+      "genreName": "emo rap",
+      "positioning": {
+        "top": 6791,
+        "left": 758
+      },
+      "style": {
+        "color": "#909711",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7dfde7160ac2845663372b1da8fbf744326ef2fb",
+        "title": "e.g. 93FEETOFSMOKE \"TOOTHPASTE - DEDLINE PHONK REMIX\"",
+        "trackId": "6RZBBle1IHtR2TGIHRRhCI"
+      },
+      "elementId": "item195",
+      "href": "https://everynoise.com/engenremap-emorap.html"
+    },
+    {
+      "genreName": "sad rap",
+      "positioning": {
+        "top": 7153,
+        "left": 982
+      },
+      "style": {
+        "color": "#88980c",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e88548073883ae36ba42ee5f1d1096568e417737",
+        "title": "e.g. Powfu \"death bed (coffee for your head)\"",
+        "trackId": "7eJMfftS33KTjuF7lTsMCx"
+      },
+      "elementId": "item391",
+      "href": "https://everynoise.com/engenremap-sadrap.html"
+    }
   ]
 }

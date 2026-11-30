@@ -15,9 +15,44 @@
   },
   "elementId": "item108",
   "href": "https://everynoise.com/artistprofile.html?id=57YTLw15CKLrwSJKUFN5ep",
-  "id": "57YTLw15CKLrwSJKUFN5ep",
+  "spotifyId": "57YTLw15CKLrwSJKUFN5ep",
+  "itunesId": null,
   "genres": [
-    "floathouse",
-    "bleeptechno"
+    {
+      "genreName": "float house",
+      "positioning": {
+        "top": 1768,
+        "left": 1148
+      },
+      "style": {
+        "color": "#ab8ebd",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/aee38fd9392fa212568de86985c235b28dc6e4e0",
+        "title": "e.g. Lauer \"Make It Stay (Gerd Janson Remix)\"",
+        "trackId": "3CDcPx2e1fWeZpLMmkMCdf"
+      },
+      "elementId": "item957",
+      "href": "https://everynoise.com/engenremap-floathouse.html"
+    },
+    {
+      "genreName": "bleep techno",
+      "positioning": {
+        "top": 2611,
+        "left": 1075
+      },
+      "style": {
+        "color": "#a684ad",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/75cff0da96ef776b99f5fdcd5ec0fe59a17b79b5",
+        "title": "e.g. LFO \"LFO - Leeds Warehouse Mix\"",
+        "trackId": "5AMGYRhiqZoCYkJEK3yqgi"
+      },
+      "elementId": "item3089",
+      "href": "https://everynoise.com/engenremap-bleeptechno.html"
+    }
   ]
 }

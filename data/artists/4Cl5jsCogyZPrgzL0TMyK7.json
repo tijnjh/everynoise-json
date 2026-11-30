@@ -15,9 +15,44 @@
   },
   "elementId": "item94",
   "href": "https://everynoise.com/artistprofile.html?id=4Cl5jsCogyZPrgzL0TMyK7",
-  "id": "4Cl5jsCogyZPrgzL0TMyK7",
+  "spotifyId": "4Cl5jsCogyZPrgzL0TMyK7",
+  "itunesId": null,
   "genres": [
-    "nordicfolk",
-    "norwegianfolk"
+    {
+      "genreName": "nordic folk",
+      "positioning": {
+        "top": 15196,
+        "left": 469
+      },
+      "style": {
+        "color": "#629c40",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e9271e9f2b81bba62d234fece60114f9aba5c8e8",
+        "title": "e.g. Hedningarna \"Räven\"",
+        "trackId": "1tzL0ZN9RGFPROrFikLVZk"
+      },
+      "elementId": "item2754",
+      "href": "https://everynoise.com/engenremap-nordicfolk.html"
+    },
+    {
+      "genreName": "norwegian folk",
+      "positioning": {
+        "top": 19696,
+        "left": 449
+      },
+      "style": {
+        "color": "#3ba945",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/07ab8574128009fb88c742c2b9bbbbd56f4eb2a5",
+        "title": "e.g. Bukkene Bruse \"Folketone fra Sunnmøre\"",
+        "trackId": "4MwIvaD7U0tuZQsL37MPCG"
+      },
+      "elementId": "item5299",
+      "href": "https://everynoise.com/engenremap-norwegianfolk.html"
+    }
   ]
 }

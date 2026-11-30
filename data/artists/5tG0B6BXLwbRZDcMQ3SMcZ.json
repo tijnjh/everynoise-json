@@ -15,9 +15,44 @@
   },
   "elementId": "item73",
   "href": "https://everynoise.com/artistprofile.html?id=5tG0B6BXLwbRZDcMQ3SMcZ",
-  "id": "5tG0B6BXLwbRZDcMQ3SMcZ",
+  "spotifyId": "5tG0B6BXLwbRZDcMQ3SMcZ",
+  "itunesId": null,
   "genres": [
-    "classicnorwegianpop",
-    "norwegiangospel"
+    {
+      "genreName": "classic norwegian pop",
+      "positioning": {
+        "top": 13884,
+        "left": 689
+      },
+      "style": {
+        "color": "#779309",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/27c77620bd0c56c0d467710a7164f990761fe6f7",
+        "title": "e.g. Anita Skorgan \"Jeg Vil Bygge Meg En Gård\"",
+        "trackId": "0265r9LqyHSRicBonasjlz"
+      },
+      "elementId": "item1944",
+      "href": "https://everynoise.com/engenremap-classicnorwegianpop.html"
+    },
+    {
+      "genreName": "norwegian gospel",
+      "positioning": {
+        "top": 14315,
+        "left": 618
+      },
+      "style": {
+        "color": "#659812",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/235524a5d8ff604fa69db08aa135c9d6abdaa1ce",
+        "title": "e.g. Jan Groth \"Shine Your Light\"",
+        "trackId": "3YuY8uRf3ZzaLxhboJKerb"
+      },
+      "elementId": "item4516",
+      "href": "https://everynoise.com/engenremap-norwegiangospel.html"
+    }
   ]
 }

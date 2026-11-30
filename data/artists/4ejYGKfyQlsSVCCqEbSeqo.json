@@ -15,10 +15,62 @@
   },
   "elementId": "item120",
   "href": "https://everynoise.com/artistprofile.html?id=4ejYGKfyQlsSVCCqEbSeqo",
-  "id": "4ejYGKfyQlsSVCCqEbSeqo",
+  "spotifyId": "4ejYGKfyQlsSVCCqEbSeqo",
+  "itunesId": null,
   "genres": [
-    "ukhiphop",
-    "melodicdrill",
-    "ukmelodicrap"
+    {
+      "genreName": "uk hip hop",
+      "positioning": {
+        "top": 10672,
+        "left": 1053
+      },
+      "style": {
+        "color": "#ae850e",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f337aef4bda66c39b5405c5b67a968bc40d2e4e0",
+        "title": "e.g. Sneakbo \"Love Is A Gamble (feat. Kida Kudz)\"",
+        "trackId": "6CTrCqvZzjFj7PqEZM0Vjd"
+      },
+      "elementId": "item174",
+      "href": "https://everynoise.com/engenremap-ukhiphop.html"
+    },
+    {
+      "genreName": "melodic drill",
+      "positioning": {
+        "top": 8213,
+        "left": 1182
+      },
+      "style": {
+        "color": "#939103",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e65f04840ec38dbd44ae91e78c0dfa186e24f468",
+        "title": "e.g. JBEE \"Next Up - S4-E2, Pt. 1\"",
+        "trackId": "5wwPdWKbDEiybmWkZqsGGn"
+      },
+      "elementId": "item328",
+      "href": "https://everynoise.com/engenremap-melodicdrill.html"
+    },
+    {
+      "genreName": "uk melodic rap",
+      "positioning": {
+        "top": 11464,
+        "left": 1058
+      },
+      "style": {
+        "color": "#999504",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f216907d5c907f2f60cb5819c0050925c6f439c6",
+        "title": "e.g. 38 Shamz \"Diamonds\"",
+        "trackId": "461lhM36Qc1R1kqiOOgC6J"
+      },
+      "elementId": "item1671",
+      "href": "https://everynoise.com/engenremap-ukmelodicrap.html"
+    }
   ]
 }

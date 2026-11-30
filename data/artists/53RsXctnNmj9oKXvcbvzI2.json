@@ -15,11 +15,80 @@
   },
   "elementId": "item22",
   "href": "https://everynoise.com/artistprofile.html?id=53RsXctnNmj9oKXvcbvzI2",
-  "id": "53RsXctnNmj9oKXvcbvzI2",
+  "spotifyId": "53RsXctnNmj9oKXvcbvzI2",
+  "itunesId": null,
   "genres": [
-    "screamo",
-    "canadianrock",
-    "posthardcore",
-    "canadianposthardcore"
+    {
+      "genreName": "screamo",
+      "positioning": {
+        "top": 6702,
+        "left": 249
+      },
+      "style": {
+        "color": "#d65f17",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5fcd9fee75c15fcc3f4362f651101481f8cae998",
+        "title": "e.g. Scary Kids Scaring Kids \"My Darkest Hour\"",
+        "trackId": "7mV7vI17u8TRVnuE9YwkuY"
+      },
+      "elementId": "item325",
+      "href": "https://everynoise.com/engenremap-screamo.html"
+    },
+    {
+      "genreName": "canadian rock",
+      "positioning": {
+        "top": 6124,
+        "left": 400
+      },
+      "style": {
+        "color": "#c07413",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/57c64f81c911bcc5ab8bf5061c95f18e69f6b54d",
+        "title": "e.g. Headstones \"Tweeter And The Monkey Man\"",
+        "trackId": "5Q1kDli74zvXpNYFhQKrxU"
+      },
+      "elementId": "item326",
+      "href": "https://everynoise.com/engenremap-canadianrock.html"
+    },
+    {
+      "genreName": "post-hardcore",
+      "positioning": {
+        "top": 9660,
+        "left": 281
+      },
+      "style": {
+        "color": "#cc5e36",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/06bbdf3653d4656e6014cc5cc39b367d04deb104",
+        "title": "e.g. Drive Like Jehu \"Here Come The Rome Plows\"",
+        "trackId": "2CWA9x0ahUkluLg7hfeSdD"
+      },
+      "elementId": "item718",
+      "href": "https://everynoise.com/engenremap-posthardcore.html"
+    },
+    {
+      "genreName": "canadian post-hardcore",
+      "positioning": {
+        "top": 7584,
+        "left": 196
+      },
+      "style": {
+        "color": "#dc5825",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8e209c97865906ffe3f30a9da185d1e652d7a5ab",
+        "title": "e.g. Alexisonfire \"This Could Be Anywhere in the World\"",
+        "trackId": "4TnPmXU7KVmHZ51hXXn5Hv"
+      },
+      "elementId": "item2418",
+      "href": "https://everynoise.com/engenremap-canadianposthardcore.html"
+    }
   ]
 }

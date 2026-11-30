@@ -15,9 +15,44 @@
   },
   "elementId": "item69",
   "href": "https://everynoise.com/artistprofile.html?id=2g7t7RjsnmhA6WfB6fq90u",
-  "id": "2g7t7RjsnmhA6WfB6fq90u",
+  "spotifyId": "2g7t7RjsnmhA6WfB6fq90u",
+  "itunesId": null,
   "genres": [
-    "celticrock",
-    "bretonfolk"
+    {
+      "genreName": "celtic rock",
+      "positioning": {
+        "top": 10956,
+        "left": 439
+      },
+      "style": {
+        "color": "#a1811d",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ac2998ec85cf529f6ae6af384b756f92c9a4dbdc",
+        "title": "e.g. Young Dubliners \"Foggy Dew\"",
+        "trackId": "3P5xGbdRQxsCOAcrz9B6GN"
+      },
+      "elementId": "item592",
+      "href": "https://everynoise.com/engenremap-celticrock.html"
+    },
+    {
+      "genreName": "breton folk",
+      "positioning": {
+        "top": 14550,
+        "left": 551
+      },
+      "style": {
+        "color": "#7e9440",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/402b9594befebc9bf20ae4ba339e5b21e26638eb",
+        "title": "e.g. Carré Manchot \"Scottish\"",
+        "trackId": "1x47U735f9AemXG24SSiSw"
+      },
+      "elementId": "item3800",
+      "href": "https://everynoise.com/engenremap-bretonfolk.html"
+    }
   ]
 }

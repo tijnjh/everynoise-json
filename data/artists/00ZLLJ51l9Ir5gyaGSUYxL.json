@@ -15,11 +15,80 @@
   },
   "elementId": "item41",
   "href": "https://everynoise.com/artistprofile.html?id=00ZLLJ51l9Ir5gyaGSUYxL",
-  "id": "00ZLLJ51l9Ir5gyaGSUYxL",
+  "spotifyId": "00ZLLJ51l9Ir5gyaGSUYxL",
+  "itunesId": null,
   "genres": [
-    "progressiverock",
-    "symphonicrock",
-    "krautrock",
-    "germanprog"
+    {
+      "genreName": "progressive rock",
+      "positioning": {
+        "top": 12672,
+        "left": 412
+      },
+      "style": {
+        "color": "#947e3a",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/057d5caf3148d48d357f5cce33f1e01cf1de2a0a",
+        "title": "e.g. Steve Hackett \"Spectral Mornings - Remastered 2005\"",
+        "trackId": "45c7mjTXPfjuaB1QoZfRbx"
+      },
+      "elementId": "item247",
+      "href": "https://everynoise.com/engenremap-progressiverock.html"
+    },
+    {
+      "genreName": "symphonic rock",
+      "positioning": {
+        "top": 12884,
+        "left": 435
+      },
+      "style": {
+        "color": "#8d8036",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6edfb135549e2fc92671e8c8a4dd365155fa06ad",
+        "title": "e.g. Emerson, Lake & Palmer \"Lucky Man\"",
+        "trackId": "4hToeA1JqbZYM6sONocroe"
+      },
+      "elementId": "item319",
+      "href": "https://everynoise.com/engenremap-symphonicrock.html"
+    },
+    {
+      "genreName": "krautrock",
+      "positioning": {
+        "top": 12611,
+        "left": 460
+      },
+      "style": {
+        "color": "#84848b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ea33173f1cc5684dc75141c8a32dca6d29f05637",
+        "title": "e.g. Cluster \"Schöne Hände\"",
+        "trackId": "1WbwlYiiMZGQlrFGirRnHv"
+      },
+      "elementId": "item3007",
+      "href": "https://everynoise.com/engenremap-krautrock.html"
+    },
+    {
+      "genreName": "german prog",
+      "positioning": {
+        "top": 10613,
+        "left": 364
+      },
+      "style": {
+        "color": "#978669",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7cbea5d39914d033296406c3e33d07391835915d",
+        "title": "e.g. Hoelderlin \"Waren wir - Remastered\"",
+        "trackId": "0cWEFVvle5bSl4hrbDNhJC"
+      },
+      "elementId": "item3654",
+      "href": "https://everynoise.com/engenremap-germanprog.html"
+    }
   ]
 }

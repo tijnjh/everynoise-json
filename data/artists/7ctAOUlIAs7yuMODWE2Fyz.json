@@ -15,10 +15,62 @@
   },
   "elementId": "item35",
   "href": "https://everynoise.com/artistprofile.html?id=7ctAOUlIAs7yuMODWE2Fyz",
-  "id": "7ctAOUlIAs7yuMODWE2Fyz",
+  "spotifyId": "7ctAOUlIAs7yuMODWE2Fyz",
+  "itunesId": null,
   "genres": [
-    "orchestralsoundtrack",
-    "britishsoundtrack",
-    "classicsoundtrack"
+    {
+      "genreName": "orchestral soundtrack",
+      "positioning": {
+        "top": 17224,
+        "left": 247
+      },
+      "style": {
+        "color": "#3f9bbd",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e8ec3e571c1898f6959896f0e081d8e4e7108dc7",
+        "title": "e.g. John Powell \"Test Drive - From How To Train Your Dragon Music From The Motion Picture\"",
+        "trackId": "2QTDuJIGKUjR7E2Q6KupIh"
+      },
+      "elementId": "item215",
+      "href": "https://everynoise.com/engenremap-orchestralsoundtrack.html"
+    },
+    {
+      "genreName": "british soundtrack",
+      "positioning": {
+        "top": 16598,
+        "left": 266
+      },
+      "style": {
+        "color": "#409ec1",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5a2b99a8876a41c334c35755c45d3267b0ebeb93",
+        "title": "e.g. Ilan Eshkeri \"47 Ronin\"",
+        "trackId": "6IhwFQi9EeKCTlqBRAEftl"
+      },
+      "elementId": "item730",
+      "href": "https://everynoise.com/engenremap-britishsoundtrack.html"
+    },
+    {
+      "genreName": "classic soundtrack",
+      "positioning": {
+        "top": 18902,
+        "left": 300
+      },
+      "style": {
+        "color": "#45979e",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3824a8a05295f15095bc642ebcd99cf5dffe8655",
+        "title": "e.g. Alfred Newman \"Airport Love Theme #2\"",
+        "trackId": "4ts4qtl704shlLJb1jkffh"
+      },
+      "elementId": "item1093",
+      "href": "https://everynoise.com/engenremap-classicsoundtrack.html"
+    }
   ]
 }

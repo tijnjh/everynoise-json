@@ -15,9 +15,44 @@
   },
   "elementId": "item65",
   "href": "https://everynoise.com/artistprofile.html?id=43k1nPBByWctkFAvo16Xbc",
-  "id": "43k1nPBByWctkFAvo16Xbc",
+  "spotifyId": "43k1nPBByWctkFAvo16Xbc",
+  "itunesId": null,
   "genres": [
-    "taiwanindie",
-    "chineseindie"
+    {
+      "genreName": "taiwan indie",
+      "positioning": {
+        "top": 9024,
+        "left": 519
+      },
+      "style": {
+        "color": "#958922",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d847e13dbad2a8b23ff5093d25e3cf86993997c8",
+        "title": "e.g. 熱寫生 \"青元春朗\"",
+        "trackId": "68AD5mXgGYN3rlkAdGiFs5"
+      },
+      "elementId": "item1066",
+      "href": "https://everynoise.com/engenremap-taiwanindie.html"
+    },
+    {
+      "genreName": "chinese indie",
+      "positioning": {
+        "top": 10907,
+        "left": 530
+      },
+      "style": {
+        "color": "#84901a",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/351018fa875b16cc7a377726c753c60fb53b73fa",
+        "title": "e.g. 黃小楨 \"just like you\"",
+        "trackId": "41Rk18JqD8CbBcWM8VH0kk"
+      },
+      "elementId": "item1608",
+      "href": "https://everynoise.com/engenremap-chineseindie.html"
+    }
   ]
 }

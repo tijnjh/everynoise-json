@@ -15,9 +15,44 @@
   },
   "elementId": "item42",
   "href": "https://everynoise.com/artistprofile.html?id=1hUMkspwqVFlJ8LKdOEfsF",
-  "id": "1hUMkspwqVFlJ8LKdOEfsF",
+  "spotifyId": "1hUMkspwqVFlJ8LKdOEfsF",
+  "itunesId": null,
   "genres": [
-    "taiwanpunk",
-    "chinesereggae"
+    {
+      "genreName": "taiwan punk",
+      "positioning": {
+        "top": 4500,
+        "left": 321
+      },
+      "style": {
+        "color": "#cf6a14",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/20ee4ded0efe907316922318eb9afbb1afd30262",
+        "title": "e.g. EmptyORio \"雨\"",
+        "trackId": "0Ou6DX7cbRYrofS4gLe88v"
+      },
+      "elementId": "item2740",
+      "href": "https://everynoise.com/engenremap-taiwanpunk.html"
+    },
+    {
+      "genreName": "chinese reggae",
+      "positioning": {
+        "top": 4074,
+        "left": 977
+      },
+      "style": {
+        "color": "#a08b36",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4b782de2ec72f71f3298690c423e39319ded4616",
+        "title": "e.g. Kawa \"干酒醉\"",
+        "trackId": "6q9WaqpKLolb9IGg5pRKd8"
+      },
+      "elementId": "item5344",
+      "href": "https://everynoise.com/engenremap-chinesereggae.html"
+    }
   ]
 }

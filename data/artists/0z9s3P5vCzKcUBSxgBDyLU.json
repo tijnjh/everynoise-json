@@ -15,10 +15,62 @@
   },
   "elementId": "item60",
   "href": "https://everynoise.com/artistprofile.html?id=0z9s3P5vCzKcUBSxgBDyLU",
-  "id": "0z9s3P5vCzKcUBSxgBDyLU",
+  "spotifyId": "0z9s3P5vCzKcUBSxgBDyLU",
+  "itunesId": null,
   "genres": [
-    "compositionalambient",
-    "britishsoundtrack",
-    "britishcontemporaryclassical"
+    {
+      "genreName": "compositional ambient",
+      "positioning": {
+        "top": 20317,
+        "left": 366
+      },
+      "style": {
+        "color": "#29a5be",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cdf16706e57a63373e0969bf6b1de5a0cfa47550",
+        "title": "e.g. Jóhann Jóhannsson \"A Model of the Universe\"",
+        "trackId": "5ay0cvjtVAbMLOe8gTadFh"
+      },
+      "elementId": "item314",
+      "href": "https://everynoise.com/engenremap-compositionalambient.html"
+    },
+    {
+      "genreName": "british soundtrack",
+      "positioning": {
+        "top": 16598,
+        "left": 266
+      },
+      "style": {
+        "color": "#409ec1",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5a2b99a8876a41c334c35755c45d3267b0ebeb93",
+        "title": "e.g. Ilan Eshkeri \"47 Ronin\"",
+        "trackId": "6IhwFQi9EeKCTlqBRAEftl"
+      },
+      "elementId": "item730",
+      "href": "https://everynoise.com/engenremap-britishsoundtrack.html"
+    },
+    {
+      "genreName": "british contemporary classical",
+      "positioning": {
+        "top": 21425,
+        "left": 306
+      },
+      "style": {
+        "color": "#209e7d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/26e278189bdbc93a2472245102699efb546ac462",
+        "title": "e.g. James MacMillan \"O Radiant Dawn\"",
+        "trackId": "4c4QTolF01FqXRBY2ZmPga"
+      },
+      "elementId": "item3042",
+      "href": "https://everynoise.com/engenremap-britishcontemporaryclassical.html"
+    }
   ]
 }

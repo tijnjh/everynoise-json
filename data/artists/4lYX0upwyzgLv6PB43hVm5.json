@@ -15,9 +15,44 @@
   },
   "elementId": "item42",
   "href": "https://everynoise.com/artistprofile.html?id=4lYX0upwyzgLv6PB43hVm5",
-  "id": "4lYX0upwyzgLv6PB43hVm5",
+  "spotifyId": "4lYX0upwyzgLv6PB43hVm5",
+  "itunesId": null,
   "genres": [
-    "abstractbeats",
-    "wufam"
+    {
+      "genreName": "abstract beats",
+      "positioning": {
+        "top": 7827,
+        "left": 939
+      },
+      "style": {
+        "color": "#96827e",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c0a246297ff62b70ddc7c2ee7d547b7bd4d4a6d0",
+        "title": "e.g. ohbliv \"Dreamcatcher\"",
+        "trackId": "2KyI6CTlW7KyM6ZhubvquK"
+      },
+      "elementId": "item1860",
+      "href": "https://everynoise.com/engenremap-abstractbeats.html"
+    },
+    {
+      "genreName": "wu fam",
+      "positioning": {
+        "top": 9357,
+        "left": 988
+      },
+      "style": {
+        "color": "#b47410",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c9600e2bbff3b7b2ded056a500d58ddc8dcbbec2",
+        "title": "e.g. Timbo King \"ザ・レガシー\"",
+        "trackId": "6QZGwmmf59ob62JZJ6kQ47"
+      },
+      "elementId": "item3339",
+      "href": "https://everynoise.com/engenremap-wufam.html"
+    }
   ]
 }

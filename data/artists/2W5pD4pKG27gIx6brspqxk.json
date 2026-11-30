@@ -15,9 +15,44 @@
   },
   "elementId": "item69",
   "href": "https://everynoise.com/artistprofile.html?id=2W5pD4pKG27gIx6brspqxk",
-  "id": "2W5pD4pKG27gIx6brspqxk",
+  "spotifyId": "2W5pD4pKG27gIx6brspqxk",
+  "itunesId": null,
   "genres": [
-    "euskalrock",
-    "punkeuskera"
+    {
+      "genreName": "euskal rock",
+      "positioning": {
+        "top": 8346,
+        "left": 512
+      },
+      "style": {
+        "color": "#b37913",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b7a56a3f4594f5e301771a160eb17f1e3cb1e80f",
+        "title": "e.g. EH Sukarra \"Aspaldiko loreak\"",
+        "trackId": "4eOmK9BReSB6edyjWvasPS"
+      },
+      "elementId": "item2145",
+      "href": "https://everynoise.com/engenremap-euskalrock.html"
+    },
+    {
+      "genreName": "punk euskera",
+      "positioning": {
+        "top": 5594,
+        "left": 420
+      },
+      "style": {
+        "color": "#e15a1b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/26fef7a9bebe801f4b8c9a40cbb70d133c513bf1",
+        "title": "e.g. The Bobby's \"Aquellos Años\"",
+        "trackId": "7fVAyNC0cFsCNiGxCgSbwV"
+      },
+      "elementId": "item3410",
+      "href": "https://everynoise.com/engenremap-punkeuskera.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item33",
   "href": "https://everynoise.com/artistprofile.html?id=5JjbhOOTVQnkhx7IHFbnlk",
-  "id": "5JjbhOOTVQnkhx7IHFbnlk",
+  "spotifyId": "5JjbhOOTVQnkhx7IHFbnlk",
+  "itunesId": null,
   "genres": [
-    "artpunk",
-    "atlantaindie"
+    {
+      "genreName": "art punk",
+      "positioning": {
+        "top": 10239,
+        "left": 542
+      },
+      "style": {
+        "color": "#b9643b",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/29dd9c281ae1abf5f78f17d7cb9579a78e8c55a2",
+        "title": "e.g. Wire \"Mannequin - 2006 Remastered Version\"",
+        "trackId": "5LEwYNnwG1RSVseSmMZQpo"
+      },
+      "elementId": "item1073",
+      "href": "https://everynoise.com/engenremap-artpunk.html"
+    },
+    {
+      "genreName": "atlanta indie",
+      "positioning": {
+        "top": 9737,
+        "left": 414
+      },
+      "style": {
+        "color": "#ac7a3e",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/96f110577b459779801d046613d56b1953153e8a",
+        "title": "e.g. Omni \"Wire\"",
+        "trackId": "0FGiC5vLsqueDtRtuzXCWN"
+      },
+      "elementId": "item1170",
+      "href": "https://everynoise.com/engenremap-atlantaindie.html"
+    }
   ]
 }

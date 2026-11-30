@@ -15,9 +15,44 @@
   },
   "elementId": "item81",
   "href": "https://everynoise.com/artistprofile.html?id=5wbP0V5LpPF7wfYmLTbNzO",
-  "id": "5wbP0V5LpPF7wfYmLTbNzO",
+  "spotifyId": "5wbP0V5LpPF7wfYmLTbNzO",
+  "itunesId": null,
   "genres": [
-    "brassensemble",
-    "classicaltuba"
+    {
+      "genreName": "brass ensemble",
+      "positioning": {
+        "top": 20748,
+        "left": 492
+      },
+      "style": {
+        "color": "#3997bf",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/72f95b60ba770eab130960aa1c17aaa4735edd3e",
+        "title": "e.g. The Philip Jones Brass Ensemble \"Entry of the Gladiators (Arr. for Brass Ensemble)\"",
+        "trackId": "2x0iD3KWQJq42iizPCMg3e"
+      },
+      "elementId": "item4817",
+      "href": "https://everynoise.com/engenremap-brassensemble.html"
+    },
+    {
+      "genreName": "classical tuba",
+      "positioning": {
+        "top": 21474,
+        "left": 501
+      },
+      "style": {
+        "color": "#20a3d6",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/50062d9130e36af77cf736034a94b175887c1b59",
+        "title": "e.g. David Zerkel \"Tuba Suite: I. Allegro maestoso\"",
+        "trackId": "5I4ibmQxoRHcabsfmAPXdO"
+      },
+      "elementId": "item6034",
+      "href": "https://everynoise.com/engenremap-classicaltuba.html"
+    }
   ]
 }

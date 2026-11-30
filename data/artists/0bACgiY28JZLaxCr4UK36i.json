@@ -15,9 +15,44 @@
   },
   "elementId": "item123",
   "href": "https://everynoise.com/artistprofile.html?id=0bACgiY28JZLaxCr4UK36i",
-  "id": "0bACgiY28JZLaxCr4UK36i",
+  "spotifyId": "0bACgiY28JZLaxCr4UK36i",
+  "itunesId": 270112197,
   "genres": [
-    "retrometal",
-    "italianstonerrock"
+    {
+      "genreName": "retro metal",
+      "positioning": {
+        "top": 11027,
+        "left": 234
+      },
+      "style": {
+        "color": "#c66d4e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5ec723be482a6865fb46b69ac31347f2eb2c1c92",
+        "title": "e.g. Rainbows Are Free \"The Botanist\"",
+        "trackId": "4Oy1tuqfiD7prUyIhqOrU0"
+      },
+      "elementId": "item3190",
+      "href": "https://everynoise.com/engenremap-retrometal.html"
+    },
+    {
+      "genreName": "italian stoner rock",
+      "positioning": {
+        "top": 10587,
+        "left": 176
+      },
+      "style": {
+        "color": "#ba6f84",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/433fc31a1f446bc186d055e374670728c8ed9eb8",
+        "title": "e.g. Black Rainbows \"The Great Design\"",
+        "trackId": "33qKjVDfiJ8VaVZZrufWqp"
+      },
+      "elementId": "item4967",
+      "href": "https://everynoise.com/engenremap-italianstonerrock.html"
+    }
   ]
 }

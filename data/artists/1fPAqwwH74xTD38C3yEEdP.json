@@ -15,9 +15,44 @@
   },
   "elementId": "item24",
   "href": "https://everynoise.com/artistprofile.html?id=1fPAqwwH74xTD38C3yEEdP",
-  "id": "1fPAqwwH74xTD38C3yEEdP",
+  "spotifyId": "1fPAqwwH74xTD38C3yEEdP",
+  "itunesId": null,
   "genres": [
-    "indieelectronica",
-    "germanelectronica"
+    {
+      "genreName": "indie electronica",
+      "positioning": {
+        "top": 6830,
+        "left": 815
+      },
+      "style": {
+        "color": "#8a929d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3828dfa701de8b35312e77fa771390a7ed8c1e85",
+        "title": "e.g. B. Fleischmann \"Composure\"",
+        "trackId": "5t3x4ZyaDgxwC6AfYrNokO"
+      },
+      "elementId": "item4018",
+      "href": "https://everynoise.com/engenremap-indieelectronica.html"
+    },
+    {
+      "genreName": "german electronica",
+      "positioning": {
+        "top": 4714,
+        "left": 943
+      },
+      "style": {
+        "color": "#8a91ac",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/754ab3a06d2be316e74cbc69a278c5ec7fcd408f",
+        "title": "e.g. Tarwater \"Be Late\"",
+        "trackId": "79fbAlohlJ3dGOnqi1Xe6F"
+      },
+      "elementId": "item4320",
+      "href": "https://everynoise.com/engenremap-germanelectronica.html"
+    }
   ]
 }

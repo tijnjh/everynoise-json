@@ -15,9 +15,44 @@
   },
   "elementId": "item38",
   "href": "https://everynoise.com/artistprofile.html?id=27m6NrJXMbLGlkoGBUy2IV",
-  "id": "27m6NrJXMbLGlkoGBUy2IV",
+  "spotifyId": "27m6NrJXMbLGlkoGBUy2IV",
+  "itunesId": null,
   "genres": [
-    "bulgarianpop",
-    "bulgarianhiphop"
+    {
+      "genreName": "bulgarian pop",
+      "positioning": {
+        "top": 4633,
+        "left": 899
+      },
+      "style": {
+        "color": "#b6860c",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/873b564abd3d47e35a6c41764e16b1b85c95d0b9",
+        "title": "e.g. Yanitsa \"Vartelezhkata\"",
+        "trackId": "3nVOYCyx1tmmOrNO87SPoN"
+      },
+      "elementId": "item1348",
+      "href": "https://everynoise.com/engenremap-bulgarianpop.html"
+    },
+    {
+      "genreName": "bulgarian hip hop",
+      "positioning": {
+        "top": 4442,
+        "left": 1125
+      },
+      "style": {
+        "color": "#a48c14",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9a33f54d1750a6c026f25576d338222d8f8f5e2c",
+        "title": "e.g. Tr1ckmusic \"Падат Бучки От Носът Ми\"",
+        "trackId": "17WituWdZsKEmnAJVLeoFO"
+      },
+      "elementId": "item2827",
+      "href": "https://everynoise.com/engenremap-bulgarianhiphop.html"
+    }
   ]
 }

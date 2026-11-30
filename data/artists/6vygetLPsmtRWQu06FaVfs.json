@@ -15,9 +15,44 @@
   },
   "elementId": "item35",
   "href": "https://everynoise.com/artistprofile.html?id=6vygetLPsmtRWQu06FaVfs",
-  "id": "6vygetLPsmtRWQu06FaVfs",
+  "spotifyId": "6vygetLPsmtRWQu06FaVfs",
+  "itunesId": null,
   "genres": [
-    "puirtabeul",
-    "scottishsmallpipe"
+    {
+      "genreName": "puirt-a-beul",
+      "positioning": {
+        "top": 19813,
+        "left": 454
+      },
+      "style": {
+        "color": "#359f5b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/42a516399566108ad171ad976d79276664dcc089",
+        "title": "e.g. Julie Fowlis \"Puirt-À-Beul Set: Ribinnean Riomhach\"",
+        "trackId": "1VVuBjxH9MlkFxCla6qAua"
+      },
+      "elementId": "item2117",
+      "href": "https://everynoise.com/engenremap-puirtabeul.html"
+    },
+    {
+      "genreName": "scottish smallpipe",
+      "positioning": {
+        "top": 14553,
+        "left": 366
+      },
+      "style": {
+        "color": "#718b69",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/773018a5a34309544dbb60b2d14f3d2beda89582",
+        "title": "e.g. Fred Morrison \"The Hard Drive\"",
+        "trackId": "4qMIAdXk8paCEJwui0YmJg"
+      },
+      "elementId": "item5695",
+      "href": "https://everynoise.com/engenremap-scottishsmallpipe.html"
+    }
   ]
 }

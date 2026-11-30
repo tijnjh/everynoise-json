@@ -15,9 +15,44 @@
   },
   "elementId": "item162",
   "href": "https://everynoise.com/artistprofile.html?id=4uF1cb5RoJsodl9C8KNaKS",
-  "id": "4uF1cb5RoJsodl9C8KNaKS",
+  "spotifyId": "4uF1cb5RoJsodl9C8KNaKS",
+  "itunesId": null,
   "genres": [
-    "norskeviser",
-    "rogalandmusikk"
+    {
+      "genreName": "norske viser",
+      "positioning": {
+        "top": 15159,
+        "left": 741
+      },
+      "style": {
+        "color": "#5e9a0f",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9c598c6e1754a9f85c1e138baea99cdba6aeefab",
+        "title": "e.g. Anne Grete Preus \"Når himmelen faller ned\"",
+        "trackId": "5aasUgkPxYhqKcxmNLotmH"
+      },
+      "elementId": "item2390",
+      "href": "https://everynoise.com/engenremap-norskeviser.html"
+    },
+    {
+      "genreName": "rogaland musikk",
+      "positioning": {
+        "top": 11007,
+        "left": 607
+      },
+      "style": {
+        "color": "#94880c",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1ef6cc3dfc3e629696b936a761c1f27035eba458",
+        "title": "e.g. Mods \"Tore Tang\"",
+        "trackId": "25sn39PY451B0DA39WDQuh"
+      },
+      "elementId": "item2744",
+      "href": "https://everynoise.com/engenremap-rogalandmusikk.html"
+    }
   ]
 }

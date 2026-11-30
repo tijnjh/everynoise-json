@@ -15,9 +15,44 @@
   },
   "elementId": "item8",
   "href": "https://everynoise.com/artistprofile.html?id=4R9jLgeJ3j1vgivPJTCG2K",
-  "id": "4R9jLgeJ3j1vgivPJTCG2K",
+  "spotifyId": "4R9jLgeJ3j1vgivPJTCG2K",
+  "itunesId": null,
   "genres": [
-    "glitchbeats",
-    "dutchstonerrock"
+    {
+      "genreName": "glitch beats",
+      "positioning": {
+        "top": 5680,
+        "left": 893
+      },
+      "style": {
+        "color": "#9586a9",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3b0721a7586d8aa5e6fe59fd4690067820aaf3da",
+        "title": "e.g. Rykard \"North Cormorant Obscurity\"",
+        "trackId": "19J954JmVakR1RPFHVeDQx"
+      },
+      "elementId": "item3994",
+      "href": "https://everynoise.com/engenremap-glitchbeats.html"
+    },
+    {
+      "genreName": "dutch stoner rock",
+      "positioning": {
+        "top": 10917,
+        "left": 214
+      },
+      "style": {
+        "color": "#bb7066",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d4f357e302aff210bbaedb884cab8214f44ebd15",
+        "title": "e.g. 35007 \"Evaporate\"",
+        "trackId": "3KmM9GEunX8IGyup6rne2z"
+      },
+      "elementId": "item5709",
+      "href": "https://everynoise.com/engenremap-dutchstonerrock.html"
+    }
   ]
 }

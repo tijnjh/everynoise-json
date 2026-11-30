@@ -15,10 +15,62 @@
   },
   "elementId": "item203",
   "href": "https://everynoise.com/artistprofile.html?id=4Jn3ztE2A7Wr5xav3PibZ3",
-  "id": "4Jn3ztE2A7Wr5xav3PibZ3",
+  "spotifyId": "4Jn3ztE2A7Wr5xav3PibZ3",
+  "itunesId": null,
   "genres": [
-    "afrobeats",
-    "africanreggae",
-    "naijaoldschool"
+    {
+      "genreName": "afrobeats",
+      "positioning": {
+        "top": 8601,
+        "left": 1066
+      },
+      "style": {
+        "color": "#b88806",
+        "fontSize": "112%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d9b97825d2fd155ef58cc5d3693b6e3b09ca8b42",
+        "title": "e.g. Ice Prince \"KOLO (feat. Oxlade)\"",
+        "trackId": "1UM3RVanAaakxcx9GkfNTL"
+      },
+      "elementId": "item105",
+      "href": "https://everynoise.com/engenremap-afrobeats.html"
+    },
+    {
+      "genreName": "african reggae",
+      "positioning": {
+        "top": 6437,
+        "left": 1115
+      },
+      "style": {
+        "color": "#a68807",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a869a9fdfb7f396aadd968b4fb73c338f9b9a965",
+        "title": "e.g. Serges Kassy \"John Bri\"",
+        "trackId": "1k00iz5es6EnZloGvPbSds"
+      },
+      "elementId": "item2396",
+      "href": "https://everynoise.com/engenremap-africanreggae.html"
+    },
+    {
+      "genreName": "naija old school",
+      "positioning": {
+        "top": 6754,
+        "left": 994
+      },
+      "style": {
+        "color": "#bc8008",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d532f557f498edb631d3becb9f63ba6f2b8853bf",
+        "title": "e.g. Eldee \"Big Boy - Featuring Olu Maintain, Oladele, Banky W\"",
+        "trackId": "2GLRrsrpt4Tsdm9Q8hQvOd"
+      },
+      "elementId": "item3875",
+      "href": "https://everynoise.com/engenremap-naijaoldschool.html"
+    }
   ]
 }

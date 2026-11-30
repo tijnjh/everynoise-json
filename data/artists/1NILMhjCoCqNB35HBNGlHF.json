@@ -15,9 +15,44 @@
   },
   "elementId": "item53",
   "href": "https://everynoise.com/artistprofile.html?id=1NILMhjCoCqNB35HBNGlHF",
-  "id": "1NILMhjCoCqNB35HBNGlHF",
+  "spotifyId": "1NILMhjCoCqNB35HBNGlHF",
+  "itunesId": null,
   "genres": [
-    "kentuckymetal",
-    "technicaldeathcore"
+    {
+      "genreName": "kentucky metal",
+      "positioning": {
+        "top": 10306,
+        "left": 210
+      },
+      "style": {
+        "color": "#d1535d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d98df251e113cebd483aacb1106074dd0c0e621d",
+        "title": "e.g. ISOLATOR \"Cutting Teeth\"",
+        "trackId": "4FPbvrRAbAl1uxuK2G98Zc"
+      },
+      "elementId": "item3196",
+      "href": "https://everynoise.com/engenremap-kentuckymetal.html"
+    },
+    {
+      "genreName": "technical deathcore",
+      "positioning": {
+        "top": 7485,
+        "left": 172
+      },
+      "style": {
+        "color": "#e94586",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f5e9d318f052c25302cc484874df5284df78f288",
+        "title": "e.g. Abiotic \"Emerald\"",
+        "trackId": "6M6uFcep2f8DhHz4RNoBvJ"
+      },
+      "elementId": "item3515",
+      "href": "https://everynoise.com/engenremap-technicaldeathcore.html"
+    }
   ]
 }

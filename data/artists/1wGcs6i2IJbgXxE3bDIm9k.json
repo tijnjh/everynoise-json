@@ -15,9 +15,44 @@
   },
   "elementId": "item78",
   "href": "https://everynoise.com/artistprofile.html?id=1wGcs6i2IJbgXxE3bDIm9k",
-  "id": "1wGcs6i2IJbgXxE3bDIm9k",
+  "spotifyId": "1wGcs6i2IJbgXxE3bDIm9k",
+  "itunesId": null,
   "genres": [
-    "industrialmetal",
-    "aggrotech"
+    {
+      "genreName": "industrial metal",
+      "positioning": {
+        "top": 2657,
+        "left": 447
+      },
+      "style": {
+        "color": "#d6624d",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/38a15a5372657e385d7481dcfd28a37f7ca666c7",
+        "title": "e.g. Orgy \"Blue Monday\"",
+        "trackId": "5267gVdYWrLoz6ClOhlqmE"
+      },
+      "elementId": "item290",
+      "href": "https://everynoise.com/engenremap-industrialmetal.html"
+    },
+    {
+      "genreName": "aggrotech",
+      "positioning": {
+        "top": 1315,
+        "left": 586
+      },
+      "style": {
+        "color": "#db696b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e61ddcbeff60f7212174b6e7f9824c9543835244",
+        "title": "e.g. Tactical Sekt \"Bring Me Violence\"",
+        "trackId": "6xC4BwwXvs3uTccwpcTjLb"
+      },
+      "elementId": "item2447",
+      "href": "https://everynoise.com/engenremap-aggrotech.html"
+    }
   ]
 }

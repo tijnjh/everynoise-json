@@ -15,9 +15,44 @@
   },
   "elementId": "item49",
   "href": "https://everynoise.com/artistprofile.html?id=7vjRpVXoecwKTEsrb9iscj",
-  "id": "7vjRpVXoecwKTEsrb9iscj",
+  "spotifyId": "7vjRpVXoecwKTEsrb9iscj",
+  "itunesId": null,
   "genres": [
-    "indiesoul",
-    "vaporsoul"
+    {
+      "genreName": "indie soul",
+      "positioning": {
+        "top": 7210,
+        "left": 949
+      },
+      "style": {
+        "color": "#928d4a",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/632d6c82c76df12239b31e81936f7ca316a3d45b",
+        "title": "e.g. Tom Misch \"It Runs Through Me\"",
+        "trackId": "0vMctOnb4YNIvbqgkbWNDy"
+      },
+      "elementId": "item186",
+      "href": "https://everynoise.com/engenremap-indiesoul.html"
+    },
+    {
+      "genreName": "vapor soul",
+      "positioning": {
+        "top": 6556,
+        "left": 772
+      },
+      "style": {
+        "color": "#94932d",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/51a944a14aee64518a511c8aa5f3fc26eb706dad",
+        "title": "e.g. mAsis \"Make Me Higher\"",
+        "trackId": "3E26vTRQEnQ02cnPEJpOJ1"
+      },
+      "elementId": "item874",
+      "href": "https://everynoise.com/engenremap-vaporsoul.html"
+    }
   ]
 }

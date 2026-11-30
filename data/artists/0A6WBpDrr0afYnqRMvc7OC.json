@@ -15,9 +15,44 @@
   },
   "elementId": "item68",
   "href": "https://everynoise.com/artistprofile.html?id=0A6WBpDrr0afYnqRMvc7OC",
-  "id": "0A6WBpDrr0afYnqRMvc7OC",
+  "spotifyId": "0A6WBpDrr0afYnqRMvc7OC",
+  "itunesId": null,
   "genres": [
-    "spanishnewwave",
-    "granadaindie"
+    {
+      "genreName": "spanish new wave",
+      "positioning": {
+        "top": 6195,
+        "left": 618
+      },
+      "style": {
+        "color": "#bf7514",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/711afb883860695137a7de0df19aad3bb67b9a69",
+        "title": "e.g. Pistones \"El Pistolero\"",
+        "trackId": "5d0M8iFSNn4fonHyRT8yeq"
+      },
+      "elementId": "item806",
+      "href": "https://everynoise.com/engenremap-spanishnewwave.html"
+    },
+    {
+      "genreName": "granada indie",
+      "positioning": {
+        "top": 7100,
+        "left": 427
+      },
+      "style": {
+        "color": "#b1812d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0ffea8f3039d153a5f4976785f6fe549f67f8027",
+        "title": "e.g. Niños Mutantes \"Errante (Canción Mutante)\"",
+        "trackId": "3GkCKAw2LPirMgiUJMAEMY"
+      },
+      "elementId": "item3076",
+      "href": "https://everynoise.com/engenremap-granadaindie.html"
+    }
   ]
 }

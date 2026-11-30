@@ -15,9 +15,44 @@
   },
   "elementId": "item64",
   "href": "https://everynoise.com/artistprofile.html?id=6M1HAXD9PmL4w7uB5aP659",
-  "id": "6M1HAXD9PmL4w7uB5aP659",
+  "spotifyId": "6M1HAXD9PmL4w7uB5aP659",
+  "itunesId": null,
   "genres": [
-    "dutchindie",
-    "dutchamericana"
+    {
+      "genreName": "dutch indie",
+      "positioning": {
+        "top": 11031,
+        "left": 547
+      },
+      "style": {
+        "color": "#928825",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/39179debe2740f6e86a711cc7c18935dc45d9bf1",
+        "title": "e.g. Spinvis \"Voor Ik Vergeet\"",
+        "trackId": "5lQozZo5ESEJ1g2cWjetba"
+      },
+      "elementId": "item1243",
+      "href": "https://everynoise.com/engenremap-dutchindie.html"
+    },
+    {
+      "genreName": "dutch americana",
+      "positioning": {
+        "top": 13121,
+        "left": 586
+      },
+      "style": {
+        "color": "#7e930e",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b02fcf3da4577d5faa39366992d7a4574aa0c493",
+        "title": "e.g. Douwe Bob \"This World Is Our Home\"",
+        "trackId": "0HUapsBY3CrGXtMzUrsOvY"
+      },
+      "elementId": "item2437",
+      "href": "https://everynoise.com/engenremap-dutchamericana.html"
+    }
   ]
 }

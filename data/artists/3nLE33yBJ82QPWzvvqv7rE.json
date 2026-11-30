@@ -15,9 +15,44 @@
   },
   "elementId": "item45",
   "href": "https://everynoise.com/artistprofile.html?id=3nLE33yBJ82QPWzvvqv7rE",
-  "id": "3nLE33yBJ82QPWzvvqv7rE",
+  "spotifyId": "3nLE33yBJ82QPWzvvqv7rE",
+  "itunesId": null,
   "genres": [
-    "queenshiphop",
-    "hardcorehiphop"
+    {
+      "genreName": "queens hip hop",
+      "positioning": {
+        "top": 9606,
+        "left": 1070
+      },
+      "style": {
+        "color": "#b67408",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0f64f9256df3a68f05e59f6478fb4de8e1b79c29",
+        "title": "e.g. Tragedy Khadafi \"1st Day of Spring\"",
+        "trackId": "5IOa30P7Tgik2fvPnZlD1v"
+      },
+      "elementId": "item218",
+      "href": "https://everynoise.com/engenremap-queenshiphop.html"
+    },
+    {
+      "genreName": "hardcore hip hop",
+      "positioning": {
+        "top": 10245,
+        "left": 1086
+      },
+      "style": {
+        "color": "#b37309",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8062e443b38b4722016771eefe939c5b4de62c34",
+        "title": "e.g. Raekwon \"Ice Cream (feat. Ghostface Killah, Method Man & Cappadonna)\"",
+        "trackId": "6SI4JD7iyQ0rrudhCNtMv0"
+      },
+      "elementId": "item249",
+      "href": "https://everynoise.com/engenremap-hardcorehiphop.html"
+    }
   ]
 }

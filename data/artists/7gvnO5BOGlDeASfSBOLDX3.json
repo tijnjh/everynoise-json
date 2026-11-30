@@ -15,9 +15,44 @@
   },
   "elementId": "item5",
   "href": "https://everynoise.com/artistprofile.html?id=7gvnO5BOGlDeASfSBOLDX3",
-  "id": "7gvnO5BOGlDeASfSBOLDX3",
+  "spotifyId": "7gvnO5BOGlDeASfSBOLDX3",
+  "itunesId": null,
   "genres": [
-    "australianchoir",
-    "operachorus"
+    {
+      "genreName": "australian choir",
+      "positioning": {
+        "top": 22024,
+        "left": 174
+      },
+      "style": {
+        "color": "#249f43",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f69dbb37625429d9f0077d3abc0f3c07a73733bd",
+        "title": "e.g. The Choir of Trinity College, Melbourne \"Be Still, My Soul\"",
+        "trackId": "26cIqSFiVFP6rjHDtCifRE"
+      },
+      "elementId": "item6159",
+      "href": "https://everynoise.com/engenremap-australianchoir.html"
+    },
+    {
+      "genreName": "opera chorus",
+      "positioning": {
+        "top": 22355,
+        "left": 312
+      },
+      "style": {
+        "color": "#478629",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5f05634af8f93dfdcdb978cacfdb87c1172de3dd",
+        "title": "e.g. The London Opera Chorus \"Il Trovatore / Act 2: \"Vedi! le fosche notturne spoglie\" (Anvil Chorus)\"",
+        "trackId": "3KkYGz3w5jw24IKaFbIq6k"
+      },
+      "elementId": "item6205",
+      "href": "https://everynoise.com/engenremap-operachorus.html"
+    }
   ]
 }

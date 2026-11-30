@@ -15,9 +15,44 @@
   },
   "elementId": "item119",
   "href": "https://everynoise.com/artistprofile.html?id=2jYMYP2SVifgmzNRQJx3SJ",
-  "id": "2jYMYP2SVifgmzNRQJx3SJ",
+  "spotifyId": "2jYMYP2SVifgmzNRQJx3SJ",
+  "itunesId": null,
   "genres": [
-    "electronica",
-    "intelligentdancemusic"
+    {
+      "genreName": "electronica",
+      "positioning": {
+        "top": 4483,
+        "left": 817
+      },
+      "style": {
+        "color": "#9e8982",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/723823fc69400fdf4dd0ada971633170961b668e",
+        "title": "e.g. Caribou \"Can't Do Without You\"",
+        "trackId": "2f14cB0pXqhgQDeNmQDkXf"
+      },
+      "elementId": "item224",
+      "href": "https://everynoise.com/engenremap-electronica.html"
+    },
+    {
+      "genreName": "intelligent dance music",
+      "positioning": {
+        "top": 6136,
+        "left": 772
+      },
+      "style": {
+        "color": "#9885b0",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b938d7e5addec0a27260b7002b94fce4fe53f152",
+        "title": "e.g. Autechre \"Bike\"",
+        "trackId": "65aOpbmM4eUogQaVEx8fCp"
+      },
+      "elementId": "item887",
+      "href": "https://everynoise.com/engenremap-intelligentdancemusic.html"
+    }
   ]
 }

@@ -15,10 +15,62 @@
   },
   "elementId": "item96",
   "href": "https://everynoise.com/artistprofile.html?id=2rvJXYj8Y9cQL86CEUb5zO",
-  "id": "2rvJXYj8Y9cQL86CEUb5zO",
+  "spotifyId": "2rvJXYj8Y9cQL86CEUb5zO",
+  "itunesId": null,
   "genres": [
-    "writing",
-    "drama",
-    "vintageradioshow"
+    {
+      "genreName": "writing",
+      "positioning": {
+        "top": 16540,
+        "left": 1372
+      },
+      "style": {
+        "color": "#487000",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/20a5bff3fd52fa506f57a7473c0411fe3fbf92ee",
+        "title": "e.g. Arthur Conan Doyle \"Chapter 1.1 - Skandál v Čechách\"",
+        "trackId": "1c3k8RKGjBDlA79xwt4CnF"
+      },
+      "elementId": "item661",
+      "href": "https://everynoise.com/engenremap-writing.html"
+    },
+    {
+      "genreName": "drama",
+      "positioning": {
+        "top": 16511,
+        "left": 1377
+      },
+      "style": {
+        "color": "#417203",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0b9395c300055d25b7c27e09ad314785823dbaa9",
+        "title": "e.g. Orson Welles \"The War of the Worlds (The Original 1938 Broadcast)\"",
+        "trackId": "5M140IrbCkkCLFYCGhomWr"
+      },
+      "elementId": "item5327",
+      "href": "https://everynoise.com/engenremap-drama.html"
+    },
+    {
+      "genreName": "vintage radio show",
+      "positioning": {
+        "top": 16803,
+        "left": 1367
+      },
+      "style": {
+        "color": "#437006",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fe897e099ad8682b16763dc343e37e7f2f1d9ae1",
+        "title": "e.g. Sydney Greenstreet & Don Stanley \"1951-03-30 - Episode 23 - The Tell Tale Ribbon\"",
+        "trackId": "6V37QqZk8fChniQUFeIIKQ"
+      },
+      "elementId": "item5772",
+      "href": "https://everynoise.com/engenremap-vintageradioshow.html"
+    }
   ]
 }

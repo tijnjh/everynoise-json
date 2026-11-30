@@ -15,9 +15,44 @@
   },
   "elementId": "item125",
   "href": "https://everynoise.com/artistprofile.html?id=4EyhwDFo0iKdv2nMUM4m1Q",
-  "id": "4EyhwDFo0iKdv2nMUM4m1Q",
+  "spotifyId": "4EyhwDFo0iKdv2nMUM4m1Q",
+  "itunesId": null,
   "genres": [
-    "swedishpop",
-    "swedisheurodance"
+    {
+      "genreName": "swedish pop",
+      "positioning": {
+        "top": 6679,
+        "left": 677
+      },
+      "style": {
+        "color": "#a48809",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/36cf13b4e5318f5e11e4fcd3f62db48468379492",
+        "title": "e.g. Miriam Bryant \"Under någon ny\"",
+        "trackId": "2eOLvT5HNiHZQb4BTSiwQl"
+      },
+      "elementId": "item180",
+      "href": "https://everynoise.com/engenremap-swedishpop.html"
+    },
+    {
+      "genreName": "swedish eurodance",
+      "positioning": {
+        "top": 2540,
+        "left": 891
+      },
+      "style": {
+        "color": "#cc7b12",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/288ff45af6d0b14ce33a04806e07c8bef0ad5d6d",
+        "title": "e.g. Discocrew \"Pilsnerhäck\"",
+        "trackId": "54z2UMZ45swQMEcllOBZAP"
+      },
+      "elementId": "item1064",
+      "href": "https://everynoise.com/engenremap-swedisheurodance.html"
+    }
   ]
 }

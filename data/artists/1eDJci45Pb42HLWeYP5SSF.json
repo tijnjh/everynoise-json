@@ -15,9 +15,44 @@
   },
   "elementId": "item102",
   "href": "https://everynoise.com/artistprofile.html?id=1eDJci45Pb42HLWeYP5SSF",
-  "id": "1eDJci45Pb42HLWeYP5SSF",
+  "spotifyId": "1eDJci45Pb42HLWeYP5SSF",
+  "itunesId": 3823848,
   "genres": [
-    "microhouse",
-    "finnishelectronic"
+    {
+      "genreName": "microhouse",
+      "positioning": {
+        "top": 2302,
+        "left": 1134
+      },
+      "style": {
+        "color": "#9b91bb",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/970433dd35825dfd9a57de60b0665e8f9bee1c52",
+        "title": "e.g. Isolée \"Let's Dence\"",
+        "trackId": "6gER6E2sJXk9zqXdQ8c6Ew"
+      },
+      "elementId": "item1615",
+      "href": "https://everynoise.com/engenremap-microhouse.html"
+    },
+    {
+      "genreName": "finnish electronic",
+      "positioning": {
+        "top": 3448,
+        "left": 961
+      },
+      "style": {
+        "color": "#a78bb3",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4bcf4d42c4838976188517744b440834798c1cd5",
+        "title": "e.g. Morphology \"Vector Plant\"",
+        "trackId": "7kHaOCIF0hUyWeMLCObcm9"
+      },
+      "elementId": "item5523",
+      "href": "https://everynoise.com/engenremap-finnishelectronic.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item53",
   "href": "https://everynoise.com/artistprofile.html?id=6HzvXr26SGdRx96ntGpH0B",
-  "id": "6HzvXr26SGdRx96ntGpH0B",
+  "spotifyId": "6HzvXr26SGdRx96ntGpH0B",
+  "itunesId": null,
   "genres": [
-    "musicapopularparaense",
-    "afrobeatbrasileiro"
+    {
+      "genreName": "musica popular paraense",
+      "positioning": {
+        "top": 8828,
+        "left": 885
+      },
+      "style": {
+        "color": "#a58b10",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a76d52dcad71efa813fecb32b9a80495cc0e08bf",
+        "title": "e.g. Verequete \"Chama Verequete - Pot-pourri\"",
+        "trackId": "35z9C26YXjCFNilY5x3drv"
+      },
+      "elementId": "item2443",
+      "href": "https://everynoise.com/engenremap-musicapopularparaense.html"
+    },
+    {
+      "genreName": "afrobeat brasileiro",
+      "positioning": {
+        "top": 8198,
+        "left": 927
+      },
+      "style": {
+        "color": "#aa846e",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d3d9b258d1e897c4e4960d529ca30e1d401bd46c",
+        "title": "e.g. Bixiga 70 \"Alumiô (Cai na Terra)\"",
+        "trackId": "2Z7LOtr7hhyHqkcFKpHsa1"
+      },
+      "elementId": "item2693",
+      "href": "https://everynoise.com/engenremap-afrobeatbrasileiro.html"
+    }
   ]
 }

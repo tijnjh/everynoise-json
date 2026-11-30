@@ -15,9 +15,44 @@
   },
   "elementId": "item41",
   "href": "https://everynoise.com/artistprofile.html?id=1CjSrbGRF8zXd1ad8RuJvk",
-  "id": "1CjSrbGRF8zXd1ad8RuJvk",
+  "spotifyId": "1CjSrbGRF8zXd1ad8RuJvk",
+  "itunesId": null,
   "genres": [
-    "technicalmelodicdeathmetal",
-    "belgiandeathmetal"
+    {
+      "genreName": "technical melodic death metal",
+      "positioning": {
+        "top": 7273,
+        "left": 203
+      },
+      "style": {
+        "color": "#ee3e5f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a2095403ed8902615e3c6ef8c4dfbf11b517cb06",
+        "title": "e.g. Enfold Darkness \"Lairs of the Ascended Masters\"",
+        "trackId": "1GyrY31gTo4RluMTZ6MCE8"
+      },
+      "elementId": "item3683",
+      "href": "https://everynoise.com/engenremap-technicalmelodicdeathmetal.html"
+    },
+    {
+      "genreName": "belgian death metal",
+      "positioning": {
+        "top": 7964,
+        "left": 160
+      },
+      "style": {
+        "color": "#e34581",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/144f94e0d14caa7552c49972d88eb48abe738cbc",
+        "title": "e.g. Aborted \"Infinite Terror\"",
+        "trackId": "799oyNdfrUgicei5MEi1nC"
+      },
+      "elementId": "item5255",
+      "href": "https://everynoise.com/engenremap-belgiandeathmetal.html"
+    }
   ]
 }

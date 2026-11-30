@@ -15,9 +15,44 @@
   },
   "elementId": "item18",
   "href": "https://everynoise.com/artistprofile.html?id=1ZlFYysRdc6YaUH5FkxPl8",
-  "id": "1ZlFYysRdc6YaUH5FkxPl8",
+  "spotifyId": "1ZlFYysRdc6YaUH5FkxPl8",
+  "itunesId": null,
   "genres": [
-    "acappella",
-    "frenchjazz"
+    {
+      "genreName": "a cappella",
+      "positioning": {
+        "top": 13675,
+        "left": 609
+      },
+      "style": {
+        "color": "#769107",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/53ef0ab7280285de101be48bd7a0394bfea17707",
+        "title": "e.g. Tufts Beelzebubs \"Hey Juliet\"",
+        "trackId": "5sCrcqn74sRGARWDwI4llo"
+      },
+      "elementId": "item1027",
+      "href": "https://everynoise.com/engenremap-acappella.html"
+    },
+    {
+      "genreName": "french jazz",
+      "positioning": {
+        "top": 18732,
+        "left": 971
+      },
+      "style": {
+        "color": "#589093",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c9f76f6ed608c9f36d84afd646001191257463e6",
+        "title": "e.g. Laurent De Wilde \"Easy come easy go - Edit\"",
+        "trackId": "0TPnEGIdWuqnW85mIVqoie"
+      },
+      "elementId": "item1822",
+      "href": "https://everynoise.com/engenremap-frenchjazz.html"
+    }
   ]
 }

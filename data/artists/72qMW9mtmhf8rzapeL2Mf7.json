@@ -15,9 +15,44 @@
   },
   "elementId": "item13",
   "href": "https://everynoise.com/artistprofile.html?id=72qMW9mtmhf8rzapeL2Mf7",
-  "id": "72qMW9mtmhf8rzapeL2Mf7",
+  "spotifyId": "72qMW9mtmhf8rzapeL2Mf7",
+  "itunesId": 467655,
   "genres": [
-    "mbira",
-    "tanzaniantraditional"
+    {
+      "genreName": "mbira",
+      "positioning": {
+        "top": 12475,
+        "left": 975
+      },
+      "style": {
+        "color": "#979020",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/20b4b102b32aedfad9fbc0e7294ca972f707d865",
+        "title": "e.g. Matemai Mbira Group \"Shanda Ugarike (Work Hard)\"",
+        "trackId": "6soCYfeYp9cAkCGbh93AS6"
+      },
+      "elementId": "item4165",
+      "href": "https://everynoise.com/engenremap-mbira.html"
+    },
+    {
+      "genreName": "tanzanian traditional",
+      "positioning": {
+        "top": 16640,
+        "left": 815
+      },
+      "style": {
+        "color": "#75891f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4eee0efa68b3cdcd797825cb9eedf42eecb62f70",
+        "title": "e.g. Bi Kidude \"Muhogo wan jang ombe\"",
+        "trackId": "5Fk9udepjPY1A90OaLWBMu"
+      },
+      "elementId": "item6125",
+      "href": "https://everynoise.com/engenremap-tanzaniantraditional.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item30",
   "href": "https://everynoise.com/artistprofile.html?id=71ep4LtjRagWcfM1rZ6lUr",
-  "id": "71ep4LtjRagWcfM1rZ6lUr",
+  "spotifyId": "71ep4LtjRagWcfM1rZ6lUr",
+  "itunesId": null,
   "genres": [
-    "rain",
-    "environmental"
+    {
+      "genreName": "rain",
+      "positioning": {
+        "top": 16949,
+        "left": 45
+      },
+      "style": {
+        "color": "#a900c3",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/78526a03bdf71e1293c825f8f65b9bc54560d971",
+        "title": "e.g. The Wet \"Starting to rain\"",
+        "trackId": "7dkQRyEnWGmki1fGtkvGAW"
+      },
+      "elementId": "item197",
+      "href": "https://everynoise.com/engenremap-rain.html"
+    },
+    {
+      "genreName": "environmental",
+      "positioning": {
+        "top": 17154,
+        "left": 43
+      },
+      "style": {
+        "color": "#b000c8",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/97e27540c3030b12eb2a231dbaf186682ade7abd",
+        "title": "e.g. Forest FX \"Campfire Rain\"",
+        "trackId": "00dvgIjHF7R8OVfNTlEusF"
+      },
+      "elementId": "item445",
+      "href": "https://everynoise.com/engenremap-environmental.html"
+    }
   ]
 }

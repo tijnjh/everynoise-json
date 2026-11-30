@@ -15,9 +15,44 @@
   },
   "elementId": "item88",
   "href": "https://everynoise.com/artistprofile.html?id=4CqKkVG8rfEUtV8w0VUFJq",
-  "id": "4CqKkVG8rfEUtV8w0VUFJq",
+  "spotifyId": "4CqKkVG8rfEUtV8w0VUFJq",
+  "itunesId": null,
   "genres": [
-    "finnishblackmetal",
-    "progressiveblackmetal"
+    {
+      "genreName": "finnish black metal",
+      "positioning": {
+        "top": 9549,
+        "left": 47
+      },
+      "style": {
+        "color": "#d33e95",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ee0c612474090c7a613503ac53fe532e2608d0c9",
+        "title": "e.g. Sarastus \"Open The Noxious Veins\"",
+        "trackId": "7qa0hLmSqpxUfEzJAlcTpB"
+      },
+      "elementId": "item4306",
+      "href": "https://everynoise.com/engenremap-finnishblackmetal.html"
+    },
+    {
+      "genreName": "progressive black metal",
+      "positioning": {
+        "top": 9142,
+        "left": 111
+      },
+      "style": {
+        "color": "#d35376",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a26fd9e2f9dfc440fe480cab3028ba799ea5d95e",
+        "title": "e.g. Enslaved \"What Else Is There - Bonus Version\"",
+        "trackId": "6whmodY4ixeotqmVxwQOwL"
+      },
+      "elementId": "item4955",
+      "href": "https://everynoise.com/engenremap-progressiveblackmetal.html"
+    }
   ]
 }

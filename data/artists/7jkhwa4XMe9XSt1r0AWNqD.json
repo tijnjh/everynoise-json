@@ -15,9 +15,44 @@
   },
   "elementId": "item23",
   "href": "https://everynoise.com/artistprofile.html?id=7jkhwa4XMe9XSt1r0AWNqD",
-  "id": "7jkhwa4XMe9XSt1r0AWNqD",
+  "spotifyId": "7jkhwa4XMe9XSt1r0AWNqD",
+  "itunesId": null,
   "genres": [
-    "progressivebluegrass",
-    "contrabass"
+    {
+      "genreName": "progressive bluegrass",
+      "positioning": {
+        "top": 15349,
+        "left": 751
+      },
+      "style": {
+        "color": "#779436",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/09b9ed261aaad519d1d29283fcbb96f0cf5a104a",
+        "title": "e.g. Sam Bush \"Play By Your Own Rules\"",
+        "trackId": "1ckFSTIyJECBMf9PX0Ezhc"
+      },
+      "elementId": "item900",
+      "href": "https://everynoise.com/engenremap-progressivebluegrass.html"
+    },
+    {
+      "genreName": "contrabass",
+      "positioning": {
+        "top": 21230,
+        "left": 488
+      },
+      "style": {
+        "color": "#249fa2",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c113661fa8d2ebb4970aa4bc0c42c8e00903284f",
+        "title": "e.g. Wies de Boevé \"Bottesini: Double Bass Concerto in B Minor: I. Allegro moderato\"",
+        "trackId": "5St6fgJTIbxXmTVJCbtAzS"
+      },
+      "elementId": "item4009",
+      "href": "https://everynoise.com/engenremap-contrabass.html"
+    }
   ]
 }

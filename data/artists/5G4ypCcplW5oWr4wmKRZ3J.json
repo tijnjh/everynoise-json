@@ -15,9 +15,44 @@
   },
   "elementId": "item73",
   "href": "https://everynoise.com/artistprofile.html?id=5G4ypCcplW5oWr4wmKRZ3J",
-  "id": "5G4ypCcplW5oWr4wmKRZ3J",
+  "spotifyId": "5G4ypCcplW5oWr4wmKRZ3J",
+  "itunesId": null,
   "genres": [
-    "hamburgindie",
-    "garagepunk"
+    {
+      "genreName": "hamburg indie",
+      "positioning": {
+        "top": 8087,
+        "left": 551
+      },
+      "style": {
+        "color": "#a3841b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/04de8dd2466e26d25dab8ead76585ed9ee0a9159",
+        "title": "e.g. Olli Schulz \"Einfach so\"",
+        "trackId": "4PcfTdEYAgoxrOw230Jq9C"
+      },
+      "elementId": "item3358",
+      "href": "https://everynoise.com/engenremap-hamburgindie.html"
+    },
+    {
+      "genreName": "garage punk",
+      "positioning": {
+        "top": 9106,
+        "left": 210
+      },
+      "style": {
+        "color": "#df4c43",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6790d973e4254a09b92f1239f238320094a9e735",
+        "title": "e.g. The Marked Men \"A Little Time\"",
+        "trackId": "4MRBl3Jc6yDREJekAb1NeQ"
+      },
+      "elementId": "item3829",
+      "href": "https://everynoise.com/engenremap-garagepunk.html"
+    }
   ]
 }

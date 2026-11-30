@@ -15,9 +15,44 @@
   },
   "elementId": "item148",
   "href": "https://everynoise.com/artistprofile.html?id=41vHguv5A56arhiVNrMW4z",
-  "id": "41vHguv5A56arhiVNrMW4z",
+  "spotifyId": "41vHguv5A56arhiVNrMW4z",
+  "itunesId": null,
   "genres": [
-    "spanishpop",
-    "comicmetal"
+    {
+      "genreName": "spanish pop",
+      "positioning": {
+        "top": 6665,
+        "left": 758
+      },
+      "style": {
+        "color": "#b58405",
+        "fontSize": "111%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/73b5ecb7b405bb04a7add957841a43022d4bf9aa",
+        "title": "e.g. El Canto Del Loco \"Zapatillas\"",
+        "trackId": "42VgiRyg0YjtRVLiPFNxPJ"
+      },
+      "elementId": "item113",
+      "href": "https://everynoise.com/engenremap-spanishpop.html"
+    },
+    {
+      "genreName": "comic metal",
+      "positioning": {
+        "top": 5951,
+        "left": 435
+      },
+      "style": {
+        "color": "#cf5e20",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/36db9dc87c5ae52f91425406b6408650c8ea2fb7",
+        "title": "e.g. Alestorm \"Drink\"",
+        "trackId": "732EU1uX5FJmF9sG2AOfNq"
+      },
+      "elementId": "item941",
+      "href": "https://everynoise.com/engenremap-comicmetal.html"
+    }
   ]
 }

@@ -15,10 +15,62 @@
   },
   "elementId": "item15",
   "href": "https://everynoise.com/artistprofile.html?id=5FnpXrrMdJVZCK54oHWqUa",
-  "id": "5FnpXrrMdJVZCK54oHWqUa",
+  "spotifyId": "5FnpXrrMdJVZCK54oHWqUa",
+  "itunesId": 321718536,
   "genres": [
-    "indiejazz",
-    "contemporaryjazz",
-    "experimentaljazz"
+    {
+      "genreName": "indie jazz",
+      "positioning": {
+        "top": 9468,
+        "left": 868
+      },
+      "style": {
+        "color": "#898c79",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4d0f70c99316d90aa824a680604e0d07ed86a685",
+        "title": "e.g. Makaya McCraven \"Autumn In New York\"",
+        "trackId": "2G6rigRT2zK9yV2Xkbopnn"
+      },
+      "elementId": "item1378",
+      "href": "https://everynoise.com/engenremap-indiejazz.html"
+    },
+    {
+      "genreName": "contemporary jazz",
+      "positioning": {
+        "top": 17315,
+        "left": 642
+      },
+      "style": {
+        "color": "#58969b",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/66b5a0b90a8ca545cd398628caf30b5b72830a56",
+        "title": "e.g. Aaron Parks \"Doors Open\"",
+        "trackId": "5Bbz9Zy8xRLCzd2AjsXU4R"
+      },
+      "elementId": "item1526",
+      "href": "https://everynoise.com/engenremap-contemporaryjazz.html"
+    },
+    {
+      "genreName": "experimental jazz",
+      "positioning": {
+        "top": 13084,
+        "left": 581
+      },
+      "style": {
+        "color": "#888696",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c27802f63687d7581b33f530af783c754f877987",
+        "title": "e.g. Jaimie Branch \"borealis dancing\"",
+        "trackId": "2FU4hyX7gW5vIpBIUZySH8"
+      },
+      "elementId": "item3455",
+      "href": "https://everynoise.com/engenremap-experimentaljazz.html"
+    }
   ]
 }

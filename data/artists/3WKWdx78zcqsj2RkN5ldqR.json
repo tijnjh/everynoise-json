@@ -15,9 +15,44 @@
   },
   "elementId": "item30",
   "href": "https://everynoise.com/artistprofile.html?id=3WKWdx78zcqsj2RkN5ldqR",
-  "id": "3WKWdx78zcqsj2RkN5ldqR",
+  "spotifyId": "3WKWdx78zcqsj2RkN5ldqR",
+  "itunesId": 171801263,
   "genres": [
-    "germanmetal",
-    "melodicmetal"
+    {
+      "genreName": "german metal",
+      "positioning": {
+        "top": 5890,
+        "left": 249
+      },
+      "style": {
+        "color": "#d95926",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f6857a2ec6f8e6d5950c8a93e956b04cc653e6a2",
+        "title": "e.g. Iron Savior \"Heavy Metal Never Dies\"",
+        "trackId": "4mJmi9z3o1B6k2vry39Ufh"
+      },
+      "elementId": "item397",
+      "href": "https://everynoise.com/engenremap-germanmetal.html"
+    },
+    {
+      "genreName": "melodic metal",
+      "positioning": {
+        "top": 4562,
+        "left": 187
+      },
+      "style": {
+        "color": "#db5e17",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f648aa7336ad4684af910a5d59baed2c4babf339",
+        "title": "e.g. Veonity \"Altar of Power\"",
+        "trackId": "0VwzxtkLcWVsFwdLSHfHfX"
+      },
+      "elementId": "item1503",
+      "href": "https://everynoise.com/engenremap-melodicmetal.html"
+    }
   ]
 }

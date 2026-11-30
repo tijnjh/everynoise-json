@@ -15,9 +15,44 @@
   },
   "elementId": "item136",
   "href": "https://everynoise.com/artistprofile.html?id=1DRM3CFf0dNpD44SaOqjSc",
-  "id": "1DRM3CFf0dNpD44SaOqjSc",
+  "spotifyId": "1DRM3CFf0dNpD44SaOqjSc",
+  "itunesId": null,
   "genres": [
-    "aestheticrap",
-    "memerap"
+    {
+      "genreName": "aesthetic rap",
+      "positioning": {
+        "top": 5088,
+        "left": 1011
+      },
+      "style": {
+        "color": "#919610",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3a84cf7f0af712b08271570139902232de3a018f",
+        "title": "e.g. Pay4n \"nobody on my line (solo)\"",
+        "trackId": "3DNCVTLoayr41yoZqWIxOI"
+      },
+      "elementId": "item361",
+      "href": "https://everynoise.com/engenremap-aestheticrap.html"
+    },
+    {
+      "genreName": "meme rap",
+      "positioning": {
+        "top": 6980,
+        "left": 1043
+      },
+      "style": {
+        "color": "#988f13",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/985edf971524fda5f7e6cf0f7d8d2534e189cbf7",
+        "title": "e.g. Shotgun Willy \"Oreo\"",
+        "trackId": "6hhRhOIkpUIu1CFNNJfsnt"
+      },
+      "elementId": "item514",
+      "href": "https://everynoise.com/engenremap-memerap.html"
+    }
   ]
 }

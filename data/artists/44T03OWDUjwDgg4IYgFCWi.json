@@ -15,9 +15,44 @@
   },
   "elementId": "item99",
   "href": "https://everynoise.com/artistprofile.html?id=44T03OWDUjwDgg4IYgFCWi",
-  "id": "44T03OWDUjwDgg4IYgFCWi",
+  "spotifyId": "44T03OWDUjwDgg4IYgFCWi",
+  "itunesId": 1210395053,
   "genres": [
-    "russianpop",
-    "ukrainianpop"
+    {
+      "genreName": "russian pop",
+      "positioning": {
+        "top": 3632,
+        "left": 847
+      },
+      "style": {
+        "color": "#ba8308",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e9e94096a21faab92eab886e8b06dda16aed694e",
+        "title": "e.g. Elena Temnikova \"Импульсы города\"",
+        "trackId": "62nHtpBeYC0LVKLGkq1UyK"
+      },
+      "elementId": "item433",
+      "href": "https://everynoise.com/engenremap-russianpop.html"
+    },
+    {
+      "genreName": "ukrainian pop",
+      "positioning": {
+        "top": 5987,
+        "left": 786
+      },
+      "style": {
+        "color": "#a88810",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/acf6c9bd5e05d3e956de33ab6eb4c4eca957c09e",
+        "title": "e.g. Ivan NAVI \"На Мить\"",
+        "trackId": "3fOno7S0CRNJufUJU1aCm0"
+      },
+      "elementId": "item860",
+      "href": "https://everynoise.com/engenremap-ukrainianpop.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item88",
   "href": "https://everynoise.com/artistprofile.html?id=2gTGdg07eySakTX6AJDrcY",
-  "id": "2gTGdg07eySakTX6AJDrcY",
+  "spotifyId": "2gTGdg07eySakTX6AJDrcY",
+  "itunesId": null,
   "genres": [
-    "mexicanhiphop",
-    "rapromantico"
+    {
+      "genreName": "mexican hip hop",
+      "positioning": {
+        "top": 6803,
+        "left": 1112
+      },
+      "style": {
+        "color": "#a98404",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/02245b0342a74112139e08d5a6bd80d349b305bd",
+        "title": "e.g. Eptos Uno \"Un Momento\"",
+        "trackId": "1nVDfIjgVWJqVyUoKhw39u"
+      },
+      "elementId": "item144",
+      "href": "https://everynoise.com/engenremap-mexicanhiphop.html"
+    },
+    {
+      "genreName": "rap romantico",
+      "positioning": {
+        "top": 12016,
+        "left": 1043
+      },
+      "style": {
+        "color": "#929103",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/dbb6e05310fb6e30daf7f854874ede6cb62df364",
+        "title": "e.g. Eanz \"No Me Veras por Aquí\"",
+        "trackId": "414BsyorDPtXwVNyENYFcb"
+      },
+      "elementId": "item2188",
+      "href": "https://everynoise.com/engenremap-rapromantico.html"
+    }
   ]
 }

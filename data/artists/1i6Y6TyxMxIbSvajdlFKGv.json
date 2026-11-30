@@ -15,9 +15,44 @@
   },
   "elementId": "item68",
   "href": "https://everynoise.com/artistprofile.html?id=1i6Y6TyxMxIbSvajdlFKGv",
-  "id": "1i6Y6TyxMxIbSvajdlFKGv",
+  "spotifyId": "1i6Y6TyxMxIbSvajdlFKGv",
+  "itunesId": null,
   "genres": [
-    "russianmetal",
-    "russianpowermetal"
+    {
+      "genreName": "russian metal",
+      "positioning": {
+        "top": 6149,
+        "left": 249
+      },
+      "style": {
+        "color": "#d16931",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b0280f682d6d9fcf264495bf850dce4f6ecf763f",
+        "title": "e.g. Артерия \"Один на один\"",
+        "trackId": "0QB5TnQBaEVLu7GGeCactC"
+      },
+      "elementId": "item1978",
+      "href": "https://everynoise.com/engenremap-russianmetal.html"
+    },
+    {
+      "genreName": "russian power metal",
+      "positioning": {
+        "top": 4525,
+        "left": 247
+      },
+      "style": {
+        "color": "#db6518",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/853631e7bc241b88b1ce9de086cb4d6879d371d8",
+        "title": "e.g. Харизма \"Брат мой\"",
+        "trackId": "0a4UwXKsgcXiKGCdOnjvAS"
+      },
+      "elementId": "item5473",
+      "href": "https://everynoise.com/engenremap-russianpowermetal.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item104",
   "href": "https://everynoise.com/artistprofile.html?id=2yMQ6rSUU7xQ4kNS2OdRmR",
-  "id": "2yMQ6rSUU7xQ4kNS2OdRmR",
+  "spotifyId": "2yMQ6rSUU7xQ4kNS2OdRmR",
+  "itunesId": null,
   "genres": [
-    "musicaandina",
-    "folkloreecuatoriano"
+    {
+      "genreName": "musica andina",
+      "positioning": {
+        "top": 15285,
+        "left": 929
+      },
+      "style": {
+        "color": "#759438",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/42263de837e848d832d010b2c98457c09427bf3e",
+        "title": "e.g. Mallku De Los Andes \"Flor Hermosa\"",
+        "trackId": "0zXR77X03NKuehNjDpiPxm"
+      },
+      "elementId": "item1842",
+      "href": "https://everynoise.com/engenremap-musicaandina.html"
+    },
+    {
+      "genreName": "folklore ecuatoriano",
+      "positioning": {
+        "top": 15517,
+        "left": 1126
+      },
+      "style": {
+        "color": "#6e9a1d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4b5190773075aaa9a2dc6b8aa819a789637ce1d0",
+        "title": "e.g. Melida Jaramillo \"Alma Lojana\"",
+        "trackId": "2i4KOnnbjjKt2u2r7PdKoo"
+      },
+      "elementId": "item2296",
+      "href": "https://everynoise.com/engenremap-folkloreecuatoriano.html"
+    }
   ]
 }

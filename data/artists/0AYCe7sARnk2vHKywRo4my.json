@@ -15,10 +15,62 @@
   },
   "elementId": "item200",
   "href": "https://everynoise.com/artistprofile.html?id=0AYCe7sARnk2vHKywRo4my",
-  "id": "0AYCe7sARnk2vHKywRo4my",
+  "spotifyId": "0AYCe7sARnk2vHKywRo4my",
+  "itunesId": null,
   "genres": [
-    "blackmetal",
-    "norwegianblackmetal",
-    "warmetal"
+    {
+      "genreName": "black metal",
+      "positioning": {
+        "top": 10538,
+        "left": 85
+      },
+      "style": {
+        "color": "#db3d80",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4ce024462ad73817d5c7d61bb0134ebbc4eba6ec",
+        "title": "e.g. Taake \"Myr\"",
+        "trackId": "45zV1C4nVWMRz7yLcQ5Rmo"
+      },
+      "elementId": "item1154",
+      "href": "https://everynoise.com/engenremap-blackmetal.html"
+    },
+    {
+      "genreName": "norwegian black metal",
+      "positioning": {
+        "top": 10514,
+        "left": 53
+      },
+      "style": {
+        "color": "#d73c84",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fe8a5853c863dcbcac7250db068f6d0d82d4a90c",
+        "title": "e.g. Djevel \"Englene som falt ned i min seng, skal jeg sette fri med brukne vinger og torneglorier\"",
+        "trackId": "1KbI7HrSQRT2MukgWXHBJG"
+      },
+      "elementId": "item2235",
+      "href": "https://everynoise.com/engenremap-norwegianblackmetal.html"
+    },
+    {
+      "genreName": "war metal",
+      "positioning": {
+        "top": 11441,
+        "left": 31
+      },
+      "style": {
+        "color": "#de27a2",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5df51316c6ab7d654c4ede08b4b18d2a418c459c",
+        "title": "e.g. Abysmal Lord \"Sabbat\"",
+        "trackId": "35AEAjQRo4PkjuBieP1pEn"
+      },
+      "elementId": "item5036",
+      "href": "https://everynoise.com/engenremap-warmetal.html"
+    }
   ]
 }

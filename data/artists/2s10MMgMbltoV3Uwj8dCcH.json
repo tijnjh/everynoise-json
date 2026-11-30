@@ -15,9 +15,44 @@
   },
   "elementId": "item41",
   "href": "https://everynoise.com/artistprofile.html?id=2s10MMgMbltoV3Uwj8dCcH",
-  "id": "2s10MMgMbltoV3Uwj8dCcH",
+  "spotifyId": "2s10MMgMbltoV3Uwj8dCcH",
+  "itunesId": null,
   "genres": [
-    "morna",
-    "rapcriolo"
+    {
+      "genreName": "morna",
+      "positioning": {
+        "top": 12573,
+        "left": 903
+      },
+      "style": {
+        "color": "#8e9012",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/813bddac22e9bb2f99f9bdfd728e26d0dc7130a8",
+        "title": "e.g. Ildo Lobo \"Alto Cutelo\"",
+        "trackId": "5eVSFZHtdrnIvwn72whkTd"
+      },
+      "elementId": "item2683",
+      "href": "https://everynoise.com/engenremap-morna.html"
+    },
+    {
+      "genreName": "rap criolo",
+      "positioning": {
+        "top": 12227,
+        "left": 1058
+      },
+      "style": {
+        "color": "#a08e06",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bae3253eb6c94724b8128dbb0716c0c31a7aa8b6",
+        "title": "e.g. Mini God KK \"Coraçon Congelado\"",
+        "trackId": "1lJCl9bODBdCYwL6DPjes7"
+      },
+      "elementId": "item2751",
+      "href": "https://everynoise.com/engenremap-rapcriolo.html"
+    }
   ]
 }

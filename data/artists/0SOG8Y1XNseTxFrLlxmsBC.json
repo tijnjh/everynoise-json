@@ -15,9 +15,44 @@
   },
   "elementId": "item72",
   "href": "https://everynoise.com/artistprofile.html?id=0SOG8Y1XNseTxFrLlxmsBC",
-  "id": "0SOG8Y1XNseTxFrLlxmsBC",
+  "spotifyId": "0SOG8Y1XNseTxFrLlxmsBC",
+  "itunesId": null,
   "genres": [
-    "danspunk",
-    "skanskmusik"
+    {
+      "genreName": "danspunk",
+      "positioning": {
+        "top": 7968,
+        "left": 765
+      },
+      "style": {
+        "color": "#b47406",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bcb062593c8d3c2b73b3de1d1912334a92f1606a",
+        "title": "e.g. Rövballebandet \"Raggen Går Mellan Pattar Och Lår\"",
+        "trackId": "1ou0N3fNBdYgVdPXLsax0z"
+      },
+      "elementId": "item1428",
+      "href": "https://everynoise.com/engenremap-danspunk.html"
+    },
+    {
+      "genreName": "skansk musik",
+      "positioning": {
+        "top": 8350,
+        "left": 724
+      },
+      "style": {
+        "color": "#aa7e0a",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/32f1de95045aa45e4d88a5fc17b8851dfe27f103",
+        "title": "e.g. Danne Stråhed \"Cykeln E Nyckelen\"",
+        "trackId": "3xMqOdWTb36OH2zZ95sU7p"
+      },
+      "elementId": "item2332",
+      "href": "https://everynoise.com/engenremap-skanskmusik.html"
+    }
   ]
 }

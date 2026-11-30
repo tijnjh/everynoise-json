@@ -15,9 +15,44 @@
   },
   "elementId": "item97",
   "href": "https://everynoise.com/artistprofile.html?id=4FC6XIiULAVlbmfrrPXsZy",
-  "id": "4FC6XIiULAVlbmfrrPXsZy",
+  "spotifyId": "4FC6XIiULAVlbmfrrPXsZy",
+  "itunesId": null,
   "genres": [
-    "southernrock",
-    "swamprock"
+    {
+      "genreName": "southern rock",
+      "positioning": {
+        "top": 12031,
+        "left": 547
+      },
+      "style": {
+        "color": "#ae741d",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cce2af85a8eb18fb3799d6e0329b6365e02e1585",
+        "title": "e.g. Rossington Collins Band \"Don't Misunderstand Me\"",
+        "trackId": "7uODrkf1XnlIGMyUSCLbLU"
+      },
+      "elementId": "item301",
+      "href": "https://everynoise.com/engenremap-southernrock.html"
+    },
+    {
+      "genreName": "swamp rock",
+      "positioning": {
+        "top": 12067,
+        "left": 788
+      },
+      "style": {
+        "color": "#a07914",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/08a2729cae813f8d91443a38944409725c61a2e4",
+        "title": "e.g. Little Feat \"Willin'\"",
+        "trackId": "0jMyU6bO52IYhAEoWbT4K9"
+      },
+      "elementId": "item540",
+      "href": "https://everynoise.com/engenremap-swamprock.html"
+    }
   ]
 }

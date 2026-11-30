@@ -15,9 +15,44 @@
   },
   "elementId": "item19",
   "href": "https://everynoise.com/artistprofile.html?id=1oHRlVvzhRtgFOsjfLMTrD",
-  "id": "1oHRlVvzhRtgFOsjfLMTrD",
+  "spotifyId": "1oHRlVvzhRtgFOsjfLMTrD",
+  "itunesId": null,
   "genres": [
-    "warringtonindie",
-    "uknoiserock"
+    {
+      "genreName": "warrington indie",
+      "positioning": {
+        "top": 6050,
+        "left": 435
+      },
+      "style": {
+        "color": "#b47b2b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/990723c19da2bc91e5df496db5c336df67043459",
+        "title": "e.g. Viola Beach \"Boys That Sing\"",
+        "trackId": "3qSHdMdvk8s3ucYjc1yLTt"
+      },
+      "elementId": "item3834",
+      "href": "https://everynoise.com/engenremap-warringtonindie.html"
+    },
+    {
+      "genreName": "uk noise rock",
+      "positioning": {
+        "top": 9995,
+        "left": 236
+      },
+      "style": {
+        "color": "#c85483",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d129a64c87087b7da38b43ba78dd197f9ebfa7fd",
+        "title": "e.g. USA Nails \"Feel Worse\"",
+        "trackId": "6LVlE83FazWk11sNVZ5NdX"
+      },
+      "elementId": "item4304",
+      "href": "https://everynoise.com/engenremap-uknoiserock.html"
+    }
   ]
 }

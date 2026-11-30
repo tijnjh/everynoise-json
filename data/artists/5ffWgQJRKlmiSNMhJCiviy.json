@@ -15,9 +15,44 @@
   },
   "elementId": "item45",
   "href": "https://everynoise.com/artistprofile.html?id=5ffWgQJRKlmiSNMhJCiviy",
-  "id": "5ffWgQJRKlmiSNMhJCiviy",
+  "spotifyId": "5ffWgQJRKlmiSNMhJCiviy",
+  "itunesId": 15256353,
   "genres": [
-    "accordeon",
-    "balmusette"
+    {
+      "genreName": "accordeon",
+      "positioning": {
+        "top": 11981,
+        "left": 804
+      },
+      "style": {
+        "color": "#968f69",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c5d525fd01a4384c6b3e68257f6dbcb6cd09e868",
+        "title": "e.g. Martine Appert \"Cœur d'accordéon - Valse\"",
+        "trackId": "6T9S3u0d3XWxJvtk2jkQdO"
+      },
+      "elementId": "item3715",
+      "href": "https://everynoise.com/engenremap-accordeon.html"
+    },
+    {
+      "genreName": "bal-musette",
+      "positioning": {
+        "top": 15233,
+        "left": 1030
+      },
+      "style": {
+        "color": "#7f8c82",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3e7549ec053b54774a77472b0b6660c9af4a5dc7",
+        "title": "e.g. Emile Carrara \"Mon amant de Saint Jean\"",
+        "trackId": "1BtxKBH7Thjdapw3zCrQoP"
+      },
+      "elementId": "item4777",
+      "href": "https://everynoise.com/engenremap-balmusette.html"
+    }
   ]
 }

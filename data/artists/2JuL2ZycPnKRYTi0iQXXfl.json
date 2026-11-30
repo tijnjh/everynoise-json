@@ -15,9 +15,44 @@
   },
   "elementId": "item121",
   "href": "https://everynoise.com/artistprofile.html?id=2JuL2ZycPnKRYTi0iQXXfl",
-  "id": "2JuL2ZycPnKRYTi0iQXXfl",
+  "spotifyId": "2JuL2ZycPnKRYTi0iQXXfl",
+  "itunesId": null,
   "genres": [
-    "gothicmetal",
-    "gothicsymphonicmetal"
+    {
+      "genreName": "gothic metal",
+      "positioning": {
+        "top": 6210,
+        "left": 209
+      },
+      "style": {
+        "color": "#c47035",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6f0d41467195d023b8ef9b283c4495d13c87123a",
+        "title": "e.g. Tristania \"My Lost Lenore\"",
+        "trackId": "6TtbLnu83juDQgXcJyzNvI"
+      },
+      "elementId": "item764",
+      "href": "https://everynoise.com/engenremap-gothicmetal.html"
+    },
+    {
+      "genreName": "gothic symphonic metal",
+      "positioning": {
+        "top": 5915,
+        "left": 210
+      },
+      "style": {
+        "color": "#c67023",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5f11c5a8f84a1ec2204500cece832cfc313b81c5",
+        "title": "e.g. Amberian Dawn \"Lay All Your Love On Me\"",
+        "trackId": "30uAChStbIUgI2170pVBP5"
+      },
+      "elementId": "item811",
+      "href": "https://everynoise.com/engenremap-gothicsymphonicmetal.html"
+    }
   ]
 }

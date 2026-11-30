@@ -15,10 +15,62 @@
   },
   "elementId": "item7",
   "href": "https://everynoise.com/artistprofile.html?id=7wgrXbrp9RJQMri26GZgyH",
-  "id": "7wgrXbrp9RJQMri26GZgyH",
+  "spotifyId": "7wgrXbrp9RJQMri26GZgyH",
+  "itunesId": null,
   "genres": [
-    "urbanomexicano",
-    "perreo",
-    "reggaetonmexicano"
+    {
+      "genreName": "urbano mexicano",
+      "positioning": {
+        "top": 5972,
+        "left": 1099
+      },
+      "style": {
+        "color": "#9c940b",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8b79d76e40740dddaa530134f55a4b6064c77688",
+        "title": "e.g. Leon Leiden \"Modo Melancólico\"",
+        "trackId": "4APwd61xpDtKY2rcac8VCI"
+      },
+      "elementId": "item276",
+      "href": "https://everynoise.com/engenremap-urbanomexicano.html"
+    },
+    {
+      "genreName": "perreo",
+      "positioning": {
+        "top": 2659,
+        "left": 1290
+      },
+      "style": {
+        "color": "#c58608",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ae6f40897e7fe1215bb7c06698e5b4fc72638bf8",
+        "title": "e.g. Mad Fuentes \"Rómpelo\"",
+        "trackId": "2DTKvhMEE6pTJAKu3uv6Ks"
+      },
+      "elementId": "item679",
+      "href": "https://everynoise.com/engenremap-perreo.html"
+    },
+    {
+      "genreName": "reggaeton mexicano",
+      "positioning": {
+        "top": 4033,
+        "left": 1097
+      },
+      "style": {
+        "color": "#ad910a",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/35ba33e365aa8d7e6f4abc4af8920cea7f658da6",
+        "title": "e.g. Ghetto Kids \"Tra Tra Tra Remix - Remix\"",
+        "trackId": "4YqCBC4FwzGXuhixt5cgmm"
+      },
+      "elementId": "item770",
+      "href": "https://everynoise.com/engenremap-reggaetonmexicano.html"
+    }
   ]
 }

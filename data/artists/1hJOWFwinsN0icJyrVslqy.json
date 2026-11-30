@@ -15,9 +15,44 @@
   },
   "elementId": "item11",
   "href": "https://everynoise.com/artistprofile.html?id=1hJOWFwinsN0icJyrVslqy",
-  "id": "1hJOWFwinsN0icJyrVslqy",
+  "spotifyId": "1hJOWFwinsN0icJyrVslqy",
+  "itunesId": null,
   "genres": [
-    "gypsyfusion",
-    "klezmer"
+    {
+      "genreName": "gypsy fusion",
+      "positioning": {
+        "top": 7508,
+        "left": 907
+      },
+      "style": {
+        "color": "#ac8444",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5966239deb94a6c29671f58214eb8dea5de406c5",
+        "title": "e.g. Mahala Rai Banda \"Mahalageasca\"",
+        "trackId": "7vwY9VRwkKBOwTmFC9u06d"
+      },
+      "elementId": "item4172",
+      "href": "https://everynoise.com/engenremap-gypsyfusion.html"
+    },
+    {
+      "genreName": "klezmer",
+      "positioning": {
+        "top": 17341,
+        "left": 741
+      },
+      "style": {
+        "color": "#619444",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fce8c6b439bac469e1cc2dbf97d5d83f299c7f95",
+        "title": "e.g. The Klezmatics \"Come When I Call You\"",
+        "trackId": "2DvWvoe3s3UEE1XYwpK2V5"
+      },
+      "elementId": "item4389",
+      "href": "https://everynoise.com/engenremap-klezmer.html"
+    }
   ]
 }

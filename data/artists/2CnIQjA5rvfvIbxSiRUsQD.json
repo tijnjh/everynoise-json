@@ -15,9 +15,44 @@
   },
   "elementId": "item83",
   "href": "https://everynoise.com/artistprofile.html?id=2CnIQjA5rvfvIbxSiRUsQD",
-  "id": "2CnIQjA5rvfvIbxSiRUsQD",
+  "spotifyId": "2CnIQjA5rvfvIbxSiRUsQD",
+  "itunesId": 1111366460,
   "genres": [
-    "folkbrasileiro",
-    "musicaparaibana"
+    {
+      "genreName": "folk brasileiro",
+      "positioning": {
+        "top": 12054,
+        "left": 721
+      },
+      "style": {
+        "color": "#739a0b",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/be549579009dda80d0b6aee0248bdd042599d73a",
+        "title": "e.g. Rubel \"Quando Bate Aquela Saudade\"",
+        "trackId": "6hFKP7kl22184msxWDhXLL"
+      },
+      "elementId": "item999",
+      "href": "https://everynoise.com/engenremap-folkbrasileiro.html"
+    },
+    {
+      "genreName": "musica paraibana",
+      "positioning": {
+        "top": 10849,
+        "left": 851
+      },
+      "style": {
+        "color": "#948d12",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/50a6659cb83ca1b5ed9317de51d0c4b2fd065ca9",
+        "title": "e.g. Banda-Fôrra \"Abril\"",
+        "trackId": "5oc1at1WZhUbunuSMRkGgl"
+      },
+      "elementId": "item3471",
+      "href": "https://everynoise.com/engenremap-musicaparaibana.html"
+    }
   ]
 }

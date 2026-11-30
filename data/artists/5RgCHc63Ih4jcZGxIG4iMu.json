@@ -15,9 +15,44 @@
   },
   "elementId": "item83",
   "href": "https://everynoise.com/artistprofile.html?id=5RgCHc63Ih4jcZGxIG4iMu",
-  "id": "5RgCHc63Ih4jcZGxIG4iMu",
+  "spotifyId": "5RgCHc63Ih4jcZGxIG4iMu",
+  "itunesId": 214541760,
   "genres": [
-    "chansonquebecois",
-    "countryquebecois"
+    {
+      "genreName": "chanson quebecois",
+      "positioning": {
+        "top": 14414,
+        "left": 633
+      },
+      "style": {
+        "color": "#808f08",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/64def099aa81479e09efbf17732f028110eb3905",
+        "title": "e.g. Dany Aubé \"Ma casquette\"",
+        "trackId": "0pij2Rz3Funn33ZCvtzfkD"
+      },
+      "elementId": "item2556",
+      "href": "https://everynoise.com/engenremap-chansonquebecois.html"
+    },
+    {
+      "genreName": "country quebecois",
+      "positioning": {
+        "top": 10552,
+        "left": 615
+      },
+      "style": {
+        "color": "#928f05",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4ee16beb7b74787a30f05727cf8b2a8390b85609",
+        "title": "e.g. Véronique Labbé \"Fermez les Honky Tonks\"",
+        "trackId": "7x3vsh68CUYueJMPfj46HA"
+      },
+      "elementId": "item2840",
+      "href": "https://everynoise.com/engenremap-countryquebecois.html"
+    }
   ]
 }

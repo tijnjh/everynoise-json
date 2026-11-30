@@ -15,9 +15,44 @@
   },
   "elementId": "item13",
   "href": "https://everynoise.com/artistprofile.html?id=0iZaadR59Jt7z3pPIMKzCg",
-  "id": "0iZaadR59Jt7z3pPIMKzCg",
+  "spotifyId": "0iZaadR59Jt7z3pPIMKzCg",
+  "itunesId": null,
   "genres": [
-    "unblackmetal",
-    "charreddeath"
+    {
+      "genreName": "unblack metal",
+      "positioning": {
+        "top": 8444,
+        "left": 129
+      },
+      "style": {
+        "color": "#d4497f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4ad11e8ae646b40e85b21213ff1a082eed35c78a",
+        "title": "e.g. Azaryahu \"In Thy Light\"",
+        "trackId": "1EtaQJIAXlGsrdl7VF7P10"
+      },
+      "elementId": "item5579",
+      "href": "https://everynoise.com/engenremap-unblackmetal.html"
+    },
+    {
+      "genreName": "charred death",
+      "positioning": {
+        "top": 7012,
+        "left": 129
+      },
+      "style": {
+        "color": "#e0456c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/19534545e3ca3a0f46b8246ec3352cb0cad9e9ed",
+        "title": "e.g. Noctem \"Sulphur\"",
+        "trackId": "4YGWqQ46C1zuwzeHlsRoUT"
+      },
+      "elementId": "item5906",
+      "href": "https://everynoise.com/engenremap-charreddeath.html"
+    }
   ]
 }

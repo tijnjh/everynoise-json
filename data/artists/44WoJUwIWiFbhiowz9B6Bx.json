@@ -15,9 +15,44 @@
   },
   "elementId": "item72",
   "href": "https://everynoise.com/artistprofile.html?id=44WoJUwIWiFbhiowz9B6Bx",
-  "id": "44WoJUwIWiFbhiowz9B6Bx",
+  "spotifyId": "44WoJUwIWiFbhiowz9B6Bx",
+  "itunesId": 41297512,
   "genres": [
-    "classicschlager",
-    "nederpop"
+    {
+      "genreName": "classic schlager",
+      "positioning": {
+        "top": 10462,
+        "left": 686
+      },
+      "style": {
+        "color": "#9e8406",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b80181e4f53b820b7110a1a96bbc1667a9d1b0ed",
+        "title": "e.g. Katja Ebstein \"Wunder gibt es immer wieder\"",
+        "trackId": "68pun2nSn33MONTnLYKgpm"
+      },
+      "elementId": "item682",
+      "href": "https://everynoise.com/engenremap-classicschlager.html"
+    },
+    {
+      "genreName": "nederpop",
+      "positioning": {
+        "top": 12338,
+        "left": 615
+      },
+      "style": {
+        "color": "#868713",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/25242b870979fd70243b80448294fc4b5f85b5fe",
+        "title": "e.g. Earth & Fire \"Weekend\"",
+        "trackId": "5COEZEGmgolCyrMZPvWviH"
+      },
+      "elementId": "item1188",
+      "href": "https://everynoise.com/engenremap-nederpop.html"
+    }
   ]
 }

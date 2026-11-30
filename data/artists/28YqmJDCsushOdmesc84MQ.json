@@ -15,9 +15,44 @@
   },
   "elementId": "item181",
   "href": "https://everynoise.com/artistprofile.html?id=28YqmJDCsushOdmesc84MQ",
-  "id": "28YqmJDCsushOdmesc84MQ",
+  "spotifyId": "28YqmJDCsushOdmesc84MQ",
+  "itunesId": null,
   "genres": [
-    "russianpop",
-    "russianrave"
+    {
+      "genreName": "russian pop",
+      "positioning": {
+        "top": 3632,
+        "left": 847
+      },
+      "style": {
+        "color": "#ba8308",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e9e94096a21faab92eab886e8b06dda16aed694e",
+        "title": "e.g. Elena Temnikova \"Импульсы города\"",
+        "trackId": "62nHtpBeYC0LVKLGkq1UyK"
+      },
+      "elementId": "item433",
+      "href": "https://everynoise.com/engenremap-russianpop.html"
+    },
+    {
+      "genreName": "russian rave",
+      "positioning": {
+        "top": 2776,
+        "left": 907
+      },
+      "style": {
+        "color": "#d07925",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/82c07022db4c73e9b02541904c5f8dcc1738bcfe",
+        "title": "e.g. ФРИК ПАТИ \"Влюбиться и плакать\"",
+        "trackId": "37s3I2iMWXt1TahI1eznoi"
+      },
+      "elementId": "item1892",
+      "href": "https://everynoise.com/engenremap-russianrave.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item125",
   "href": "https://everynoise.com/artistprofile.html?id=213hE0j082OGjhQuePuNnC",
-  "id": "213hE0j082OGjhQuePuNnC",
+  "spotifyId": "213hE0j082OGjhQuePuNnC",
+  "itunesId": null,
   "genres": [
-    "nudisco",
-    "croatianelectronic"
+    {
+      "genreName": "nu disco",
+      "positioning": {
+        "top": 1515,
+        "left": 1084
+      },
+      "style": {
+        "color": "#b7896d",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/64f0a04a8c88b9962a3361eb3b8659f71195f063",
+        "title": "e.g. Classixx \"1 More Sng - Lazywax Remix\"",
+        "trackId": "2MybfULnK3iJ4mfkFpyxj9"
+      },
+      "elementId": "item821",
+      "href": "https://everynoise.com/engenremap-nudisco.html"
+    },
+    {
+      "genreName": "croatian electronic",
+      "positioning": {
+        "top": 365,
+        "left": 1178
+      },
+      "style": {
+        "color": "#d07dc7",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f70f5831d0c44c8ccea150f5a5250ce49803f1a7",
+        "title": "e.g. Petar Dundov \"Übermod\"",
+        "trackId": "5L0Zzom4fSF9vpgGXHCc8I"
+      },
+      "elementId": "item5796",
+      "href": "https://everynoise.com/engenremap-croatianelectronic.html"
+    }
   ]
 }

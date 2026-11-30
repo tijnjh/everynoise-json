@@ -15,9 +15,44 @@
   },
   "elementId": "item120",
   "href": "https://everynoise.com/artistprofile.html?id=2mABGGsYRv5X5Kbf8WvgLH",
-  "id": "2mABGGsYRv5X5Kbf8WvgLH",
+  "spotifyId": "2mABGGsYRv5X5Kbf8WvgLH",
+  "itunesId": null,
   "genres": [
-    "swedishindierock",
-    "norrbottenindie"
+    {
+      "genreName": "swedish indie rock",
+      "positioning": {
+        "top": 8800,
+        "left": 372
+      },
+      "style": {
+        "color": "#b17b2e",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7f694b866c507d3bb6d237055c246c433d7589f7",
+        "title": "e.g. Broder Daniel \"Shoreline\"",
+        "trackId": "77jVczOFXfbdugN4djsIqs"
+      },
+      "elementId": "item1357",
+      "href": "https://everynoise.com/engenremap-swedishindierock.html"
+    },
+    {
+      "genreName": "norrbotten indie",
+      "positioning": {
+        "top": 12524,
+        "left": 452
+      },
+      "style": {
+        "color": "#8c8a29",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0d27fb09bb44f2cdf21c88cf626b8bf492f13884",
+        "title": "e.g. Hurula \"22\"",
+        "trackId": "3e9GV5ChDzEe8e5EqCHVnQ"
+      },
+      "elementId": "item4247",
+      "href": "https://everynoise.com/engenremap-norrbottenindie.html"
+    }
   ]
 }

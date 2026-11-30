@@ -15,9 +15,44 @@
   },
   "elementId": "item185",
   "href": "https://everynoise.com/artistprofile.html?id=4mLYW48jy9Pwv6KpT74Evf",
-  "id": "4mLYW48jy9Pwv6KpT74Evf",
+  "spotifyId": "4mLYW48jy9Pwv6KpT74Evf",
+  "itunesId": null,
   "genres": [
-    "indietronica",
-    "australianindie"
+    {
+      "genreName": "indietronica",
+      "positioning": {
+        "top": 5143,
+        "left": 677
+      },
+      "style": {
+        "color": "#a78747",
+        "fontSize": "115%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5f13f4fe96ec9766dfcf0ea5b977190245502a4b",
+        "title": "e.g. Phantogram \"Black Out Days\"",
+        "trackId": "6xWIuPEnPIODp4dCRsAd5I"
+      },
+      "elementId": "item62",
+      "href": "https://everynoise.com/engenremap-indietronica.html"
+    },
+    {
+      "genreName": "australian indie",
+      "positioning": {
+        "top": 7335,
+        "left": 533
+      },
+      "style": {
+        "color": "#a6851b",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2a7e3619d9d59d98b4d3fa4103a2db4ce69946fe",
+        "title": "e.g. San Cisco \"Awkward - EP Version\"",
+        "trackId": "6Zkl0z6XpRKOASu1KkvS0l"
+      },
+      "elementId": "item545",
+      "href": "https://everynoise.com/engenremap-australianindie.html"
+    }
   ]
 }

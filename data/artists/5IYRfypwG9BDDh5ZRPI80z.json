@@ -15,9 +15,44 @@
   },
   "elementId": "item165",
   "href": "https://everynoise.com/artistprofile.html?id=5IYRfypwG9BDDh5ZRPI80z",
-  "id": "5IYRfypwG9BDDh5ZRPI80z",
+  "spotifyId": "5IYRfypwG9BDDh5ZRPI80z",
+  "itunesId": 1090756156,
   "genres": [
-    "urbanolatino",
-    "reggaetoncolombiano"
+    {
+      "genreName": "urbano latino",
+      "positioning": {
+        "top": 3456,
+        "left": 1170
+      },
+      "style": {
+        "color": "#bd9002",
+        "fontSize": "136%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/486bdd86843f0ac2f401859e84ba9b5472d115cb",
+        "title": "e.g. Darell \"Lollipop\"",
+        "trackId": "3cDyocF0Ibdfs1SFQk5cLZ"
+      },
+      "elementId": "item4",
+      "href": "https://everynoise.com/engenremap-urbanolatino.html"
+    },
+    {
+      "genreName": "reggaeton colombiano",
+      "positioning": {
+        "top": 3653,
+        "left": 1159
+      },
+      "style": {
+        "color": "#b99201",
+        "fontSize": "116%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c68c8081615f6d3ddca71be0871ae32c29cb074b",
+        "title": "e.g. Andy Rivera \"Alguien Me Gusta\"",
+        "trackId": "4iFTIshL0xDCw8JJUl5AJ3"
+      },
+      "elementId": "item49",
+      "href": "https://everynoise.com/engenremap-reggaetoncolombiano.html"
+    }
   ]
 }

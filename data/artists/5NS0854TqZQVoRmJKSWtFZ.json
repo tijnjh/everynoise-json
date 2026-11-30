@@ -15,11 +15,80 @@
   },
   "elementId": "item120",
   "href": "https://everynoise.com/artistprofile.html?id=5NS0854TqZQVoRmJKSWtFZ",
-  "id": "5NS0854TqZQVoRmJKSWtFZ",
+  "spotifyId": "5NS0854TqZQVoRmJKSWtFZ",
+  "itunesId": null,
   "genres": [
-    "urbanolatino",
-    "latinpop",
-    "latinhiphop",
-    "electrolatino"
+    {
+      "genreName": "urbano latino",
+      "positioning": {
+        "top": 3456,
+        "left": 1170
+      },
+      "style": {
+        "color": "#bd9002",
+        "fontSize": "136%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/486bdd86843f0ac2f401859e84ba9b5472d115cb",
+        "title": "e.g. Darell \"Lollipop\"",
+        "trackId": "3cDyocF0Ibdfs1SFQk5cLZ"
+      },
+      "elementId": "item4",
+      "href": "https://everynoise.com/engenremap-urbanolatino.html"
+    },
+    {
+      "genreName": "latin pop",
+      "positioning": {
+        "top": 6316,
+        "left": 826
+      },
+      "style": {
+        "color": "#ae8a03",
+        "fontSize": "126%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3829c17a7890155b43266bc3097cdddd8099a511",
+        "title": "e.g. La Quinta Estacion \"El Sol No Regresa\"",
+        "trackId": "2awKQgW88iq9jFM54VaCAp"
+      },
+      "elementId": "item13",
+      "href": "https://everynoise.com/engenremap-latinpop.html"
+    },
+    {
+      "genreName": "latin hip hop",
+      "positioning": {
+        "top": 3185,
+        "left": 1153
+      },
+      "style": {
+        "color": "#c68603",
+        "fontSize": "113%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/da63a8ebe906550c058431a03e5cb0f31b3b839a",
+        "title": "e.g. Tito \"El Bambino\" \"Mi Cama Huele a Ti\"",
+        "trackId": "00p72ntTVOSpoW8eM7z4ho"
+      },
+      "elementId": "item78",
+      "href": "https://everynoise.com/engenremap-latinhiphop.html"
+    },
+    {
+      "genreName": "electro latino",
+      "positioning": {
+        "top": 2513,
+        "left": 1041
+      },
+      "style": {
+        "color": "#cd830e",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b04b638b42e1476b54734bdb085c0287e49ecc63",
+        "title": "e.g. Danny Romero \"Agachate\"",
+        "trackId": "03ATKw97s9WHuek1TKmhVq"
+      },
+      "elementId": "item423",
+      "href": "https://everynoise.com/engenremap-electrolatino.html"
+    }
   ]
 }

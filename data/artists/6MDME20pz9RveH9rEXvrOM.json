@@ -15,10 +15,62 @@
   },
   "elementId": "item109",
   "href": "https://everynoise.com/artistprofile.html?id=6MDME20pz9RveH9rEXvrOM",
-  "id": "6MDME20pz9RveH9rEXvrOM",
+  "spotifyId": "6MDME20pz9RveH9rEXvrOM",
+  "itunesId": 463049461,
   "genres": [
-    "pop",
-    "ukdance",
-    "ukfunky"
+    {
+      "genreName": "pop",
+      "positioning": {
+        "top": 4997,
+        "left": 783
+      },
+      "style": {
+        "color": "#ad8907",
+        "fontSize": "160%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/17fa164b977074dd1b1869bfb10b08cfd513e53b",
+        "title": "e.g. Demi Lovato \"Heart Attack\"",
+        "trackId": "1V6gIisPpYqgFeWbMLI0bA"
+      },
+      "elementId": "item1",
+      "href": "https://everynoise.com/engenremap-pop.html"
+    },
+    {
+      "genreName": "uk dance",
+      "positioning": {
+        "top": 2202,
+        "left": 947
+      },
+      "style": {
+        "color": "#c7842f",
+        "fontSize": "113%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d156060faa3d61d5fa3ea817f7ebc4008a954549",
+        "title": "e.g. Nathan Dawe \"21 Reasons (feat. Ella Henderson)\"",
+        "trackId": "1RF02Cf80mTaeNXG2P2boR"
+      },
+      "elementId": "item89",
+      "href": "https://everynoise.com/engenremap-ukdance.html"
+    },
+    {
+      "genreName": "uk funky",
+      "positioning": {
+        "top": 2586,
+        "left": 1077
+      },
+      "style": {
+        "color": "#b88937",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cfc31c9c4637f3e6bd6df0a4b28eb9e69a86ff12",
+        "title": "e.g. Donae'o \"Gone in the Morning - Tough Love Remix\"",
+        "trackId": "7A1QLTWvTFePwyXejTz41k"
+      },
+      "elementId": "item751",
+      "href": "https://everynoise.com/engenremap-ukfunky.html"
+    }
   ]
 }

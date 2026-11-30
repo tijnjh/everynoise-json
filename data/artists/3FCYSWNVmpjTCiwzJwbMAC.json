@@ -15,9 +15,44 @@
   },
   "elementId": "item64",
   "href": "https://everynoise.com/artistprofile.html?id=3FCYSWNVmpjTCiwzJwbMAC",
-  "id": "3FCYSWNVmpjTCiwzJwbMAC",
+  "spotifyId": "3FCYSWNVmpjTCiwzJwbMAC",
+  "itunesId": 933816466,
   "genres": [
-    "cloudrap",
-    "emorap"
+    {
+      "genreName": "cloud rap",
+      "positioning": {
+        "top": 8664,
+        "left": 866
+      },
+      "style": {
+        "color": "#7d9328",
+        "fontSize": "111%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a0e1301cc3d01afc3d523742ce76fe53cc82a5bf",
+        "title": "e.g. Cold Hart \"Me and You\"",
+        "trackId": "3f1ChZHm6v4KdUaEW5y5qd"
+      },
+      "elementId": "item110",
+      "href": "https://everynoise.com/engenremap-cloudrap.html"
+    },
+    {
+      "genreName": "emo rap",
+      "positioning": {
+        "top": 6791,
+        "left": 758
+      },
+      "style": {
+        "color": "#909711",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7dfde7160ac2845663372b1da8fbf744326ef2fb",
+        "title": "e.g. 93FEETOFSMOKE \"TOOTHPASTE - DEDLINE PHONK REMIX\"",
+        "trackId": "6RZBBle1IHtR2TGIHRRhCI"
+      },
+      "elementId": "item195",
+      "href": "https://everynoise.com/engenremap-emorap.html"
+    }
   ]
 }

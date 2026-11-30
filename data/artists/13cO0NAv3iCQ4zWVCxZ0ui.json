@@ -15,9 +15,44 @@
   },
   "elementId": "item43",
   "href": "https://everynoise.com/artistprofile.html?id=13cO0NAv3iCQ4zWVCxZ0ui",
-  "id": "13cO0NAv3iCQ4zWVCxZ0ui",
+  "spotifyId": "13cO0NAv3iCQ4zWVCxZ0ui",
+  "itunesId": 407484333,
   "genres": [
-    "musiqueguadeloupe",
-    "jazzcaraibes"
+    {
+      "genreName": "musique guadeloupe",
+      "positioning": {
+        "top": 5040,
+        "left": 1032
+      },
+      "style": {
+        "color": "#bc870f",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b85936d1e437a6d96c2972cf38413f5cf211d3d5",
+        "title": "e.g. Misié Sadik \"Bab ankô\"",
+        "trackId": "2VSVqP3S7BYJwW5Rguf35k"
+      },
+      "elementId": "item2995",
+      "href": "https://everynoise.com/engenremap-musiqueguadeloupe.html"
+    },
+    {
+      "genreName": "jazz caraibes",
+      "positioning": {
+        "top": 15149,
+        "left": 911
+      },
+      "style": {
+        "color": "#868f81",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/20aeaa5c11d08673885089b486ba906879fbcc4c",
+        "title": "e.g. Mario Canonge \"Lésé palé\"",
+        "trackId": "3tSmgPqDRn2oQzGOAXL1aO"
+      },
+      "elementId": "item5952",
+      "href": "https://everynoise.com/engenremap-jazzcaraibes.html"
+    }
   ]
 }

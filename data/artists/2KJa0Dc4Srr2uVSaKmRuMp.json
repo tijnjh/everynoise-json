@@ -15,10 +15,62 @@
   },
   "elementId": "item31",
   "href": "https://everynoise.com/artistprofile.html?id=2KJa0Dc4Srr2uVSaKmRuMp",
-  "id": "2KJa0Dc4Srr2uVSaKmRuMp",
+  "spotifyId": "2KJa0Dc4Srr2uVSaKmRuMp",
+  "itunesId": 71348821,
   "genres": [
-    "beatlesque",
-    "comic",
-    "parody"
+    {
+      "genreName": "beatlesque",
+      "positioning": {
+        "top": 10613,
+        "left": 454
+      },
+      "style": {
+        "color": "#a97817",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d7e2ae28bafe7cba2626d7717932773e6dc0d4b8",
+        "title": "e.g. Badfinger \"Baby Blue - Remastered 2010\"",
+        "trackId": "6S3JlDAGk3uu3NtZbPnuhS"
+      },
+      "elementId": "item501",
+      "href": "https://everynoise.com/engenremap-beatlesque.html"
+    },
+    {
+      "genreName": "comic",
+      "positioning": {
+        "top": 14502,
+        "left": 961
+      },
+      "style": {
+        "color": "#84790c",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/357692e8a1f439a69e3ed2ed87b451ba8cf39a15",
+        "title": "e.g. \"Weird Al\" Yankovic \"Amish Paradise (Parody of \"Gangsta's Paradise\" by Coolio)\"",
+        "trackId": "5r96TaQquRrlo3Ym3ZlSL2"
+      },
+      "elementId": "item624",
+      "href": "https://everynoise.com/engenremap-comic.html"
+    },
+    {
+      "genreName": "parody",
+      "positioning": {
+        "top": 12055,
+        "left": 945
+      },
+      "style": {
+        "color": "#917707",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0b516801ec0a770edee38f4436ae26cbbc3c0e5f",
+        "title": "e.g. Tenacious D \"Tribute\"",
+        "trackId": "6crBy2sODw2HS53xquM6us"
+      },
+      "elementId": "item1725",
+      "href": "https://everynoise.com/engenremap-parody.html"
+    }
   ]
 }

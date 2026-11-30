@@ -15,9 +15,44 @@
   },
   "elementId": "item60",
   "href": "https://everynoise.com/artistprofile.html?id=6ywCAIW2PYg2CZRWhQ6BAF",
-  "id": "6ywCAIW2PYg2CZRWhQ6BAF",
+  "spotifyId": "6ywCAIW2PYg2CZRWhQ6BAF",
+  "itunesId": null,
   "genres": [
-    "brazilianmodernjazz",
-    "musicaparanaense"
+    {
+      "genreName": "brazilian modern jazz",
+      "positioning": {
+        "top": 16452,
+        "left": 830
+      },
+      "style": {
+        "color": "#669882",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e76fd905729d21514bbda1aae0ce1ed1ffb56d9e",
+        "title": "e.g. Léa Freire \"Samba do Arvore\"",
+        "trackId": "7aMzdg7Nb0VokERapRMINL"
+      },
+      "elementId": "item3763",
+      "href": "https://everynoise.com/engenremap-brazilianmodernjazz.html"
+    },
+    {
+      "genreName": "musica paranaense",
+      "positioning": {
+        "top": 12252,
+        "left": 781
+      },
+      "style": {
+        "color": "#799516",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/735b6095dd57f635a768cda8b76119131548ac30",
+        "title": "e.g. MULAMBA \"Interestelar\"",
+        "trackId": "0DzX9jv6Ct9K3jIFnXqXlY"
+      },
+      "elementId": "item4635",
+      "href": "https://everynoise.com/engenremap-musicaparanaense.html"
+    }
   ]
 }

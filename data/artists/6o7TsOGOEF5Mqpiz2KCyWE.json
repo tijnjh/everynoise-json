@@ -15,9 +15,44 @@
   },
   "elementId": "item29",
   "href": "https://everynoise.com/artistprofile.html?id=6o7TsOGOEF5Mqpiz2KCyWE",
-  "id": "6o7TsOGOEF5Mqpiz2KCyWE",
+  "spotifyId": "6o7TsOGOEF5Mqpiz2KCyWE",
+  "itunesId": null,
   "genres": [
-    "russianhiphop",
-    "russianpop"
+    {
+      "genreName": "russian hip hop",
+      "positioning": {
+        "top": 8652,
+        "left": 1004
+      },
+      "style": {
+        "color": "#aa8808",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/698a4fff69e075d39d5a4cfe93cb8ff01ae21dcb",
+        "title": "e.g. Markul \"Стрелы\"",
+        "trackId": "2xKA5mKz7swl48YzRsw6d3"
+      },
+      "elementId": "item266",
+      "href": "https://everynoise.com/engenremap-russianhiphop.html"
+    },
+    {
+      "genreName": "russian pop",
+      "positioning": {
+        "top": 3632,
+        "left": 847
+      },
+      "style": {
+        "color": "#ba8308",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e9e94096a21faab92eab886e8b06dda16aed694e",
+        "title": "e.g. Elena Temnikova \"Импульсы города\"",
+        "trackId": "62nHtpBeYC0LVKLGkq1UyK"
+      },
+      "elementId": "item433",
+      "href": "https://everynoise.com/engenremap-russianpop.html"
+    }
   ]
 }

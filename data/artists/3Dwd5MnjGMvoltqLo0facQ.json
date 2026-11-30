@@ -15,9 +15,44 @@
   },
   "elementId": "item112",
   "href": "https://everynoise.com/artistprofile.html?id=3Dwd5MnjGMvoltqLo0facQ",
-  "id": "3Dwd5MnjGMvoltqLo0facQ",
+  "spotifyId": "3Dwd5MnjGMvoltqLo0facQ",
+  "itunesId": null,
   "genres": [
-    "frenchpunk",
-    "frenchhardcore"
+    {
+      "genreName": "french punk",
+      "positioning": {
+        "top": 6591,
+        "left": 400
+      },
+      "style": {
+        "color": "#d95b17",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/31b1f996e4676a136ce46b3a8f129aa4bd035734",
+        "title": "e.g. Guerilla Poubelle \"Demain il pleut\"",
+        "trackId": "2h1aovvKPbIupnb8DQLPy6"
+      },
+      "elementId": "item3051",
+      "href": "https://everynoise.com/engenremap-frenchpunk.html"
+    },
+    {
+      "genreName": "french hardcore",
+      "positioning": {
+        "top": 7657,
+        "left": 207
+      },
+      "style": {
+        "color": "#e84c37",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/69579ca63ae009176a05ffdebe515b83eaa2e12d",
+        "title": "e.g. Hard Mind \"Life and Death\"",
+        "trackId": "6jaskwVluM9mVOPWxBiosN"
+      },
+      "elementId": "item4581",
+      "href": "https://everynoise.com/engenremap-frenchhardcore.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item101",
   "href": "https://everynoise.com/artistprofile.html?id=1spNyuGP0S40Qz4gCEzKJg",
-  "id": "1spNyuGP0S40Qz4gCEzKJg",
+  "spotifyId": "1spNyuGP0S40Qz4gCEzKJg",
+  "itunesId": null,
   "genres": [
-    "nycrap",
-    "boombap"
+    {
+      "genreName": "nyc rap",
+      "positioning": {
+        "top": 11553,
+        "left": 1051
+      },
+      "style": {
+        "color": "#ab8405",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6b2c4703cb27147a036b7e0acae9f3d0116e8a47",
+        "title": "e.g. Don Q \"Don't Get Me Started\"",
+        "trackId": "1aK44dZdk5o1vSpC2uINMN"
+      },
+      "elementId": "item329",
+      "href": "https://everynoise.com/engenremap-nycrap.html"
+    },
+    {
+      "genreName": "boom bap",
+      "positioning": {
+        "top": 11516,
+        "left": 858
+      },
+      "style": {
+        "color": "#b5750f",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1cd60503ca3f4dbf1398c589c453e6d2b78bba1e",
+        "title": "e.g. Daniel Son \"Frog Legs\"",
+        "trackId": "6m1LdOfps3vrWDV1BHO3D5"
+      },
+      "elementId": "item1044",
+      "href": "https://everynoise.com/engenremap-boombap.html"
+    }
   ]
 }

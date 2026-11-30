@@ -15,9 +15,44 @@
   },
   "elementId": "item105",
   "href": "https://everynoise.com/artistprofile.html?id=3erfIwl6AXGyDFPipQkCRV",
-  "id": "3erfIwl6AXGyDFPipQkCRV",
+  "spotifyId": "3erfIwl6AXGyDFPipQkCRV",
+  "itunesId": 1525051958,
   "genres": [
-    "finnishpunk",
-    "finnishexperimental"
+    {
+      "genreName": "finnish punk",
+      "positioning": {
+        "top": 9587,
+        "left": 337
+      },
+      "style": {
+        "color": "#d6591a",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/63dfcd218e79c8b86ee63605ec8e2e3342a03b13",
+        "title": "e.g. Jätä Jämät \"Kela meidät pelastaa\"",
+        "trackId": "1AgA5zaySER3iRGz5a3vb5"
+      },
+      "elementId": "item2970",
+      "href": "https://everynoise.com/engenremap-finnishpunk.html"
+    },
+    {
+      "genreName": "finnish experimental",
+      "positioning": {
+        "top": 11343,
+        "left": 588
+      },
+      "style": {
+        "color": "#6f93b1",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e20612d25e702760c2243d3e5bc7665a98b2b17c",
+        "title": "e.g. Pan Sonic \"Lähetys / Transmission - Mixed\"",
+        "trackId": "2bsjrsR0x8wYdv65fmiLsy"
+      },
+      "elementId": "item5310",
+      "href": "https://everynoise.com/engenremap-finnishexperimental.html"
+    }
   ]
 }

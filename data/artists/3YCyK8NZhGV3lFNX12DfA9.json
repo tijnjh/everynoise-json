@@ -15,9 +15,44 @@
   },
   "elementId": "item43",
   "href": "https://everynoise.com/artistprofile.html?id=3YCyK8NZhGV3lFNX12DfA9",
-  "id": "3YCyK8NZhGV3lFNX12DfA9",
+  "spotifyId": "3YCyK8NZhGV3lFNX12DfA9",
+  "itunesId": null,
   "genres": [
-    "laboratorio",
-    "jazzviolin"
+    {
+      "genreName": "laboratorio",
+      "positioning": {
+        "top": 18206,
+        "left": 437
+      },
+      "style": {
+        "color": "#4b8f86",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/40536d269299fb7020fcd01b7fad8f4774448676",
+        "title": "e.g. Pauline Oliveros \"Sound Patterns\"",
+        "trackId": "4A7U5MG1gtnEciBG9MxNP5"
+      },
+      "elementId": "item1714",
+      "href": "https://everynoise.com/engenremap-laboratorio.html"
+    },
+    {
+      "genreName": "jazz violin",
+      "positioning": {
+        "top": 18293,
+        "left": 808
+      },
+      "style": {
+        "color": "#5c9269",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b74030db0313f034b93b6cf8cece096ac6b45947",
+        "title": "e.g. Stéphane Grappelli \"Les Valseuses\"",
+        "trackId": "0iPBmj4tOQjQv1k20vVf77"
+      },
+      "elementId": "item4346",
+      "href": "https://everynoise.com/engenremap-jazzviolin.html"
+    }
   ]
 }

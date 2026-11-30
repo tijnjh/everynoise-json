@@ -15,9 +15,44 @@
   },
   "elementId": "item188",
   "href": "https://everynoise.com/artistprofile.html?id=4BLlCToGs5UbfIukFRhbWn",
-  "id": "4BLlCToGs5UbfIukFRhbWn",
+  "spotifyId": "4BLlCToGs5UbfIukFRhbWn",
+  "itunesId": null,
   "genres": [
-    "darkpostpunk",
-    "spanishpostpunk"
+    {
+      "genreName": "dark post-punk",
+      "positioning": {
+        "top": 2440,
+        "left": 408
+      },
+      "style": {
+        "color": "#c27d8a",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7ea74a9b0c5ea930936c5751114fd823af70b3fd",
+        "title": "e.g. Undertheskin \"Drown\"",
+        "trackId": "3AFKSIXELjQGDLOeNeBoDi"
+      },
+      "elementId": "item1881",
+      "href": "https://everynoise.com/engenremap-darkpostpunk.html"
+    },
+    {
+      "genreName": "spanish post-punk",
+      "positioning": {
+        "top": 6162,
+        "left": 341
+      },
+      "style": {
+        "color": "#c07254",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8aa723740c3f95c0dabebf1f3834c9470fb9ce24",
+        "title": "e.g. Antiguo Régimen \"Anoche Escupí Azul\"",
+        "trackId": "2EcmA4qCZ7PW0xTVSxsgga"
+      },
+      "elementId": "item3234",
+      "href": "https://everynoise.com/engenremap-spanishpostpunk.html"
+    }
   ]
 }

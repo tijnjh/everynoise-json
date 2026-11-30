@@ -15,10 +15,62 @@
   },
   "elementId": "item196",
   "href": "https://everynoise.com/artistprofile.html?id=7aFqaaQlrRmK4d3wsEkfyT",
-  "id": "7aFqaaQlrRmK4d3wsEkfyT",
+  "spotifyId": "7aFqaaQlrRmK4d3wsEkfyT",
+  "itunesId": null,
   "genres": [
-    "argentinerock",
-    "argentineindie",
-    "electronicaargentina"
+    {
+      "genreName": "argentine rock",
+      "positioning": {
+        "top": 9011,
+        "left": 615
+      },
+      "style": {
+        "color": "#aa7d15",
+        "fontSize": "111%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8643135dd3bed8ccc58e7702530d16c5f2e782e5",
+        "title": "e.g. Pappo \"Juntos a la Par\"",
+        "trackId": "1Ig4pCPanhzXl7C86MmBUc"
+      },
+      "elementId": "item130",
+      "href": "https://everynoise.com/engenremap-argentinerock.html"
+    },
+    {
+      "genreName": "argentine indie",
+      "positioning": {
+        "top": 9193,
+        "left": 655
+      },
+      "style": {
+        "color": "#968a2b",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cd242912b9b2e9bd7d247e6ffc2a78e8ac6207f0",
+        "title": "e.g. Los Besos \"Helados Verdes\"",
+        "trackId": "1RfqoUWIhPB7hCwMAC65CD"
+      },
+      "elementId": "item599",
+      "href": "https://everynoise.com/engenremap-argentineindie.html"
+    },
+    {
+      "genreName": "electronica argentina",
+      "positioning": {
+        "top": 5933,
+        "left": 744
+      },
+      "style": {
+        "color": "#9e8d39",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4bdfda44c31ed9eeb211ea58633fc2b3cc0c0a61",
+        "title": "e.g. LUPE \"Hablarme\"",
+        "trackId": "0UFEtH48ChOsYpLN7Q3pIN"
+      },
+      "elementId": "item921",
+      "href": "https://everynoise.com/engenremap-electronicaargentina.html"
+    }
   ]
 }

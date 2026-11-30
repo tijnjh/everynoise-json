@@ -15,12 +15,98 @@
   },
   "elementId": "item213",
   "href": "https://everynoise.com/artistprofile.html?id=6fvN9GmMCVKb5LY0WsnjFP",
-  "id": "6fvN9GmMCVKb5LY0WsnjFP",
+  "spotifyId": "6fvN9GmMCVKb5LY0WsnjFP",
+  "itunesId": null,
   "genres": [
-    "rock",
-    "classicrock",
-    "albumrock",
-    "hardrock",
-    "glammetal"
+    {
+      "genreName": "rock",
+      "positioning": {
+        "top": 11552,
+        "left": 563
+      },
+      "style": {
+        "color": "#ac7119",
+        "fontSize": "141%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c5efbed38649f0676181dc6bb6e3c8644925726e",
+        "title": "e.g. Black Sabbath \"Paranoid - 2012 - Remaster\"",
+        "trackId": "1Y373MqadDRtclJNdnUXVc"
+      },
+      "elementId": "item3",
+      "href": "https://everynoise.com/engenremap-rock.html"
+    },
+    {
+      "genreName": "classic rock",
+      "positioning": {
+        "top": 13282,
+        "left": 646
+      },
+      "style": {
+        "color": "#9a7917",
+        "fontSize": "125%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6c1f5377ae30c65577835dce021c23bcf198591f",
+        "title": "e.g. Steppenwolf \"Born To Be Wild\"",
+        "trackId": "63OFKbMaZSDZ4wtesuuq6f"
+      },
+      "elementId": "item14",
+      "href": "https://everynoise.com/engenremap-classicrock.html"
+    },
+    {
+      "genreName": "album rock",
+      "positioning": {
+        "top": 10880,
+        "left": 490
+      },
+      "style": {
+        "color": "#ae7119",
+        "fontSize": "121%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4e8704349932ecb754e3c03cdf3b1563309627a0",
+        "title": "e.g. Boston \"More Than a Feeling\"",
+        "trackId": "1QEEqeFIZktqIpPI4jSVSF"
+      },
+      "elementId": "item25",
+      "href": "https://everynoise.com/engenremap-albumrock.html"
+    },
+    {
+      "genreName": "hard rock",
+      "positioning": {
+        "top": 10110,
+        "left": 368
+      },
+      "style": {
+        "color": "#c26220",
+        "fontSize": "120%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ad97ce828e504498e211b6525c5ccee86642786b",
+        "title": "e.g. Blue Öyster Cult \"(Don't Fear) The Reaper\"",
+        "trackId": "5QTxFnGygVM4jFQiBovmRo"
+      },
+      "elementId": "item30",
+      "href": "https://everynoise.com/engenremap-hardrock.html"
+    },
+    {
+      "genreName": "glam metal",
+      "positioning": {
+        "top": 8565,
+        "left": 317
+      },
+      "style": {
+        "color": "#ca6117",
+        "fontSize": "111%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f807207569139ef31109694ef0d008e3ff7936e4",
+        "title": "e.g. Faster Pussycat \"House of Pain\"",
+        "trackId": "46Qy1xAr2K7rylRYwdQ6Gw"
+      },
+      "elementId": "item121",
+      "href": "https://everynoise.com/engenremap-glammetal.html"
+    }
   ]
 }

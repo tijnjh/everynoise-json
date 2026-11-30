@@ -15,10 +15,62 @@
   },
   "elementId": "item26",
   "href": "https://everynoise.com/artistprofile.html?id=7w2cQkraSNaYeHe5nHgvA8",
-  "id": "7w2cQkraSNaYeHe5nHgvA8",
+  "spotifyId": "7w2cQkraSNaYeHe5nHgvA8",
+  "itunesId": null,
   "genres": [
-    "dissonantdeathmetal",
-    "cosmicdeathmetal",
-    "italiandeathmetal"
+    {
+      "genreName": "dissonant death metal",
+      "positioning": {
+        "top": 11685,
+        "left": 94
+      },
+      "style": {
+        "color": "#dd3ba1",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/801a8392c256ce0dff24c2862aad0517d40223eb",
+        "title": "e.g. Artificial Brain \"Celestial Cyst\"",
+        "trackId": "3m758NcN0GwiZN5WqvAzgF"
+      },
+      "elementId": "item3128",
+      "href": "https://everynoise.com/engenremap-dissonantdeathmetal.html"
+    },
+    {
+      "genreName": "cosmic death metal",
+      "positioning": {
+        "top": 10502,
+        "left": 138
+      },
+      "style": {
+        "color": "#e63fab",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4baecc798801c14dee061b04111bfd164c903824",
+        "title": "e.g. Cosmic Putrefaction \"The Acrimonious Darkness\"",
+        "trackId": "2Vam79C7arxbwrpwKMqXh5"
+      },
+      "elementId": "item3750",
+      "href": "https://everynoise.com/engenremap-cosmicdeathmetal.html"
+    },
+    {
+      "genreName": "italian death metal",
+      "positioning": {
+        "top": 7854,
+        "left": 167
+      },
+      "style": {
+        "color": "#e23e7b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3aec6c798d467cb475bc304096739890d0f686e4",
+        "title": "e.g. Hideous Divinity \"Mysterium Tremendum\"",
+        "trackId": "6xBa9tqwNgEzq3ToJQ8SJX"
+      },
+      "elementId": "item4657",
+      "href": "https://everynoise.com/engenremap-italiandeathmetal.html"
+    }
   ]
 }

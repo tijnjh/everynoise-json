@@ -15,9 +15,44 @@
   },
   "elementId": "item90",
   "href": "https://everynoise.com/artistprofile.html?id=3SN5MaVaGn7m60m6ZxGSa4",
-  "id": "3SN5MaVaGn7m60m6ZxGSa4",
+  "spotifyId": "3SN5MaVaGn7m60m6ZxGSa4",
+  "itunesId": null,
   "genres": [
-    "outsiderhouse",
-    "detroithouse"
+    {
+      "genreName": "outsider house",
+      "positioning": {
+        "top": 3887,
+        "left": 915
+      },
+      "style": {
+        "color": "#a686b8",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1d741760c93718b293eac0d44dce7beed51885ea",
+        "title": "e.g. Terekke \"arrpfaded\"",
+        "trackId": "6hbUv75OlC4JzRYePSHQj7"
+      },
+      "elementId": "item3044",
+      "href": "https://everynoise.com/engenremap-outsiderhouse.html"
+    },
+    {
+      "genreName": "detroit house",
+      "positioning": {
+        "top": 1048,
+        "left": 1266
+      },
+      "style": {
+        "color": "#b188a6",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6f4fe54b05846f8f78e9cb3ea0d19112818a16af",
+        "title": "e.g. Delano Smith \"A Message For the DJ - Jimpster Red Light Remix\"",
+        "trackId": "6IpWhdNOksYp84IaGFhS77"
+      },
+      "elementId": "item3442",
+      "href": "https://everynoise.com/engenremap-detroithouse.html"
+    }
   ]
 }

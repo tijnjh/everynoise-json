@@ -15,10 +15,62 @@
   },
   "elementId": "item247",
   "href": "https://everynoise.com/artistprofile.html?id=5x6p1H8xPpWRSEbkO2lHHs",
-  "id": "5x6p1H8xPpWRSEbkO2lHHs",
+  "spotifyId": "5x6p1H8xPpWRSEbkO2lHHs",
+  "itunesId": null,
   "genres": [
-    "corrido",
-    "corridosalternativos",
-    "corridosclasicos"
+    {
+      "genreName": "corrido",
+      "positioning": {
+        "top": 13324,
+        "left": 1062
+      },
+      "style": {
+        "color": "#a28b01",
+        "fontSize": "122%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cdb979187e3efd6a89c8cd8d3688f5818d8adb48",
+        "title": "e.g. Código FN \"Mood Malandro\"",
+        "trackId": "0zhymr6RqNuvp0RMIvdpdA"
+      },
+      "elementId": "item21",
+      "href": "https://everynoise.com/engenremap-corrido.html"
+    },
+    {
+      "genreName": "corridos alternativos",
+      "positioning": {
+        "top": 13071,
+        "left": 1082
+      },
+      "style": {
+        "color": "#a78801",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7b427f7cae11c179c60ea2872129f9fddbd024fd",
+        "title": "e.g. Erik Estrada \"El Violento\"",
+        "trackId": "3TSPYXa1ItHKsHLdsBpuuh"
+      },
+      "elementId": "item712",
+      "href": "https://everynoise.com/engenremap-corridosalternativos.html"
+    },
+    {
+      "genreName": "corridos clasicos",
+      "positioning": {
+        "top": 13603,
+        "left": 1056
+      },
+      "style": {
+        "color": "#988c03",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b23006be58356571b67872477f8b99618c29ef7c",
+        "title": "e.g. EL Periquito De Sinaloa \"El Preso De Culiacan\"",
+        "trackId": "0UuZx0qFV8XZLMDYgW58WD"
+      },
+      "elementId": "item901",
+      "href": "https://everynoise.com/engenremap-corridosclasicos.html"
+    }
   ]
 }

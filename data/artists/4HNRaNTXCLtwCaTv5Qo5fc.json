@@ -15,9 +15,44 @@
   },
   "elementId": "item4",
   "href": "https://everynoise.com/artistprofile.html?id=4HNRaNTXCLtwCaTv5Qo5fc",
-  "id": "4HNRaNTXCLtwCaTv5Qo5fc",
+  "spotifyId": "4HNRaNTXCLtwCaTv5Qo5fc",
+  "itunesId": null,
   "genres": [
-    "brazilianmodernjazz",
-    "harmonicajazz"
+    {
+      "genreName": "brazilian modern jazz",
+      "positioning": {
+        "top": 16452,
+        "left": 830
+      },
+      "style": {
+        "color": "#669882",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e76fd905729d21514bbda1aae0ce1ed1ffb56d9e",
+        "title": "e.g. Léa Freire \"Samba do Arvore\"",
+        "trackId": "7aMzdg7Nb0VokERapRMINL"
+      },
+      "elementId": "item3763",
+      "href": "https://everynoise.com/engenremap-brazilianmodernjazz.html"
+    },
+    {
+      "genreName": "harmonica jazz",
+      "positioning": {
+        "top": 17750,
+        "left": 891
+      },
+      "style": {
+        "color": "#5b9959",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b66813777c58c6370ca52fc155334318810634d9",
+        "title": "e.g. Howard Levy \"Bb Blues\"",
+        "trackId": "5CnnXwAB55ilI6l5qmfqA9"
+      },
+      "elementId": "item4854",
+      "href": "https://everynoise.com/engenremap-harmonicajazz.html"
+    }
   ]
 }

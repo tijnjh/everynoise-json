@@ -15,9 +15,44 @@
   },
   "elementId": "item124",
   "href": "https://everynoise.com/artistprofile.html?id=7z1Ja2VsWjvZdAhucR0rk9",
-  "id": "7z1Ja2VsWjvZdAhucR0rk9",
+  "spotifyId": "7z1Ja2VsWjvZdAhucR0rk9",
+  "itunesId": null,
   "genres": [
-    "nouvellechansonfrancaise",
-    "frenchindiefolk"
+    {
+      "genreName": "nouvelle chanson francaise",
+      "positioning": {
+        "top": 11280,
+        "left": 758
+      },
+      "style": {
+        "color": "#80931e",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8798183e12852f74771390bd9c3a9c505311ab68",
+        "title": "e.g. Jeanne Cherhal \"Brandt Rhapsodie (Bonus)\"",
+        "trackId": "7qu5ioF2pG4H4PRUVXGvSy"
+      },
+      "elementId": "item587",
+      "href": "https://everynoise.com/engenremap-nouvellechansonfrancaise.html"
+    },
+    {
+      "genreName": "french indie folk",
+      "positioning": {
+        "top": 12215,
+        "left": 686
+      },
+      "style": {
+        "color": "#76962f",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ce9a020f86b5100facc92106688f563d5ad5f905",
+        "title": "e.g. Moriarty \"Jimmy\"",
+        "trackId": "6Zw0NBdfr1VlVJjDRFwUe1"
+      },
+      "elementId": "item2528",
+      "href": "https://everynoise.com/engenremap-frenchindiefolk.html"
+    }
   ]
 }

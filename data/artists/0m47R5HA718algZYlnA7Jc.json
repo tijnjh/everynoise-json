@@ -15,9 +15,44 @@
   },
   "elementId": "item100",
   "href": "https://everynoise.com/artistprofile.html?id=0m47R5HA718algZYlnA7Jc",
-  "id": "0m47R5HA718algZYlnA7Jc",
+  "spotifyId": "0m47R5HA718algZYlnA7Jc",
+  "itunesId": null,
   "genres": [
-    "punknroll",
-    "americanoi"
+    {
+      "genreName": "punk 'n' roll",
+      "positioning": {
+        "top": 8161,
+        "left": 221
+      },
+      "style": {
+        "color": "#e64c1b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/93fdb7e0b13018a5335b9f59ae1ee569257ca3d6",
+        "title": "e.g. The Turbo A.C.'s \"Puff of Smoke\"",
+        "trackId": "14Mvv0Ge6Jewsmws80v2DT"
+      },
+      "elementId": "item2268",
+      "href": "https://everynoise.com/engenremap-punknroll.html"
+    },
+    {
+      "genreName": "american oi",
+      "positioning": {
+        "top": 8887,
+        "left": 376
+      },
+      "style": {
+        "color": "#e25120",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f59a02805cf05f81386021d619a888edb06bc10f",
+        "title": "e.g. Broken Heroes \"Smashing Hippies\"",
+        "trackId": "7bwHGrfPXJw8OCxLQsCxSR"
+      },
+      "elementId": "item4562",
+      "href": "https://everynoise.com/engenremap-americanoi.html"
+    }
   ]
 }

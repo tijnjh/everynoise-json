@@ -15,9 +15,44 @@
   },
   "elementId": "item27",
   "href": "https://everynoise.com/artistprofile.html?id=5YUadeP4WiWAwaMwXsczgJ",
-  "id": "5YUadeP4WiWAwaMwXsczgJ",
+  "spotifyId": "5YUadeP4WiWAwaMwXsczgJ",
+  "itunesId": null,
   "genres": [
-    "swedishdeathmetal",
-    "symphonicdeathmetal"
+    {
+      "genreName": "swedish death metal",
+      "positioning": {
+        "top": 8527,
+        "left": 143
+      },
+      "style": {
+        "color": "#e64576",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/28188fe75b8550b089b59c9ba9d92fff7bfcbae3",
+        "title": "e.g. Desultory \"Life Shatters\"",
+        "trackId": "5sPe4QfWUL7Vmz3vhl2SdE"
+      },
+      "elementId": "item1320",
+      "href": "https://everynoise.com/engenremap-swedishdeathmetal.html"
+    },
+    {
+      "genreName": "symphonic death metal",
+      "positioning": {
+        "top": 6260,
+        "left": 138
+      },
+      "style": {
+        "color": "#d75a65",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2ef2033513fc3393b39412ca3c27b503c8187eca",
+        "title": "e.g. Shade Empire \"Anti-Life Saviour\"",
+        "trackId": "6ZLvGsqHR5C5K230eFXDkb"
+      },
+      "elementId": "item3024",
+      "href": "https://everynoise.com/engenremap-symphonicdeathmetal.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item18",
   "href": "https://everynoise.com/artistprofile.html?id=2efrqekWSHlvhATD50AG3m",
-  "id": "2efrqekWSHlvhATD50AG3m",
+  "spotifyId": "2efrqekWSHlvhATD50AG3m",
+  "itunesId": null,
   "genres": [
-    "bedroompop",
-    "alternativerb"
+    {
+      "genreName": "bedroom pop",
+      "positioning": {
+        "top": 9805,
+        "left": 716
+      },
+      "style": {
+        "color": "#809424",
+        "fontSize": "112%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8b7ebeab31351c105a4136630edc77238cfb2959",
+        "title": "e.g. Jakob \"You Might Be Sleeping\"",
+        "trackId": "2KvbRojbZGMsWr1Nuj5n2f"
+      },
+      "elementId": "item101",
+      "href": "https://everynoise.com/engenremap-bedroompop.html"
+    },
+    {
+      "genreName": "alternative r&b",
+      "positioning": {
+        "top": 10520,
+        "left": 967
+      },
+      "style": {
+        "color": "#938e0f",
+        "fontSize": "111%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/46d659581011d901f8cd9a0870c6e3d46a39e603",
+        "title": "e.g. Mereba \"Sandstorm (feat. JID)\"",
+        "trackId": "1NlWBpNYAnFT7gMGyC0Y1M"
+      },
+      "elementId": "item115",
+      "href": "https://everynoise.com/engenremap-alternativerb.html"
+    }
   ]
 }

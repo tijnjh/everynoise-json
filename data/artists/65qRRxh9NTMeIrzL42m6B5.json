@@ -15,9 +15,44 @@
   },
   "elementId": "item32",
   "href": "https://everynoise.com/artistprofile.html?id=65qRRxh9NTMeIrzL42m6B5",
-  "id": "65qRRxh9NTMeIrzL42m6B5",
+  "spotifyId": "65qRRxh9NTMeIrzL42m6B5",
+  "itunesId": null,
   "genres": [
-    "bhajan",
-    "baps"
+    {
+      "genreName": "bhajan",
+      "positioning": {
+        "top": 14860,
+        "left": 760
+      },
+      "style": {
+        "color": "#8f8606",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5fa826fced3c3d841c4c09abaa59e011e14e54a2",
+        "title": "e.g. Satish Dehra \"Shree RamcHandra Krupalu\"",
+        "trackId": "4VIDUK3kXaoh8vlOfqhUx3"
+      },
+      "elementId": "item965",
+      "href": "https://everynoise.com/engenremap-bhajan.html"
+    },
+    {
+      "genreName": "baps",
+      "positioning": {
+        "top": 16407,
+        "left": 858
+      },
+      "style": {
+        "color": "#679205",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/39f6d3b9b17a4b18a9fec1666709b960a7bb5007",
+        "title": "e.g. Jaydeep Swadia \"Bhumi Mangalam\"",
+        "trackId": "4lCWH9VbVEPhWK7snaMqQM"
+      },
+      "elementId": "item5243",
+      "href": "https://everynoise.com/engenremap-baps.html"
+    }
   ]
 }

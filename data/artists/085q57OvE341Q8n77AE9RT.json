@@ -15,9 +15,44 @@
   },
   "elementId": "item50",
   "href": "https://everynoise.com/artistprofile.html?id=085q57OvE341Q8n77AE9RT",
-  "id": "085q57OvE341Q8n77AE9RT",
+  "spotifyId": "085q57OvE341Q8n77AE9RT",
+  "itunesId": null,
   "genres": [
-    "argentineindie",
-    "folkloreargentino"
+    {
+      "genreName": "argentine indie",
+      "positioning": {
+        "top": 9193,
+        "left": 655
+      },
+      "style": {
+        "color": "#968a2b",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cd242912b9b2e9bd7d247e6ffc2a78e8ac6207f0",
+        "title": "e.g. Los Besos \"Helados Verdes\"",
+        "trackId": "1RfqoUWIhPB7hCwMAC65CD"
+      },
+      "elementId": "item599",
+      "href": "https://everynoise.com/engenremap-argentineindie.html"
+    },
+    {
+      "genreName": "folklore argentino",
+      "positioning": {
+        "top": 16465,
+        "left": 933
+      },
+      "style": {
+        "color": "#6f9318",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2e2545e44d68612a1ceeafde889349a8ef7a69bb",
+        "title": "e.g. Peteco Carabajal \"Bajo la Sombra de un Árbol\"",
+        "trackId": "3qJoxHKIggEiseJWAALdbU"
+      },
+      "elementId": "item879",
+      "href": "https://everynoise.com/engenremap-folkloreargentino.html"
+    }
   ]
 }

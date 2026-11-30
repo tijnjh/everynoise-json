@@ -15,9 +15,44 @@
   },
   "elementId": "item37",
   "href": "https://everynoise.com/artistprofile.html?id=2IlbAc5QeQvOTqCEphDLsJ",
-  "id": "2IlbAc5QeQvOTqCEphDLsJ",
+  "spotifyId": "2IlbAc5QeQvOTqCEphDLsJ",
+  "itunesId": null,
   "genres": [
-    "czechelectronic",
-    "czechexperimental"
+    {
+      "genreName": "czech electronic",
+      "positioning": {
+        "top": 2499,
+        "left": 1028
+      },
+      "style": {
+        "color": "#ae8fa6",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fe9626f64044864669f659ca0622cd9e9ea41710",
+        "title": "e.g. Aid Kid \"Four Track Recorder\"",
+        "trackId": "59Yf9UjEZEwAeeetSIavSB"
+      },
+      "elementId": "item4862",
+      "href": "https://everynoise.com/engenremap-czechelectronic.html"
+    },
+    {
+      "genreName": "czech experimental",
+      "positioning": {
+        "top": 12869,
+        "left": 380
+      },
+      "style": {
+        "color": "#8077ab",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e0a81868a0eb332d6e1eba387dc1c6cdf0e014a5",
+        "title": "e.g. Bols/Slob \"CARBON\"",
+        "trackId": "0T1lwJcoOu4dzIqobgC2xb"
+      },
+      "elementId": "item6202",
+      "href": "https://everynoise.com/engenremap-czechexperimental.html"
+    }
   ]
 }

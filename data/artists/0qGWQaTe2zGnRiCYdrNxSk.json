@@ -15,9 +15,44 @@
   },
   "elementId": "item52",
   "href": "https://everynoise.com/artistprofile.html?id=0qGWQaTe2zGnRiCYdrNxSk",
-  "id": "0qGWQaTe2zGnRiCYdrNxSk",
+  "spotifyId": "0qGWQaTe2zGnRiCYdrNxSk",
+  "itunesId": null,
   "genres": [
-    "swedishmelodeath",
-    "gothenburgmetal"
+    {
+      "genreName": "swedish melodeath",
+      "positioning": {
+        "top": 5839,
+        "left": 158
+      },
+      "style": {
+        "color": "#e9475b",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/958dafa4ee8ad60485dc39b2726ac760b23ae850",
+        "title": "e.g. Nightrage \"Affliction\"",
+        "trackId": "4qYZqA8jZ9etOfvxgawV5D"
+      },
+      "elementId": "item1250",
+      "href": "https://everynoise.com/engenremap-swedishmelodeath.html"
+    },
+    {
+      "genreName": "gothenburg metal",
+      "positioning": {
+        "top": 6432,
+        "left": 194
+      },
+      "style": {
+        "color": "#dd5457",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f4f4e646e4c0d2d5e284730b8eb703b2cfdc8e07",
+        "title": "e.g. In Flames \"Only for the Weak\"",
+        "trackId": "0JBQnLKfLXmlkquabLtAgd"
+      },
+      "elementId": "item1573",
+      "href": "https://everynoise.com/engenremap-gothenburgmetal.html"
+    }
   ]
 }

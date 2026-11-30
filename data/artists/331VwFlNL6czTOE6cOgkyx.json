@@ -15,9 +15,44 @@
   },
   "elementId": "item39",
   "href": "https://everynoise.com/artistprofile.html?id=331VwFlNL6czTOE6cOgkyx",
-  "id": "331VwFlNL6czTOE6cOgkyx",
+  "spotifyId": "331VwFlNL6czTOE6cOgkyx",
+  "itunesId": null,
   "genres": [
-    "scottishmetal",
-    "africanmetal"
+    {
+      "genreName": "scottish metal",
+      "positioning": {
+        "top": 6173,
+        "left": 203
+      },
+      "style": {
+        "color": "#de5448",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/99501090b3d54b8223e3306e1079f7f46017cb36",
+        "title": "e.g. Bleed From Within \"The End of All We Know\"",
+        "trackId": "68ae1LwQdpHhYwPrz7rTdl"
+      },
+      "elementId": "item2548",
+      "href": "https://everynoise.com/engenremap-scottishmetal.html"
+    },
+    {
+      "genreName": "african metal",
+      "positioning": {
+        "top": 6802,
+        "left": 236
+      },
+      "style": {
+        "color": "#d25e59",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/03ac9194ec99bae0552efa0c2567218845b8b3bc",
+        "title": "e.g. Skinflint \"Iron Pierced King\"",
+        "trackId": "3jITCCqckVgCffewSWb9Ku"
+      },
+      "elementId": "item5790",
+      "href": "https://everynoise.com/engenremap-africanmetal.html"
+    }
   ]
 }

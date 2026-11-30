@@ -15,10 +15,62 @@
   },
   "elementId": "item10",
   "href": "https://everynoise.com/artistprofile.html?id=16wnsPfzB98xYLLSJLPh3e",
-  "id": "16wnsPfzB98xYLLSJLPh3e",
+  "spotifyId": "16wnsPfzB98xYLLSJLPh3e",
+  "itunesId": null,
   "genres": [
-    "goregrind",
-    "americangrindcore",
-    "mincecore"
+    {
+      "genreName": "goregrind",
+      "positioning": {
+        "top": 10843,
+        "left": 165
+      },
+      "style": {
+        "color": "#e13390",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ac1aef4ebeb4468ecb1241f646aeef2b6eeea3fc",
+        "title": "e.g. Dead Infection \"From the Anatomical Deeps\"",
+        "trackId": "5zFZWe9jezCSSEeKEr8oGE"
+      },
+      "elementId": "item2803",
+      "href": "https://everynoise.com/engenremap-goregrind.html"
+    },
+    {
+      "genreName": "american grindcore",
+      "positioning": {
+        "top": 11404,
+        "left": 140
+      },
+      "style": {
+        "color": "#e2218f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b691d669ea889a38497805370ec8cb84ce130031",
+        "title": "e.g. Magrudergrind \"Bridge Burner\"",
+        "trackId": "5YTrr1MPoqafEhM0hz12GV"
+      },
+      "elementId": "item3479",
+      "href": "https://everynoise.com/engenremap-americangrindcore.html"
+    },
+    {
+      "genreName": "mincecore",
+      "positioning": {
+        "top": 10953,
+        "left": 214
+      },
+      "style": {
+        "color": "#d9318e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5fad349e769d8ded11fc5a9c1175b3dda7ef41b2",
+        "title": "e.g. Casket Mush \"A HOT MESS OF RADIOACTIVE DECAY\"",
+        "trackId": "5eXsCtNGSFUyjzEDkKlKMx"
+      },
+      "elementId": "item4605",
+      "href": "https://everynoise.com/engenremap-mincecore.html"
+    }
   ]
 }

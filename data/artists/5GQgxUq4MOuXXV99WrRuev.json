@@ -15,9 +15,44 @@
   },
   "elementId": "item105",
   "href": "https://everynoise.com/artistprofile.html?id=5GQgxUq4MOuXXV99WrRuev",
-  "id": "5GQgxUq4MOuXXV99WrRuev",
+  "spotifyId": "5GQgxUq4MOuXXV99WrRuev",
+  "itunesId": null,
   "genres": [
-    "dirtysouthrap",
-    "batonrougerap"
+    {
+      "genreName": "dirty south rap",
+      "positioning": {
+        "top": 5026,
+        "left": 1088
+      },
+      "style": {
+        "color": "#a88603",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fd5772f3ae3cb39081bf578929ebe1e0790f1e8a",
+        "title": "e.g. Lil' Flip \"Sunshine (feat. Lea)\"",
+        "trackId": "4s0o8TJHfX9LLHa0umnOzT"
+      },
+      "elementId": "item207",
+      "href": "https://everynoise.com/engenremap-dirtysouthrap.html"
+    },
+    {
+      "genreName": "baton rouge rap",
+      "positioning": {
+        "top": 5413,
+        "left": 1121
+      },
+      "style": {
+        "color": "#a28f04",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4491a155871f38762e422451f0d19191608703e9",
+        "title": "e.g. Mista Cain \"Rubberband Crazy\"",
+        "trackId": "1Bdcw3UXYjJUNlrJn1ZlJj"
+      },
+      "elementId": "item427",
+      "href": "https://everynoise.com/engenremap-batonrougerap.html"
+    }
   ]
 }

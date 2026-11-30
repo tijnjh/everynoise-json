@@ -15,9 +15,44 @@
   },
   "elementId": "item23",
   "href": "https://everynoise.com/artistprofile.html?id=3gdKEsvYBUHdtLMmECIN4q",
-  "id": "3gdKEsvYBUHdtLMmECIN4q",
+  "spotifyId": "3gdKEsvYBUHdtLMmECIN4q",
+  "itunesId": 294940774,
   "genres": [
-    "sufi",
-    "modernbhajan"
+    {
+      "genreName": "sufi",
+      "positioning": {
+        "top": 12872,
+        "left": 731
+      },
+      "style": {
+        "color": "#9b8010",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/723158708c1b681c5c7e13df9a6e067d0eb1c5b5",
+        "title": "e.g. Abida Parveen \"Chaap Tilak\"",
+        "trackId": "2mVqfKbKGmxVXlVswhlI5T"
+      },
+      "elementId": "item416",
+      "href": "https://everynoise.com/engenremap-sufi.html"
+    },
+    {
+      "genreName": "modern bhajan",
+      "positioning": {
+        "top": 9443,
+        "left": 872
+      },
+      "style": {
+        "color": "#ab850a",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/02c897793413ac36eb5dddbf64185264697920ff",
+        "title": "e.g. Jeetu Sharma \"Har Har Shambhu Shiv Mahadeva\"",
+        "trackId": "0aA3jlllhKSEiXTmGPGSWz"
+      },
+      "elementId": "item600",
+      "href": "https://everynoise.com/engenremap-modernbhajan.html"
+    }
   ]
 }

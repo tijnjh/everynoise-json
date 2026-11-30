@@ -15,9 +15,44 @@
   },
   "elementId": "item12",
   "href": "https://everynoise.com/artistprofile.html?id=4MEBOhO6gz1YCDJHDYTnco",
-  "id": "4MEBOhO6gz1YCDJHDYTnco",
+  "spotifyId": "4MEBOhO6gz1YCDJHDYTnco",
+  "itunesId": 848468003,
   "genres": [
-    "russianheavymetal",
-    "russianpowermetal"
+    {
+      "genreName": "russian heavy metal",
+      "positioning": {
+        "top": 6677,
+        "left": 289
+      },
+      "style": {
+        "color": "#d16813",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/826ceffbaaf2a77edc6a30f79307e1b0655d0c86",
+        "title": "e.g. Гран-Куражъ \"Адреналин\"",
+        "trackId": "0c5ylqDo3d5t0zwBygXPBS"
+      },
+      "elementId": "item4467",
+      "href": "https://everynoise.com/engenremap-russianheavymetal.html"
+    },
+    {
+      "genreName": "russian power metal",
+      "positioning": {
+        "top": 4525,
+        "left": 247
+      },
+      "style": {
+        "color": "#db6518",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/853631e7bc241b88b1ce9de086cb4d6879d371d8",
+        "title": "e.g. Харизма \"Брат мой\"",
+        "trackId": "0a4UwXKsgcXiKGCdOnjvAS"
+      },
+      "elementId": "item5473",
+      "href": "https://everynoise.com/engenremap-russianpowermetal.html"
+    }
   ]
 }

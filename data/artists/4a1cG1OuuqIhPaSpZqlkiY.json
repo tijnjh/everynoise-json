@@ -15,9 +15,44 @@
   },
   "elementId": "item42",
   "href": "https://everynoise.com/artistprofile.html?id=4a1cG1OuuqIhPaSpZqlkiY",
-  "id": "4a1cG1OuuqIhPaSpZqlkiY",
+  "spotifyId": "4a1cG1OuuqIhPaSpZqlkiY",
+  "itunesId": null,
   "genres": [
-    "russianmetalcore",
-    "russianhardcore"
+    {
+      "genreName": "russian metalcore",
+      "positioning": {
+        "top": 4471,
+        "left": 234
+      },
+      "style": {
+        "color": "#e65a32",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ba60aec68f2f92ef6641e0ab7a901908afb6d28e",
+        "title": "e.g. Ауткаст \"Smack My Bitch Up\"",
+        "trackId": "5MmNRU4J5GzSkqUWHPtfYk"
+      },
+      "elementId": "item2748",
+      "href": "https://everynoise.com/engenremap-russianmetalcore.html"
+    },
+    {
+      "genreName": "russian hardcore",
+      "positioning": {
+        "top": 8086,
+        "left": 275
+      },
+      "style": {
+        "color": "#e25332",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/05d9f3c6e4edd8532b85d1326f045b85f89fae13",
+        "title": "e.g. Partybreaker \"Очищение\"",
+        "trackId": "5aRdDRdGxsOTQMe4jgbtXw"
+      },
+      "elementId": "item5233",
+      "href": "https://everynoise.com/engenremap-russianhardcore.html"
+    }
   ]
 }

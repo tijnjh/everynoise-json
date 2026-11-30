@@ -15,9 +15,44 @@
   },
   "elementId": "item123",
   "href": "https://everynoise.com/artistprofile.html?id=3exGnuoiaZSpaKaNSwq4i7",
-  "id": "3exGnuoiaZSpaKaNSwq4i7",
+  "spotifyId": "3exGnuoiaZSpaKaNSwq4i7",
+  "itunesId": null,
   "genres": [
-    "spanishnoisepop",
-    "spanishpsychedelicrock"
+    {
+      "genreName": "spanish noise pop",
+      "positioning": {
+        "top": 6506,
+        "left": 358
+      },
+      "style": {
+        "color": "#b87a4d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4c1cd5dac5c3c78853609d8ba80d2e12a3198185",
+        "title": "e.g. Futuro Terror \"Precipicio\"",
+        "trackId": "1O6fKxHKp0JWl5zcvnlPQK"
+      },
+      "elementId": "item3251",
+      "href": "https://everynoise.com/engenremap-spanishnoisepop.html"
+    },
+    {
+      "genreName": "spanish psychedelic rock",
+      "positioning": {
+        "top": 9983,
+        "left": 308
+      },
+      "style": {
+        "color": "#b37b64",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/490fdd06acd0038df41dacd4bd2cdd5fc316e64e",
+        "title": "e.g. Los Estanques \"Tu Pelo de Flores\"",
+        "trackId": "6346LOiPOPSckjqe25cu4O"
+      },
+      "elementId": "item5569",
+      "href": "https://everynoise.com/engenremap-spanishpsychedelicrock.html"
+    }
   ]
 }

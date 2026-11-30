@@ -15,9 +15,44 @@
   },
   "elementId": "item71",
   "href": "https://everynoise.com/artistprofile.html?id=4tl4PiwT9jVjLfGCpJC8Ul",
-  "id": "4tl4PiwT9jVjLfGCpJC8Ul",
+  "spotifyId": "4tl4PiwT9jVjLfGCpJC8Ul",
+  "itunesId": null,
   "genres": [
-    "ballroom",
-    "mansorchestra"
+    {
+      "genreName": "ballroom",
+      "positioning": {
+        "top": 12820,
+        "left": 716
+      },
+      "style": {
+        "color": "#73947e",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3581b8b91d20fa87eb5003e13a907587aaec403d",
+        "title": "e.g. Tony Evans and His Orchestra \"Spanish Gypsy Dance - Paso Doble\"",
+        "trackId": "0mwCuuRz3IVfCHiNJx9IE0"
+      },
+      "elementId": "item2605",
+      "href": "https://everynoise.com/engenremap-ballroom.html"
+    },
+    {
+      "genreName": "man's orchestra",
+      "positioning": {
+        "top": 18819,
+        "left": 689
+      },
+      "style": {
+        "color": "#568981",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/72ecc3e688c150592f2fa303e68b0f6741b91b23",
+        "title": "e.g. Percy Faith & His Orchestra \"Rags to Riches\"",
+        "trackId": "5fyquqvQv2slhc5AqzhCWf"
+      },
+      "elementId": "item2828",
+      "href": "https://everynoise.com/engenremap-mansorchestra.html"
+    }
   ]
 }

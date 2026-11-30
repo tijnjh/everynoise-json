@@ -15,9 +15,44 @@
   },
   "elementId": "item27",
   "href": "https://everynoise.com/artistprofile.html?id=3RIwThOfBBYB685NgUUGP4",
-  "id": "3RIwThOfBBYB685NgUUGP4",
+  "spotifyId": "3RIwThOfBBYB685NgUUGP4",
+  "itunesId": null,
   "genres": [
-    "neocrust",
-    "dbeat"
+    {
+      "genreName": "neo-crust",
+      "positioning": {
+        "top": 10612,
+        "left": 117
+      },
+      "style": {
+        "color": "#d24b8b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3d98c49b5a513c22c47025bdb440cde666fd0f91",
+        "title": "e.g. Alpinist \"Abgerichtet\"",
+        "trackId": "0OdVVg7hW9CBTwYGJnZY3S"
+      },
+      "elementId": "item4480",
+      "href": "https://everynoise.com/engenremap-neocrust.html"
+    },
+    {
+      "genreName": "d-beat",
+      "positioning": {
+        "top": 10587,
+        "left": 76
+      },
+      "style": {
+        "color": "#e82c6a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a296dd80a3285eb1bc23d8b1043f46b2bd77963c",
+        "title": "e.g. Warcollapse \"Stoner punk\"",
+        "trackId": "2tgfRQEMYoz3xz7CMUN9j0"
+      },
+      "elementId": "item4673",
+      "href": "https://everynoise.com/engenremap-dbeat.html"
+    }
   ]
 }

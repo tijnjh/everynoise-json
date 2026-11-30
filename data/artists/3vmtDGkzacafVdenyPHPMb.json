@@ -15,9 +15,44 @@
   },
   "elementId": "item17",
   "href": "https://everynoise.com/artistprofile.html?id=3vmtDGkzacafVdenyPHPMb",
-  "id": "3vmtDGkzacafVdenyPHPMb",
+  "spotifyId": "3vmtDGkzacafVdenyPHPMb",
+  "itunesId": null,
   "genres": [
-    "britishsoundtrack",
-    "theme"
+    {
+      "genreName": "british soundtrack",
+      "positioning": {
+        "top": 16598,
+        "left": 266
+      },
+      "style": {
+        "color": "#409ec1",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5a2b99a8876a41c334c35755c45d3267b0ebeb93",
+        "title": "e.g. Ilan Eshkeri \"47 Ronin\"",
+        "trackId": "6IhwFQi9EeKCTlqBRAEftl"
+      },
+      "elementId": "item730",
+      "href": "https://everynoise.com/engenremap-britishsoundtrack.html"
+    },
+    {
+      "genreName": "theme",
+      "positioning": {
+        "top": 14019,
+        "left": 422
+      },
+      "style": {
+        "color": "#678c83",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/90b4dfb012aaaebaa1a08804a5eca952f6a5670e",
+        "title": "e.g. Peter Howell \"Doctor Who - Opening Theme (The Five Doctors Special Edition)\"",
+        "trackId": "6kHIAel3DadbEVFna82BW2"
+      },
+      "elementId": "item1649",
+      "href": "https://everynoise.com/engenremap-theme.html"
+    }
   ]
 }

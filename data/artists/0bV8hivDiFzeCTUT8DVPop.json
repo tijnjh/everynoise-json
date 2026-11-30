@@ -15,9 +15,44 @@
   },
   "elementId": "item123",
   "href": "https://everynoise.com/artistprofile.html?id=0bV8hivDiFzeCTUT8DVPop",
-  "id": "0bV8hivDiFzeCTUT8DVPop",
+  "spotifyId": "0bV8hivDiFzeCTUT8DVPop",
+  "itunesId": null,
   "genres": [
-    "anthememo",
-    "miamiindie"
+    {
+      "genreName": "anthem emo",
+      "positioning": {
+        "top": 4713,
+        "left": 279
+      },
+      "style": {
+        "color": "#d0680b",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/77b3b2be8104d6fae4fdb0767a8a2a127841b8c1",
+        "title": "e.g. Homesafe \"Permanent Resolution\"",
+        "trackId": "0s5m3QC7n1nOfthZkdm4fU"
+      },
+      "elementId": "item1162",
+      "href": "https://everynoise.com/engenremap-anthememo.html"
+    },
+    {
+      "genreName": "miami indie",
+      "positioning": {
+        "top": 7299,
+        "left": 490
+      },
+      "style": {
+        "color": "#ad7b29",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5fee79180a42cde9bb484edbe5a26379a4a05470",
+        "title": "e.g. Cannibal Kids \"Troubled Mind\"",
+        "trackId": "1RbdVGt8TF9ovqhTOUO6MG"
+      },
+      "elementId": "item3043",
+      "href": "https://everynoise.com/engenremap-miamiindie.html"
+    }
   ]
 }

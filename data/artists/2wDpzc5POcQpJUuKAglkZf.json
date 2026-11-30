@@ -15,9 +15,44 @@
   },
   "elementId": "item103",
   "href": "https://everynoise.com/artistprofile.html?id=2wDpzc5POcQpJUuKAglkZf",
-  "id": "2wDpzc5POcQpJUuKAglkZf",
+  "spotifyId": "2wDpzc5POcQpJUuKAglkZf",
+  "itunesId": null,
   "genres": [
-    "darkcabaret",
-    "pirate"
+    {
+      "genreName": "dark cabaret",
+      "positioning": {
+        "top": 12697,
+        "left": 549
+      },
+      "style": {
+        "color": "#8e8425",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/591e376d8314c466986f5f681c9176e094ea5df9",
+        "title": "e.g. Humanwine \"Rivolta Silenziosa\"",
+        "trackId": "6MVpKpsxKiZHtO1bIV6t7H"
+      },
+      "elementId": "item1789",
+      "href": "https://everynoise.com/engenremap-darkcabaret.html"
+    },
+    {
+      "genreName": "pirate",
+      "positioning": {
+        "top": 8013,
+        "left": 412
+      },
+      "style": {
+        "color": "#cd5e18",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b3b411f151908706670a03cf5f6d6ae2e9d9ce01",
+        "title": "e.g. Stormfrun \"On The Sea of Thieves\"",
+        "trackId": "4WCHJ2K2xQ99Mb8h42k7RL"
+      },
+      "elementId": "item2212",
+      "href": "https://everynoise.com/engenremap-pirate.html"
+    }
   ]
 }

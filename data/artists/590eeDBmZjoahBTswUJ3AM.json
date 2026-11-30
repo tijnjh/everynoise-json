@@ -15,9 +15,44 @@
   },
   "elementId": "item15",
   "href": "https://everynoise.com/artistprofile.html?id=590eeDBmZjoahBTswUJ3AM",
-  "id": "590eeDBmZjoahBTswUJ3AM",
+  "spotifyId": "590eeDBmZjoahBTswUJ3AM",
+  "itunesId": 1341840772,
   "genres": [
-    "comedyrap",
-    "australiancomedy"
+    {
+      "genreName": "comedy rap",
+      "positioning": {
+        "top": 7228,
+        "left": 1135
+      },
+      "style": {
+        "color": "#9a7b0c",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f81d737dc34409653a189478eedc09138b0a62e8",
+        "title": "e.g. Jon Lajoie \"Everyday Normal Guy 2\"",
+        "trackId": "2hhFpD32iXUd4GaCu6T4wn"
+      },
+      "elementId": "item1617",
+      "href": "https://everynoise.com/engenremap-comedyrap.html"
+    },
+    {
+      "genreName": "australian comedy",
+      "positioning": {
+        "top": 15693,
+        "left": 990
+      },
+      "style": {
+        "color": "#a0630c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c746f212eb1bdc676e376f07d69339048455081b",
+        "title": "e.g. Carl Barron \"Burps and Farts (Jfl 2000)\"",
+        "trackId": "0snTPp0nuRRb0Z0D2EVWfJ"
+      },
+      "elementId": "item4373",
+      "href": "https://everynoise.com/engenremap-australiancomedy.html"
+    }
   ]
 }

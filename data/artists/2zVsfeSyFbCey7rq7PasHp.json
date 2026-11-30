@@ -15,9 +15,44 @@
   },
   "elementId": "item220",
   "href": "https://everynoise.com/artistprofile.html?id=2zVsfeSyFbCey7rq7PasHp",
-  "id": "2zVsfeSyFbCey7rq7PasHp",
+  "spotifyId": "2zVsfeSyFbCey7rq7PasHp",
+  "itunesId": null,
   "genres": [
-    "newwavepop",
-    "divahouse"
+    {
+      "genreName": "new wave pop",
+      "positioning": {
+        "top": 5552,
+        "left": 705
+      },
+      "style": {
+        "color": "#ab7d14",
+        "fontSize": "115%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/14bab659cdd73644ed4dbe48409c370fd1b587a9",
+        "title": "e.g. Belinda Carlisle \"Heaven Is A Place On Earth - Promo 7\" Edit\"",
+        "trackId": "3EvpaRZkKWxsgDIO2zMH7g"
+      },
+      "elementId": "item61",
+      "href": "https://everynoise.com/engenremap-newwavepop.html"
+    },
+    {
+      "genreName": "diva house",
+      "positioning": {
+        "top": 1492,
+        "left": 1073
+      },
+      "style": {
+        "color": "#c57b40",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8c65fff6dc6d63e9e94e37e4de8ccf76faaa5a32",
+        "title": "e.g. Rozalla \"Everybody's Free (To Feel Good)\"",
+        "trackId": "1PrlCxehcEi0KvIwKzJuOl"
+      },
+      "elementId": "item882",
+      "href": "https://everynoise.com/engenremap-divahouse.html"
+    }
   ]
 }

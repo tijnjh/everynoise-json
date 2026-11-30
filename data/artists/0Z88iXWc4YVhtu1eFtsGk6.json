@@ -15,10 +15,62 @@
   },
   "elementId": "item17",
   "href": "https://everynoise.com/artistprofile.html?id=0Z88iXWc4YVhtu1eFtsGk6",
-  "id": "0Z88iXWc4YVhtu1eFtsGk6",
+  "spotifyId": "0Z88iXWc4YVhtu1eFtsGk6",
+  "itunesId": null,
   "genres": [
-    "christianrock",
-    "christianmetal",
-    "christianmetalcore"
+    {
+      "genreName": "christian rock",
+      "positioning": {
+        "top": 3899,
+        "left": 287
+      },
+      "style": {
+        "color": "#d26a10",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7dfd9d09f5dddf8da5764ace4a31e2cbe3cde465",
+        "title": "e.g. As We Ascend \"Tell Me\"",
+        "trackId": "0681lQWtB4ZP2n8YAxGqaZ"
+      },
+      "elementId": "item561",
+      "href": "https://everynoise.com/engenremap-christianrock.html"
+    },
+    {
+      "genreName": "christian metal",
+      "positioning": {
+        "top": 6840,
+        "left": 287
+      },
+      "style": {
+        "color": "#d35d28",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0f138881208d9a1faf50c8e7b9a7f35058dbcfbb",
+        "title": "e.g. Sacred Warrior \"Stay Away From Evil\"",
+        "trackId": "3n4gsx2dtfNTpIGsDLQxdz"
+      },
+      "elementId": "item1397",
+      "href": "https://everynoise.com/engenremap-christianmetal.html"
+    },
+    {
+      "genreName": "christian metalcore",
+      "positioning": {
+        "top": 6223,
+        "left": 194
+      },
+      "style": {
+        "color": "#e3532f",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8472bfdf32a0c242a889ad74721800e09bf43496",
+        "title": "e.g. Mouth of the South \"Epilogue\"",
+        "trackId": "6PRmLO3LSspoGmfHbqBVqG"
+      },
+      "elementId": "item1567",
+      "href": "https://everynoise.com/engenremap-christianmetalcore.html"
+    }
   ]
 }

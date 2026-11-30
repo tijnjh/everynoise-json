@@ -15,9 +15,44 @@
   },
   "elementId": "item55",
   "href": "https://everynoise.com/artistprofile.html?id=67zNyFidysyNBQe8P1suYk",
-  "id": "67zNyFidysyNBQe8P1suYk",
+  "spotifyId": "67zNyFidysyNBQe8P1suYk",
+  "itunesId": 1451100714,
   "genres": [
-    "postblackmetal",
-    "finnishdoommetal"
+    {
+      "genreName": "post-black metal",
+      "positioning": {
+        "top": 10624,
+        "left": 50
+      },
+      "style": {
+        "color": "#b753b3",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/31a5b000a36543b48101654969a6b5dc33872f45",
+        "title": "e.g. Unreqvited \"The Autumn Fire\"",
+        "trackId": "1CozvCK8fTsXnI4M30dEUe"
+      },
+      "elementId": "item3191",
+      "href": "https://everynoise.com/engenremap-postblackmetal.html"
+    },
+    {
+      "genreName": "finnish doom metal",
+      "positioning": {
+        "top": 9969,
+        "left": 124
+      },
+      "style": {
+        "color": "#b17470",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c965339fc81b314fa8ab983cbf3e7516300f3442",
+        "title": "e.g. Red Moon Architect \"Dethrone the darkness\"",
+        "trackId": "2WDWSa9NosWxgZaFsys4m5"
+      },
+      "elementId": "item4530",
+      "href": "https://everynoise.com/engenremap-finnishdoommetal.html"
+    }
   ]
 }

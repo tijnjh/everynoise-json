@@ -15,9 +15,44 @@
   },
   "elementId": "item127",
   "href": "https://everynoise.com/artistprofile.html?id=0nUK4d6NVWQ3thOFPfo1I5",
-  "id": "0nUK4d6NVWQ3thOFPfo1I5",
+  "spotifyId": "0nUK4d6NVWQ3thOFPfo1I5",
+  "itunesId": null,
   "genres": [
-    "tolkienmetal",
-    "dungeonsynth"
+    {
+      "genreName": "tolkien metal",
+      "positioning": {
+        "top": 8074,
+        "left": 142
+      },
+      "style": {
+        "color": "#cf5666",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/21199322e9e7fa6f32d695e925002b4bd0390b83",
+        "title": "e.g. Emyn Muil \"Turin Son of Hurin\"",
+        "trackId": "7L35B0BIyyiMBAUDkifqUX"
+      },
+      "elementId": "item2058",
+      "href": "https://everynoise.com/engenremap-tolkienmetal.html"
+    },
+    {
+      "genreName": "dungeon synth",
+      "positioning": {
+        "top": 13267,
+        "left": 145
+      },
+      "style": {
+        "color": "#6e86c2",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d2b61c369dea027de776f2e6856892ee0749912d",
+        "title": "e.g. Draped in Shadows \"Arrival of the Hunted\"",
+        "trackId": "6Xm95TTEJABNspohluk20m"
+      },
+      "elementId": "item2790",
+      "href": "https://everynoise.com/engenremap-dungeonsynth.html"
+    }
   ]
 }

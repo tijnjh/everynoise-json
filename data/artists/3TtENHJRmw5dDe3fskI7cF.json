@@ -15,9 +15,44 @@
   },
   "elementId": "item147",
   "href": "https://everynoise.com/artistprofile.html?id=3TtENHJRmw5dDe3fskI7cF",
-  "id": "3TtENHJRmw5dDe3fskI7cF",
+  "spotifyId": "3TtENHJRmw5dDe3fskI7cF",
+  "itunesId": null,
   "genres": [
-    "classical",
-    "germanbaroque"
+    {
+      "genreName": "classical",
+      "positioning": {
+        "top": 21730,
+        "left": 380
+      },
+      "style": {
+        "color": "#24a193",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/13025c200f29b51f981e9821274b18090cd7d2d0",
+        "title": "e.g. Richard Strauss \"Morgen, Op. 27 No. 4 (Arr. Reger for Piano)\"",
+        "trackId": "1YHB1xwXPgCkuGjQ0prNdb"
+      },
+      "elementId": "item151",
+      "href": "https://everynoise.com/engenremap-classical.html"
+    },
+    {
+      "genreName": "german baroque",
+      "positioning": {
+        "top": 20702,
+        "left": 406
+      },
+      "style": {
+        "color": "#2ca488",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/18c61a61ce430b63c4797ca74039c3a06f7628c7",
+        "title": "e.g. Johann Gottlieb Graun \"Concerto a violono e viola da gamba in C Minor, GraunWV A:XIII:3: III. Allegro\"",
+        "trackId": "4jLINyOktrkrajW6xBk1Yu"
+      },
+      "elementId": "item726",
+      "href": "https://everynoise.com/engenremap-germanbaroque.html"
+    }
   ]
 }

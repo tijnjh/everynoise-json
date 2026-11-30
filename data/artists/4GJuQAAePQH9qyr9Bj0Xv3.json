@@ -15,10 +15,62 @@
   },
   "elementId": "item35",
   "href": "https://everynoise.com/artistprofile.html?id=4GJuQAAePQH9qyr9Bj0Xv3",
-  "id": "4GJuQAAePQH9qyr9Bj0Xv3",
+  "spotifyId": "4GJuQAAePQH9qyr9Bj0Xv3",
+  "itunesId": null,
   "genres": [
-    "anadolurock",
-    "turkishpsych",
-    "classicturkishpop"
+    {
+      "genreName": "anadolu rock",
+      "positioning": {
+        "top": 13145,
+        "left": 581
+      },
+      "style": {
+        "color": "#8c8625",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2037b53244a818430bd8d79c03e44e81b83b2f1b",
+        "title": "e.g. Moğollar \"Dinleyiverin Gari\"",
+        "trackId": "2t1hlABjJWI9oiEdpCPWkv"
+      },
+      "elementId": "item826",
+      "href": "https://everynoise.com/engenremap-anadolurock.html"
+    },
+    {
+      "genreName": "turkish psych",
+      "positioning": {
+        "top": 14241,
+        "left": 659
+      },
+      "style": {
+        "color": "#8d8523",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/74f69159e122c895ea0facb070996dd205221f40",
+        "title": "e.g. Selçuk Alagöz \"Malabadi Köprüsü\"",
+        "trackId": "06kKzXzzIuE6uteIJ2PFHB"
+      },
+      "elementId": "item1276",
+      "href": "https://everynoise.com/engenremap-turkishpsych.html"
+    },
+    {
+      "genreName": "classic turkish pop",
+      "positioning": {
+        "top": 15324,
+        "left": 581
+      },
+      "style": {
+        "color": "#808a0e",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2e0e5e48cde9048675e54b4440029774a29fd179",
+        "title": "e.g. Rezzan Yücel \"Bu Gece\"",
+        "trackId": "6FfxuCfXOtwb2HMKWrDunF"
+      },
+      "elementId": "item1436",
+      "href": "https://everynoise.com/engenremap-classicturkishpop.html"
+    }
   ]
 }

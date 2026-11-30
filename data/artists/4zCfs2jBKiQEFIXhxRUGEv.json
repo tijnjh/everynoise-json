@@ -15,11 +15,80 @@
   },
   "elementId": "item169",
   "href": "https://everynoise.com/artistprofile.html?id=4zCfs2jBKiQEFIXhxRUGEv",
-  "id": "4zCfs2jBKiQEFIXhxRUGEv",
+  "spotifyId": "4zCfs2jBKiQEFIXhxRUGEv",
+  "itunesId": null,
   "genres": [
-    "arabpop",
-    "egyptianpop",
-    "egyptianalternative",
-    "arabalternative"
+    {
+      "genreName": "arab pop",
+      "positioning": {
+        "top": 9599,
+        "left": 746
+      },
+      "style": {
+        "color": "#a48108",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3dc6f08b070c42fb3bc6a769fbbd324452c0cc62",
+        "title": "e.g. Ramy Ayach \"قصة حب - نسخة شرقي\"",
+        "trackId": "6ojYumgu8f7i15xshyg6Bj"
+      },
+      "elementId": "item403",
+      "href": "https://everynoise.com/engenremap-arabpop.html"
+    },
+    {
+      "genreName": "egyptian pop",
+      "positioning": {
+        "top": 7285,
+        "left": 858
+      },
+      "style": {
+        "color": "#a78406",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/84a4ef3db8f370fc815fcce53d99b3d84c244328",
+        "title": "e.g. Medhat Saleh \"El Pelyatshow\"",
+        "trackId": "5gRYe8mS7Ajv2RzACrrt2U"
+      },
+      "elementId": "item498",
+      "href": "https://everynoise.com/engenremap-egyptianpop.html"
+    },
+    {
+      "genreName": "egyptian alternative",
+      "positioning": {
+        "top": 9969,
+        "left": 705
+      },
+      "style": {
+        "color": "#8e8e1d",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0bb8c8773b2ebce5dbd45c13c7a7c48921579ff8",
+        "title": "e.g. Dina El Wedidi \"El Koun\"",
+        "trackId": "3GoBo3IeBnqaRZWMieW5xo"
+      },
+      "elementId": "item1410",
+      "href": "https://everynoise.com/engenremap-egyptianalternative.html"
+    },
+    {
+      "genreName": "arab alternative",
+      "positioning": {
+        "top": 10387,
+        "left": 739
+      },
+      "style": {
+        "color": "#84942b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/91ca539f44aed8ef4dbfcf4fdc67f65671af88a5",
+        "title": "e.g. El Far3i \"Tghayarti\"",
+        "trackId": "2UCflIlO6RFX1cIfuu2pmR"
+      },
+      "elementId": "item1769",
+      "href": "https://everynoise.com/engenremap-arabalternative.html"
+    }
   ]
 }

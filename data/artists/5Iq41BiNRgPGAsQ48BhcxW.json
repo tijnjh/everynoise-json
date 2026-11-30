@@ -15,10 +15,62 @@
   },
   "elementId": "item108",
   "href": "https://everynoise.com/artistprofile.html?id=5Iq41BiNRgPGAsQ48BhcxW",
-  "id": "5Iq41BiNRgPGAsQ48BhcxW",
+  "spotifyId": "5Iq41BiNRgPGAsQ48BhcxW",
+  "itunesId": null,
   "genres": [
-    "norskeviser",
-    "tronderskmusikk",
-    "trondheimindie"
+    {
+      "genreName": "norske viser",
+      "positioning": {
+        "top": 15159,
+        "left": 741
+      },
+      "style": {
+        "color": "#5e9a0f",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9c598c6e1754a9f85c1e138baea99cdba6aeefab",
+        "title": "e.g. Anne Grete Preus \"Når himmelen faller ned\"",
+        "trackId": "5aasUgkPxYhqKcxmNLotmH"
+      },
+      "elementId": "item2390",
+      "href": "https://everynoise.com/engenremap-norskeviser.html"
+    },
+    {
+      "genreName": "trondersk musikk",
+      "positioning": {
+        "top": 8436,
+        "left": 604
+      },
+      "style": {
+        "color": "#9e8807",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ac5709fcace49f12caccd130248cb359c2e361a4",
+        "title": "e.g. Sie Gubba \"Fjellrypa\"",
+        "trackId": "6QuPjdfyg00PzmuyHu3NHd"
+      },
+      "elementId": "item3090",
+      "href": "https://everynoise.com/engenremap-tronderskmusikk.html"
+    },
+    {
+      "genreName": "trondheim indie",
+      "positioning": {
+        "top": 9896,
+        "left": 408
+      },
+      "style": {
+        "color": "#988839",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/97e31bfbb374f8de2293796cd2815e43324db931",
+        "title": "e.g. Combos \"Platypus Boys\"",
+        "trackId": "6Xbx1cLT978tRRvf2wvkWb"
+      },
+      "elementId": "item5341",
+      "href": "https://everynoise.com/engenremap-trondheimindie.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item98",
   "href": "https://everynoise.com/artistprofile.html?id=74JDqXHi679zwhaNXAbnHF",
-  "id": "74JDqXHi679zwhaNXAbnHF",
+  "spotifyId": "74JDqXHi679zwhaNXAbnHF",
+  "itunesId": null,
   "genres": [
-    "braziliandeathmetal",
-    "metalpernambucano"
+    {
+      "genreName": "brazilian death metal",
+      "positioning": {
+        "top": 10733,
+        "left": 165
+      },
+      "style": {
+        "color": "#e93967",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ed4dbeeb769027b4afb0147df0df57a1e21af257",
+        "title": "e.g. Funeratus \"Accept the Death\"",
+        "trackId": "5hKKI9omQWQoO767XnXN8L"
+      },
+      "elementId": "item4630",
+      "href": "https://everynoise.com/engenremap-braziliandeathmetal.html"
+    },
+    {
+      "genreName": "metal pernambucano",
+      "positioning": {
+        "top": 8285,
+        "left": 234
+      },
+      "style": {
+        "color": "#dc5056",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/839d21f495582de69e3d9b97cb503f4762649cc9",
+        "title": "e.g. Cangaço \"Bombardeio no Ceará\"",
+        "trackId": "6Ucocd5jHduGhBofocRAgy"
+      },
+      "elementId": "item6200",
+      "href": "https://everynoise.com/engenremap-metalpernambucano.html"
+    }
   ]
 }

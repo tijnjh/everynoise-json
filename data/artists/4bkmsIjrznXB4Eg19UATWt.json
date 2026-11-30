@@ -15,10 +15,62 @@
   },
   "elementId": "item195",
   "href": "https://everynoise.com/artistprofile.html?id=4bkmsIjrznXB4Eg19UATWt",
-  "id": "4bkmsIjrznXB4Eg19UATWt",
+  "spotifyId": "4bkmsIjrznXB4Eg19UATWt",
+  "itunesId": 60662139,
   "genres": [
-    "classicswedishpop",
-    "nordicfolk",
-    "gotlandskmusik"
+    {
+      "genreName": "classic swedish pop",
+      "positioning": {
+        "top": 11193,
+        "left": 686
+      },
+      "style": {
+        "color": "#8f8809",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/82fd5159ca860623c820b252b2643087a4b4adf2",
+        "title": "e.g. Marie Fredriksson \"Ännu doftar kärlek\"",
+        "trackId": "2cvgUpzXjHLtoE6P8SccL6"
+      },
+      "elementId": "item538",
+      "href": "https://everynoise.com/engenremap-classicswedishpop.html"
+    },
+    {
+      "genreName": "nordic folk",
+      "positioning": {
+        "top": 15196,
+        "left": 469
+      },
+      "style": {
+        "color": "#629c40",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e9271e9f2b81bba62d234fece60114f9aba5c8e8",
+        "title": "e.g. Hedningarna \"Räven\"",
+        "trackId": "1tzL0ZN9RGFPROrFikLVZk"
+      },
+      "elementId": "item2754",
+      "href": "https://everynoise.com/engenremap-nordicfolk.html"
+    },
+    {
+      "genreName": "gotlandsk musik",
+      "positioning": {
+        "top": 14451,
+        "left": 540
+      },
+      "style": {
+        "color": "#709230",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0b23cc0d4d4f26de1f4ef4681c1c26563b14a6f8",
+        "title": "e.g. Clara Klingenström \"Kan nått fint få hända sen\"",
+        "trackId": "0QLmMEaOJKgLy1D6ICVNzF"
+      },
+      "elementId": "item4910",
+      "href": "https://everynoise.com/engenremap-gotlandskmusik.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item100",
   "href": "https://everynoise.com/artistprofile.html?id=1HUxnYqFl7eRx3JqD2iEiF",
-  "id": "1HUxnYqFl7eRx3JqD2iEiF",
+  "spotifyId": "1HUxnYqFl7eRx3JqD2iEiF",
+  "itunesId": null,
   "genres": [
-    "sacramentoindie",
-    "bayareaindie"
+    {
+      "genreName": "sacramento indie",
+      "positioning": {
+        "top": 8321,
+        "left": 406
+      },
+      "style": {
+        "color": "#b77431",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d0fca1a516d07cea609f8f259faf940af456cdfa",
+        "title": "e.g. Deftones \"Change (In the House of Flies)\"",
+        "trackId": "51c94ac31swyDQj9B3Lzs3"
+      },
+      "elementId": "item565",
+      "href": "https://everynoise.com/engenremap-sacramentoindie.html"
+    },
+    {
+      "genreName": "bay area indie",
+      "positioning": {
+        "top": 11502,
+        "left": 484
+      },
+      "style": {
+        "color": "#a17f3a",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6a2aab5e4da1103bbc03aaa541a4313b3949eaeb",
+        "title": "e.g. Ty Segall \"My Lady's On Fire\"",
+        "trackId": "5EbTamOuKNYlEsOUGc51kE"
+      },
+      "elementId": "item1709",
+      "href": "https://everynoise.com/engenremap-bayareaindie.html"
+    }
   ]
 }

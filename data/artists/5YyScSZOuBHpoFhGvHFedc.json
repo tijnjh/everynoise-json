@@ -15,10 +15,62 @@
   },
   "elementId": "item64",
   "href": "https://everynoise.com/artistprofile.html?id=5YyScSZOuBHpoFhGvHFedc",
-  "id": "5YyScSZOuBHpoFhGvHFedc",
+  "spotifyId": "5YyScSZOuBHpoFhGvHFedc",
+  "itunesId": null,
   "genres": [
-    "latinrock",
-    "spanishpop",
-    "punkurbano"
+    {
+      "genreName": "latin rock",
+      "positioning": {
+        "top": 5289,
+        "left": 711
+      },
+      "style": {
+        "color": "#b28212",
+        "fontSize": "113%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a5c1c6d54c02805228618fb5cf7496b6475086c9",
+        "title": "e.g. Los Fabulosos Cadillacs \"Vasos Vacíos - Remasterizado 2008\"",
+        "trackId": "198qSChSMQFuSimdeeY9gK"
+      },
+      "elementId": "item83",
+      "href": "https://everynoise.com/engenremap-latinrock.html"
+    },
+    {
+      "genreName": "spanish pop",
+      "positioning": {
+        "top": 6665,
+        "left": 758
+      },
+      "style": {
+        "color": "#b58405",
+        "fontSize": "111%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/73b5ecb7b405bb04a7add957841a43022d4bf9aa",
+        "title": "e.g. El Canto Del Loco \"Zapatillas\"",
+        "trackId": "42VgiRyg0YjtRVLiPFNxPJ"
+      },
+      "elementId": "item113",
+      "href": "https://everynoise.com/engenremap-spanishpop.html"
+    },
+    {
+      "genreName": "punk urbano",
+      "positioning": {
+        "top": 5386,
+        "left": 396
+      },
+      "style": {
+        "color": "#db6509",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/413448221058800679ea4cfbafefe415adaa4d80",
+        "title": "e.g. Los Reconoces \"La Risa\"",
+        "trackId": "7A1jIoB4KKIeN4gCQEPcsO"
+      },
+      "elementId": "item1465",
+      "href": "https://everynoise.com/engenremap-punkurbano.html"
+    }
   ]
 }

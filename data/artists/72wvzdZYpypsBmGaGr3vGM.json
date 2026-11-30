@@ -15,9 +15,44 @@
   },
   "elementId": "item139",
   "href": "https://everynoise.com/artistprofile.html?id=72wvzdZYpypsBmGaGr3vGM",
-  "id": "72wvzdZYpypsBmGaGr3vGM",
+  "spotifyId": "72wvzdZYpypsBmGaGr3vGM",
+  "itunesId": null,
   "genres": [
-    "whitenoise",
-    "sound"
+    {
+      "genreName": "white noise",
+      "positioning": {
+        "top": 17985,
+        "left": 0
+      },
+      "style": {
+        "color": "#6e00c7",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/33a9df76283fb2b0ef8a43cdb5acd77b3cd8f803",
+        "title": "e.g. Fizzonaut \"Scandinavian Air\"",
+        "trackId": "7c0H5pm4XvkhYyyxk4Ifm3"
+      },
+      "elementId": "item189",
+      "href": "https://everynoise.com/engenremap-whitenoise.html"
+    },
+    {
+      "genreName": "sound",
+      "positioning": {
+        "top": 16832,
+        "left": 52
+      },
+      "style": {
+        "color": "#bd00cc",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/60da6bfd9b36ea81c5f064e4896c527d20aacfca",
+        "title": "e.g. Brain Timbre \"Open Window Thunder Sounds\"",
+        "trackId": "3ytxs8kECXDfZP8PyrnpR7"
+      },
+      "elementId": "item961",
+      "href": "https://everynoise.com/engenremap-sound.html"
+    }
   ]
 }

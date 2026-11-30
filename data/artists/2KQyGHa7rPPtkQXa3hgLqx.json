@@ -15,9 +15,44 @@
   },
   "elementId": "item10",
   "href": "https://everynoise.com/artistprofile.html?id=2KQyGHa7rPPtkQXa3hgLqx",
-  "id": "2KQyGHa7rPPtkQXa3hgLqx",
+  "spotifyId": "2KQyGHa7rPPtkQXa3hgLqx",
+  "itunesId": null,
   "genres": [
-    "bolobeduhouse",
-    "sepedipop"
+    {
+      "genreName": "bolobedu house",
+      "positioning": {
+        "top": 2425,
+        "left": 1194
+      },
+      "style": {
+        "color": "#a89513",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ca7c5e575f45d8308925a79fee6736ea40245427",
+        "title": "e.g. Prince Benza \"Ngwago (feat. Makhadzi)\"",
+        "trackId": "2FywjOMtbUrrJNRapZIoUe"
+      },
+      "elementId": "item2565",
+      "href": "https://everynoise.com/engenremap-bolobeduhouse.html"
+    },
+    {
+      "genreName": "sepedi pop",
+      "positioning": {
+        "top": 4571,
+        "left": 986
+      },
+      "style": {
+        "color": "#ba8611",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/920eeea050bee90f8f81e04988626d0bdc3dcd27",
+        "title": "e.g. Pleasure Tsa Manyalo \"Ke Lorile\"",
+        "trackId": "7jXDj23CE4c9i0NP1SWeVk"
+      },
+      "elementId": "item3262",
+      "href": "https://everynoise.com/engenremap-sepedipop.html"
+    }
   ]
 }

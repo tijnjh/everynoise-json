@@ -15,10 +15,62 @@
   },
   "elementId": "item108",
   "href": "https://everynoise.com/artistprofile.html?id=0EPf9vAXPdFV5Ezp1sMX8B",
-  "id": "0EPf9vAXPdFV5Ezp1sMX8B",
+  "spotifyId": "0EPf9vAXPdFV5Ezp1sMX8B",
+  "itunesId": null,
   "genres": [
-    "newromantic",
-    "synthpop",
-    "earlysynthpop"
+    {
+      "genreName": "new romantic",
+      "positioning": {
+        "top": 4646,
+        "left": 689
+      },
+      "style": {
+        "color": "#b3791c",
+        "fontSize": "113%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e17625c0d5ffe9165cec52e953f6175c7b1b5420",
+        "title": "e.g. Thompson Twins \"Hold Me Now\"",
+        "trackId": "43h4FonpCeaaURpFpiQsf9"
+      },
+      "elementId": "item87",
+      "href": "https://everynoise.com/engenremap-newromantic.html"
+    },
+    {
+      "genreName": "synthpop",
+      "positioning": {
+        "top": 3168,
+        "left": 741
+      },
+      "style": {
+        "color": "#b57929",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a3a5b270a25d4af63e81d324be86adeb536f5659",
+        "title": "e.g. Kajagoogoo \"Too Shy\"",
+        "trackId": "6WEBIVqiEsevfgJefTyuQQ"
+      },
+      "elementId": "item146",
+      "href": "https://everynoise.com/engenremap-synthpop.html"
+    },
+    {
+      "genreName": "early synthpop",
+      "positioning": {
+        "top": 2893,
+        "left": 837
+      },
+      "style": {
+        "color": "#b67542",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/16a106e23f14ec0af2e494a9be63ba83f34ba7a4",
+        "title": "e.g. Visage \"Fade To Grey\"",
+        "trackId": "3yobQNuKVJ62WDU7h725Fu"
+      },
+      "elementId": "item2575",
+      "href": "https://everynoise.com/engenremap-earlysynthpop.html"
+    }
   ]
 }

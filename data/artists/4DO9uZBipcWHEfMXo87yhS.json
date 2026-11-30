@@ -15,9 +15,44 @@
   },
   "elementId": "item3",
   "href": "https://everynoise.com/artistprofile.html?id=4DO9uZBipcWHEfMXo87yhS",
-  "id": "4DO9uZBipcWHEfMXo87yhS",
+  "spotifyId": "4DO9uZBipcWHEfMXo87yhS",
+  "itunesId": null,
   "genres": [
-    "psychedelicpunk",
-    "lancashireindie"
+    {
+      "genreName": "psychedelic punk",
+      "positioning": {
+        "top": 10968,
+        "left": 317
+      },
+      "style": {
+        "color": "#bb6563",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d366b730b1cc27f27fdbb953900bed71d33cdb72",
+        "title": "e.g. Butthole Surfers \"Pepper\"",
+        "trackId": "1ng36571Iyov4HBxUClySn"
+      },
+      "elementId": "item3572",
+      "href": "https://everynoise.com/engenremap-psychedelicpunk.html"
+    },
+    {
+      "genreName": "lancashire indie",
+      "positioning": {
+        "top": 10264,
+        "left": 515
+      },
+      "style": {
+        "color": "#95890f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ba46fab1d3f357e0fecdb6cef5ebf2c3cee0b5f8",
+        "title": "e.g. The Lovely Eggs \"Don't Look at Me (I Don't Like It)\"",
+        "trackId": "0uH2Tc86LK4ldyiaMhtNd2"
+      },
+      "elementId": "item4029",
+      "href": "https://everynoise.com/engenremap-lancashireindie.html"
+    }
   ]
 }

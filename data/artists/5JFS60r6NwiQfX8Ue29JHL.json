@@ -15,9 +15,44 @@
   },
   "elementId": "item71",
   "href": "https://everynoise.com/artistprofile.html?id=5JFS60r6NwiQfX8Ue29JHL",
-  "id": "5JFS60r6NwiQfX8Ue29JHL",
+  "spotifyId": "5JFS60r6NwiQfX8Ue29JHL",
+  "itunesId": null,
   "genres": [
-    "solowave",
-    "paisleyunderground"
+    {
+      "genreName": "solo wave",
+      "positioning": {
+        "top": 10300,
+        "left": 503
+      },
+      "style": {
+        "color": "#908828",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2db132259d4e7ad516adc585933b85edd3ef0a89",
+        "title": "e.g. Paul Weller \"You Do Something To Me\"",
+        "trackId": "2dINjMxChoALja13fOn99R"
+      },
+      "elementId": "item1269",
+      "href": "https://everynoise.com/engenremap-solowave.html"
+    },
+    {
+      "genreName": "paisley underground",
+      "positioning": {
+        "top": 10440,
+        "left": 420
+      },
+      "style": {
+        "color": "#aa781f",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/94069b38e9b2f9fe4d552c928287791d8027bb2d",
+        "title": "e.g. The Rain Parade \"I Look Around\"",
+        "trackId": "3OSiOc1L5HryrC1Tzofrro"
+      },
+      "elementId": "item2402",
+      "href": "https://everynoise.com/engenremap-paisleyunderground.html"
+    }
   ]
 }

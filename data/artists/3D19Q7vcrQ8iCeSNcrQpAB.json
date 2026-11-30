@@ -15,9 +15,44 @@
   },
   "elementId": "item31",
   "href": "https://everynoise.com/artistprofile.html?id=3D19Q7vcrQ8iCeSNcrQpAB",
-  "id": "3D19Q7vcrQ8iCeSNcrQpAB",
+  "spotifyId": "3D19Q7vcrQ8iCeSNcrQpAB",
+  "itunesId": null,
   "genres": [
-    "syrianpop",
-    "khaleejiiraqi"
+    {
+      "genreName": "syrian pop",
+      "positioning": {
+        "top": 13309,
+        "left": 636
+      },
+      "style": {
+        "color": "#94850f",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4834ae90ecff276dd13d0ae489f962f97ad64d6f",
+        "title": "e.g. Hossam Jneed \"بفرح فيكي\"",
+        "trackId": "2WueRuscWNLCRybIdD5Qml"
+      },
+      "elementId": "item2160",
+      "href": "https://everynoise.com/engenremap-syrianpop.html"
+    },
+    {
+      "genreName": "khaleeji iraqi",
+      "positioning": {
+        "top": 11655,
+        "left": 751
+      },
+      "style": {
+        "color": "#a2820b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/82eff2699c1ade8b4dd0ed17b64a99bb56375ceb",
+        "title": "e.g. Hatem Al Iraqi \"شعلومة\"",
+        "trackId": "68NWuSE1HDpxawRVPmR1Np"
+      },
+      "elementId": "item2223",
+      "href": "https://everynoise.com/engenremap-khaleejiiraqi.html"
+    }
   ]
 }

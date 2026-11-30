@@ -15,9 +15,44 @@
   },
   "elementId": "item14",
   "href": "https://everynoise.com/artistprofile.html?id=6emrXi84Xjdb8YcEm82XEZ",
-  "id": "6emrXi84Xjdb8YcEm82XEZ",
+  "spotifyId": "6emrXi84Xjdb8YcEm82XEZ",
+  "itunesId": null,
   "genres": [
-    "comedy",
-    "latinocomedy"
+    {
+      "genreName": "comedy",
+      "positioning": {
+        "top": 19638,
+        "left": 1004
+      },
+      "style": {
+        "color": "#a24304",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/12efa223973566a01345d3b8159082d5cfb0978a",
+        "title": "e.g. Patton Oswalt \"The Parking Ticket\"",
+        "trackId": "4JaUEaiwj4IQgBwabo5fa1"
+      },
+      "elementId": "item1639",
+      "href": "https://everynoise.com/engenremap-comedy.html"
+    },
+    {
+      "genreName": "latino comedy",
+      "positioning": {
+        "top": 16189,
+        "left": 996
+      },
+      "style": {
+        "color": "#a34b03",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/39c33fef80cb7d01911ebd7fb26801be6fc09bd3",
+        "title": "e.g. Pablo Francisco \"Movie Previews\"",
+        "trackId": "4nvgOOsVAilfa3xgku5fSE"
+      },
+      "elementId": "item4653",
+      "href": "https://everynoise.com/engenremap-latinocomedy.html"
+    }
   ]
 }

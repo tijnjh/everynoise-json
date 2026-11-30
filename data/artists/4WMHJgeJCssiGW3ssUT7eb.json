@@ -15,9 +15,44 @@
   },
   "elementId": "item118",
   "href": "https://everynoise.com/artistprofile.html?id=4WMHJgeJCssiGW3ssUT7eb",
-  "id": "4WMHJgeJCssiGW3ssUT7eb",
+  "spotifyId": "4WMHJgeJCssiGW3ssUT7eb",
+  "itunesId": null,
   "genres": [
-    "classical",
-    "earlyromanticera"
+    {
+      "genreName": "classical",
+      "positioning": {
+        "top": 21730,
+        "left": 380
+      },
+      "style": {
+        "color": "#24a193",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/13025c200f29b51f981e9821274b18090cd7d2d0",
+        "title": "e.g. Richard Strauss \"Morgen, Op. 27 No. 4 (Arr. Reger for Piano)\"",
+        "trackId": "1YHB1xwXPgCkuGjQ0prNdb"
+      },
+      "elementId": "item151",
+      "href": "https://everynoise.com/engenremap-classical.html"
+    },
+    {
+      "genreName": "early romantic era",
+      "positioning": {
+        "top": 22061,
+        "left": 447
+      },
+      "style": {
+        "color": "#1ea3b1",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/37074c58cdada3f06e28ab5b86f5e5908c444196",
+        "title": "e.g. Sigismond Thalberg \"Les Soirees de Pausilippe, Hommage a Rossini: 24 Pensees Musicales, Op. 75: IX. Andantino In D Major\"",
+        "trackId": "6zPGLvArxD15tW4zJFwbqI"
+      },
+      "elementId": "item563",
+      "href": "https://everynoise.com/engenremap-earlyromanticera.html"
+    }
   ]
 }

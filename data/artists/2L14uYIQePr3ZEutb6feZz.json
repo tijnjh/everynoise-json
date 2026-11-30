@@ -15,9 +15,44 @@
   },
   "elementId": "item9",
   "href": "https://everynoise.com/artistprofile.html?id=2L14uYIQePr3ZEutb6feZz",
-  "id": "2L14uYIQePr3ZEutb6feZz",
+  "spotifyId": "2L14uYIQePr3ZEutb6feZz",
+  "itunesId": null,
   "genres": [
-    "polishrock",
-    "polishreggae"
+    {
+      "genreName": "polish rock",
+      "positioning": {
+        "top": 8311,
+        "left": 554
+      },
+      "style": {
+        "color": "#b17917",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b42d0776b46e00916e30b50022dd5b43277aeaed",
+        "title": "e.g. Chłopcy Z Placu Broni \"Kocham wolność - Live\"",
+        "trackId": "2WrTRx6Jzzwyr2dMhfXZ7y"
+      },
+      "elementId": "item1416",
+      "href": "https://everynoise.com/engenremap-polishrock.html"
+    },
+    {
+      "genreName": "polish reggae",
+      "positioning": {
+        "top": 5362,
+        "left": 856
+      },
+      "style": {
+        "color": "#bb7c12",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/07d9cd777be69c200e0e93bf56ff61cf9f0ea523",
+        "title": "e.g. Habakuk \"Mury\"",
+        "trackId": "7qKGsLPUGRKCLKevj7dnSS"
+      },
+      "elementId": "item2115",
+      "href": "https://everynoise.com/engenremap-polishreggae.html"
+    }
   ]
 }

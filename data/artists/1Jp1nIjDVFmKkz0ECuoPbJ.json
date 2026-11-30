@@ -15,9 +15,44 @@
   },
   "elementId": "item117",
   "href": "https://everynoise.com/artistprofile.html?id=1Jp1nIjDVFmKkz0ECuoPbJ",
-  "id": "1Jp1nIjDVFmKkz0ECuoPbJ",
+  "spotifyId": "1Jp1nIjDVFmKkz0ECuoPbJ",
+  "itunesId": null,
   "genres": [
-    "rockcatala",
-    "skacatala"
+    {
+      "genreName": "rock catala",
+      "positioning": {
+        "top": 11056,
+        "left": 694
+      },
+      "style": {
+        "color": "#928812",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e167bc842fc3bfd750c7cc0aa726c73f6b0c856e",
+        "title": "e.g. Gossos \"Corren\"",
+        "trackId": "05PSmIGYiyhu3h4woxunJz"
+      },
+      "elementId": "item1630",
+      "href": "https://everynoise.com/engenremap-rockcatala.html"
+    },
+    {
+      "genreName": "ska catala",
+      "positioning": {
+        "top": 5658,
+        "left": 843
+      },
+      "style": {
+        "color": "#c17c0a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a414c4244d3890921c0c269b56c0f3e7e123a025",
+        "title": "e.g. Atzembla \"El Teu Viatge\"",
+        "trackId": "1dIw9vsylQnxm07D1bGg0S"
+      },
+      "elementId": "item3675",
+      "href": "https://everynoise.com/engenremap-skacatala.html"
+    }
   ]
 }

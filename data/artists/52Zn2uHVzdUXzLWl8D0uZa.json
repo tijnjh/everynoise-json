@@ -15,10 +15,62 @@
   },
   "elementId": "item101",
   "href": "https://everynoise.com/artistprofile.html?id=52Zn2uHVzdUXzLWl8D0uZa",
-  "id": "52Zn2uHVzdUXzLWl8D0uZa",
+  "spotifyId": "52Zn2uHVzdUXzLWl8D0uZa",
+  "itunesId": null,
   "genres": [
-    "deathcore",
-    "mexicanmetal",
-    "mexicanhardcore"
+    {
+      "genreName": "deathcore",
+      "positioning": {
+        "top": 6567,
+        "left": 209
+      },
+      "style": {
+        "color": "#eb434f",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6d6a3c128befc295b39852667dde1a86de2c28f0",
+        "title": "e.g. Despised Icon \"Purgatory\"",
+        "trackId": "6fEV3rnnFiuJHnAUEGPOiH"
+      },
+      "elementId": "item856",
+      "href": "https://everynoise.com/engenremap-deathcore.html"
+    },
+    {
+      "genreName": "mexican metal",
+      "positioning": {
+        "top": 8613,
+        "left": 251
+      },
+      "style": {
+        "color": "#dc5342",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/deb3c86c1f72f85a20f5b96b2308183492fcdaea",
+        "title": "e.g. Lethal Creation \"Oídos Sordos\"",
+        "trackId": "2O5p5Q5wxrzTD1MUePdeGL"
+      },
+      "elementId": "item2783",
+      "href": "https://everynoise.com/engenremap-mexicanmetal.html"
+    },
+    {
+      "genreName": "mexican hardcore",
+      "positioning": {
+        "top": 8419,
+        "left": 291
+      },
+      "style": {
+        "color": "#e64e2d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d088e6efebfb92bc79cb6d413b8b4ad9e016225d",
+        "title": "e.g. Senda de Honor \"Abre los Ojos\"",
+        "trackId": "4prRaaPBZAjqmK0SaUJb92"
+      },
+      "elementId": "item4759",
+      "href": "https://everynoise.com/engenremap-mexicanhardcore.html"
+    }
   ]
 }

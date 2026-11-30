@@ -15,9 +15,44 @@
   },
   "elementId": "item32",
   "href": "https://everynoise.com/artistprofile.html?id=5XMVfR85CUqujqUkN9c9VQ",
-  "id": "5XMVfR85CUqujqUkN9c9VQ",
+  "spotifyId": "5XMVfR85CUqujqUkN9c9VQ",
+  "itunesId": null,
   "genres": [
-    "djent",
-    "germanmetalcore"
+    {
+      "genreName": "djent",
+      "positioning": {
+        "top": 5602,
+        "left": 232
+      },
+      "style": {
+        "color": "#da5c68",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5841015c4b3b3c246af99d1082f8e31c9e525838",
+        "title": "e.g. Uneven Structure \"Delusions of Grandeur\"",
+        "trackId": "1MWkY3WaCq0QppyfBqTEeH"
+      },
+      "elementId": "item1077",
+      "href": "https://everynoise.com/engenremap-djent.html"
+    },
+    {
+      "genreName": "german metalcore",
+      "positioning": {
+        "top": 4549,
+        "left": 190
+      },
+      "style": {
+        "color": "#e55329",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/113ea27c63807a9106d68e86d34f509387c467c1",
+        "title": "e.g. Caliban \"Paralyzed\"",
+        "trackId": "1wk5J5wnnir7oXFwqWSQKC"
+      },
+      "elementId": "item1521",
+      "href": "https://everynoise.com/engenremap-germanmetalcore.html"
+    }
   ]
 }

@@ -15,10 +15,62 @@
   },
   "elementId": "item134",
   "href": "https://everynoise.com/artistprofile.html?id=4UGiENI1pVxUaDXfydvPMr",
-  "id": "4UGiENI1pVxUaDXfydvPMr",
+  "spotifyId": "4UGiENI1pVxUaDXfydvPMr",
+  "itunesId": null,
   "genres": [
-    "australianmetal",
-    "deepmelodicdeathmetal",
-    "australiandeathmetal"
+    {
+      "genreName": "australian metal",
+      "positioning": {
+        "top": 8037,
+        "left": 176
+      },
+      "style": {
+        "color": "#d7505c",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b704a28539e46b7e321802ee3e0f8ccae676f0dd",
+        "title": "e.g. Psycroptic \"Ob(Servant)\"",
+        "trackId": "5kiTQa4zZbzWpinynTou1X"
+      },
+      "elementId": "item2951",
+      "href": "https://everynoise.com/engenremap-australianmetal.html"
+    },
+    {
+      "genreName": "deep melodic death metal",
+      "positioning": {
+        "top": 4383,
+        "left": 220
+      },
+      "style": {
+        "color": "#df5657",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b089407ee20efd278555c5e01eaeaf985caf2cb5",
+        "title": "e.g. Kambrium \"Toss a Coin to Your Witcher\"",
+        "trackId": "47wOeolhTQqJnlVpEyipIP"
+      },
+      "elementId": "item4666",
+      "href": "https://everynoise.com/engenremap-deepmelodicdeathmetal.html"
+    },
+    {
+      "genreName": "australian death metal",
+      "positioning": {
+        "top": 8972,
+        "left": 138
+      },
+      "style": {
+        "color": "#e14781",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/eb42ca2b16ce787ba1d0926e3c582ec10c12bced",
+        "title": "e.g. Disentomb \"Collapsing Skies\"",
+        "trackId": "06PxSbUUwFJwIvXBU4jC0i"
+      },
+      "elementId": "item4815",
+      "href": "https://everynoise.com/engenremap-australiandeathmetal.html"
+    }
   ]
 }

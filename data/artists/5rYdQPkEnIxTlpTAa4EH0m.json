@@ -15,10 +15,62 @@
   },
   "elementId": "item49",
   "href": "https://everynoise.com/artistprofile.html?id=5rYdQPkEnIxTlpTAa4EH0m",
-  "id": "5rYdQPkEnIxTlpTAa4EH0m",
+  "spotifyId": "5rYdQPkEnIxTlpTAa4EH0m",
+  "itunesId": null,
   "genres": [
-    "progressivesludge",
-    "progressivedoom",
-    "portlandmetal"
+    {
+      "genreName": "progressive sludge",
+      "positioning": {
+        "top": 9908,
+        "left": 158
+      },
+      "style": {
+        "color": "#c26588",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/725813129dfae3a525feba7ded7bbefbb8b08447",
+        "title": "e.g. Kylesa \"Scapegoat - 2022 Remaster\"",
+        "trackId": "1hxxOv1emWViNUdqB5Uxe4"
+      },
+      "elementId": "item2642",
+      "href": "https://everynoise.com/engenremap-progressivesludge.html"
+    },
+    {
+      "genreName": "progressive doom",
+      "positioning": {
+        "top": 9525,
+        "left": 158
+      },
+      "style": {
+        "color": "#b27558",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ffa3e027e2278b725671296393dd189be8acb511",
+        "title": "e.g. Anathema \"One Last Goodbye - Remastered\"",
+        "trackId": "0jQxDAN0CBuIdAqbR4OnzV"
+      },
+      "elementId": "item3401",
+      "href": "https://everynoise.com/engenremap-progressivedoom.html"
+    },
+    {
+      "genreName": "portland metal",
+      "positioning": {
+        "top": 10721,
+        "left": 127
+      },
+      "style": {
+        "color": "#d64d7e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fee584db137e244d6a4346346966b7118254b0ec",
+        "title": "e.g. Witch Vomit \"Buried Deep in a Bottomless Grave\"",
+        "trackId": "5w5TLZ5Nk8YZsWRWEmfaoa"
+      },
+      "elementId": "item3836",
+      "href": "https://everynoise.com/engenremap-portlandmetal.html"
+    }
   ]
 }

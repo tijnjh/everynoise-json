@@ -15,9 +15,44 @@
   },
   "elementId": "item169",
   "href": "https://everynoise.com/artistprofile.html?id=0p8NjfKKeOc5pdB0OEdLGJ",
-  "id": "0p8NjfKKeOc5pdB0OEdLGJ",
+  "spotifyId": "0p8NjfKKeOc5pdB0OEdLGJ",
+  "itunesId": null,
   "genres": [
-    "mexicanmetal",
-    "mexicandeathmetal"
+    {
+      "genreName": "mexican metal",
+      "positioning": {
+        "top": 8613,
+        "left": 251
+      },
+      "style": {
+        "color": "#dc5342",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/deb3c86c1f72f85a20f5b96b2308183492fcdaea",
+        "title": "e.g. Lethal Creation \"Oídos Sordos\"",
+        "trackId": "2O5p5Q5wxrzTD1MUePdeGL"
+      },
+      "elementId": "item2783",
+      "href": "https://everynoise.com/engenremap-mexicanmetal.html"
+    },
+    {
+      "genreName": "mexican death metal",
+      "positioning": {
+        "top": 11136,
+        "left": 188
+      },
+      "style": {
+        "color": "#e5416a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cae5505950cf2b173e9fc49897c4d67f459a65d2",
+        "title": "e.g. Transmetal \"Killers\"",
+        "trackId": "2IdZSBTHTSDSkAwZw8q4u7"
+      },
+      "elementId": "item4694",
+      "href": "https://everynoise.com/engenremap-mexicandeathmetal.html"
+    }
   ]
 }

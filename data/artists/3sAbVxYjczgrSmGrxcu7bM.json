@@ -15,9 +15,44 @@
   },
   "elementId": "item15",
   "href": "https://everynoise.com/artistprofile.html?id=3sAbVxYjczgrSmGrxcu7bM",
-  "id": "3sAbVxYjczgrSmGrxcu7bM",
+  "spotifyId": "3sAbVxYjczgrSmGrxcu7bM",
+  "itunesId": 1129289781,
   "genres": [
-    "germancloudrap",
-    "germanindie"
+    {
+      "genreName": "german cloud rap",
+      "positioning": {
+        "top": 6766,
+        "left": 1036
+      },
+      "style": {
+        "color": "#94960d",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ffdd4cb66110a802482d36f3e4278b2e5e456057",
+        "title": "e.g. Holy Modee \"Lourinhã Freestyle\"",
+        "trackId": "3CYXzM1GbsMXil8rFBEAkG"
+      },
+      "elementId": "item803",
+      "href": "https://everynoise.com/engenremap-germancloudrap.html"
+    },
+    {
+      "genreName": "german indie",
+      "positioning": {
+        "top": 8087,
+        "left": 703
+      },
+      "style": {
+        "color": "#9a8627",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/eae3ed34d540ce647c238fda91453a714c1ad8db",
+        "title": "e.g. Gisbert Zu Knyphausen \"Dreh dich nicht um\"",
+        "trackId": "2c9NNuOGFS3L9QOs0RdB9M"
+      },
+      "elementId": "item955",
+      "href": "https://everynoise.com/engenremap-germanindie.html"
+    }
   ]
 }

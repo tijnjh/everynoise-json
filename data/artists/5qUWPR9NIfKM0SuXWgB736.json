@@ -15,9 +15,44 @@
   },
   "elementId": "item14",
   "href": "https://everynoise.com/artistprofile.html?id=5qUWPR9NIfKM0SuXWgB736",
-  "id": "5qUWPR9NIfKM0SuXWgB736",
+  "spotifyId": "5qUWPR9NIfKM0SuXWgB736",
+  "itunesId": null,
   "genres": [
-    "indianinstrumental",
-    "indianclassical"
+    {
+      "genreName": "indian instrumental",
+      "positioning": {
+        "top": 12921,
+        "left": 790
+      },
+      "style": {
+        "color": "#8d8841",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c4b8fc3cfd2d9484677de3ca684ded6a5aead918",
+        "title": "e.g. Amar Khandha \"Neele Neele Ambar Par - Unwind Instrumental\"",
+        "trackId": "1a288PL1cGQnzIgUIAXBpu"
+      },
+      "elementId": "item299",
+      "href": "https://everynoise.com/engenremap-indianinstrumental.html"
+    },
+    {
+      "genreName": "indian classical",
+      "positioning": {
+        "top": 18673,
+        "left": 694
+      },
+      "style": {
+        "color": "#798b41",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c754e0b9fa9a6e669cb95e2853bc0bcf25d368b3",
+        "title": "e.g. Shahid Parvez \"Dhun In Raga Bhairavi\"",
+        "trackId": "3iYuSL6nIf7mVNx5vjINin"
+      },
+      "elementId": "item1497",
+      "href": "https://everynoise.com/engenremap-indianclassical.html"
+    }
   ]
 }

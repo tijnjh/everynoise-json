@@ -15,11 +15,80 @@
   },
   "elementId": "item51",
   "href": "https://everynoise.com/artistprofile.html?id=6w8vbl8dEQWsrWokjeM4sn",
-  "id": "6w8vbl8dEQWsrWokjeM4sn",
+  "spotifyId": "6w8vbl8dEQWsrWokjeM4sn",
+  "itunesId": 187612703,
   "genres": [
-    "baroque",
-    "classicalera",
-    "germanbaroque",
-    "germanopera"
+    {
+      "genreName": "baroque",
+      "positioning": {
+        "top": 20573,
+        "left": 394
+      },
+      "style": {
+        "color": "#2ba479",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1fdcd5a816088700d4180db1f57c68cdcbdb2a3b",
+        "title": "e.g. Giovanni Legrenzi \"Lumi, potete piangere\"",
+        "trackId": "6b68ZFSmSx94TfV3K6kDie"
+      },
+      "elementId": "item488",
+      "href": "https://everynoise.com/engenremap-baroque.html"
+    },
+    {
+      "genreName": "classical era",
+      "positioning": {
+        "top": 21693,
+        "left": 462
+      },
+      "style": {
+        "color": "#21a397",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/74ff1fa6b1b239b2207fdd3f5cf8a42e10dcd74e",
+        "title": "e.g. Christian Cannabich \"Symphony No. 51 in D Major: I. Allegro\"",
+        "trackId": "5mbRGo2Ur7SKGlzHp7t8Db"
+      },
+      "elementId": "item542",
+      "href": "https://everynoise.com/engenremap-classicalera.html"
+    },
+    {
+      "genreName": "german baroque",
+      "positioning": {
+        "top": 20702,
+        "left": 406
+      },
+      "style": {
+        "color": "#2ca488",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/18c61a61ce430b63c4797ca74039c3a06f7628c7",
+        "title": "e.g. Johann Gottlieb Graun \"Concerto a violono e viola da gamba in C Minor, GraunWV A:XIII:3: III. Allegro\"",
+        "trackId": "4jLINyOktrkrajW6xBk1Yu"
+      },
+      "elementId": "item726",
+      "href": "https://everynoise.com/engenremap-germanbaroque.html"
+    },
+    {
+      "genreName": "german opera",
+      "positioning": {
+        "top": 22098,
+        "left": 283
+      },
+      "style": {
+        "color": "#318f3d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4656b90ee64b65d6375d82200a2450a380a97222",
+        "title": "e.g. Leo Fall \"Der fidele Bauer: Jeder tragt sein Pinkerl\"",
+        "trackId": "3TwSjtSotoaftrCCqUUOaq"
+      },
+      "elementId": "item3379",
+      "href": "https://everynoise.com/engenremap-germanopera.html"
+    }
   ]
 }

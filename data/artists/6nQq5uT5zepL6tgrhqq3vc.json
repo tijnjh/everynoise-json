@@ -15,9 +15,44 @@
   },
   "elementId": "item70",
   "href": "https://everynoise.com/artistprofile.html?id=6nQq5uT5zepL6tgrhqq3vc",
-  "id": "6nQq5uT5zepL6tgrhqq3vc",
+  "spotifyId": "6nQq5uT5zepL6tgrhqq3vc",
+  "itunesId": null,
   "genres": [
-    "sambajazz",
-    "brazilianmodernjazz"
+    {
+      "genreName": "samba-jazz",
+      "positioning": {
+        "top": 18819,
+        "left": 856
+      },
+      "style": {
+        "color": "#519a68",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a19d55f3cab01548d0eed6593920764c36cd73e3",
+        "title": "e.g. Milton Banana Trio \"Cidade Vazia\"",
+        "trackId": "6IY2P99JNJXMYEPCEUoXRy"
+      },
+      "elementId": "item1618",
+      "href": "https://everynoise.com/engenremap-sambajazz.html"
+    },
+    {
+      "genreName": "brazilian modern jazz",
+      "positioning": {
+        "top": 16452,
+        "left": 830
+      },
+      "style": {
+        "color": "#669882",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e76fd905729d21514bbda1aae0ce1ed1ffb56d9e",
+        "title": "e.g. Léa Freire \"Samba do Arvore\"",
+        "trackId": "7aMzdg7Nb0VokERapRMINL"
+      },
+      "elementId": "item3763",
+      "href": "https://everynoise.com/engenremap-brazilianmodernjazz.html"
+    }
   ]
 }

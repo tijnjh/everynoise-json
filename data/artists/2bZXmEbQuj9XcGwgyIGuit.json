@@ -15,9 +15,44 @@
   },
   "elementId": "item3",
   "href": "https://everynoise.com/artistprofile.html?id=2bZXmEbQuj9XcGwgyIGuit",
-  "id": "2bZXmEbQuj9XcGwgyIGuit",
+  "spotifyId": "2bZXmEbQuj9XcGwgyIGuit",
+  "itunesId": null,
   "genres": [
-    "classicturkishpop",
-    "uyghurpop"
+    {
+      "genreName": "classic turkish pop",
+      "positioning": {
+        "top": 15324,
+        "left": 581
+      },
+      "style": {
+        "color": "#808a0e",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2e0e5e48cde9048675e54b4440029774a29fd179",
+        "title": "e.g. Rezzan Yücel \"Bu Gece\"",
+        "trackId": "6FfxuCfXOtwb2HMKWrDunF"
+      },
+      "elementId": "item1436",
+      "href": "https://everynoise.com/engenremap-classicturkishpop.html"
+    },
+    {
+      "genreName": "uyghur pop",
+      "positioning": {
+        "top": 13072,
+        "left": 639
+      },
+      "style": {
+        "color": "#898d0a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/da195444af60e73a0f54d1cfd53e6da30c87321e",
+        "title": "e.g. Qemirdin Tursun \"Henim Joram\"",
+        "trackId": "0xLFJ6P2qiZro8iJO9hDSR"
+      },
+      "elementId": "item3398",
+      "href": "https://everynoise.com/engenremap-uyghurpop.html"
+    }
   ]
 }

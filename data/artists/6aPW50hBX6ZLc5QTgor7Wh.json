@@ -15,9 +15,44 @@
   },
   "elementId": "item9",
   "href": "https://everynoise.com/artistprofile.html?id=6aPW50hBX6ZLc5QTgor7Wh",
-  "id": "6aPW50hBX6ZLc5QTgor7Wh",
+  "spotifyId": "6aPW50hBX6ZLc5QTgor7Wh",
+  "itunesId": null,
   "genres": [
-    "boombapbrasileiro",
-    "rapnacionalantigo"
+    {
+      "genreName": "boom bap brasileiro",
+      "positioning": {
+        "top": 10686,
+        "left": 1082
+      },
+      "style": {
+        "color": "#a78114",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3e873466b203e5b6710a60c26312448b00b460bf",
+        "title": "e.g. Matéria Prima \"Me Sinto Triste\"",
+        "trackId": "2WDnJzMRHKrkiwliuIMsfH"
+      },
+      "elementId": "item1140",
+      "href": "https://everynoise.com/engenremap-boombapbrasileiro.html"
+    },
+    {
+      "genreName": "rap nacional antigo",
+      "positioning": {
+        "top": 7310,
+        "left": 1134
+      },
+      "style": {
+        "color": "#a38214",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2614b75fb5fa50d96d48a8db25942c0aec12c182",
+        "title": "e.g. Filosofia de Rua \"Se O Mundo Inteiro Pudesse Me Ouvir\"",
+        "trackId": "6jby7YbF4SBR93sMCi1To8"
+      },
+      "elementId": "item1663",
+      "href": "https://everynoise.com/engenremap-rapnacionalantigo.html"
+    }
   ]
 }

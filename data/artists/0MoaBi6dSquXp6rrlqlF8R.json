@@ -15,9 +15,44 @@
   },
   "elementId": "item1",
   "href": "https://everynoise.com/artistprofile.html?id=0MoaBi6dSquXp6rrlqlF8R",
-  "id": "0MoaBi6dSquXp6rrlqlF8R",
+  "spotifyId": "0MoaBi6dSquXp6rrlqlF8R",
+  "itunesId": 916005416,
   "genres": [
-    "latintronica",
-    "puertoricanindie"
+    {
+      "genreName": "latintronica",
+      "positioning": {
+        "top": 4413,
+        "left": 1038
+      },
+      "style": {
+        "color": "#9a9168",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a8b742f455e623ecf82300941eee420950a0df15",
+        "title": "e.g. CERO39 \"Hipnótico\"",
+        "trackId": "4jo8s0TQGVHnmZ2gjErAQ2"
+      },
+      "elementId": "item2093",
+      "href": "https://everynoise.com/engenremap-latintronica.html"
+    },
+    {
+      "genreName": "puerto rican indie",
+      "positioning": {
+        "top": 8362,
+        "left": 703
+      },
+      "style": {
+        "color": "#aa8035",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4fc12830fb983f9b00077cd83219ba5513cd8ca2",
+        "title": "e.g. Campo-Formio \"Femme Fatale\"",
+        "trackId": "2ZSh12Vx0qmqsLVKFMtE5l"
+      },
+      "elementId": "item3767",
+      "href": "https://everynoise.com/engenremap-puertoricanindie.html"
+    }
   ]
 }

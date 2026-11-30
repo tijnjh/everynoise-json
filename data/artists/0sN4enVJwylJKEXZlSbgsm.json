@@ -15,9 +15,44 @@
   },
   "elementId": "item13",
   "href": "https://everynoise.com/artistprofile.html?id=0sN4enVJwylJKEXZlSbgsm",
-  "id": "0sN4enVJwylJKEXZlSbgsm",
+  "spotifyId": "0sN4enVJwylJKEXZlSbgsm",
+  "itunesId": null,
   "genres": [
-    "jazzblues",
-    "jazzpiano"
+    {
+      "genreName": "jazz blues",
+      "positioning": {
+        "top": 19341,
+        "left": 864
+      },
+      "style": {
+        "color": "#4f8f18",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/15686eb95a60c52f342967c2afbcf7f06f6deee1",
+        "title": "e.g. Joe Liggins \"Pink Champagne\"",
+        "trackId": "720ucZYHzfmoHxge37h8Pk"
+      },
+      "elementId": "item453",
+      "href": "https://everynoise.com/engenremap-jazzblues.html"
+    },
+    {
+      "genreName": "jazz piano",
+      "positioning": {
+        "top": 19737,
+        "left": 973
+      },
+      "style": {
+        "color": "#4d918d",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fd91e3f81c61a3f1710fa441d62036bde5d6a8b1",
+        "title": "e.g. Cedar Walton \"Blues For Myself\"",
+        "trackId": "5adplcKfzKt11qY8KvL4Dd"
+      },
+      "elementId": "item985",
+      "href": "https://everynoise.com/engenremap-jazzpiano.html"
+    }
   ]
 }

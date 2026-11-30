@@ -15,9 +15,44 @@
   },
   "elementId": "item15",
   "href": "https://everynoise.com/artistprofile.html?id=5H32ktDvTByY5e4zJpfFTa",
-  "id": "5H32ktDvTByY5e4zJpfFTa",
+  "spotifyId": "5H32ktDvTByY5e4zJpfFTa",
+  "itunesId": null,
   "genres": [
-    "orgcore",
-    "longislandpunk"
+    {
+      "genreName": "orgcore",
+      "positioning": {
+        "top": 8432,
+        "left": 285
+      },
+      "style": {
+        "color": "#e05319",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/22a1709b599d9f96fe27cc9aaa9696de8cdef7f0",
+        "title": "e.g. American Steel \"Hurtlin'\"",
+        "trackId": "5cI6WyRCDItkzHGn5WOZn8"
+      },
+      "elementId": "item1914",
+      "href": "https://everynoise.com/engenremap-orgcore.html"
+    },
+    {
+      "genreName": "long island punk",
+      "positioning": {
+        "top": 9488,
+        "left": 268
+      },
+      "style": {
+        "color": "#dc551e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3edefb2c713f005cf551717302e7ce400595c30c",
+        "title": "e.g. Koyo \"Life's a Pill\"",
+        "trackId": "2jdMZZkrWqrKi16tBrUofy"
+      },
+      "elementId": "item3168",
+      "href": "https://everynoise.com/engenremap-longislandpunk.html"
+    }
   ]
 }

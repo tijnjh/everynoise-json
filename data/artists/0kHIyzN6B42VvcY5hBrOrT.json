@@ -15,9 +15,44 @@
   },
   "elementId": "item19",
   "href": "https://everynoise.com/artistprofile.html?id=0kHIyzN6B42VvcY5hBrOrT",
-  "id": "0kHIyzN6B42VvcY5hBrOrT",
+  "spotifyId": "0kHIyzN6B42VvcY5hBrOrT",
+  "itunesId": 700973893,
   "genres": [
-    "dabke",
-    "khaleejiiraqi"
+    {
+      "genreName": "dabke",
+      "positioning": {
+        "top": 11808,
+        "left": 724
+      },
+      "style": {
+        "color": "#9e7d0b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a71c7220ccd3a0cdf1a6ed86ee53ef24cff594d2",
+        "title": "e.g. Wafeek Habib \"Tlobni Aal Mout\"",
+        "trackId": "2VO9468hC449sfIsQlm4d2"
+      },
+      "elementId": "item1962",
+      "href": "https://everynoise.com/engenremap-dabke.html"
+    },
+    {
+      "genreName": "khaleeji iraqi",
+      "positioning": {
+        "top": 11655,
+        "left": 751
+      },
+      "style": {
+        "color": "#a2820b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/82eff2699c1ade8b4dd0ed17b64a99bb56375ceb",
+        "title": "e.g. Hatem Al Iraqi \"شعلومة\"",
+        "trackId": "68NWuSE1HDpxawRVPmR1Np"
+      },
+      "elementId": "item2223",
+      "href": "https://everynoise.com/engenremap-khaleejiiraqi.html"
+    }
   ]
 }

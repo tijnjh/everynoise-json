@@ -15,9 +15,44 @@
   },
   "elementId": "item30",
   "href": "https://everynoise.com/artistprofile.html?id=2aLLYZ0sdqweMEPFUyYIXJ",
-  "id": "2aLLYZ0sdqweMEPFUyYIXJ",
+  "spotifyId": "2aLLYZ0sdqweMEPFUyYIXJ",
+  "itunesId": null,
   "genres": [
-    "covertronica",
-    "lithuanianedm"
+    {
+      "genreName": "covertronica",
+      "positioning": {
+        "top": 3013,
+        "left": 856
+      },
+      "style": {
+        "color": "#c4861f",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/822a3867785b3714dad6584be794a92b462f1e16",
+        "title": "e.g. Andrea Concari \"Mad World\"",
+        "trackId": "3UWlFVlkx4ntPqKWVS15Ih"
+      },
+      "elementId": "item524",
+      "href": "https://everynoise.com/engenremap-covertronica.html"
+    },
+    {
+      "genreName": "lithuanian edm",
+      "positioning": {
+        "top": 2206,
+        "left": 1075
+      },
+      "style": {
+        "color": "#ba8f4e",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a4909cb288924927ea7bb8a8aedf70254c645801",
+        "title": "e.g. Dan Port \"Falling\"",
+        "trackId": "2zeNa8T7TG51bwjA17vw3w"
+      },
+      "elementId": "item2098",
+      "href": "https://everynoise.com/engenremap-lithuanianedm.html"
+    }
   ]
 }

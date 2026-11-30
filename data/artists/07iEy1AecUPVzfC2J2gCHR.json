@@ -15,9 +15,44 @@
   },
   "elementId": "item40",
   "href": "https://everynoise.com/artistprofile.html?id=07iEy1AecUPVzfC2J2gCHR",
-  "id": "07iEy1AecUPVzfC2J2gCHR",
+  "spotifyId": "07iEy1AecUPVzfC2J2gCHR",
+  "itunesId": null,
   "genres": [
-    "desipop",
-    "desihiphop"
+    {
+      "genreName": "desi pop",
+      "positioning": {
+        "top": 9243,
+        "left": 813
+      },
+      "style": {
+        "color": "#9b9407",
+        "fontSize": "112%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/adc1a73cffab5e6edea79f5a481257068f929f46",
+        "title": "e.g. Sachet Tandon \"Malang Sajna\"",
+        "trackId": "73K33p4Vyz9koXGqmL5eFs"
+      },
+      "elementId": "item102",
+      "href": "https://everynoise.com/engenremap-desipop.html"
+    },
+    {
+      "genreName": "desi hip hop",
+      "positioning": {
+        "top": 6488,
+        "left": 1056
+      },
+      "style": {
+        "color": "#ae8b0f",
+        "fontSize": "111%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b9c94b4e10a8e42716652ef0270e25b07a2e95d8",
+        "title": "e.g. Raga \"Rap Ka Mausam\"",
+        "trackId": "6C7cAEtIyaPbQC8IZFBlZp"
+      },
+      "elementId": "item123",
+      "href": "https://everynoise.com/engenremap-desihiphop.html"
+    }
   ]
 }

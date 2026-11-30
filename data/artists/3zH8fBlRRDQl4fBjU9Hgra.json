@@ -15,9 +15,44 @@
   },
   "elementId": "item12",
   "href": "https://everynoise.com/artistprofile.html?id=3zH8fBlRRDQl4fBjU9Hgra",
-  "id": "3zH8fBlRRDQl4fBjU9Hgra",
+  "spotifyId": "3zH8fBlRRDQl4fBjU9Hgra",
+  "itunesId": null,
   "genres": [
-    "swingitaliano",
-    "vintageitalianpop"
+    {
+      "genreName": "swing italiano",
+      "positioning": {
+        "top": 16845,
+        "left": 1023
+      },
+      "style": {
+        "color": "#69901b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3b4aaf74b90bee59db158b9a12f19f223a9c999e",
+        "title": "e.g. Big Night Jive \"That's Amore\"",
+        "trackId": "7oEsrRa4PRUNz5F8JYuxfP"
+      },
+      "elementId": "item3121",
+      "href": "https://everynoise.com/engenremap-swingitaliano.html"
+    },
+    {
+      "genreName": "vintage italian pop",
+      "positioning": {
+        "top": 19901,
+        "left": 718
+      },
+      "style": {
+        "color": "#4f9623",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/340f152ee8f7bcb76dbfaaf8e460c9a0f9d62831",
+        "title": "e.g. Dea Garbaccio \"La sedia a dondolo\"",
+        "trackId": "1HtMotkq1lM9Q30CJsdamD"
+      },
+      "elementId": "item4089",
+      "href": "https://everynoise.com/engenremap-vintageitalianpop.html"
+    }
   ]
 }

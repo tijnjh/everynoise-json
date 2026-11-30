@@ -15,9 +15,44 @@
   },
   "elementId": "item169",
   "href": "https://everynoise.com/artistprofile.html?id=48vfT7i3EmuNEDAVRhzxpp",
-  "id": "48vfT7i3EmuNEDAVRhzxpp",
+  "spotifyId": "48vfT7i3EmuNEDAVRhzxpp",
+  "itunesId": null,
   "genres": [
-    "postgrunge",
-    "modernhardrock"
+    {
+      "genreName": "post-grunge",
+      "positioning": {
+        "top": 5075,
+        "left": 372
+      },
+      "style": {
+        "color": "#cc6c0f",
+        "fontSize": "118%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6056f92c7dcd49c7abfa4fd5454772861b2e17ba",
+        "title": "e.g. Seether \"Fake It\"",
+        "trackId": "4eAwB5pnKFTmsgc3zWoYO0"
+      },
+      "elementId": "item38",
+      "href": "https://everynoise.com/engenremap-postgrunge.html"
+    },
+    {
+      "genreName": "modern hard rock",
+      "positioning": {
+        "top": 6038,
+        "left": 281
+      },
+      "style": {
+        "color": "#d36511",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ffbe5edee400bebd26371b8b3e7d551fad618c05",
+        "title": "e.g. Wayward Sons \"Until the End\"",
+        "trackId": "1sGZXEaPsQh6haktBQgHzT"
+      },
+      "elementId": "item840",
+      "href": "https://everynoise.com/engenremap-modernhardrock.html"
+    }
   ]
 }

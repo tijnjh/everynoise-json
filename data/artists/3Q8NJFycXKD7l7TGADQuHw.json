@@ -15,9 +15,44 @@
   },
   "elementId": "item21",
   "href": "https://everynoise.com/artistprofile.html?id=3Q8NJFycXKD7l7TGADQuHw",
-  "id": "3Q8NJFycXKD7l7TGADQuHw",
+  "spotifyId": "3Q8NJFycXKD7l7TGADQuHw",
+  "itunesId": null,
   "genres": [
-    "cologneindie",
-    "dortmundindie"
+    {
+      "genreName": "cologne indie",
+      "positioning": {
+        "top": 6803,
+        "left": 586
+      },
+      "style": {
+        "color": "#a98231",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b88f5c5fd8c57612e8fe9d3f4e939edabd258e1a",
+        "title": "e.g. AnnenMayKantereit \"Tom's Diner\"",
+        "trackId": "0oA9wBGDY4uyILLg4GymWP"
+      },
+      "elementId": "item1683",
+      "href": "https://everynoise.com/engenremap-cologneindie.html"
+    },
+    {
+      "genreName": "dortmund indie",
+      "positioning": {
+        "top": 4964,
+        "left": 501
+      },
+      "style": {
+        "color": "#bd7422",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/daf48e13178afc02390c0e0d922dad41dc90301a",
+        "title": "e.g. Phillip Boa And The Voodooclub \"Bay Rum\"",
+        "trackId": "2fR3nc9Uo7pqeGzZpCfPIf"
+      },
+      "elementId": "item5292",
+      "href": "https://everynoise.com/engenremap-dortmundindie.html"
+    }
   ]
 }

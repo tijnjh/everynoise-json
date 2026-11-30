@@ -15,11 +15,80 @@
   },
   "elementId": "item101",
   "href": "https://everynoise.com/artistprofile.html?id=7djT11AqtEBzdME1OGFfxL",
-  "id": "7djT11AqtEBzdME1OGFfxL",
+  "spotifyId": "7djT11AqtEBzdME1OGFfxL",
+  "itunesId": 408923984,
   "genres": [
-    "latinrock",
-    "neopsychedelic",
-    "psicodeliachilena",
-    "neokraut"
+    {
+      "genreName": "latin rock",
+      "positioning": {
+        "top": 5289,
+        "left": 711
+      },
+      "style": {
+        "color": "#b28212",
+        "fontSize": "113%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a5c1c6d54c02805228618fb5cf7496b6475086c9",
+        "title": "e.g. Los Fabulosos Cadillacs \"Vasos Vacíos - Remasterizado 2008\"",
+        "trackId": "198qSChSMQFuSimdeeY9gK"
+      },
+      "elementId": "item83",
+      "href": "https://everynoise.com/engenremap-latinrock.html"
+    },
+    {
+      "genreName": "neo-psychedelic",
+      "positioning": {
+        "top": 10600,
+        "left": 388
+      },
+      "style": {
+        "color": "#ab7c65",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a4fcfe4364bafc341fbfb186123b69b0eb1b9049",
+        "title": "e.g. Wooden Shjips \"Staring At The Sun\"",
+        "trackId": "0Ku9zP02uHYS4HH6jNLxV0"
+      },
+      "elementId": "item366",
+      "href": "https://everynoise.com/engenremap-neopsychedelic.html"
+    },
+    {
+      "genreName": "psicodelia chilena",
+      "positioning": {
+        "top": 14663,
+        "left": 741
+      },
+      "style": {
+        "color": "#7e8d4b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ffe6b4a56c27786976d655c47e4f7adb982e1ca0",
+        "title": "e.g. The Ganjas \"La Lluvia No Quiere Caer\"",
+        "trackId": "6u9iAyLQXOgF1WSJhs5C16"
+      },
+      "elementId": "item3749",
+      "href": "https://everynoise.com/engenremap-psicodeliachilena.html"
+    },
+    {
+      "genreName": "neo-kraut",
+      "positioning": {
+        "top": 7385,
+        "left": 486
+      },
+      "style": {
+        "color": "#a184a9",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8fea1b8854719f8cfa12238868e5cfd1f5b70484",
+        "title": "e.g. Moon Duo \"Lost Heads\"",
+        "trackId": "6f8wIpMdNnL7CZ8zsfmh6v"
+      },
+      "elementId": "item3981",
+      "href": "https://everynoise.com/engenremap-neokraut.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item79",
   "href": "https://everynoise.com/artistprofile.html?id=7sWWvO3y6dk5DpYXu39lD5",
-  "id": "7sWWvO3y6dk5DpYXu39lD5",
+  "spotifyId": "7sWWvO3y6dk5DpYXu39lD5",
+  "itunesId": null,
   "genres": [
-    "brazilianindie",
-    "musicaparaibana"
+    {
+      "genreName": "brazilian indie",
+      "positioning": {
+        "top": 9431,
+        "left": 856
+      },
+      "style": {
+        "color": "#9b8629",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/334872d552302aaf3e054429fd6524acc4c25df2",
+        "title": "e.g. Mombojó \"nem parece\"",
+        "trackId": "49zLmHG7EXfAWD3BehzjHx"
+      },
+      "elementId": "item1934",
+      "href": "https://everynoise.com/engenremap-brazilianindie.html"
+    },
+    {
+      "genreName": "musica paraibana",
+      "positioning": {
+        "top": 10849,
+        "left": 851
+      },
+      "style": {
+        "color": "#948d12",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/50a6659cb83ca1b5ed9317de51d0c4b2fd065ca9",
+        "title": "e.g. Banda-Fôrra \"Abril\"",
+        "trackId": "5oc1at1WZhUbunuSMRkGgl"
+      },
+      "elementId": "item3471",
+      "href": "https://everynoise.com/engenremap-musicaparaibana.html"
+    }
   ]
 }

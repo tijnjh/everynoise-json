@@ -15,9 +15,44 @@
   },
   "elementId": "item47",
   "href": "https://everynoise.com/artistprofile.html?id=2VDdomWtDdLheFMrYWPo8P",
-  "id": "2VDdomWtDdLheFMrYWPo8P",
+  "spotifyId": "2VDdomWtDdLheFMrYWPo8P",
+  "itunesId": null,
   "genres": [
-    "swedishgaragerock",
-    "lundindie"
+    {
+      "genreName": "swedish garage rock",
+      "positioning": {
+        "top": 8849,
+        "left": 277
+      },
+      "style": {
+        "color": "#d55c1e",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0adbc42e51449532aa8d6eba0b01766f007e1fdd",
+        "title": "e.g. The Sewergrooves \"Ain't Coming Home\"",
+        "trackId": "5S7Tpbf644gPEvN53bOeCr"
+      },
+      "elementId": "item2077",
+      "href": "https://everynoise.com/engenremap-swedishgaragerock.html"
+    },
+    {
+      "genreName": "lund indie",
+      "positioning": {
+        "top": 9921,
+        "left": 364
+      },
+      "style": {
+        "color": "#a7804a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f17edf5c1c5a3ebe40e6a3473458423ebe2be9b5",
+        "title": "e.g. Underjordiska Lyxorkestern \"Genom dörren\"",
+        "trackId": "6xb1SAZd2ZWOoUadcrk52U"
+      },
+      "elementId": "item4209",
+      "href": "https://everynoise.com/engenremap-lundindie.html"
+    }
   ]
 }

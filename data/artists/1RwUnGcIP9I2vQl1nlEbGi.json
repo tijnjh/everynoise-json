@@ -15,9 +15,44 @@
   },
   "elementId": "item55",
   "href": "https://everynoise.com/artistprofile.html?id=1RwUnGcIP9I2vQl1nlEbGi",
-  "id": "1RwUnGcIP9I2vQl1nlEbGi",
+  "spotifyId": "1RwUnGcIP9I2vQl1nlEbGi",
+  "itunesId": 566534354,
   "genres": [
-    "garagepunk",
-    "danishpunk"
+    {
+      "genreName": "garage punk",
+      "positioning": {
+        "top": 9106,
+        "left": 210
+      },
+      "style": {
+        "color": "#df4c43",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6790d973e4254a09b92f1239f238320094a9e735",
+        "title": "e.g. The Marked Men \"A Little Time\"",
+        "trackId": "4MRBl3Jc6yDREJekAb1NeQ"
+      },
+      "elementId": "item3829",
+      "href": "https://everynoise.com/engenremap-garagepunk.html"
+    },
+    {
+      "genreName": "danish punk",
+      "positioning": {
+        "top": 8923,
+        "left": 335
+      },
+      "style": {
+        "color": "#d65932",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1788f4971acd5a6ca9211b96e2fd04acc524fd5a",
+        "title": "e.g. Sods \"Pathetic - 2011 Remaster\"",
+        "trackId": "0T2ys5LB2l1BiJqRVvpi3m"
+      },
+      "elementId": "item4804",
+      "href": "https://everynoise.com/engenremap-danishpunk.html"
+    }
   ]
 }

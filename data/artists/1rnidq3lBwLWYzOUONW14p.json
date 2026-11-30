@@ -15,9 +15,44 @@
   },
   "elementId": "item16",
   "href": "https://everynoise.com/artistprofile.html?id=1rnidq3lBwLWYzOUONW14p",
-  "id": "1rnidq3lBwLWYzOUONW14p",
+  "spotifyId": "1rnidq3lBwLWYzOUONW14p",
+  "itunesId": null,
   "genres": [
-    "popparaguayo",
-    "rapparaguayo"
+    {
+      "genreName": "pop paraguayo",
+      "positioning": {
+        "top": 5772,
+        "left": 913
+      },
+      "style": {
+        "color": "#a98d06",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8c20296ad2ddbb4517066d277cd530a01119bd18",
+        "title": "e.g. LaNuestra \"Pegaría\"",
+        "trackId": "6JAQbcylNJXTw1znCGpCse"
+      },
+      "elementId": "item3449",
+      "href": "https://everynoise.com/engenremap-popparaguayo.html"
+    },
+    {
+      "genreName": "rap paraguayo",
+      "positioning": {
+        "top": 6200,
+        "left": 1130
+      },
+      "style": {
+        "color": "#a19311",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c5027fc372c355eeb822b73720a3ce92a30e2f45",
+        "title": "e.g. Joshua Dietrich \"Escúchame Loca\"",
+        "trackId": "1lSaAPCuNd9SmBaL5P91Fo"
+      },
+      "elementId": "item5426",
+      "href": "https://everynoise.com/engenremap-rapparaguayo.html"
+    }
   ]
 }

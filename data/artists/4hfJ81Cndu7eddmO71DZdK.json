@@ -15,9 +15,44 @@
   },
   "elementId": "item101",
   "href": "https://everynoise.com/artistprofile.html?id=4hfJ81Cndu7eddmO71DZdK",
-  "id": "4hfJ81Cndu7eddmO71DZdK",
+  "spotifyId": "4hfJ81Cndu7eddmO71DZdK",
+  "itunesId": null,
   "genres": [
-    "highvibe",
-    "spiritualhiphop"
+    {
+      "genreName": "high vibe",
+      "positioning": {
+        "top": 11894,
+        "left": 731
+      },
+      "style": {
+        "color": "#6b9e56",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9315311d4b4281ac7cdfb118f6062ecb68701e61",
+        "title": "e.g. Geminelle \"My Energy Is Infinite\"",
+        "trackId": "3HKmSsHdTgkcVSPJJGAi8P"
+      },
+      "elementId": "item747",
+      "href": "https://everynoise.com/engenremap-highvibe.html"
+    },
+    {
+      "genreName": "spiritual hip hop",
+      "positioning": {
+        "top": 9529,
+        "left": 917
+      },
+      "style": {
+        "color": "#ae7a11",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0f4e28852ecd3dc3a7d525accaca8697a721ec7f",
+        "title": "e.g. Masta Buildas \"Reptilian Body Snatchas\"",
+        "trackId": "6ipKQxPwCMwme4ew6BICgF"
+      },
+      "elementId": "item3344",
+      "href": "https://everynoise.com/engenremap-spiritualhiphop.html"
+    }
   ]
 }

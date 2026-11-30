@@ -15,9 +15,44 @@
   },
   "elementId": "item168",
   "href": "https://everynoise.com/artistprofile.html?id=0R2koXtj4TNRx5elbbd23o",
-  "id": "0R2koXtj4TNRx5elbbd23o",
+  "spotifyId": "0R2koXtj4TNRx5elbbd23o",
+  "itunesId": null,
   "genres": [
-    "sertanejo",
-    "sertanejotradicional"
+    {
+      "genreName": "sertanejo",
+      "positioning": {
+        "top": 9856,
+        "left": 808
+      },
+      "style": {
+        "color": "#b38800",
+        "fontSize": "117%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d7a71a211a5adbb009cb3d11c22c26d7b35e692c",
+        "title": "e.g. Rionegro & Solimões \"Chorando e Dançando\"",
+        "trackId": "1mxb4yfN6fSwWFYhkMHTMg"
+      },
+      "elementId": "item46",
+      "href": "https://everynoise.com/engenremap-sertanejo.html"
+    },
+    {
+      "genreName": "sertanejo tradicional",
+      "positioning": {
+        "top": 13237,
+        "left": 843
+      },
+      "style": {
+        "color": "#898f02",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/44a833fc7341d325898ac7049af4afade985eb89",
+        "title": "e.g. Lourenco & Lourival \"Franguinho na Panela\"",
+        "trackId": "6m12YhlJMrNMkH4ggWzUia"
+      },
+      "elementId": "item359",
+      "href": "https://everynoise.com/engenremap-sertanejotradicional.html"
+    }
   ]
 }

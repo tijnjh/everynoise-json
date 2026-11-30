@@ -15,9 +15,44 @@
   },
   "elementId": "item111",
   "href": "https://everynoise.com/artistprofile.html?id=0UH7dMBdNW0Z7BDygd4X88",
-  "id": "0UH7dMBdNW0Z7BDygd4X88",
+  "spotifyId": "0UH7dMBdNW0Z7BDygd4X88",
+  "itunesId": 467266261,
   "genres": [
-    "complextro",
-    "experimentaldubstep"
+    {
+      "genreName": "complextro",
+      "positioning": {
+        "top": 2731,
+        "left": 783
+      },
+      "style": {
+        "color": "#c58056",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b14c1d052aa861e3087f80b276c6db68e2b5e4ef",
+        "title": "e.g. Farleon \"Living Your Life - Original Mix\"",
+        "trackId": "6eHHJVvUslRMOsXE6dptcr"
+      },
+      "elementId": "item485",
+      "href": "https://everynoise.com/engenremap-complextro.html"
+    },
+    {
+      "genreName": "experimental dubstep",
+      "positioning": {
+        "top": 1294,
+        "left": 1071
+      },
+      "style": {
+        "color": "#c48091",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/77285a3b161a433ba1f0d45d1aaf628921cc9655",
+        "title": "e.g. Brothers Grinn \"Tik Tok - Bonkabass Mix\"",
+        "trackId": "3Vriu765SswrAPh237kBuD"
+      },
+      "elementId": "item6048",
+      "href": "https://everynoise.com/engenremap-experimentaldubstep.html"
+    }
   ]
 }

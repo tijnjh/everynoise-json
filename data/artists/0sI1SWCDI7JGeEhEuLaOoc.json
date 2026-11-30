@@ -15,9 +15,44 @@
   },
   "elementId": "item63",
   "href": "https://everynoise.com/artistprofile.html?id=0sI1SWCDI7JGeEhEuLaOoc",
-  "id": "0sI1SWCDI7JGeEhEuLaOoc",
+  "spotifyId": "0sI1SWCDI7JGeEhEuLaOoc",
+  "itunesId": null,
   "genres": [
-    "pianoblues",
-    "boogiewoogie"
+    {
+      "genreName": "piano blues",
+      "positioning": {
+        "top": 18247,
+        "left": 913
+      },
+      "style": {
+        "color": "#66882e",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/874cb01616800577a04c7dcb97b41090443991cf",
+        "title": "e.g. Big Maceo \"Worried Life Blues\"",
+        "trackId": "75GGQpqQwXVnIK5UPKEveI"
+      },
+      "elementId": "item1496",
+      "href": "https://everynoise.com/engenremap-pianoblues.html"
+    },
+    {
+      "genreName": "boogie-woogie",
+      "positioning": {
+        "top": 18352,
+        "left": 1007
+      },
+      "style": {
+        "color": "#6a8b88",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f86c5a8a492a3c7d61016a3b540746fafc7e63f0",
+        "title": "e.g. Albert Ammons \"Boogie Woogie Prayer\"",
+        "trackId": "5DETB3BsCmTaxsdU2xSYEx"
+      },
+      "elementId": "item4112",
+      "href": "https://everynoise.com/engenremap-boogiewoogie.html"
+    }
   ]
 }

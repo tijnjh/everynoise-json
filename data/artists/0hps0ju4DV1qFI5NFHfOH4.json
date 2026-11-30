@@ -15,9 +15,44 @@
   },
   "elementId": "item102",
   "href": "https://everynoise.com/artistprofile.html?id=0hps0ju4DV1qFI5NFHfOH4",
-  "id": "0hps0ju4DV1qFI5NFHfOH4",
+  "spotifyId": "0hps0ju4DV1qFI5NFHfOH4",
+  "itunesId": 30336,
   "genres": [
-    "smoothjazz",
-    "japanesejazz"
+    {
+      "genreName": "smooth jazz",
+      "positioning": {
+        "top": 9768,
+        "left": 931
+      },
+      "style": {
+        "color": "#889075",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0209574123491f729bff409733eafa90a1bcf5e5",
+        "title": "e.g. Joyce Cooling \"Third Wish\"",
+        "trackId": "6nrafhMBvaXH9srTIk5Y6U"
+      },
+      "elementId": "item649",
+      "href": "https://everynoise.com/engenremap-smoothjazz.html"
+    },
+    {
+      "genreName": "japanese jazz",
+      "positioning": {
+        "top": 14552,
+        "left": 779
+      },
+      "style": {
+        "color": "#7a8d97",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a1ba59e6e4bb0465d51a9053457e852f75ad6695",
+        "title": "e.g. Chihiro Yamanaka \"To S.\"",
+        "trackId": "1fxupOuHbut5ml1Dsu4q2c"
+      },
+      "elementId": "item2564",
+      "href": "https://everynoise.com/engenremap-japanesejazz.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item41",
   "href": "https://everynoise.com/artistprofile.html?id=5NhSUk5Sygly90DDO78eLK",
-  "id": "5NhSUk5Sygly90DDO78eLK",
+  "spotifyId": "5NhSUk5Sygly90DDO78eLK",
+  "itunesId": null,
   "genres": [
-    "medievalrock",
-    "celticpunk"
+    {
+      "genreName": "medieval rock",
+      "positioning": {
+        "top": 5582,
+        "left": 435
+      },
+      "style": {
+        "color": "#c56d1c",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/84f91931325703bd63c3997cf7bce807b83da100",
+        "title": "e.g. Ignis Fatuu \"Spiel des Lebens\"",
+        "trackId": "3WKAp41p6HpTA0bdH3khKl"
+      },
+      "elementId": "item997",
+      "href": "https://everynoise.com/engenremap-medievalrock.html"
+    },
+    {
+      "genreName": "celtic punk",
+      "positioning": {
+        "top": 7743,
+        "left": 346
+      },
+      "style": {
+        "color": "#d0690f",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/37d085dda329322cf473910b423f5b8be32ec3b7",
+        "title": "e.g. Brick Top Blaggers \"Walk the Plank Again\"",
+        "trackId": "6EiQJaVP4JLBDVhKTG8tZ3"
+      },
+      "elementId": "item1591",
+      "href": "https://everynoise.com/engenremap-celticpunk.html"
+    }
   ]
 }

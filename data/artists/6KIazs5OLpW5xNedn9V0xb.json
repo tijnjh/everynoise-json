@@ -15,9 +15,44 @@
   },
   "elementId": "item27",
   "href": "https://everynoise.com/artistprofile.html?id=6KIazs5OLpW5xNedn9V0xb",
-  "id": "6KIazs5OLpW5xNedn9V0xb",
+  "spotifyId": "6KIazs5OLpW5xNedn9V0xb",
+  "itunesId": null,
   "genres": [
-    "nitzhonot",
-    "goapsytrance"
+    {
+      "genreName": "nitzhonot",
+      "positioning": {
+        "top": 482,
+        "left": 893
+      },
+      "style": {
+        "color": "#e975ca",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7b9bf989ceefa44833180a811464af01717f700c",
+        "title": "e.g. Ephedra \"Experiments - Original Mix\"",
+        "trackId": "4GDOF1GUpDNj1sFKiUBlfC"
+      },
+      "elementId": "item4093",
+      "href": "https://everynoise.com/engenremap-nitzhonot.html"
+    },
+    {
+      "genreName": "goa psytrance",
+      "positioning": {
+        "top": 716,
+        "left": 990
+      },
+      "style": {
+        "color": "#e27ebe",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fb63dfd2e05db84a7ac21e46940fc364d2fc3beb",
+        "title": "e.g. Faders \"Oasis (Volcano on Mars Remix)\"",
+        "trackId": "6e8FdTzWujfp3esnWpYyXU"
+      },
+      "elementId": "item5522",
+      "href": "https://everynoise.com/engenremap-goapsytrance.html"
+    }
   ]
 }

@@ -15,10 +15,62 @@
   },
   "elementId": "item90",
   "href": "https://everynoise.com/artistprofile.html?id=4ULqAWicJ43wWH7rawCcwq",
-  "id": "4ULqAWicJ43wWH7rawCcwq",
+  "spotifyId": "4ULqAWicJ43wWH7rawCcwq",
+  "itunesId": null,
   "genres": [
-    "arabesk",
-    "turkishfolk",
-    "karadenizturkuleri"
+    {
+      "genreName": "arabesk",
+      "positioning": {
+        "top": 13775,
+        "left": 612
+      },
+      "style": {
+        "color": "#968609",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7af01e68dc66e93c20f76dbd1b5983e368a426a1",
+        "title": "e.g. Gökhan Güney \"El Değmesin\"",
+        "trackId": "2Lomdp5fE4paKZVSIHugpN"
+      },
+      "elementId": "item505",
+      "href": "https://everynoise.com/engenremap-arabesk.html"
+    },
+    {
+      "genreName": "turkish folk",
+      "positioning": {
+        "top": 15746,
+        "left": 609
+      },
+      "style": {
+        "color": "#779212",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8a34e5df38d6d6d255373f2dd026f536982cb5b8",
+        "title": "e.g. Hüseyin Turan \"Edremit'in Gelini\"",
+        "trackId": "4u6nd30NTdh5sjE815I6N3"
+      },
+      "elementId": "item571",
+      "href": "https://everynoise.com/engenremap-turkishfolk.html"
+    },
+    {
+      "genreName": "karadeniz turkuleri",
+      "positioning": {
+        "top": 12712,
+        "left": 718
+      },
+      "style": {
+        "color": "#97850d",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b30fcd5356d3f8267e78beddf2144bbcbee4f596",
+        "title": "e.g. Selçuk Balcı \"Deniz Üstünde Fener\"",
+        "trackId": "4ubZtLpRW7cFkjjvBxhYcp"
+      },
+      "elementId": "item1055",
+      "href": "https://everynoise.com/engenremap-karadenizturkuleri.html"
+    }
   ]
 }

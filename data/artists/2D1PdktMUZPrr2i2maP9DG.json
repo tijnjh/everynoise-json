@@ -15,9 +15,44 @@
   },
   "elementId": "item51",
   "href": "https://everynoise.com/artistprofile.html?id=2D1PdktMUZPrr2i2maP9DG",
-  "id": "2D1PdktMUZPrr2i2maP9DG",
+  "spotifyId": "2D1PdktMUZPrr2i2maP9DG",
+  "itunesId": null,
   "genres": [
-    "cumbialagunera",
-    "musicaduranguense"
+    {
+      "genreName": "cumbia lagunera",
+      "positioning": {
+        "top": 8001,
+        "left": 1126
+      },
+      "style": {
+        "color": "#b38b09",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/97f19b503a001d081392844617b2043a2b459018",
+        "title": "e.g. Furia Rebelde \"Osito Gominola\"",
+        "trackId": "1gHHKyZkiTJxcHic92fIij"
+      },
+      "elementId": "item1940",
+      "href": "https://everynoise.com/engenremap-cumbialagunera.html"
+    },
+    {
+      "genreName": "musica duranguense",
+      "positioning": {
+        "top": 12911,
+        "left": 1068
+      },
+      "style": {
+        "color": "#a28306",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/484345cad9255d5fff5c8c03dc27129af98287af",
+        "title": "e.g. Los Empacadores De Durango \"El Equipo De Los R\"",
+        "trackId": "0rjcsqV9MtfJZFnPvE3nEk"
+      },
+      "elementId": "item3637",
+      "href": "https://everynoise.com/engenremap-musicaduranguense.html"
+    }
   ]
 }

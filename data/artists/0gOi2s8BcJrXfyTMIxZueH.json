@@ -15,9 +15,44 @@
   },
   "elementId": "item40",
   "href": "https://everynoise.com/artistprofile.html?id=0gOi2s8BcJrXfyTMIxZueH",
-  "id": "0gOi2s8BcJrXfyTMIxZueH",
+  "spotifyId": "0gOi2s8BcJrXfyTMIxZueH",
+  "itunesId": null,
   "genres": [
-    "polishpostpunk",
-    "poznanindie"
+    {
+      "genreName": "polish post-punk",
+      "positioning": {
+        "top": 7643,
+        "left": 526
+      },
+      "style": {
+        "color": "#b37731",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3cddff6b7c5c037e178af06ea26988bf3f081134",
+        "title": "e.g. Klaus Mitffoch \"Jezu jak się cieszę\"",
+        "trackId": "1rD0BmlixRov9u1zPGFpZu"
+      },
+      "elementId": "item2797",
+      "href": "https://everynoise.com/engenremap-polishpostpunk.html"
+    },
+    {
+      "genreName": "poznan indie",
+      "positioning": {
+        "top": 7224,
+        "left": 469
+      },
+      "style": {
+        "color": "#b37934",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/526d2aacb0db3d7a007d3c793a8de319a21b1eac",
+        "title": "e.g. Muchy \"22 godziny\"",
+        "trackId": "0jbaVDk5DhYgSrpohVXUmk"
+      },
+      "elementId": "item5083",
+      "href": "https://everynoise.com/engenremap-poznanindie.html"
+    }
   ]
 }

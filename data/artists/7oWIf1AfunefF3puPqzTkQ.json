@@ -15,11 +15,80 @@
   },
   "elementId": "item135",
   "href": "https://everynoise.com/artistprofile.html?id=7oWIf1AfunefF3puPqzTkQ",
-  "id": "7oWIf1AfunefF3puPqzTkQ",
+  "spotifyId": "7oWIf1AfunefF3puPqzTkQ",
+  "itunesId": 66522619,
   "genres": [
-    "compositionalambient",
-    "contemporaryclassical",
-    "21stcenturyclassical",
-    "modernperformance"
+    {
+      "genreName": "compositional ambient",
+      "positioning": {
+        "top": 20317,
+        "left": 366
+      },
+      "style": {
+        "color": "#29a5be",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cdf16706e57a63373e0969bf6b1de5a0cfa47550",
+        "title": "e.g. Jóhann Jóhannsson \"A Model of the Universe\"",
+        "trackId": "5ay0cvjtVAbMLOe8gTadFh"
+      },
+      "elementId": "item314",
+      "href": "https://everynoise.com/engenremap-compositionalambient.html"
+    },
+    {
+      "genreName": "contemporary classical",
+      "positioning": {
+        "top": 21803,
+        "left": 329
+      },
+      "style": {
+        "color": "#1d9e96",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bffd59b41d8743374db2f2e44ca756d0ef02ce74",
+        "title": "e.g. Sofia Gubaidulina \"String Quartet No. 2\"",
+        "trackId": "0SmH4R3Crc2MjeKXZRWszq"
+      },
+      "elementId": "item1655",
+      "href": "https://everynoise.com/engenremap-contemporaryclassical.html"
+    },
+    {
+      "genreName": "21st century classical",
+      "positioning": {
+        "top": 21303,
+        "left": 272
+      },
+      "style": {
+        "color": "#219b79",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8bdd921b862a94ac918984e3eb71710d036b2e0f",
+        "title": "e.g. Thomas Adès \"Arcadiana, Op. 12: VI. O Albion\"",
+        "trackId": "5qU2ayuH27qR9pN8YzzOo4"
+      },
+      "elementId": "item2382",
+      "href": "https://everynoise.com/engenremap-21stcenturyclassical.html"
+    },
+    {
+      "genreName": "modern performance",
+      "positioning": {
+        "top": 20076,
+        "left": 348
+      },
+      "style": {
+        "color": "#2e9479",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7533b606f9154cb78bcd65171b94b6ec7b4ea130",
+        "title": "e.g. Ensemble Recherche \"Something Wild in the City: Mary Ann's Theme (1960) for horn, celesta, and string Quartet\"",
+        "trackId": "1p7PMNcrcRC8AZ5aQRHB8u"
+      },
+      "elementId": "item5902",
+      "href": "https://everynoise.com/engenremap-modernperformance.html"
+    }
   ]
 }

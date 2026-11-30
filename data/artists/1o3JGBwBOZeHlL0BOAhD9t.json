@@ -15,9 +15,44 @@
   },
   "elementId": "item212",
   "href": "https://everynoise.com/artistprofile.html?id=1o3JGBwBOZeHlL0BOAhD9t",
-  "id": "1o3JGBwBOZeHlL0BOAhD9t",
+  "spotifyId": "1o3JGBwBOZeHlL0BOAhD9t",
+  "itunesId": null,
   "genres": [
-    "hardrock",
-    "speedmetal"
+    {
+      "genreName": "hard rock",
+      "positioning": {
+        "top": 10110,
+        "left": 368
+      },
+      "style": {
+        "color": "#c26220",
+        "fontSize": "120%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ad97ce828e504498e211b6525c5ccee86642786b",
+        "title": "e.g. Blue Öyster Cult \"(Don't Fear) The Reaper\"",
+        "trackId": "5QTxFnGygVM4jFQiBovmRo"
+      },
+      "elementId": "item30",
+      "href": "https://everynoise.com/engenremap-hardrock.html"
+    },
+    {
+      "genreName": "speed metal",
+      "positioning": {
+        "top": 8222,
+        "left": 203
+      },
+      "style": {
+        "color": "#e24a31",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fef6939070f877d0d6670492eeb2b8ae253ecc1a",
+        "title": "e.g. Metal Church \"Metal Church\"",
+        "trackId": "34LXW73avo8xz0NLiVuiow"
+      },
+      "elementId": "item435",
+      "href": "https://everynoise.com/engenremap-speedmetal.html"
+    }
   ]
 }

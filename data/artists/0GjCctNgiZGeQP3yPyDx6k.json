@@ -15,9 +15,44 @@
   },
   "elementId": "item97",
   "href": "https://everynoise.com/artistprofile.html?id=0GjCctNgiZGeQP3yPyDx6k",
-  "id": "0GjCctNgiZGeQP3yPyDx6k",
+  "spotifyId": "0GjCctNgiZGeQP3yPyDx6k",
+  "itunesId": null,
   "genres": [
-    "dancepunk",
-    "vancouverpunk"
+    {
+      "genreName": "dance-punk",
+      "positioning": {
+        "top": 3565,
+        "left": 639
+      },
+      "style": {
+        "color": "#c17640",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/704b4ddb7afe9346a76723d741b75d5fb41ae10a",
+        "title": "e.g. The Rapture \"Echoes\"",
+        "trackId": "7wg5h9uqPvRngy5WUQKlAs"
+      },
+      "elementId": "item631",
+      "href": "https://everynoise.com/engenremap-dancepunk.html"
+    },
+    {
+      "genreName": "vancouver punk",
+      "positioning": {
+        "top": 8395,
+        "left": 292
+      },
+      "style": {
+        "color": "#da5728",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1642194de53a4c145e285feba9fa328e338d75d5",
+        "title": "e.g. AANTHEMS \"White Weapon\"",
+        "trackId": "6PvxWJ0SSZu5eFryOlCLS3"
+      },
+      "elementId": "item2762",
+      "href": "https://everynoise.com/engenremap-vancouverpunk.html"
+    }
   ]
 }

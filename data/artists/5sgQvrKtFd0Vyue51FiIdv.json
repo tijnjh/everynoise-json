@@ -15,9 +15,44 @@
   },
   "elementId": "item13",
   "href": "https://everynoise.com/artistprofile.html?id=5sgQvrKtFd0Vyue51FiIdv",
-  "id": "5sgQvrKtFd0Vyue51FiIdv",
+  "spotifyId": "5sgQvrKtFd0Vyue51FiIdv",
+  "itunesId": null,
   "genres": [
-    "greekcontemporaryclassical",
-    "experimentalpercussion"
+    {
+      "genreName": "greek contemporary classical",
+      "positioning": {
+        "top": 18581,
+        "left": 490
+      },
+      "style": {
+        "color": "#4b9972",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/687e3f20d7cb81fda00b6eca94c1e033e8f50a9e",
+        "title": "e.g. Eleni Karaindrou \"The Weeping Meadow\"",
+        "trackId": "4HzD8n7PyUr8gkGRj59hGv"
+      },
+      "elementId": "item3776",
+      "href": "https://everynoise.com/engenremap-greekcontemporaryclassical.html"
+    },
+    {
+      "genreName": "experimental percussion",
+      "positioning": {
+        "top": 15249,
+        "left": 561
+      },
+      "style": {
+        "color": "#6e7b92",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/73a316253e21dab7125d882ac3c562f6e4a44de6",
+        "title": "e.g. Valentina Magaletti \"Rumours of Bread\"",
+        "trackId": "3gfHadzT6UhT1CxBBCDOuH"
+      },
+      "elementId": "item5743",
+      "href": "https://everynoise.com/engenremap-experimentalpercussion.html"
+    }
   ]
 }

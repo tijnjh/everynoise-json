@@ -15,9 +15,44 @@
   },
   "elementId": "item31",
   "href": "https://everynoise.com/artistprofile.html?id=2AztJcP4GBEvmSrioSUkgV",
-  "id": "2AztJcP4GBEvmSrioSUkgV",
+  "spotifyId": "2AztJcP4GBEvmSrioSUkgV",
+  "itunesId": null,
   "genres": [
-    "braziliangroovemetal",
-    "folkmetallatinoamericano"
+    {
+      "genreName": "brazilian groove metal",
+      "positioning": {
+        "top": 10208,
+        "left": 312
+      },
+      "style": {
+        "color": "#e24838",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6872c1cff7bdfa31df19ff6cad7c7f0e8e28b899",
+        "title": "e.g. Sepultura \"Roots Bloody Roots\"",
+        "trackId": "6ursmCnbc9oDRGa2yHKkoZ"
+      },
+      "elementId": "item2805",
+      "href": "https://everynoise.com/engenremap-braziliangroovemetal.html"
+    },
+    {
+      "genreName": "folk metal latinoamericano",
+      "positioning": {
+        "top": 8776,
+        "left": 242
+      },
+      "style": {
+        "color": "#ce6734",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c44004e8752188db56b664035f317e669cc67bad",
+        "title": "e.g. Cemican \"Itlach In Mictlantecuhtli\"",
+        "trackId": "34GRaNwJWPza6cDVimRI4F"
+      },
+      "elementId": "item5242",
+      "href": "https://everynoise.com/engenremap-folkmetallatinoamericano.html"
+    }
   ]
 }

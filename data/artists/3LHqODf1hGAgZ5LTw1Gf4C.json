@@ -15,9 +15,44 @@
   },
   "elementId": "item12",
   "href": "https://everynoise.com/artistprofile.html?id=3LHqODf1hGAgZ5LTw1Gf4C",
-  "id": "3LHqODf1hGAgZ5LTw1Gf4C",
+  "spotifyId": "3LHqODf1hGAgZ5LTw1Gf4C",
+  "itunesId": null,
   "genres": [
-    "organicelectronic",
-    "organichouse"
+    {
+      "genreName": "organic electronic",
+      "positioning": {
+        "top": 1812,
+        "left": 1244
+      },
+      "style": {
+        "color": "#a098b7",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7206348edfccbb8c6b23a5d7aa1c0f086122aa26",
+        "title": "e.g. Dandara \"Quiero - Radio Edit\"",
+        "trackId": "60MvW5eHV1a7iyQk3Ne2le"
+      },
+      "elementId": "item1236",
+      "href": "https://everynoise.com/engenremap-organicelectronic.html"
+    },
+    {
+      "genreName": "organic house",
+      "positioning": {
+        "top": 697,
+        "left": 1332
+      },
+      "style": {
+        "color": "#ab98c6",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f43c85173f066a0962467bc8d86a9fc867b85813",
+        "title": "e.g. Nhii \"Feather - Iorie & Madmotormiquel Remix\"",
+        "trackId": "5cPkKWedtNGlXW4sUdAgvz"
+      },
+      "elementId": "item1330",
+      "href": "https://everynoise.com/engenremap-organichouse.html"
+    }
   ]
 }

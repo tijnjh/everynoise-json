@@ -15,9 +15,44 @@
   },
   "elementId": "item12",
   "href": "https://everynoise.com/artistprofile.html?id=3Fu85RBYU6DmX59C9Jj8S9",
-  "id": "3Fu85RBYU6DmX59C9Jj8S9",
+  "spotifyId": "3Fu85RBYU6DmX59C9Jj8S9",
+  "itunesId": null,
   "genres": [
-    "prewarblues",
-    "jugband"
+    {
+      "genreName": "pre-war blues",
+      "positioning": {
+        "top": 21975,
+        "left": 1170
+      },
+      "style": {
+        "color": "#389b2a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/517f33f1da6529d5ff33e7d555c779675afd6023",
+        "title": "e.g. Robert Johnson \"Cross Road Blues\"",
+        "trackId": "1TrGdXSgiBm8W68D2K1COG"
+      },
+      "elementId": "item4644",
+      "href": "https://everynoise.com/engenremap-prewarblues.html"
+    },
+    {
+      "genreName": "jug band",
+      "positioning": {
+        "top": 20514,
+        "left": 1038
+      },
+      "style": {
+        "color": "#518f28",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/772ad8a3e972b052d78b17492d0d99b33f08c72b",
+        "title": "e.g. Dixieland Jug Blowers \"Banjoreno\"",
+        "trackId": "4He1HxkLrgV3lxvG9dY954"
+      },
+      "elementId": "item5391",
+      "href": "https://everynoise.com/engenremap-jugband.html"
+    }
   ]
 }

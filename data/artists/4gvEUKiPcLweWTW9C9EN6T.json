@@ -15,10 +15,62 @@
   },
   "elementId": "item42",
   "href": "https://everynoise.com/artistprofile.html?id=4gvEUKiPcLweWTW9C9EN6T",
-  "id": "4gvEUKiPcLweWTW9C9EN6T",
+  "spotifyId": "4gvEUKiPcLweWTW9C9EN6T",
+  "itunesId": null,
   "genres": [
-    "brassband",
-    "brassensemble",
-    "britishbrassband"
+    {
+      "genreName": "brass band",
+      "positioning": {
+        "top": 14638,
+        "left": 758
+      },
+      "style": {
+        "color": "#818480",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/80e5bd5b7252905f16816803c16a322affa5294b",
+        "title": "e.g. Rebirth Brass Band \"Do Whatcha Wanna\"",
+        "trackId": "5UqzRN9qi2oxmKWff9oIRC"
+      },
+      "elementId": "item2595",
+      "href": "https://everynoise.com/engenremap-brassband.html"
+    },
+    {
+      "genreName": "brass ensemble",
+      "positioning": {
+        "top": 20748,
+        "left": 492
+      },
+      "style": {
+        "color": "#3997bf",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/72f95b60ba770eab130960aa1c17aaa4735edd3e",
+        "title": "e.g. The Philip Jones Brass Ensemble \"Entry of the Gladiators (Arr. for Brass Ensemble)\"",
+        "trackId": "2x0iD3KWQJq42iizPCMg3e"
+      },
+      "elementId": "item4817",
+      "href": "https://everynoise.com/engenremap-brassensemble.html"
+    },
+    {
+      "genreName": "british brass band",
+      "positioning": {
+        "top": 21242,
+        "left": 400
+      },
+      "style": {
+        "color": "#3990c9",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fea4bd160e782139378784dce8e4d708120e6777",
+        "title": "e.g. Brighouse And Rastrick Brass Band \"The Floral Dance\"",
+        "trackId": "1QfaXzeHGPavaO5GOV8HDu"
+      },
+      "elementId": "item5200",
+      "href": "https://everynoise.com/engenremap-britishbrassband.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item80",
   "href": "https://everynoise.com/artistprofile.html?id=24EtVHju2o9Zm5P39iKosx",
-  "id": "24EtVHju2o9Zm5P39iKosx",
+  "spotifyId": "24EtVHju2o9Zm5P39iKosx",
+  "itunesId": null,
   "genres": [
-    "talentshow",
-    "spanishpop"
+    {
+      "genreName": "talent show",
+      "positioning": {
+        "top": 4617,
+        "left": 683
+      },
+      "style": {
+        "color": "#b18405",
+        "fontSize": "111%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9569ed39233720069f71c9e0503af9b2862c33d6",
+        "title": "e.g. Olly Murs \"Troublemaker (feat. Flo Rida)\"",
+        "trackId": "6s8nHXTJVqFjXE4yVZPDHR"
+      },
+      "elementId": "item112",
+      "href": "https://everynoise.com/engenremap-talentshow.html"
+    },
+    {
+      "genreName": "spanish pop",
+      "positioning": {
+        "top": 6665,
+        "left": 758
+      },
+      "style": {
+        "color": "#b58405",
+        "fontSize": "111%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/73b5ecb7b405bb04a7add957841a43022d4bf9aa",
+        "title": "e.g. El Canto Del Loco \"Zapatillas\"",
+        "trackId": "42VgiRyg0YjtRVLiPFNxPJ"
+      },
+      "elementId": "item113",
+      "href": "https://everynoise.com/engenremap-spanishpop.html"
+    }
   ]
 }

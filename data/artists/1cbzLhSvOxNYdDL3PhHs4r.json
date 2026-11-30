@@ -15,9 +15,44 @@
   },
   "elementId": "item143",
   "href": "https://everynoise.com/artistprofile.html?id=1cbzLhSvOxNYdDL3PhHs4r",
-  "id": "1cbzLhSvOxNYdDL3PhHs4r",
+  "spotifyId": "1cbzLhSvOxNYdDL3PhHs4r",
+  "itunesId": null,
   "genres": [
-    "muzicapopulara",
-    "muzicaardeleneasca"
+    {
+      "genreName": "muzica populara",
+      "positioning": {
+        "top": 18147,
+        "left": 618
+      },
+      "style": {
+        "color": "#709920",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/835a20536c9dd43d7f90d9163e4454fb2606b988",
+        "title": "e.g. Maria Ciobanu \"Trece vremea, anii-mi trec pe rand\"",
+        "trackId": "24wtA3QmWFPT9vHPccGA05"
+      },
+      "elementId": "item4771",
+      "href": "https://everynoise.com/engenremap-muzicapopulara.html"
+    },
+    {
+      "genreName": "muzica ardeleneasca",
+      "positioning": {
+        "top": 17424,
+        "left": 571
+      },
+      "style": {
+        "color": "#6c9f0c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8eb4ed3e1d1a47fdc6abad32bd3b2f9b38238cf2",
+        "title": "e.g. Veta Biris \"Tu, Ardeal\"",
+        "trackId": "2Hlo593TsCdufk8zppFc1T"
+      },
+      "elementId": "item5446",
+      "href": "https://everynoise.com/engenremap-muzicaardeleneasca.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item104",
   "href": "https://everynoise.com/artistprofile.html?id=71GpODupq5vjwvwXF06Vqz",
-  "id": "71GpODupq5vjwvwXF06Vqz",
+  "spotifyId": "71GpODupq5vjwvwXF06Vqz",
+  "itunesId": null,
   "genres": [
-    "reggaerock",
-    "eastcoastreggae"
+    {
+      "genreName": "reggae rock",
+      "positioning": {
+        "top": 5842,
+        "left": 984
+      },
+      "style": {
+        "color": "#a58b10",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3ef1ec1461d3eb34a0de4952171c8e4d0597da59",
+        "title": "e.g. Tomorrows Bad Seeds \"Bad Seeds\"",
+        "trackId": "1nAowDnk4GGdV4YsE08wd7"
+      },
+      "elementId": "item630",
+      "href": "https://everynoise.com/engenremap-reggaerock.html"
+    },
+    {
+      "genreName": "east coast reggae",
+      "positioning": {
+        "top": 7950,
+        "left": 1004
+      },
+      "style": {
+        "color": "#a38d13",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4d025318a311816a77776454b37d6b7fee1117fd",
+        "title": "e.g. Sun-Dried Vibes \"Rewind This\"",
+        "trackId": "16tAHBJochJnjZsNSvBpTo"
+      },
+      "elementId": "item1759",
+      "href": "https://everynoise.com/engenremap-eastcoastreggae.html"
+    }
   ]
 }

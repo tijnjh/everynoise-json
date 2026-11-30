@@ -15,9 +15,44 @@
   },
   "elementId": "item103",
   "href": "https://everynoise.com/artistprofile.html?id=1FNHmHusGldMh5PAtW0zrK",
-  "id": "1FNHmHusGldMh5PAtW0zrK",
+  "spotifyId": "1FNHmHusGldMh5PAtW0zrK",
+  "itunesId": null,
   "genres": [
-    "classify",
-    "popsorchestra"
+    {
+      "genreName": "classify",
+      "positioning": {
+        "top": 17797,
+        "left": 837
+      },
+      "style": {
+        "color": "#36add6",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/76fb5a8eb8b6d6fe2a259e135df33996bf488c31",
+        "title": "e.g. Amanda Crow \"Someone Like You - Piano Version\"",
+        "trackId": "2NrNKpo9jN84D6oEUm5wwr"
+      },
+      "elementId": "item1079",
+      "href": "https://everynoise.com/engenremap-classify.html"
+    },
+    {
+      "genreName": "pops orchestra",
+      "positioning": {
+        "top": 18790,
+        "left": 296
+      },
+      "style": {
+        "color": "#41969c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1cb122b43a8849399c61533b09d44334360d7cce",
+        "title": "e.g. Boston Pops Orchestra \"E.T.: Flying Theme\"",
+        "trackId": "1mMryOHKJVxV5iNFZsDjay"
+      },
+      "elementId": "item5296",
+      "href": "https://everynoise.com/engenremap-popsorchestra.html"
+    }
   ]
 }

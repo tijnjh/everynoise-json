@@ -15,11 +15,80 @@
   },
   "elementId": "item60",
   "href": "https://everynoise.com/artistprofile.html?id=4xls23Ye9WR9yy3yYMpAMm",
-  "id": "4xls23Ye9WR9yy3yYMpAMm",
+  "spotifyId": "4xls23Ye9WR9yy3yYMpAMm",
+  "itunesId": null,
   "genres": [
-    "soul",
-    "rockandroll",
-    "rockabilly",
-    "blues"
+    {
+      "genreName": "soul",
+      "positioning": {
+        "top": 16511,
+        "left": 832
+      },
+      "style": {
+        "color": "#698716",
+        "fontSize": "114%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b7d1edc8d69475f33a6025d4746bb02b04df4adc",
+        "title": "e.g. Curtis Mayfield \"Move On Up\"",
+        "trackId": "2cK7SJ2O3CqDRHeixvFKgh"
+      },
+      "elementId": "item68",
+      "href": "https://everynoise.com/engenremap-soul.html"
+    },
+    {
+      "genreName": "rock-and-roll",
+      "positioning": {
+        "top": 15435,
+        "left": 739
+      },
+      "style": {
+        "color": "#84800e",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9ec42ccff69fddc168527bbb16e7aebf2d4e3476",
+        "title": "e.g. The Big Bopper \"Chantilly Lace\"",
+        "trackId": "07GtDOCxmye5KDWsTSACPk"
+      },
+      "elementId": "item230",
+      "href": "https://everynoise.com/engenremap-rockandroll.html"
+    },
+    {
+      "genreName": "rockabilly",
+      "positioning": {
+        "top": 15522,
+        "left": 763
+      },
+      "style": {
+        "color": "#877d0e",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ac03d09d91b7e32a83cf73f8230d2f8e52c8c16e",
+        "title": "e.g. Gene Vincent \"Lotta Lovin'\"",
+        "trackId": "6KQvsxXgoQ6kmgabMbRGXI"
+      },
+      "elementId": "item308",
+      "href": "https://everynoise.com/engenremap-rockabilly.html"
+    },
+    {
+      "genreName": "blues",
+      "positioning": {
+        "top": 17792,
+        "left": 1000
+      },
+      "style": {
+        "color": "#718321",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ab0f2a6dc2daf301ed78d02c8adc7b931675088d",
+        "title": "e.g. T-Bone Walker \"Call It Stormy Monday But Tuesday Is Just As Bad\"",
+        "trackId": "7uMiAVsZy9Iash5gPsoTxe"
+      },
+      "elementId": "item523",
+      "href": "https://everynoise.com/engenremap-blues.html"
+    }
   ]
 }

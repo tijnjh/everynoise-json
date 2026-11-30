@@ -15,9 +15,44 @@
   },
   "elementId": "item42",
   "href": "https://everynoise.com/artistprofile.html?id=0U06WlIl1leJMEHBf7WAwR",
-  "id": "0U06WlIl1leJMEHBf7WAwR",
+  "spotifyId": "0U06WlIl1leJMEHBf7WAwR",
+  "itunesId": 79831496,
   "genres": [
-    "athensindie",
-    "postdoommetal"
+    {
+      "genreName": "athens indie",
+      "positioning": {
+        "top": 10257,
+        "left": 416
+      },
+      "style": {
+        "color": "#aa7c33",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d0912b1efc7b4c0ae8d89d545c7c023d08581792",
+        "title": "e.g. Well Kept \"Good Thoughts\"",
+        "trackId": "5ZIF0htcS0mDq8yZk46pbh"
+      },
+      "elementId": "item1039",
+      "href": "https://everynoise.com/engenremap-athensindie.html"
+    },
+    {
+      "genreName": "post-doom metal",
+      "positioning": {
+        "top": 11490,
+        "left": 127
+      },
+      "style": {
+        "color": "#c35993",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3621f441cbb5058373fb3a7d9614632f85d67eae",
+        "title": "e.g. Sumac \"Image of Control (II)\"",
+        "trackId": "309iQkCKxZMYsaHajSuah9"
+      },
+      "elementId": "item2919",
+      "href": "https://everynoise.com/engenremap-postdoommetal.html"
+    }
   ]
 }

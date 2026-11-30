@@ -15,9 +15,44 @@
   },
   "elementId": "item127",
   "href": "https://everynoise.com/artistprofile.html?id=05brE7yGJDmIYlMirfSi0B",
-  "id": "05brE7yGJDmIYlMirfSi0B",
+  "spotifyId": "05brE7yGJDmIYlMirfSi0B",
+  "itunesId": null,
   "genres": [
-    "italianpop",
-    "milanindie"
+    {
+      "genreName": "italian pop",
+      "positioning": {
+        "top": 9338,
+        "left": 751
+      },
+      "style": {
+        "color": "#a28b06",
+        "fontSize": "114%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/28765fd9281f1c6ae3b1163a53f8c4564eb8fff2",
+        "title": "e.g. Takagi & Ketra \"EVERYDAY (feat. Shiva, ANNA, Geolier)\"",
+        "trackId": "20bTkdvyWZjO4ORHmzXQR4"
+      },
+      "elementId": "item72",
+      "href": "https://everynoise.com/engenremap-italianpop.html"
+    },
+    {
+      "genreName": "milan indie",
+      "positioning": {
+        "top": 7173,
+        "left": 674
+      },
+      "style": {
+        "color": "#a5871c",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fe77059249db85aa26d46c3aef0375548637f39f",
+        "title": "e.g. Generic Animal \"Broncio\"",
+        "trackId": "69SEAsla3QUFqyQDVBrwb6"
+      },
+      "elementId": "item886",
+      "href": "https://everynoise.com/engenremap-milanindie.html"
+    }
   ]
 }

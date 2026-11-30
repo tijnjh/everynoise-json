@@ -15,10 +15,62 @@
   },
   "elementId": "item18",
   "href": "https://everynoise.com/artistprofile.html?id=0TuCYPg3Na5TogmBIEl7T5",
-  "id": "0TuCYPg3Na5TogmBIEl7T5",
+  "spotifyId": "0TuCYPg3Na5TogmBIEl7T5",
+  "itunesId": null,
   "genres": [
-    "griot",
-    "musiquemauritanienne",
-    "moorishtraditional"
+    {
+      "genreName": "griot",
+      "positioning": {
+        "top": 12227,
+        "left": 1002
+      },
+      "style": {
+        "color": "#9b8a2b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/afe276bf195782c43b93a40f0602dcf4647c6dc9",
+        "title": "e.g. Kassé-Mady Diabaté \"Kiriké\"",
+        "trackId": "5K5TnuDvCWDcbG73DHQ9Ne"
+      },
+      "elementId": "item3368",
+      "href": "https://everynoise.com/engenremap-griot.html"
+    },
+    {
+      "genreName": "musique mauritanienne",
+      "positioning": {
+        "top": 12203,
+        "left": 980
+      },
+      "style": {
+        "color": "#a18c07",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/930ea8a5e66fd9bd79c561eb7bfa625082e93308",
+        "title": "e.g. CeePee \"Peace\"",
+        "trackId": "5tTE8P707zNcRUG2M3unIU"
+      },
+      "elementId": "item5519",
+      "href": "https://everynoise.com/engenremap-musiquemauritanienne.html"
+    },
+    {
+      "genreName": "moorish traditional",
+      "positioning": {
+        "top": 14823,
+        "left": 939
+      },
+      "style": {
+        "color": "#7d822b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a02098a65f828f73cd451e757f137f00abb61d50",
+        "title": "e.g. Khalifa Ould Eide \"Waidalal Waidalal\"",
+        "trackId": "2DgVHi5wYD4ASj7kYsFiMN"
+      },
+      "elementId": "item5908",
+      "href": "https://everynoise.com/engenremap-moorishtraditional.html"
+    }
   ]
 }

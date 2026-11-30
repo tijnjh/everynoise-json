@@ -15,10 +15,62 @@
   },
   "elementId": "item3",
   "href": "https://everynoise.com/artistprofile.html?id=7m63GptZSke3jGqCxR4rom",
-  "id": "7m63GptZSke3jGqCxR4rom",
+  "spotifyId": "7m63GptZSke3jGqCxR4rom",
+  "itunesId": 129994987,
   "genres": [
-    "gaiandoom",
-    "belgianindierock",
-    "belgianmetal"
+    {
+      "genreName": "gaian doom",
+      "positioning": {
+        "top": 11612,
+        "left": 163
+      },
+      "style": {
+        "color": "#a47768",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5de22cdecf333d4678e4d3e713d62ba80c0e0514",
+        "title": "e.g. SubRosa \"Borrowed Time, Borrowed Eyes\"",
+        "trackId": "0L0oz4yFk5hMmo52qAUQRF"
+      },
+      "elementId": "item2458",
+      "href": "https://everynoise.com/engenremap-gaiandoom.html"
+    },
+    {
+      "genreName": "belgian indie rock",
+      "positioning": {
+        "top": 8481,
+        "left": 398
+      },
+      "style": {
+        "color": "#a67b56",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cd120c1b981a89390a46bcf441839d9cf1aeb3a9",
+        "title": "e.g. Evil Superstars \"It's A Sad Sad Planet - New Version\"",
+        "trackId": "4cRzFKu2Rm0ZEw2a3Zvbod"
+      },
+      "elementId": "item3594",
+      "href": "https://everynoise.com/engenremap-belgianindierock.html"
+    },
+    {
+      "genreName": "belgian metal",
+      "positioning": {
+        "top": 8197,
+        "left": 174
+      },
+      "style": {
+        "color": "#db5059",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/102295f7c5e91caf2da6f8300e6c841a19cec97b",
+        "title": "e.g. STAKE \"Dickhead\"",
+        "trackId": "34uwL0ulkK25wNFeilwXYa"
+      },
+      "elementId": "item3720",
+      "href": "https://everynoise.com/engenremap-belgianmetal.html"
+    }
   ]
 }

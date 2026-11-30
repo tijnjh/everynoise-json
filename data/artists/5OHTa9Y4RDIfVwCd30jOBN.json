@@ -15,9 +15,44 @@
   },
   "elementId": "item42",
   "href": "https://everynoise.com/artistprofile.html?id=5OHTa9Y4RDIfVwCd30jOBN",
-  "id": "5OHTa9Y4RDIfVwCd30jOBN",
+  "spotifyId": "5OHTa9Y4RDIfVwCd30jOBN",
+  "itunesId": null,
   "genres": [
-    "fotbollslatar",
-    "fanchant"
+    {
+      "genreName": "fotbollslatar",
+      "positioning": {
+        "top": 8766,
+        "left": 788
+      },
+      "style": {
+        "color": "#a5800c",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bb94eebd5d99019ad14285d992378dc72949cb67",
+        "title": "e.g. De Vet Du \"SUPA\"",
+        "trackId": "4gORd3Ws62ueWU2tQ2Fe16"
+      },
+      "elementId": "item1657",
+      "href": "https://everynoise.com/engenremap-fotbollslatar.html"
+    },
+    {
+      "genreName": "fan chant",
+      "positioning": {
+        "top": 18878,
+        "left": 412
+      },
+      "style": {
+        "color": "#b0436e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c895a1c8ba0ca9c11c14441a12c30cdceda82cf8",
+        "title": "e.g. Football Chants \"boca juniors Musica\"",
+        "trackId": "0heHSXJyXSfD7EPUvD2TRS"
+      },
+      "elementId": "item3574",
+      "href": "https://everynoise.com/engenremap-fanchant.html"
+    }
   ]
 }

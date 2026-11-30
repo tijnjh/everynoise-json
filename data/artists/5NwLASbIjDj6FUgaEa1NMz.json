@@ -15,9 +15,44 @@
   },
   "elementId": "item17",
   "href": "https://everynoise.com/artistprofile.html?id=5NwLASbIjDj6FUgaEa1NMz",
-  "id": "5NwLASbIjDj6FUgaEa1NMz",
+  "spotifyId": "5NwLASbIjDj6FUgaEa1NMz",
+  "itunesId": null,
   "genres": [
-    "bostonfolk",
-    "kindierock"
+    {
+      "genreName": "boston folk",
+      "positioning": {
+        "top": 14601,
+        "left": 607
+      },
+      "style": {
+        "color": "#669b0c",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/03636693c01676b5423dc1c1690afce26d46dbf1",
+        "title": "e.g. Lula Wiles \"Love Gone Wrong\"",
+        "trackId": "4x3c8AbiCt9HV9E4rXsseZ"
+      },
+      "elementId": "item1199",
+      "href": "https://everynoise.com/engenremap-bostonfolk.html"
+    },
+    {
+      "genreName": "kindie rock",
+      "positioning": {
+        "top": 12784,
+        "left": 990
+      },
+      "style": {
+        "color": "#858b05",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9856ca7d6f5ff9df07da367d2aa42ec3c316768e",
+        "title": "e.g. Brady Rymer and the Little Band That Could \"Jump Up (It's a Good Day)\"",
+        "trackId": "79bdAri3mWjJPmCV5DetHs"
+      },
+      "elementId": "item1919",
+      "href": "https://everynoise.com/engenremap-kindierock.html"
+    }
   ]
 }

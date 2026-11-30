@@ -15,9 +15,44 @@
   },
   "elementId": "item35",
   "href": "https://everynoise.com/artistprofile.html?id=3Z1yaFUknAq52KBVmrYpqy",
-  "id": "3Z1yaFUknAq52KBVmrYpqy",
+  "spotifyId": "3Z1yaFUknAq52KBVmrYpqy",
+  "itunesId": null,
   "genres": [
-    "barnmusik",
-    "swedishjazz"
+    {
+      "genreName": "barnmusik",
+      "positioning": {
+        "top": 14896,
+        "left": 1073
+      },
+      "style": {
+        "color": "#5b8f23",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2ef33e2d148466583872acd02d3213bddd92d367",
+        "title": "e.g. Truls Söderman Carlberg \"Du käre lille snickerbo\"",
+        "trackId": "2qWK67avb4EndczgysMkxu"
+      },
+      "elementId": "item853",
+      "href": "https://everynoise.com/engenremap-barnmusik.html"
+    },
+    {
+      "genreName": "swedish jazz",
+      "positioning": {
+        "top": 17926,
+        "left": 721
+      },
+      "style": {
+        "color": "#4f9a62",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a1a7acbbbdb7399646f5a00c3e5d7c5ec03d173b",
+        "title": "e.g. Esbjörn Svensson Trio \"Where We Used To Live\"",
+        "trackId": "0Y6WjYBWld3reWsTMT8FTd"
+      },
+      "elementId": "item1974",
+      "href": "https://everynoise.com/engenremap-swedishjazz.html"
+    }
   ]
 }

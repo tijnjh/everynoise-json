@@ -15,13 +15,116 @@
   },
   "elementId": "item110",
   "href": "https://everynoise.com/artistprofile.html?id=1MQRPuoeTco2jn6bWzhV6H",
-  "id": "1MQRPuoeTco2jn6bWzhV6H",
+  "spotifyId": "1MQRPuoeTco2jn6bWzhV6H",
+  "itunesId": 42069878,
   "genres": [
-    "finnishpop",
-    "suomirock",
-    "iskelma",
-    "classiciskelma",
-    "classicfinnishpop",
-    "classicfinnishrock"
+    {
+      "genreName": "finnish pop",
+      "positioning": {
+        "top": 5729,
+        "left": 670
+      },
+      "style": {
+        "color": "#a68807",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/848d042ad4698aaf51f82f8e9e8c47a89dcadbab",
+        "title": "e.g. Jannika B \"Paras osa\"",
+        "trackId": "6vKo37eHfd7O6uraCVtpiB"
+      },
+      "elementId": "item671",
+      "href": "https://everynoise.com/engenremap-finnishpop.html"
+    },
+    {
+      "genreName": "suomi rock",
+      "positioning": {
+        "top": 8934,
+        "left": 599
+      },
+      "style": {
+        "color": "#a97e10",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cbdf284169459662d42bdb6a244dcaed53fe7029",
+        "title": "e.g. Ismo Alanko \"Taiteilijaelämää\"",
+        "trackId": "5Jrw5bbvh56dZVDwQGs23d"
+      },
+      "elementId": "item940",
+      "href": "https://everynoise.com/engenremap-suomirock.html"
+    },
+    {
+      "genreName": "iskelma",
+      "positioning": {
+        "top": 9611,
+        "left": 674
+      },
+      "style": {
+        "color": "#968a04",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4fb445d3bd8dfceb77b37c93522f70c030bc7eb5",
+        "title": "e.g. Anne Mattila \"Asfalttiviidakko\"",
+        "trackId": "37azAJKE5UT79amuLveJv3"
+      },
+      "elementId": "item1114",
+      "href": "https://everynoise.com/engenremap-iskelma.html"
+    },
+    {
+      "genreName": "classic iskelma",
+      "positioning": {
+        "top": 14132,
+        "left": 711
+      },
+      "style": {
+        "color": "#7c8f07",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ec3fdd6d19eb98e1093ded5be17d89f6f9784f9c",
+        "title": "e.g. Marita Taavitsainen \"André\"",
+        "trackId": "7u8VaxyRzg4ZTcUIrCfxDt"
+      },
+      "elementId": "item1731",
+      "href": "https://everynoise.com/engenremap-classiciskelma.html"
+    },
+    {
+      "genreName": "classic finnish pop",
+      "positioning": {
+        "top": 14439,
+        "left": 716
+      },
+      "style": {
+        "color": "#7a8f06",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6064684d529e353c7080a6c398b7a0ea7d47f1ba",
+        "title": "e.g. Lea Laven \"Ei oo, ei tuu\"",
+        "trackId": "2rnQKCqbOgTTNaLKLtml5x"
+      },
+      "elementId": "item2164",
+      "href": "https://everynoise.com/engenremap-classicfinnishpop.html"
+    },
+    {
+      "genreName": "classic finnish rock",
+      "positioning": {
+        "top": 12265,
+        "left": 686
+      },
+      "style": {
+        "color": "#988016",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f5584bb62e448fa2d14b6c74754efa2b7787ebed",
+        "title": "e.g. Blues Section \"Hey Hey Hey\"",
+        "trackId": "7tyq970eIOMQvLEyjD98w9"
+      },
+      "elementId": "item2914",
+      "href": "https://everynoise.com/engenremap-classicfinnishrock.html"
+    }
   ]
 }

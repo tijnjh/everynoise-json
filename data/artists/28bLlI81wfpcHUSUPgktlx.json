@@ -15,9 +15,44 @@
   },
   "elementId": "item99",
   "href": "https://everynoise.com/artistprofile.html?id=28bLlI81wfpcHUSUPgktlx",
-  "id": "28bLlI81wfpcHUSUPgktlx",
+  "spotifyId": "28bLlI81wfpcHUSUPgktlx",
+  "itunesId": 121465265,
   "genres": [
-    "triphop",
-    "jazztronica"
+    {
+      "genreName": "trip hop",
+      "positioning": {
+        "top": 4530,
+        "left": 868
+      },
+      "style": {
+        "color": "#9f876f",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/139744ebfb0f9be242465e337fab2d16b7992cb3",
+        "title": "e.g. The Herbaliser \"The Sensual Woman\"",
+        "trackId": "31U21fwH5izi4fVA2f1HKa"
+      },
+      "elementId": "item342",
+      "href": "https://everynoise.com/engenremap-triphop.html"
+    },
+    {
+      "genreName": "jazztronica",
+      "positioning": {
+        "top": 5705,
+        "left": 895
+      },
+      "style": {
+        "color": "#a2877f",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/75bffc08ffdcab989bf6dd535cd8d20d20b01153",
+        "title": "e.g. Fila Brazillia \"A Zed And Two L's\"",
+        "trackId": "0zaNoKovmrdck2PeLdGpeQ"
+      },
+      "elementId": "item1091",
+      "href": "https://everynoise.com/engenremap-jazztronica.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item30",
   "href": "https://everynoise.com/artistprofile.html?id=2tl280wIokrLjabzrSKTgU",
-  "id": "2tl280wIokrLjabzrSKTgU",
+  "spotifyId": "2tl280wIokrLjabzrSKTgU",
+  "itunesId": 1148561527,
   "genres": [
-    "metalcore",
-    "ukpoppunk"
+    {
+      "genreName": "metalcore",
+      "positioning": {
+        "top": 5143,
+        "left": 207
+      },
+      "style": {
+        "color": "#e65121",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8e092b34292c9e65ebb185de3e118d15bfd39093",
+        "title": "e.g. Kingdom Of Giants \"Wasted Space\"",
+        "trackId": "2swqb0ij8Xpksi4A7tqE6i"
+      },
+      "elementId": "item172",
+      "href": "https://everynoise.com/engenremap-metalcore.html"
+    },
+    {
+      "genreName": "uk pop punk",
+      "positioning": {
+        "top": 3949,
+        "left": 270
+      },
+      "style": {
+        "color": "#d7660e",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9983957b0b3cab90c7b7b4e9d3b74b1b4574336a",
+        "title": "e.g. ROAM \"Playing Fiction\"",
+        "trackId": "2aG7MPedIAt6k66Q2BBaHT"
+      },
+      "elementId": "item1430",
+      "href": "https://everynoise.com/engenremap-ukpoppunk.html"
+    }
   ]
 }

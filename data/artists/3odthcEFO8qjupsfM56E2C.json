@@ -15,10 +15,62 @@
   },
   "elementId": "item105",
   "href": "https://everynoise.com/artistprofile.html?id=3odthcEFO8qjupsfM56E2C",
-  "id": "3odthcEFO8qjupsfM56E2C",
+  "spotifyId": "3odthcEFO8qjupsfM56E2C",
+  "itunesId": null,
   "genres": [
-    "bluegrass",
-    "bluegrassgospel",
-    "traditionalbluegrass"
+    {
+      "genreName": "bluegrass",
+      "positioning": {
+        "top": 15287,
+        "left": 834
+      },
+      "style": {
+        "color": "#729527",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c6aebdc93af4e622c9fac485c9ee4a4640c3ad40",
+        "title": "e.g. Del McCoury \"High On A Mountain\"",
+        "trackId": "2irrKhyx2kbg7BsWnpy4Jg"
+      },
+      "elementId": "item1487",
+      "href": "https://everynoise.com/engenremap-bluegrass.html"
+    },
+    {
+      "genreName": "bluegrass gospel",
+      "positioning": {
+        "top": 15498,
+        "left": 830
+      },
+      "style": {
+        "color": "#6d931d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/447741a26fce0078073367d61bc771587ca8b9c4",
+        "title": "e.g. Larry Sparks \"Thank You, Lord\"",
+        "trackId": "0FlGnxDwaSKQKIab1KKr1q"
+      },
+      "elementId": "item2551",
+      "href": "https://everynoise.com/engenremap-bluegrassgospel.html"
+    },
+    {
+      "genreName": "traditional bluegrass",
+      "positioning": {
+        "top": 14033,
+        "left": 770
+      },
+      "style": {
+        "color": "#88903e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4410a685f781e71c6376c6fc30a2d692227e56c0",
+        "title": "e.g. The Bluegrass Cardinals \"Just A Little Talk With Jesus\"",
+        "trackId": "60BqTcNIvFFMNeql8WQ6mH"
+      },
+      "elementId": "item5040",
+      "href": "https://everynoise.com/engenremap-traditionalbluegrass.html"
+    }
   ]
 }

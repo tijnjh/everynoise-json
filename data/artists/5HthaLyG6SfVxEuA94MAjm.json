@@ -15,9 +15,44 @@
   },
   "elementId": "item66",
   "href": "https://everynoise.com/artistprofile.html?id=5HthaLyG6SfVxEuA94MAjm",
-  "id": "5HthaLyG6SfVxEuA94MAjm",
+  "spotifyId": "5HthaLyG6SfVxEuA94MAjm",
+  "itunesId": null,
   "genres": [
-    "indiejazz",
-    "israeliindie"
+    {
+      "genreName": "indie jazz",
+      "positioning": {
+        "top": 9468,
+        "left": 868
+      },
+      "style": {
+        "color": "#898c79",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4d0f70c99316d90aa824a680604e0d07ed86a685",
+        "title": "e.g. Makaya McCraven \"Autumn In New York\"",
+        "trackId": "2G6rigRT2zK9yV2Xkbopnn"
+      },
+      "elementId": "item1378",
+      "href": "https://everynoise.com/engenremap-indiejazz.html"
+    },
+    {
+      "genreName": "israeli indie",
+      "positioning": {
+        "top": 9727,
+        "left": 621
+      },
+      "style": {
+        "color": "#908d3c",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/69a06fb79dc1b430a0c8450bbacc22a183899cf5",
+        "title": "e.g. Yehu Yaron \"מי מפריע לך לרקוד כפרה\"",
+        "trackId": "3PmsTqKSOUAjK395NzVELB"
+      },
+      "elementId": "item3022",
+      "href": "https://everynoise.com/engenremap-israeliindie.html"
+    }
   ]
 }

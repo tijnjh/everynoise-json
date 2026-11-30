@@ -15,9 +15,44 @@
   },
   "elementId": "item18",
   "href": "https://everynoise.com/artistprofile.html?id=2dLzeuFyFPAYdWKU3UuYTA",
-  "id": "2dLzeuFyFPAYdWKU3UuYTA",
+  "spotifyId": "2dLzeuFyFPAYdWKU3UuYTA",
+  "itunesId": 28439799,
   "genres": [
-    "sacramentoindie",
-    "tapeclub"
+    {
+      "genreName": "sacramento indie",
+      "positioning": {
+        "top": 8321,
+        "left": 406
+      },
+      "style": {
+        "color": "#b77431",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d0fca1a516d07cea609f8f259faf940af456cdfa",
+        "title": "e.g. Deftones \"Change (In the House of Flies)\"",
+        "trackId": "51c94ac31swyDQj9B3Lzs3"
+      },
+      "elementId": "item565",
+      "href": "https://everynoise.com/engenremap-sacramentoindie.html"
+    },
+    {
+      "genreName": "tape club",
+      "positioning": {
+        "top": 10625,
+        "left": 447
+      },
+      "style": {
+        "color": "#a08040",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f2d729fb638b9e014e25268a42e1d8617ebb292c",
+        "title": "e.g. The Aislers Set \"Chicago New York\"",
+        "trackId": "1z9qvZfQZAAZwdPjDMZwPo"
+      },
+      "elementId": "item2420",
+      "href": "https://everynoise.com/engenremap-tapeclub.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item30",
   "href": "https://everynoise.com/artistprofile.html?id=3qlFu1ZyBk1cFTJ6PG6v6u",
-  "id": "3qlFu1ZyBk1cFTJ6PG6v6u",
+  "spotifyId": "3qlFu1ZyBk1cFTJ6PG6v6u",
+  "itunesId": null,
   "genres": [
-    "serbianelectronic",
-    "hypnotictechno"
+    {
+      "genreName": "serbian electronic",
+      "positioning": {
+        "top": 395,
+        "left": 1303
+      },
+      "style": {
+        "color": "#c689c5",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/dd2b0398e596751f20f11ba3a7a855430aeb46fd",
+        "title": "e.g. Ilija Djokovic \"Vega\"",
+        "trackId": "7cEbICGWeFyBTmijsRtbjr"
+      },
+      "elementId": "item3873",
+      "href": "https://everynoise.com/engenremap-serbianelectronic.html"
+    },
+    {
+      "genreName": "hypnotic techno",
+      "positioning": {
+        "top": 2131,
+        "left": 1011
+      },
+      "style": {
+        "color": "#ab94db",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/320d17f05c12d5e125a4f716bdb59211d79957d0",
+        "title": "e.g. Kontinum \"Tardigrades - Original Mix\"",
+        "trackId": "4b50mQ2JktGe4gQDDO8D9t"
+      },
+      "elementId": "item5076",
+      "href": "https://everynoise.com/engenremap-hypnotictechno.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item139",
   "href": "https://everynoise.com/artistprofile.html?id=5eE8WgiycE2rcU5IJGlo1P",
-  "id": "5eE8WgiycE2rcU5IJGlo1P",
+  "spotifyId": "5eE8WgiycE2rcU5IJGlo1P",
+  "itunesId": null,
   "genres": [
-    "corridostumbados",
-    "chicagomexican"
+    {
+      "genreName": "corridos tumbados",
+      "positioning": {
+        "top": 13363,
+        "left": 1009
+      },
+      "style": {
+        "color": "#a28f01",
+        "fontSize": "118%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/737e02df2101ae364cdc908c68f50bc56ebdd633",
+        "title": "e.g. Esteban Gabriel \"Piel de Seda\"",
+        "trackId": "5BGVjoFtSSYov2pMpmo1La"
+      },
+      "elementId": "item39",
+      "href": "https://everynoise.com/engenremap-corridostumbados.html"
+    },
+    {
+      "genreName": "chicago mexican",
+      "positioning": {
+        "top": 12104,
+        "left": 939
+      },
+      "style": {
+        "color": "#b38802",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1a3a21eb4bcfaf41f1ea57a8080131d9355b5eb3",
+        "title": "e.g. La Nueva Lexion \"Inventame/Asi Fue - En vivo\"",
+        "trackId": "1Oyx2IGYP3oYAd4kVBVzw5"
+      },
+      "elementId": "item4419",
+      "href": "https://everynoise.com/engenremap-chicagomexican.html"
+    }
   ]
 }

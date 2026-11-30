@@ -15,9 +15,44 @@
   },
   "elementId": "item29",
   "href": "https://everynoise.com/artistprofile.html?id=1yeZSt0NrlRsgscElnX09R",
-  "id": "1yeZSt0NrlRsgscElnX09R",
+  "spotifyId": "1yeZSt0NrlRsgscElnX09R",
+  "itunesId": null,
   "genres": [
-    "cdmxindie",
-    "mexicanexperimental"
+    {
+      "genreName": "cdmx indie",
+      "positioning": {
+        "top": 6766,
+        "left": 554
+      },
+      "style": {
+        "color": "#a18835",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/783e19ef4164f579c460680ab18f1a6a83761a33",
+        "title": "e.g. Communión \"Soltando Fantasmas\"",
+        "trackId": "7bHJgY6FJUlFEi9jv9WDDP"
+      },
+      "elementId": "item2617",
+      "href": "https://everynoise.com/engenremap-cdmxindie.html"
+    },
+    {
+      "genreName": "mexican experimental",
+      "positioning": {
+        "top": 12512,
+        "left": 528
+      },
+      "style": {
+        "color": "#7c87af",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4901bccfacf3df72e23a3066ff8430f83e14ae4e",
+        "title": "e.g. Murcof \"Avril 14th (Aphex Twin) - Vanessa Wagner Version\"",
+        "trackId": "5KIOfWtUEKrxDNi4OnIpg2"
+      },
+      "elementId": "item4757",
+      "href": "https://everynoise.com/engenremap-mexicanexperimental.html"
+    }
   ]
 }

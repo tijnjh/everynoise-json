@@ -15,10 +15,62 @@
   },
   "elementId": "item26",
   "href": "https://everynoise.com/artistprofile.html?id=0x33Zx4mFhE0gEn0zSZnzt",
-  "id": "0x33Zx4mFhE0gEn0zSZnzt",
+  "spotifyId": "0x33Zx4mFhE0gEn0zSZnzt",
+  "itunesId": 375243356,
   "genres": [
-    "japaneseprog",
-    "avantrock",
-    "zeuhl"
+    {
+      "genreName": "japanese prog",
+      "positioning": {
+        "top": 12264,
+        "left": 398
+      },
+      "style": {
+        "color": "#a9716e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4ddd3e189dd06910aa2d2d80c257664d233ba98f",
+        "title": "e.g. KENSO \"内部への月影\"",
+        "trackId": "2Ui7N1gjD3qgBxYy5042ww"
+      },
+      "elementId": "item4953",
+      "href": "https://everynoise.com/engenremap-japaneseprog.html"
+    },
+    {
+      "genreName": "avant-rock",
+      "positioning": {
+        "top": 12498,
+        "left": 471
+      },
+      "style": {
+        "color": "#9b7076",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/99af4ed2a87e50dd284b6c4b22e69bea145635e2",
+        "title": "e.g. Sleepytime Gorilla Museum \"A Hymn To The Morning Star\"",
+        "trackId": "08sb8PsZQ2IlY4r5wpLDq5"
+      },
+      "elementId": "item5514",
+      "href": "https://everynoise.com/engenremap-avantrock.html"
+    },
+    {
+      "genreName": "zeuhl",
+      "positioning": {
+        "top": 14582,
+        "left": 447
+      },
+      "style": {
+        "color": "#937967",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c40d494731bc73702195c0d8cf04829b7f675876",
+        "title": "e.g. Weidorje \"Booldemug\"",
+        "trackId": "3elIkBzbWu7K5SSAJz5q5x"
+      },
+      "elementId": "item5675",
+      "href": "https://everynoise.com/engenremap-zeuhl.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item21",
   "href": "https://everynoise.com/artistprofile.html?id=4BWj4rAdhcYB8aQXfnzfHy",
-  "id": "4BWj4rAdhcYB8aQXfnzfHy",
+  "spotifyId": "4BWj4rAdhcYB8aQXfnzfHy",
+  "itunesId": 274931512,
   "genres": [
-    "nuevotango",
-    "harmonicajazz"
+    {
+      "genreName": "nuevo tango",
+      "positioning": {
+        "top": 19901,
+        "left": 633
+      },
+      "style": {
+        "color": "#4f9c73",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c8a017bf4c3cb02f2f67dbefcd11cd5b70c56501",
+        "title": "e.g. Orquesta Típica Andariega \"Gira Gira\"",
+        "trackId": "6GF1qgnO1LwPsOAiLRsawo"
+      },
+      "elementId": "item3653",
+      "href": "https://everynoise.com/engenremap-nuevotango.html"
+    },
+    {
+      "genreName": "harmonica jazz",
+      "positioning": {
+        "top": 17750,
+        "left": 891
+      },
+      "style": {
+        "color": "#5b9959",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b66813777c58c6370ca52fc155334318810634d9",
+        "title": "e.g. Howard Levy \"Bb Blues\"",
+        "trackId": "5CnnXwAB55ilI6l5qmfqA9"
+      },
+      "elementId": "item4854",
+      "href": "https://everynoise.com/engenremap-harmonicajazz.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item75",
   "href": "https://everynoise.com/artistprofile.html?id=4A9se074FEGbB9bEH8nIvO",
-  "id": "4A9se074FEGbB9bEH8nIvO",
+  "spotifyId": "4A9se074FEGbB9bEH8nIvO",
+  "itunesId": null,
   "genres": [
-    "newjerseyindie",
-    "orgcore"
+    {
+      "genreName": "new jersey indie",
+      "positioning": {
+        "top": 10831,
+        "left": 408
+      },
+      "style": {
+        "color": "#a57c32",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d83ea178c2e7601e5713c51551ff8422f5aa3b41",
+        "title": "e.g. ManDancing \"Coffer\"",
+        "trackId": "65QFjz3LgppgOEzJaXwDsa"
+      },
+      "elementId": "item970",
+      "href": "https://everynoise.com/engenremap-newjerseyindie.html"
+    },
+    {
+      "genreName": "orgcore",
+      "positioning": {
+        "top": 8432,
+        "left": 285
+      },
+      "style": {
+        "color": "#e05319",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/22a1709b599d9f96fe27cc9aaa9696de8cdef7f0",
+        "title": "e.g. American Steel \"Hurtlin'\"",
+        "trackId": "5cI6WyRCDItkzHGn5WOZn8"
+      },
+      "elementId": "item1914",
+      "href": "https://everynoise.com/engenremap-orgcore.html"
+    }
   ]
 }

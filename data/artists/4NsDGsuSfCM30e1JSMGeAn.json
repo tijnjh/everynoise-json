@@ -15,9 +15,44 @@
   },
   "elementId": "item59",
   "href": "https://everynoise.com/artistprofile.html?id=4NsDGsuSfCM30e1JSMGeAn",
-  "id": "4NsDGsuSfCM30e1JSMGeAn",
+  "spotifyId": "4NsDGsuSfCM30e1JSMGeAn",
+  "itunesId": 17409225,
   "genres": [
-    "classicukpop",
-    "pubrock"
+    {
+      "genreName": "classic uk pop",
+      "positioning": {
+        "top": 11906,
+        "left": 716
+      },
+      "style": {
+        "color": "#8a850b",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0852bd01eb654f9c9e93c76bd889edb45f94643a",
+        "title": "e.g. Gallagher And Lyle \"I Wanna Stay With You\"",
+        "trackId": "61OomBhGVIFOne2dZMiZW7"
+      },
+      "elementId": "item1176",
+      "href": "https://everynoise.com/engenremap-classicukpop.html"
+    },
+    {
+      "genreName": "pub rock",
+      "positioning": {
+        "top": 9390,
+        "left": 563
+      },
+      "style": {
+        "color": "#b76c1d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/086ccde158b4818e27086fe34551ca1d71d86aca",
+        "title": "e.g. Graham Parker \"Almost Thanksgiving Day\"",
+        "trackId": "6HoTkT5bN1U5uvyPG6l9U2"
+      },
+      "elementId": "item2014",
+      "href": "https://everynoise.com/engenremap-pubrock.html"
+    }
   ]
 }

@@ -15,10 +15,62 @@
   },
   "elementId": "item100",
   "href": "https://everynoise.com/artistprofile.html?id=6fXEqmGQEt6ONuqVmwrN46",
-  "id": "6fXEqmGQEt6ONuqVmwrN46",
+  "spotifyId": "6fXEqmGQEt6ONuqVmwrN46",
+  "itunesId": 262804084,
   "genres": [
-    "indietronica",
-    "australiandance",
-    "alternativedance"
+    {
+      "genreName": "indietronica",
+      "positioning": {
+        "top": 5143,
+        "left": 677
+      },
+      "style": {
+        "color": "#a78747",
+        "fontSize": "115%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5f13f4fe96ec9766dfcf0ea5b977190245502a4b",
+        "title": "e.g. Phantogram \"Black Out Days\"",
+        "trackId": "6xWIuPEnPIODp4dCRsAd5I"
+      },
+      "elementId": "item62",
+      "href": "https://everynoise.com/engenremap-indietronica.html"
+    },
+    {
+      "genreName": "australian dance",
+      "positioning": {
+        "top": 2762,
+        "left": 839
+      },
+      "style": {
+        "color": "#bf803a",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0a867948616af8b4ac128bcf2010f03a3bdbdaba",
+        "title": "e.g. The Presets \"My People\"",
+        "trackId": "6EibHPCIskXUCnGwVB9zNC"
+      },
+      "elementId": "item251",
+      "href": "https://everynoise.com/engenremap-australiandance.html"
+    },
+    {
+      "genreName": "alternative dance",
+      "positioning": {
+        "top": 2674,
+        "left": 815
+      },
+      "style": {
+        "color": "#b9804f",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c7483111af7b2478579f4de6383820df4936ecc6",
+        "title": "e.g. Cut Copy \"Lights & Music\"",
+        "trackId": "0FezhHZVmDYXvk8jAr2fpU"
+      },
+      "elementId": "item344",
+      "href": "https://everynoise.com/engenremap-alternativedance.html"
+    }
   ]
 }

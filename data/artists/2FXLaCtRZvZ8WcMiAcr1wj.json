@@ -15,9 +15,44 @@
   },
   "elementId": "item113",
   "href": "https://everynoise.com/artistprofile.html?id=2FXLaCtRZvZ8WcMiAcr1wj",
-  "id": "2FXLaCtRZvZ8WcMiAcr1wj",
+  "spotifyId": "2FXLaCtRZvZ8WcMiAcr1wj",
+  "itunesId": null,
   "genres": [
-    "finnishmetal",
-    "nordicfolkmetal"
+    {
+      "genreName": "finnish metal",
+      "positioning": {
+        "top": 5063,
+        "left": 179
+      },
+      "style": {
+        "color": "#d26749",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9dd7b1a37049d6fe7846fe73310978274f08f5e1",
+        "title": "e.g. Kaunis Kuolematon \"Surussa Uinuva\"",
+        "trackId": "0yQuxwILJyBMaMPbnDHUrK"
+      },
+      "elementId": "item1198",
+      "href": "https://everynoise.com/engenremap-finnishmetal.html"
+    },
+    {
+      "genreName": "nordic folk metal",
+      "positioning": {
+        "top": 5480,
+        "left": 198
+      },
+      "style": {
+        "color": "#d16244",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/91e7e3c08f67fa241f0f3e4159f95b65fe402e92",
+        "title": "e.g. Svartsot \"Gravollet\"",
+        "trackId": "2z1DQunZDMvEpdjMXqKRLp"
+      },
+      "elementId": "item2760",
+      "href": "https://everynoise.com/engenremap-nordicfolkmetal.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item56",
   "href": "https://everynoise.com/artistprofile.html?id=7iUhmKPNkkPPS6FCQxqtNq",
-  "id": "7iUhmKPNkkPPS6FCQxqtNq",
+  "spotifyId": "7iUhmKPNkkPPS6FCQxqtNq",
+  "itunesId": null,
   "genres": [
-    "memphishiphop",
-    "dirtysouthrap"
+    {
+      "genreName": "memphis hip hop",
+      "positioning": {
+        "top": 3882,
+        "left": 1141
+      },
+      "style": {
+        "color": "#a29005",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fa0b03f966fef8984c484d2bf06c86f8c43b74d7",
+        "title": "e.g. Gangsta Blac \"Powder\"",
+        "trackId": "4bX8llPsbMtRZhcOoK7n9U"
+      },
+      "elementId": "item201",
+      "href": "https://everynoise.com/engenremap-memphishiphop.html"
+    },
+    {
+      "genreName": "dirty south rap",
+      "positioning": {
+        "top": 5026,
+        "left": 1088
+      },
+      "style": {
+        "color": "#a88603",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fd5772f3ae3cb39081bf578929ebe1e0790f1e8a",
+        "title": "e.g. Lil' Flip \"Sunshine (feat. Lea)\"",
+        "trackId": "4s0o8TJHfX9LLHa0umnOzT"
+      },
+      "elementId": "item207",
+      "href": "https://everynoise.com/engenremap-dirtysouthrap.html"
+    }
   ]
 }

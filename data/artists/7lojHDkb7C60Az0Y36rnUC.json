@@ -15,9 +15,44 @@
   },
   "elementId": "item7",
   "href": "https://everynoise.com/artistprofile.html?id=7lojHDkb7C60Az0Y36rnUC",
-  "id": "7lojHDkb7C60Az0Y36rnUC",
+  "spotifyId": "7lojHDkb7C60Az0Y36rnUC",
+  "itunesId": null,
   "genres": [
-    "musicamadeirense",
-    "tuna"
+    {
+      "genreName": "musica madeirense",
+      "positioning": {
+        "top": 11931,
+        "left": 777
+      },
+      "style": {
+        "color": "#7a8f33",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7ef94d7ffa06e28cf207532eaadc71571520f2b2",
+        "title": "e.g. Van Zee \"Tempo\"",
+        "trackId": "1uspiZmpsJn2Vjd4P3pHE2"
+      },
+      "elementId": "item3084",
+      "href": "https://everynoise.com/engenremap-musicamadeirense.html"
+    },
+    {
+      "genreName": "tuna",
+      "positioning": {
+        "top": 14648,
+        "left": 566
+      },
+      "style": {
+        "color": "#798f0d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e7efb86ad2fb7c3d875ee945b25cd05eaaf417f5",
+        "title": "e.g. Tuna Universitária do Minho \"Adeus É Sempre Adeus\"",
+        "trackId": "4bjzhzPg1UWPurJCCh9yb5"
+      },
+      "elementId": "item3806",
+      "href": "https://everynoise.com/engenremap-tuna.html"
+    }
   ]
 }

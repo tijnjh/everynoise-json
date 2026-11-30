@@ -15,9 +15,44 @@
   },
   "elementId": "item201",
   "href": "https://everynoise.com/artistprofile.html?id=1yZnwRTuZlPWFuysU9K7FQ",
-  "id": "1yZnwRTuZlPWFuysU9K7FQ",
+  "spotifyId": "1yZnwRTuZlPWFuysU9K7FQ",
+  "itunesId": 280499765,
   "genres": [
-    "countryrock",
-    "swamprock"
+    {
+      "genreName": "country rock",
+      "positioning": {
+        "top": 13862,
+        "left": 680
+      },
+      "style": {
+        "color": "#878213",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/13d49e04b9b549cf258c142773f90c2e457dd392",
+        "title": "e.g. Pure Prairie League \"Amie - Remastered January 1992\"",
+        "trackId": "0jxcw9bsXmHbPUSZqscNai"
+      },
+      "elementId": "item142",
+      "href": "https://everynoise.com/engenremap-countryrock.html"
+    },
+    {
+      "genreName": "swamp rock",
+      "positioning": {
+        "top": 12067,
+        "left": 788
+      },
+      "style": {
+        "color": "#a07914",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/08a2729cae813f8d91443a38944409725c61a2e4",
+        "title": "e.g. Little Feat \"Willin'\"",
+        "trackId": "0jMyU6bO52IYhAEoWbT4K9"
+      },
+      "elementId": "item540",
+      "href": "https://everynoise.com/engenremap-swamprock.html"
+    }
   ]
 }

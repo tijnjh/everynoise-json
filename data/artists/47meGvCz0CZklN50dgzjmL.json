@@ -15,9 +15,44 @@
   },
   "elementId": "item14",
   "href": "https://everynoise.com/artistprofile.html?id=47meGvCz0CZklN50dgzjmL",
-  "id": "47meGvCz0CZklN50dgzjmL",
+  "spotifyId": "47meGvCz0CZklN50dgzjmL",
+  "itunesId": null,
   "genres": [
-    "liverpoolindie",
-    "chamberpsych"
+    {
+      "genreName": "liverpool indie",
+      "positioning": {
+        "top": 8395,
+        "left": 449
+      },
+      "style": {
+        "color": "#aa801e",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/527565a6efee81877e970e1694c2c11f8a0d73ca",
+        "title": "e.g. Circa Waves \"T-Shirt Weather\"",
+        "trackId": "7MfNoHB8JRNbSQ8P3eAfMQ"
+      },
+      "elementId": "item1482",
+      "href": "https://everynoise.com/engenremap-liverpoolindie.html"
+    },
+    {
+      "genreName": "chamber psych",
+      "positioning": {
+        "top": 10048,
+        "left": 515
+      },
+      "style": {
+        "color": "#8c8d56",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4fdea4bf38cc00b7f70a5723094ec031f964f09f",
+        "title": "e.g. Jane Weaver \"The Revolution of Super Visions\"",
+        "trackId": "63QQBvV5qzxQ4jIPg4stP4"
+      },
+      "elementId": "item2110",
+      "href": "https://everynoise.com/engenremap-chamberpsych.html"
+    }
   ]
 }

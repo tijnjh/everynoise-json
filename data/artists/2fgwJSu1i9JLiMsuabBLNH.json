@@ -15,9 +15,44 @@
   },
   "elementId": "item60",
   "href": "https://everynoise.com/artistprofile.html?id=2fgwJSu1i9JLiMsuabBLNH",
-  "id": "2fgwJSu1i9JLiMsuabBLNH",
+  "spotifyId": "2fgwJSu1i9JLiMsuabBLNH",
+  "itunesId": null,
   "genres": [
-    "kazakhpop",
-    "kazakhhiphop"
+    {
+      "genreName": "kazakh pop",
+      "positioning": {
+        "top": 5076,
+        "left": 907
+      },
+      "style": {
+        "color": "#a78f15",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d029765e477a6369ff449547094f30519b5194b6",
+        "title": "e.g. Marhaba Sabi \"Unaidy Magan\"",
+        "trackId": "0Jay9BduJRL8l4jZ6I8vkN"
+      },
+      "elementId": "item1387",
+      "href": "https://everynoise.com/engenremap-kazakhpop.html"
+    },
+    {
+      "genreName": "kazakh hip hop",
+      "positioning": {
+        "top": 6133,
+        "left": 1075
+      },
+      "style": {
+        "color": "#969209",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/34c6d38ecc3c22247e2b568ab3dbf20edf51adf7",
+        "title": "e.g. abdr. \"Из-за тебя\"",
+        "trackId": "32OE5KJSVajgzj5JFqo6cd"
+      },
+      "elementId": "item1450",
+      "href": "https://everynoise.com/engenremap-kazakhhiphop.html"
+    }
   ]
 }

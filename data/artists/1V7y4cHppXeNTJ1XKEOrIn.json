@@ -15,9 +15,44 @@
   },
   "elementId": "item159",
   "href": "https://everynoise.com/artistprofile.html?id=1V7y4cHppXeNTJ1XKEOrIn",
-  "id": "1V7y4cHppXeNTJ1XKEOrIn",
+  "spotifyId": "1V7y4cHppXeNTJ1XKEOrIn",
+  "itunesId": null,
   "genres": [
-    "minimalwave",
-    "minimalsynth"
+    {
+      "genreName": "minimal wave",
+      "positioning": {
+        "top": 3064,
+        "left": 781
+      },
+      "style": {
+        "color": "#b0807a",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/af27f0b7c1dd071094e0042a1c85de11513c132c",
+        "title": "e.g. Linear Movement \"Night in June\"",
+        "trackId": "4YtEA63UG4trqJ6MZoBZsc"
+      },
+      "elementId": "item2586",
+      "href": "https://everynoise.com/engenremap-minimalwave.html"
+    },
+    {
+      "genreName": "minimal synth",
+      "positioning": {
+        "top": 4208,
+        "left": 739
+      },
+      "style": {
+        "color": "#9e8aa6",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a2a7d1ed8fc4a9dc64792313a079729e317a424d",
+        "title": "e.g. Ortrotasce \"World Unrelated\"",
+        "trackId": "0MzEfBVrKL4pgTWqnpeBeC"
+      },
+      "elementId": "item5605",
+      "href": "https://everynoise.com/engenremap-minimalsynth.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item43",
   "href": "https://everynoise.com/artistprofile.html?id=37TMPW1KWdmDq30rt4B9EE",
-  "id": "37TMPW1KWdmDq30rt4B9EE",
+  "spotifyId": "37TMPW1KWdmDq30rt4B9EE",
+  "itunesId": 5567504,
   "genres": [
-    "kora",
-    "senegalesetraditional"
+    {
+      "genreName": "kora",
+      "positioning": {
+        "top": 16160,
+        "left": 949
+      },
+      "style": {
+        "color": "#71986d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d2c11359c29596b91d3da68d1f1874cca254c801",
+        "title": "e.g. Ablaye Cissoko \"Evolution\"",
+        "trackId": "3l7RB2XC5yQlQtxIGEG9c7"
+      },
+      "elementId": "item3170",
+      "href": "https://everynoise.com/engenremap-kora.html"
+    },
+    {
+      "genreName": "senegalese traditional",
+      "positioning": {
+        "top": 15875,
+        "left": 1034
+      },
+      "style": {
+        "color": "#8a7f4b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4f5219f9d61525e031cc60d058fdfaaaf16d9ef2",
+        "title": "e.g. Diogal \"Sore\"",
+        "trackId": "3ZHMpOHZktAISTZlrZIror"
+      },
+      "elementId": "item5652",
+      "href": "https://everynoise.com/engenremap-senegalesetraditional.html"
+    }
   ]
 }

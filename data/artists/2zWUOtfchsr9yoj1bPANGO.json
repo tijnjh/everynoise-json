@@ -15,9 +15,44 @@
   },
   "elementId": "item78",
   "href": "https://everynoise.com/artistprofile.html?id=2zWUOtfchsr9yoj1bPANGO",
-  "id": "2zWUOtfchsr9yoj1bPANGO",
+  "spotifyId": "2zWUOtfchsr9yoj1bPANGO",
+  "itunesId": null,
   "genres": [
-    "ukdoommetal",
-    "belfastmetal"
+    {
+      "genreName": "uk doom metal",
+      "positioning": {
+        "top": 11563,
+        "left": 172
+      },
+      "style": {
+        "color": "#b26d65",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7e6c349684540bd20f9b9812a32542f7218ea904",
+        "title": "e.g. Slomatics \"Seven Echoes\"",
+        "trackId": "3wgxqqklJjngKStA5K3nls"
+      },
+      "elementId": "item1089",
+      "href": "https://everynoise.com/engenremap-ukdoommetal.html"
+    },
+    {
+      "genreName": "belfast metal",
+      "positioning": {
+        "top": 8210,
+        "left": 165
+      },
+      "style": {
+        "color": "#d65d44",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/dc8e484f9d092467322eab4f842f8095511bfaeb",
+        "title": "e.g. The Crawling \"March of the Worm\"",
+        "trackId": "732QLUxaqT2ZoxdKvL5okh"
+      },
+      "elementId": "item5960",
+      "href": "https://everynoise.com/engenremap-belfastmetal.html"
+    }
   ]
 }

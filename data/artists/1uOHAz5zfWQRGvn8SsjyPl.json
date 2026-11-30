@@ -15,9 +15,44 @@
   },
   "elementId": "item39",
   "href": "https://everynoise.com/artistprofile.html?id=1uOHAz5zfWQRGvn8SsjyPl",
-  "id": "1uOHAz5zfWQRGvn8SsjyPl",
+  "spotifyId": "1uOHAz5zfWQRGvn8SsjyPl",
+  "itunesId": null,
   "genres": [
-    "kavkaz",
-    "chechenpop"
+    {
+      "genreName": "kavkaz",
+      "positioning": {
+        "top": 4160,
+        "left": 905
+      },
+      "style": {
+        "color": "#c48009",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b174a6ce5bab7cabc95da303903b433f322612a3",
+        "title": "e.g. Азамат Пхешхов \"Роза\"",
+        "trackId": "4Go2WIMeY06Ri6NcB9Xkyt"
+      },
+      "elementId": "item1679",
+      "href": "https://everynoise.com/engenremap-kavkaz.html"
+    },
+    {
+      "genreName": "chechen pop",
+      "positioning": {
+        "top": 5551,
+        "left": 874
+      },
+      "style": {
+        "color": "#cb790a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/27af00d595caa0639469497f6a3f91037345338e",
+        "title": "e.g. Элина Дагаева \"Ох как же я тебя забуду\"",
+        "trackId": "0jMSI6Vm3AnEzsJCVgXRhk"
+      },
+      "elementId": "item5151",
+      "href": "https://everynoise.com/engenremap-chechenpop.html"
+    }
   ]
 }

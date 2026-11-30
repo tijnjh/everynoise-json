@@ -15,10 +15,62 @@
   },
   "elementId": "item32",
   "href": "https://everynoise.com/artistprofile.html?id=4Kt7gL6QqkCHrqxECVzldT",
-  "id": "4Kt7gL6QqkCHrqxECVzldT",
+  "spotifyId": "4Kt7gL6QqkCHrqxECVzldT",
+  "itunesId": null,
   "genres": [
-    "canadianblackmetal",
-    "progressiveblackmetal",
-    "unblackmetal"
+    {
+      "genreName": "canadian black metal",
+      "positioning": {
+        "top": 10006,
+        "left": 64
+      },
+      "style": {
+        "color": "#cb44a1",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1ab8ff37e2184ca5f5147600e2677fa924f8f7b9",
+        "title": "e.g. The Ruins Of Beverast \"Surtur Barbaar Maritime\"",
+        "trackId": "6b6AP18w7mE8Z5zb2E8cxh"
+      },
+      "elementId": "item4669",
+      "href": "https://everynoise.com/engenremap-canadianblackmetal.html"
+    },
+    {
+      "genreName": "progressive black metal",
+      "positioning": {
+        "top": 9142,
+        "left": 111
+      },
+      "style": {
+        "color": "#d35376",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a26fd9e2f9dfc440fe480cab3028ba799ea5d95e",
+        "title": "e.g. Enslaved \"What Else Is There - Bonus Version\"",
+        "trackId": "6whmodY4ixeotqmVxwQOwL"
+      },
+      "elementId": "item4955",
+      "href": "https://everynoise.com/engenremap-progressiveblackmetal.html"
+    },
+    {
+      "genreName": "unblack metal",
+      "positioning": {
+        "top": 8444,
+        "left": 129
+      },
+      "style": {
+        "color": "#d4497f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4ad11e8ae646b40e85b21213ff1a082eed35c78a",
+        "title": "e.g. Azaryahu \"In Thy Light\"",
+        "trackId": "1EtaQJIAXlGsrdl7VF7P10"
+      },
+      "elementId": "item5579",
+      "href": "https://everynoise.com/engenremap-unblackmetal.html"
+    }
   ]
 }

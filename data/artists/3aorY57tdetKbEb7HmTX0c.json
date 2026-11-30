@@ -15,9 +15,44 @@
   },
   "elementId": "item24",
   "href": "https://everynoise.com/artistprofile.html?id=3aorY57tdetKbEb7HmTX0c",
-  "id": "3aorY57tdetKbEb7HmTX0c",
+  "spotifyId": "3aorY57tdetKbEb7HmTX0c",
+  "itunesId": null,
   "genres": [
-    "bolerocubano",
-    "puertoricanfolk"
+    {
+      "genreName": "bolero cubano",
+      "positioning": {
+        "top": 18147,
+        "left": 889
+      },
+      "style": {
+        "color": "#6b8c0e",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cb6491405814bea8613d698722936b7011e2e744",
+        "title": "e.g. Orlando Vallejo \"Un Amigo Mío\"",
+        "trackId": "4OXfZKIAfRQdFRaO9YXxkd"
+      },
+      "elementId": "item2807",
+      "href": "https://everynoise.com/engenremap-bolerocubano.html"
+    },
+    {
+      "genreName": "puerto rican folk",
+      "positioning": {
+        "top": 15119,
+        "left": 994
+      },
+      "style": {
+        "color": "#8f880d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/28e48566905ca882aa24a983d2c56e77ff81bdc2",
+        "title": "e.g. Chuito El De Bayamon \"El Zorzal\"",
+        "trackId": "4Kqj0NL7XhyPdyk6BEhImO"
+      },
+      "elementId": "item2948",
+      "href": "https://everynoise.com/engenremap-puertoricanfolk.html"
+    }
   ]
 }

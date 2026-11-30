@@ -15,9 +15,44 @@
   },
   "elementId": "item96",
   "href": "https://everynoise.com/artistprofile.html?id=2MeQlkxKDFeQ7uIaS8Esc1",
-  "id": "2MeQlkxKDFeQ7uIaS8Esc1",
+  "spotifyId": "2MeQlkxKDFeQ7uIaS8Esc1",
+  "itunesId": null,
   "genres": [
-    "symphonicblackmetal",
-    "melodicblackmetal"
+    {
+      "genreName": "symphonic black metal",
+      "positioning": {
+        "top": 8419,
+        "left": 101
+      },
+      "style": {
+        "color": "#d74c76",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0bc8c6e24a9271344c43d802cf2ffa61d13c0eee",
+        "title": "e.g. Old Man's Child \"Black Seeds On Virgin Soil\"",
+        "trackId": "4vbAYKo9MTCfsmDD47JTk2"
+      },
+      "elementId": "item2080",
+      "href": "https://everynoise.com/engenremap-symphonicblackmetal.html"
+    },
+    {
+      "genreName": "melodic black metal",
+      "positioning": {
+        "top": 9254,
+        "left": 94
+      },
+      "style": {
+        "color": "#d74c80",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/caeface8432ca695db00871ae3b3f334f0a6d3f4",
+        "title": "e.g. Naglfar \"Téras\"",
+        "trackId": "1hDfbbmpitji3eK0MFXLoa"
+      },
+      "elementId": "item3478",
+      "href": "https://everynoise.com/engenremap-melodicblackmetal.html"
+    }
   ]
 }

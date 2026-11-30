@@ -15,10 +15,62 @@
   },
   "elementId": "item14",
   "href": "https://everynoise.com/artistprofile.html?id=0I31FkQFn7gxEVAsWGNjvZ",
-  "id": "0I31FkQFn7gxEVAsWGNjvZ",
+  "spotifyId": "0I31FkQFn7gxEVAsWGNjvZ",
+  "itunesId": null,
   "genres": [
-    "australiansurfrock",
-    "australianindigenousmusic",
-    "australianindierock"
+    {
+      "genreName": "australian surf rock",
+      "positioning": {
+        "top": 5431,
+        "left": 364
+      },
+      "style": {
+        "color": "#c3790e",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/dcd067ecdd68afc5f7c2e371545b9a48fd1268ff",
+        "title": "e.g. Old Mervs \"Out Of Luck\"",
+        "trackId": "3ITiZ7MiBhQ4yCYrWpHhVK"
+      },
+      "elementId": "item898",
+      "href": "https://everynoise.com/engenremap-australiansurfrock.html"
+    },
+    {
+      "genreName": "australian indigenous music",
+      "positioning": {
+        "top": 10588,
+        "left": 670
+      },
+      "style": {
+        "color": "#8f8f0d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a3b3a9463a8f56183fb5b043d657b196de451afe",
+        "title": "e.g. Warumpi Band \"Blackfella/Whitefella\"",
+        "trackId": "0IWxEzigTcb3cSJroNUOc0"
+      },
+      "elementId": "item1743",
+      "href": "https://everynoise.com/engenremap-australianindigenousmusic.html"
+    },
+    {
+      "genreName": "australian indie rock",
+      "positioning": {
+        "top": 6952,
+        "left": 429
+      },
+      "style": {
+        "color": "#af8129",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/12e07d5336a7429893df329d5ccf433ecf065b38",
+        "title": "e.g. Death by Denim \"Cigarettes and Honey\"",
+        "trackId": "34lLL6GtDQhihPs0MHKwTX"
+      },
+      "elementId": "item1758",
+      "href": "https://everynoise.com/engenremap-australianindierock.html"
+    }
   ]
 }

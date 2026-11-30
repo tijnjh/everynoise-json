@@ -15,9 +15,44 @@
   },
   "elementId": "item50",
   "href": "https://everynoise.com/artistprofile.html?id=4e9WmaTst5qJ1jl0JpHs7x",
-  "id": "4e9WmaTst5qJ1jl0JpHs7x",
+  "spotifyId": "4e9WmaTst5qJ1jl0JpHs7x",
+  "itunesId": 1497437200,
   "genres": [
-    "tolkienmetal",
-    "gothicblackmetal"
+    {
+      "genreName": "tolkien metal",
+      "positioning": {
+        "top": 8074,
+        "left": 142
+      },
+      "style": {
+        "color": "#cf5666",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/21199322e9e7fa6f32d695e925002b4bd0390b83",
+        "title": "e.g. Emyn Muil \"Turin Son of Hurin\"",
+        "trackId": "7L35B0BIyyiMBAUDkifqUX"
+      },
+      "elementId": "item2058",
+      "href": "https://everynoise.com/engenremap-tolkienmetal.html"
+    },
+    {
+      "genreName": "gothic black metal",
+      "positioning": {
+        "top": 6928,
+        "left": 167
+      },
+      "style": {
+        "color": "#d45e5c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ebe33de0dceda0217150352704a02572e33e7175",
+        "title": "e.g. Siebenbürgen \"Rebirth of the Nameless\"",
+        "trackId": "0Ck2ckYj4I3XGgXHo6AJCg"
+      },
+      "elementId": "item3221",
+      "href": "https://everynoise.com/engenremap-gothicblackmetal.html"
+    }
   ]
 }

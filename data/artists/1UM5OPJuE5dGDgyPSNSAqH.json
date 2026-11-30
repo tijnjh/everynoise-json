@@ -15,9 +15,44 @@
   },
   "elementId": "item9",
   "href": "https://everynoise.com/artistprofile.html?id=1UM5OPJuE5dGDgyPSNSAqH",
-  "id": "1UM5OPJuE5dGDgyPSNSAqH",
+  "spotifyId": "1UM5OPJuE5dGDgyPSNSAqH",
+  "itunesId": 925584399,
   "genres": [
-    "spanishmetal",
-    "spanishfolkmetal"
+    {
+      "genreName": "spanish metal",
+      "positioning": {
+        "top": 5940,
+        "left": 283
+      },
+      "style": {
+        "color": "#d7621d",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1040c4f003ddf0325ca6a7aaf079329fc45d4df5",
+        "title": "e.g. Sylvania \"Vivo en tu Memoria\"",
+        "trackId": "2GtR4SAXYT3hexO0TxJza2"
+      },
+      "elementId": "item1156",
+      "href": "https://everynoise.com/engenremap-spanishmetal.html"
+    },
+    {
+      "genreName": "spanish folk metal",
+      "positioning": {
+        "top": 7915,
+        "left": 229
+      },
+      "style": {
+        "color": "#cd6a27",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3edc97340e7b73ddad2e9552a699be57c47cf8e1",
+        "title": "e.g. Salduie \"Los Fuegos de Belenus\"",
+        "trackId": "7dFWF94Tp1es3dKkZ5N46a"
+      },
+      "elementId": "item1543",
+      "href": "https://everynoise.com/engenremap-spanishfolkmetal.html"
+    }
   ]
 }

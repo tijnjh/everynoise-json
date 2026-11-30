@@ -15,9 +15,44 @@
   },
   "elementId": "item64",
   "href": "https://everynoise.com/artistprofile.html?id=6FtEsIsyjvkprjjfPUtxFm",
-  "id": "6FtEsIsyjvkprjjfPUtxFm",
+  "spotifyId": "6FtEsIsyjvkprjjfPUtxFm",
+  "itunesId": null,
   "genres": [
-    "laboratorio",
-    "zeuhl"
+    {
+      "genreName": "laboratorio",
+      "positioning": {
+        "top": 18206,
+        "left": 437
+      },
+      "style": {
+        "color": "#4b8f86",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/40536d269299fb7020fcd01b7fad8f4774448676",
+        "title": "e.g. Pauline Oliveros \"Sound Patterns\"",
+        "trackId": "4A7U5MG1gtnEciBG9MxNP5"
+      },
+      "elementId": "item1714",
+      "href": "https://everynoise.com/engenremap-laboratorio.html"
+    },
+    {
+      "genreName": "zeuhl",
+      "positioning": {
+        "top": 14582,
+        "left": 447
+      },
+      "style": {
+        "color": "#937967",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c40d494731bc73702195c0d8cf04829b7f675876",
+        "title": "e.g. Weidorje \"Booldemug\"",
+        "trackId": "3elIkBzbWu7K5SSAJz5q5x"
+      },
+      "elementId": "item5675",
+      "href": "https://everynoise.com/engenremap-zeuhl.html"
+    }
   ]
 }

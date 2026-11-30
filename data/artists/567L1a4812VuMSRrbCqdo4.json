@@ -15,9 +15,44 @@
   },
   "elementId": "item1",
   "href": "https://everynoise.com/artistprofile.html?id=567L1a4812VuMSRrbCqdo4",
-  "id": "567L1a4812VuMSRrbCqdo4",
+  "spotifyId": "567L1a4812VuMSRrbCqdo4",
+  "itunesId": 1451929141,
   "genres": [
-    "deepmetalcore",
-    "italianmetalcore"
+    {
+      "genreName": "deep metalcore",
+      "positioning": {
+        "top": 3924,
+        "left": 227
+      },
+      "style": {
+        "color": "#e1572c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c96ecf803d5d07dc26ccc459f4287cae8133b32c",
+        "title": "e.g. Wake Up Hate \"I Just Don't Love You Anymore\"",
+        "trackId": "4pRbnsND1rDBXJk6lFLMne"
+      },
+      "elementId": "item4159",
+      "href": "https://everynoise.com/engenremap-deepmetalcore.html"
+    },
+    {
+      "genreName": "italian metalcore",
+      "positioning": {
+        "top": 4296,
+        "left": 188
+      },
+      "style": {
+        "color": "#dc5c37",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/003a0031f904bde2b678c84dcb1b076b5a8b522d",
+        "title": "e.g. Elyne \"Outbreak\"",
+        "trackId": "2VpYbysGlfn5GXgksQtwUp"
+      },
+      "elementId": "item4579",
+      "href": "https://everynoise.com/engenremap-italianmetalcore.html"
+    }
   ]
 }

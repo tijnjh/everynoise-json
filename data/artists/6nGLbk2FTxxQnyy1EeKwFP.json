@@ -15,10 +15,62 @@
   },
   "elementId": "item96",
   "href": "https://everynoise.com/artistprofile.html?id=6nGLbk2FTxxQnyy1EeKwFP",
-  "id": "6nGLbk2FTxxQnyy1EeKwFP",
+  "spotifyId": "6nGLbk2FTxxQnyy1EeKwFP",
+  "itunesId": null,
   "genres": [
-    "arrocha",
-    "batidaoromantico",
-    "forrodefavela"
+    {
+      "genreName": "arrocha",
+      "positioning": {
+        "top": 8462,
+        "left": 961
+      },
+      "style": {
+        "color": "#bb8d00",
+        "fontSize": "116%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/125d70024c88bb1bf45666f6396dc21a181c416e",
+        "title": "e.g. Israel & Rodolffo \"Seu Brilho Sumiu - Ao Vivo\"",
+        "trackId": "3PH1nUysW7ybo3Yu8sqlPN"
+      },
+      "elementId": "item50",
+      "href": "https://everynoise.com/engenremap-arrocha.html"
+    },
+    {
+      "genreName": "batidao romantico",
+      "positioning": {
+        "top": 5706,
+        "left": 1196
+      },
+      "style": {
+        "color": "#a79802",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/92b3ca47c2c3fc1673e219f1afabb0e4651832ca",
+        "title": "e.g. Aldair Playboy \"Amor Falso\"",
+        "trackId": "00zzSEe82JTtz68XlARnh7"
+      },
+      "elementId": "item1074",
+      "href": "https://everynoise.com/engenremap-batidaoromantico.html"
+    },
+    {
+      "genreName": "forro de favela",
+      "positioning": {
+        "top": 8690,
+        "left": 941
+      },
+      "style": {
+        "color": "#b19400",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/934e34a0b28673fb876320ece7949bbb872c45fa",
+        "title": "e.g. Banda A Ruiva \"Mas Não Acabou\"",
+        "trackId": "7IUpa9QzcMslOF0IGVlFiN"
+      },
+      "elementId": "item1153",
+      "href": "https://everynoise.com/engenremap-forrodefavela.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item42",
   "href": "https://everynoise.com/artistprofile.html?id=7pF7l17Rn1yMHFdAinC94H",
-  "id": "7pF7l17Rn1yMHFdAinC94H",
+  "spotifyId": "7pF7l17Rn1yMHFdAinC94H",
+  "itunesId": 606480017,
   "genres": [
-    "germanhardrock",
-    "swedishsoul"
+    {
+      "genreName": "german hard rock",
+      "positioning": {
+        "top": 6879,
+        "left": 270
+      },
+      "style": {
+        "color": "#ce6520",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1a039361471a7fc870097f93eac1ffd2ddadb0b3",
+        "title": "e.g. Voodoo Circle \"Higher Love\"",
+        "trackId": "7xqDFlVE4MSx1auDR2nmpW"
+      },
+      "elementId": "item1011",
+      "href": "https://everynoise.com/engenremap-germanhardrock.html"
+    },
+    {
+      "genreName": "swedish soul",
+      "positioning": {
+        "top": 6818,
+        "left": 854
+      },
+      "style": {
+        "color": "#948c11",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1323275c9bbada938ff7c2ff8689bd2f14f42d0f",
+        "title": "e.g. Kaah \"Fstår du?\"",
+        "trackId": "6yysU13o1yqOawg13FF3kz"
+      },
+      "elementId": "item1550",
+      "href": "https://everynoise.com/engenremap-swedishsoul.html"
+    }
   ]
 }

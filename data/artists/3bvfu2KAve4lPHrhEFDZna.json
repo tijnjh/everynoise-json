@@ -15,9 +15,44 @@
   },
   "elementId": "item9",
   "href": "https://everynoise.com/artistprofile.html?id=3bvfu2KAve4lPHrhEFDZna",
-  "id": "3bvfu2KAve4lPHrhEFDZna",
+  "spotifyId": "3bvfu2KAve4lPHrhEFDZna",
+  "itunesId": 1408847364,
   "genres": [
-    "spanishpop",
-    "latinviralpop"
+    {
+      "genreName": "spanish pop",
+      "positioning": {
+        "top": 6665,
+        "left": 758
+      },
+      "style": {
+        "color": "#b58405",
+        "fontSize": "111%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/73b5ecb7b405bb04a7add957841a43022d4bf9aa",
+        "title": "e.g. El Canto Del Loco \"Zapatillas\"",
+        "trackId": "42VgiRyg0YjtRVLiPFNxPJ"
+      },
+      "elementId": "item113",
+      "href": "https://everynoise.com/engenremap-spanishpop.html"
+    },
+    {
+      "genreName": "latin viral pop",
+      "positioning": {
+        "top": 4186,
+        "left": 949
+      },
+      "style": {
+        "color": "#b48d02",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c6b2cae3c5701c5403e3fa0cb752b8ae24c6d0d6",
+        "title": "e.g. Javier Ramirez \"Me Atrapó\"",
+        "trackId": "0SPTQh7DWNo5RDyoXr8bOm"
+      },
+      "elementId": "item138",
+      "href": "https://everynoise.com/engenremap-latinviralpop.html"
+    }
   ]
 }

@@ -15,10 +15,62 @@
   },
   "elementId": "item72",
   "href": "https://everynoise.com/artistprofile.html?id=6X4LvL2xVwf3B6WuQ0YAhm",
-  "id": "6X4LvL2xVwf3B6WuQ0YAhm",
+  "spotifyId": "6X4LvL2xVwf3B6WuQ0YAhm",
+  "itunesId": null,
   "genres": [
-    "vocalhouse",
-    "tribalhouse",
-    "garagehouse"
+    {
+      "genreName": "vocal house",
+      "positioning": {
+        "top": 1170,
+        "left": 1101
+      },
+      "style": {
+        "color": "#c77c5d",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/154e5416c913491a1fbb6f5ba1573253da1764ed",
+        "title": "e.g. David Morales \"Needin' U (I Needed U) - Radio Mix\"",
+        "trackId": "7GCdYWykXhqB91Wnnjvqhu"
+      },
+      "elementId": "item915",
+      "href": "https://everynoise.com/engenremap-vocalhouse.html"
+    },
+    {
+      "genreName": "tribal house",
+      "positioning": {
+        "top": 865,
+        "left": 1184
+      },
+      "style": {
+        "color": "#c97c8d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3d687318d44b3de6e1618ba24a392c1c78913fa6",
+        "title": "e.g. Victor Calderone \"Chemical - Intro Mix\"",
+        "trackId": "469L7W3FObqqgkIcnxJpG2"
+      },
+      "elementId": "item1982",
+      "href": "https://everynoise.com/engenremap-tribalhouse.html"
+    },
+    {
+      "genreName": "garage house",
+      "positioning": {
+        "top": 889,
+        "left": 1238
+      },
+      "style": {
+        "color": "#c37b71",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/07a4d1fefb37d7f74adf43b1ff9f8ae96e37a3d6",
+        "title": "e.g. Barbara Tucker \"Beautiful People (Obskür Remix)\"",
+        "trackId": "4xqtuTUaJMrzRv2NCJ7X72"
+      },
+      "elementId": "item2979",
+      "href": "https://everynoise.com/engenremap-garagehouse.html"
+    }
   ]
 }

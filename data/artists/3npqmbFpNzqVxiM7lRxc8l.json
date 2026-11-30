@@ -15,9 +15,44 @@
   },
   "elementId": "item144",
   "href": "https://everynoise.com/artistprofile.html?id=3npqmbFpNzqVxiM7lRxc8l",
-  "id": "3npqmbFpNzqVxiM7lRxc8l",
+  "spotifyId": "3npqmbFpNzqVxiM7lRxc8l",
+  "itunesId": null,
   "genres": [
-    "folkloreargentino",
-    "indiecordoba"
+    {
+      "genreName": "folklore argentino",
+      "positioning": {
+        "top": 16465,
+        "left": 933
+      },
+      "style": {
+        "color": "#6f9318",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2e2545e44d68612a1ceeafde889349a8ef7a69bb",
+        "title": "e.g. Peteco Carabajal \"Bajo la Sombra de un Árbol\"",
+        "trackId": "3qJoxHKIggEiseJWAALdbU"
+      },
+      "elementId": "item879",
+      "href": "https://everynoise.com/engenremap-folkloreargentino.html"
+    },
+    {
+      "genreName": "indie cordoba",
+      "positioning": {
+        "top": 10538,
+        "left": 772
+      },
+      "style": {
+        "color": "#8e9018",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9760dd8c005c6d41e0961177e0a2ca4bfd301a9c",
+        "title": "e.g. TOCH \"Milonga del Mar\"",
+        "trackId": "0ykjgDytqNVP2VXACJR5xr"
+      },
+      "elementId": "item2753",
+      "href": "https://everynoise.com/engenremap-indiecordoba.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item118",
   "href": "https://everynoise.com/artistprofile.html?id=5C2iFRY2UldL2hv9THw4aB",
-  "id": "5C2iFRY2UldL2hv9THw4aB",
+  "spotifyId": "5C2iFRY2UldL2hv9THw4aB",
+  "itunesId": null,
   "genres": [
-    "povindie",
-    "bedroompop"
+    {
+      "genreName": "pov: indie",
+      "positioning": {
+        "top": 7866,
+        "left": 615
+      },
+      "style": {
+        "color": "#9c8717",
+        "fontSize": "126%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/53c0dac3cd40e29fb0b9b6a22f03879a744f7105",
+        "title": "e.g. Cavetown \"Devil Town\"",
+        "trackId": "0vf2eBw2inhl8y61cYQMv2"
+      },
+      "elementId": "item11",
+      "href": "https://everynoise.com/engenremap-povindie.html"
+    },
+    {
+      "genreName": "bedroom pop",
+      "positioning": {
+        "top": 9805,
+        "left": 716
+      },
+      "style": {
+        "color": "#809424",
+        "fontSize": "112%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8b7ebeab31351c105a4136630edc77238cfb2959",
+        "title": "e.g. Jakob \"You Might Be Sleeping\"",
+        "trackId": "2KvbRojbZGMsWr1Nuj5n2f"
+      },
+      "elementId": "item101",
+      "href": "https://everynoise.com/engenremap-bedroompop.html"
+    }
   ]
 }

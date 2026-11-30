@@ -15,12 +15,98 @@
   },
   "elementId": "item61",
   "href": "https://everynoise.com/artistprofile.html?id=5bepW5vcdRzheNc0F8lHJ5",
-  "id": "5bepW5vcdRzheNc0F8lHJ5",
+  "spotifyId": "5bepW5vcdRzheNc0F8lHJ5",
+  "itunesId": null,
   "genres": [
-    "vocaljazz",
-    "jazz",
-    "jazzpop",
-    "contemporaryvocaljazz",
-    "electricbass"
+    {
+      "genreName": "vocal jazz",
+      "positioning": {
+        "top": 19562,
+        "left": 795
+      },
+      "style": {
+        "color": "#4b912d",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7a59310caa3447875d61882e5d5eda6ce150018c",
+        "title": "e.g. Dinah Washington \"What A Diff'rence A Day Made\"",
+        "trackId": "66iKqUazBbTlAEjcZrpDkD"
+      },
+      "elementId": "item150",
+      "href": "https://everynoise.com/engenremap-vocaljazz.html"
+    },
+    {
+      "genreName": "jazz",
+      "positioning": {
+        "top": 19462,
+        "left": 901
+      },
+      "style": {
+        "color": "#50905d",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6b1c4ca1799a20dbf9cdc226e22899c5664701dd",
+        "title": "e.g. Wayne Shorter \"Footprints - Remastered\"",
+        "trackId": "2JITVZu8o6ls9k8SoMRy7w"
+      },
+      "elementId": "item379",
+      "href": "https://everynoise.com/engenremap-jazz.html"
+    },
+    {
+      "genreName": "jazz pop",
+      "positioning": {
+        "top": 15809,
+        "left": 790
+      },
+      "style": {
+        "color": "#589a13",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e952dc08d40f75d7cdd701e0b41bc1b11ae1b627",
+        "title": "e.g. Tom Petrone \"Fly Again\"",
+        "trackId": "6Z5aIVVWy31Wjm0GPoyoWT"
+      },
+      "elementId": "item412",
+      "href": "https://everynoise.com/engenremap-jazzpop.html"
+    },
+    {
+      "genreName": "contemporary vocal jazz",
+      "positioning": {
+        "top": 17303,
+        "left": 802
+      },
+      "style": {
+        "color": "#4f9c0d",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f30b99ff2faf120fd42cf61be6014f3fc94ad754",
+        "title": "e.g. Ann Hampton Callaway \"A Kiss To Build A Dream On\"",
+        "trackId": "5ZFWfIZhKqwG8l1UGqqLig"
+      },
+      "elementId": "item534",
+      "href": "https://everynoise.com/engenremap-contemporaryvocaljazz.html"
+    },
+    {
+      "genreName": "electric bass",
+      "positioning": {
+        "top": 15547,
+        "left": 806
+      },
+      "style": {
+        "color": "#698d7b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1da7c469d3c323fd625118b8123d89adef71dfb7",
+        "title": "e.g. Alain Caron \"P.A.C. Man\"",
+        "trackId": "3zvq4tHlCZCNor1HpUtKnU"
+      },
+      "elementId": "item2357",
+      "href": "https://everynoise.com/engenremap-electricbass.html"
+    }
   ]
 }

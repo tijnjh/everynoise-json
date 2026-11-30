@@ -15,9 +15,44 @@
   },
   "elementId": "item39",
   "href": "https://everynoise.com/artistprofile.html?id=5xcai2yBVdyRXXYfpaKdyD",
-  "id": "5xcai2yBVdyRXXYfpaKdyD",
+  "spotifyId": "5xcai2yBVdyRXXYfpaKdyD",
+  "itunesId": null,
   "genres": [
-    "jazzblues",
-    "torchsong"
+    {
+      "genreName": "jazz blues",
+      "positioning": {
+        "top": 19341,
+        "left": 864
+      },
+      "style": {
+        "color": "#4f8f18",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/15686eb95a60c52f342967c2afbcf7f06f6deee1",
+        "title": "e.g. Joe Liggins \"Pink Champagne\"",
+        "trackId": "720ucZYHzfmoHxge37h8Pk"
+      },
+      "elementId": "item453",
+      "href": "https://everynoise.com/engenremap-jazzblues.html"
+    },
+    {
+      "genreName": "torch song",
+      "positioning": {
+        "top": 20222,
+        "left": 756
+      },
+      "style": {
+        "color": "#41960d",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f5bc3359cb3bedf2c683b66f445e79239c521c28",
+        "title": "e.g. Dinah Shore \"My Melancholy Baby\"",
+        "trackId": "5I6Z43PxKiAJv5qnJ7UYOb"
+      },
+      "elementId": "item640",
+      "href": "https://everynoise.com/engenremap-torchsong.html"
+    }
   ]
 }

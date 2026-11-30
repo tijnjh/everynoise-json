@@ -15,10 +15,62 @@
   },
   "elementId": "item145",
   "href": "https://everynoise.com/artistprofile.html?id=3zmqlIWShges9A1IGEDL4m",
-  "id": "3zmqlIWShges9A1IGEDL4m",
+  "spotifyId": "3zmqlIWShges9A1IGEDL4m",
+  "itunesId": null,
   "genres": [
-    "deathgrind",
-    "britishdeathmetal",
-    "technicaldeathcore"
+    {
+      "genreName": "deathgrind",
+      "positioning": {
+        "top": 10746,
+        "left": 136
+      },
+      "style": {
+        "color": "#e83381",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/91125255844f723b39e15aeaf60028430998f7d3",
+        "title": "e.g. Exhumed \"Necromaniac\"",
+        "trackId": "6E3CfnXv6GKVC9rBfGptp6"
+      },
+      "elementId": "item1744",
+      "href": "https://everynoise.com/engenremap-deathgrind.html"
+    },
+    {
+      "genreName": "british death metal",
+      "positioning": {
+        "top": 10867,
+        "left": 138
+      },
+      "style": {
+        "color": "#e33988",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4b029a5e29b381c2e73706f2c55c5df66badddb9",
+        "title": "e.g. Benediction \"Stormcrow\"",
+        "trackId": "2vEU8DLZzKSiouUtL9UnZ9"
+      },
+      "elementId": "item3324",
+      "href": "https://everynoise.com/engenremap-britishdeathmetal.html"
+    },
+    {
+      "genreName": "technical deathcore",
+      "positioning": {
+        "top": 7485,
+        "left": 172
+      },
+      "style": {
+        "color": "#e94586",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f5e9d318f052c25302cc484874df5284df78f288",
+        "title": "e.g. Abiotic \"Emerald\"",
+        "trackId": "6M6uFcep2f8DhHz4RNoBvJ"
+      },
+      "elementId": "item3515",
+      "href": "https://everynoise.com/engenremap-technicaldeathcore.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item94",
   "href": "https://everynoise.com/artistprofile.html?id=553eIV3aSzE17cxgVVG7o6",
-  "id": "553eIV3aSzE17cxgVVG7o6",
+  "spotifyId": "553eIV3aSzE17cxgVVG7o6",
+  "itunesId": null,
   "genres": [
-    "melodicdeathmetal",
-    "symphonicdeathmetal"
+    {
+      "genreName": "melodic death metal",
+      "positioning": {
+        "top": 6051,
+        "left": 138
+      },
+      "style": {
+        "color": "#e4505c",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7d741b24134624be65f8ff0aac13d2a997909ef7",
+        "title": "e.g. Mors Principium Est \"Reclaim the Sun\"",
+        "trackId": "6gkIo1NdnBsHm0S4pCp3Mw"
+      },
+      "elementId": "item895",
+      "href": "https://everynoise.com/engenremap-melodicdeathmetal.html"
+    },
+    {
+      "genreName": "symphonic death metal",
+      "positioning": {
+        "top": 6260,
+        "left": 138
+      },
+      "style": {
+        "color": "#d75a65",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2ef2033513fc3393b39412ca3c27b503c8187eca",
+        "title": "e.g. Shade Empire \"Anti-Life Saviour\"",
+        "trackId": "6ZLvGsqHR5C5K230eFXDkb"
+      },
+      "elementId": "item3024",
+      "href": "https://everynoise.com/engenremap-symphonicdeathmetal.html"
+    }
   ]
 }

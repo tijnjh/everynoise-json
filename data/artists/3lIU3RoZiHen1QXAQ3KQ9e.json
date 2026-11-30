@@ -15,9 +15,44 @@
   },
   "elementId": "item6",
   "href": "https://everynoise.com/artistprofile.html?id=3lIU3RoZiHen1QXAQ3KQ9e",
-  "id": "3lIU3RoZiHen1QXAQ3KQ9e",
+  "spotifyId": "3lIU3RoZiHen1QXAQ3KQ9e",
+  "itunesId": null,
   "genres": [
-    "trapbrasileiro",
-    "trapfunk"
+    {
+      "genreName": "trap brasileiro",
+      "positioning": {
+        "top": 9541,
+        "left": 1071
+      },
+      "style": {
+        "color": "#939606",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ffb6884aac810c2f3ba68663ff38cd2c09027ebe",
+        "title": "e.g. Nagalli \"Mal Intencionada (Já Foi, Já Era)\"",
+        "trackId": "4TvKjqrk0Hp6k0vsbxyXjK"
+      },
+      "elementId": "item168",
+      "href": "https://everynoise.com/engenremap-trapbrasileiro.html"
+    },
+    {
+      "genreName": "trap funk",
+      "positioning": {
+        "top": 7215,
+        "left": 1170
+      },
+      "style": {
+        "color": "#a4910d",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/329be42dac81024b39633d50cb55be033b29dc9b",
+        "title": "e.g. Tz da Coronel \"Nota Dó\"",
+        "trackId": "5pgj1d0FwBzLZzUO2k9OQB"
+      },
+      "elementId": "item518",
+      "href": "https://everynoise.com/engenremap-trapfunk.html"
+    }
   ]
 }

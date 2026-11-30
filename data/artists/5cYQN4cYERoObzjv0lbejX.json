@@ -15,9 +15,44 @@
   },
   "elementId": "item87",
   "href": "https://everynoise.com/artistprofile.html?id=5cYQN4cYERoObzjv0lbejX",
-  "id": "5cYQN4cYERoObzjv0lbejX",
+  "spotifyId": "5cYQN4cYERoObzjv0lbejX",
+  "itunesId": null,
   "genres": [
-    "jazzfusion",
-    "progressivejazzfusion"
+    {
+      "genreName": "jazz fusion",
+      "positioning": {
+        "top": 16752,
+        "left": 746
+      },
+      "style": {
+        "color": "#678c5d",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/698dba358765406d233768cfe749d73a29ae9ca6",
+        "title": "e.g. Return To Forever \"Where Have I Known You Before\"",
+        "trackId": "3sfkTYFCbRhJaIaO0Or0Za"
+      },
+      "elementId": "item1111",
+      "href": "https://everynoise.com/engenremap-jazzfusion.html"
+    },
+    {
+      "genreName": "progressive jazz fusion",
+      "positioning": {
+        "top": 11771,
+        "left": 510
+      },
+      "style": {
+        "color": "#a08293",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/29fb3d8c3ee92eb0550b8d14101c6375ee96cf80",
+        "title": "e.g. Mestís \"Gentle Giant\"",
+        "trackId": "3KUzngWbwJ5a38toqxM1HY"
+      },
+      "elementId": "item1996",
+      "href": "https://everynoise.com/engenremap-progressivejazzfusion.html"
+    }
   ]
 }

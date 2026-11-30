@@ -15,10 +15,62 @@
   },
   "elementId": "item127",
   "href": "https://everynoise.com/artistprofile.html?id=0t80l4G7lCXKJaKi0LSA0O",
-  "id": "0t80l4G7lCXKJaKi0LSA0O",
+  "spotifyId": "0t80l4G7lCXKJaKi0LSA0O",
+  "itunesId": null,
   "genres": [
-    "instrumentalrock",
-    "noiserock",
-    "rhodeislandindie"
+    {
+      "genreName": "instrumental rock",
+      "positioning": {
+        "top": 11343,
+        "left": 404
+      },
+      "style": {
+        "color": "#ae7085",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/76e8776be2f4c4f3352fa7bb091b25271746aa04",
+        "title": "e.g. Tony MacAlpine \"Chrome Castles\"",
+        "trackId": "38DzeSvpFtWlBVleELTTKp"
+      },
+      "elementId": "item1002",
+      "href": "https://everynoise.com/engenremap-instrumentalrock.html"
+    },
+    {
+      "genreName": "noise rock",
+      "positioning": {
+        "top": 11002,
+        "left": 285
+      },
+      "style": {
+        "color": "#c05772",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/20fb571834b261ce0c7d236940cbf985c685db5c",
+        "title": "e.g. The Jesus Lizard \"Mouth Breather\"",
+        "trackId": "6YRslm9ng5QIwlqaU7BSHr"
+      },
+      "elementId": "item1231",
+      "href": "https://everynoise.com/engenremap-noiserock.html"
+    },
+    {
+      "genreName": "rhode island indie",
+      "positioning": {
+        "top": 10868,
+        "left": 460
+      },
+      "style": {
+        "color": "#ab7443",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/415b2839b42226da3bc91b2ea358d2ba76708cd9",
+        "title": "e.g. Brown Bird \"Fingers To The Bone\"",
+        "trackId": "5g3vDbjW1S08XRb2AZ1rkV"
+      },
+      "elementId": "item3249",
+      "href": "https://everynoise.com/engenremap-rhodeislandindie.html"
+    }
   ]
 }

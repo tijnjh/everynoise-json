@@ -15,10 +15,62 @@
   },
   "elementId": "item40",
   "href": "https://everynoise.com/artistprofile.html?id=4tZwfgrHOc3mvqYlEYSvVi",
-  "id": "4tZwfgrHOc3mvqYlEYSvVi",
+  "spotifyId": "4tZwfgrHOc3mvqYlEYSvVi",
+  "itunesId": 5468295,
   "genres": [
-    "rock",
-    "filterhouse",
-    "electro"
+    {
+      "genreName": "rock",
+      "positioning": {
+        "top": 11552,
+        "left": 563
+      },
+      "style": {
+        "color": "#ac7119",
+        "fontSize": "141%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c5efbed38649f0676181dc6bb6e3c8644925726e",
+        "title": "e.g. Black Sabbath \"Paranoid - 2012 - Remaster\"",
+        "trackId": "1Y373MqadDRtclJNdnUXVc"
+      },
+      "elementId": "item3",
+      "href": "https://everynoise.com/engenremap-rock.html"
+    },
+    {
+      "genreName": "filter house",
+      "positioning": {
+        "top": 1973,
+        "left": 982
+      },
+      "style": {
+        "color": "#bd8064",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d620951f963688301eab90755263d97f8bef6fac",
+        "title": "e.g. Étienne de Crécy \"You\"",
+        "trackId": "0UViccSfxzfv9ffJzYTJFX"
+      },
+      "elementId": "item409",
+      "href": "https://everynoise.com/engenremap-filterhouse.html"
+    },
+    {
+      "genreName": "electro",
+      "positioning": {
+        "top": 1675,
+        "left": 1148
+      },
+      "style": {
+        "color": "#b3848e",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e4aaaf3d8d6cad43b4853cab188385662aff64be",
+        "title": "e.g. The Egyptian Lover \"Egypt Egypt\"",
+        "trackId": "6noajkkuZkla4d8E6sYUiY"
+      },
+      "elementId": "item589",
+      "href": "https://everynoise.com/engenremap-electro.html"
+    }
   ]
 }

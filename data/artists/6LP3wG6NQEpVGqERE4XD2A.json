@@ -15,9 +15,44 @@
   },
   "elementId": "item162",
   "href": "https://everynoise.com/artistprofile.html?id=6LP3wG6NQEpVGqERE4XD2A",
-  "id": "6LP3wG6NQEpVGqERE4XD2A",
+  "spotifyId": "6LP3wG6NQEpVGqERE4XD2A",
+  "itunesId": null,
   "genres": [
-    "aggrotech",
-    "industrialpop"
+    {
+      "genreName": "aggrotech",
+      "positioning": {
+        "top": 1315,
+        "left": 586
+      },
+      "style": {
+        "color": "#db696b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e61ddcbeff60f7212174b6e7f9824c9543835244",
+        "title": "e.g. Tactical Sekt \"Bring Me Violence\"",
+        "trackId": "6xC4BwwXvs3uTccwpcTjLb"
+      },
+      "elementId": "item2447",
+      "href": "https://everynoise.com/engenremap-aggrotech.html"
+    },
+    {
+      "genreName": "industrial pop",
+      "positioning": {
+        "top": 2630,
+        "left": 561
+      },
+      "style": {
+        "color": "#be7b33",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/660af371ad69a40d98af3518834c6899facabe7c",
+        "title": "e.g. KANGA \"Going Red\"",
+        "trackId": "7jzumyCOXTLPX236mpjhP3"
+      },
+      "elementId": "item2880",
+      "href": "https://everynoise.com/engenremap-industrialpop.html"
+    }
   ]
 }

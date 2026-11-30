@@ -15,17 +15,188 @@
   },
   "elementId": "item148",
   "href": "https://everynoise.com/artistprofile.html?id=1SQRv42e4PjEYfPhS0Tk9E",
-  "id": "1SQRv42e4PjEYfPhS0Tk9E",
+  "spotifyId": "1SQRv42e4PjEYfPhS0Tk9E",
+  "itunesId": null,
   "genres": [
-    "rock",
-    "classicrock",
-    "albumrock",
-    "singersongwriter",
-    "folkrock",
-    "psychedelicrock",
-    "glamrock",
-    "artrock",
-    "britishinvasion",
-    "protopunk"
+    {
+      "genreName": "rock",
+      "positioning": {
+        "top": 11552,
+        "left": 563
+      },
+      "style": {
+        "color": "#ac7119",
+        "fontSize": "141%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c5efbed38649f0676181dc6bb6e3c8644925726e",
+        "title": "e.g. Black Sabbath \"Paranoid - 2012 - Remaster\"",
+        "trackId": "1Y373MqadDRtclJNdnUXVc"
+      },
+      "elementId": "item3",
+      "href": "https://everynoise.com/engenremap-rock.html"
+    },
+    {
+      "genreName": "classic rock",
+      "positioning": {
+        "top": 13282,
+        "left": 646
+      },
+      "style": {
+        "color": "#9a7917",
+        "fontSize": "125%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6c1f5377ae30c65577835dce021c23bcf198591f",
+        "title": "e.g. Steppenwolf \"Born To Be Wild\"",
+        "trackId": "63OFKbMaZSDZ4wtesuuq6f"
+      },
+      "elementId": "item14",
+      "href": "https://everynoise.com/engenremap-classicrock.html"
+    },
+    {
+      "genreName": "album rock",
+      "positioning": {
+        "top": 10880,
+        "left": 490
+      },
+      "style": {
+        "color": "#ae7119",
+        "fontSize": "121%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4e8704349932ecb754e3c03cdf3b1563309627a0",
+        "title": "e.g. Boston \"More Than a Feeling\"",
+        "trackId": "1QEEqeFIZktqIpPI4jSVSF"
+      },
+      "elementId": "item25",
+      "href": "https://everynoise.com/engenremap-albumrock.html"
+    },
+    {
+      "genreName": "singer-songwriter",
+      "positioning": {
+        "top": 14451,
+        "left": 670
+      },
+      "style": {
+        "color": "#7b8813",
+        "fontSize": "116%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6a17ed2e1ee8d45a933c4a86dd268ba8f12299a4",
+        "title": "e.g. Paul Simon \"You Can Call Me Al\"",
+        "trackId": "0qxYx4F3vm1AOnfux6dDxP"
+      },
+      "elementId": "item48",
+      "href": "https://everynoise.com/engenremap-singersongwriter.html"
+    },
+    {
+      "genreName": "folk rock",
+      "positioning": {
+        "top": 14550,
+        "left": 650
+      },
+      "style": {
+        "color": "#7f860e",
+        "fontSize": "112%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/53ab746c37c717c20f793598064b7f720877b646",
+        "title": "e.g. Buffalo Springfield \"For What It's Worth\"",
+        "trackId": "1qRA5BS78u3gME0loMl9AA"
+      },
+      "elementId": "item98",
+      "href": "https://everynoise.com/engenremap-folkrock.html"
+    },
+    {
+      "genreName": "psychedelic rock",
+      "positioning": {
+        "top": 13945,
+        "left": 604
+      },
+      "style": {
+        "color": "#917a1f",
+        "fontSize": "111%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f39a05b57be781d6f8fe5aaf2c1fa5de56ce45e6",
+        "title": "e.g. Jefferson Airplane \"White Rabbit\"",
+        "trackId": "4vpeKl0vMGdAXpZiQB2Dtd"
+      },
+      "elementId": "item120",
+      "href": "https://everynoise.com/engenremap-psychedelicrock.html"
+    },
+    {
+      "genreName": "glam rock",
+      "positioning": {
+        "top": 11355,
+        "left": 528
+      },
+      "style": {
+        "color": "#ac711a",
+        "fontSize": "111%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/140ac147a161594b2af013c36f29ee52495df989",
+        "title": "e.g. T. Rex \"Get It On\"",
+        "trackId": "0LoQuiekvzqx7n8flgEKzF"
+      },
+      "elementId": "item133",
+      "href": "https://everynoise.com/engenremap-glamrock.html"
+    },
+    {
+      "genreName": "art rock",
+      "positioning": {
+        "top": 12934,
+        "left": 521
+      },
+      "style": {
+        "color": "#917d29",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c82f78cdb980913052039da865227c934160df33",
+        "title": "e.g. Yes \"Owner of a Lonely Heart\"",
+        "trackId": "0GTK6TesV108Jj5D3MHsYb"
+      },
+      "elementId": "item154",
+      "href": "https://everynoise.com/engenremap-artrock.html"
+    },
+    {
+      "genreName": "british invasion",
+      "positioning": {
+        "top": 12646,
+        "left": 642
+      },
+      "style": {
+        "color": "#987d20",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e9ef32f32f8ecd35001b0d4a9edcbf992330094e",
+        "title": "e.g. Billy J. Kramer \"Bad to Me\"",
+        "trackId": "5fSMV4bZ7qaSIdvUMlxDpR"
+      },
+      "elementId": "item184",
+      "href": "https://everynoise.com/engenremap-britishinvasion.html"
+    },
+    {
+      "genreName": "protopunk",
+      "positioning": {
+        "top": 12276,
+        "left": 492
+      },
+      "style": {
+        "color": "#af6b27",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/68ef9b6372ef87e18db0f76354a4d252df7c02a1",
+        "title": "e.g. MC5 \"Kick Out the Jams\"",
+        "trackId": "1cLfXnBwTFuRngRZfQeLof"
+      },
+      "elementId": "item647",
+      "href": "https://everynoise.com/engenremap-protopunk.html"
+    }
   ]
 }

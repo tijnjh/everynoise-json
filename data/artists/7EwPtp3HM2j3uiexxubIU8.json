@@ -15,9 +15,44 @@
   },
   "elementId": "item11",
   "href": "https://everynoise.com/artistprofile.html?id=7EwPtp3HM2j3uiexxubIU8",
-  "id": "7EwPtp3HM2j3uiexxubIU8",
+  "spotifyId": "7EwPtp3HM2j3uiexxubIU8",
+  "itunesId": null,
   "genres": [
-    "prewarblues",
-    "classicfemaleblues"
+    {
+      "genreName": "pre-war blues",
+      "positioning": {
+        "top": 21975,
+        "left": 1170
+      },
+      "style": {
+        "color": "#389b2a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/517f33f1da6529d5ff33e7d555c779675afd6023",
+        "title": "e.g. Robert Johnson \"Cross Road Blues\"",
+        "trackId": "1TrGdXSgiBm8W68D2K1COG"
+      },
+      "elementId": "item4644",
+      "href": "https://everynoise.com/engenremap-prewarblues.html"
+    },
+    {
+      "genreName": "classic female blues",
+      "positioning": {
+        "top": 21070,
+        "left": 1032
+      },
+      "style": {
+        "color": "#3e931f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7154d93cee9eac243adb8d3d88ff691e77d5694f",
+        "title": "e.g. Eva Taylor \"Baby Won't You Please Come Home?\"",
+        "trackId": "72eLmAkk1xoJPYnvId5NtN"
+      },
+      "elementId": "item5613",
+      "href": "https://everynoise.com/engenremap-classicfemaleblues.html"
+    }
   ]
 }

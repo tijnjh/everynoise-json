@@ -15,9 +15,44 @@
   },
   "elementId": "item119",
   "href": "https://everynoise.com/artistprofile.html?id=3VCrybIJKH7UurbDcZbMmn",
-  "id": "3VCrybIJKH7UurbDcZbMmn",
+  "spotifyId": "3VCrybIJKH7UurbDcZbMmn",
+  "itunesId": 58914538,
   "genres": [
-    "latinpop",
-    "popchileno"
+    {
+      "genreName": "latin pop",
+      "positioning": {
+        "top": 6316,
+        "left": 826
+      },
+      "style": {
+        "color": "#ae8a03",
+        "fontSize": "126%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3829c17a7890155b43266bc3097cdddd8099a511",
+        "title": "e.g. La Quinta Estacion \"El Sol No Regresa\"",
+        "trackId": "2awKQgW88iq9jFM54VaCAp"
+      },
+      "elementId": "item13",
+      "href": "https://everynoise.com/engenremap-latinpop.html"
+    },
+    {
+      "genreName": "pop chileno",
+      "positioning": {
+        "top": 8915,
+        "left": 790
+      },
+      "style": {
+        "color": "#919305",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0a1c275d51ae815f2528743c9b6ac2dc102803b6",
+        "title": "e.g. Daniela Castillo \"Trampa de Cristal - Sesiones En Vivo\"",
+        "trackId": "1GC2Q8VJa4qmqxt7Jw6oS8"
+      },
+      "elementId": "item1607",
+      "href": "https://everynoise.com/engenremap-popchileno.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item65",
   "href": "https://everynoise.com/artistprofile.html?id=6O6kWwVAL4xK4G8SBcsNJR",
-  "id": "6O6kWwVAL4xK4G8SBcsNJR",
+  "spotifyId": "6O6kWwVAL4xK4G8SBcsNJR",
+  "itunesId": null,
   "genres": [
-    "classicswedishpop",
-    "swedishindierock"
+    {
+      "genreName": "classic swedish pop",
+      "positioning": {
+        "top": 11193,
+        "left": 686
+      },
+      "style": {
+        "color": "#8f8809",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/82fd5159ca860623c820b252b2643087a4b4adf2",
+        "title": "e.g. Marie Fredriksson \"Ännu doftar kärlek\"",
+        "trackId": "2cvgUpzXjHLtoE6P8SccL6"
+      },
+      "elementId": "item538",
+      "href": "https://everynoise.com/engenremap-classicswedishpop.html"
+    },
+    {
+      "genreName": "swedish indie rock",
+      "positioning": {
+        "top": 8800,
+        "left": 372
+      },
+      "style": {
+        "color": "#b17b2e",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7f694b866c507d3bb6d237055c246c433d7589f7",
+        "title": "e.g. Broder Daniel \"Shoreline\"",
+        "trackId": "77jVczOFXfbdugN4djsIqs"
+      },
+      "elementId": "item1357",
+      "href": "https://everynoise.com/engenremap-swedishindierock.html"
+    }
   ]
 }

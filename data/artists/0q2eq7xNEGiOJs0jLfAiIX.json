@@ -15,9 +15,44 @@
   },
   "elementId": "item89",
   "href": "https://everynoise.com/artistprofile.html?id=0q2eq7xNEGiOJs0jLfAiIX",
-  "id": "0q2eq7xNEGiOJs0jLfAiIX",
+  "spotifyId": "0q2eq7xNEGiOJs0jLfAiIX",
+  "itunesId": null,
   "genres": [
-    "tolkienmetal",
-    "frenchblackmetal"
+    {
+      "genreName": "tolkien metal",
+      "positioning": {
+        "top": 8074,
+        "left": 142
+      },
+      "style": {
+        "color": "#cf5666",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/21199322e9e7fa6f32d695e925002b4bd0390b83",
+        "title": "e.g. Emyn Muil \"Turin Son of Hurin\"",
+        "trackId": "7L35B0BIyyiMBAUDkifqUX"
+      },
+      "elementId": "item2058",
+      "href": "https://everynoise.com/engenremap-tolkienmetal.html"
+    },
+    {
+      "genreName": "french black metal",
+      "positioning": {
+        "top": 10477,
+        "left": 43
+      },
+      "style": {
+        "color": "#cd4491",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/20a43920a85529e5ead1949c1edd2d7d6bb9bfcd",
+        "title": "e.g. Aorlhac \"Au travers de nos cris\"",
+        "trackId": "1LtlkepWPnQFXdf31wKdmY"
+      },
+      "elementId": "item3907",
+      "href": "https://everynoise.com/engenremap-frenchblackmetal.html"
+    }
   ]
 }

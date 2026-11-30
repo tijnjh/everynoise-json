@@ -15,9 +15,44 @@
   },
   "elementId": "item49",
   "href": "https://everynoise.com/artistprofile.html?id=0S2dfczvN0sOxEw559snHT",
-  "id": "0S2dfczvN0sOxEw559snHT",
+  "spotifyId": "0S2dfczvN0sOxEw559snHT",
+  "itunesId": null,
   "genres": [
-    "ukpop",
-    "ukhiphop"
+    {
+      "genreName": "uk pop",
+      "positioning": {
+        "top": 8311,
+        "left": 760
+      },
+      "style": {
+        "color": "#989104",
+        "fontSize": "119%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/28f56f19466d4fd09f4e791e0f40bd694c5c6cf9",
+        "title": "e.g. Griff \"Vertigo\"",
+        "trackId": "7KQejvX8GC4qMjB8vWSp2p"
+      },
+      "elementId": "item33",
+      "href": "https://everynoise.com/engenremap-ukpop.html"
+    },
+    {
+      "genreName": "uk hip hop",
+      "positioning": {
+        "top": 10672,
+        "left": 1053
+      },
+      "style": {
+        "color": "#ae850e",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f337aef4bda66c39b5405c5b67a968bc40d2e4e0",
+        "title": "e.g. Sneakbo \"Love Is A Gamble (feat. Kida Kudz)\"",
+        "trackId": "6CTrCqvZzjFj7PqEZM0Vjd"
+      },
+      "elementId": "item174",
+      "href": "https://everynoise.com/engenremap-ukhiphop.html"
+    }
   ]
 }

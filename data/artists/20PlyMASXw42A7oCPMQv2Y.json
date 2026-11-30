@@ -15,9 +15,44 @@
   },
   "elementId": "item42",
   "href": "https://everynoise.com/artistprofile.html?id=20PlyMASXw42A7oCPMQv2Y",
-  "id": "20PlyMASXw42A7oCPMQv2Y",
+  "spotifyId": "20PlyMASXw42A7oCPMQv2Y",
+  "itunesId": null,
   "genres": [
-    "ukdoommetal",
-    "grimdeathmetal"
+    {
+      "genreName": "uk doom metal",
+      "positioning": {
+        "top": 11563,
+        "left": 172
+      },
+      "style": {
+        "color": "#b26d65",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7e6c349684540bd20f9b9812a32542f7218ea904",
+        "title": "e.g. Slomatics \"Seven Echoes\"",
+        "trackId": "3wgxqqklJjngKStA5K3nls"
+      },
+      "elementId": "item1089",
+      "href": "https://everynoise.com/engenremap-ukdoommetal.html"
+    },
+    {
+      "genreName": "grim death metal",
+      "positioning": {
+        "top": 11636,
+        "left": 163
+      },
+      "style": {
+        "color": "#da4294",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1296d849e71f56eae5d6ccbb00e343468e978b52",
+        "title": "e.g. Inverted \"Diabolical Ceremonies\"",
+        "trackId": "596fAyhuQ6qq9sVeBkHARA"
+      },
+      "elementId": "item5663",
+      "href": "https://everynoise.com/engenremap-grimdeathmetal.html"
+    }
   ]
 }

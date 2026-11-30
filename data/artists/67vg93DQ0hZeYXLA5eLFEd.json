@@ -15,9 +15,44 @@
   },
   "elementId": "item51",
   "href": "https://everynoise.com/artistprofile.html?id=67vg93DQ0hZeYXLA5eLFEd",
-  "id": "67vg93DQ0hZeYXLA5eLFEd",
+  "spotifyId": "67vg93DQ0hZeYXLA5eLFEd",
+  "itunesId": 433152537,
   "genres": [
-    "garagepunk",
-    "malmoindie"
+    {
+      "genreName": "garage punk",
+      "positioning": {
+        "top": 9106,
+        "left": 210
+      },
+      "style": {
+        "color": "#df4c43",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6790d973e4254a09b92f1239f238320094a9e735",
+        "title": "e.g. The Marked Men \"A Little Time\"",
+        "trackId": "4MRBl3Jc6yDREJekAb1NeQ"
+      },
+      "elementId": "item3829",
+      "href": "https://everynoise.com/engenremap-garagepunk.html"
+    },
+    {
+      "genreName": "malmo indie",
+      "positioning": {
+        "top": 8595,
+        "left": 382
+      },
+      "style": {
+        "color": "#a97d4b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c61dd46d0288b84c0fbe82ff45d84a7cc9f300f2",
+        "title": "e.g. Bäddat För Trubbel \"Fakta och nostalgi\"",
+        "trackId": "1wvssW7q1pEtBGfXkRRRuV"
+      },
+      "elementId": "item4686",
+      "href": "https://everynoise.com/engenremap-malmoindie.html"
+    }
   ]
 }

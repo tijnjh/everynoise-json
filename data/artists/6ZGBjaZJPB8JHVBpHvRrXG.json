@@ -15,9 +15,44 @@
   },
   "elementId": "item234",
   "href": "https://everynoise.com/artistprofile.html?id=6ZGBjaZJPB8JHVBpHvRrXG",
-  "id": "6ZGBjaZJPB8JHVBpHvRrXG",
+  "spotifyId": "6ZGBjaZJPB8JHVBpHvRrXG",
+  "itunesId": 5603837,
   "genres": [
-    "classicalperformance",
-    "viola"
+    {
+      "genreName": "classical performance",
+      "positioning": {
+        "top": 21596,
+        "left": 362
+      },
+      "style": {
+        "color": "#279a7d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e64ae1b6e789c754036bfd2db6630fe93250b688",
+        "title": "e.g. René Jacobs \"Le Nozze di Figaro, K. 492: Sinfonia\"",
+        "trackId": "4rjnWmrSRqXVkFWdKMG3pV"
+      },
+      "elementId": "item2340",
+      "href": "https://everynoise.com/engenremap-classicalperformance.html"
+    },
+    {
+      "genreName": "viola",
+      "positioning": {
+        "top": 21987,
+        "left": 327
+      },
+      "style": {
+        "color": "#23a38e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/db4f1c924762fd1e72ea7519367e4e44ce1efa45",
+        "title": "e.g. Nobuko Imai \"Romance oubliee\"",
+        "trackId": "0jFPa8eFjwhfZAw0TrMQ2g"
+      },
+      "elementId": "item6027",
+      "href": "https://everynoise.com/engenremap-viola.html"
+    }
   ]
 }

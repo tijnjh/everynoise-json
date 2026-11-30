@@ -15,9 +15,44 @@
   },
   "elementId": "item157",
   "href": "https://everynoise.com/artistprofile.html?id=4BH1zbJ2HjPh8g3yrUEcTw",
-  "id": "4BH1zbJ2HjPh8g3yrUEcTw",
+  "spotifyId": "4BH1zbJ2HjPh8g3yrUEcTw",
+  "itunesId": null,
   "genres": [
-    "modernbluesrock",
-    "bergenindie"
+    {
+      "genreName": "modern blues rock",
+      "positioning": {
+        "top": 11442,
+        "left": 484
+      },
+      "style": {
+        "color": "#b67324",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6da5342d447bb2bbf372cf64d8f321d6e8e0c72d",
+        "title": "e.g. The Stone Foxes \"I'm A King Bee\"",
+        "trackId": "01RPOnIW38TuFv0CvHdVmz"
+      },
+      "elementId": "item330",
+      "href": "https://everynoise.com/engenremap-modernbluesrock.html"
+    },
+    {
+      "genreName": "bergen indie",
+      "positioning": {
+        "top": 7768,
+        "left": 554
+      },
+      "style": {
+        "color": "#a08631",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a8f1e7baf01c53a31c2b4001e1a78ea77bbbab96",
+        "title": "e.g. Fjorden Baby! \"Himmelen\"",
+        "trackId": "4mKjS2nOy65q7H5lcqUKpx"
+      },
+      "elementId": "item1786",
+      "href": "https://everynoise.com/engenremap-bergenindie.html"
+    }
   ]
 }

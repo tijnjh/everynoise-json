@@ -15,9 +15,44 @@
   },
   "elementId": "item52",
   "href": "https://everynoise.com/artistprofile.html?id=7Ga404k4zEweLxPtX0Ghma",
-  "id": "7Ga404k4zEweLxPtX0Ghma",
+  "spotifyId": "7Ga404k4zEweLxPtX0Ghma",
+  "itunesId": null,
   "genres": [
-    "jazzpiano",
-    "librarymusic"
+    {
+      "genreName": "jazz piano",
+      "positioning": {
+        "top": 19737,
+        "left": 973
+      },
+      "style": {
+        "color": "#4d918d",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fd91e3f81c61a3f1710fa441d62036bde5d6a8b1",
+        "title": "e.g. Cedar Walton \"Blues For Myself\"",
+        "trackId": "5adplcKfzKt11qY8KvL4Dd"
+      },
+      "elementId": "item985",
+      "href": "https://everynoise.com/engenremap-jazzpiano.html"
+    },
+    {
+      "genreName": "library music",
+      "positioning": {
+        "top": 15868,
+        "left": 667
+      },
+      "style": {
+        "color": "#609093",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9545fd0bfa68d16ab60f2a2bdecd624a9a61cb0e",
+        "title": "e.g. Syd Dale \"Solo Theme\"",
+        "trackId": "1SQmnvbrEF8Ff0Arr78YZp"
+      },
+      "elementId": "item3032",
+      "href": "https://everynoise.com/engenremap-librarymusic.html"
+    }
   ]
 }

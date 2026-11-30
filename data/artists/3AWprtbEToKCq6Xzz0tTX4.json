@@ -15,10 +15,62 @@
   },
   "elementId": "item10",
   "href": "https://everynoise.com/artistprofile.html?id=3AWprtbEToKCq6Xzz0tTX4",
-  "id": "3AWprtbEToKCq6Xzz0tTX4",
+  "spotifyId": "3AWprtbEToKCq6Xzz0tTX4",
+  "itunesId": null,
   "genres": [
-    "africanelectronic",
-    "musiquenigerienne",
-    "minimalsynth"
+    {
+      "genreName": "african electronic",
+      "positioning": {
+        "top": 3916,
+        "left": 1097
+      },
+      "style": {
+        "color": "#b08b74",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c4057ad5dbe374f8fb63109e08c34c47166a73da",
+        "title": "e.g. Nihiloxica \"Endongo\"",
+        "trackId": "4HJZxDr6ZL2qtYtrTD6V0M"
+      },
+      "elementId": "item4279",
+      "href": "https://everynoise.com/engenremap-africanelectronic.html"
+    },
+    {
+      "genreName": "musique nigerienne",
+      "positioning": {
+        "top": 11742,
+        "left": 915
+      },
+      "style": {
+        "color": "#a6872b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c710f8d945e596ba6fb08e8f061bd7c6f594cda5",
+        "title": "e.g. Les Filles de Illighadad \"Imigradan\"",
+        "trackId": "1Jy8kD72Pk84ICD44Funni"
+      },
+      "elementId": "item4699",
+      "href": "https://everynoise.com/engenremap-musiquenigerienne.html"
+    },
+    {
+      "genreName": "minimal synth",
+      "positioning": {
+        "top": 4208,
+        "left": 739
+      },
+      "style": {
+        "color": "#9e8aa6",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a2a7d1ed8fc4a9dc64792313a079729e317a424d",
+        "title": "e.g. Ortrotasce \"World Unrelated\"",
+        "trackId": "0MzEfBVrKL4pgTWqnpeBeC"
+      },
+      "elementId": "item5605",
+      "href": "https://everynoise.com/engenremap-minimalsynth.html"
+    }
   ]
 }

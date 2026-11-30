@@ -15,9 +15,44 @@
   },
   "elementId": "item123",
   "href": "https://everynoise.com/artistprofile.html?id=2U6iTmGa2Xy0UPc738cNWH",
-  "id": "2U6iTmGa2Xy0UPc738cNWH",
+  "spotifyId": "2U6iTmGa2Xy0UPc738cNWH",
+  "itunesId": null,
   "genres": [
-    "gospelantigas",
-    "sertanejogospel"
+    {
+      "genreName": "gospel antigas",
+      "positioning": {
+        "top": 12129,
+        "left": 563
+      },
+      "style": {
+        "color": "#859418",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a803ed39be65d93b6b0bde07493491b303640c20",
+        "title": "e.g. Vitorino Silva \"Há Um Porquê\"",
+        "trackId": "7Cy7MtG0BohC6E1965kL0p"
+      },
+      "elementId": "item1590",
+      "href": "https://everynoise.com/engenremap-gospelantigas.html"
+    },
+    {
+      "genreName": "sertanejo gospel",
+      "positioning": {
+        "top": 7756,
+        "left": 739
+      },
+      "style": {
+        "color": "#9d9222",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b649b2a2e3a1ca67ac778f8561c6580aa80d7daf",
+        "title": "e.g. Henrique e Thiago \"Para Não\"",
+        "trackId": "62TWJLIFmL2bEyY5VZGa8L"
+      },
+      "elementId": "item1960",
+      "href": "https://everynoise.com/engenremap-sertanejogospel.html"
+    }
   ]
 }

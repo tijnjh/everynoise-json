@@ -15,9 +15,44 @@
   },
   "elementId": "item127",
   "href": "https://everynoise.com/artistprofile.html?id=5HSz3JPyJMVdFa6lOi0k0G",
-  "id": "5HSz3JPyJMVdFa6lOi0k0G",
+  "spotifyId": "5HSz3JPyJMVdFa6lOi0k0G",
+  "itunesId": null,
   "genres": [
-    "psychedelicdoom",
-    "germanstonerrock"
+    {
+      "genreName": "psychedelic doom",
+      "positioning": {
+        "top": 10990,
+        "left": 214
+      },
+      "style": {
+        "color": "#bd7366",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/536caaba0c8fa5cd530a2a82a8c7c112b4042ae4",
+        "title": "e.g. Mothership \"High Strangeness\"",
+        "trackId": "7BwH9joPpvHIVyFnghQ5h1"
+      },
+      "elementId": "item2496",
+      "href": "https://everynoise.com/engenremap-psychedelicdoom.html"
+    },
+    {
+      "genreName": "german stoner rock",
+      "positioning": {
+        "top": 11502,
+        "left": 249
+      },
+      "style": {
+        "color": "#b47565",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f66b228576f36efa20d34aa8662f24eb523beff5",
+        "title": "e.g. Swan Valley Heights \"My First Knife Fight\"",
+        "trackId": "5GfbjlmNyglm3JMneKKisa"
+      },
+      "elementId": "item4689",
+      "href": "https://everynoise.com/engenremap-germanstonerrock.html"
+    }
   ]
 }

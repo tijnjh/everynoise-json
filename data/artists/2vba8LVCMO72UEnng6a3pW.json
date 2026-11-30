@@ -15,9 +15,44 @@
   },
   "elementId": "item62",
   "href": "https://everynoise.com/artistprofile.html?id=2vba8LVCMO72UEnng6a3pW",
-  "id": "2vba8LVCMO72UEnng6a3pW",
+  "spotifyId": "2vba8LVCMO72UEnng6a3pW",
+  "itunesId": null,
   "genres": [
-    "danishdeathmetal",
-    "grislydeathmetal"
+    {
+      "genreName": "danish death metal",
+      "positioning": {
+        "top": 6690,
+        "left": 149
+      },
+      "style": {
+        "color": "#e84781",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/950f66f35ca73e4d712e815dbd7f4c010906839e",
+        "title": "e.g. Illdisposed \"I Believe in Me\"",
+        "trackId": "0MFLaPIIryLx1zNOXGlPwY"
+      },
+      "elementId": "item4693",
+      "href": "https://everynoise.com/engenremap-danishdeathmetal.html"
+    },
+    {
+      "genreName": "grisly death metal",
+      "positioning": {
+        "top": 8322,
+        "left": 147
+      },
+      "style": {
+        "color": "#e94189",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3d2c5233139e062e98bc25c54c65a9760379d90d",
+        "title": "e.g. Skeletal Remains \"Void of Despair\"",
+        "trackId": "7KfqeyqviGbEwOKDziI4Ay"
+      },
+      "elementId": "item5510",
+      "href": "https://everynoise.com/engenremap-grislydeathmetal.html"
+    }
   ]
 }

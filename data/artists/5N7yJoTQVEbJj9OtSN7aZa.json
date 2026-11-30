@@ -15,10 +15,62 @@
   },
   "elementId": "item135",
   "href": "https://everynoise.com/artistprofile.html?id=5N7yJoTQVEbJj9OtSN7aZa",
-  "id": "5N7yJoTQVEbJj9OtSN7aZa",
+  "spotifyId": "5N7yJoTQVEbJj9OtSN7aZa",
+  "itunesId": null,
   "genres": [
-    "yugoslavrock",
-    "croatianrock",
-    "balkanpunk"
+    {
+      "genreName": "yugoslav rock",
+      "positioning": {
+        "top": 9377,
+        "left": 599
+      },
+      "style": {
+        "color": "#a77e0b",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e57e563200bede32d3fd08a78d3c6ee982ee51a1",
+        "title": "e.g. Elektricni Orgazam \"Igra Rok En Rol Cela Jugoslavija\"",
+        "trackId": "2ZtBqDaSrcV3iA03zhNLrn"
+      },
+      "elementId": "item1500",
+      "href": "https://everynoise.com/engenremap-yugoslavrock.html"
+    },
+    {
+      "genreName": "croatian rock",
+      "positioning": {
+        "top": 7606,
+        "left": 609
+      },
+      "style": {
+        "color": "#b4780d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/446fc0a46ce85903855c83d749843b8982865e62",
+        "title": "e.g. Psihomodo Pop \"Frida - Remastered\"",
+        "trackId": "2E4O5fTegjyDIcAYyP7vU1"
+      },
+      "elementId": "item2379",
+      "href": "https://everynoise.com/engenremap-croatianrock.html"
+    },
+    {
+      "genreName": "balkan punk",
+      "positioning": {
+        "top": 8824,
+        "left": 460
+      },
+      "style": {
+        "color": "#d06119",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/92be8a530f48f056baa384f9adeda59ad1aa4236",
+        "title": "e.g. Atheist Rap \"Wartburg limuzina\"",
+        "trackId": "37s7N46timjE82J8FonmrO"
+      },
+      "elementId": "item3831",
+      "href": "https://everynoise.com/engenremap-balkanpunk.html"
+    }
   ]
 }

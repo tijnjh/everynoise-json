@@ -15,11 +15,80 @@
   },
   "elementId": "item34",
   "href": "https://everynoise.com/artistprofile.html?id=2HGAZDmVV3GAH4XFAZdvSG",
-  "id": "2HGAZDmVV3GAH4XFAZdvSG",
+  "spotifyId": "2HGAZDmVV3GAH4XFAZdvSG",
+  "itunesId": 476431231,
   "genres": [
-    "frenchindiepop",
-    "frenchindietronica",
-    "electropopfrancais",
-    "frenchpsychedelic"
+    {
+      "genreName": "french indie pop",
+      "positioning": {
+        "top": 6343,
+        "left": 774
+      },
+      "style": {
+        "color": "#95913b",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7f9bab09434f3bd8a136f381b8c1ff2a2ecf4eed",
+        "title": "e.g. Isaac Delusion \"couleur menthe à l'eau\"",
+        "trackId": "2jAifF3EKOi3uI628cmKC0"
+      },
+      "elementId": "item447",
+      "href": "https://everynoise.com/engenremap-frenchindiepop.html"
+    },
+    {
+      "genreName": "french indietronica",
+      "positioning": {
+        "top": 4657,
+        "left": 810
+      },
+      "style": {
+        "color": "#9a9464",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/74236ed73055a2648d3f5d6d618a0336a3115dcd",
+        "title": "e.g. Kazy Lambist \"Love Song (feat. Glasses)\"",
+        "trackId": "0fD6vPYWty2Jy4VVozWzfp"
+      },
+      "elementId": "item686",
+      "href": "https://everynoise.com/engenremap-frenchindietronica.html"
+    },
+    {
+      "genreName": "electro-pop francais",
+      "positioning": {
+        "top": 5588,
+        "left": 877
+      },
+      "style": {
+        "color": "#949535",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/00be3a1cf12bfb38563a8c8244248388f9990173",
+        "title": "e.g. The Pirouettes \"L'escalier\"",
+        "trackId": "5hzrMB6Z3ut3wGnm5e8vfy"
+      },
+      "elementId": "item1297",
+      "href": "https://everynoise.com/engenremap-electropopfrancais.html"
+    },
+    {
+      "genreName": "french psychedelic",
+      "positioning": {
+        "top": 7087,
+        "left": 486
+      },
+      "style": {
+        "color": "#a28b60",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/570aaef972db3b80ffa2071aec01cdf05f84dddf",
+        "title": "e.g. Forever Pavot \"La belle affaire\"",
+        "trackId": "5EG46DQ2sEQpnG7u0QEVor"
+      },
+      "elementId": "item2310",
+      "href": "https://everynoise.com/engenremap-frenchpsychedelic.html"
+    }
   ]
 }

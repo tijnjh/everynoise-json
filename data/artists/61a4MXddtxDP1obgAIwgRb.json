@@ -15,9 +15,44 @@
   },
   "elementId": "item93",
   "href": "https://everynoise.com/artistprofile.html?id=61a4MXddtxDP1obgAIwgRb",
-  "id": "61a4MXddtxDP1obgAIwgRb",
+  "spotifyId": "61a4MXddtxDP1obgAIwgRb",
+  "itunesId": null,
   "genres": [
-    "classicperuvianpop",
-    "guitarraandina"
+    {
+      "genreName": "classic peruvian pop",
+      "positioning": {
+        "top": 14202,
+        "left": 1047
+      },
+      "style": {
+        "color": "#938d0f",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2ed8c0eb0b77de776ca077ee6328cb077352b632",
+        "title": "e.g. Jesus Vasquez \"El Plebeyo\"",
+        "trackId": "2co98ph7fwOEZMmVciNVGg"
+      },
+      "elementId": "item1588",
+      "href": "https://everynoise.com/engenremap-classicperuvianpop.html"
+    },
+    {
+      "genreName": "guitarra andina",
+      "positioning": {
+        "top": 16348,
+        "left": 1045
+      },
+      "style": {
+        "color": "#7e9a57",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b424427d7eae259807065c3e2b9f222c121eb300",
+        "title": "e.g. Jaime Guardia \"Munaspaqa Suyaykuway\"",
+        "trackId": "0RiWhE2d4F8QMKcorZsDh9"
+      },
+      "elementId": "item3550",
+      "href": "https://everynoise.com/engenremap-guitarraandina.html"
+    }
   ]
 }

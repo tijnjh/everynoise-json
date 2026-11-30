@@ -15,10 +15,62 @@
   },
   "elementId": "item10",
   "href": "https://everynoise.com/artistprofile.html?id=2y1VzMKAa5nmfXKtJL9jnj",
-  "id": "2y1VzMKAa5nmfXKtJL9jnj",
+  "spotifyId": "2y1VzMKAa5nmfXKtJL9jnj",
+  "itunesId": null,
   "genres": [
-    "turkishhiphop",
-    "turkishtrap",
-    "basshall"
+    {
+      "genreName": "turkish hip hop",
+      "positioning": {
+        "top": 6703,
+        "left": 1030
+      },
+      "style": {
+        "color": "#a78a10",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/202637ec2c18111a4ce5c5c141e9270b3af029fe",
+        "title": "e.g. Sansar Salvo \"Dum Taka Dum\"",
+        "trackId": "27kzvdLZ24iFRntK1Sveoo"
+      },
+      "elementId": "item217",
+      "href": "https://everynoise.com/engenremap-turkishhiphop.html"
+    },
+    {
+      "genreName": "turkish trap",
+      "positioning": {
+        "top": 5174,
+        "left": 1051
+      },
+      "style": {
+        "color": "#a98e19",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6af23872e06cd6d8b7e8af8cf987982020b0583d",
+        "title": "e.g. Tepki \"SONSUZA KADAR\"",
+        "trackId": "7whQwxhwPfyqV32I0UHbMv"
+      },
+      "elementId": "item296",
+      "href": "https://everynoise.com/engenremap-turkishtrap.html"
+    },
+    {
+      "genreName": "basshall",
+      "positioning": {
+        "top": 4248,
+        "left": 1121
+      },
+      "style": {
+        "color": "#bb8d16",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2f25a4f5971ffd7c5ccdef5d199d818926b4433b",
+        "title": "e.g. Merdan D \"Catalina (feat. Paloma Pradal) - Merdan D & Fabrie & Paolo Remix\"",
+        "trackId": "6onGFj3h3ALQsNHZpU0fiZ"
+      },
+      "elementId": "item1025",
+      "href": "https://everynoise.com/engenremap-basshall.html"
+    }
   ]
 }

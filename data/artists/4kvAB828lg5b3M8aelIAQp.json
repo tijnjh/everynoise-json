@@ -15,9 +15,44 @@
   },
   "elementId": "item39",
   "href": "https://everynoise.com/artistprofile.html?id=4kvAB828lg5b3M8aelIAQp",
-  "id": "4kvAB828lg5b3M8aelIAQp",
+  "spotifyId": "4kvAB828lg5b3M8aelIAQp",
+  "itunesId": 293487288,
   "genres": [
-    "scorecore",
-    "gamecore"
+    {
+      "genreName": "scorecore",
+      "positioning": {
+        "top": 12560,
+        "left": 325
+      },
+      "style": {
+        "color": "#6496b6",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d07ad17740cf69119e7b45e42820e6f141f94df9",
+        "title": "e.g. Brian Tyler \"Formula 1 Theme\"",
+        "trackId": "5r7egnfTIQjaKSGREhIky9"
+      },
+      "elementId": "item724",
+      "href": "https://everynoise.com/engenremap-scorecore.html"
+    },
+    {
+      "genreName": "gamecore",
+      "positioning": {
+        "top": 4746,
+        "left": 734
+      },
+      "style": {
+        "color": "#a68b97",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a53583c52a6de100635449515deacefc34b0a453",
+        "title": "e.g. Joshua Morse \"Shop FUNKY Flights\"",
+        "trackId": "190WVA0VoDoVVmavzcEJXd"
+      },
+      "elementId": "item4120",
+      "href": "https://everynoise.com/engenremap-gamecore.html"
+    }
   ]
 }

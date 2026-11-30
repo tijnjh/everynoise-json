@@ -15,10 +15,62 @@
   },
   "elementId": "item6",
   "href": "https://everynoise.com/artistprofile.html?id=6MiqGx0DuWCErtzRlriESD",
-  "id": "6MiqGx0DuWCErtzRlriESD",
+  "spotifyId": "6MiqGx0DuWCErtzRlriESD",
+  "itunesId": 259841211,
   "genres": [
-    "cumbialagunera",
-    "musicacoahuilense",
-    "musicaaguascalentense"
+    {
+      "genreName": "cumbia lagunera",
+      "positioning": {
+        "top": 8001,
+        "left": 1126
+      },
+      "style": {
+        "color": "#b38b09",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/97f19b503a001d081392844617b2043a2b459018",
+        "title": "e.g. Furia Rebelde \"Osito Gominola\"",
+        "trackId": "1gHHKyZkiTJxcHic92fIij"
+      },
+      "elementId": "item1940",
+      "href": "https://everynoise.com/engenremap-cumbialagunera.html"
+    },
+    {
+      "genreName": "musica coahuilense",
+      "positioning": {
+        "top": 8939,
+        "left": 1108
+      },
+      "style": {
+        "color": "#b28d06",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fc96a1d07b61bedda8d9489a8d15877abad824e0",
+        "title": "e.g. Super Bandón Pobreza \"Luz y Agua\"",
+        "trackId": "0l3D32iEwV7CHBfB0yOSWn"
+      },
+      "elementId": "item2003",
+      "href": "https://everynoise.com/engenremap-musicacoahuilense.html"
+    },
+    {
+      "genreName": "musica aguascalentense",
+      "positioning": {
+        "top": 13022,
+        "left": 990
+      },
+      "style": {
+        "color": "#9c8f09",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/13f8eb8e8648b56d0d7c1c8378b60a2a6d2708b7",
+        "title": "e.g. Espanto \"La Bertha\"",
+        "trackId": "4d5GspgERQmikeddDkn5ni"
+      },
+      "elementId": "item3982",
+      "href": "https://everynoise.com/engenremap-musicaaguascalentense.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item64",
   "href": "https://everynoise.com/artistprofile.html?id=6IIf2Pbh4lI8Jz7MvknzIf",
-  "id": "6IIf2Pbh4lI8Jz7MvknzIf",
+  "spotifyId": "6IIf2Pbh4lI8Jz7MvknzIf",
+  "itunesId": null,
   "genres": [
-    "modernjrock",
-    "kansaiindie"
+    {
+      "genreName": "modern j-rock",
+      "positioning": {
+        "top": 5063,
+        "left": 386
+      },
+      "style": {
+        "color": "#c77104",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1aec8c245bc8c6e79c28cc7501a482d9f5aafa3a",
+        "title": "e.g. Blue Mash \"春のまま\"",
+        "trackId": "3B2JxxWYdQ6ZnRhpWlDO1a"
+      },
+      "elementId": "item978",
+      "href": "https://everynoise.com/engenremap-modernjrock.html"
+    },
+    {
+      "genreName": "kansai indie",
+      "positioning": {
+        "top": 6062,
+        "left": 508
+      },
+      "style": {
+        "color": "#b77b1a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/640adc9c3cfe997f732c7384e3383f80f5922aad",
+        "title": "e.g. WANG GUNG BAND \"ロンリロンリー\"",
+        "trackId": "6lY1Df917IGgKv3lxFMnF5"
+      },
+      "elementId": "item3936",
+      "href": "https://everynoise.com/engenremap-kansaiindie.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item19",
   "href": "https://everynoise.com/artistprofile.html?id=5qXFseejEDd3JvZqap38os",
-  "id": "5qXFseejEDd3JvZqap38os",
+  "spotifyId": "5qXFseejEDd3JvZqap38os",
+  "itunesId": null,
   "genres": [
-    "psychedelicspacerock",
-    "deepspacerock"
+    {
+      "genreName": "psychedelic space rock",
+      "positioning": {
+        "top": 11894,
+        "left": 133
+      },
+      "style": {
+        "color": "#a975af",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/be87e75f9958d5e49e4dbeca2ace2523ce177734",
+        "title": "e.g. Øresund Space Collective \"I Teleported to Acapulco\"",
+        "trackId": "2gPmigk1VterUKBDeapHxG"
+      },
+      "elementId": "item4642",
+      "href": "https://everynoise.com/engenremap-psychedelicspacerock.html"
+    },
+    {
+      "genreName": "deep space rock",
+      "positioning": {
+        "top": 10232,
+        "left": 289
+      },
+      "style": {
+        "color": "#aa7583",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0ffcd27cc2a28181bb665d7b85ae5e57c448f74f",
+        "title": "e.g. Dave Brock \"Bring It on Home - 1996 Remaster\"",
+        "trackId": "5uxaPhsdottQSnLLi12zlG"
+      },
+      "elementId": "item5905",
+      "href": "https://everynoise.com/engenremap-deepspacerock.html"
+    }
   ]
 }

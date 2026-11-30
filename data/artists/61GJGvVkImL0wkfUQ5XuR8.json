@@ -15,9 +15,44 @@
   },
   "elementId": "item8",
   "href": "https://everynoise.com/artistprofile.html?id=61GJGvVkImL0wkfUQ5XuR8",
-  "id": "61GJGvVkImL0wkfUQ5XuR8",
+  "spotifyId": "61GJGvVkImL0wkfUQ5XuR8",
+  "itunesId": null,
   "genres": [
-    "sami",
-    "norrbottenindie"
+    {
+      "genreName": "sami",
+      "positioning": {
+        "top": 13108,
+        "left": 568
+      },
+      "style": {
+        "color": "#6d9621",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/349a7e23ef0c78933a64311426b7049ae6c237a2",
+        "title": "e.g. Inger Marie Nilut \"Min duovdagat\"",
+        "trackId": "0J4uwk3YZjvBY3nsayJMCT"
+      },
+      "elementId": "item3684",
+      "href": "https://everynoise.com/engenremap-sami.html"
+    },
+    {
+      "genreName": "norrbotten indie",
+      "positioning": {
+        "top": 12524,
+        "left": 452
+      },
+      "style": {
+        "color": "#8c8a29",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0d27fb09bb44f2cdf21c88cf626b8bf492f13884",
+        "title": "e.g. Hurula \"22\"",
+        "trackId": "3e9GV5ChDzEe8e5EqCHVnQ"
+      },
+      "elementId": "item4247",
+      "href": "https://everynoise.com/engenremap-norrbottenindie.html"
+    }
   ]
 }

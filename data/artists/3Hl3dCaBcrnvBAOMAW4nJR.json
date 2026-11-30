@@ -15,9 +15,44 @@
   },
   "elementId": "item109",
   "href": "https://everynoise.com/artistprofile.html?id=3Hl3dCaBcrnvBAOMAW4nJR",
-  "id": "3Hl3dCaBcrnvBAOMAW4nJR",
+  "spotifyId": "3Hl3dCaBcrnvBAOMAW4nJR",
+  "itunesId": null,
   "genres": [
-    "jazzsaxophone",
-    "raregroove"
+    {
+      "genreName": "jazz saxophone",
+      "positioning": {
+        "top": 18790,
+        "left": 868
+      },
+      "style": {
+        "color": "#588f5e",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0b8bbc608840e1ba6853a854d6f7c3c62cb0c608",
+        "title": "e.g. Sonny Stitt \"Alone Together\"",
+        "trackId": "7lApnj6eswDJvT8mqGrut6"
+      },
+      "elementId": "item927",
+      "href": "https://everynoise.com/engenremap-jazzsaxophone.html"
+    },
+    {
+      "genreName": "rare groove",
+      "positioning": {
+        "top": 11218,
+        "left": 935
+      },
+      "style": {
+        "color": "#a27642",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8323c899115ba824dfcf8d971af1dd38e1012bdf",
+        "title": "e.g. The Beginning Of The End \"Funky Nassau, Pt. 1\"",
+        "trackId": "6OymZ7ZOficHvs1GTJXsGg"
+      },
+      "elementId": "item3336",
+      "href": "https://everynoise.com/engenremap-raregroove.html"
+    }
   ]
 }

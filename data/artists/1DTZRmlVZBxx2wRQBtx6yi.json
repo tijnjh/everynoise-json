@@ -15,9 +15,44 @@
   },
   "elementId": "item11",
   "href": "https://everynoise.com/artistprofile.html?id=1DTZRmlVZBxx2wRQBtx6yi",
-  "id": "1DTZRmlVZBxx2wRQBtx6yi",
+  "spotifyId": "1DTZRmlVZBxx2wRQBtx6yi",
+  "itunesId": null,
   "genres": [
-    "classictexascountry",
-    "neotraditionalcountry"
+    {
+      "genreName": "classic texas country",
+      "positioning": {
+        "top": 12451,
+        "left": 705
+      },
+      "style": {
+        "color": "#838c0c",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b75852c4cb27d406c353bfcff0fd5625132fb387",
+        "title": "e.g. Cory Morrow \"Lonesome\"",
+        "trackId": "6Ca9qN2UcEgenWa5px1HyR"
+      },
+      "elementId": "item278",
+      "href": "https://everynoise.com/engenremap-classictexascountry.html"
+    },
+    {
+      "genreName": "neo-traditional country",
+      "positioning": {
+        "top": 9625,
+        "left": 650
+      },
+      "style": {
+        "color": "#8f8e12",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4c1880c7850bf8a3d7a0aa54c57f675f589290a6",
+        "title": "e.g. The Mavericks \"Dance The Night Away\"",
+        "trackId": "1N67xd3y9s23vitoiP3Zv5"
+      },
+      "elementId": "item2387",
+      "href": "https://everynoise.com/engenremap-neotraditionalcountry.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item60",
   "href": "https://everynoise.com/artistprofile.html?id=2KT7G56TlqNhbc3l98Lh4q",
-  "id": "2KT7G56TlqNhbc3l98Lh4q",
+  "spotifyId": "2KT7G56TlqNhbc3l98Lh4q",
+  "itunesId": 202850918,
   "genres": [
-    "coverchill",
-    "bossanovacover"
+    {
+      "genreName": "coverchill",
+      "positioning": {
+        "top": 13957,
+        "left": 893
+      },
+      "style": {
+        "color": "#57a68e",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ed75524087f903db440209f12a6a78a1dd817a38",
+        "title": "e.g. Dalbani \"Sunday Morning - Bossa Nova Mix\"",
+        "trackId": "3FmatP5BfkICUMLK0YSbKY"
+      },
+      "elementId": "item483",
+      "href": "https://everynoise.com/engenremap-coverchill.html"
+    },
+    {
+      "genreName": "bossa nova cover",
+      "positioning": {
+        "top": 12834,
+        "left": 1092
+      },
+      "style": {
+        "color": "#53a98c",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a1854616ed18a967f3b2d2d077db51cd08cd8873",
+        "title": "e.g. Franco Sattamini \"I'll Be There For You - Bossa Version\"",
+        "trackId": "2pk358uq0DksYK9zRxODej"
+      },
+      "elementId": "item721",
+      "href": "https://everynoise.com/engenremap-bossanovacover.html"
+    }
   ]
 }

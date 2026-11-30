@@ -15,10 +15,62 @@
   },
   "elementId": "item46",
   "href": "https://everynoise.com/artistprofile.html?id=6JsAiEcQyEkY9c5Cv5IIwv",
-  "id": "6JsAiEcQyEkY9c5Cv5IIwv",
+  "spotifyId": "6JsAiEcQyEkY9c5Cv5IIwv",
+  "itunesId": null,
   "genres": [
-    "dfwrap",
-    "houstonrap",
-    "choppedandscrewed"
+    {
+      "genreName": "dfw rap",
+      "positioning": {
+        "top": 5581,
+        "left": 1097
+      },
+      "style": {
+        "color": "#9d8f02",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/54d242c4fafada31774b8ee17e5535c3e7044137",
+        "title": "e.g. Trapboy Freddy \"Freddy (feat. Young Thug)\"",
+        "trackId": "6f7yC0a5lTaUkZcSZ4Dz71"
+      },
+      "elementId": "item223",
+      "href": "https://everynoise.com/engenremap-dfwrap.html"
+    },
+    {
+      "genreName": "houston rap",
+      "positioning": {
+        "top": 6993,
+        "left": 1090
+      },
+      "style": {
+        "color": "#9e8707",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/312d01ac5eab7def4514d06c9762f12663cfa57b",
+        "title": "e.g. Propain \"Rodeo\"",
+        "trackId": "0UL9ZE2UOkdtPT0Jzu6rJi"
+      },
+      "elementId": "item735",
+      "href": "https://everynoise.com/engenremap-houstonrap.html"
+    },
+    {
+      "genreName": "chopped and screwed",
+      "positioning": {
+        "top": 6526,
+        "left": 1071
+      },
+      "style": {
+        "color": "#94890a",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fb2eb5f5b88c8b876c042ff697baffa618fe1e82",
+        "title": "e.g. Swishahouse \"Pop, Lock, And Drop It\"",
+        "trackId": "4hiIWta35E7QT2DzKu5Oln"
+      },
+      "elementId": "item2501",
+      "href": "https://everynoise.com/engenremap-choppedandscrewed.html"
+    }
   ]
 }

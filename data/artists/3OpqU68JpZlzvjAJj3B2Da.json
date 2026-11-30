@@ -15,12 +15,98 @@
   },
   "elementId": "item12",
   "href": "https://everynoise.com/artistprofile.html?id=3OpqU68JpZlzvjAJj3B2Da",
-  "id": "3OpqU68JpZlzvjAJj3B2Da",
+  "spotifyId": "3OpqU68JpZlzvjAJj3B2Da",
+  "itunesId": 272280214,
   "genres": [
-    "powermetal",
-    "comicmetal",
-    "britishpowermetal",
-    "pirate",
-    "scottishmetal"
+    {
+      "genreName": "power metal",
+      "positioning": {
+        "top": 5740,
+        "left": 203
+      },
+      "style": {
+        "color": "#d75e24",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0dc965881b0f62cb47a2d2620b2018860fb48226",
+        "title": "e.g. Edguy \"King of Fools\"",
+        "trackId": "4wEtmW6jIuPQ8NTYHbkOGm"
+      },
+      "elementId": "item375",
+      "href": "https://everynoise.com/engenremap-powermetal.html"
+    },
+    {
+      "genreName": "comic metal",
+      "positioning": {
+        "top": 5951,
+        "left": 435
+      },
+      "style": {
+        "color": "#cf5e20",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/36db9dc87c5ae52f91425406b6408650c8ea2fb7",
+        "title": "e.g. Alestorm \"Drink\"",
+        "trackId": "732EU1uX5FJmF9sG2AOfNq"
+      },
+      "elementId": "item941",
+      "href": "https://everynoise.com/engenremap-comicmetal.html"
+    },
+    {
+      "genreName": "british power metal",
+      "positioning": {
+        "top": 4688,
+        "left": 194
+      },
+      "style": {
+        "color": "#e3591b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5b55d3c860299f97ea1d78223858e7c00b9143c7",
+        "title": "e.g. Memories Of Old \"Some Day Soon\"",
+        "trackId": "0zxtp9x4mUurrcxZTZXPSg"
+      },
+      "elementId": "item2181",
+      "href": "https://everynoise.com/engenremap-britishpowermetal.html"
+    },
+    {
+      "genreName": "pirate",
+      "positioning": {
+        "top": 8013,
+        "left": 412
+      },
+      "style": {
+        "color": "#cd5e18",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b3b411f151908706670a03cf5f6d6ae2e9d9ce01",
+        "title": "e.g. Stormfrun \"On The Sea of Thieves\"",
+        "trackId": "4WCHJ2K2xQ99Mb8h42k7RL"
+      },
+      "elementId": "item2212",
+      "href": "https://everynoise.com/engenremap-pirate.html"
+    },
+    {
+      "genreName": "scottish metal",
+      "positioning": {
+        "top": 6173,
+        "left": 203
+      },
+      "style": {
+        "color": "#de5448",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/99501090b3d54b8223e3306e1079f7f46017cb36",
+        "title": "e.g. Bleed From Within \"The End of All We Know\"",
+        "trackId": "68ae1LwQdpHhYwPrz7rTdl"
+      },
+      "elementId": "item2548",
+      "href": "https://everynoise.com/engenremap-scottishmetal.html"
+    }
   ]
 }

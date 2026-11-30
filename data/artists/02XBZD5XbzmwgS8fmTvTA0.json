@@ -15,10 +15,62 @@
   },
   "elementId": "item138",
   "href": "https://everynoise.com/artistprofile.html?id=02XBZD5XbzmwgS8fmTvTA0",
-  "id": "02XBZD5XbzmwgS8fmTvTA0",
+  "spotifyId": "02XBZD5XbzmwgS8fmTvTA0",
+  "itunesId": 79485581,
   "genres": [
-    "dungeonsynth",
-    "autonomousblackmetal",
-    "ukrainianblackmetal"
+    {
+      "genreName": "dungeon synth",
+      "positioning": {
+        "top": 13267,
+        "left": 145
+      },
+      "style": {
+        "color": "#6e86c2",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d2b61c369dea027de776f2e6856892ee0749912d",
+        "title": "e.g. Draped in Shadows \"Arrival of the Hunted\"",
+        "trackId": "6Xm95TTEJABNspohluk20m"
+      },
+      "elementId": "item2790",
+      "href": "https://everynoise.com/engenremap-dungeonsynth.html"
+    },
+    {
+      "genreName": "autonomous black metal",
+      "positioning": {
+        "top": 11014,
+        "left": 80
+      },
+      "style": {
+        "color": "#b253a7",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5f0c6216a7a62cc7d881f2fcf77de15dc08fc9c8",
+        "title": "e.g. ColdWorld \"Void\"",
+        "trackId": "0iohp09bQ5Y5pwVtQT9Jke"
+      },
+      "elementId": "item2934",
+      "href": "https://everynoise.com/engenremap-autonomousblackmetal.html"
+    },
+    {
+      "genreName": "ukrainian black metal",
+      "positioning": {
+        "top": 9500,
+        "left": 64
+      },
+      "style": {
+        "color": "#b657a8",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/37275338f98ea4b83f546615f4158a1075f2ad1d",
+        "title": "e.g. Dead Christ Cult \"Я Син України\"",
+        "trackId": "0L7aLtIa1MV6KykW4mr12b"
+      },
+      "elementId": "item4684",
+      "href": "https://everynoise.com/engenremap-ukrainianblackmetal.html"
+    }
   ]
 }

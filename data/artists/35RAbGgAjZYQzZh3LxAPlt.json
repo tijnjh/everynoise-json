@@ -15,10 +15,62 @@
   },
   "elementId": "item172",
   "href": "https://everynoise.com/artistprofile.html?id=35RAbGgAjZYQzZh3LxAPlt",
-  "id": "35RAbGgAjZYQzZh3LxAPlt",
+  "spotifyId": "35RAbGgAjZYQzZh3LxAPlt",
+  "itunesId": null,
   "genres": [
-    "classiccountrypop",
-    "honkytonk",
-    "deepcontemporarycountry"
+    {
+      "genreName": "classic country pop",
+      "positioning": {
+        "top": 15448,
+        "left": 772
+      },
+      "style": {
+        "color": "#67910b",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/918a64c4ba003f7f57a3df6ca37d781dded15b92",
+        "title": "e.g. Donna Fargo \"The Happiest Girl In The Whole U.S.A.\"",
+        "trackId": "60ut42dYikYXfCZQcvVXYV"
+      },
+      "elementId": "item377",
+      "href": "https://everynoise.com/engenremap-classiccountrypop.html"
+    },
+    {
+      "genreName": "honky tonk",
+      "positioning": {
+        "top": 16952,
+        "left": 856
+      },
+      "style": {
+        "color": "#5b9105",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/32419e00e458340ebe1de095326b4a3db82c8de3",
+        "title": "e.g. Webb Pierce \"There Stands the Glass\"",
+        "trackId": "5AFGCI6Ij93H0wR5Rb1wCk"
+      },
+      "elementId": "item2186",
+      "href": "https://everynoise.com/engenremap-honkytonk.html"
+    },
+    {
+      "genreName": "deep contemporary country",
+      "positioning": {
+        "top": 10325,
+        "left": 639
+      },
+      "style": {
+        "color": "#8a9104",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b706349740f2b2c66a031bf0f7172ec21baa3e43",
+        "title": "e.g. Danni Leigh \"Ol' Lonesome\"",
+        "trackId": "2wAsjlCQDzATDQOUFmra1R"
+      },
+      "elementId": "item3686",
+      "href": "https://everynoise.com/engenremap-deepcontemporarycountry.html"
+    }
   ]
 }

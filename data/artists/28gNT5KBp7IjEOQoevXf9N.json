@@ -15,11 +15,80 @@
   },
   "elementId": "item12",
   "href": "https://everynoise.com/artistprofile.html?id=28gNT5KBp7IjEOQoevXf9N",
-  "id": "28gNT5KBp7IjEOQoevXf9N",
+  "spotifyId": "28gNT5KBp7IjEOQoevXf9N",
+  "itunesId": 1457386767,
   "genres": [
-    "latinpop",
-    "reggaetoncolombiano",
-    "colombianpop",
-    "latinviralpop"
+    {
+      "genreName": "latin pop",
+      "positioning": {
+        "top": 6316,
+        "left": 826
+      },
+      "style": {
+        "color": "#ae8a03",
+        "fontSize": "126%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3829c17a7890155b43266bc3097cdddd8099a511",
+        "title": "e.g. La Quinta Estacion \"El Sol No Regresa\"",
+        "trackId": "2awKQgW88iq9jFM54VaCAp"
+      },
+      "elementId": "item13",
+      "href": "https://everynoise.com/engenremap-latinpop.html"
+    },
+    {
+      "genreName": "reggaeton colombiano",
+      "positioning": {
+        "top": 3653,
+        "left": 1159
+      },
+      "style": {
+        "color": "#b99201",
+        "fontSize": "116%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c68c8081615f6d3ddca71be0871ae32c29cb074b",
+        "title": "e.g. Andy Rivera \"Alguien Me Gusta\"",
+        "trackId": "4iFTIshL0xDCw8JJUl5AJ3"
+      },
+      "elementId": "item49",
+      "href": "https://everynoise.com/engenremap-reggaetoncolombiano.html"
+    },
+    {
+      "genreName": "colombian pop",
+      "positioning": {
+        "top": 4479,
+        "left": 1009
+      },
+      "style": {
+        "color": "#b48d01",
+        "fontSize": "115%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/421b190bc8aceef3ab60ae23839d3fb0d3d58366",
+        "title": "e.g. Fonseca \"Te Mando Flores\"",
+        "trackId": "2in1gSZtv2lRbcZUmN9aAl"
+      },
+      "elementId": "item52",
+      "href": "https://everynoise.com/engenremap-colombianpop.html"
+    },
+    {
+      "genreName": "latin viral pop",
+      "positioning": {
+        "top": 4186,
+        "left": 949
+      },
+      "style": {
+        "color": "#b48d02",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c6b2cae3c5701c5403e3fa0cb752b8ae24c6d0d6",
+        "title": "e.g. Javier Ramirez \"Me Atrapó\"",
+        "trackId": "0SPTQh7DWNo5RDyoXr8bOm"
+      },
+      "elementId": "item138",
+      "href": "https://everynoise.com/engenremap-latinviralpop.html"
+    }
   ]
 }

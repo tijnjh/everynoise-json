@@ -15,10 +15,62 @@
   },
   "elementId": "item87",
   "href": "https://everynoise.com/artistprofile.html?id=7Jgf8XBIsOlXS1XOTOwz4A",
-  "id": "7Jgf8XBIsOlXS1XOTOwz4A",
+  "spotifyId": "7Jgf8XBIsOlXS1XOTOwz4A",
+  "itunesId": null,
   "genres": [
-    "southernrock",
-    "jamband",
-    "modernblues"
+    {
+      "genreName": "southern rock",
+      "positioning": {
+        "top": 12031,
+        "left": 547
+      },
+      "style": {
+        "color": "#ae741d",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cce2af85a8eb18fb3799d6e0329b6365e02e1585",
+        "title": "e.g. Rossington Collins Band \"Don't Misunderstand Me\"",
+        "trackId": "7uODrkf1XnlIGMyUSCLbLU"
+      },
+      "elementId": "item301",
+      "href": "https://everynoise.com/engenremap-southernrock.html"
+    },
+    {
+      "genreName": "jam band",
+      "positioning": {
+        "top": 12961,
+        "left": 677
+      },
+      "style": {
+        "color": "#9c7d3a",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/200e9d6f400bb3bbd51f880d78a7705b38ffbac6",
+        "title": "e.g. moe. \"In A Big Country\"",
+        "trackId": "11WtZDdbNlLxLyMo9xozCb"
+      },
+      "elementId": "item566",
+      "href": "https://everynoise.com/engenremap-jamband.html"
+    },
+    {
+      "genreName": "modern blues",
+      "positioning": {
+        "top": 12338,
+        "left": 703
+      },
+      "style": {
+        "color": "#9f7d21",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/61c77b7511b425011035164f239e10a1f3393daa",
+        "title": "e.g. Ana Popovic \"Slow Dance\"",
+        "trackId": "1GwzJMfSqoNDptZA5GHKqp"
+      },
+      "elementId": "item785",
+      "href": "https://everynoise.com/engenremap-modernblues.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item32",
   "href": "https://everynoise.com/artistprofile.html?id=4jLO2HO9Qe4FED021JYSnY",
-  "id": "4jLO2HO9Qe4FED021JYSnY",
+  "spotifyId": "4jLO2HO9Qe4FED021JYSnY",
+  "itunesId": null,
   "genres": [
-    "noisecore",
-    "braziliangrindcore"
+    {
+      "genreName": "noisecore",
+      "positioning": {
+        "top": 11441,
+        "left": 179
+      },
+      "style": {
+        "color": "#d61c94",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a95c5837a1d719f1271fc0176ce7e9c0321f1c6f",
+        "title": "e.g. Full Of Hell \"Spend The Grace\"",
+        "trackId": "0oR8hCuNGBlHDY6bdiOVry"
+      },
+      "elementId": "item4561",
+      "href": "https://everynoise.com/engenremap-noisecore.html"
+    },
+    {
+      "genreName": "brazilian grindcore",
+      "positioning": {
+        "top": 11124,
+        "left": 147
+      },
+      "style": {
+        "color": "#e92a6d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4ed242e13b86757b1918a92c1ac27b74df5b7342",
+        "title": "e.g. OBITTO \"Fome\"",
+        "trackId": "1fRuheAaywTRuwROqcPNbM"
+      },
+      "elementId": "item5941",
+      "href": "https://everynoise.com/engenremap-braziliangrindcore.html"
+    }
   ]
 }

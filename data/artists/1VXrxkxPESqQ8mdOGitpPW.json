@@ -15,9 +15,44 @@
   },
   "elementId": "item104",
   "href": "https://everynoise.com/artistprofile.html?id=1VXrxkxPESqQ8mdOGitpPW",
-  "id": "1VXrxkxPESqQ8mdOGitpPW",
+  "spotifyId": "1VXrxkxPESqQ8mdOGitpPW",
+  "itunesId": 1230004452,
   "genres": [
-    "peruvianpunk",
-    "peruviandeathmetal"
+    {
+      "genreName": "peruvian punk",
+      "positioning": {
+        "top": 9328,
+        "left": 376
+      },
+      "style": {
+        "color": "#d2621b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/952dde9438842c4f0f169ffc41a4bb6fe5fb1c06",
+        "title": "e.g. Aeropajitas \"Kaer\"",
+        "trackId": "4rUElB2gTetn76dTpeoWCR"
+      },
+      "elementId": "item3785",
+      "href": "https://everynoise.com/engenremap-peruvianpunk.html"
+    },
+    {
+      "genreName": "peruvian death metal",
+      "positioning": {
+        "top": 10599,
+        "left": 154
+      },
+      "style": {
+        "color": "#e34072",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ced7f4aa1d82004b3b51b27815752b461920f7fe",
+        "title": "e.g. Anal Vomit \"Sendero Siniestro\"",
+        "trackId": "5mfyiAYTK4MxWq2elg1Kpv"
+      },
+      "elementId": "item6173",
+      "href": "https://everynoise.com/engenremap-peruviandeathmetal.html"
+    }
   ]
 }

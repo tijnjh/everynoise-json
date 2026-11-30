@@ -15,9 +15,44 @@
   },
   "elementId": "item150",
   "href": "https://everynoise.com/artistprofile.html?id=1LjfsjT0w3P1ZdhY72cFV8",
-  "id": "1LjfsjT0w3P1ZdhY72cFV8",
+  "spotifyId": "1LjfsjT0w3P1ZdhY72cFV8",
+  "itunesId": null,
   "genres": [
-    "easylistening",
-    "ballroom"
+    {
+      "genreName": "easy listening",
+      "positioning": {
+        "top": 18744,
+        "left": 519
+      },
+      "style": {
+        "color": "#519139",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f82e4e42d99db8c1808469d66b287c3f81dcc63f",
+        "title": "e.g. Percy Faith \"The Song from Moulin Rouge (Alternate Take)\"",
+        "trackId": "1fcGLyglvnCDoaZivomA0H"
+      },
+      "elementId": "item243",
+      "href": "https://everynoise.com/engenremap-easylistening.html"
+    },
+    {
+      "genreName": "ballroom",
+      "positioning": {
+        "top": 12820,
+        "left": 716
+      },
+      "style": {
+        "color": "#73947e",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3581b8b91d20fa87eb5003e13a907587aaec403d",
+        "title": "e.g. Tony Evans and His Orchestra \"Spanish Gypsy Dance - Paso Doble\"",
+        "trackId": "0mwCuuRz3IVfCHiNJx9IE0"
+      },
+      "elementId": "item2605",
+      "href": "https://everynoise.com/engenremap-ballroom.html"
+    }
   ]
 }

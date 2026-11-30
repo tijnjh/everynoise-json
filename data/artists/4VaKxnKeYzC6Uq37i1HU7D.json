@@ -15,9 +15,44 @@
   },
   "elementId": "item4",
   "href": "https://everynoise.com/artistprofile.html?id=4VaKxnKeYzC6Uq37i1HU7D",
-  "id": "4VaKxnKeYzC6Uq37i1HU7D",
+  "spotifyId": "4VaKxnKeYzC6Uq37i1HU7D",
+  "itunesId": null,
   "genres": [
-    "rusynfolk",
-    "ukrainianfolk"
+    {
+      "genreName": "rusyn folk",
+      "positioning": {
+        "top": 14093,
+        "left": 604
+      },
+      "style": {
+        "color": "#799423",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/741fa06f73597754e7e064ae7a418b1553f7cbe2",
+        "title": "e.g. FS Hornád \"Mila moja, jaka śi - Jag ja išla - Tedi śi me mila (Parchovany)\"",
+        "trackId": "1o9A2r1GMJG4GbWW9eNhCa"
+      },
+      "elementId": "item3983",
+      "href": "https://everynoise.com/engenremap-rusynfolk.html"
+    },
+    {
+      "genreName": "ukrainian folk",
+      "positioning": {
+        "top": 8411,
+        "left": 808
+      },
+      "style": {
+        "color": "#a58215",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c366983c635883fb5367b39243b8826688120be7",
+        "title": "e.g. Rushnychok (Рушничок) \"Chaban - Чабан\"",
+        "trackId": "64XoXM1eLetvkNqcYvf4Tx"
+      },
+      "elementId": "item4476",
+      "href": "https://everynoise.com/engenremap-ukrainianfolk.html"
+    }
   ]
 }

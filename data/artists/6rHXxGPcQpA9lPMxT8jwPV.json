@@ -15,10 +15,62 @@
   },
   "elementId": "item30",
   "href": "https://everynoise.com/artistprofile.html?id=6rHXxGPcQpA9lPMxT8jwPV",
-  "id": "6rHXxGPcQpA9lPMxT8jwPV",
+  "spotifyId": "6rHXxGPcQpA9lPMxT8jwPV",
+  "itunesId": 202614794,
   "genres": [
-    "medievalrock",
-    "germanpoprock",
-    "darkrock"
+    {
+      "genreName": "medieval rock",
+      "positioning": {
+        "top": 5582,
+        "left": 435
+      },
+      "style": {
+        "color": "#c56d1c",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/84f91931325703bd63c3997cf7bce807b83da100",
+        "title": "e.g. Ignis Fatuu \"Spiel des Lebens\"",
+        "trackId": "3WKAp41p6HpTA0bdH3khKl"
+      },
+      "elementId": "item997",
+      "href": "https://everynoise.com/engenremap-medievalrock.html"
+    },
+    {
+      "genreName": "german pop rock",
+      "positioning": {
+        "top": 5244,
+        "left": 524
+      },
+      "style": {
+        "color": "#ab850d",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/24362c450f2ef0e26327bcb32079f3b9d9a12c66",
+        "title": "e.g. Revolverheld \"Ich lass für dich das Licht an\"",
+        "trackId": "55VQvOY6dT63vHmYlWJDpG"
+      },
+      "elementId": "item1208",
+      "href": "https://everynoise.com/engenremap-germanpoprock.html"
+    },
+    {
+      "genreName": "dark rock",
+      "positioning": {
+        "top": 4099,
+        "left": 298
+      },
+      "style": {
+        "color": "#c4722e",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f131709a62e37b1b72291c5ed20dbe6f79695ab7",
+        "title": "e.g. Lacrimas Profundere \"My Release In Pain\"",
+        "trackId": "437t8y6w8ZKPF6zSRKRzaV"
+      },
+      "elementId": "item1880",
+      "href": "https://everynoise.com/engenremap-darkrock.html"
+    }
   ]
 }

@@ -15,10 +15,62 @@
   },
   "elementId": "item7",
   "href": "https://everynoise.com/artistprofile.html?id=76lKNyW77arKg42qdDO9Sm",
-  "id": "76lKNyW77arKg42qdDO9Sm",
+  "spotifyId": "76lKNyW77arKg42qdDO9Sm",
+  "itunesId": null,
   "genres": [
-    "deathdoom",
-    "funeraldoom",
-    "italiandoommetal"
+    {
+      "genreName": "death doom",
+      "positioning": {
+        "top": 10551,
+        "left": 74
+      },
+      "style": {
+        "color": "#c15ea3",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/522f14d6c674470bd6b9d6370cd2778f384bd3e4",
+        "title": "e.g. Mortiferum \"Eternal Procession\"",
+        "trackId": "6sWQO7NNedv8IHKUNZo6TO"
+      },
+      "elementId": "item4776",
+      "href": "https://everynoise.com/engenremap-deathdoom.html"
+    },
+    {
+      "genreName": "funeral doom",
+      "positioning": {
+        "top": 11357,
+        "left": 50
+      },
+      "style": {
+        "color": "#8882b0",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b4d49070405fa7391579f1c881c6a1635c003af4",
+        "title": "e.g. Mournful Congregation \"The Indwelling Ascent\"",
+        "trackId": "05hK5CVkjtvdsb5A5EZrYQ"
+      },
+      "elementId": "item4977",
+      "href": "https://everynoise.com/engenremap-funeraldoom.html"
+    },
+    {
+      "genreName": "italian doom metal",
+      "positioning": {
+        "top": 10030,
+        "left": 127
+      },
+      "style": {
+        "color": "#b57077",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ad584ebdf76c4a4365dbdb8e766d41dbebadadd6",
+        "title": "e.g. Abysmal Grief \"Funeral Cult\"",
+        "trackId": "1cqCgIGJ7x49SWQycsMwIk"
+      },
+      "elementId": "item5305",
+      "href": "https://everynoise.com/engenremap-italiandoommetal.html"
+    }
   ]
 }

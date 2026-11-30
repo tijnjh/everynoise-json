@@ -15,9 +15,44 @@
   },
   "elementId": "item73",
   "href": "https://everynoise.com/artistprofile.html?id=6tjpIEMMszKhxDinCy8I0X",
-  "id": "6tjpIEMMszKhxDinCy8I0X",
+  "spotifyId": "6tjpIEMMszKhxDinCy8I0X",
+  "itunesId": null,
   "genres": [
-    "bhajan",
-    "carnatic"
+    {
+      "genreName": "bhajan",
+      "positioning": {
+        "top": 14860,
+        "left": 760
+      },
+      "style": {
+        "color": "#8f8606",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5fa826fced3c3d841c4c09abaa59e011e14e54a2",
+        "title": "e.g. Satish Dehra \"Shree RamcHandra Krupalu\"",
+        "trackId": "4VIDUK3kXaoh8vlOfqhUx3"
+      },
+      "elementId": "item965",
+      "href": "https://everynoise.com/engenremap-bhajan.html"
+    },
+    {
+      "genreName": "carnatic",
+      "positioning": {
+        "top": 19048,
+        "left": 765
+      },
+      "style": {
+        "color": "#7f8930",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8ce2ad144915aed744efe9da2af34e10b6566f46",
+        "title": "e.g. Lalgudi G. Jayaraman \"Krishnanee Begane - Ragam: Yaman / Talam: Mishra Chapu (Purandaradasa)\"",
+        "trackId": "2drAAhn6C7ijUx3KlTbevR"
+      },
+      "elementId": "item1922",
+      "href": "https://everynoise.com/engenremap-carnatic.html"
+    }
   ]
 }

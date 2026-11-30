@@ -15,9 +15,44 @@
   },
   "elementId": "item121",
   "href": "https://everynoise.com/artistprofile.html?id=4cwu4X8lWKXMNRMmRXf4Ag",
-  "id": "4cwu4X8lWKXMNRMmRXf4Ag",
+  "spotifyId": "4cwu4X8lWKXMNRMmRXf4Ag",
+  "itunesId": null,
   "genres": [
-    "norwegianmetal",
-    "charreddeath"
+    {
+      "genreName": "norwegian metal",
+      "positioning": {
+        "top": 9206,
+        "left": 108
+      },
+      "style": {
+        "color": "#d24e68",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/50bc43cf873d384592b6cfb40ba7b367611d4355",
+        "title": "e.g. Kampfar \"Urkraft\"",
+        "trackId": "43RLF0GrpxKwXwGTg3u5ad"
+      },
+      "elementId": "item1994",
+      "href": "https://everynoise.com/engenremap-norwegianmetal.html"
+    },
+    {
+      "genreName": "charred death",
+      "positioning": {
+        "top": 7012,
+        "left": 129
+      },
+      "style": {
+        "color": "#e0456c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/19534545e3ca3a0f46b8246ec3352cb0cad9e9ed",
+        "title": "e.g. Noctem \"Sulphur\"",
+        "trackId": "4YGWqQ46C1zuwzeHlsRoUT"
+      },
+      "elementId": "item5906",
+      "href": "https://everynoise.com/engenremap-charreddeath.html"
+    }
   ]
 }

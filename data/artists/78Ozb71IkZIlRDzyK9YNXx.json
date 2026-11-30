@@ -15,9 +15,44 @@
   },
   "elementId": "item99",
   "href": "https://everynoise.com/artistprofile.html?id=78Ozb71IkZIlRDzyK9YNXx",
-  "id": "78Ozb71IkZIlRDzyK9YNXx",
+  "spotifyId": "78Ozb71IkZIlRDzyK9YNXx",
+  "itunesId": 39938800,
   "genres": [
-    "ukpostpunk",
-    "scottishnewwave"
+    {
+      "genreName": "uk post-punk",
+      "positioning": {
+        "top": 8013,
+        "left": 490
+      },
+      "style": {
+        "color": "#b86946",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1a024b6c942ed5535bbdfb2ec076fd40a16968b6",
+        "title": "e.g. Magazine \"Shot By Both Sides\"",
+        "trackId": "5i4S9xNkkBw1lE5Rtr5SeB"
+      },
+      "elementId": "item386",
+      "href": "https://everynoise.com/engenremap-ukpostpunk.html"
+    },
+    {
+      "genreName": "scottish new wave",
+      "positioning": {
+        "top": 7372,
+        "left": 521
+      },
+      "style": {
+        "color": "#ac7727",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/754cab9412c4bf5a258f6aeab067ff4a3d2dccc4",
+        "title": "e.g. Biff Bang Pow! \"There Must Be A Better Life\"",
+        "trackId": "1NG2yZppKNu5nOHuNKCFYK"
+      },
+      "elementId": "item1377",
+      "href": "https://everynoise.com/engenremap-scottishnewwave.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item122",
   "href": "https://everynoise.com/artistprofile.html?id=1DrV98ubDph1jAWq7ikcF5",
-  "id": "1DrV98ubDph1jAWq7ikcF5",
+  "spotifyId": "1DrV98ubDph1jAWq7ikcF5",
+  "itunesId": null,
   "genres": [
-    "braziliangospel",
-    "musicainfantil"
+    {
+      "genreName": "brazilian gospel",
+      "positioning": {
+        "top": 11243,
+        "left": 508
+      },
+      "style": {
+        "color": "#928f16",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8807f93fb5e89db553829884577225650d24a0ad",
+        "title": "e.g. Marquinhos Gomes \"Ele Não Desiste de Você\"",
+        "trackId": "344vyXHCBYXPGV4jO8Jo8X"
+      },
+      "elementId": "item213",
+      "href": "https://everynoise.com/engenremap-braziliangospel.html"
+    },
+    {
+      "genreName": "musica infantil",
+      "positioning": {
+        "top": 13628,
+        "left": 986
+      },
+      "style": {
+        "color": "#6b983c",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/34c790c311d996597600794613d39148c8e7d90c",
+        "title": "e.g. Grandes Pequeninos \"Xixi, Cocô e Pum\"",
+        "trackId": "082aX9jXVG10mkWfpWIGtz"
+      },
+      "elementId": "item664",
+      "href": "https://everynoise.com/engenremap-musicainfantil.html"
+    }
   ]
 }

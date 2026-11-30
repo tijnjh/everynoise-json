@@ -15,9 +15,44 @@
   },
   "elementId": "item20",
   "href": "https://everynoise.com/artistprofile.html?id=19GXii1I5Ka91Wpls2hP28",
-  "id": "19GXii1I5Ka91Wpls2hP28",
+  "spotifyId": "19GXii1I5Ka91Wpls2hP28",
+  "itunesId": null,
   "genres": [
-    "guitarramexicana",
-    "rondalla"
+    {
+      "genreName": "guitarra mexicana",
+      "positioning": {
+        "top": 16406,
+        "left": 1099
+      },
+      "style": {
+        "color": "#31aeb5",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/31bdc9f8e974d8ed6ef4e27b98a7266c82138835",
+        "title": "e.g. Ramon Dona-Dio \"Guadalajara\"",
+        "trackId": "57dWY6ZFcJ0WMnrPKehhj8"
+      },
+      "elementId": "item2622",
+      "href": "https://everynoise.com/engenremap-guitarramexicana.html"
+    },
+    {
+      "genreName": "rondalla",
+      "positioning": {
+        "top": 16803,
+        "left": 795
+      },
+      "style": {
+        "color": "#589805",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9c600a7dc174e1cf59e56ef9f9a4bc0965881a3d",
+        "title": "e.g. La Rondalla Internacional De Saltillo \"Siempre Pienso En Ti\"",
+        "trackId": "6HvpC7cosqiLtkTC9zAdik"
+      },
+      "elementId": "item5013",
+      "href": "https://everynoise.com/engenremap-rondalla.html"
+    }
   ]
 }

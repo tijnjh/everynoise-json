@@ -15,9 +15,44 @@
   },
   "elementId": "item30",
   "href": "https://everynoise.com/artistprofile.html?id=6hQQ1bLitja8NqEF57ZGtg",
-  "id": "6hQQ1bLitja8NqEF57ZGtg",
+  "spotifyId": "6hQQ1bLitja8NqEF57ZGtg",
+  "itunesId": 80406385,
   "genres": [
-    "phillyrap",
-    "undergroundrap"
+    {
+      "genreName": "philly rap",
+      "positioning": {
+        "top": 10096,
+        "left": 1038
+      },
+      "style": {
+        "color": "#ad8204",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c4cfa6c10a5ed93ae6ccbb4680c58fc7fc41b2f3",
+        "title": "e.g. Quilly \"County Boys\"",
+        "trackId": "4MZcjjNvsPxYDACtgZgczV"
+      },
+      "elementId": "item332",
+      "href": "https://everynoise.com/engenremap-phillyrap.html"
+    },
+    {
+      "genreName": "underground rap",
+      "positioning": {
+        "top": 10345,
+        "left": 1017
+      },
+      "style": {
+        "color": "#b5771d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7df8083698f6ad4c2e6140392556a780ce2cf44b",
+        "title": "e.g. Sandpeople \"Face in the Clouds\"",
+        "trackId": "1NnQt95hx466iNuoj4KCRM"
+      },
+      "elementId": "item2781",
+      "href": "https://everynoise.com/engenremap-undergroundrap.html"
+    }
   ]
 }

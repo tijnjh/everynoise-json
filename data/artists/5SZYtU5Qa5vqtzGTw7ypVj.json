@@ -15,10 +15,62 @@
   },
   "elementId": "item30",
   "href": "https://everynoise.com/artistprofile.html?id=5SZYtU5Qa5vqtzGTw7ypVj",
-  "id": "5SZYtU5Qa5vqtzGTw7ypVj",
+  "spotifyId": "5SZYtU5Qa5vqtzGTw7ypVj",
+  "itunesId": 686388819,
   "genres": [
-    "chansonquebecois",
-    "countryquebecois",
-    "musiqueacadienne"
+    {
+      "genreName": "chanson quebecois",
+      "positioning": {
+        "top": 14414,
+        "left": 633
+      },
+      "style": {
+        "color": "#808f08",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/64def099aa81479e09efbf17732f028110eb3905",
+        "title": "e.g. Dany Aubé \"Ma casquette\"",
+        "trackId": "0pij2Rz3Funn33ZCvtzfkD"
+      },
+      "elementId": "item2556",
+      "href": "https://everynoise.com/engenremap-chansonquebecois.html"
+    },
+    {
+      "genreName": "country quebecois",
+      "positioning": {
+        "top": 10552,
+        "left": 615
+      },
+      "style": {
+        "color": "#928f05",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4ee16beb7b74787a30f05727cf8b2a8390b85609",
+        "title": "e.g. Véronique Labbé \"Fermez les Honky Tonks\"",
+        "trackId": "7x3vsh68CUYueJMPfj46HA"
+      },
+      "elementId": "item2840",
+      "href": "https://everynoise.com/engenremap-countryquebecois.html"
+    },
+    {
+      "genreName": "musique acadienne",
+      "positioning": {
+        "top": 10726,
+        "left": 680
+      },
+      "style": {
+        "color": "#9f8d0b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2ab38045a5907c7f6e2ed50c37eed226c7c80a53",
+        "title": "e.g. Acajun \"Le frolic\"",
+        "trackId": "4dxYJM1pmcJ3IZO3jHWitR"
+      },
+      "elementId": "item4329",
+      "href": "https://everynoise.com/engenremap-musiqueacadienne.html"
+    }
   ]
 }

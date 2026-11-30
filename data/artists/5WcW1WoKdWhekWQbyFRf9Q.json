@@ -15,9 +15,44 @@
   },
   "elementId": "item122",
   "href": "https://everynoise.com/artistprofile.html?id=5WcW1WoKdWhekWQbyFRf9Q",
-  "id": "5WcW1WoKdWhekWQbyFRf9Q",
+  "spotifyId": "5WcW1WoKdWhekWQbyFRf9Q",
+  "itunesId": null,
   "genres": [
-    "drift",
-    "deepambient"
+    {
+      "genreName": "drift",
+      "positioning": {
+        "top": 19871,
+        "left": 41
+      },
+      "style": {
+        "color": "#329adc",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2f1982632a34b308a5ff6889c1c6db87910fea9d",
+        "title": "e.g. Gallery Six \"Level Line (Sleep Mix)\"",
+        "trackId": "5ohbsAWWlEWZqknkoW5KBa"
+      },
+      "elementId": "item2477",
+      "href": "https://everynoise.com/engenremap-drift.html"
+    },
+    {
+      "genreName": "deep ambient",
+      "positioning": {
+        "top": 17137,
+        "left": 117
+      },
+      "style": {
+        "color": "#4392d5",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f36c18981c404ecdc7553750486496e0f2144540",
+        "title": "e.g. Resonant Drift \"Deep Things\"",
+        "trackId": "7H9iV6iYAjKfnadSnryhNi"
+      },
+      "elementId": "item4286",
+      "href": "https://everynoise.com/engenremap-deepambient.html"
+    }
   ]
 }

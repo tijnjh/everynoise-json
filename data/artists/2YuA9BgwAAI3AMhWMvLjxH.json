@@ -15,10 +15,62 @@
   },
   "elementId": "item132",
   "href": "https://everynoise.com/artistprofile.html?id=2YuA9BgwAAI3AMhWMvLjxH",
-  "id": "2YuA9BgwAAI3AMhWMvLjxH",
+  "spotifyId": "2YuA9BgwAAI3AMhWMvLjxH",
+  "itunesId": null,
   "genres": [
-    "postmetal",
-    "dronemetal",
-    "swedishdoommetal"
+    {
+      "genreName": "post-metal",
+      "positioning": {
+        "top": 10697,
+        "left": 133
+      },
+      "style": {
+        "color": "#b069a2",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a7949a2c9171e6f64a40559785df353ca970beda",
+        "title": "e.g. Rosetta \"Homesick\"",
+        "trackId": "2qveJNR21hBHXi1IAWulR4"
+      },
+      "elementId": "item1942",
+      "href": "https://everynoise.com/engenremap-postmetal.html"
+    },
+    {
+      "genreName": "drone metal",
+      "positioning": {
+        "top": 11661,
+        "left": 120
+      },
+      "style": {
+        "color": "#a66bad",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a0e2a665b11c5fe106842c9e784a4f018d0e0dc4",
+        "title": "e.g. Earth \"Omens And Portents 1: The Driver\"",
+        "trackId": "6XGLiFTNkatlSjGimT0tGU"
+      },
+      "elementId": "item2292",
+      "href": "https://everynoise.com/engenremap-dronemetal.html"
+    },
+    {
+      "genreName": "swedish doom metal",
+      "positioning": {
+        "top": 9451,
+        "left": 169
+      },
+      "style": {
+        "color": "#b57750",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5bdcd9fff485e92695412131edd097c8dc8d321c",
+        "title": "e.g. Candlemass \"Solitude\"",
+        "trackId": "0v3WyEt2g04WFpfVwcnfXm"
+      },
+      "elementId": "item2907",
+      "href": "https://everynoise.com/engenremap-swedishdoommetal.html"
+    }
   ]
 }

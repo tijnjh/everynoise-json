@@ -15,9 +15,44 @@
   },
   "elementId": "item67",
   "href": "https://everynoise.com/artistprofile.html?id=0JEvQJxxsnNUo6LQygr4AL",
-  "id": "0JEvQJxxsnNUo6LQygr4AL",
+  "spotifyId": "0JEvQJxxsnNUo6LQygr4AL",
+  "itunesId": 669338937,
   "genres": [
-    "talentshow",
-    "girlgroup"
+    {
+      "genreName": "talent show",
+      "positioning": {
+        "top": 4617,
+        "left": 683
+      },
+      "style": {
+        "color": "#b18405",
+        "fontSize": "111%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9569ed39233720069f71c9e0503af9b2862c33d6",
+        "title": "e.g. Olly Murs \"Troublemaker (feat. Flo Rida)\"",
+        "trackId": "6s8nHXTJVqFjXE4yVZPDHR"
+      },
+      "elementId": "item112",
+      "href": "https://everynoise.com/engenremap-talentshow.html"
+    },
+    {
+      "genreName": "girl group",
+      "positioning": {
+        "top": 2638,
+        "left": 913
+      },
+      "style": {
+        "color": "#b87f09",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f3ccf0ddca7297fc02c0e98dc45fe9538b587884",
+        "title": "e.g. Blaque \"Bring It All to Me (feat. *NSYNC)\"",
+        "trackId": "1cjBan0t4eBk2Y5j17hdyf"
+      },
+      "elementId": "item309",
+      "href": "https://everynoise.com/engenremap-girlgroup.html"
+    }
   ]
 }

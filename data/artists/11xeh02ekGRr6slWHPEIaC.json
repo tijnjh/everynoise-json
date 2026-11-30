@@ -15,9 +15,44 @@
   },
   "elementId": "item163",
   "href": "https://everynoise.com/artistprofile.html?id=11xeh02ekGRr6slWHPEIaC",
-  "id": "11xeh02ekGRr6slWHPEIaC",
+  "spotifyId": "11xeh02ekGRr6slWHPEIaC",
+  "itunesId": null,
   "genres": [
-    "chineseviralpop",
-    "chinesemanyao"
+    {
+      "genreName": "chinese viral pop",
+      "positioning": {
+        "top": 6879,
+        "left": 813
+      },
+      "style": {
+        "color": "#919a2d",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4c334ce12153b5f612db305cab13f0b87984e1e6",
+        "title": "e.g. 苏星婕 \"清空\"",
+        "trackId": "5HGvMmgabU7ZkF94klVhdm"
+      },
+      "elementId": "item615",
+      "href": "https://everynoise.com/engenremap-chineseviralpop.html"
+    },
+    {
+      "genreName": "chinese manyao",
+      "positioning": {
+        "top": 4148,
+        "left": 905
+      },
+      "style": {
+        "color": "#a89424",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cdadde8d104143a6a4a755ee7fa4f2716f6e6322",
+        "title": "e.g. 孙艺琪 \"伤心的酒吧 - DJ Version\"",
+        "trackId": "3nV8aTgijbxZhJ39ppTx0O"
+      },
+      "elementId": "item2653",
+      "href": "https://everynoise.com/engenremap-chinesemanyao.html"
+    }
   ]
 }

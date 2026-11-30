@@ -15,9 +15,44 @@
   },
   "elementId": "item50",
   "href": "https://everynoise.com/artistprofile.html?id=51SMTcpEpSt7GlrrtM1FLN",
-  "id": "51SMTcpEpSt7GlrrtM1FLN",
+  "spotifyId": "51SMTcpEpSt7GlrrtM1FLN",
+  "itunesId": 555064177,
   "genres": [
-    "capetownindie",
-    "southafricanmetal"
+    {
+      "genreName": "cape town indie",
+      "positioning": {
+        "top": 4496,
+        "left": 804
+      },
+      "style": {
+        "color": "#a98630",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/03d5d9c3cd3c24911ee59b59cc7dbeb4f3aee5a1",
+        "title": "e.g. aKING \"Safe As House\"",
+        "trackId": "5zy8dzGWyT64Fp8A2QSGMc"
+      },
+      "elementId": "item2640",
+      "href": "https://everynoise.com/engenremap-capetownindie.html"
+    },
+    {
+      "genreName": "south african metal",
+      "positioning": {
+        "top": 5260,
+        "left": 268
+      },
+      "style": {
+        "color": "#da5c61",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c22bc1be4c586049d8b661f08b8aaf513777f6a1",
+        "title": "e.g. Sunken State \"Pure Hate\"",
+        "trackId": "1MCqkzKvTOprQS5CJVgscF"
+      },
+      "elementId": "item5234",
+      "href": "https://everynoise.com/engenremap-southafricanmetal.html"
+    }
   ]
 }

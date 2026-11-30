@@ -15,9 +15,44 @@
   },
   "elementId": "item92",
   "href": "https://everynoise.com/artistprofile.html?id=3yUI9YVLxfPiQHOv07gwAi",
-  "id": "3yUI9YVLxfPiQHOv07gwAi",
+  "spotifyId": "3yUI9YVLxfPiQHOv07gwAi",
+  "itunesId": null,
   "genres": [
-    "russianhiphop",
-    "russiandrill"
+    {
+      "genreName": "russian hip hop",
+      "positioning": {
+        "top": 8652,
+        "left": 1004
+      },
+      "style": {
+        "color": "#aa8808",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/698a4fff69e075d39d5a4cfe93cb8ff01ae21dcb",
+        "title": "e.g. Markul \"Стрелы\"",
+        "trackId": "2xKA5mKz7swl48YzRsw6d3"
+      },
+      "elementId": "item266",
+      "href": "https://everynoise.com/engenremap-russianhiphop.html"
+    },
+    {
+      "genreName": "russian drill",
+      "positioning": {
+        "top": 4740,
+        "left": 1075
+      },
+      "style": {
+        "color": "#a29609",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/960dad3f6e27862e15948ce4e6acc383a2045ee4",
+        "title": "e.g. SEEMEE \"Голодный пёс [prod. by Pretty Scream]\"",
+        "trackId": "13vbcNzmLEgNdC9FewtlDL"
+      },
+      "elementId": "item1478",
+      "href": "https://everynoise.com/engenremap-russiandrill.html"
+    }
   ]
 }

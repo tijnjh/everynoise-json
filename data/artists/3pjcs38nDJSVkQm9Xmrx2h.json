@@ -15,9 +15,44 @@
   },
   "elementId": "item7",
   "href": "https://everynoise.com/artistprofile.html?id=3pjcs38nDJSVkQm9Xmrx2h",
-  "id": "3pjcs38nDJSVkQm9Xmrx2h",
+  "spotifyId": "3pjcs38nDJSVkQm9Xmrx2h",
+  "itunesId": null,
   "genres": [
-    "sesothopop",
-    "lesothotraditional"
+    {
+      "genreName": "sesotho pop",
+      "positioning": {
+        "top": 8384,
+        "left": 907
+      },
+      "style": {
+        "color": "#a08b0f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/035d5642b0c027d7ccf00265ad464eb83257bf56",
+        "title": "e.g. Kommanda Obbs \"Ne ke u rata\"",
+        "trackId": "7qhNYsVyyyo65suCyBQQcg"
+      },
+      "elementId": "item4553",
+      "href": "https://everynoise.com/engenremap-sesothopop.html"
+    },
+    {
+      "genreName": "lesotho traditional",
+      "positioning": {
+        "top": 6891,
+        "left": 813
+      },
+      "style": {
+        "color": "#ac8603",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b964e2b193f502340312e1476804600f5b97c289",
+        "title": "e.g. Mantsa. 14 \"Airport\"",
+        "trackId": "1tCNZMdSbEceJT9iw2c6mF"
+      },
+      "elementId": "item5250",
+      "href": "https://everynoise.com/engenremap-lesothotraditional.html"
+    }
   ]
 }

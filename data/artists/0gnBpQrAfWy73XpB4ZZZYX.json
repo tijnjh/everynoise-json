@@ -15,10 +15,62 @@
   },
   "elementId": "item67",
   "href": "https://everynoise.com/artistprofile.html?id=0gnBpQrAfWy73XpB4ZZZYX",
-  "id": "0gnBpQrAfWy73XpB4ZZZYX",
+  "spotifyId": "0gnBpQrAfWy73XpB4ZZZYX",
+  "itunesId": null,
   "genres": [
-    "pixel",
-    "otacore",
-    "vocaloid"
+    {
+      "genreName": "pixel",
+      "positioning": {
+        "top": 7103,
+        "left": 860
+      },
+      "style": {
+        "color": "#8f8f77",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f0035907fef89569c5c272a045d27362f9178190",
+        "title": "e.g. Jay Breeze \"Starless Night\"",
+        "trackId": "4tKaIT5VBpjsCC7l09Cenx"
+      },
+      "elementId": "item225",
+      "href": "https://everynoise.com/engenremap-pixel.html"
+    },
+    {
+      "genreName": "otacore",
+      "positioning": {
+        "top": 7261,
+        "left": 607
+      },
+      "style": {
+        "color": "#a48251",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/68f4a36446bd960ce5460109650ba4990d4e9dee",
+        "title": "e.g. PegasYs \"Hinterland (Rabbit Hole)\"",
+        "trackId": "1tNeldRcnAZt6oQnXju0qA"
+      },
+      "elementId": "item229",
+      "href": "https://everynoise.com/engenremap-otacore.html"
+    },
+    {
+      "genreName": "vocaloid",
+      "positioning": {
+        "top": 3127,
+        "left": 510
+      },
+      "style": {
+        "color": "#ce761d",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6a64fa22f4b15d17fea53c0e1e931e43ea3302fe",
+        "title": "e.g. UtataP \"こちら、幸福安心委員会です。\"",
+        "trackId": "3yphjYSP0G3gvCPQnuEDXu"
+      },
+      "elementId": "item541",
+      "href": "https://everynoise.com/engenremap-vocaloid.html"
+    }
   ]
 }

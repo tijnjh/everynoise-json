@@ -15,9 +15,44 @@
   },
   "elementId": "item34",
   "href": "https://everynoise.com/artistprofile.html?id=2b8d0BREA7r3nbVhD649yX",
-  "id": "2b8d0BREA7r3nbVhD649yX",
+  "spotifyId": "2b8d0BREA7r3nbVhD649yX",
+  "itunesId": null,
   "genres": [
-    "deephouse",
-    "garagehouse"
+    {
+      "genreName": "deep house",
+      "positioning": {
+        "top": 1121,
+        "left": 1226
+      },
+      "style": {
+        "color": "#bb8480",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bb78c73622dde03a395fdf42db71fc61a59fe1cc",
+        "title": "e.g. Kerri Chandler \"You Are In My System - Faster Horses Sport Mix\"",
+        "trackId": "4cxpgHXbVh4sGwb1C7TAG2"
+      },
+      "elementId": "item479",
+      "href": "https://everynoise.com/engenremap-deephouse.html"
+    },
+    {
+      "genreName": "garage house",
+      "positioning": {
+        "top": 889,
+        "left": 1238
+      },
+      "style": {
+        "color": "#c37b71",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/07a4d1fefb37d7f74adf43b1ff9f8ae96e37a3d6",
+        "title": "e.g. Barbara Tucker \"Beautiful People (Obskür Remix)\"",
+        "trackId": "4xqtuTUaJMrzRv2NCJ7X72"
+      },
+      "elementId": "item2979",
+      "href": "https://everynoise.com/engenremap-garagehouse.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item9",
   "href": "https://everynoise.com/artistprofile.html?id=0Cqfz92flAzrp94pgN1jEW",
-  "id": "0Cqfz92flAzrp94pgN1jEW",
+  "spotifyId": "0Cqfz92flAzrp94pgN1jEW",
+  "itunesId": 4318124,
   "genres": [
-    "choral",
-    "britishchoir"
+    {
+      "genreName": "choral",
+      "positioning": {
+        "top": 21864,
+        "left": 147
+      },
+      "style": {
+        "color": "#219f4d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e233d69c5322017aebc4ddcde71260446b41e6d5",
+        "title": "e.g. Stile Antico \"Retire My Soul\"",
+        "trackId": "3Exm7AbsGA7TLRvTjSrnxI"
+      },
+      "elementId": "item2944",
+      "href": "https://everynoise.com/engenremap-choral.html"
+    },
+    {
+      "genreName": "british choir",
+      "positioning": {
+        "top": 21391,
+        "left": 142
+      },
+      "style": {
+        "color": "#269845",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a87a643ff80858b652135129620f062f40779519",
+        "title": "e.g. Gloucester Cathedral Choir \"God Save the Queen (Arr. T. Arne for Choir & Organ)\"",
+        "trackId": "0UpQaqjV00fhEAviF6xWPL"
+      },
+      "elementId": "item3566",
+      "href": "https://everynoise.com/engenremap-britishchoir.html"
+    }
   ]
 }

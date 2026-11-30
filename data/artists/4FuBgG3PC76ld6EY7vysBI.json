@@ -15,9 +15,44 @@
   },
   "elementId": "item69",
   "href": "https://everynoise.com/artistprofile.html?id=4FuBgG3PC76ld6EY7vysBI",
-  "id": "4FuBgG3PC76ld6EY7vysBI",
+  "spotifyId": "4FuBgG3PC76ld6EY7vysBI",
+  "itunesId": null,
   "genres": [
-    "nlfolk",
-    "newfoundlandindie"
+    {
+      "genreName": "nl folk",
+      "positioning": {
+        "top": 11355,
+        "left": 663
+      },
+      "style": {
+        "color": "#869011",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d7f45bcc48322ef2b621008aeaff118a8f2504dd",
+        "title": "e.g. The Punters \"Galway Girl\"",
+        "trackId": "6Iv3Lape3cdg5jtG8eIeTb"
+      },
+      "elementId": "item3419",
+      "href": "https://everynoise.com/engenremap-nlfolk.html"
+    },
+    {
+      "genreName": "newfoundland indie",
+      "positioning": {
+        "top": 12400,
+        "left": 508
+      },
+      "style": {
+        "color": "#81901b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/082e08804be551ceb306d6b8ec5e040378f94b1e",
+        "title": "e.g. Rum Ragged \"St. John's Train\"",
+        "trackId": "7dKvWgQsv4DcWznu0IR98G"
+      },
+      "elementId": "item3612",
+      "href": "https://everynoise.com/engenremap-newfoundlandindie.html"
+    }
   ]
 }

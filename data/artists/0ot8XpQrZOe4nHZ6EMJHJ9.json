@@ -15,9 +15,44 @@
   },
   "elementId": "item125",
   "href": "https://everynoise.com/artistprofile.html?id=0ot8XpQrZOe4nHZ6EMJHJ9",
-  "id": "0ot8XpQrZOe4nHZ6EMJHJ9",
+  "spotifyId": "0ot8XpQrZOe4nHZ6EMJHJ9",
+  "itunesId": null,
   "genres": [
-    "jazzrap",
-    "experimentalhiphop"
+    {
+      "genreName": "jazz rap",
+      "positioning": {
+        "top": 6717,
+        "left": 1119
+      },
+      "style": {
+        "color": "#a37932",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/943a8bd5a5c3df04b6d40d1f0e13543f1801e100",
+        "title": "e.g. Lone Catalysts \"Renaissance\"",
+        "trackId": "2me9IwYb6MkNI9tTqtm3zi"
+      },
+      "elementId": "item832",
+      "href": "https://everynoise.com/engenremap-jazzrap.html"
+    },
+    {
+      "genreName": "experimental hip hop",
+      "positioning": {
+        "top": 10601,
+        "left": 760
+      },
+      "style": {
+        "color": "#a07f3b",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/79b0243352078114c28db8e4f37528bed0fa5fb6",
+        "title": "e.g. AKAI SOLO \"Ruin On My Watch\"",
+        "trackId": "6q0FaVE2JvgfWOHWdQnDNi"
+      },
+      "elementId": "item966",
+      "href": "https://everynoise.com/engenremap-experimentalhiphop.html"
+    }
   ]
 }

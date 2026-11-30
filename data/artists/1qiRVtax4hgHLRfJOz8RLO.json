@@ -15,9 +15,44 @@
   },
   "elementId": "item104",
   "href": "https://everynoise.com/artistprofile.html?id=1qiRVtax4hgHLRfJOz8RLO",
-  "id": "1qiRVtax4hgHLRfJOz8RLO",
+  "spotifyId": "1qiRVtax4hgHLRfJOz8RLO",
+  "itunesId": null,
   "genres": [
-    "dub",
-    "ukdub"
+    {
+      "genreName": "dub",
+      "positioning": {
+        "top": 6300,
+        "left": 1258
+      },
+      "style": {
+        "color": "#88913f",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f3f959d60df31da925160d570cd945c9649806a3",
+        "title": "e.g. Prince Jammy \"Rude Boy\"",
+        "trackId": "4f1GpbYe1TAYTS6NJkhr4Y"
+      },
+      "elementId": "item1490",
+      "href": "https://everynoise.com/engenremap-dub.html"
+    },
+    {
+      "genreName": "uk dub",
+      "positioning": {
+        "top": 2631,
+        "left": 1217
+      },
+      "style": {
+        "color": "#929666",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cdf1d577ea96fb2188cbcf43c297da492dd92cbf",
+        "title": "e.g. Murray Man \"Come Ina the Dancehall\"",
+        "trackId": "2HCnnyS8M0i6VJJNFWqGCS"
+      },
+      "elementId": "item2982",
+      "href": "https://everynoise.com/engenremap-ukdub.html"
+    }
   ]
 }

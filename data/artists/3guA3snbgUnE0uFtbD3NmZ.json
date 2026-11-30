@@ -15,9 +15,44 @@
   },
   "elementId": "item83",
   "href": "https://everynoise.com/artistprofile.html?id=3guA3snbgUnE0uFtbD3NmZ",
-  "id": "3guA3snbgUnE0uFtbD3NmZ",
+  "spotifyId": "3guA3snbgUnE0uFtbD3NmZ",
+  "itunesId": null,
   "genres": [
-    "modernhardcore",
-    "swisspunk"
+    {
+      "genreName": "modern hardcore",
+      "positioning": {
+        "top": 10122,
+        "left": 255
+      },
+      "style": {
+        "color": "#de475c",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ea928a91e7c392392a9f32c9c0f24efdee11260a",
+        "title": "e.g. Initiate \"Alone At The Bottom\"",
+        "trackId": "6qk9DuKXPzDnXZcMw2Gt6B"
+      },
+      "elementId": "item2438",
+      "href": "https://everynoise.com/engenremap-modernhardcore.html"
+    },
+    {
+      "genreName": "swiss punk",
+      "positioning": {
+        "top": 6248,
+        "left": 388
+      },
+      "style": {
+        "color": "#db601a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5b97f1f53890234ba7d9a869ab1bd902cf1d5854",
+        "title": "e.g. Knöppel \"Achtsamkeit und Harmonie\"",
+        "trackId": "5Ny5ydaBTE5llrQi9sYMkL"
+      },
+      "elementId": "item5596",
+      "href": "https://everynoise.com/engenremap-swisspunk.html"
+    }
   ]
 }

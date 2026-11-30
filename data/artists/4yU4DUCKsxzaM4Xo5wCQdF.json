@@ -15,9 +15,44 @@
   },
   "elementId": "item101",
   "href": "https://everynoise.com/artistprofile.html?id=4yU4DUCKsxzaM4Xo5wCQdF",
-  "id": "4yU4DUCKsxzaM4Xo5wCQdF",
+  "spotifyId": "4yU4DUCKsxzaM4Xo5wCQdF",
+  "itunesId": null,
   "genres": [
-    "melodicmetal",
-    "cybermetal"
+    {
+      "genreName": "melodic metal",
+      "positioning": {
+        "top": 4562,
+        "left": 187
+      },
+      "style": {
+        "color": "#db5e17",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f648aa7336ad4684af910a5d59baed2c4babf339",
+        "title": "e.g. Veonity \"Altar of Power\"",
+        "trackId": "0VwzxtkLcWVsFwdLSHfHfX"
+      },
+      "elementId": "item1503",
+      "href": "https://everynoise.com/engenremap-melodicmetal.html"
+    },
+    {
+      "genreName": "cyber metal",
+      "positioning": {
+        "top": 2878,
+        "left": 216
+      },
+      "style": {
+        "color": "#e75747",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d7ac1613356dd328bfb551a086b10108ec8b58c1",
+        "title": "e.g. Sybreed \"Doomsday Party\"",
+        "trackId": "6VvmZqYbfJlO9RhKt3KfTF"
+      },
+      "elementId": "item3329",
+      "href": "https://everynoise.com/engenremap-cybermetal.html"
+    }
   ]
 }

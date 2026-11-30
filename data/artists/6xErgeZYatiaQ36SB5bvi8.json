@@ -15,9 +15,44 @@
   },
   "elementId": "item7",
   "href": "https://everynoise.com/artistprofile.html?id=6xErgeZYatiaQ36SB5bvi8",
-  "id": "6xErgeZYatiaQ36SB5bvi8",
+  "spotifyId": "6xErgeZYatiaQ36SB5bvi8",
+  "itunesId": null,
   "genres": [
-    "mandopop",
-    "taiwanindie"
+    {
+      "genreName": "mandopop",
+      "positioning": {
+        "top": 9986,
+        "left": 583
+      },
+      "style": {
+        "color": "#8b9107",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b2f0df35d5194e7889bc92d44b67424bc080ad9e",
+        "title": "e.g. Princess Ai \"對的人\"",
+        "trackId": "0tsEr5a7QUap42Rm55Nief"
+      },
+      "elementId": "item220",
+      "href": "https://everynoise.com/engenremap-mandopop.html"
+    },
+    {
+      "genreName": "taiwan indie",
+      "positioning": {
+        "top": 9024,
+        "left": 519
+      },
+      "style": {
+        "color": "#958922",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d847e13dbad2a8b23ff5093d25e3cf86993997c8",
+        "title": "e.g. 熱寫生 \"青元春朗\"",
+        "trackId": "68AD5mXgGYN3rlkAdGiFs5"
+      },
+      "elementId": "item1066",
+      "href": "https://everynoise.com/engenremap-taiwanindie.html"
+    }
   ]
 }

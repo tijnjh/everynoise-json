@@ -15,9 +15,44 @@
   },
   "elementId": "item85",
   "href": "https://everynoise.com/artistprofile.html?id=5w4rQV4ajaclFQUATqeo4p",
-  "id": "5w4rQV4ajaclFQUATqeo4p",
+  "spotifyId": "5w4rQV4ajaclFQUATqeo4p",
+  "itunesId": null,
   "genres": [
-    "azontobeats",
-    "beninesepop"
+    {
+      "genreName": "azontobeats",
+      "positioning": {
+        "top": 8714,
+        "left": 1026
+      },
+      "style": {
+        "color": "#be8606",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/468985d9238cf7154010b470eae25c6a0ba82ba5",
+        "title": "e.g. Serge Beynaud \"C'est dosé\"",
+        "trackId": "0UWLz61FiuLAEcpLebbvZB"
+      },
+      "elementId": "item352",
+      "href": "https://everynoise.com/engenremap-azontobeats.html"
+    },
+    {
+      "genreName": "beninese pop",
+      "positioning": {
+        "top": 10233,
+        "left": 984
+      },
+      "style": {
+        "color": "#9f8718",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a8d84fe63b58a3ff9acc5e48e04943d8ff0550b9",
+        "title": "e.g. Dibi Dobo \"Le temps\"",
+        "trackId": "0WG0IXbHMV23t1QHMMddHa"
+      },
+      "elementId": "item4808",
+      "href": "https://everynoise.com/engenremap-beninesepop.html"
+    }
   ]
 }

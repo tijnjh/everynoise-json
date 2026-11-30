@@ -15,9 +15,44 @@
   },
   "elementId": "item64",
   "href": "https://everynoise.com/artistprofile.html?id=1DLisHEPEkaQl0hBvFQpiF",
-  "id": "1DLisHEPEkaQl0hBvFQpiF",
+  "spotifyId": "1DLisHEPEkaQl0hBvFQpiF",
+  "itunesId": null,
   "genres": [
-    "torontorap",
-    "canadianundergroundhiphop"
+    {
+      "genreName": "toronto rap",
+      "positioning": {
+        "top": 6729,
+        "left": 1081
+      },
+      "style": {
+        "color": "#9c9403",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d5616a721294f20a1894fe2c6fe8436b3be0239c",
+        "title": "e.g. Acerrr \"Don't Panic\"",
+        "trackId": "4ASyDt4DHy930hbjGkzd0F"
+      },
+      "elementId": "item2713",
+      "href": "https://everynoise.com/engenremap-torontorap.html"
+    },
+    {
+      "genreName": "canadian underground hip hop",
+      "positioning": {
+        "top": 11155,
+        "left": 975
+      },
+      "style": {
+        "color": "#af810b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6f7eec9b5870e7e4be98b526975f091c42fddb1e",
+        "title": "e.g. Junk \"Make a Million\"",
+        "trackId": "51oOsp2VwGt3tCs7YYcDpm"
+      },
+      "elementId": "item3693",
+      "href": "https://everynoise.com/engenremap-canadianundergroundhiphop.html"
+    }
   ]
 }

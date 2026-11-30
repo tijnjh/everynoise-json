@@ -15,10 +15,62 @@
   },
   "elementId": "item145",
   "href": "https://everynoise.com/artistprofile.html?id=2NI7w3QS6IRP4P5GCP3vPQ",
-  "id": "2NI7w3QS6IRP4P5GCP3vPQ",
+  "spotifyId": "2NI7w3QS6IRP4P5GCP3vPQ",
+  "itunesId": null,
   "genres": [
-    "jazzsaxophone",
-    "jazzquartet",
-    "avantgardejazz"
+    {
+      "genreName": "jazz saxophone",
+      "positioning": {
+        "top": 18790,
+        "left": 868
+      },
+      "style": {
+        "color": "#588f5e",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0b8bbc608840e1ba6853a854d6f7c3c62cb0c608",
+        "title": "e.g. Sonny Stitt \"Alone Together\"",
+        "trackId": "7lApnj6eswDJvT8mqGrut6"
+      },
+      "elementId": "item927",
+      "href": "https://everynoise.com/engenremap-jazzsaxophone.html"
+    },
+    {
+      "genreName": "jazz quartet",
+      "positioning": {
+        "top": 18644,
+        "left": 883
+      },
+      "style": {
+        "color": "#4a9a56",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/803866951c20a5780dfd9fbc43ba3db4702789bc",
+        "title": "e.g. Charlie Parker Quartet \"Laird Baird\"",
+        "trackId": "3vwLF3EZd4LqUqZe8K1C0c"
+      },
+      "elementId": "item1957",
+      "href": "https://everynoise.com/engenremap-jazzquartet.html"
+    },
+    {
+      "genreName": "avant-garde jazz",
+      "positioning": {
+        "top": 18206,
+        "left": 729
+      },
+      "style": {
+        "color": "#588b61",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7261f0ddccabfecd6c325c739c9846f74c8770d3",
+        "title": "e.g. Art Ensemble Of Chicago \"Thème de Yoyo\"",
+        "trackId": "6fiG1M6mhrH82dgNwlRjJ1"
+      },
+      "elementId": "item2831",
+      "href": "https://everynoise.com/engenremap-avantgardejazz.html"
+    }
   ]
 }

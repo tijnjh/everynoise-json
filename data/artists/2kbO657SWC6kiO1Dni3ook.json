@@ -15,9 +15,44 @@
   },
   "elementId": "item99",
   "href": "https://everynoise.com/artistprofile.html?id=2kbO657SWC6kiO1Dni3ook",
-  "id": "2kbO657SWC6kiO1Dni3ook",
+  "spotifyId": "2kbO657SWC6kiO1Dni3ook",
+  "itunesId": null,
   "genres": [
-    "ukrainianrock",
-    "manchesterindie"
+    {
+      "genreName": "ukrainian rock",
+      "positioning": {
+        "top": 6302,
+        "left": 703
+      },
+      "style": {
+        "color": "#a78419",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9ca8bb4df0f3b130482e825fd23cd84e6f2f5b9a",
+        "title": "e.g. Motor'Rolla \"Восьмий колір\"",
+        "trackId": "5grohwSCKaYj35Ea8LjpUT"
+      },
+      "elementId": "item1360",
+      "href": "https://everynoise.com/engenremap-ukrainianrock.html"
+    },
+    {
+      "genreName": "manchester indie",
+      "positioning": {
+        "top": 6729,
+        "left": 380
+      },
+      "style": {
+        "color": "#b37d1d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/52582c5758e503674142b47854d8a0e886a8d292",
+        "title": "e.g. Dirty Laces \"These Days\"",
+        "trackId": "5uQy9S82q6Q6fzdVmpyrGU"
+      },
+      "elementId": "item2329",
+      "href": "https://everynoise.com/engenremap-manchesterindie.html"
+    }
   ]
 }

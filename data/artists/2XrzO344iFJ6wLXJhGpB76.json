@@ -15,9 +15,44 @@
   },
   "elementId": "item220",
   "href": "https://everynoise.com/artistprofile.html?id=2XrzO344iFJ6wLXJhGpB76",
-  "id": "2XrzO344iFJ6wLXJhGpB76",
+  "spotifyId": "2XrzO344iFJ6wLXJhGpB76",
+  "itunesId": null,
   "genres": [
-    "ukrainianpop",
-    "ukrainianrock"
+    {
+      "genreName": "ukrainian pop",
+      "positioning": {
+        "top": 5987,
+        "left": 786
+      },
+      "style": {
+        "color": "#a88810",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/acf6c9bd5e05d3e956de33ab6eb4c4eca957c09e",
+        "title": "e.g. Ivan NAVI \"На Мить\"",
+        "trackId": "3fOno7S0CRNJufUJU1aCm0"
+      },
+      "elementId": "item860",
+      "href": "https://everynoise.com/engenremap-ukrainianpop.html"
+    },
+    {
+      "genreName": "ukrainian rock",
+      "positioning": {
+        "top": 6302,
+        "left": 703
+      },
+      "style": {
+        "color": "#a78419",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9ca8bb4df0f3b130482e825fd23cd84e6f2f5b9a",
+        "title": "e.g. Motor'Rolla \"Восьмий колір\"",
+        "trackId": "5grohwSCKaYj35Ea8LjpUT"
+      },
+      "elementId": "item1360",
+      "href": "https://everynoise.com/engenremap-ukrainianrock.html"
+    }
   ]
 }

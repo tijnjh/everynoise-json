@@ -15,9 +15,44 @@
   },
   "elementId": "item25",
   "href": "https://everynoise.com/artistprofile.html?id=30ioDvQx08jepOof6gteRG",
-  "id": "30ioDvQx08jepOof6gteRG",
+  "spotifyId": "30ioDvQx08jepOof6gteRG",
+  "itunesId": null,
   "genres": [
-    "irishballad",
-    "traditionalirishsinging"
+    {
+      "genreName": "irish ballad",
+      "positioning": {
+        "top": 21048,
+        "left": 486
+      },
+      "style": {
+        "color": "#37a10c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/37d3935270e3ea9d5bf50215627a88e352ef67c4",
+        "title": "e.g. John McCormack \"It's a Long Way to Tipperary\"",
+        "trackId": "4aBBqSZiVocWEuJmmtw9rb"
+      },
+      "elementId": "item5728",
+      "href": "https://everynoise.com/engenremap-irishballad.html"
+    },
+    {
+      "genreName": "traditional irish singing",
+      "positioning": {
+        "top": 21186,
+        "left": 959
+      },
+      "style": {
+        "color": "#1ba80a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3841a5ba232e3ad746d09d768c73d45bf7ba9c24",
+        "title": "e.g. Joe Heaney \"The Rocks of Bawn\"",
+        "trackId": "58QnWsoQF2Ma40lLOZ2fuP"
+      },
+      "elementId": "item6116",
+      "href": "https://everynoise.com/engenremap-traditionalirishsinging.html"
+    }
   ]
 }

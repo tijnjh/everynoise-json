@@ -15,9 +15,44 @@
   },
   "elementId": "item39",
   "href": "https://everynoise.com/artistprofile.html?id=4V5mWK2gFndo7riERIRfr8",
-  "id": "4V5mWK2gFndo7riERIRfr8",
+  "spotifyId": "4V5mWK2gFndo7riERIRfr8",
+  "itunesId": null,
   "genres": [
-    "novamusicacarioca",
-    "brazilianexperimental"
+    {
+      "genreName": "nova musica carioca",
+      "positioning": {
+        "top": 11416,
+        "left": 839
+      },
+      "style": {
+        "color": "#849120",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/547990a4f3728196f39b5a4c587d880312ebb250",
+        "title": "e.g. Ava Rocha \"LONGE LONGE DE MIM\"",
+        "trackId": "6p69ERue7tvSXy4Eisa3jI"
+      },
+      "elementId": "item2380",
+      "href": "https://everynoise.com/engenremap-novamusicacarioca.html"
+    },
+    {
+      "genreName": "brazilian experimental",
+      "positioning": {
+        "top": 11330,
+        "left": 646
+      },
+      "style": {
+        "color": "#86849b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2a680a11b2c5537c9c97b396d9e9f016e24085cc",
+        "title": "e.g. Ana Frango Elétrico \"Electric Fish\"",
+        "trackId": "71nZeuoiMnfxISvp7luJy2"
+      },
+      "elementId": "item4258",
+      "href": "https://everynoise.com/engenremap-brazilianexperimental.html"
+    }
   ]
 }

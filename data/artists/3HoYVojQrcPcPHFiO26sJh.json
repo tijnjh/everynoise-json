@@ -15,9 +15,44 @@
   },
   "elementId": "item56",
   "href": "https://everynoise.com/artistprofile.html?id=3HoYVojQrcPcPHFiO26sJh",
-  "id": "3HoYVojQrcPcPHFiO26sJh",
+  "spotifyId": "3HoYVojQrcPcPHFiO26sJh",
+  "itunesId": null,
   "genres": [
-    "austrianpop",
-    "austrianindie"
+    {
+      "genreName": "austrian pop",
+      "positioning": {
+        "top": 5974,
+        "left": 765
+      },
+      "style": {
+        "color": "#999021",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c19e89cef08bba048588aa9884c1f78dea835698",
+        "title": "e.g. Bilderbuch \"Maschin\"",
+        "trackId": "2Lg1njXKvhgv72U9QkrwXi"
+      },
+      "elementId": "item1401",
+      "href": "https://everynoise.com/engenremap-austrianpop.html"
+    },
+    {
+      "genreName": "austrian indie",
+      "positioning": {
+        "top": 8689,
+        "left": 713
+      },
+      "style": {
+        "color": "#8c9025",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6f795558e6870a25de524f533fa00280ec1b2cf9",
+        "title": "e.g. My Ugly Clementine \"Who\"",
+        "trackId": "5ChsCz0T4RykLavAqqwzHv"
+      },
+      "elementId": "item3156",
+      "href": "https://everynoise.com/engenremap-austrianindie.html"
+    }
   ]
 }

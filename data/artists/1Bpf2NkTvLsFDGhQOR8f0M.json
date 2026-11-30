@@ -15,9 +15,44 @@
   },
   "elementId": "item42",
   "href": "https://everynoise.com/artistprofile.html?id=1Bpf2NkTvLsFDGhQOR8f0M",
-  "id": "1Bpf2NkTvLsFDGhQOR8f0M",
+  "spotifyId": "1Bpf2NkTvLsFDGhQOR8f0M",
+  "itunesId": 77738570,
   "genres": [
-    "vintageswedishpop",
-    "swedishrockandroll"
+    {
+      "genreName": "vintage swedish pop",
+      "positioning": {
+        "top": 17108,
+        "left": 854
+      },
+      "style": {
+        "color": "#659015",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3b1906b1c16978c0369e285b67861557a1542c01",
+        "title": "e.g. Bertil Boo \"Violer till mor\"",
+        "trackId": "7gl7izWukORFBHMskrBLzt"
+      },
+      "elementId": "item3364",
+      "href": "https://everynoise.com/engenremap-vintageswedishpop.html"
+    },
+    {
+      "genreName": "swedish rock-and-roll",
+      "positioning": {
+        "top": 11528,
+        "left": 659
+      },
+      "style": {
+        "color": "#b07b47",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a47314cf5bd73efa80aa0c647c3b43373e5f777c",
+        "title": "e.g. Shanes \"Vem får följa dig hem\"",
+        "trackId": "4xdyO1FncrBCoRncLetKjG"
+      },
+      "elementId": "item4978",
+      "href": "https://everynoise.com/engenremap-swedishrockandroll.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item60",
   "href": "https://everynoise.com/artistprofile.html?id=2ihPQnVz8d2ePjGcXLbNf8",
-  "id": "2ihPQnVz8d2ePjGcXLbNf8",
+  "spotifyId": "2ihPQnVz8d2ePjGcXLbNf8",
+  "itunesId": null,
   "genres": [
-    "canadianelectronic",
-    "gamingdubstep"
+    {
+      "genreName": "canadian electronic",
+      "positioning": {
+        "top": 2177,
+        "left": 986
+      },
+      "style": {
+        "color": "#bf846d",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/16a85b6dfa325f9e56d90784fef549e3cd02d04c",
+        "title": "e.g. Zeds Dead \"One Three Nine\"",
+        "trackId": "5WsSAyixmdLYcl3FRMjZM1"
+      },
+      "elementId": "item851",
+      "href": "https://everynoise.com/engenremap-canadianelectronic.html"
+    },
+    {
+      "genreName": "gaming dubstep",
+      "positioning": {
+        "top": 3899,
+        "left": 779
+      },
+      "style": {
+        "color": "#de7a45",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ba59b7d8f18d73be1294882298b063bfb5c5c385",
+        "title": "e.g. Tryple \"Fuzzy Memory\"",
+        "trackId": "22YRLtEkrlGExwqyaslviy"
+      },
+      "elementId": "item1541",
+      "href": "https://everynoise.com/engenremap-gamingdubstep.html"
+    }
   ]
 }

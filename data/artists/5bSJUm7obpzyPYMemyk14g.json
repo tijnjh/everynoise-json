@@ -15,9 +15,44 @@
   },
   "elementId": "item6",
   "href": "https://everynoise.com/artistprofile.html?id=5bSJUm7obpzyPYMemyk14g",
-  "id": "5bSJUm7obpzyPYMemyk14g",
+  "spotifyId": "5bSJUm7obpzyPYMemyk14g",
+  "itunesId": 41372384,
   "genres": [
-    "detskepisnicky",
-    "mluveneslovo"
+    {
+      "genreName": "detske pisnicky",
+      "positioning": {
+        "top": 15780,
+        "left": 1004
+      },
+      "style": {
+        "color": "#598b0b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ab5b0a8cb3d14289828b6d69088e40653d9ee026",
+        "title": "e.g. Josef Dvořák \"Přátelé, Chvátám, Chvátám\"",
+        "trackId": "4jsJ3pE2D6lispcVju1txE"
+      },
+      "elementId": "item3896",
+      "href": "https://everynoise.com/engenremap-detskepisnicky.html"
+    },
+    {
+      "genreName": "mluvene slovo",
+      "positioning": {
+        "top": 18323,
+        "left": 1071
+      },
+      "style": {
+        "color": "#5e7a05",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/49fac703e1e8b69a8584e156e75261180eed25f4",
+        "title": "e.g. Petr Hanicinec \"Živá Voda\"",
+        "trackId": "2CIgKqpMzaiG1z31OScIZ5"
+      },
+      "elementId": "item4914",
+      "href": "https://everynoise.com/engenremap-mluveneslovo.html"
+    }
   ]
 }

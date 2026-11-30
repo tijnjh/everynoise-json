@@ -15,10 +15,62 @@
   },
   "elementId": "item17",
   "href": "https://everynoise.com/artistprofile.html?id=32O4dM8Yd756XKRb1BVUPO",
-  "id": "32O4dM8Yd756XKRb1BVUPO",
+  "spotifyId": "32O4dM8Yd756XKRb1BVUPO",
+  "itunesId": null,
   "genres": [
-    "traditionalfolk",
-    "piedmontblues",
-    "appalachianfolk"
+    {
+      "genreName": "traditional folk",
+      "positioning": {
+        "top": 19930,
+        "left": 994
+      },
+      "style": {
+        "color": "#4c9821",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/897b8435b5ab05c4d93e07292f9e67c6ccc33476",
+        "title": "e.g. Hobart Smith \"Railroad Bill - Remastered\"",
+        "trackId": "1sDQzMh0QhLtyMyIWYkdyM"
+      },
+      "elementId": "item3101",
+      "href": "https://everynoise.com/engenremap-traditionalfolk.html"
+    },
+    {
+      "genreName": "piedmont blues",
+      "positioning": {
+        "top": 20030,
+        "left": 1079
+      },
+      "style": {
+        "color": "#4a9728",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ea17d69c881f6d14f78ff153a850cbc44215059b",
+        "title": "e.g. Mississippi John Hurt \"Coffee Blues\"",
+        "trackId": "2azwzKd8xYex2PyJEyl8BX"
+      },
+      "elementId": "item3193",
+      "href": "https://everynoise.com/engenremap-piedmontblues.html"
+    },
+    {
+      "genreName": "appalachian folk",
+      "positioning": {
+        "top": 19095,
+        "left": 957
+      },
+      "style": {
+        "color": "#529820",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/33b4e571ff0ef7f3ccc0f85b2ed4033572389ee4",
+        "title": "e.g. Frank Proffitt \"Going Across the Mountain\"",
+        "trackId": "3akEzCj6bZtwG4LDKPWgCF"
+      },
+      "elementId": "item3707",
+      "href": "https://everynoise.com/engenremap-appalachianfolk.html"
+    }
   ]
 }

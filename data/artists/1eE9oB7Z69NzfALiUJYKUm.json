@@ -15,12 +15,98 @@
   },
   "elementId": "item100",
   "href": "https://everynoise.com/artistprofile.html?id=1eE9oB7Z69NzfALiUJYKUm",
-  "id": "1eE9oB7Z69NzfALiUJYKUm",
+  "spotifyId": "1eE9oB7Z69NzfALiUJYKUm",
+  "itunesId": null,
   "genres": [
-    "jazztrumpet",
-    "contemporaryjazz",
-    "freejazz",
-    "avantgardejazz",
-    "tzadik"
+    {
+      "genreName": "jazz trumpet",
+      "positioning": {
+        "top": 19024,
+        "left": 887
+      },
+      "style": {
+        "color": "#578c64",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/943520b7ec43d945e37ca684e0854ce7e1460c22",
+        "title": "e.g. Tom Harrell \"I nodi e il pettine\"",
+        "trackId": "62qXHh4lRUEtjpwMu2NhLo"
+      },
+      "elementId": "item849",
+      "href": "https://everynoise.com/engenremap-jazztrumpet.html"
+    },
+    {
+      "genreName": "contemporary jazz",
+      "positioning": {
+        "top": 17315,
+        "left": 642
+      },
+      "style": {
+        "color": "#58969b",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/66b5a0b90a8ca545cd398628caf30b5b72830a56",
+        "title": "e.g. Aaron Parks \"Doors Open\"",
+        "trackId": "5Bbz9Zy8xRLCzd2AjsXU4R"
+      },
+      "elementId": "item1526",
+      "href": "https://everynoise.com/engenremap-contemporaryjazz.html"
+    },
+    {
+      "genreName": "free jazz",
+      "positioning": {
+        "top": 18323,
+        "left": 718
+      },
+      "style": {
+        "color": "#5a8c52",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6e2cdef686f8e9e1f93bf9f0fdc812d6c39b24fb",
+        "title": "e.g. Anthony Braxton \"6-77AR-36K (Opus 23B)\"",
+        "trackId": "4x7ApI0Nu0YPzcDi5QRVZ0"
+      },
+      "elementId": "item2226",
+      "href": "https://everynoise.com/engenremap-freejazz.html"
+    },
+    {
+      "genreName": "avant-garde jazz",
+      "positioning": {
+        "top": 18206,
+        "left": 729
+      },
+      "style": {
+        "color": "#588b61",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7261f0ddccabfecd6c325c739c9846f74c8770d3",
+        "title": "e.g. Art Ensemble Of Chicago \"Thème de Yoyo\"",
+        "trackId": "6fiG1M6mhrH82dgNwlRjJ1"
+      },
+      "elementId": "item2831",
+      "href": "https://everynoise.com/engenremap-avantgardejazz.html"
+    },
+    {
+      "genreName": "tzadik",
+      "positioning": {
+        "top": 18060,
+        "left": 521
+      },
+      "style": {
+        "color": "#4b8c84",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/506079c98361ec599da5216d6a77bc98a65826da",
+        "title": "e.g. Morton Feldman \"Rothko Chapel 5\"",
+        "trackId": "3ci95cJaK7fYZN3o9YBTXf"
+      },
+      "elementId": "item4387",
+      "href": "https://everynoise.com/engenremap-tzadik.html"
+    }
   ]
 }

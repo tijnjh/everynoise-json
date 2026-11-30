@@ -15,9 +15,44 @@
   },
   "elementId": "item54",
   "href": "https://everynoise.com/artistprofile.html?id=24jEHFp5dtfyE7ATR9ysIV",
-  "id": "24jEHFp5dtfyE7ATR9ysIV",
+  "spotifyId": "24jEHFp5dtfyE7ATR9ysIV",
+  "itunesId": null,
   "genres": [
-    "fantasymetal",
-    "symphonicmelodicdeathmetal"
+    {
+      "genreName": "fantasy metal",
+      "positioning": {
+        "top": 5688,
+        "left": 176
+      },
+      "style": {
+        "color": "#d0622d",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9fe25c73a71d2d5cdc46c47992d95ad774aea0bd",
+        "title": "e.g. Marius Danielsen \"Temple of the Ancient God\"",
+        "trackId": "5nLO2S1OyG1hB0rYTlvwVj"
+      },
+      "elementId": "item1211",
+      "href": "https://everynoise.com/engenremap-fantasymetal.html"
+    },
+    {
+      "genreName": "symphonic melodic death metal",
+      "positioning": {
+        "top": 4746,
+        "left": 117
+      },
+      "style": {
+        "color": "#e05752",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/276ce294594d368f2d1579a5ef027659459467fd",
+        "title": "e.g. Brymir \"Wings of Fire\"",
+        "trackId": "56RoXmDGbC8YhSBdyRCzNn"
+      },
+      "elementId": "item4868",
+      "href": "https://everynoise.com/engenremap-symphonicmelodicdeathmetal.html"
+    }
   ]
 }

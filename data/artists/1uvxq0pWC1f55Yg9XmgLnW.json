@@ -15,10 +15,62 @@
   },
   "elementId": "item18",
   "href": "https://everynoise.com/artistprofile.html?id=1uvxq0pWC1f55Yg9XmgLnW",
-  "id": "1uvxq0pWC1f55Yg9XmgLnW",
+  "spotifyId": "1uvxq0pWC1f55Yg9XmgLnW",
+  "itunesId": null,
   "genres": [
-    "classicperuvianpop",
-    "musicaandina",
-    "musicaayacuchana"
+    {
+      "genreName": "classic peruvian pop",
+      "positioning": {
+        "top": 14202,
+        "left": 1047
+      },
+      "style": {
+        "color": "#938d0f",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2ed8c0eb0b77de776ca077ee6328cb077352b632",
+        "title": "e.g. Jesus Vasquez \"El Plebeyo\"",
+        "trackId": "2co98ph7fwOEZMmVciNVGg"
+      },
+      "elementId": "item1588",
+      "href": "https://everynoise.com/engenremap-classicperuvianpop.html"
+    },
+    {
+      "genreName": "musica andina",
+      "positioning": {
+        "top": 15285,
+        "left": 929
+      },
+      "style": {
+        "color": "#759438",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/42263de837e848d832d010b2c98457c09427bf3e",
+        "title": "e.g. Mallku De Los Andes \"Flor Hermosa\"",
+        "trackId": "0zXR77X03NKuehNjDpiPxm"
+      },
+      "elementId": "item1842",
+      "href": "https://everynoise.com/engenremap-musicaandina.html"
+    },
+    {
+      "genreName": "musica ayacuchana",
+      "positioning": {
+        "top": 14168,
+        "left": 1007
+      },
+      "style": {
+        "color": "#a3900a",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/dfedeb6180c4a140957d478113dd471dc9addc6c",
+        "title": "e.g. Trio Ayacucho \"Adiós Pueblo De Ayacucho\"",
+        "trackId": "43qqoWGmOa8UAXJZtScAfe"
+      },
+      "elementId": "item2969",
+      "href": "https://everynoise.com/engenremap-musicaayacuchana.html"
+    }
   ]
 }

@@ -15,10 +15,62 @@
   },
   "elementId": "item200",
   "href": "https://everynoise.com/artistprofile.html?id=5BVe6zMKspyP3EP5ceYJU2",
-  "id": "5BVe6zMKspyP3EP5ceYJU2",
+  "spotifyId": "5BVe6zMKspyP3EP5ceYJU2",
+  "itunesId": 564108315,
   "genres": [
-    "brazilianhiphop",
-    "rapnacionalantigo",
-    "rapcriolo"
+    {
+      "genreName": "brazilian hip hop",
+      "positioning": {
+        "top": 11377,
+        "left": 1066
+      },
+      "style": {
+        "color": "#a3860e",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/11cdc638ff43a7945ef9d05e26474428f8ee724a",
+        "title": "e.g. Edi Rock \"That's My Way\"",
+        "trackId": "4M7bbRsVNB8iWQaX8Sbfln"
+      },
+      "elementId": "item235",
+      "href": "https://everynoise.com/engenremap-brazilianhiphop.html"
+    },
+    {
+      "genreName": "rap nacional antigo",
+      "positioning": {
+        "top": 7310,
+        "left": 1134
+      },
+      "style": {
+        "color": "#a38214",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2614b75fb5fa50d96d48a8db25942c0aec12c182",
+        "title": "e.g. Filosofia de Rua \"Se O Mundo Inteiro Pudesse Me Ouvir\"",
+        "trackId": "6jby7YbF4SBR93sMCi1To8"
+      },
+      "elementId": "item1663",
+      "href": "https://everynoise.com/engenremap-rapnacionalantigo.html"
+    },
+    {
+      "genreName": "rap criolo",
+      "positioning": {
+        "top": 12227,
+        "left": 1058
+      },
+      "style": {
+        "color": "#a08e06",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bae3253eb6c94724b8128dbb0716c0c31a7aa8b6",
+        "title": "e.g. Mini God KK \"Coraçon Congelado\"",
+        "trackId": "1lJCl9bODBdCYwL6DPjes7"
+      },
+      "elementId": "item2751",
+      "href": "https://everynoise.com/engenremap-rapcriolo.html"
+    }
   ]
 }

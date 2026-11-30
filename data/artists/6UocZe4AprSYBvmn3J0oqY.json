@@ -15,9 +15,44 @@
   },
   "elementId": "item155",
   "href": "https://everynoise.com/artistprofile.html?id=6UocZe4AprSYBvmn3J0oqY",
-  "id": "6UocZe4AprSYBvmn3J0oqY",
+  "spotifyId": "6UocZe4AprSYBvmn3J0oqY",
+  "itunesId": null,
   "genres": [
-    "indietronica",
-    "electronicrock"
+    {
+      "genreName": "indietronica",
+      "positioning": {
+        "top": 5143,
+        "left": 677
+      },
+      "style": {
+        "color": "#a78747",
+        "fontSize": "115%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5f13f4fe96ec9766dfcf0ea5b977190245502a4b",
+        "title": "e.g. Phantogram \"Black Out Days\"",
+        "trackId": "6xWIuPEnPIODp4dCRsAd5I"
+      },
+      "elementId": "item62",
+      "href": "https://everynoise.com/engenremap-indietronica.html"
+    },
+    {
+      "genreName": "electronic rock",
+      "positioning": {
+        "top": 2425,
+        "left": 618
+      },
+      "style": {
+        "color": "#bf794b",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b9281964b5883fe9bed5c7072a277a8b9c0b50df",
+        "title": "e.g. Nine Inch Nails \"Closer\"",
+        "trackId": "2oDqmfa2g8W893LlwJG1qu"
+      },
+      "elementId": "item1103",
+      "href": "https://everynoise.com/engenremap-electronicrock.html"
+    }
   ]
 }

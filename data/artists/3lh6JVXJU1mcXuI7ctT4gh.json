@@ -15,9 +15,44 @@
   },
   "elementId": "item41",
   "href": "https://everynoise.com/artistprofile.html?id=3lh6JVXJU1mcXuI7ctT4gh",
-  "id": "3lh6JVXJU1mcXuI7ctT4gh",
+  "spotifyId": "3lh6JVXJU1mcXuI7ctT4gh",
+  "itunesId": null,
   "genres": [
-    "soundtrack",
-    "oldwest"
+    {
+      "genreName": "soundtrack",
+      "positioning": {
+        "top": 16511,
+        "left": 210
+      },
+      "style": {
+        "color": "#3a9cc5",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/65272decca1ff641e3491bc32ec076e891d08697",
+        "title": "e.g. Harry Gregson-Williams \"Only The Beginning of The Adventure\"",
+        "trackId": "7zY46aSULMG2pDG2fMlaI7"
+      },
+      "elementId": "item191",
+      "href": "https://everynoise.com/engenremap-soundtrack.html"
+    },
+    {
+      "genreName": "old west",
+      "positioning": {
+        "top": 14699,
+        "left": 887
+      },
+      "style": {
+        "color": "#8192c1",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4594e02056fb59c5c7e01cfb7033012b3d67f4c2",
+        "title": "e.g. Franky ‘Fastfingers’ Flint \"The Homestead\"",
+        "trackId": "1QN2dn7vtpMtI5NY09Ddop"
+      },
+      "elementId": "item2953",
+      "href": "https://everynoise.com/engenremap-oldwest.html"
+    }
   ]
 }

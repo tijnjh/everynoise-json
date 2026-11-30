@@ -15,9 +15,44 @@
   },
   "elementId": "item20",
   "href": "https://everynoise.com/artistprofile.html?id=3WM7lsbcWyFWHFYmwTQKLt",
-  "id": "3WM7lsbcWyFWHFYmwTQKLt",
+  "spotifyId": "3WM7lsbcWyFWHFYmwTQKLt",
+  "itunesId": null,
   "genres": [
-    "jazzmexicano",
-    "marimbamexicana"
+    {
+      "genreName": "jazz mexicano",
+      "positioning": {
+        "top": 15110,
+        "left": 788
+      },
+      "style": {
+        "color": "#729164",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4ad214b14ac1df935a254c4bc15f755facc41d60",
+        "title": "e.g. Iraida Noriega \"La Puerta\"",
+        "trackId": "43ZmGAx61ddujbcz63hAVm"
+      },
+      "elementId": "item2981",
+      "href": "https://everynoise.com/engenremap-jazzmexicano.html"
+    },
+    {
+      "genreName": "marimba mexicana",
+      "positioning": {
+        "top": 9879,
+        "left": 1178
+      },
+      "style": {
+        "color": "#99946b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9fd6a56dcefbe4f0d59486586075e8a0ffcea18f",
+        "title": "e.g. Internaciona Marimba Orquesta Reyna Fraylescana \"Cachete Pechito y Ombligo\"",
+        "trackId": "1Pa46URce4LqPLn39XMM1E"
+      },
+      "elementId": "item4336",
+      "href": "https://everynoise.com/engenremap-marimbamexicana.html"
+    }
   ]
 }

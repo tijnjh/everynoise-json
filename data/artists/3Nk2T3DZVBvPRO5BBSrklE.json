@@ -15,10 +15,62 @@
   },
   "elementId": "item13",
   "href": "https://everynoise.com/artistprofile.html?id=3Nk2T3DZVBvPRO5BBSrklE",
-  "id": "3Nk2T3DZVBvPRO5BBSrklE",
+  "spotifyId": "3Nk2T3DZVBvPRO5BBSrklE",
+  "itunesId": 2856635,
   "genres": [
-    "chicagohouse",
-    "electrojazz",
-    "deepfunkhouse"
+    {
+      "genreName": "chicago house",
+      "positioning": {
+        "top": 828,
+        "left": 1266
+      },
+      "style": {
+        "color": "#bb8186",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a6a7b975afd9c574b28c1b6bbc987563dd9adf1d",
+        "title": "e.g. Armando \"100% Of Disin' You\"",
+        "trackId": "5yKrEZp45eOSH30SN6igG8"
+      },
+      "elementId": "item1640",
+      "href": "https://everynoise.com/engenremap-chicagohouse.html"
+    },
+    {
+      "genreName": "electro jazz",
+      "positioning": {
+        "top": 4670,
+        "left": 971
+      },
+      "style": {
+        "color": "#9c8d78",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d517c7a72e3ba070bc74af01b7df30305f0ca3b3",
+        "title": "e.g. Michael Robinson \"The Bonny Light Horseman\"",
+        "trackId": "42RwmNjC12ZIadqRQJHQcG"
+      },
+      "elementId": "item1776",
+      "href": "https://everynoise.com/engenremap-electrojazz.html"
+    },
+    {
+      "genreName": "deep funk house",
+      "positioning": {
+        "top": 424,
+        "left": 1389
+      },
+      "style": {
+        "color": "#bc82a5",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/718ca9d68f75abf2b8c4bf454c903a59a0703820",
+        "title": "e.g. Stacy Kidd \"Music For You - MF\"",
+        "trackId": "4ysf1sA54FlCE6StBWFVGn"
+      },
+      "elementId": "item4421",
+      "href": "https://everynoise.com/engenremap-deepfunkhouse.html"
+    }
   ]
 }

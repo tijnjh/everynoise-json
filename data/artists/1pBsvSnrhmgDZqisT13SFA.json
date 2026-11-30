@@ -15,10 +15,62 @@
   },
   "elementId": "item64",
   "href": "https://everynoise.com/artistprofile.html?id=1pBsvSnrhmgDZqisT13SFA",
-  "id": "1pBsvSnrhmgDZqisT13SFA",
+  "spotifyId": "1pBsvSnrhmgDZqisT13SFA",
+  "itunesId": null,
   "genres": [
-    "punk",
-    "hardcorepunk",
-    "surfpunk"
+    {
+      "genreName": "punk",
+      "positioning": {
+        "top": 8873,
+        "left": 350
+      },
+      "style": {
+        "color": "#d75421",
+        "fontSize": "111%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fca55654c7bbd62eaa1455a33b0dfaf8c9503d1c",
+        "title": "e.g. Dead Kennedys \"Holiday in Cambodia - Single Version\"",
+        "trackId": "6ZR7gzHIvcj4qvo5q4kqXN"
+      },
+      "elementId": "item114",
+      "href": "https://everynoise.com/engenremap-punk.html"
+    },
+    {
+      "genreName": "hardcore punk",
+      "positioning": {
+        "top": 10687,
+        "left": 287
+      },
+      "style": {
+        "color": "#df452d",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/dabdf303a572a3ed0a43df6061a21d7416a3878a",
+        "title": "e.g. Gang Green \"Alcohol\"",
+        "trackId": "3VLCU9gSkSHgmgXaLQ4I8I"
+      },
+      "elementId": "item796",
+      "href": "https://everynoise.com/engenremap-hardcorepunk.html"
+    },
+    {
+      "genreName": "surf punk",
+      "positioning": {
+        "top": 8210,
+        "left": 306
+      },
+      "style": {
+        "color": "#cd5e59",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e231893d615d5b3bcbc6093dc1e35aa44590af82",
+        "title": "e.g. Beach Goons \"Hunny Bunnies\"",
+        "trackId": "5f374Wc8HcUD37RHmNxDNO"
+      },
+      "elementId": "item1394",
+      "href": "https://everynoise.com/engenremap-surfpunk.html"
+    }
   ]
 }

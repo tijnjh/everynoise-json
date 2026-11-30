@@ -15,10 +15,62 @@
   },
   "elementId": "item81",
   "href": "https://everynoise.com/artistprofile.html?id=697R3cOlkWzOAkXztLzeg2",
-  "id": "697R3cOlkWzOAkXztLzeg2",
+  "spotifyId": "697R3cOlkWzOAkXztLzeg2",
+  "itunesId": null,
   "genres": [
-    "atmosphericblackmetal",
-    "voidgaze",
-    "minneapolismetal"
+    {
+      "genreName": "atmospheric black metal",
+      "positioning": {
+        "top": 10342,
+        "left": 50
+      },
+      "style": {
+        "color": "#b658b9",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/23b1b42c8e08f3bb6d457dcc9a79a2c725118ad1",
+        "title": "e.g. Fen \"The Dead Light, Pt. 2\"",
+        "trackId": "2F2N5KXgqg4bimIjdoMCGa"
+      },
+      "elementId": "item2248",
+      "href": "https://everynoise.com/engenremap-atmosphericblackmetal.html"
+    },
+    {
+      "genreName": "voidgaze",
+      "positioning": {
+        "top": 10575,
+        "left": 34
+      },
+      "style": {
+        "color": "#bf50b3",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/dd3b9bc0d7e430b6ddcbdf8516328e24a578f8dd",
+        "title": "e.g. Akhlys \"Somniloquy\"",
+        "trackId": "2VcUCQOHipFsstRNAublQD"
+      },
+      "elementId": "item2901",
+      "href": "https://everynoise.com/engenremap-voidgaze.html"
+    },
+    {
+      "genreName": "minneapolis metal",
+      "positioning": {
+        "top": 8260,
+        "left": 163
+      },
+      "style": {
+        "color": "#d7505e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/976132d5ffc92090ec8dccc82988b98e556b70f5",
+        "title": "e.g. After The Burial \"Lost In The Static\"",
+        "trackId": "7zKoAeplPMS3bcqIZ4crp4"
+      },
+      "elementId": "item4281",
+      "href": "https://everynoise.com/engenremap-minneapolismetal.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item69",
   "href": "https://everynoise.com/artistprofile.html?id=1vR9OlzLzjgnT37Z1YGOqP",
-  "id": "1vR9OlzLzjgnT37Z1YGOqP",
+  "spotifyId": "1vR9OlzLzjgnT37Z1YGOqP",
+  "itunesId": 418404524,
   "genres": [
-    "gamelan",
-    "balinesetraditional"
+    {
+      "genreName": "gamelan",
+      "positioning": {
+        "top": 14676,
+        "left": 858
+      },
+      "style": {
+        "color": "#68a397",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b297f67defb38f9ef9518a2f92d80a63c5985cd7",
+        "title": "e.g. Karawitan Condhong Raos \"Ldr. Balabak\"",
+        "trackId": "3qFlocNLj9kSVH6wqI45bt"
+      },
+      "elementId": "item4267",
+      "href": "https://everynoise.com/engenremap-gamelan.html"
+    },
+    {
+      "genreName": "balinese traditional",
+      "positioning": {
+        "top": 16832,
+        "left": 726
+      },
+      "style": {
+        "color": "#709895",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ef9c94e4cfc896bdb4141e3fc344a0c480c62ee1",
+        "title": "e.g. I Gusti Made Kecog \"Tabuh Telu\"",
+        "trackId": "1wOZcMTaUO1Bk1EjuTXaNX"
+      },
+      "elementId": "item4781",
+      "href": "https://everynoise.com/engenremap-balinesetraditional.html"
+    }
   ]
 }

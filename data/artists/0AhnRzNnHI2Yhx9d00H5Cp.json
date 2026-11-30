@@ -15,9 +15,44 @@
   },
   "elementId": "item132",
   "href": "https://everynoise.com/artistprofile.html?id=0AhnRzNnHI2Yhx9d00H5Cp",
-  "id": "0AhnRzNnHI2Yhx9d00H5Cp",
+  "spotifyId": "0AhnRzNnHI2Yhx9d00H5Cp",
+  "itunesId": null,
   "genres": [
-    "progressivemetal",
-    "scifimetal"
+    {
+      "genreName": "progressive metal",
+      "positioning": {
+        "top": 7878,
+        "left": 247
+      },
+      "style": {
+        "color": "#b67433",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/406f6564097438e1b5a6a54760ba4e3c0e97da72",
+        "title": "e.g. Pain of Salvation \"Undertow\"",
+        "trackId": "3ihYW3baWXEULD5ecp5ggn"
+      },
+      "elementId": "item605",
+      "href": "https://everynoise.com/engenremap-progressivemetal.html"
+    },
+    {
+      "genreName": "sci-fi metal",
+      "positioning": {
+        "top": 7112,
+        "left": 152
+      },
+      "style": {
+        "color": "#c96061",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/83b15323ddf007b9c2ebdbe445f2baaa551f3382",
+        "title": "e.g. The Zenith Passage \"Algorithmic Salvation\"",
+        "trackId": "2F5CzgmsnW9tKZY4bQZSnr"
+      },
+      "elementId": "item3591",
+      "href": "https://everynoise.com/engenremap-scifimetal.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item42",
   "href": "https://everynoise.com/artistprofile.html?id=4oaJL0V5asQDh4sqplTVhX",
-  "id": "4oaJL0V5asQDh4sqplTVhX",
+  "spotifyId": "4oaJL0V5asQDh4sqplTVhX",
+  "itunesId": null,
   "genres": [
-    "desihiphop",
-    "haryanvihiphop"
+    {
+      "genreName": "desi hip hop",
+      "positioning": {
+        "top": 6488,
+        "left": 1056
+      },
+      "style": {
+        "color": "#ae8b0f",
+        "fontSize": "111%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b9c94b4e10a8e42716652ef0270e25b07a2e95d8",
+        "title": "e.g. Raga \"Rap Ka Mausam\"",
+        "trackId": "6C7cAEtIyaPbQC8IZFBlZp"
+      },
+      "elementId": "item123",
+      "href": "https://everynoise.com/engenremap-desihiphop.html"
+    },
+    {
+      "genreName": "haryanvi hip hop",
+      "positioning": {
+        "top": 8127,
+        "left": 990
+      },
+      "style": {
+        "color": "#ce7b05",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fa5bf5df434652b22953ab89eff9bcc6392a5a94",
+        "title": "e.g. Ndee Kundu \"Naam Tera\"",
+        "trackId": "4rmiJ39A6d9OIRrL3xGmaD"
+      },
+      "elementId": "item875",
+      "href": "https://everynoise.com/engenremap-haryanvihiphop.html"
+    }
   ]
 }

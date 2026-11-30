@@ -15,10 +15,62 @@
   },
   "elementId": "item32",
   "href": "https://everynoise.com/artistprofile.html?id=1XJ8rfsFPm5bld3nzlKiYD",
-  "id": "1XJ8rfsFPm5bld3nzlKiYD",
+  "spotifyId": "1XJ8rfsFPm5bld3nzlKiYD",
+  "itunesId": null,
   "genres": [
-    "gamecore",
-    "industrialblackmetal",
-    "instrumentaldeathmetal"
+    {
+      "genreName": "gamecore",
+      "positioning": {
+        "top": 4746,
+        "left": 734
+      },
+      "style": {
+        "color": "#a68b97",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a53583c52a6de100635449515deacefc34b0a453",
+        "title": "e.g. Joshua Morse \"Shop FUNKY Flights\"",
+        "trackId": "190WVA0VoDoVVmavzcEJXd"
+      },
+      "elementId": "item4120",
+      "href": "https://everynoise.com/engenremap-gamecore.html"
+    },
+    {
+      "genreName": "industrial black metal",
+      "positioning": {
+        "top": 6517,
+        "left": 133
+      },
+      "style": {
+        "color": "#d34582",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ac46055589ed767cf30cffd560f2bd5d46b27f60",
+        "title": "e.g. Dødheimsgard \"Tankespinnerens Smerte\"",
+        "trackId": "30MySJq9LgkwyqOuMVCyvR"
+      },
+      "elementId": "item4981",
+      "href": "https://everynoise.com/engenremap-industrialblackmetal.html"
+    },
+    {
+      "genreName": "instrumental death metal",
+      "positioning": {
+        "top": 6456,
+        "left": 207
+      },
+      "style": {
+        "color": "#d159ca",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3fc27e24f320fb12e0b6dbd3070e3b574eb55ff4",
+        "title": "e.g. Conquering Dystopia \"Ashes of Lesser Men\"",
+        "trackId": "09F9ERsvgwC4Kel6f9VAX1"
+      },
+      "elementId": "item5384",
+      "href": "https://everynoise.com/engenremap-instrumentaldeathmetal.html"
+    }
   ]
 }

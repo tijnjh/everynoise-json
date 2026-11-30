@@ -15,9 +15,44 @@
   },
   "elementId": "item23",
   "href": "https://everynoise.com/artistprofile.html?id=2jgWys0fCJxVjc8zJjRuq6",
-  "id": "2jgWys0fCJxVjc8zJjRuq6",
+  "spotifyId": "2jgWys0fCJxVjc8zJjRuq6",
+  "itunesId": null,
   "genres": [
-    "scorecore",
-    "epicore"
+    {
+      "genreName": "scorecore",
+      "positioning": {
+        "top": 12560,
+        "left": 325
+      },
+      "style": {
+        "color": "#6496b6",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d07ad17740cf69119e7b45e42820e6f141f94df9",
+        "title": "e.g. Brian Tyler \"Formula 1 Theme\"",
+        "trackId": "5r7egnfTIQjaKSGREhIky9"
+      },
+      "elementId": "item724",
+      "href": "https://everynoise.com/engenremap-scorecore.html"
+    },
+    {
+      "genreName": "epicore",
+      "positioning": {
+        "top": 8595,
+        "left": 319
+      },
+      "style": {
+        "color": "#8684c0",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b3b94d4c0ebfaa0b97b119d90eab979c878a0b17",
+        "title": "e.g. PostHaste Music \"Aurora\"",
+        "trackId": "5ZGjDiKbSGSdaFt3TPT15i"
+      },
+      "elementId": "item740",
+      "href": "https://everynoise.com/engenremap-epicore.html"
+    }
   ]
 }

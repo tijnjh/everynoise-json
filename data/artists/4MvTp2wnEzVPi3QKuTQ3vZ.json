@@ -15,10 +15,62 @@
   },
   "elementId": "item172",
   "href": "https://everynoise.com/artistprofile.html?id=4MvTp2wnEzVPi3QKuTQ3vZ",
-  "id": "4MvTp2wnEzVPi3QKuTQ3vZ",
+  "spotifyId": "4MvTp2wnEzVPi3QKuTQ3vZ",
+  "itunesId": null,
   "genres": [
-    "czechrock",
-    "synthprog",
-    "brnoindie"
+    {
+      "genreName": "czech rock",
+      "positioning": {
+        "top": 9856,
+        "left": 573
+      },
+      "style": {
+        "color": "#aa7a10",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7125724b4d260322a87993956f0f55e3efd25e8c",
+        "title": "e.g. Vitacit \"Dragon\"",
+        "trackId": "4Q9JQC7KZl1UIwIu8msEaf"
+      },
+      "elementId": "item1026",
+      "href": "https://everynoise.com/engenremap-czechrock.html"
+    },
+    {
+      "genreName": "synth prog",
+      "positioning": {
+        "top": 12734,
+        "left": 429
+      },
+      "style": {
+        "color": "#898467",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5f45f241f0b9671a37570002cb65aae7f2e9e69b",
+        "title": "e.g. Neuschwanstein \"Loafer Jack\"",
+        "trackId": "4XLBJiWoGg6BZhQsVAVHRp"
+      },
+      "elementId": "item3486",
+      "href": "https://everynoise.com/engenremap-synthprog.html"
+    },
+    {
+      "genreName": "brno indie",
+      "positioning": {
+        "top": 12265,
+        "left": 604
+      },
+      "style": {
+        "color": "#9a8221",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4a4f6390d38a893364268b956878a63bf7301a76",
+        "title": "e.g. Kvety \"My děti ze stanice Bullerbyn\"",
+        "trackId": "2KmoVQYhpkOOLSmiJ6CeYr"
+      },
+      "elementId": "item5293",
+      "href": "https://everynoise.com/engenremap-brnoindie.html"
+    }
   ]
 }

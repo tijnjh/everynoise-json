@@ -15,9 +15,44 @@
   },
   "elementId": "item139",
   "href": "https://everynoise.com/artistprofile.html?id=4lnihhIhtpWLpirF5zWDXZ",
-  "id": "4lnihhIhtpWLpirF5zWDXZ",
+  "spotifyId": "4lnihhIhtpWLpirF5zWDXZ",
+  "itunesId": null,
   "genres": [
-    "oldschoolthrash",
-    "birminghammetal"
+    {
+      "genreName": "old school thrash",
+      "positioning": {
+        "top": 10048,
+        "left": 238
+      },
+      "style": {
+        "color": "#e4443e",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a0c497784123f075a8a9997aa5d19d5008fa5e97",
+        "title": "e.g. Sadus \"Certain Death\"",
+        "trackId": "6K6bdBIpKj3pL0IrA4b1Kt"
+      },
+      "elementId": "item312",
+      "href": "https://everynoise.com/engenremap-oldschoolthrash.html"
+    },
+    {
+      "genreName": "birmingham metal",
+      "positioning": {
+        "top": 9920,
+        "left": 192
+      },
+      "style": {
+        "color": "#d14d4c",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/65f7a628ea029b7ca78825f3d050619f28fe043b",
+        "title": "e.g. Memoriam \"Undefeated\"",
+        "trackId": "3fh241Vermb9OusRhK8IEm"
+      },
+      "elementId": "item704",
+      "href": "https://everynoise.com/engenremap-birminghammetal.html"
+    }
   ]
 }

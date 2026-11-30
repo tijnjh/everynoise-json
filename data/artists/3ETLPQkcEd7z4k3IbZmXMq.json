@@ -15,10 +15,62 @@
   },
   "elementId": "item9",
   "href": "https://everynoise.com/artistprofile.html?id=3ETLPQkcEd7z4k3IbZmXMq",
-  "id": "3ETLPQkcEd7z4k3IbZmXMq",
+  "spotifyId": "3ETLPQkcEd7z4k3IbZmXMq",
+  "itunesId": 459710289,
   "genres": [
-    "alternativerb",
-    "ukcontemporaryrb",
-    "ukfunky"
+    {
+      "genreName": "alternative r&b",
+      "positioning": {
+        "top": 10520,
+        "left": 967
+      },
+      "style": {
+        "color": "#938e0f",
+        "fontSize": "111%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/46d659581011d901f8cd9a0870c6e3d46a39e603",
+        "title": "e.g. Mereba \"Sandstorm (feat. JID)\"",
+        "trackId": "1NlWBpNYAnFT7gMGyC0Y1M"
+      },
+      "elementId": "item115",
+      "href": "https://everynoise.com/engenremap-alternativerb.html"
+    },
+    {
+      "genreName": "uk contemporary r&b",
+      "positioning": {
+        "top": 9743,
+        "left": 870
+      },
+      "style": {
+        "color": "#88950c",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6a52d94723c825a92f1198a294694bcf304a2b16",
+        "title": "e.g. Jaz Karis \"THERAPY\"",
+        "trackId": "49Lbka7DlfHkooF7ZIkQl2"
+      },
+      "elementId": "item310",
+      "href": "https://everynoise.com/engenremap-ukcontemporaryrb.html"
+    },
+    {
+      "genreName": "uk funky",
+      "positioning": {
+        "top": 2586,
+        "left": 1077
+      },
+      "style": {
+        "color": "#b88937",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cfc31c9c4637f3e6bd6df0a4b28eb9e69a86ff12",
+        "title": "e.g. Donae'o \"Gone in the Morning - Tough Love Remix\"",
+        "trackId": "7A1QLTWvTFePwyXejTz41k"
+      },
+      "elementId": "item751",
+      "href": "https://everynoise.com/engenremap-ukfunky.html"
+    }
   ]
 }

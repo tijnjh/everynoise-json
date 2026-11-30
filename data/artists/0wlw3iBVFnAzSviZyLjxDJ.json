@@ -15,9 +15,44 @@
   },
   "elementId": "item207",
   "href": "https://everynoise.com/artistprofile.html?id=0wlw3iBVFnAzSviZyLjxDJ",
-  "id": "0wlw3iBVFnAzSviZyLjxDJ",
+  "spotifyId": "0wlw3iBVFnAzSviZyLjxDJ",
+  "itunesId": null,
   "genres": [
-    "musicadefondo",
-    "chileanindie"
+    {
+      "genreName": "musica de fondo",
+      "positioning": {
+        "top": 18878,
+        "left": 127
+      },
+      "style": {
+        "color": "#4370d0",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9eceba227fde7cffdb26a8e5eb5d87e22bf610d8",
+        "title": "e.g. Relajación: Por Rosa \"Brisa del Océano\"",
+        "trackId": "0V1e7A9XozoLItqebFm3K9"
+      },
+      "elementId": "item618",
+      "href": "https://everynoise.com/engenremap-musicadefondo.html"
+    },
+    {
+      "genreName": "chilean indie",
+      "positioning": {
+        "top": 8613,
+        "left": 650
+      },
+      "style": {
+        "color": "#998b2f",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8338e5ac34ad64bff3f03decc13c6aa7f18695e3",
+        "title": "e.g. Chini and The Technicians \"Arriba\"",
+        "trackId": "7o3kKOdoMX38izCcM4PdRQ"
+      },
+      "elementId": "item1625",
+      "href": "https://everynoise.com/engenremap-chileanindie.html"
+    }
   ]
 }

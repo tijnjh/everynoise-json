@@ -15,10 +15,62 @@
   },
   "elementId": "item29",
   "href": "https://everynoise.com/artistprofile.html?id=5cBHm2CXrbncYIDzrxF4Vi",
-  "id": "5cBHm2CXrbncYIDzrxF4Vi",
+  "spotifyId": "5cBHm2CXrbncYIDzrxF4Vi",
+  "itunesId": null,
   "genres": [
-    "swing",
-    "bigband",
-    "tinpanalley"
+    {
+      "genreName": "swing",
+      "positioning": {
+        "top": 19842,
+        "left": 925
+      },
+      "style": {
+        "color": "#4e884f",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fd100903c46606aa6e9340df85ef87bdb8dd8eeb",
+        "title": "e.g. Benny Goodman \"Sing, Sing, Sing\"",
+        "trackId": "61znp1Iy11bdJ2YAbwaqw7"
+      },
+      "elementId": "item478",
+      "href": "https://everynoise.com/engenremap-swing.html"
+    },
+    {
+      "genreName": "big band",
+      "positioning": {
+        "top": 19608,
+        "left": 935
+      },
+      "style": {
+        "color": "#5a7f6c",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8fe76bb3ca0b93d16e4654b2c39b43b7c4b44b70",
+        "title": "e.g. Tommy Dorsey Orchestra \"Swanee River\"",
+        "trackId": "54mhWzphzXhNi5dNaIh8KY"
+      },
+      "elementId": "item1735",
+      "href": "https://everynoise.com/engenremap-bigband.html"
+    },
+    {
+      "genreName": "tin pan alley",
+      "positioning": {
+        "top": 20193,
+        "left": 899
+      },
+      "style": {
+        "color": "#4e895f",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d58775ca9de41505c7a6d635e3be2c4a341effd4",
+        "title": "e.g. Cole Porter \"Anything Goes\"",
+        "trackId": "5P5hna4feu49qbRjIwyRom"
+      },
+      "elementId": "item2674",
+      "href": "https://everynoise.com/engenremap-tinpanalley.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item46",
   "href": "https://everynoise.com/artistprofile.html?id=7lVn1FFHM19DSCL6vHPVUD",
-  "id": "7lVn1FFHM19DSCL6vHPVUD",
+  "spotifyId": "7lVn1FFHM19DSCL6vHPVUD",
+  "itunesId": null,
   "genres": [
-    "brazilianmetal",
-    "brazilianprogressivemetal"
+    {
+      "genreName": "brazilian metal",
+      "positioning": {
+        "top": 8705,
+        "left": 244
+      },
+      "style": {
+        "color": "#e04e38",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c4c9cd256d1406a746cac9fd6baa36352a0e5628",
+        "title": "e.g. Korzus \"Truth\"",
+        "trackId": "4xeHISkMQjd0Rb91lBwXGV"
+      },
+      "elementId": "item1916",
+      "href": "https://everynoise.com/engenremap-brazilianmetal.html"
+    },
+    {
+      "genreName": "brazilian progressive metal",
+      "positioning": {
+        "top": 6555,
+        "left": 220
+      },
+      "style": {
+        "color": "#d26326",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d5e31c56621378aee7902a7caa880b7eadc0d23b",
+        "title": "e.g. Almah \"Breathe\"",
+        "trackId": "3F2IjIBuXUBu8R8rEFhYYH"
+      },
+      "elementId": "item2761",
+      "href": "https://everynoise.com/engenremap-brazilianprogressivemetal.html"
+    }
   ]
 }

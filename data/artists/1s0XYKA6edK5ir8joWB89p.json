@@ -15,9 +15,44 @@
   },
   "elementId": "item19",
   "href": "https://everynoise.com/artistprofile.html?id=1s0XYKA6edK5ir8joWB89p",
-  "id": "1s0XYKA6edK5ir8joWB89p",
+  "spotifyId": "1s0XYKA6edK5ir8joWB89p",
+  "itunesId": null,
   "genres": [
-    "cumbiaandinamexicana",
-    "musicacoahuilense"
+    {
+      "genreName": "cumbia andina mexicana",
+      "positioning": {
+        "top": 10208,
+        "left": 1021
+      },
+      "style": {
+        "color": "#a0950e",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/646abba0266d43652d913098dbfdb6a2d7933282",
+        "title": "e.g. Grupo Saya \"Cumbia Francesa\"",
+        "trackId": "6gcI2byXyIPQM2tFybviuo"
+      },
+      "elementId": "item1975",
+      "href": "https://everynoise.com/engenremap-cumbiaandinamexicana.html"
+    },
+    {
+      "genreName": "musica coahuilense",
+      "positioning": {
+        "top": 8939,
+        "left": 1108
+      },
+      "style": {
+        "color": "#b28d06",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fc96a1d07b61bedda8d9489a8d15877abad824e0",
+        "title": "e.g. Super Bandón Pobreza \"Luz y Agua\"",
+        "trackId": "0l3D32iEwV7CHBfB0yOSWn"
+      },
+      "elementId": "item2003",
+      "href": "https://everynoise.com/engenremap-musicacoahuilense.html"
+    }
   ]
 }

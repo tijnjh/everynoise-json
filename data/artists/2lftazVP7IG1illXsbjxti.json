@@ -15,9 +15,44 @@
   },
   "elementId": "item84",
   "href": "https://everynoise.com/artistprofile.html?id=2lftazVP7IG1illXsbjxti",
-  "id": "2lftazVP7IG1illXsbjxti",
+  "spotifyId": "2lftazVP7IG1illXsbjxti",
+  "itunesId": null,
   "genres": [
-    "environmental",
-    "water"
+    {
+      "genreName": "environmental",
+      "positioning": {
+        "top": 17154,
+        "left": 43
+      },
+      "style": {
+        "color": "#b000c8",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/97e27540c3030b12eb2a231dbaf186682ade7abd",
+        "title": "e.g. Forest FX \"Campfire Rain\"",
+        "trackId": "00dvgIjHF7R8OVfNTlEusF"
+      },
+      "elementId": "item445",
+      "href": "https://everynoise.com/engenremap-environmental.html"
+    },
+    {
+      "genreName": "water",
+      "positioning": {
+        "top": 17241,
+        "left": 22
+      },
+      "style": {
+        "color": "#b700cb",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2d02bec3ebde9ff3ae4f3932edc407309c306b9c",
+        "title": "e.g. Sea Bright Waves \"Timeless Ocean Serenade\"",
+        "trackId": "7yRChsISQZp3z58fm1HPS4"
+      },
+      "elementId": "item852",
+      "href": "https://everynoise.com/engenremap-water.html"
+    }
   ]
 }

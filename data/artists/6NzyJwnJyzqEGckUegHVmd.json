@@ -15,9 +15,44 @@
   },
   "elementId": "item42",
   "href": "https://everynoise.com/artistprofile.html?id=6NzyJwnJyzqEGckUegHVmd",
-  "id": "6NzyJwnJyzqEGckUegHVmd",
+  "spotifyId": "6NzyJwnJyzqEGckUegHVmd",
+  "itunesId": null,
   "genres": [
-    "indianfusion",
-    "puneindie"
+    {
+      "genreName": "indian fusion",
+      "positioning": {
+        "top": 12438,
+        "left": 756
+      },
+      "style": {
+        "color": "#9b8237",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/276321e3b6d515d9c9a634cedbde7ade824ce9d5",
+        "title": "e.g. Shadow and Light \"Raahein\"",
+        "trackId": "7CHGpAMZ4RuPXaZ0C811Ur"
+      },
+      "elementId": "item1921",
+      "href": "https://everynoise.com/engenremap-indianfusion.html"
+    },
+    {
+      "genreName": "pune indie",
+      "positioning": {
+        "top": 18206,
+        "left": 1099
+      },
+      "style": {
+        "color": "#12b5a6",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/eaa702168df1456d9485c2b08306807e0fa5cd31",
+        "title": "e.g. Kamakshi Khanna \"Naya\"",
+        "trackId": "4rk28ykwn5z7XGvKeh3QD8"
+      },
+      "elementId": "item4587",
+      "href": "https://everynoise.com/engenremap-puneindie.html"
+    }
   ]
 }

@@ -15,10 +15,62 @@
   },
   "elementId": "item73",
   "href": "https://everynoise.com/artistprofile.html?id=4lFCDNyiIImAICBmonhoEu",
-  "id": "4lFCDNyiIImAICBmonhoEu",
+  "spotifyId": "4lFCDNyiIImAICBmonhoEu",
+  "itunesId": null,
   "genres": [
-    "tontipop",
-    "spanishnoisepop",
-    "indieasturiana"
+    {
+      "genreName": "tontipop",
+      "positioning": {
+        "top": 5582,
+        "left": 551
+      },
+      "style": {
+        "color": "#b2841d",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/511d9e0ca8b9f79fda50bcafb80138a1b8e3f03b",
+        "title": "e.g. Confeti de Odio \"Viernes Siento Amor\"",
+        "trackId": "5RoHs6F9G5eH1kl488diEu"
+      },
+      "elementId": "item1288",
+      "href": "https://everynoise.com/engenremap-tontipop.html"
+    },
+    {
+      "genreName": "spanish noise pop",
+      "positioning": {
+        "top": 6506,
+        "left": 358
+      },
+      "style": {
+        "color": "#b87a4d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4c1cd5dac5c3c78853609d8ba80d2e12a3198185",
+        "title": "e.g. Futuro Terror \"Precipicio\"",
+        "trackId": "1O6fKxHKp0JWl5zcvnlPQK"
+      },
+      "elementId": "item3251",
+      "href": "https://everynoise.com/engenremap-spanishnoisepop.html"
+    },
+    {
+      "genreName": "indie asturiana",
+      "positioning": {
+        "top": 12660,
+        "left": 533
+      },
+      "style": {
+        "color": "#808f27",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b869375216850cc9a679abfe8f105281b1127972",
+        "title": "e.g. Pablo Und Destruktion \"Limonov, desde Asturias al Infierno\"",
+        "trackId": "7rS44hY6QPV2SeHdfoh6uU"
+      },
+      "elementId": "item5798",
+      "href": "https://everynoise.com/engenremap-indieasturiana.html"
+    }
   ]
 }

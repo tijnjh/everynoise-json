@@ -15,10 +15,62 @@
   },
   "elementId": "item123",
   "href": "https://everynoise.com/artistprofile.html?id=63EzBB0ZMTIvRhsLJiMJtB",
-  "id": "63EzBB0ZMTIvRhsLJiMJtB",
+  "spotifyId": "63EzBB0ZMTIvRhsLJiMJtB",
+  "itunesId": 476284213,
   "genres": [
-    "russianelectronic",
-    "russianexperimentalelectronic",
-    "abstractro"
+    {
+      "genreName": "russian electronic",
+      "positioning": {
+        "top": 3669,
+        "left": 925
+      },
+      "style": {
+        "color": "#a28fa0",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b7fc7032677a6676ac9a1b973bc2fd2a13269521",
+        "title": "e.g. Mujuice \"Юность\"",
+        "trackId": "2Aa9HGLRhBjgIywnAkiPaE"
+      },
+      "elementId": "item1505",
+      "href": "https://everynoise.com/engenremap-russianelectronic.html"
+    },
+    {
+      "genreName": "russian experimental electronic",
+      "positioning": {
+        "top": 6253,
+        "left": 839
+      },
+      "style": {
+        "color": "#a387ad",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b5836ddd5976f60aae88a283cd5d19f364fbcb3c",
+        "title": "e.g. Nocow \"Pozdno Vstal\"",
+        "trackId": "1pIW791HuAggCs9X9EfAQD"
+      },
+      "elementId": "item4843",
+      "href": "https://everynoise.com/engenremap-russianexperimentalelectronic.html"
+    },
+    {
+      "genreName": "abstractro",
+      "positioning": {
+        "top": 14524,
+        "left": 198
+      },
+      "style": {
+        "color": "#6e8db8",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/305bae0b13621b7be4a27c68a3cd981f3efae0d8",
+        "title": "e.g. Bitchin Bajas \"Amorpha\"",
+        "trackId": "3YR27cjoj0MJV1moSVdhJK"
+      },
+      "elementId": "item5575",
+      "href": "https://everynoise.com/engenremap-abstractro.html"
+    }
   ]
 }

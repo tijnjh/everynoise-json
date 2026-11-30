@@ -15,9 +15,44 @@
   },
   "elementId": "item33",
   "href": "https://everynoise.com/artistprofile.html?id=54YNxT02JdAApvFBhD8ea0",
-  "id": "54YNxT02JdAApvFBhD8ea0",
+  "spotifyId": "54YNxT02JdAApvFBhD8ea0",
+  "itunesId": null,
   "genres": [
-    "bigband",
-    "modernbigband"
+    {
+      "genreName": "big band",
+      "positioning": {
+        "top": 19608,
+        "left": 935
+      },
+      "style": {
+        "color": "#5a7f6c",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8fe76bb3ca0b93d16e4654b2c39b43b7c4b44b70",
+        "title": "e.g. Tommy Dorsey Orchestra \"Swanee River\"",
+        "trackId": "54mhWzphzXhNi5dNaIh8KY"
+      },
+      "elementId": "item1735",
+      "href": "https://everynoise.com/engenremap-bigband.html"
+    },
+    {
+      "genreName": "modern big band",
+      "positioning": {
+        "top": 15572,
+        "left": 700
+      },
+      "style": {
+        "color": "#51945d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d5d710780fb8befc712d68c96b332234df427502",
+        "title": "e.g. Alan Baylock Jazz Orchestra \"Torque\"",
+        "trackId": "1gfi4nhZ4SFmh0U9mFrmsi"
+      },
+      "elementId": "item4626",
+      "href": "https://everynoise.com/engenremap-modernbigband.html"
+    }
   ]
 }

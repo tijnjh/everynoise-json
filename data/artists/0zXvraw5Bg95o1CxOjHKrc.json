@@ -15,9 +15,44 @@
   },
   "elementId": "item39",
   "href": "https://everynoise.com/artistprofile.html?id=0zXvraw5Bg95o1CxOjHKrc",
-  "id": "0zXvraw5Bg95o1CxOjHKrc",
+  "spotifyId": "0zXvraw5Bg95o1CxOjHKrc",
+  "itunesId": null,
   "genres": [
-    "pianompb",
-    "brazilianmodernjazz"
+    {
+      "genreName": "piano mpb",
+      "positioning": {
+        "top": 17992,
+        "left": 779
+      },
+      "style": {
+        "color": "#599d9d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/648ea5bb5522dd0e1f88927375a2aa49e86a2ab9",
+        "title": "e.g. Gilson Peranzzetta \"Com Que Roupa\"",
+        "trackId": "5ZrKovXoraoca4V1JIq8dr"
+      },
+      "elementId": "item3522",
+      "href": "https://everynoise.com/engenremap-pianompb.html"
+    },
+    {
+      "genreName": "brazilian modern jazz",
+      "positioning": {
+        "top": 16452,
+        "left": 830
+      },
+      "style": {
+        "color": "#669882",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e76fd905729d21514bbda1aae0ce1ed1ffb56d9e",
+        "title": "e.g. Léa Freire \"Samba do Arvore\"",
+        "trackId": "7aMzdg7Nb0VokERapRMINL"
+      },
+      "elementId": "item3763",
+      "href": "https://everynoise.com/engenremap-brazilianmodernjazz.html"
+    }
   ]
 }

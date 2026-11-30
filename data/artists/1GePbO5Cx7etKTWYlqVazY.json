@@ -15,9 +15,44 @@
   },
   "elementId": "item85",
   "href": "https://everynoise.com/artistprofile.html?id=1GePbO5Cx7etKTWYlqVazY",
-  "id": "1GePbO5Cx7etKTWYlqVazY",
+  "spotifyId": "1GePbO5Cx7etKTWYlqVazY",
+  "itunesId": null,
   "genres": [
-    "canadianrock",
-    "saskatchewanindie"
+    {
+      "genreName": "canadian rock",
+      "positioning": {
+        "top": 6124,
+        "left": 400
+      },
+      "style": {
+        "color": "#c07413",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/57c64f81c911bcc5ab8bf5061c95f18e69f6b54d",
+        "title": "e.g. Headstones \"Tweeter And The Monkey Man\"",
+        "trackId": "5Q1kDli74zvXpNYFhQKrxU"
+      },
+      "elementId": "item326",
+      "href": "https://everynoise.com/engenremap-canadianrock.html"
+    },
+    {
+      "genreName": "saskatchewan indie",
+      "positioning": {
+        "top": 11906,
+        "left": 510
+      },
+      "style": {
+        "color": "#8d8c25",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/73f7db7d6693a9bbc75b0d4de6ca89eb767e790a",
+        "title": "e.g. Megan Nash \"Salted Salamanders\"",
+        "trackId": "0LnuhzoqW2KUnPYQsIVPao"
+      },
+      "elementId": "item1319",
+      "href": "https://everynoise.com/engenremap-saskatchewanindie.html"
+    }
   ]
 }

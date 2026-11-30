@@ -15,9 +15,44 @@
   },
   "elementId": "item81",
   "href": "https://everynoise.com/artistprofile.html?id=3nWP13odEZJX73aH4pVnQn",
-  "id": "3nWP13odEZJX73aH4pVnQn",
+  "spotifyId": "3nWP13odEZJX73aH4pVnQn",
+  "itunesId": null,
   "genres": [
-    "canadianmetal",
-    "mathcore"
+    {
+      "genreName": "canadian metal",
+      "positioning": {
+        "top": 8122,
+        "left": 232
+      },
+      "style": {
+        "color": "#da533e",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2a9701ee77a836a0e77310babdc7b3899dabd6a4",
+        "title": "e.g. Beyond Creation \"Omnipresent Perception\"",
+        "trackId": "37tmFNDLCoe1U9zfZqQ1Qf"
+      },
+      "elementId": "item606",
+      "href": "https://everynoise.com/engenremap-canadianmetal.html"
+    },
+    {
+      "genreName": "mathcore",
+      "positioning": {
+        "top": 10477,
+        "left": 181
+      },
+      "style": {
+        "color": "#dd4564",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/085980fbbd0da7b80fa370ddf6dfdce85f08e7af",
+        "title": "e.g. Black Matter Device \"Buckshot Mouthwash\"",
+        "trackId": "1QXMjcNWf8YJUK3p8HtEck"
+      },
+      "elementId": "item2042",
+      "href": "https://everynoise.com/engenremap-mathcore.html"
+    }
   ]
 }

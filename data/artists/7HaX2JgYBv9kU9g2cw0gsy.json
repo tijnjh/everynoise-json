@@ -15,9 +15,44 @@
   },
   "elementId": "item65",
   "href": "https://everynoise.com/artistprofile.html?id=7HaX2JgYBv9kU9g2cw0gsy",
-  "id": "7HaX2JgYBv9kU9g2cw0gsy",
+  "spotifyId": "7HaX2JgYBv9kU9g2cw0gsy",
+  "itunesId": null,
   "genres": [
-    "africanpercussion",
-    "burkinabetraditional"
+    {
+      "genreName": "african percussion",
+      "positioning": {
+        "top": 17400,
+        "left": 763
+      },
+      "style": {
+        "color": "#4c9fb2",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/57ca44919433aeb1ac0c0ab58ad1c3c3146d0280",
+        "title": "e.g. Koungbanan Conde Ensemble \"Kassa\"",
+        "trackId": "2TGKSbYXuEqulfA1ENlGnW"
+      },
+      "elementId": "item4438",
+      "href": "https://everynoise.com/engenremap-africanpercussion.html"
+    },
+    {
+      "genreName": "burkinabe traditional",
+      "positioning": {
+        "top": 15058,
+        "left": 1097
+      },
+      "style": {
+        "color": "#928847",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ea295e390e3646e332f35fc2ffd438fb60520259",
+        "title": "e.g. Les frères Coulibaly \"Boroto\"",
+        "trackId": "6von4jrpXXNb25tHIGVYeC"
+      },
+      "elementId": "item6215",
+      "href": "https://everynoise.com/engenremap-burkinabetraditional.html"
+    }
   ]
 }

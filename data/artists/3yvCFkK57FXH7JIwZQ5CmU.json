@@ -15,9 +15,44 @@
   },
   "elementId": "item72",
   "href": "https://everynoise.com/artistprofile.html?id=3yvCFkK57FXH7JIwZQ5CmU",
-  "id": "3yvCFkK57FXH7JIwZQ5CmU",
+  "spotifyId": "3yvCFkK57FXH7JIwZQ5CmU",
+  "itunesId": null,
   "genres": [
-    "melodicrap",
-    "canadianhiphop"
+    {
+      "genreName": "melodic rap",
+      "positioning": {
+        "top": 4726,
+        "left": 1060
+      },
+      "style": {
+        "color": "#979c02",
+        "fontSize": "119%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5375749526c97f47a4dd645ca575a107c3423c13",
+        "title": "e.g. Rich The Kid \"Plug Walk\"",
+        "trackId": "1ZAyjvIk9YiD76yYy0TEG6"
+      },
+      "elementId": "item34",
+      "href": "https://everynoise.com/engenremap-melodicrap.html"
+    },
+    {
+      "genreName": "canadian hip hop",
+      "positioning": {
+        "top": 8790,
+        "left": 1026
+      },
+      "style": {
+        "color": "#9c8f06",
+        "fontSize": "115%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cbf610556381f840a007e22c3464c49101f0e41c",
+        "title": "e.g. Puffy L'z \"Have It\"",
+        "trackId": "5y4h7197GyNQDn9yMaUbCH"
+      },
+      "elementId": "item56",
+      "href": "https://everynoise.com/engenremap-canadianhiphop.html"
+    }
   ]
 }

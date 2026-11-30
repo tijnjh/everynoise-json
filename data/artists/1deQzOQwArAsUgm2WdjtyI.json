@@ -15,9 +15,44 @@
   },
   "elementId": "item1",
   "href": "https://everynoise.com/artistprofile.html?id=1deQzOQwArAsUgm2WdjtyI",
-  "id": "1deQzOQwArAsUgm2WdjtyI",
+  "spotifyId": "1deQzOQwArAsUgm2WdjtyI",
+  "itunesId": 1206974063,
   "genres": [
-    "nepaliindie",
-    "tibetanpop"
+    {
+      "genreName": "nepali indie",
+      "positioning": {
+        "top": 9586,
+        "left": 700
+      },
+      "style": {
+        "color": "#8a9019",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d165ef9dfc8a37e899b4224e781166aabc82ee19",
+        "title": "e.g. The Uglyz \"Aaudai Jaadai (Timro Nyano)\"",
+        "trackId": "3JSbiTyBHJhOFIakoCNLZr"
+      },
+      "elementId": "item2301",
+      "href": "https://everynoise.com/engenremap-nepaliindie.html"
+    },
+    {
+      "genreName": "tibetan pop",
+      "positioning": {
+        "top": 14217,
+        "left": 808
+      },
+      "style": {
+        "color": "#5f981d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/20fba6a31888f83a4c2eab4867a000be5f07ca6a",
+        "title": "e.g. Pemsi \"Maa (Mother)\"",
+        "trackId": "2BLaoQzKyiwKLnxyuubD4W"
+      },
+      "elementId": "item3088",
+      "href": "https://everynoise.com/engenremap-tibetanpop.html"
+    }
   ]
 }

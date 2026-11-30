@@ -15,10 +15,62 @@
   },
   "elementId": "item8",
   "href": "https://everynoise.com/artistprofile.html?id=2beRN3D0I38WBoTqrUTgjZ",
-  "id": "2beRN3D0I38WBoTqrUTgjZ",
+  "spotifyId": "2beRN3D0I38WBoTqrUTgjZ",
+  "itunesId": 199147071,
   "genres": [
-    "frenchjazz",
-    "arabicjazz",
-    "arabfolk"
+    {
+      "genreName": "french jazz",
+      "positioning": {
+        "top": 18732,
+        "left": 971
+      },
+      "style": {
+        "color": "#589093",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c9f76f6ed608c9f36d84afd646001191257463e6",
+        "title": "e.g. Laurent De Wilde \"Easy come easy go - Edit\"",
+        "trackId": "0TPnEGIdWuqnW85mIVqoie"
+      },
+      "elementId": "item1822",
+      "href": "https://everynoise.com/engenremap-frenchjazz.html"
+    },
+    {
+      "genreName": "arabic jazz",
+      "positioning": {
+        "top": 15705,
+        "left": 726
+      },
+      "style": {
+        "color": "#659889",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f26de524a21fdbb7fb75ad7f86f3194268bc10ea",
+        "title": "e.g. Le Trio Joubran \"Masâr\"",
+        "trackId": "5FU96SFEwMyiKnLsPhoNuh"
+      },
+      "elementId": "item2699",
+      "href": "https://everynoise.com/engenremap-arabicjazz.html"
+    },
+    {
+      "genreName": "arab folk",
+      "positioning": {
+        "top": 18757,
+        "left": 618
+      },
+      "style": {
+        "color": "#529c75",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b1bdeaa37d8ae165fb8fd2939b8e9836e97ba660",
+        "title": "e.g. Munir Bashir \"Taqsîm en maqâm : Nahawand-kabîr\"",
+        "trackId": "6UWZUL60UVWXE2CwbntY7B"
+      },
+      "elementId": "item2765",
+      "href": "https://everynoise.com/engenremap-arabfolk.html"
+    }
   ]
 }

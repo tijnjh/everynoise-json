@@ -15,9 +15,44 @@
   },
   "elementId": "item9",
   "href": "https://everynoise.com/artistprofile.html?id=33v1e0a3iVU2BBzW3orMrN",
-  "id": "33v1e0a3iVU2BBzW3orMrN",
+  "spotifyId": "33v1e0a3iVU2BBzW3orMrN",
+  "itunesId": null,
   "genres": [
-    "chansonvirale",
-    "rapliegeois"
+    {
+      "genreName": "chanson virale",
+      "positioning": {
+        "top": 8446,
+        "left": 1004
+      },
+      "style": {
+        "color": "#a98518",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ddf9494d4ba1e057c92352acc5fea254a484614e",
+        "title": "e.g. Norman \"Luigi clash Mario\"",
+        "trackId": "1niYoMgdjG7t6eRT3RqtXC"
+      },
+      "elementId": "item2543",
+      "href": "https://everynoise.com/engenremap-chansonvirale.html"
+    },
+    {
+      "genreName": "rap liegeois",
+      "positioning": {
+        "top": 10469,
+        "left": 1077
+      },
+      "style": {
+        "color": "#8c940e",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2e778bb9ddcd50992339890b5a9e55eadfe186bd",
+        "title": "e.g. Moji x Sboy \"Ma go\"",
+        "trackId": "3wgh0Pnf9nI0WY0ayMhEdJ"
+      },
+      "elementId": "item2940",
+      "href": "https://everynoise.com/engenremap-rapliegeois.html"
+    }
   ]
 }

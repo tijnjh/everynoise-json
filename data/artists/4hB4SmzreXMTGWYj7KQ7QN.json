@@ -15,9 +15,44 @@
   },
   "elementId": "item8",
   "href": "https://everynoise.com/artistprofile.html?id=4hB4SmzreXMTGWYj7KQ7QN",
-  "id": "4hB4SmzreXMTGWYj7KQ7QN",
+  "spotifyId": "4hB4SmzreXMTGWYj7KQ7QN",
+  "itunesId": null,
   "genres": [
-    "barbadianpop",
-    "reggaefusion"
+    {
+      "genreName": "barbadian pop",
+      "positioning": {
+        "top": 3214,
+        "left": 967
+      },
+      "style": {
+        "color": "#ba860c",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4867c966b9507afb13c4653a0f7ee4a08999f774",
+        "title": "e.g. Edwin Yearwood \"Pump Me Up\"",
+        "trackId": "1kECybNJcegrM4LARvQYVh"
+      },
+      "elementId": "item246",
+      "href": "https://everynoise.com/engenremap-barbadianpop.html"
+    },
+    {
+      "genreName": "reggae fusion",
+      "positioning": {
+        "top": 10020,
+        "left": 1090
+      },
+      "style": {
+        "color": "#b28605",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/eb1302e4ee382e29bd9b3bb053ba05fd8f0831b1",
+        "title": "e.g. Bounty Killer \"Slow Motion\"",
+        "trackId": "61sacjOcCfP3tlOa1INCKz"
+      },
+      "elementId": "item285",
+      "href": "https://everynoise.com/engenremap-reggaefusion.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item18",
   "href": "https://everynoise.com/artistprofile.html?id=08aFPvLuNioTMnz2DcNMvg",
-  "id": "08aFPvLuNioTMnz2DcNMvg",
+  "spotifyId": "08aFPvLuNioTMnz2DcNMvg",
+  "itunesId": null,
   "genres": [
-    "brazilianblues",
-    "rockcaipira"
+    {
+      "genreName": "brazilian blues",
+      "positioning": {
+        "top": 10246,
+        "left": 689
+      },
+      "style": {
+        "color": "#ac7d28",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/90f1397d4bfea1611edc6f770c252aeb87078d58",
+        "title": "e.g. Blues Etílicos \"Puro Malte\"",
+        "trackId": "0HXa4mx50KFN7aSfTGsff1"
+      },
+      "elementId": "item4339",
+      "href": "https://everynoise.com/engenremap-brazilianblues.html"
+    },
+    {
+      "genreName": "rock caipira",
+      "positioning": {
+        "top": 8509,
+        "left": 551
+      },
+      "style": {
+        "color": "#bb791c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/68f317f8230b308a4e00b2b68cac380def9f8c4a",
+        "title": "e.g. Hillbilly Rawhide \"O Enxofre e a Cachaça\"",
+        "trackId": "6a2wEyecNdSGVVdUcYUZ86"
+      },
+      "elementId": "item5188",
+      "href": "https://everynoise.com/engenremap-rockcaipira.html"
+    }
   ]
 }

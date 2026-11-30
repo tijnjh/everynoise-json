@@ -15,9 +15,44 @@
   },
   "elementId": "item91",
   "href": "https://everynoise.com/artistprofile.html?id=3C31NeKssyzj7kpTKduLSZ",
-  "id": "3C31NeKssyzj7kpTKduLSZ",
+  "spotifyId": "3C31NeKssyzj7kpTKduLSZ",
+  "itunesId": null,
   "genres": [
-    "vintageswedishpop",
-    "dragspel"
+    {
+      "genreName": "vintage swedish pop",
+      "positioning": {
+        "top": 17108,
+        "left": 854
+      },
+      "style": {
+        "color": "#659015",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3b1906b1c16978c0369e285b67861557a1542c01",
+        "title": "e.g. Bertil Boo \"Violer till mor\"",
+        "trackId": "7gl7izWukORFBHMskrBLzt"
+      },
+      "elementId": "item3364",
+      "href": "https://everynoise.com/engenremap-vintageswedishpop.html"
+    },
+    {
+      "genreName": "dragspel",
+      "positioning": {
+        "top": 15171,
+        "left": 813
+      },
+      "style": {
+        "color": "#6a9a6b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e4c1505ccdee3d77f6f7b543f48da80b5594dc61",
+        "title": "e.g. Bröderna Lindqvist \"Wiggen\"",
+        "trackId": "3S1ArGTrdkAPsFDU8xeqrO"
+      },
+      "elementId": "item5574",
+      "href": "https://everynoise.com/engenremap-dragspel.html"
+    }
   ]
 }

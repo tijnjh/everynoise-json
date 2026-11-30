@@ -15,9 +15,44 @@
   },
   "elementId": "item27",
   "href": "https://everynoise.com/artistprofile.html?id=1MRFkxDxTMqNTZJSWgW7VL",
-  "id": "1MRFkxDxTMqNTZJSWgW7VL",
+  "spotifyId": "1MRFkxDxTMqNTZJSWgW7VL",
+  "itunesId": null,
   "genres": [
-    "classicgirlgroup",
-    "rhythmandblues"
+    {
+      "genreName": "classic girl group",
+      "positioning": {
+        "top": 14095,
+        "left": 703
+      },
+      "style": {
+        "color": "#8e7e05",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5bc1034ab040f4abe664edf9446c7642bf8d3e73",
+        "title": "e.g. The Crystals \"Then He Kissed Me\"",
+        "trackId": "7jeOETwLUP84mPQzxlD5nh"
+      },
+      "elementId": "item1043",
+      "href": "https://everynoise.com/engenremap-classicgirlgroup.html"
+    },
+    {
+      "genreName": "rhythm and blues",
+      "positioning": {
+        "top": 16335,
+        "left": 854
+      },
+      "style": {
+        "color": "#797f0a",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8120af5f5f7f3c9da2d053342f101c184499545d",
+        "title": "e.g. Clyde McPhatter \"A Lover's Question\"",
+        "trackId": "6HBgCYResmsdmOufyHVoNB"
+      },
+      "elementId": "item1528",
+      "href": "https://everynoise.com/engenremap-rhythmandblues.html"
+    }
   ]
 }

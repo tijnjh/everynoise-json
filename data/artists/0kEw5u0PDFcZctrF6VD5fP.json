@@ -15,9 +15,44 @@
   },
   "elementId": "item16",
   "href": "https://everynoise.com/artistprofile.html?id=0kEw5u0PDFcZctrF6VD5fP",
-  "id": "0kEw5u0PDFcZctrF6VD5fP",
+  "spotifyId": "0kEw5u0PDFcZctrF6VD5fP",
+  "itunesId": null,
   "genres": [
-    "northdakotaindie",
-    "minnesotametal"
+    {
+      "genreName": "north dakota indie",
+      "positioning": {
+        "top": 13824,
+        "left": 499
+      },
+      "style": {
+        "color": "#808b32",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/33d7811f0da0794cf3dac26923648b097f2a56d8",
+        "title": "e.g. Swing Low \"Back and to the Left\"",
+        "trackId": "7mQ3EgLiAubmRrF4JSeF2Y"
+      },
+      "elementId": "item4280",
+      "href": "https://everynoise.com/engenremap-northdakotaindie.html"
+    },
+    {
+      "genreName": "minnesota metal",
+      "positioning": {
+        "top": 8589,
+        "left": 154
+      },
+      "style": {
+        "color": "#d64f74",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ae8ab95b166681523bea9d50d5640da20e1bc96c",
+        "title": "e.g. Sentenced 2 Die \"Desecrated Tombstones\"",
+        "trackId": "5tAPrkNPCWrUSd7NwwOjA3"
+      },
+      "elementId": "item5720",
+      "href": "https://everynoise.com/engenremap-minnesotametal.html"
+    }
   ]
 }

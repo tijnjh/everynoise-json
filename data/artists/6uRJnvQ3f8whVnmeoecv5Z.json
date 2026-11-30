@@ -15,11 +15,80 @@
   },
   "elementId": "item10",
   "href": "https://everynoise.com/artistprofile.html?id=6uRJnvQ3f8whVnmeoecv5Z",
-  "id": "6uRJnvQ3f8whVnmeoecv5Z",
+  "spotifyId": "6uRJnvQ3f8whVnmeoecv5Z",
+  "itunesId": 579853,
   "genres": [
-    "classical",
-    "orchestra",
-    "classicalperformance",
-    "germanorchestra"
+    {
+      "genreName": "classical",
+      "positioning": {
+        "top": 21730,
+        "left": 380
+      },
+      "style": {
+        "color": "#24a193",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/13025c200f29b51f981e9821274b18090cd7d2d0",
+        "title": "e.g. Richard Strauss \"Morgen, Op. 27 No. 4 (Arr. Reger for Piano)\"",
+        "trackId": "1YHB1xwXPgCkuGjQ0prNdb"
+      },
+      "elementId": "item151",
+      "href": "https://everynoise.com/engenremap-classical.html"
+    },
+    {
+      "genreName": "orchestra",
+      "positioning": {
+        "top": 19871,
+        "left": 227
+      },
+      "style": {
+        "color": "#38989f",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a6c28591834f8bc48d9dfb84e07ba3e383a892d5",
+        "title": "e.g. Staatskapelle Dresden \"Tristan und Isolde, WWV 90: Prelude\"",
+        "trackId": "6OY34zgO90pHfk4g54zIHr"
+      },
+      "elementId": "item2177",
+      "href": "https://everynoise.com/engenremap-orchestra.html"
+    },
+    {
+      "genreName": "classical performance",
+      "positioning": {
+        "top": 21596,
+        "left": 362
+      },
+      "style": {
+        "color": "#279a7d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e64ae1b6e789c754036bfd2db6630fe93250b688",
+        "title": "e.g. René Jacobs \"Le Nozze di Figaro, K. 492: Sinfonia\"",
+        "trackId": "4rjnWmrSRqXVkFWdKMG3pV"
+      },
+      "elementId": "item2340",
+      "href": "https://everynoise.com/engenremap-classicalperformance.html"
+    },
+    {
+      "genreName": "german orchestra",
+      "positioning": {
+        "top": 21608,
+        "left": 291
+      },
+      "style": {
+        "color": "#2f9689",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/77371c1d13d69b23f21cbbcdb551892974487fc9",
+        "title": "e.g. Gewandhausorchester \"Symphony No. 9 in D Minor, Op. 125 \"Choral\": III. Adagio molto e cantabile\"",
+        "trackId": "69nDKRbYZLGNEkPhImEVGB"
+      },
+      "elementId": "item5287",
+      "href": "https://everynoise.com/engenremap-germanorchestra.html"
+    }
   ]
 }

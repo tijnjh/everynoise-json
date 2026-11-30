@@ -15,9 +15,44 @@
   },
   "elementId": "item110",
   "href": "https://everynoise.com/artistprofile.html?id=6TIqcrESTRogV53SJnOib6",
-  "id": "6TIqcrESTRogV53SJnOib6",
+  "spotifyId": "6TIqcrESTRogV53SJnOib6",
+  "itunesId": null,
   "genres": [
-    "brazilianthrashmetal",
-    "rockcampineiro"
+    {
+      "genreName": "brazilian thrash metal",
+      "positioning": {
+        "top": 10036,
+        "left": 268
+      },
+      "style": {
+        "color": "#ea413e",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/56520de853d7042a174ce23f7a80107c07bf6601",
+        "title": "e.g. Flageladör \"Nas Minhas Veias Corre Fogo\"",
+        "trackId": "62ScmRYVjE0sdaavz6ArdC"
+      },
+      "elementId": "item2659",
+      "href": "https://everynoise.com/engenremap-brazilianthrashmetal.html"
+    },
+    {
+      "genreName": "rock campineiro",
+      "positioning": {
+        "top": 8571,
+        "left": 443
+      },
+      "style": {
+        "color": "#cc6528",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/aeeeb68797541cc459028b872c4838b70a9dd474",
+        "title": "e.g. Francisco, el Hombre \"Triste, Louca ou Má\"",
+        "trackId": "5wMrWkvLD4TnTFwclqgjo6"
+      },
+      "elementId": "item4726",
+      "href": "https://everynoise.com/engenremap-rockcampineiro.html"
+    }
   ]
 }

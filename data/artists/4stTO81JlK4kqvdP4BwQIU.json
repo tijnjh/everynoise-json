@@ -15,9 +15,44 @@
   },
   "elementId": "item132",
   "href": "https://everynoise.com/artistprofile.html?id=4stTO81JlK4kqvdP4BwQIU",
-  "id": "4stTO81JlK4kqvdP4BwQIU",
+  "spotifyId": "4stTO81JlK4kqvdP4BwQIU",
+  "itunesId": null,
   "genres": [
-    "musicaandina",
-    "andeanflute"
+    {
+      "genreName": "musica andina",
+      "positioning": {
+        "top": 15285,
+        "left": 929
+      },
+      "style": {
+        "color": "#759438",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/42263de837e848d832d010b2c98457c09427bf3e",
+        "title": "e.g. Mallku De Los Andes \"Flor Hermosa\"",
+        "trackId": "0zXR77X03NKuehNjDpiPxm"
+      },
+      "elementId": "item1842",
+      "href": "https://everynoise.com/engenremap-musicaandina.html"
+    },
+    {
+      "genreName": "andean flute",
+      "positioning": {
+        "top": 12675,
+        "left": 724
+      },
+      "style": {
+        "color": "#83985a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2fb3d821ce53ce1f7d7b9d207ed2ca101c490370",
+        "title": "e.g. Alosaka \"Camino Al Sol\"",
+        "trackId": "3dvGbAVn8gRBYxmpwyUHlL"
+      },
+      "elementId": "item3134",
+      "href": "https://everynoise.com/engenremap-andeanflute.html"
+    }
   ]
 }

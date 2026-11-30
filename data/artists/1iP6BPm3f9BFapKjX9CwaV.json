@@ -15,9 +15,44 @@
   },
   "elementId": "item208",
   "href": "https://everynoise.com/artistprofile.html?id=1iP6BPm3f9BFapKjX9CwaV",
-  "id": "1iP6BPm3f9BFapKjX9CwaV",
+  "spotifyId": "1iP6BPm3f9BFapKjX9CwaV",
+  "itunesId": null,
   "genres": [
-    "popurbaine",
-    "rapantillais"
+    {
+      "genreName": "pop urbaine",
+      "positioning": {
+        "top": 9076,
+        "left": 1092
+      },
+      "style": {
+        "color": "#ab9003",
+        "fontSize": "115%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d1f8288c1c6a5b26d3cbcb31c1718837757d88e1",
+        "title": "e.g. Niro \"Qui sait ? (feat. ElGrandeToto)\"",
+        "trackId": "3ejjmzEsUfObGdmmQRVmM2"
+      },
+      "elementId": "item64",
+      "href": "https://everynoise.com/engenremap-popurbaine.html"
+    },
+    {
+      "genreName": "rap antillais",
+      "positioning": {
+        "top": 10283,
+        "left": 1045
+      },
+      "style": {
+        "color": "#a99106",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/40598f58b5595db124f41f9d84bd993a8e774f54",
+        "title": "e.g. Nicy \"Avion de chasse\"",
+        "trackId": "0i2vnCgiNdflHjUx0JARaV"
+      },
+      "elementId": "item2146",
+      "href": "https://everynoise.com/engenremap-rapantillais.html"
+    }
   ]
 }

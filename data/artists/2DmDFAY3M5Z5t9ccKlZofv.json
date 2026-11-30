@@ -15,10 +15,62 @@
   },
   "elementId": "item19",
   "href": "https://everynoise.com/artistprofile.html?id=2DmDFAY3M5Z5t9ccKlZofv",
-  "id": "2DmDFAY3M5Z5t9ccKlZofv",
+  "spotifyId": "2DmDFAY3M5Z5t9ccKlZofv",
+  "itunesId": null,
   "genres": [
-    "carimbo",
-    "musicapopularamazonense",
-    "novamusicaamazonense"
+    {
+      "genreName": "carimbo",
+      "positioning": {
+        "top": 7780,
+        "left": 858
+      },
+      "style": {
+        "color": "#ba840c",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/efe3fcb99f8d317795583dc9d0143bd9b7050780",
+        "title": "e.g. Pinduca \"Carimbó do Macaco\"",
+        "trackId": "0pU9KMEInr06KgVLTcsRRv"
+      },
+      "elementId": "item2738",
+      "href": "https://everynoise.com/engenremap-carimbo.html"
+    },
+    {
+      "genreName": "musica popular amazonense",
+      "positioning": {
+        "top": 11017,
+        "left": 899
+      },
+      "style": {
+        "color": "#ab880e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ba51d045be2f44675bae42ba2ea9b553b0f292a2",
+        "title": "e.g. Tucumanus \"Churrasco de Gato\"",
+        "trackId": "4sViTnUYU9BoAxIrhTDyNN"
+      },
+      "elementId": "item3705",
+      "href": "https://everynoise.com/engenremap-musicapopularamazonense.html"
+    },
+    {
+      "genreName": "nova musica amazonense",
+      "positioning": {
+        "top": 8638,
+        "left": 549
+      },
+      "style": {
+        "color": "#a78519",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b22bfc92572fab6950fc2029b662aa724a5b5c4f",
+        "title": "e.g. Casa de Caba \"Cílio\"",
+        "trackId": "0FpsZQxXf3aXVHZyQicYsZ"
+      },
+      "elementId": "item4997",
+      "href": "https://everynoise.com/engenremap-novamusicaamazonense.html"
+    }
   ]
 }

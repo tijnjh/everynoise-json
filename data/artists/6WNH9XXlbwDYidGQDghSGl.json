@@ -15,9 +15,44 @@
   },
   "elementId": "item188",
   "href": "https://everynoise.com/artistprofile.html?id=6WNH9XXlbwDYidGQDghSGl",
-  "id": "6WNH9XXlbwDYidGQDghSGl",
+  "spotifyId": "6WNH9XXlbwDYidGQDghSGl",
+  "itunesId": null,
   "genres": [
-    "classicsierreno",
-    "musicasudcaliforniana"
+    {
+      "genreName": "classic sierreno",
+      "positioning": {
+        "top": 13615,
+        "left": 1060
+      },
+      "style": {
+        "color": "#978d02",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5c9d74e00cfdf23ed4632137de2691014197fd39",
+        "title": "e.g. Los Nuevos de Sinaloa \"Jardin Olvidado\"",
+        "trackId": "7aOzAKV1A7auw4S5cDHpsS"
+      },
+      "elementId": "item1271",
+      "href": "https://everynoise.com/engenremap-classicsierreno.html"
+    },
+    {
+      "genreName": "musica sudcaliforniana",
+      "positioning": {
+        "top": 13709,
+        "left": 1000
+      },
+      "style": {
+        "color": "#989101",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/367c244c0c84e8d2aadb1f95688cfa68f72fa9d0",
+        "title": "e.g. Los Hijos De La Paz \"Mi Clave es el R\"",
+        "trackId": "5zlV6H8qOba36HINkll8NS"
+      },
+      "elementId": "item3036",
+      "href": "https://everynoise.com/engenremap-musicasudcaliforniana.html"
+    }
   ]
 }

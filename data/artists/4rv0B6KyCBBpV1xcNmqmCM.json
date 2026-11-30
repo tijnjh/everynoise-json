@@ -15,9 +15,44 @@
   },
   "elementId": "item144",
   "href": "https://everynoise.com/artistprofile.html?id=4rv0B6KyCBBpV1xcNmqmCM",
-  "id": "4rv0B6KyCBBpV1xcNmqmCM",
+  "spotifyId": "4rv0B6KyCBBpV1xcNmqmCM",
+  "itunesId": null,
   "genres": [
-    "ukpostpunk",
-    "britishexperimental"
+    {
+      "genreName": "uk post-punk",
+      "positioning": {
+        "top": 8013,
+        "left": 490
+      },
+      "style": {
+        "color": "#b86946",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1a024b6c942ed5535bbdfb2ec076fd40a16968b6",
+        "title": "e.g. Magazine \"Shot By Both Sides\"",
+        "trackId": "5i4S9xNkkBw1lE5Rtr5SeB"
+      },
+      "elementId": "item386",
+      "href": "https://everynoise.com/engenremap-ukpostpunk.html"
+    },
+    {
+      "genreName": "british experimental",
+      "positioning": {
+        "top": 13158,
+        "left": 503
+      },
+      "style": {
+        "color": "#7e7496",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c617d7c4e5b3e66570dd20a46751ad518bebaa59",
+        "title": "e.g. Coil \"Tattooed Man - Remastered\"",
+        "trackId": "6YMkdLrYm6jyOn6xq6GqgY"
+      },
+      "elementId": "item3883",
+      "href": "https://everynoise.com/engenremap-britishexperimental.html"
+    }
   ]
 }

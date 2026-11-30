@@ -15,9 +15,44 @@
   },
   "elementId": "item79",
   "href": "https://everynoise.com/artistprofile.html?id=3hb2rYbbTMlvmd42CCH3kJ",
-  "id": "3hb2rYbbTMlvmd42CCH3kJ",
+  "spotifyId": "3hb2rYbbTMlvmd42CCH3kJ",
+  "itunesId": null,
   "genres": [
-    "choral",
-    "classicalsaxophone"
+    {
+      "genreName": "choral",
+      "positioning": {
+        "top": 21864,
+        "left": 147
+      },
+      "style": {
+        "color": "#219f4d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e233d69c5322017aebc4ddcde71260446b41e6d5",
+        "title": "e.g. Stile Antico \"Retire My Soul\"",
+        "trackId": "3Exm7AbsGA7TLRvTjSrnxI"
+      },
+      "elementId": "item2944",
+      "href": "https://everynoise.com/engenremap-choral.html"
+    },
+    {
+      "genreName": "classical saxophone",
+      "positioning": {
+        "top": 20427,
+        "left": 358
+      },
+      "style": {
+        "color": "#2ba8b1",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6bd746429a23147c3b1194d796334b9c0ca613e4",
+        "title": "e.g. Timothy McAllister \"Three Letter Word (Version for Saxophone & Piano)\"",
+        "trackId": "5aHvSkZThDkPJi2tGnl2Jg"
+      },
+      "elementId": "item4987",
+      "href": "https://everynoise.com/engenremap-classicalsaxophone.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item300",
   "href": "https://everynoise.com/artistprofile.html?id=4Ck8TQHS7YHz4ql7WbAwFY",
-  "id": "4Ck8TQHS7YHz4ql7WbAwFY",
+  "spotifyId": "4Ck8TQHS7YHz4ql7WbAwFY",
+  "itunesId": null,
   "genres": [
-    "whitenoise",
-    "binaural"
+    {
+      "genreName": "white noise",
+      "positioning": {
+        "top": 17985,
+        "left": 0
+      },
+      "style": {
+        "color": "#6e00c7",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/33a9df76283fb2b0ef8a43cdb5acd77b3cd8f803",
+        "title": "e.g. Fizzonaut \"Scandinavian Air\"",
+        "trackId": "7c0H5pm4XvkhYyyxk4Ifm3"
+      },
+      "elementId": "item189",
+      "href": "https://everynoise.com/engenremap-whitenoise.html"
+    },
+    {
+      "genreName": "binaural",
+      "positioning": {
+        "top": 18352,
+        "left": 104
+      },
+      "style": {
+        "color": "#375bcf",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2f9bfa55c90e399865577c6706a961b00d1dfc99",
+        "title": "e.g. Hidden in Sound \"Zeit ist Gold - Alpha Sinus 87Hz - 94Hz\"",
+        "trackId": "0pcQFGXlymeolv47TfIzn7"
+      },
+      "elementId": "item396",
+      "href": "https://everynoise.com/engenremap-binaural.html"
+    }
   ]
 }

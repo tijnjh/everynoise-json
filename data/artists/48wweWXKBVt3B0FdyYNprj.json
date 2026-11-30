@@ -15,9 +15,44 @@
   },
   "elementId": "item42",
   "href": "https://everynoise.com/artistprofile.html?id=48wweWXKBVt3B0FdyYNprj",
-  "id": "48wweWXKBVt3B0FdyYNprj",
+  "spotifyId": "48wweWXKBVt3B0FdyYNprj",
+  "itunesId": null,
   "genres": [
-    "nuage",
-    "swedishexperimental"
+    {
+      "genreName": "nu age",
+      "positioning": {
+        "top": 17388,
+        "left": 210
+      },
+      "style": {
+        "color": "#4398cd",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/87ff2c49a40ba9adb28588ff99104cfcc5fe1e52",
+        "title": "e.g. Goldmund \"Threnody\"",
+        "trackId": "3bcoaMiZq5cXTSVZNPjMHN"
+      },
+      "elementId": "item2459",
+      "href": "https://everynoise.com/engenremap-nuage.html"
+    },
+    {
+      "genreName": "swedish experimental",
+      "positioning": {
+        "top": 15137,
+        "left": 218
+      },
+      "style": {
+        "color": "#617bb0",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c86896045c77b27391890be3a04257b49cce5dbb",
+        "title": "e.g. Deutsch Nepal \"Carrions Still Walkin'\"",
+        "trackId": "7c9VKhB0Z5THXqSc3S7mSG"
+      },
+      "elementId": "item4596",
+      "href": "https://everynoise.com/engenremap-swedishexperimental.html"
+    }
   ]
 }

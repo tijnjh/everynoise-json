@@ -15,9 +15,44 @@
   },
   "elementId": "item160",
   "href": "https://everynoise.com/artistprofile.html?id=2Mpt4zwlmtQIzdsoXuGSnq",
-  "id": "2Mpt4zwlmtQIzdsoXuGSnq",
+  "spotifyId": "2Mpt4zwlmtQIzdsoXuGSnq",
+  "itunesId": null,
   "genres": [
-    "instrumentalrock",
-    "instrumentalmathrock"
+    {
+      "genreName": "instrumental rock",
+      "positioning": {
+        "top": 11343,
+        "left": 404
+      },
+      "style": {
+        "color": "#ae7085",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/76e8776be2f4c4f3352fa7bb091b25271746aa04",
+        "title": "e.g. Tony MacAlpine \"Chrome Castles\"",
+        "trackId": "38DzeSvpFtWlBVleELTTKp"
+      },
+      "elementId": "item1002",
+      "href": "https://everynoise.com/engenremap-instrumentalrock.html"
+    },
+    {
+      "genreName": "instrumental math rock",
+      "positioning": {
+        "top": 9884,
+        "left": 515
+      },
+      "style": {
+        "color": "#b677aa",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/05e5aa5d93b68fcaddfcfe47cf427fcfcd8d2f8c",
+        "title": "e.g. Floral \"Marsh Partition\"",
+        "trackId": "3NrmXanmUQKkbJEUQlgQUv"
+      },
+      "elementId": "item2504",
+      "href": "https://everynoise.com/engenremap-instrumentalmathrock.html"
+    }
   ]
 }

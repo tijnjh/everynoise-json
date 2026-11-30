@@ -15,10 +15,62 @@
   },
   "elementId": "item41",
   "href": "https://everynoise.com/artistprofile.html?id=2EsmKkHsXK0WMNGOtIhbxr",
-  "id": "2EsmKkHsXK0WMNGOtIhbxr",
+  "spotifyId": "2EsmKkHsXK0WMNGOtIhbxr",
+  "itunesId": null,
   "genres": [
-    "jazz",
-    "contemporarypostbop",
-    "jazzpiano"
+    {
+      "genreName": "jazz",
+      "positioning": {
+        "top": 19462,
+        "left": 901
+      },
+      "style": {
+        "color": "#50905d",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6b1c4ca1799a20dbf9cdc226e22899c5664701dd",
+        "title": "e.g. Wayne Shorter \"Footprints - Remastered\"",
+        "trackId": "2JITVZu8o6ls9k8SoMRy7w"
+      },
+      "elementId": "item379",
+      "href": "https://everynoise.com/engenremap-jazz.html"
+    },
+    {
+      "genreName": "contemporary post-bop",
+      "positioning": {
+        "top": 19170,
+        "left": 883
+      },
+      "style": {
+        "color": "#559172",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e044a1076c836354ca8d6880d0f510222d8aee65",
+        "title": "e.g. Joe Lovano \"Stella By Starlight\"",
+        "trackId": "3hY3MPL9hAITPgVfiVlL5K"
+      },
+      "elementId": "item844",
+      "href": "https://everynoise.com/engenremap-contemporarypostbop.html"
+    },
+    {
+      "genreName": "jazz piano",
+      "positioning": {
+        "top": 19737,
+        "left": 973
+      },
+      "style": {
+        "color": "#4d918d",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fd91e3f81c61a3f1710fa441d62036bde5d6a8b1",
+        "title": "e.g. Cedar Walton \"Blues For Myself\"",
+        "trackId": "5adplcKfzKt11qY8KvL4Dd"
+      },
+      "elementId": "item985",
+      "href": "https://everynoise.com/engenremap-jazzpiano.html"
+    }
   ]
 }

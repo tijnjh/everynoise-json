@@ -15,9 +15,44 @@
   },
   "elementId": "item92",
   "href": "https://everynoise.com/artistprofile.html?id=0h12sdDyRwchXoh6iYov1D",
-  "id": "0h12sdDyRwchXoh6iYov1D",
+  "spotifyId": "0h12sdDyRwchXoh6iYov1D",
+  "itunesId": null,
   "genres": [
-    "brazilianrock",
-    "rockbaiano"
+    {
+      "genreName": "brazilian rock",
+      "positioning": {
+        "top": 7956,
+        "left": 596
+      },
+      "style": {
+        "color": "#b7790b",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/16e478ed3dd84061a7882efd75b79ffa8e1d6b83",
+        "title": "e.g. menores atos \"À Distância\"",
+        "trackId": "67BLxClTNYBMrzdqKe3Rqr"
+      },
+      "elementId": "item255",
+      "href": "https://everynoise.com/engenremap-brazilianrock.html"
+    },
+    {
+      "genreName": "rock baiano",
+      "positioning": {
+        "top": 10701,
+        "left": 753
+      },
+      "style": {
+        "color": "#a7790f",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/68e160576a8be9fe056d8ba15b61d743cb9c9965",
+        "title": "e.g. Cascadura \"Senhor das Moscas\"",
+        "trackId": "3Cw5GJrBY2kWF8RrnPCoyO"
+      },
+      "elementId": "item1763",
+      "href": "https://everynoise.com/engenremap-rockbaiano.html"
+    }
   ]
 }

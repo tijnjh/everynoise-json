@@ -15,10 +15,62 @@
   },
   "elementId": "item13",
   "href": "https://everynoise.com/artistprofile.html?id=3GLAEAmt9FYRZWv8HUYha0",
-  "id": "3GLAEAmt9FYRZWv8HUYha0",
+  "spotifyId": "3GLAEAmt9FYRZWv8HUYha0",
+  "itunesId": null,
   "genres": [
-    "earlysynthpop",
-    "krautrock",
-    "dusseldorfelectronic"
+    {
+      "genreName": "early synthpop",
+      "positioning": {
+        "top": 2893,
+        "left": 837
+      },
+      "style": {
+        "color": "#b67542",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/16a106e23f14ec0af2e494a9be63ba83f34ba7a4",
+        "title": "e.g. Visage \"Fade To Grey\"",
+        "trackId": "3yobQNuKVJ62WDU7h725Fu"
+      },
+      "elementId": "item2575",
+      "href": "https://everynoise.com/engenremap-earlysynthpop.html"
+    },
+    {
+      "genreName": "krautrock",
+      "positioning": {
+        "top": 12611,
+        "left": 460
+      },
+      "style": {
+        "color": "#84848b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ea33173f1cc5684dc75141c8a32dca6d29f05637",
+        "title": "e.g. Cluster \"Schöne Hände\"",
+        "trackId": "1WbwlYiiMZGQlrFGirRnHv"
+      },
+      "elementId": "item3007",
+      "href": "https://everynoise.com/engenremap-krautrock.html"
+    },
+    {
+      "genreName": "dusseldorf electronic",
+      "positioning": {
+        "top": 2411,
+        "left": 1132
+      },
+      "style": {
+        "color": "#ad84ab",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/518e6441a445e0ba18a211e91580e82c340ce216",
+        "title": "e.g. DAF \"Der Mussolini\"",
+        "trackId": "4sabJ9vyzJr4pQoc4Z6o8E"
+      },
+      "elementId": "item3093",
+      "href": "https://everynoise.com/engenremap-dusseldorfelectronic.html"
+    }
   ]
 }

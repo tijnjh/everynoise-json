@@ -15,9 +15,44 @@
   },
   "elementId": "item110",
   "href": "https://everynoise.com/artistprofile.html?id=6h8HrLLfMI5uGXUZuRNm2U",
-  "id": "6h8HrLLfMI5uGXUZuRNm2U",
+  "spotifyId": "6h8HrLLfMI5uGXUZuRNm2U",
+  "itunesId": null,
   "genres": [
-    "gothicsymphonicmetal",
-    "croatianmetal"
+    {
+      "genreName": "gothic symphonic metal",
+      "positioning": {
+        "top": 5915,
+        "left": 210
+      },
+      "style": {
+        "color": "#c67023",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5f11c5a8f84a1ec2204500cece832cfc313b81c5",
+        "title": "e.g. Amberian Dawn \"Lay All Your Love On Me\"",
+        "trackId": "30uAChStbIUgI2170pVBP5"
+      },
+      "elementId": "item811",
+      "href": "https://everynoise.com/engenremap-gothicsymphonicmetal.html"
+    },
+    {
+      "genreName": "croatian metal",
+      "positioning": {
+        "top": 5468,
+        "left": 285
+      },
+      "style": {
+        "color": "#db5d31",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0ed49140a29f970e83f76d5ded2e4746d4e38e43",
+        "title": "e.g. Manntra \"Ori Ori\"",
+        "trackId": "7xl2RRRKy0Q7oldxpPpfVK"
+      },
+      "elementId": "item5461",
+      "href": "https://everynoise.com/engenremap-croatianmetal.html"
+    }
   ]
 }

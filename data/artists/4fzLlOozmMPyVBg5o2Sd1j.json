@@ -15,10 +15,62 @@
   },
   "elementId": "item39",
   "href": "https://everynoise.com/artistprofile.html?id=4fzLlOozmMPyVBg5o2Sd1j",
-  "id": "4fzLlOozmMPyVBg5o2Sd1j",
+  "spotifyId": "4fzLlOozmMPyVBg5o2Sd1j",
+  "itunesId": null,
   "genres": [
-    "minimalism",
-    "berlinschool",
-    "germancontemporaryclassical"
+    {
+      "genreName": "minimalism",
+      "positioning": {
+        "top": 20923,
+        "left": 354
+      },
+      "style": {
+        "color": "#23a7af",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2ebf816cc705544460cc05dab25b874e149f624f",
+        "title": "e.g. Terry Riley \"A Rainbow in the Curved Air - Instrumental\"",
+        "trackId": "0aGvcIUEdMq9PelZIGJOBU"
+      },
+      "elementId": "item1716",
+      "href": "https://everynoise.com/engenremap-minimalism.html"
+    },
+    {
+      "genreName": "berlin school",
+      "positioning": {
+        "top": 11161,
+        "left": 392
+      },
+      "style": {
+        "color": "#6a98bc",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d21cbdb3e4a629b2b636ced956118babff245e59",
+        "title": "e.g. Fanger & Schönwälder \"Mopho Me Babe - Spacedisco Mix\"",
+        "trackId": "5dXo2rBexxJjI7e6YQP7D1"
+      },
+      "elementId": "item3664",
+      "href": "https://everynoise.com/engenremap-berlinschool.html"
+    },
+    {
+      "genreName": "german contemporary classical",
+      "positioning": {
+        "top": 21097,
+        "left": 358
+      },
+      "style": {
+        "color": "#1e9166",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6fcb73302392d354224d8e5d200c8027c12debd6",
+        "title": "e.g. Helmut Lachenmann \"Lachenmann: Wiegenmusik\"",
+        "trackId": "4cKk4ZQSOcZU6A5yz8oAVd"
+      },
+      "elementId": "item5845",
+      "href": "https://everynoise.com/engenremap-germancontemporaryclassical.html"
+    }
   ]
 }

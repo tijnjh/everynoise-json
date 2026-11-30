@@ -15,9 +15,44 @@
   },
   "elementId": "item11",
   "href": "https://everynoise.com/artistprofile.html?id=1dWQFyIBj1fabCC8hcw1O3",
-  "id": "1dWQFyIBj1fabCC8hcw1O3",
+  "spotifyId": "1dWQFyIBj1fabCC8hcw1O3",
+  "itunesId": null,
   "genres": [
-    "afropsych",
-    "classicafrobeat"
+    {
+      "genreName": "afro psych",
+      "positioning": {
+        "top": 11142,
+        "left": 921
+      },
+      "style": {
+        "color": "#a27f3c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/00e46d2a88a790fa227f50bb25d90420184e40cc",
+        "title": "e.g. Ofege \"It's Not Easy\"",
+        "trackId": "1AJpZtYHY7MD21Tkcg9wlE"
+      },
+      "elementId": "item4237",
+      "href": "https://everynoise.com/engenremap-afropsych.html"
+    },
+    {
+      "genreName": "classic afrobeat",
+      "positioning": {
+        "top": 13274,
+        "left": 1000
+      },
+      "style": {
+        "color": "#b27c1d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d4c109026196fc4f93113454904e3e842d420b8a",
+        "title": "e.g. T. P. Orchestre Poly-Rythmo \"It's A Vanity\"",
+        "trackId": "0MiEkTtkvhohBIG2C7NdPh"
+      },
+      "elementId": "item4957",
+      "href": "https://everynoise.com/engenremap-classicafrobeat.html"
+    }
   ]
 }

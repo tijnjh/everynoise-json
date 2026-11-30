@@ -15,9 +15,44 @@
   },
   "elementId": "item36",
   "href": "https://everynoise.com/artistprofile.html?id=4bq4AuqGcrknDf04xMNEYl",
-  "id": "4bq4AuqGcrknDf04xMNEYl",
+  "spotifyId": "4bq4AuqGcrknDf04xMNEYl",
+  "itunesId": null,
   "genres": [
-    "welshmetal",
-    "charreddeath"
+    {
+      "genreName": "welsh metal",
+      "positioning": {
+        "top": 7310,
+        "left": 240
+      },
+      "style": {
+        "color": "#d95b3a",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cbd4808277ab41fa02f6f90c2b0b9e3b0f15572a",
+        "title": "e.g. Skindred \"Nobody\"",
+        "trackId": "581mukhDjta60CCwpvnjL9"
+      },
+      "elementId": "item1700",
+      "href": "https://everynoise.com/engenremap-welshmetal.html"
+    },
+    {
+      "genreName": "charred death",
+      "positioning": {
+        "top": 7012,
+        "left": 129
+      },
+      "style": {
+        "color": "#e0456c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/19534545e3ca3a0f46b8246ec3352cb0cad9e9ed",
+        "title": "e.g. Noctem \"Sulphur\"",
+        "trackId": "4YGWqQ46C1zuwzeHlsRoUT"
+      },
+      "elementId": "item5906",
+      "href": "https://everynoise.com/engenremap-charreddeath.html"
+    }
   ]
 }

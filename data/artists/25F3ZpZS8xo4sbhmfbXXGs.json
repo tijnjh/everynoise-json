@@ -15,9 +15,44 @@
   },
   "elementId": "item22",
   "href": "https://everynoise.com/artistprofile.html?id=25F3ZpZS8xo4sbhmfbXXGs",
-  "id": "25F3ZpZS8xo4sbhmfbXXGs",
+  "spotifyId": "25F3ZpZS8xo4sbhmfbXXGs",
+  "itunesId": null,
   "genres": [
-    "irishindie",
-    "irishexperimental"
+    {
+      "genreName": "irish indie",
+      "positioning": {
+        "top": 12338,
+        "left": 524
+      },
+      "style": {
+        "color": "#7b952d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/18fc78f1173a00be8c5ac019d81b3cc1afb2e0f4",
+        "title": "e.g. Saint Sister \"Eternal Flame\"",
+        "trackId": "4v2L78a6CUNGucM9hRyDiP"
+      },
+      "elementId": "item2816",
+      "href": "https://everynoise.com/engenremap-irishindie.html"
+    },
+    {
+      "genreName": "irish experimental",
+      "positioning": {
+        "top": 15095,
+        "left": 356
+      },
+      "style": {
+        "color": "#5f887c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/950514fc924b0da53f0f441df48ded81b10bc98d",
+        "title": "e.g. Roger Doyle \"Spring Is Coming With a Strawberry in the Mouth\"",
+        "trackId": "6kZmkCEqlDT1Mf694iPJBe"
+      },
+      "elementId": "item5973",
+      "href": "https://everynoise.com/engenremap-irishexperimental.html"
+    }
   ]
 }

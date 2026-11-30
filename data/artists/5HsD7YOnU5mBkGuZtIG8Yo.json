@@ -15,9 +15,44 @@
   },
   "elementId": "item92",
   "href": "https://everynoise.com/artistprofile.html?id=5HsD7YOnU5mBkGuZtIG8Yo",
-  "id": "5HsD7YOnU5mBkGuZtIG8Yo",
+  "spotifyId": "5HsD7YOnU5mBkGuZtIG8Yo",
+  "itunesId": 204691363,
   "genres": [
-    "dansband",
-    "swedishrockandroll"
+    {
+      "genreName": "dansband",
+      "positioning": {
+        "top": 7436,
+        "left": 601
+      },
+      "style": {
+        "color": "#ae830a",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/15fd7753c19eaef4ca5706195592c7ebca0abd94",
+        "title": "e.g. Wahlströms \"Blå, blå ögon\"",
+        "trackId": "63jO09WYTrstlhTjqmKPgL"
+      },
+      "elementId": "item1289",
+      "href": "https://everynoise.com/engenremap-dansband.html"
+    },
+    {
+      "genreName": "swedish rock-and-roll",
+      "positioning": {
+        "top": 11528,
+        "left": 659
+      },
+      "style": {
+        "color": "#b07b47",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a47314cf5bd73efa80aa0c647c3b43373e5f777c",
+        "title": "e.g. Shanes \"Vem får följa dig hem\"",
+        "trackId": "4xdyO1FncrBCoRncLetKjG"
+      },
+      "elementId": "item4978",
+      "href": "https://everynoise.com/engenremap-swedishrockandroll.html"
+    }
   ]
 }

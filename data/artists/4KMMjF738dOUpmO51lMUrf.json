@@ -15,9 +15,44 @@
   },
   "elementId": "item163",
   "href": "https://everynoise.com/artistprofile.html?id=4KMMjF738dOUpmO51lMUrf",
-  "id": "4KMMjF738dOUpmO51lMUrf",
+  "spotifyId": "4KMMjF738dOUpmO51lMUrf",
+  "itunesId": 2691995,
   "genres": [
-    "broadway",
-    "vintagebroadway"
+    {
+      "genreName": "broadway",
+      "positioning": {
+        "top": 18218,
+        "left": 521
+      },
+      "style": {
+        "color": "#50942c",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/63d19d7e59df5f8e35e75f433d4d0f58c451dfd5",
+        "title": "e.g. Christian Borle \"Hard to Be the Bard\"",
+        "trackId": "7MV1c2eclBShziAJRf3Q0Q"
+      },
+      "elementId": "item405",
+      "href": "https://everynoise.com/engenremap-broadway.html"
+    },
+    {
+      "genreName": "vintage broadway",
+      "positioning": {
+        "top": 19199,
+        "left": 683
+      },
+      "style": {
+        "color": "#508d21",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4f7b7b3589546f01057542c707bb259c41ee64fb",
+        "title": "e.g. Judy Holliday \"It's A Perfect Relationship\"",
+        "trackId": "4hHgwF8KR0KQraXVuBQbo9"
+      },
+      "elementId": "item3967",
+      "href": "https://everynoise.com/engenremap-vintagebroadway.html"
+    }
   ]
 }

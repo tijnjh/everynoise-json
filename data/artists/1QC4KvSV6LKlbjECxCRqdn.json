@@ -15,9 +15,44 @@
   },
   "elementId": "item34",
   "href": "https://everynoise.com/artistprofile.html?id=1QC4KvSV6LKlbjECxCRqdn",
-  "id": "1QC4KvSV6LKlbjECxCRqdn",
+  "spotifyId": "1QC4KvSV6LKlbjECxCRqdn",
+  "itunesId": null,
   "genres": [
-    "boombapbrasileiro",
-    "rapgaucho"
+    {
+      "genreName": "boom bap brasileiro",
+      "positioning": {
+        "top": 10686,
+        "left": 1082
+      },
+      "style": {
+        "color": "#a78114",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3e873466b203e5b6710a60c26312448b00b460bf",
+        "title": "e.g. Matéria Prima \"Me Sinto Triste\"",
+        "trackId": "2WDnJzMRHKrkiwliuIMsfH"
+      },
+      "elementId": "item1140",
+      "href": "https://everynoise.com/engenremap-boombapbrasileiro.html"
+    },
+    {
+      "genreName": "rap gaucho",
+      "positioning": {
+        "top": 10445,
+        "left": 1056
+      },
+      "style": {
+        "color": "#a68704",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ce1e2da4c4907ba921c7b334dd509bb96d1eca60",
+        "title": "e.g. Da Guedes \"Bem Nessa - Part. Thaíde\"",
+        "trackId": "7dt4JnhjaiPMJy1L70nWAD"
+      },
+      "elementId": "item4692",
+      "href": "https://everynoise.com/engenremap-rapgaucho.html"
+    }
   ]
 }

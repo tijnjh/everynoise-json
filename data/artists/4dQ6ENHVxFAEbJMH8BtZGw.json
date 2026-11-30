@@ -15,9 +15,44 @@
   },
   "elementId": "item182",
   "href": "https://everynoise.com/artistprofile.html?id=4dQ6ENHVxFAEbJMH8BtZGw",
-  "id": "4dQ6ENHVxFAEbJMH8BtZGw",
+  "spotifyId": "4dQ6ENHVxFAEbJMH8BtZGw",
+  "itunesId": null,
   "genres": [
-    "slayer",
-    "finnishmelodeath"
+    {
+      "genreName": "slayer",
+      "positioning": {
+        "top": 4725,
+        "left": 232
+      },
+      "style": {
+        "color": "#d66321",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8e7eac205eb437de3cce28d05f490ac977e6af55",
+        "title": "e.g. Synlakross \"Dark Seed\"",
+        "trackId": "1E3zOBwEqZJrQdJOfgPJrf"
+      },
+      "elementId": "item1426",
+      "href": "https://everynoise.com/engenremap-slayer.html"
+    },
+    {
+      "genreName": "finnish melodeath",
+      "positioning": {
+        "top": 4759,
+        "left": 131
+      },
+      "style": {
+        "color": "#e05c56",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/94d52b2b7fe9dea03cbbece64ad0e73f68bd68f5",
+        "title": "e.g. Before The Dawn \"Deadsong\"",
+        "trackId": "70uBwhlKqPLWDPu49q9Rut"
+      },
+      "elementId": "item2082",
+      "href": "https://everynoise.com/engenremap-finnishmelodeath.html"
+    }
   ]
 }

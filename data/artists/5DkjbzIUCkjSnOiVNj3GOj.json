@@ -15,9 +15,44 @@
   },
   "elementId": "item103",
   "href": "https://everynoise.com/artistprofile.html?id=5DkjbzIUCkjSnOiVNj3GOj",
-  "id": "5DkjbzIUCkjSnOiVNj3GOj",
+  "spotifyId": "5DkjbzIUCkjSnOiVNj3GOj",
+  "itunesId": null,
   "genres": [
-    "slaphouse",
-    "lithuanianedm"
+    {
+      "genreName": "slap house",
+      "positioning": {
+        "top": 2352,
+        "left": 868
+      },
+      "style": {
+        "color": "#cc8232",
+        "fontSize": "113%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2c4b983548830cd246d4a10a451a1c1f2fb25efa",
+        "title": "e.g. VINAI \"Rise Up (feat. Vamero)\"",
+        "trackId": "46lyJh9GYmWsHez3EsvmAx"
+      },
+      "elementId": "item90",
+      "href": "https://everynoise.com/engenremap-slaphouse.html"
+    },
+    {
+      "genreName": "lithuanian edm",
+      "positioning": {
+        "top": 2206,
+        "left": 1075
+      },
+      "style": {
+        "color": "#ba8f4e",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a4909cb288924927ea7bb8a8aedf70254c645801",
+        "title": "e.g. Dan Port \"Falling\"",
+        "trackId": "2zeNa8T7TG51bwjA17vw3w"
+      },
+      "elementId": "item2098",
+      "href": "https://everynoise.com/engenremap-lithuanianedm.html"
+    }
   ]
 }

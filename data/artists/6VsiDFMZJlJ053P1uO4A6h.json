@@ -15,9 +15,44 @@
   },
   "elementId": "item24",
   "href": "https://everynoise.com/artistprofile.html?id=6VsiDFMZJlJ053P1uO4A6h",
-  "id": "6VsiDFMZJlJ053P1uO4A6h",
+  "spotifyId": "6VsiDFMZJlJ053P1uO4A6h",
+  "itunesId": 506317847,
   "genres": [
-    "scottishrock",
-    "chamberpsych"
+    {
+      "genreName": "scottish rock",
+      "positioning": {
+        "top": 7878,
+        "left": 406
+      },
+      "style": {
+        "color": "#ae7a25",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4c4e9445462a39692536aa21df72daef1d0a71d4",
+        "title": "e.g. Frightened Rabbit \"The Woodpile\"",
+        "trackId": "5Zt5q2j5OEdcR3HtwxivZQ"
+      },
+      "elementId": "item711",
+      "href": "https://everynoise.com/engenremap-scottishrock.html"
+    },
+    {
+      "genreName": "chamber psych",
+      "positioning": {
+        "top": 10048,
+        "left": 515
+      },
+      "style": {
+        "color": "#8c8d56",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4fdea4bf38cc00b7f70a5723094ec031f964f09f",
+        "title": "e.g. Jane Weaver \"The Revolution of Super Visions\"",
+        "trackId": "63QQBvV5qzxQ4jIPg4stP4"
+      },
+      "elementId": "item2110",
+      "href": "https://everynoise.com/engenremap-chamberpsych.html"
+    }
   ]
 }

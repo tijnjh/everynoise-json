@@ -15,9 +15,44 @@
   },
   "elementId": "item53",
   "href": "https://everynoise.com/artistprofile.html?id=3z9SBgJ9y0S16u1PZk0AHN",
-  "id": "3z9SBgJ9y0S16u1PZk0AHN",
+  "spotifyId": "3z9SBgJ9y0S16u1PZk0AHN",
+  "itunesId": null,
   "genres": [
-    "canadianamericana",
-    "halifaxindie"
+    {
+      "genreName": "canadian americana",
+      "positioning": {
+        "top": 14478,
+        "left": 609
+      },
+      "style": {
+        "color": "#719515",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/122d5d0a2abf70109e38965067ebec0fc20bd187",
+        "title": "e.g. Old Man Luedecke \"I Quit My Job\"",
+        "trackId": "6c5dTqcw1QzWS0ixXHjV5B"
+      },
+      "elementId": "item1322",
+      "href": "https://everynoise.com/engenremap-canadianamericana.html"
+    },
+    {
+      "genreName": "halifax indie",
+      "positioning": {
+        "top": 9340,
+        "left": 521
+      },
+      "style": {
+        "color": "#a78127",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2123c740336992cda8cf308b69ebba7dd46515a2",
+        "title": "e.g. Matt Mays \"Cocaine Cowgirl\"",
+        "trackId": "4MH1kOQnLpJtQghDYYHO81"
+      },
+      "elementId": "item4027",
+      "href": "https://everynoise.com/engenremap-halifaxindie.html"
+    }
   ]
 }

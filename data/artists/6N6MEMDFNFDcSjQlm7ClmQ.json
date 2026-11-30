@@ -15,10 +15,62 @@
   },
   "elementId": "item180",
   "href": "https://everynoise.com/artistprofile.html?id=6N6MEMDFNFDcSjQlm7ClmQ",
-  "id": "6N6MEMDFNFDcSjQlm7ClmQ",
+  "spotifyId": "6N6MEMDFNFDcSjQlm7ClmQ",
+  "itunesId": 1521964611,
   "genres": [
-    "symphonicmetal",
-    "gothicsymphonicmetal",
-    "operametal"
+    {
+      "genreName": "symphonic metal",
+      "positioning": {
+        "top": 6100,
+        "left": 192
+      },
+      "style": {
+        "color": "#ce662b",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/775dd0346e770ded19dc7228efd9c2e3552e5e08",
+        "title": "e.g. Edenbridge \"Higher\"",
+        "trackId": "5nc1VsBQKLMX7ozuTlwaj5"
+      },
+      "elementId": "item504",
+      "href": "https://everynoise.com/engenremap-symphonicmetal.html"
+    },
+    {
+      "genreName": "gothic symphonic metal",
+      "positioning": {
+        "top": 5915,
+        "left": 210
+      },
+      "style": {
+        "color": "#c67023",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5f11c5a8f84a1ec2204500cece832cfc313b81c5",
+        "title": "e.g. Amberian Dawn \"Lay All Your Love On Me\"",
+        "trackId": "30uAChStbIUgI2170pVBP5"
+      },
+      "elementId": "item811",
+      "href": "https://everynoise.com/engenremap-gothicsymphonicmetal.html"
+    },
+    {
+      "genreName": "opera metal",
+      "positioning": {
+        "top": 7571,
+        "left": 198
+      },
+      "style": {
+        "color": "#c07034",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/021dffb7133f9a1b9aa13fc1e5c21e18fd64dd7c",
+        "title": "e.g. Diabulus in Musica \"The Misfit's Swing\"",
+        "trackId": "5mSYEalxJDAFW6nWGAWBpH"
+      },
+      "elementId": "item1468",
+      "href": "https://everynoise.com/engenremap-operametal.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item71",
   "href": "https://everynoise.com/artistprofile.html?id=106SWvQT2spHrWifo1urOc",
-  "id": "106SWvQT2spHrWifo1urOc",
+  "spotifyId": "106SWvQT2spHrWifo1urOc",
+  "itunesId": null,
   "genres": [
-    "latinhiphop",
-    "reggaetonflow"
+    {
+      "genreName": "latin hip hop",
+      "positioning": {
+        "top": 3185,
+        "left": 1153
+      },
+      "style": {
+        "color": "#c68603",
+        "fontSize": "113%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/da63a8ebe906550c058431a03e5cb0f31b3b839a",
+        "title": "e.g. Tito \"El Bambino\" \"Mi Cama Huele a Ti\"",
+        "trackId": "00p72ntTVOSpoW8eM7z4ho"
+      },
+      "elementId": "item78",
+      "href": "https://everynoise.com/engenremap-latinhiphop.html"
+    },
+    {
+      "genreName": "reggaeton flow",
+      "positioning": {
+        "top": 4909,
+        "left": 1144
+      },
+      "style": {
+        "color": "#b69108",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/eeeec701e3156ea86afc34cd912ae01a09f01fe5",
+        "title": "e.g. Sammy & Falsetto \"Yo Sé Que Tú Quieres\"",
+        "trackId": "4Aao0TQ5SvTitMxZb9oY7F"
+      },
+      "elementId": "item182",
+      "href": "https://everynoise.com/engenremap-reggaetonflow.html"
+    }
   ]
 }

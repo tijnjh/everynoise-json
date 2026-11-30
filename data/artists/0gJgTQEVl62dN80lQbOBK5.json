@@ -15,9 +15,44 @@
   },
   "elementId": "item5",
   "href": "https://everynoise.com/artistprofile.html?id=0gJgTQEVl62dN80lQbOBK5",
-  "id": "0gJgTQEVl62dN80lQbOBK5",
+  "spotifyId": "0gJgTQEVl62dN80lQbOBK5",
+  "itunesId": null,
   "genres": [
-    "argentineambient",
-    "popambient"
+    {
+      "genreName": "argentine ambient",
+      "positioning": {
+        "top": 16173,
+        "left": 325
+      },
+      "style": {
+        "color": "#4e8eb6",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d8318f9313db2991a9b1bd34889dd2d2fac9d750",
+        "title": "e.g. Lumtz \"alt r cmd p\"",
+        "trackId": "4T4d40bDOb9n7hIvD7yDuj"
+      },
+      "elementId": "item2691",
+      "href": "https://everynoise.com/engenremap-argentineambient.html"
+    },
+    {
+      "genreName": "pop ambient",
+      "positioning": {
+        "top": 7161,
+        "left": 724
+      },
+      "style": {
+        "color": "#7598c7",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a0b4287bfacea5cc0a3af4525df2d389b795e82f",
+        "title": "e.g. Triola \"Ag Penthouse\"",
+        "trackId": "0gszaxCVJqaceiOTjfLajg"
+      },
+      "elementId": "item2945",
+      "href": "https://everynoise.com/engenremap-popambient.html"
+    }
   ]
 }

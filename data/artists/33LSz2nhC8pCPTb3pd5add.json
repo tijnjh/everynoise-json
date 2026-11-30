@@ -15,10 +15,62 @@
   },
   "elementId": "item42",
   "href": "https://everynoise.com/artistprofile.html?id=33LSz2nhC8pCPTb3pd5add",
-  "id": "33LSz2nhC8pCPTb3pd5add",
+  "spotifyId": "33LSz2nhC8pCPTb3pd5add",
+  "itunesId": null,
   "genres": [
-    "indiegaragerock",
-    "indiesurf",
-    "surfpunk"
+    {
+      "genreName": "indie garage rock",
+      "positioning": {
+        "top": 8911,
+        "left": 441
+      },
+      "style": {
+        "color": "#ad7d54",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8c4047647921978ec531d7ef11b53b2a67081bc5",
+        "title": "e.g. Jurassic Shark \"Maybe\"",
+        "trackId": "61sHYSKJSyndNCLtmtRcv3"
+      },
+      "elementId": "item609",
+      "href": "https://everynoise.com/engenremap-indiegaragerock.html"
+    },
+    {
+      "genreName": "indie surf",
+      "positioning": {
+        "top": 7002,
+        "left": 366
+      },
+      "style": {
+        "color": "#bf7743",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/90e4e6d4d9d5e3b6cc4e9ca5f63284bb20fd0892",
+        "title": "e.g. Wavves \"Nine Is God\"",
+        "trackId": "5ZGM626be3ItMW4UPjfqdY"
+      },
+      "elementId": "item641",
+      "href": "https://everynoise.com/engenremap-indiesurf.html"
+    },
+    {
+      "genreName": "surf punk",
+      "positioning": {
+        "top": 8210,
+        "left": 306
+      },
+      "style": {
+        "color": "#cd5e59",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e231893d615d5b3bcbc6093dc1e35aa44590af82",
+        "title": "e.g. Beach Goons \"Hunny Bunnies\"",
+        "trackId": "5f374Wc8HcUD37RHmNxDNO"
+      },
+      "elementId": "item1394",
+      "href": "https://everynoise.com/engenremap-surfpunk.html"
+    }
   ]
 }

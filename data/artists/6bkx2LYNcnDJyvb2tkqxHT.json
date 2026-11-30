@@ -15,9 +15,44 @@
   },
   "elementId": "item41",
   "href": "https://everynoise.com/artistprofile.html?id=6bkx2LYNcnDJyvb2tkqxHT",
-  "id": "6bkx2LYNcnDJyvb2tkqxHT",
+  "spotifyId": "6bkx2LYNcnDJyvb2tkqxHT",
+  "itunesId": null,
   "genres": [
-    "jazzcatala",
-    "spanishjazz"
+    {
+      "genreName": "jazz catala",
+      "positioning": {
+        "top": 18177,
+        "left": 883
+      },
+      "style": {
+        "color": "#619677",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/97f00e16f7395d39b7a3502afe9e9997beb62305",
+        "title": "e.g. Rita Payés \"Algo contigo\"",
+        "trackId": "3HMuJG1y7pyjg7Rrk17Rsb"
+      },
+      "elementId": "item3718",
+      "href": "https://everynoise.com/engenremap-jazzcatala.html"
+    },
+    {
+      "genreName": "spanish jazz",
+      "positioning": {
+        "top": 18673,
+        "left": 851
+      },
+      "style": {
+        "color": "#5b997a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/dd1a3f3d8743953dd0cf3a65f839dd799524de13",
+        "title": "e.g. Chano Dominguez \"Olé y Olé\"",
+        "trackId": "3zZjQqJKY4b2OK4NgFISlL"
+      },
+      "elementId": "item4737",
+      "href": "https://everynoise.com/engenremap-spanishjazz.html"
+    }
   ]
 }

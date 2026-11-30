@@ -15,9 +15,44 @@
   },
   "elementId": "item42",
   "href": "https://everynoise.com/artistprofile.html?id=36WYY6xkKsPfyeJH5gvLEf",
-  "id": "36WYY6xkKsPfyeJH5gvLEf",
+  "spotifyId": "36WYY6xkKsPfyeJH5gvLEf",
+  "itunesId": null,
   "genres": [
-    "spaceambient",
-    "deepambient"
+    {
+      "genreName": "space ambient",
+      "positioning": {
+        "top": 11417,
+        "left": 312
+      },
+      "style": {
+        "color": "#6f9ad0",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f73ebdaee2bea1260a47787d62fe9ea7ab4b530a",
+        "title": "e.g. Germind \"Tapio\"",
+        "trackId": "2zTpgep6FhqYrDCNEZixmQ"
+      },
+      "elementId": "item2694",
+      "href": "https://everynoise.com/engenremap-spaceambient.html"
+    },
+    {
+      "genreName": "deep ambient",
+      "positioning": {
+        "top": 17137,
+        "left": 117
+      },
+      "style": {
+        "color": "#4392d5",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f36c18981c404ecdc7553750486496e0f2144540",
+        "title": "e.g. Resonant Drift \"Deep Things\"",
+        "trackId": "7H9iV6iYAjKfnadSnryhNi"
+      },
+      "elementId": "item4286",
+      "href": "https://everynoise.com/engenremap-deepambient.html"
+    }
   ]
 }

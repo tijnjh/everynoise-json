@@ -15,9 +15,44 @@
   },
   "elementId": "item42",
   "href": "https://everynoise.com/artistprofile.html?id=2VvFniWMdvtZ9vCoKxZ6rC",
-  "id": "2VvFniWMdvtZ9vCoKxZ6rC",
+  "spotifyId": "2VvFniWMdvtZ9vCoKxZ6rC",
+  "itunesId": null,
   "genres": [
-    "harlemrenaissance",
-    "vintagejazz"
+    {
+      "genreName": "harlem renaissance",
+      "positioning": {
+        "top": 20310,
+        "left": 975
+      },
+      "style": {
+        "color": "#478b4d",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f3d58ee1ae160241f660bb42c57033819980a16c",
+        "title": "e.g. Fats Waller \"Ain't Misbehavin'\"",
+        "trackId": "3BFRqZFLSrqtQr6cjHbAxU"
+      },
+      "elementId": "item1088",
+      "href": "https://everynoise.com/engenremap-harlemrenaissance.html"
+    },
+    {
+      "genreName": "vintage jazz",
+      "positioning": {
+        "top": 20164,
+        "left": 1032
+      },
+      "style": {
+        "color": "#56847a",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/80f8c2ace00bb8b176a78707f0a4690e2d03e65d",
+        "title": "e.g. Aileen Stanley \"My Little Bimbo Down On the Bambo Isle (Recorded August 1920)\"",
+        "trackId": "0pQNrBhxJTO0JEA7JAIJUe"
+      },
+      "elementId": "item2284",
+      "href": "https://everynoise.com/engenremap-vintagejazz.html"
+    }
   ]
 }

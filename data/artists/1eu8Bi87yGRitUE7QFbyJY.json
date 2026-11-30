@@ -15,9 +15,44 @@
   },
   "elementId": "item20",
   "href": "https://everynoise.com/artistprofile.html?id=1eu8Bi87yGRitUE7QFbyJY",
-  "id": "1eu8Bi87yGRitUE7QFbyJY",
+  "spotifyId": "1eu8Bi87yGRitUE7QFbyJY",
+  "itunesId": null,
   "genres": [
-    "maineindie",
-    "grungepop"
+    {
+      "genreName": "maine indie",
+      "positioning": {
+        "top": 12685,
+        "left": 521
+      },
+      "style": {
+        "color": "#8e892a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f16765d8d529d7fc3a785ab8591aee86236c83f5",
+        "title": "e.g. Lady Lamb \"Dear Arkansas Daughter\"",
+        "trackId": "4vrLJML3DDi4kzSslXBUfo"
+      },
+      "elementId": "item3468",
+      "href": "https://everynoise.com/engenremap-maineindie.html"
+    },
+    {
+      "genreName": "grunge pop",
+      "positioning": {
+        "top": 5202,
+        "left": 321
+      },
+      "style": {
+        "color": "#c27315",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5ad815dd7c1671a97011b08cfd7122ee1fddf5c5",
+        "title": "e.g. July For Kings \"Normal Life\"",
+        "trackId": "44ZLikA0Gf6uqKyJE04dSj"
+      },
+      "elementId": "item4435",
+      "href": "https://everynoise.com/engenremap-grungepop.html"
+    }
   ]
 }

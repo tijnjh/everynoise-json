@@ -15,9 +15,44 @@
   },
   "elementId": "item72",
   "href": "https://everynoise.com/artistprofile.html?id=4WrK3qZXMjfwl0dQj09QSD",
-  "id": "4WrK3qZXMjfwl0dQj09QSD",
+  "spotifyId": "4WrK3qZXMjfwl0dQj09QSD",
+  "itunesId": null,
   "genres": [
-    "chillwave",
-    "shiverpop"
+    {
+      "genreName": "chillwave",
+      "positioning": {
+        "top": 6296,
+        "left": 599
+      },
+      "style": {
+        "color": "#a08b6b",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e142d104ffe00ff322e44e071f0b1b64c29efb01",
+        "title": "e.g. Washed Out \"Feel It All Around\"",
+        "trackId": "4V0x90QcMh4ZxwHzEWOdtK"
+      },
+      "elementId": "item667",
+      "href": "https://everynoise.com/engenremap-chillwave.html"
+    },
+    {
+      "genreName": "shiver pop",
+      "positioning": {
+        "top": 6581,
+        "left": 689
+      },
+      "style": {
+        "color": "#9c8d42",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/866012baf012be6c4516c656e8c357ab93b4224d",
+        "title": "e.g. Empress Of \"Kiss Me (feat. Rina Sawayama)\"",
+        "trackId": "7iUvtFAYg293pzSfKNBGlG"
+      },
+      "elementId": "item848",
+      "href": "https://everynoise.com/engenremap-shiverpop.html"
+    }
   ]
 }

@@ -15,12 +15,98 @@
   },
   "elementId": "item11",
   "href": "https://everynoise.com/artistprofile.html?id=0ZCO8oVkMj897cKgFH7fRW",
-  "id": "0ZCO8oVkMj897cKgFH7fRW",
+  "spotifyId": "0ZCO8oVkMj897cKgFH7fRW",
+  "itunesId": 3500477,
   "genres": [
-    "musicamexicana",
-    "ranchera",
-    "tropical",
-    "gruperasinmortales",
-    "nucumbia"
+    {
+      "genreName": "musica mexicana",
+      "positioning": {
+        "top": 13121,
+        "left": 986
+      },
+      "style": {
+        "color": "#988f04",
+        "fontSize": "126%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/77d607329b195dceb8adc4fac811e2456c5ef410",
+        "title": "e.g. Voz De Mando \"Levantando Polvadera\"",
+        "trackId": "4rQyZTWAh23M9fndTO0TWG"
+      },
+      "elementId": "item12",
+      "href": "https://everynoise.com/engenremap-musicamexicana.html"
+    },
+    {
+      "genreName": "ranchera",
+      "positioning": {
+        "top": 14637,
+        "left": 834
+      },
+      "style": {
+        "color": "#769507",
+        "fontSize": "115%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c854bfb4703a1edc834234811c4d89119b6ae116",
+        "title": "e.g. Lucha Villa \"No Discutamos\"",
+        "trackId": "1kEWmwBPNkG1LtMb1H0xtZ"
+      },
+      "elementId": "item60",
+      "href": "https://everynoise.com/engenremap-ranchera.html"
+    },
+    {
+      "genreName": "tropical",
+      "positioning": {
+        "top": 12948,
+        "left": 1066
+      },
+      "style": {
+        "color": "#b08805",
+        "fontSize": "111%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/19ec22ff7f245ccbf63467252bc04e0074ceefcc",
+        "title": "e.g. Jerry Rivera \"Amores Como el Nuestro\"",
+        "trackId": "3WLXf7K7mIGEBtFq41afce"
+      },
+      "elementId": "item132",
+      "href": "https://everynoise.com/engenremap-tropical.html"
+    },
+    {
+      "genreName": "gruperas inmortales",
+      "positioning": {
+        "top": 12400,
+        "left": 990
+      },
+      "style": {
+        "color": "#a19105",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8662223b1d26db0381a08ea0a63711a431dfbbeb",
+        "title": "e.g. Grupo Pegasso del Pollo Estevan \"Perdona Y Olvida\"",
+        "trackId": "3gnbjinMNNEryQrmeoL3fT"
+      },
+      "elementId": "item236",
+      "href": "https://everynoise.com/engenremap-gruperasinmortales.html"
+    },
+    {
+      "genreName": "nu-cumbia",
+      "positioning": {
+        "top": 4893,
+        "left": 1055
+      },
+      "style": {
+        "color": "#a9903c",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/560b9c5e4e2fb91191068d1e421ca0618ef6aa64",
+        "title": "e.g. El Hijo De La Cumbia \"Para Bailar - Alika Y Nueva Alianza Remix\"",
+        "trackId": "6j35G4WM4iU9yeJaKlL9C2"
+      },
+      "elementId": "item535",
+      "href": "https://everynoise.com/engenremap-nucumbia.html"
+    }
   ]
 }

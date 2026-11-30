@@ -15,9 +15,44 @@
   },
   "elementId": "item123",
   "href": "https://everynoise.com/artistprofile.html?id=4kIdiDjOJs6U8AAvBhecWs",
-  "id": "4kIdiDjOJs6U8AAvBhecWs",
+  "spotifyId": "4kIdiDjOJs6U8AAvBhecWs",
+  "itunesId": null,
   "genres": [
-    "crankwave",
-    "rockindependantfrancais"
+    {
+      "genreName": "crank wave",
+      "positioning": {
+        "top": 7423,
+        "left": 466
+      },
+      "style": {
+        "color": "#ba7449",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ed29cf8b3c43e352168516177322c98fc035c04c",
+        "title": "e.g. Squid \"Swing (In A Dream)\"",
+        "trackId": "3L7aQYaKfELkdsoMUAv8zN"
+      },
+      "elementId": "item1035",
+      "href": "https://everynoise.com/engenremap-crankwave.html"
+    },
+    {
+      "genreName": "rock independant francais",
+      "positioning": {
+        "top": 6916,
+        "left": 549
+      },
+      "style": {
+        "color": "#a78429",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/aa00ef94ddeda27cda49a690f48ebfd973d3aa1b",
+        "title": "e.g. Deportivo \"Parmi Eux\"",
+        "trackId": "72ATyJjD4fdzdd05Sh2CRo"
+      },
+      "elementId": "item1805",
+      "href": "https://everynoise.com/engenremap-rockindependantfrancais.html"
+    }
   ]
 }

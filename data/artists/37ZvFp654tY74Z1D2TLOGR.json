@@ -15,9 +15,44 @@
   },
   "elementId": "item4",
   "href": "https://everynoise.com/artistprofile.html?id=37ZvFp654tY74Z1D2TLOGR",
-  "id": "37ZvFp654tY74Z1D2TLOGR",
+  "spotifyId": "37ZvFp654tY74Z1D2TLOGR",
+  "itunesId": null,
   "genres": [
-    "jazztrombone",
-    "neworleansfunk"
+    {
+      "genreName": "jazz trombone",
+      "positioning": {
+        "top": 19428,
+        "left": 858
+      },
+      "style": {
+        "color": "#568470",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/685ddc9feeb44ba686a56e8293dd4851368ff39b",
+        "title": "e.g. Frank Rosolino \"Autumn Leaves\"",
+        "trackId": "2Es56C4pQg3pDyVoh6Ujkq"
+      },
+      "elementId": "item2708",
+      "href": "https://everynoise.com/engenremap-jazztrombone.html"
+    },
+    {
+      "genreName": "new orleans funk",
+      "positioning": {
+        "top": 13286,
+        "left": 1021
+      },
+      "style": {
+        "color": "#9c7a29",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9509828644ede54b249d646c268df28db26f413d",
+        "title": "e.g. The Dirty Dozen Brass Band \"It's All Over Now\"",
+        "trackId": "5gIq1Qkrdw5bMbLGeaYw0q"
+      },
+      "elementId": "item2869",
+      "href": "https://everynoise.com/engenremap-neworleansfunk.html"
+    }
   ]
 }

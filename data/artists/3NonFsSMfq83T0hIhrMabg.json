@@ -15,9 +15,44 @@
   },
   "elementId": "item50",
   "href": "https://everynoise.com/artistprofile.html?id=3NonFsSMfq83T0hIhrMabg",
-  "id": "3NonFsSMfq83T0hIhrMabg",
+  "spotifyId": "3NonFsSMfq83T0hIhrMabg",
+  "itunesId": 1459585326,
   "genres": [
-    "swisspop",
-    "swisshiphop"
+    {
+      "genreName": "swiss pop",
+      "positioning": {
+        "top": 4583,
+        "left": 802
+      },
+      "style": {
+        "color": "#af862e",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/89c637542e866829aa063294f67a5c6daaa3c1d7",
+        "title": "e.g. jan SEVEN dettwyler \"Kurz auf Stop\"",
+        "trackId": "2yOJY26UYeoTLEjEr7dlBU"
+      },
+      "elementId": "item1999",
+      "href": "https://everynoise.com/engenremap-swisspop.html"
+    },
+    {
+      "genreName": "swiss hip hop",
+      "positioning": {
+        "top": 8139,
+        "left": 1032
+      },
+      "style": {
+        "color": "#ab840e",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7230f519a6d260f64e663fe2f23409cc5f74c49c",
+        "title": "e.g. PVP \"Zrügg zum Glück\"",
+        "trackId": "0lKdNJTtG8J25gEimQyIGE"
+      },
+      "elementId": "item2478",
+      "href": "https://everynoise.com/engenremap-swisshiphop.html"
+    }
   ]
 }

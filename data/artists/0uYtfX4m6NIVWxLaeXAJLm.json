@@ -15,9 +15,44 @@
   },
   "elementId": "item137",
   "href": "https://everynoise.com/artistprofile.html?id=0uYtfX4m6NIVWxLaeXAJLm",
-  "id": "0uYtfX4m6NIVWxLaeXAJLm",
+  "spotifyId": "0uYtfX4m6NIVWxLaeXAJLm",
+  "itunesId": null,
   "genres": [
-    "braziliandeathmetal",
-    "metalgaucho"
+    {
+      "genreName": "brazilian death metal",
+      "positioning": {
+        "top": 10733,
+        "left": 165
+      },
+      "style": {
+        "color": "#e93967",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ed4dbeeb769027b4afb0147df0df57a1e21af257",
+        "title": "e.g. Funeratus \"Accept the Death\"",
+        "trackId": "5hKKI9omQWQoO767XnXN8L"
+      },
+      "elementId": "item4630",
+      "href": "https://everynoise.com/engenremap-braziliandeathmetal.html"
+    },
+    {
+      "genreName": "metal gaucho",
+      "positioning": {
+        "top": 7707,
+        "left": 220
+      },
+      "style": {
+        "color": "#de4c49",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8357dceafb8c51d6dd7a8f1661a2fc2dc12918d5",
+        "title": "e.g. Hibria \"Tiger Punch\"",
+        "trackId": "3b2r68qapQGSdvIG5GuCNp"
+      },
+      "elementId": "item5278",
+      "href": "https://everynoise.com/engenremap-metalgaucho.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item75",
   "href": "https://everynoise.com/artistprofile.html?id=4bJlNp8kcrWMSIM4NObk2D",
-  "id": "4bJlNp8kcrWMSIM4NObk2D",
+  "spotifyId": "4bJlNp8kcrWMSIM4NObk2D",
+  "itunesId": null,
   "genres": [
-    "germanmetal",
-    "speedmetal"
+    {
+      "genreName": "german metal",
+      "positioning": {
+        "top": 5890,
+        "left": 249
+      },
+      "style": {
+        "color": "#d95926",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f6857a2ec6f8e6d5950c8a93e956b04cc653e6a2",
+        "title": "e.g. Iron Savior \"Heavy Metal Never Dies\"",
+        "trackId": "4mJmi9z3o1B6k2vry39Ufh"
+      },
+      "elementId": "item397",
+      "href": "https://everynoise.com/engenremap-germanmetal.html"
+    },
+    {
+      "genreName": "speed metal",
+      "positioning": {
+        "top": 8222,
+        "left": 203
+      },
+      "style": {
+        "color": "#e24a31",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fef6939070f877d0d6670492eeb2b8ae253ecc1a",
+        "title": "e.g. Metal Church \"Metal Church\"",
+        "trackId": "34LXW73avo8xz0NLiVuiow"
+      },
+      "elementId": "item435",
+      "href": "https://everynoise.com/engenremap-speedmetal.html"
+    }
   ]
 }

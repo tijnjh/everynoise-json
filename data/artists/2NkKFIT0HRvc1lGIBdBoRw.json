@@ -15,9 +15,44 @@
   },
   "elementId": "item10",
   "href": "https://everynoise.com/artistprofile.html?id=2NkKFIT0HRvc1lGIBdBoRw",
-  "id": "2NkKFIT0HRvc1lGIBdBoRw",
+  "spotifyId": "2NkKFIT0HRvc1lGIBdBoRw",
+  "itunesId": 170243719,
   "genres": [
-    "hula",
-    "vintagehawaiian"
+    {
+      "genreName": "hula",
+      "positioning": {
+        "top": 19404,
+        "left": 832
+      },
+      "style": {
+        "color": "#47953e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/94242e135be8e44cd4e6a8861045da3fd1210339",
+        "title": "e.g. Gabby Pahinui \"Hi'ilawe\"",
+        "trackId": "7qTlRtGYNd9emAr8eB6xLk"
+      },
+      "elementId": "item5662",
+      "href": "https://everynoise.com/engenremap-hula.html"
+    },
+    {
+      "genreName": "vintage hawaiian",
+      "positioning": {
+        "top": 19562,
+        "left": 889
+      },
+      "style": {
+        "color": "#3b9467",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0e1c0b923e4953a69de57d3f150ee1e9705f779c",
+        "title": "e.g. Hawaii Calls \"Hawaiian Wedding Song (Ke Kali Nei Au)\"",
+        "trackId": "3Uzyf4ONVkG8RcZsWZoOLl"
+      },
+      "elementId": "item5808",
+      "href": "https://everynoise.com/engenremap-vintagehawaiian.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item17",
   "href": "https://everynoise.com/artistprofile.html?id=5u9XTaNPsK03x6gCn2E54U",
-  "id": "5u9XTaNPsK03x6gCn2E54U",
+  "spotifyId": "5u9XTaNPsK03x6gCn2E54U",
+  "itunesId": null,
   "genres": [
-    "beatpoetry",
-    "experimentalpoetry"
+    {
+      "genreName": "beat poetry",
+      "positioning": {
+        "top": 18966,
+        "left": 1004
+      },
+      "style": {
+        "color": "#487b17",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2c98c2d26a98a6c339cddcba35a519f46d54b820",
+        "title": "e.g. Allen Ginsberg \"Howl - Live / 1/29/1959\"",
+        "trackId": "2sSHtceOBuK9y63ruNK9r0"
+      },
+      "elementId": "item5848",
+      "href": "https://everynoise.com/engenremap-beatpoetry.html"
+    },
+    {
+      "genreName": "experimental poetry",
+      "positioning": {
+        "top": 17358,
+        "left": 947
+      },
+      "style": {
+        "color": "#45702d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4dae0bb0570ae4746d22266d7af09a0af5a716a2",
+        "title": "e.g. Soundwalk Collective \"Blessed Are The Lovers\"",
+        "trackId": "4r4nxAUZjc0yqscVMYqeSA"
+      },
+      "elementId": "item6093",
+      "href": "https://everynoise.com/engenremap-experimentalpoetry.html"
+    }
   ]
 }

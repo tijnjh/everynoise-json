@@ -15,9 +15,44 @@
   },
   "elementId": "item12",
   "href": "https://everynoise.com/artistprofile.html?id=79YjWaAoD88XGLETIsnnQV",
-  "id": "79YjWaAoD88XGLETIsnnQV",
+  "spotifyId": "79YjWaAoD88XGLETIsnnQV",
+  "itunesId": null,
   "genres": [
-    "popelectronico",
-    "chileanindie"
+    {
+      "genreName": "pop electronico",
+      "positioning": {
+        "top": 3507,
+        "left": 815
+      },
+      "style": {
+        "color": "#ad8b2d",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3b748463145287a813814b32fb769dfdccd2a6eb",
+        "title": "e.g. Ibiza Pareo \"Hay que venir al Sur\"",
+        "trackId": "2rHam5fmV5AFgHJNk80hHi"
+      },
+      "elementId": "item835",
+      "href": "https://everynoise.com/engenremap-popelectronico.html"
+    },
+    {
+      "genreName": "chilean indie",
+      "positioning": {
+        "top": 8613,
+        "left": 650
+      },
+      "style": {
+        "color": "#998b2f",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8338e5ac34ad64bff3f03decc13c6aa7f18695e3",
+        "title": "e.g. Chini and The Technicians \"Arriba\"",
+        "trackId": "7o3kKOdoMX38izCcM4PdRQ"
+      },
+      "elementId": "item1625",
+      "href": "https://everynoise.com/engenremap-chileanindie.html"
+    }
   ]
 }

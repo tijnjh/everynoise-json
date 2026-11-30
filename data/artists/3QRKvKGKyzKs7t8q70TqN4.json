@@ -15,9 +15,44 @@
   },
   "elementId": "item135",
   "href": "https://everynoise.com/artistprofile.html?id=3QRKvKGKyzKs7t8q70TqN4",
-  "id": "3QRKvKGKyzKs7t8q70TqN4",
+  "spotifyId": "3QRKvKGKyzKs7t8q70TqN4",
+  "itunesId": null,
   "genres": [
-    "melancholia",
-    "sophistipop"
+    {
+      "genreName": "melancholia",
+      "positioning": {
+        "top": 13589,
+        "left": 469
+      },
+      "style": {
+        "color": "#729133",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/48a0c49f1b9535c993aa10f214ebff14a3ceaef9",
+        "title": "e.g. Low \"Lullaby\"",
+        "trackId": "1De66xUavye2fNqhCwtgyo"
+      },
+      "elementId": "item211",
+      "href": "https://everynoise.com/engenremap-melancholia.html"
+    },
+    {
+      "genreName": "sophisti-pop",
+      "positioning": {
+        "top": 5961,
+        "left": 748
+      },
+      "style": {
+        "color": "#a2801e",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ad9ef06d5f0b61e72c9e2b2fc9ecdb385b47b522",
+        "title": "e.g. ABC \"The Look Of Love, Pt.1\"",
+        "trackId": "6HvUtPLqkP0t6zd6YNdWby"
+      },
+      "elementId": "item302",
+      "href": "https://everynoise.com/engenremap-sophistipop.html"
+    }
   ]
 }

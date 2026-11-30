@@ -15,9 +15,44 @@
   },
   "elementId": "item99",
   "href": "https://everynoise.com/artistprofile.html?id=1s8NQxAEct8j8JZT05CIUu",
-  "id": "1s8NQxAEct8j8JZT05CIUu",
+  "spotifyId": "1s8NQxAEct8j8JZT05CIUu",
+  "itunesId": null,
   "genres": [
-    "easylistening",
-    "mansorchestra"
+    {
+      "genreName": "easy listening",
+      "positioning": {
+        "top": 18744,
+        "left": 519
+      },
+      "style": {
+        "color": "#519139",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f82e4e42d99db8c1808469d66b287c3f81dcc63f",
+        "title": "e.g. Percy Faith \"The Song from Moulin Rouge (Alternate Take)\"",
+        "trackId": "1fcGLyglvnCDoaZivomA0H"
+      },
+      "elementId": "item243",
+      "href": "https://everynoise.com/engenremap-easylistening.html"
+    },
+    {
+      "genreName": "man's orchestra",
+      "positioning": {
+        "top": 18819,
+        "left": 689
+      },
+      "style": {
+        "color": "#568981",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/72ecc3e688c150592f2fa303e68b0f6741b91b23",
+        "title": "e.g. Percy Faith & His Orchestra \"Rags to Riches\"",
+        "trackId": "5fyquqvQv2slhc5AqzhCWf"
+      },
+      "elementId": "item2828",
+      "href": "https://everynoise.com/engenremap-mansorchestra.html"
+    }
   ]
 }

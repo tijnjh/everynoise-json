@@ -15,10 +15,62 @@
   },
   "elementId": "item52",
   "href": "https://everynoise.com/artistprofile.html?id=3m5qlPf2OkihLz3dRYnkPA",
-  "id": "3m5qlPf2OkihLz3dRYnkPA",
+  "spotifyId": "3m5qlPf2OkihLz3dRYnkPA",
+  "itunesId": 1066207235,
   "genres": [
-    "urbanolatino",
-    "reggaetoncolombiano",
-    "colombianpop"
+    {
+      "genreName": "urbano latino",
+      "positioning": {
+        "top": 3456,
+        "left": 1170
+      },
+      "style": {
+        "color": "#bd9002",
+        "fontSize": "136%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/486bdd86843f0ac2f401859e84ba9b5472d115cb",
+        "title": "e.g. Darell \"Lollipop\"",
+        "trackId": "3cDyocF0Ibdfs1SFQk5cLZ"
+      },
+      "elementId": "item4",
+      "href": "https://everynoise.com/engenremap-urbanolatino.html"
+    },
+    {
+      "genreName": "reggaeton colombiano",
+      "positioning": {
+        "top": 3653,
+        "left": 1159
+      },
+      "style": {
+        "color": "#b99201",
+        "fontSize": "116%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c68c8081615f6d3ddca71be0871ae32c29cb074b",
+        "title": "e.g. Andy Rivera \"Alguien Me Gusta\"",
+        "trackId": "4iFTIshL0xDCw8JJUl5AJ3"
+      },
+      "elementId": "item49",
+      "href": "https://everynoise.com/engenremap-reggaetoncolombiano.html"
+    },
+    {
+      "genreName": "colombian pop",
+      "positioning": {
+        "top": 4479,
+        "left": 1009
+      },
+      "style": {
+        "color": "#b48d01",
+        "fontSize": "115%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/421b190bc8aceef3ab60ae23839d3fb0d3d58366",
+        "title": "e.g. Fonseca \"Te Mando Flores\"",
+        "trackId": "2in1gSZtv2lRbcZUmN9aAl"
+      },
+      "elementId": "item52",
+      "href": "https://everynoise.com/engenremap-colombianpop.html"
+    }
   ]
 }

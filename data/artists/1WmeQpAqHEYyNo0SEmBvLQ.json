@@ -15,9 +15,44 @@
   },
   "elementId": "item152",
   "href": "https://everynoise.com/artistprofile.html?id=1WmeQpAqHEYyNo0SEmBvLQ",
-  "id": "1WmeQpAqHEYyNo0SEmBvLQ",
+  "spotifyId": "1WmeQpAqHEYyNo0SEmBvLQ",
+  "itunesId": 302457131,
   "genres": [
-    "turkishfolk",
-    "turkishpsych"
+    {
+      "genreName": "turkish folk",
+      "positioning": {
+        "top": 15746,
+        "left": 609
+      },
+      "style": {
+        "color": "#779212",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8a34e5df38d6d6d255373f2dd026f536982cb5b8",
+        "title": "e.g. Hüseyin Turan \"Edremit'in Gelini\"",
+        "trackId": "4u6nd30NTdh5sjE815I6N3"
+      },
+      "elementId": "item571",
+      "href": "https://everynoise.com/engenremap-turkishfolk.html"
+    },
+    {
+      "genreName": "turkish psych",
+      "positioning": {
+        "top": 14241,
+        "left": 659
+      },
+      "style": {
+        "color": "#8d8523",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/74f69159e122c895ea0facb070996dd205221f40",
+        "title": "e.g. Selçuk Alagöz \"Malabadi Köprüsü\"",
+        "trackId": "06kKzXzzIuE6uteIJ2PFHB"
+      },
+      "elementId": "item1276",
+      "href": "https://everynoise.com/engenremap-turkishpsych.html"
+    }
   ]
 }

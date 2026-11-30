@@ -15,9 +15,44 @@
   },
   "elementId": "item9",
   "href": "https://everynoise.com/artistprofile.html?id=7HDjgy7cxQVwdzFdfQUsMi",
-  "id": "7HDjgy7cxQVwdzFdfQUsMi",
+  "spotifyId": "7HDjgy7cxQVwdzFdfQUsMi",
+  "itunesId": null,
   "genres": [
-    "hullindie",
-    "yorkshirefolk"
+    {
+      "genreName": "hull indie",
+      "positioning": {
+        "top": 7755,
+        "left": 433
+      },
+      "style": {
+        "color": "#b07832",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4953ce04a843cec88e01e5d055e648276f0a9560",
+        "title": "e.g. bdrmm \"Happy\"",
+        "trackId": "4sBsParg8ua0dHomXOekyw"
+      },
+      "elementId": "item4798",
+      "href": "https://everynoise.com/engenremap-hullindie.html"
+    },
+    {
+      "genreName": "yorkshire folk",
+      "positioning": {
+        "top": 17241,
+        "left": 729
+      },
+      "style": {
+        "color": "#50a020",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7ffbd6c341fca7e7d9642f82dfbb42adafd1b81c",
+        "title": "e.g. The Watersons \"Country Life\"",
+        "trackId": "2keizhE9fm9uVzuxyIoYXE"
+      },
+      "elementId": "item4949",
+      "href": "https://everynoise.com/engenremap-yorkshirefolk.html"
+    }
   ]
 }

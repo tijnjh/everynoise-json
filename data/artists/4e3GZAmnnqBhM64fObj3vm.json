@@ -15,9 +15,44 @@
   },
   "elementId": "item68",
   "href": "https://everynoise.com/artistprofile.html?id=4e3GZAmnnqBhM64fObj3vm",
-  "id": "4e3GZAmnnqBhM64fObj3vm",
+  "spotifyId": "4e3GZAmnnqBhM64fObj3vm",
+  "itunesId": null,
   "genres": [
-    "quebecindie",
-    "janglerock"
+    {
+      "genreName": "quebec indie",
+      "positioning": {
+        "top": 9426,
+        "left": 473
+      },
+      "style": {
+        "color": "#9d8443",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6a3db4fda408335a9dd9d27db248217fbd9786c8",
+        "title": "e.g. Wolf Parade \"I'll Believe in Anything\"",
+        "trackId": "7zxikeAavSLQVGocbK2nau"
+      },
+      "elementId": "item1441",
+      "href": "https://everynoise.com/engenremap-quebecindie.html"
+    },
+    {
+      "genreName": "jangle rock",
+      "positioning": {
+        "top": 9562,
+        "left": 425
+      },
+      "style": {
+        "color": "#8b913e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4ca92beed2ec70384a6c3d125302883da453b6fa",
+        "title": "e.g. Nyles Lannon \"Love Again\"",
+        "trackId": "5XJ8D5XCtNBwCzKQwTyiNH"
+      },
+      "elementId": "item6170",
+      "href": "https://everynoise.com/engenremap-janglerock.html"
+    }
   ]
 }

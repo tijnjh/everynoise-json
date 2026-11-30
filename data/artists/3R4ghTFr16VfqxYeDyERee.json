@@ -15,9 +15,44 @@
   },
   "elementId": "item61",
   "href": "https://everynoise.com/artistprofile.html?id=3R4ghTFr16VfqxYeDyERee",
-  "id": "3R4ghTFr16VfqxYeDyERee",
+  "spotifyId": "3R4ghTFr16VfqxYeDyERee",
+  "itunesId": null,
   "genres": [
-    "brooklynindie",
-    "vaporsoul"
+    {
+      "genreName": "brooklyn indie",
+      "positioning": {
+        "top": 8546,
+        "left": 447
+      },
+      "style": {
+        "color": "#a5803f",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/19c90988b5e3a3d7a53c27a6dc7434c1d46e17f0",
+        "title": "e.g. DIIV \"Doused\"",
+        "trackId": "30uvCVEYqgktyLfDcI76Hx"
+      },
+      "elementId": "item292",
+      "href": "https://everynoise.com/engenremap-brooklynindie.html"
+    },
+    {
+      "genreName": "vapor soul",
+      "positioning": {
+        "top": 6556,
+        "left": 772
+      },
+      "style": {
+        "color": "#94932d",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/51a944a14aee64518a511c8aa5f3fc26eb706dad",
+        "title": "e.g. mAsis \"Make Me Higher\"",
+        "trackId": "3E26vTRQEnQ02cnPEJpOJ1"
+      },
+      "elementId": "item874",
+      "href": "https://everynoise.com/engenremap-vaporsoul.html"
+    }
   ]
 }

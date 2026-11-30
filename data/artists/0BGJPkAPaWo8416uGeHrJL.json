@@ -15,9 +15,44 @@
   },
   "elementId": "item9",
   "href": "https://everynoise.com/artistprofile.html?id=0BGJPkAPaWo8416uGeHrJL",
-  "id": "0BGJPkAPaWo8416uGeHrJL",
+  "spotifyId": "0BGJPkAPaWo8416uGeHrJL",
+  "itunesId": null,
   "genres": [
-    "australianclassical",
-    "australianjazz"
+    {
+      "genreName": "australian classical",
+      "positioning": {
+        "top": 21681,
+        "left": 366
+      },
+      "style": {
+        "color": "#209fa1",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5d73a48fb91c84f276d00a5bfeb86bfe8628b172",
+        "title": "e.g. Nigel Westlake \"Miss Potter\"",
+        "trackId": "06wX9QLMv2abYPBbIoWISo"
+      },
+      "elementId": "item4474",
+      "href": "https://everynoise.com/engenremap-australianclassical.html"
+    },
+    {
+      "genreName": "australian jazz",
+      "positioning": {
+        "top": 18440,
+        "left": 781
+      },
+      "style": {
+        "color": "#4b9a7f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7a71fdab12cc7fd5b5eadeefe69d676c275eb20d",
+        "title": "e.g. Barney McAll \"Sun Always\"",
+        "trackId": "775nZtOlg5D8Qr29XLfYQ4"
+      },
+      "elementId": "item4643",
+      "href": "https://everynoise.com/engenremap-australianjazz.html"
+    }
   ]
 }

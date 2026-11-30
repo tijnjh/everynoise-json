@@ -15,9 +15,44 @@
   },
   "elementId": "item133",
   "href": "https://everynoise.com/artistprofile.html?id=7FO3VDwx0lXarle5KWuNGA",
-  "id": "7FO3VDwx0lXarle5KWuNGA",
+  "spotifyId": "7FO3VDwx0lXarle5KWuNGA",
+  "itunesId": null,
   "genres": [
-    "suomirock",
-    "finnishhardrock"
+    {
+      "genreName": "suomi rock",
+      "positioning": {
+        "top": 8934,
+        "left": 599
+      },
+      "style": {
+        "color": "#a97e10",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cbdf284169459662d42bdb6a244dcaed53fe7029",
+        "title": "e.g. Ismo Alanko \"Taiteilijaelämää\"",
+        "trackId": "5Jrw5bbvh56dZVDwQGs23d"
+      },
+      "elementId": "item940",
+      "href": "https://everynoise.com/engenremap-suomirock.html"
+    },
+    {
+      "genreName": "finnish hard rock",
+      "positioning": {
+        "top": 4939,
+        "left": 274
+      },
+      "style": {
+        "color": "#d76216",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/67936aaa431e22c980510d0b1f560b9e0452d984",
+        "title": "e.g. Peer Günt \"Backseat\"",
+        "trackId": "5tmeWfDdanrJNEXofs6WEU"
+      },
+      "elementId": "item3000",
+      "href": "https://everynoise.com/engenremap-finnishhardrock.html"
+    }
   ]
 }

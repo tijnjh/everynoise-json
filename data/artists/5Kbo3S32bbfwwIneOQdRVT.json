@@ -15,9 +15,44 @@
   },
   "elementId": "item83",
   "href": "https://everynoise.com/artistprofile.html?id=5Kbo3S32bbfwwIneOQdRVT",
-  "id": "5Kbo3S32bbfwwIneOQdRVT",
+  "spotifyId": "5Kbo3S32bbfwwIneOQdRVT",
+  "itunesId": null,
   "genres": [
-    "chamberchoir",
-    "danishchoir"
+    {
+      "genreName": "chamber choir",
+      "positioning": {
+        "top": 22151,
+        "left": 110
+      },
+      "style": {
+        "color": "#219c45",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/24df2c05eef7506802f54787cf3ec8ab06f698f1",
+        "title": "e.g. Tenebrae \"Miserere\"",
+        "trackId": "2ED1VZ53iRImo252U2PEsu"
+      },
+      "elementId": "item5238",
+      "href": "https://everynoise.com/engenremap-chamberchoir.html"
+    },
+    {
+      "genreName": "danish choir",
+      "positioning": {
+        "top": 21901,
+        "left": 203
+      },
+      "style": {
+        "color": "#1da12d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f0a4b70b4b0648aad738de6fa10319d720608b2d",
+        "title": "e.g. Ars Nova Copenhagen \"I lie\"",
+        "trackId": "4JjFlelE1x55yUnmXSJJvS"
+      },
+      "elementId": "item5879",
+      "href": "https://everynoise.com/engenremap-danishchoir.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item104",
   "href": "https://everynoise.com/artistprofile.html?id=3yOcMDAvJfkvLerTGmID6i",
-  "id": "3yOcMDAvJfkvLerTGmID6i",
+  "spotifyId": "3yOcMDAvJfkvLerTGmID6i",
+  "itunesId": null,
   "genres": [
-    "westcoastrap",
-    "deepeastcoasthiphop"
+    {
+      "genreName": "west coast rap",
+      "positioning": {
+        "top": 5478,
+        "left": 1159
+      },
+      "style": {
+        "color": "#ad7a07",
+        "fontSize": "111%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/36d6ea8f93e43ba531103e228d23fcc4db2851f0",
+        "title": "e.g. Dru Down \"Pimp Of The Year\"",
+        "trackId": "5f8KgDZ8aQKQii0U1qdRbC"
+      },
+      "elementId": "item117",
+      "href": "https://everynoise.com/engenremap-westcoastrap.html"
+    },
+    {
+      "genreName": "deep east coast hip hop",
+      "positioning": {
+        "top": 7398,
+        "left": 1101
+      },
+      "style": {
+        "color": "#ae7315",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a40da0c52754a718bdbb4662e54acba2037e1825",
+        "title": "e.g. Bas Blasta \"Ain't Whatcha Do\"",
+        "trackId": "2MDRM1EbQK8BleLCRJ5a8J"
+      },
+      "elementId": "item4381",
+      "href": "https://everynoise.com/engenremap-deepeastcoasthiphop.html"
+    }
   ]
 }

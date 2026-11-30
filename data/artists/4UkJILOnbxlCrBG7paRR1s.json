@@ -15,9 +15,44 @@
   },
   "elementId": "item94",
   "href": "https://everynoise.com/artistprofile.html?id=4UkJILOnbxlCrBG7paRR1s",
-  "id": "4UkJILOnbxlCrBG7paRR1s",
+  "spotifyId": "4UkJILOnbxlCrBG7paRR1s",
+  "itunesId": null,
   "genres": [
-    "russianclassicalpiano",
-    "austrianclassicalpiano"
+    {
+      "genreName": "russian classical piano",
+      "positioning": {
+        "top": 22531,
+        "left": 486
+      },
+      "style": {
+        "color": "#1fa2da",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e6c85252b818afd6bb03fe316cbac3716665df82",
+        "title": "e.g. Mikhail Pletnev \"Chopin: Nocturne No. 20 in C-Sharp Minor, Op. Posth.\"",
+        "trackId": "2MSgFefjK0T7Iwjvr3OKqV"
+      },
+      "elementId": "item4541",
+      "href": "https://everynoise.com/engenremap-russianclassicalpiano.html"
+    },
+    {
+      "genreName": "austrian classical piano",
+      "positioning": {
+        "top": 22350,
+        "left": 571
+      },
+      "style": {
+        "color": "#20a2cb",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/31d36178770bbf91924d0ce1215c8294c3ffd628",
+        "title": "e.g. Alfred Brendel \"Fantasia in D Minor, K. 397\"",
+        "trackId": "7IHEJdJhju1F2rhIiwgawx"
+      },
+      "elementId": "item5993",
+      "href": "https://everynoise.com/engenremap-austrianclassicalpiano.html"
+    }
   ]
 }

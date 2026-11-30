@@ -15,9 +15,44 @@
   },
   "elementId": "item123",
   "href": "https://everynoise.com/artistprofile.html?id=1Gp39u1ZesXOY3trQcr2r0",
-  "id": "1Gp39u1ZesXOY3trQcr2r0",
+  "spotifyId": "1Gp39u1ZesXOY3trQcr2r0",
+  "itunesId": 295555320,
   "genres": [
-    "depressiveblackmetal",
-    "colombianblackmetal"
+    {
+      "genreName": "depressive black metal",
+      "positioning": {
+        "top": 11234,
+        "left": 66
+      },
+      "style": {
+        "color": "#ad54a6",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/527627d3075702cf7993e591c828df4d99596264",
+        "title": "e.g. Afraid of Destiny \"Take Me Home, Death\"",
+        "trackId": "5AaWNbypMu4SKxoaiDWi4l"
+      },
+      "elementId": "item2930",
+      "href": "https://everynoise.com/engenremap-depressiveblackmetal.html"
+    },
+    {
+      "genreName": "colombian black metal",
+      "positioning": {
+        "top": 10978,
+        "left": 94
+      },
+      "style": {
+        "color": "#d8417d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3a78b31389d151c5645ae69aff055d73d172e1ac",
+        "title": "e.g. Esbbat \"Matalo\"",
+        "trackId": "2o8ynhgGbUaQbM31ujU46p"
+      },
+      "elementId": "item5676",
+      "href": "https://everynoise.com/engenremap-colombianblackmetal.html"
+    }
   ]
 }

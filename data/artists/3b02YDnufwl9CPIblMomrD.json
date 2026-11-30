@@ -15,9 +15,44 @@
   },
   "elementId": "item112",
   "href": "https://everynoise.com/artistprofile.html?id=3b02YDnufwl9CPIblMomrD",
-  "id": "3b02YDnufwl9CPIblMomrD",
+  "spotifyId": "3b02YDnufwl9CPIblMomrD",
+  "itunesId": null,
   "genres": [
-    "solowave",
-    "cardiffindie"
+    {
+      "genreName": "solo wave",
+      "positioning": {
+        "top": 10300,
+        "left": 503
+      },
+      "style": {
+        "color": "#908828",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2db132259d4e7ad516adc585933b85edd3ef0a89",
+        "title": "e.g. Paul Weller \"You Do Something To Me\"",
+        "trackId": "2dINjMxChoALja13fOn99R"
+      },
+      "elementId": "item1269",
+      "href": "https://everynoise.com/engenremap-solowave.html"
+    },
+    {
+      "genreName": "cardiff indie",
+      "positioning": {
+        "top": 10773,
+        "left": 456
+      },
+      "style": {
+        "color": "#9a8636",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6396f9ee09045ed4dbbca2bb504dd76e1167671e",
+        "title": "e.g. CVC \"Sophie\"",
+        "trackId": "2CuvDLvce1lu69DIsZINKe"
+      },
+      "elementId": "item4731",
+      "href": "https://everynoise.com/engenremap-cardiffindie.html"
+    }
   ]
 }

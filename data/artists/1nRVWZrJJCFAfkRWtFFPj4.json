@@ -15,10 +15,62 @@
   },
   "elementId": "item19",
   "href": "https://everynoise.com/artistprofile.html?id=1nRVWZrJJCFAfkRWtFFPj4",
-  "id": "1nRVWZrJJCFAfkRWtFFPj4",
+  "spotifyId": "1nRVWZrJJCFAfkRWtFFPj4",
+  "itunesId": null,
   "genres": [
-    "rockandaluz",
-    "sevillaindie",
-    "spanishprogressiverock"
+    {
+      "genreName": "rock andaluz",
+      "positioning": {
+        "top": 10628,
+        "left": 650
+      },
+      "style": {
+        "color": "#b67a0f",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f0326fa645f4ab00b3302cf143f5dd4ff72becad",
+        "title": "e.g. MARTIRES DEL COMPAS \"Colores\"",
+        "trackId": "7DuGsuSO82wJJLSrVS1Mqe"
+      },
+      "elementId": "item1595",
+      "href": "https://everynoise.com/engenremap-rockandaluz.html"
+    },
+    {
+      "genreName": "sevilla indie",
+      "positioning": {
+        "top": 5705,
+        "left": 462
+      },
+      "style": {
+        "color": "#ad8238",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c859f7dab9b6175aafcb93ab1e28ee0046191228",
+        "title": "e.g. Derby Motoreta’s Burrito Kachimba \"Las Leyes De La Frontera\"",
+        "trackId": "54rmOG56q3iMXK8dSbTwoH"
+      },
+      "elementId": "item4709",
+      "href": "https://everynoise.com/engenremap-sevillaindie.html"
+    },
+    {
+      "genreName": "spanish progressive rock",
+      "positioning": {
+        "top": 9291,
+        "left": 310
+      },
+      "style": {
+        "color": "#b27d6f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5d4674656637822ddf007dd211057f6740fb0a85",
+        "title": "e.g. Toundra \"El Odio. Parte I\"",
+        "trackId": "0NE9QEMV1ljhNC8WB6UqYC"
+      },
+      "elementId": "item5163",
+      "href": "https://everynoise.com/engenremap-spanishprogressiverock.html"
+    }
   ]
 }

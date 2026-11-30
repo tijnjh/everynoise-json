@@ -15,10 +15,62 @@
   },
   "elementId": "item26",
   "href": "https://everynoise.com/artistprofile.html?id=5Mh3ytajhEkNUhgNEI4tvM",
-  "id": "5Mh3ytajhEkNUhgNEI4tvM",
+  "spotifyId": "5Mh3ytajhEkNUhgNEI4tvM",
+  "itunesId": null,
   "genres": [
-    "rockurbanomexicano",
-    "mexicanhardcore",
-    "punkmexicano"
+    {
+      "genreName": "rock urbano mexicano",
+      "positioning": {
+        "top": 10711,
+        "left": 495
+      },
+      "style": {
+        "color": "#be7210",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/08cf79cddde20cd10b22fa774b961b68c3d7d366",
+        "title": "e.g. Alma Callejera \"Me Hiciste Soñar\"",
+        "trackId": "1s2D23aUfClRj33idZhoky"
+      },
+      "elementId": "item794",
+      "href": "https://everynoise.com/engenremap-rockurbanomexicano.html"
+    },
+    {
+      "genreName": "mexican hardcore",
+      "positioning": {
+        "top": 8419,
+        "left": 291
+      },
+      "style": {
+        "color": "#e64e2d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d088e6efebfb92bc79cb6d413b8b4ad9e016225d",
+        "title": "e.g. Senda de Honor \"Abre los Ojos\"",
+        "trackId": "4prRaaPBZAjqmK0SaUJb92"
+      },
+      "elementId": "item4759",
+      "href": "https://everynoise.com/engenremap-mexicanhardcore.html"
+    },
+    {
+      "genreName": "punk mexicano",
+      "positioning": {
+        "top": 11063,
+        "left": 317
+      },
+      "style": {
+        "color": "#de482d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3bb672fddedaba842792358bc8334d16a0018431",
+        "title": "e.g. Colectivo Caótico \"Orden Mundial\"",
+        "trackId": "5b6Xt5IoZNqCbpHK97U2TL"
+      },
+      "elementId": "item4838",
+      "href": "https://everynoise.com/engenremap-punkmexicano.html"
+    }
   ]
 }

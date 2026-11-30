@@ -15,9 +15,44 @@
   },
   "elementId": "item134",
   "href": "https://everynoise.com/artistprofile.html?id=2F9XoEZAS7hbMtrviDIHp4",
-  "id": "2F9XoEZAS7hbMtrviDIHp4",
+  "spotifyId": "2F9XoEZAS7hbMtrviDIHp4",
+  "itunesId": null,
   "genres": [
-    "indieanthemfolk",
-    "onepersonband"
+    {
+      "genreName": "indie anthem-folk",
+      "positioning": {
+        "top": 13626,
+        "left": 542
+      },
+      "style": {
+        "color": "#6d9b12",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e8fa13df443d5d8dcbcef790ad22aa4be99c54fe",
+        "title": "e.g. Harrison Storm \"Be Slow\"",
+        "trackId": "3j2SaDGyzZhiifh5g5tmNw"
+      },
+      "elementId": "item348",
+      "href": "https://everynoise.com/engenremap-indieanthemfolk.html"
+    },
+    {
+      "genreName": "one-person band",
+      "positioning": {
+        "top": 10438,
+        "left": 593
+      },
+      "style": {
+        "color": "#9c7f47",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4cf53d6a3a7b9bfaad0d3eed33642a4a05c844f1",
+        "title": "e.g. Scott H. Biram \"Blood Sweat & Murder\"",
+        "trackId": "6SBTPHeoGdEBOoP1DLWtdR"
+      },
+      "elementId": "item3618",
+      "href": "https://everynoise.com/engenremap-onepersonband.html"
+    }
   ]
 }

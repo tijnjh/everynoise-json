@@ -15,9 +15,44 @@
   },
   "elementId": "item7",
   "href": "https://everynoise.com/artistprofile.html?id=43ubj4kxkN6UZcmRu1ZJDW",
-  "id": "43ubj4kxkN6UZcmRu1ZJDW",
+  "spotifyId": "43ubj4kxkN6UZcmRu1ZJDW",
+  "itunesId": null,
   "genres": [
-    "deepgermanindie",
-    "leipzigindie"
+    {
+      "genreName": "deep german indie",
+      "positioning": {
+        "top": 8249,
+        "left": 593
+      },
+      "style": {
+        "color": "#95882e",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6f6a0e43b4f1b345419b08b9a3a7d9bc3b41411f",
+        "title": "e.g. Laing \"Zeig deine Muskeln\"",
+        "trackId": "2Dj6VLSxrOpF7YgpDJeaPm"
+      },
+      "elementId": "item3054",
+      "href": "https://everynoise.com/engenremap-deepgermanindie.html"
+    },
+    {
+      "genreName": "leipzig indie",
+      "positioning": {
+        "top": 6618,
+        "left": 788
+      },
+      "style": {
+        "color": "#948b51",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9857e86342d83c92f283eba8b504a23840370253",
+        "title": "e.g. Das Paradies \"Das große Versprechen\"",
+        "trackId": "3wFLSDMNdr2HJlM9i8kHFh"
+      },
+      "elementId": "item4002",
+      "href": "https://everynoise.com/engenremap-leipzigindie.html"
+    }
   ]
 }

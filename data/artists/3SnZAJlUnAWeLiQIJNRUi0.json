@@ -15,9 +15,44 @@
   },
   "elementId": "item164",
   "href": "https://everynoise.com/artistprofile.html?id=3SnZAJlUnAWeLiQIJNRUi0",
-  "id": "3SnZAJlUnAWeLiQIJNRUi0",
+  "spotifyId": "3SnZAJlUnAWeLiQIJNRUi0",
+  "itunesId": null,
   "genres": [
-    "deconstructedclub",
-    "australianambient"
+    {
+      "genreName": "deconstructed club",
+      "positioning": {
+        "top": 8702,
+        "left": 596
+      },
+      "style": {
+        "color": "#9d8285",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/698ca2a78d701c6cf4bd598d417e5ec844f2dcab",
+        "title": "e.g. Toxe \"Be By The Sea\"",
+        "trackId": "0WcayInNTtGrt4DWIb45KF"
+      },
+      "elementId": "item2055",
+      "href": "https://everynoise.com/engenremap-deconstructedclub.html"
+    },
+    {
+      "genreName": "australian ambient",
+      "positioning": {
+        "top": 15488,
+        "left": 360
+      },
+      "style": {
+        "color": "#5194c8",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4b340067c78299dd861d2c44b305c761a65e0a52",
+        "title": "e.g. Alex Albrecht pres. Melquíades \"Forest from the trees\"",
+        "trackId": "4560D3Uz2A50H6oLQoS4N3"
+      },
+      "elementId": "item3719",
+      "href": "https://everynoise.com/engenremap-australianambient.html"
+    }
   ]
 }

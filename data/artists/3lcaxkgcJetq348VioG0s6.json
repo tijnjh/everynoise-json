@@ -15,9 +15,44 @@
   },
   "elementId": "item199",
   "href": "https://everynoise.com/artistprofile.html?id=3lcaxkgcJetq348VioG0s6",
-  "id": "3lcaxkgcJetq348VioG0s6",
+  "spotifyId": "3lcaxkgcJetq348VioG0s6",
+  "itunesId": null,
   "genres": [
-    "rapfrancais",
-    "cloudrapfrancais"
+    {
+      "genreName": "rap francais",
+      "positioning": {
+        "top": 8502,
+        "left": 1106
+      },
+      "style": {
+        "color": "#a49202",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7d8d059f0e31f62b7637e4179130c6ecb3e1c391",
+        "title": "e.g. Shotas \"LVC\"",
+        "trackId": "1RE1SDPjuilKM6tLIMxTtP"
+      },
+      "elementId": "item161",
+      "href": "https://everynoise.com/engenremap-rapfrancais.html"
+    },
+    {
+      "genreName": "cloud rap francais",
+      "positioning": {
+        "top": 11315,
+        "left": 1047
+      },
+      "style": {
+        "color": "#8d9803",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d8775cc66d27d1bce8bed3d761798fee5f123354",
+        "title": "e.g. Roshi \"Journal de bord\"",
+        "trackId": "7ATSdSIJfgcaIiJz0U7WCT"
+      },
+      "elementId": "item452",
+      "href": "https://everynoise.com/engenremap-cloudrapfrancais.html"
+    }
   ]
 }

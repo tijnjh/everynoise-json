@@ -15,9 +15,44 @@
   },
   "elementId": "item7",
   "href": "https://everynoise.com/artistprofile.html?id=1yjAx9cww4f1QuAaN3dUI2",
-  "id": "1yjAx9cww4f1QuAaN3dUI2",
+  "spotifyId": "1yjAx9cww4f1QuAaN3dUI2",
+  "itunesId": 208465961,
   "genres": [
-    "frenchsynthpop",
-    "italodisco"
+    {
+      "genreName": "french synthpop",
+      "positioning": {
+        "top": 5319,
+        "left": 607
+      },
+      "style": {
+        "color": "#9f8d48",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/efedfba82d81ac898dddc76777397e19bab37b60",
+        "title": "e.g. Flavien Berger \"La fête noire\"",
+        "trackId": "0zHTtxEVQhE643OzB3XI1U"
+      },
+      "elementId": "item762",
+      "href": "https://everynoise.com/engenremap-frenchsynthpop.html"
+    },
+    {
+      "genreName": "italo disco",
+      "positioning": {
+        "top": 2054,
+        "left": 977
+      },
+      "style": {
+        "color": "#ba823f",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/29cb5b8e51042c8c0704fcc7b41b456410404fab",
+        "title": "e.g. Miko Mission \"How old are you\"",
+        "trackId": "6hJHHOcgca3bZJsqPtg2og"
+      },
+      "elementId": "item1141",
+      "href": "https://everynoise.com/engenremap-italodisco.html"
+    }
   ]
 }

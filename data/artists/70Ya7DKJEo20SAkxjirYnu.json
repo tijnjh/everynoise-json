@@ -15,9 +15,44 @@
   },
   "elementId": "item57",
   "href": "https://everynoise.com/artistprofile.html?id=70Ya7DKJEo20SAkxjirYnu",
-  "id": "70Ya7DKJEo20SAkxjirYnu",
+  "spotifyId": "70Ya7DKJEo20SAkxjirYnu",
+  "itunesId": 278650428,
   "genres": [
-    "turkishpop",
-    "turkishrock"
+    {
+      "genreName": "turkish pop",
+      "positioning": {
+        "top": 7681,
+        "left": 744
+      },
+      "style": {
+        "color": "#a2880b",
+        "fontSize": "112%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0402af5596e6ca5b7a9dbedc81b0621e2fbd13d4",
+        "title": "e.g. Burcu Güneş \"Anıları Yak\"",
+        "trackId": "46f5m73YzI227nseI9LquF"
+      },
+      "elementId": "item100",
+      "href": "https://everynoise.com/engenremap-turkishpop.html"
+    },
+    {
+      "genreName": "turkish rock",
+      "positioning": {
+        "top": 10932,
+        "left": 554
+      },
+      "style": {
+        "color": "#90891d",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3fd76c35dd584858b3506d00b2b6106340411d10",
+        "title": "e.g. Gece \"Ben Öldüm\"",
+        "trackId": "3de9GVjuFpwVM6uC5YLQS2"
+      },
+      "elementId": "item200",
+      "href": "https://everynoise.com/engenremap-turkishrock.html"
+    }
   ]
 }

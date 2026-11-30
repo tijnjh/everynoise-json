@@ -15,9 +15,44 @@
   },
   "elementId": "item99",
   "href": "https://everynoise.com/artistprofile.html?id=2zS0B70NT5luhrKlw1jvdd",
-  "id": "2zS0B70NT5luhrKlw1jvdd",
+  "spotifyId": "2zS0B70NT5luhrKlw1jvdd",
+  "itunesId": null,
   "genres": [
-    "christianpunk",
-    "christianhardcore"
+    {
+      "genreName": "christian punk",
+      "positioning": {
+        "top": 6965,
+        "left": 392
+      },
+      "style": {
+        "color": "#d26418",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/894c96ea4a0b1c6fe89a31b801084ffed1fd05b8",
+        "title": "e.g. Ninety Pound Wuss \"Perserverences\"",
+        "trackId": "6nuUk5McjC2UVQHlbTInui"
+      },
+      "elementId": "item2410",
+      "href": "https://everynoise.com/engenremap-christianpunk.html"
+    },
+    {
+      "genreName": "christian hardcore",
+      "positioning": {
+        "top": 9725,
+        "left": 279
+      },
+      "style": {
+        "color": "#de5331",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2e169d117dd3e26f14262d8745b7f6544d1fce08",
+        "title": "e.g. No Innocent Victim \"C.E.B.\"",
+        "trackId": "2pKCoqMfXLs218EcbUJoRu"
+      },
+      "elementId": "item3169",
+      "href": "https://everynoise.com/engenremap-christianhardcore.html"
+    }
   ]
 }

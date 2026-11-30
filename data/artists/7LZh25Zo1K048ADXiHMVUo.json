@@ -15,9 +15,44 @@
   },
   "elementId": "item123",
   "href": "https://everynoise.com/artistprofile.html?id=7LZh25Zo1K048ADXiHMVUo",
-  "id": "7LZh25Zo1K048ADXiHMVUo",
+  "spotifyId": "7LZh25Zo1K048ADXiHMVUo",
+  "itunesId": null,
   "genres": [
-    "colombianhiphop",
-    "trapcolombiano"
+    {
+      "genreName": "colombian hip hop",
+      "positioning": {
+        "top": 8151,
+        "left": 1099
+      },
+      "style": {
+        "color": "#ab830f",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/05a00179ed01180db45f3431509687dce72c6806",
+        "title": "e.g. No Rules Clan \"Quien Va\"",
+        "trackId": "21WsQHnPcE2nGM7RUyuEay"
+      },
+      "elementId": "item862",
+      "href": "https://everynoise.com/engenremap-colombianhiphop.html"
+    },
+    {
+      "genreName": "trap colombiano",
+      "positioning": {
+        "top": 6298,
+        "left": 1106
+      },
+      "style": {
+        "color": "#a58e05",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/788238acd439da083fabc9d6b0d92eff3f4faf35",
+        "title": "e.g. Ryan Castro \"QUEMA\"",
+        "trackId": "2hn2zOA2XFlv6DSmesylrL"
+      },
+      "elementId": "item993",
+      "href": "https://everynoise.com/engenremap-trapcolombiano.html"
+    }
   ]
 }

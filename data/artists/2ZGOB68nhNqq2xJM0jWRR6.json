@@ -15,9 +15,44 @@
   },
   "elementId": "item115",
   "href": "https://everynoise.com/artistprofile.html?id=2ZGOB68nhNqq2xJM0jWRR6",
-  "id": "2ZGOB68nhNqq2xJM0jWRR6",
+  "spotifyId": "2ZGOB68nhNqq2xJM0jWRR6",
+  "itunesId": null,
   "genres": [
-    "sacramentoindie",
-    "americanoi"
+    {
+      "genreName": "sacramento indie",
+      "positioning": {
+        "top": 8321,
+        "left": 406
+      },
+      "style": {
+        "color": "#b77431",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d0fca1a516d07cea609f8f259faf940af456cdfa",
+        "title": "e.g. Deftones \"Change (In the House of Flies)\"",
+        "trackId": "51c94ac31swyDQj9B3Lzs3"
+      },
+      "elementId": "item565",
+      "href": "https://everynoise.com/engenremap-sacramentoindie.html"
+    },
+    {
+      "genreName": "american oi",
+      "positioning": {
+        "top": 8887,
+        "left": 376
+      },
+      "style": {
+        "color": "#e25120",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f59a02805cf05f81386021d619a888edb06bc10f",
+        "title": "e.g. Broken Heroes \"Smashing Hippies\"",
+        "trackId": "7bwHGrfPXJw8OCxLQsCxSR"
+      },
+      "elementId": "item4562",
+      "href": "https://everynoise.com/engenremap-americanoi.html"
+    }
   ]
 }

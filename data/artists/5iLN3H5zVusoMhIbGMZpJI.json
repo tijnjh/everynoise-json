@@ -15,9 +15,44 @@
   },
   "elementId": "item25",
   "href": "https://everynoise.com/artistprofile.html?id=5iLN3H5zVusoMhIbGMZpJI",
-  "id": "5iLN3H5zVusoMhIbGMZpJI",
+  "spotifyId": "5iLN3H5zVusoMhIbGMZpJI",
+  "itunesId": null,
   "genres": [
-    "polishalternativerock",
-    "polishpunk"
+    {
+      "genreName": "polish alternative rock",
+      "positioning": {
+        "top": 6754,
+        "left": 477
+      },
+      "style": {
+        "color": "#b5791d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/eb99755b2394c4ae9952ea730e01a5aa1815d482",
+        "title": "e.g. Lao Che \"Wojenka\"",
+        "trackId": "675FZ1NEbcwiCO9vHoiQpu"
+      },
+      "elementId": "item1868",
+      "href": "https://everynoise.com/engenremap-polishalternativerock.html"
+    },
+    {
+      "genreName": "polish punk",
+      "positioning": {
+        "top": 7335,
+        "left": 427
+      },
+      "style": {
+        "color": "#d3621a",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c56679f961f5afc259c767c6e481f9c2dde9d470",
+        "title": "e.g. TZN Xenna \"Dzieci z Brudnej Ulicy\"",
+        "trackId": "2tFuQio2t5lVyCNqWudjkA"
+      },
+      "elementId": "item2135",
+      "href": "https://everynoise.com/engenremap-polishpunk.html"
+    }
   ]
 }

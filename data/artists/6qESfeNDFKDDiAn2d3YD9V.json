@@ -15,9 +15,44 @@
   },
   "elementId": "item13",
   "href": "https://everynoise.com/artistprofile.html?id=6qESfeNDFKDDiAn2d3YD9V",
-  "id": "6qESfeNDFKDDiAn2d3YD9V",
+  "spotifyId": "6qESfeNDFKDDiAn2d3YD9V",
+  "itunesId": null,
   "genres": [
-    "melodicthrash",
-    "northcarolinametal"
+    {
+      "genreName": "melodic thrash",
+      "positioning": {
+        "top": 7498,
+        "left": 231
+      },
+      "style": {
+        "color": "#e94c3c",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6bbda0d3a9267f88327cb2f3ca939165f69a8c71",
+        "title": "e.g. Kreator \"Satan Is Real\"",
+        "trackId": "14M68PdZSSMRzTBuJNuxO6"
+      },
+      "elementId": "item1212",
+      "href": "https://everynoise.com/engenremap-melodicthrash.html"
+    },
+    {
+      "genreName": "north carolina metal",
+      "positioning": {
+        "top": 9798,
+        "left": 214
+      },
+      "style": {
+        "color": "#d05953",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3713c622594a7911d85533ebdd45be79ee14e197",
+        "title": "e.g. Corrosion Of Conformity \"Clean My Wounds\"",
+        "trackId": "6g48vpikqU2atsrDXdGzKo"
+      },
+      "elementId": "item3589",
+      "href": "https://everynoise.com/engenremap-northcarolinametal.html"
+    }
   ]
 }

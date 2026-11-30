@@ -15,9 +15,44 @@
   },
   "elementId": "item87",
   "href": "https://everynoise.com/artistprofile.html?id=0CNRlGlrNHh3Zc2RjAWZzp",
-  "id": "0CNRlGlrNHh3Zc2RjAWZzp",
+  "spotifyId": "0CNRlGlrNHh3Zc2RjAWZzp",
+  "itunesId": null,
   "genres": [
-    "historicalkeyboard",
-    "classicalpianoduo"
+    {
+      "genreName": "historical keyboard",
+      "positioning": {
+        "top": 20953,
+        "left": 521
+      },
+      "style": {
+        "color": "#3898a4",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/289b81d7c9a13d5bc6eeed30a67ef61b471e4cf2",
+        "title": "e.g. Andreas Staier \"Variations on an Original Theme in A-Flat Major, D. 813: VI. Variation V\"",
+        "trackId": "2PNQn586IZGtwOAKwtEFBn"
+      },
+      "elementId": "item6131",
+      "href": "https://everynoise.com/engenremap-historicalkeyboard.html"
+    },
+    {
+      "genreName": "classical piano duo",
+      "positioning": {
+        "top": 21800,
+        "left": 663
+      },
+      "style": {
+        "color": "#1aa3db",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1cf416b3d3fe0eb97fad749709dafa1289854c61",
+        "title": "e.g. Katia & Marielle Labèque \"Experiences No. 1\"",
+        "trackId": "0mzR33gjjDyoLsBJWLkkcy"
+      },
+      "elementId": "item6141",
+      "href": "https://everynoise.com/engenremap-classicalpianoduo.html"
+    }
   ]
 }

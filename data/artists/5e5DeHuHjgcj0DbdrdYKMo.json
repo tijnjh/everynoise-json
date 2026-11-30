@@ -15,9 +15,44 @@
   },
   "elementId": "item42",
   "href": "https://everynoise.com/artistprofile.html?id=5e5DeHuHjgcj0DbdrdYKMo",
-  "id": "5e5DeHuHjgcj0DbdrdYKMo",
+  "spotifyId": "5e5DeHuHjgcj0DbdrdYKMo",
+  "itunesId": 49294982,
   "genres": [
-    "microhouse",
-    "dubtechno"
+    {
+      "genreName": "microhouse",
+      "positioning": {
+        "top": 2302,
+        "left": 1134
+      },
+      "style": {
+        "color": "#9b91bb",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/970433dd35825dfd9a57de60b0665e8f9bee1c52",
+        "title": "e.g. Isolée \"Let's Dence\"",
+        "trackId": "6gER6E2sJXk9zqXdQ8c6Ew"
+      },
+      "elementId": "item1615",
+      "href": "https://everynoise.com/engenremap-microhouse.html"
+    },
+    {
+      "genreName": "dub techno",
+      "positioning": {
+        "top": 2951,
+        "left": 1058
+      },
+      "style": {
+        "color": "#8c91d3",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5e3faa2f69b12e2171f065cbbf721b8da24758e3",
+        "title": "e.g. Fluxion \"Broadcast\"",
+        "trackId": "3Iu53XRWr4soEDlRPhki3b"
+      },
+      "elementId": "item3331",
+      "href": "https://everynoise.com/engenremap-dubtechno.html"
+    }
   ]
 }

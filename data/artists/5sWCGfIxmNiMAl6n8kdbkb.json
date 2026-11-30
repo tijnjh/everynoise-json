@@ -15,10 +15,62 @@
   },
   "elementId": "item72",
   "href": "https://everynoise.com/artistprofile.html?id=5sWCGfIxmNiMAl6n8kdbkb",
-  "id": "5sWCGfIxmNiMAl6n8kdbkb",
+  "spotifyId": "5sWCGfIxmNiMAl6n8kdbkb",
+  "itunesId": null,
   "genres": [
-    "rumba",
-    "rockandaluz",
-    "canteflamenco"
+    {
+      "genreName": "rumba",
+      "positioning": {
+        "top": 12665,
+        "left": 925
+      },
+      "style": {
+        "color": "#a18336",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/eb236873e8cc1263d8a8be68c4a7845a93d788b6",
+        "title": "e.g. Los Chunguitos \"Me Quedo Contigo\"",
+        "trackId": "3ROd8cCRdRJpeh6P2zTAJk"
+      },
+      "elementId": "item627",
+      "href": "https://everynoise.com/engenremap-rumba.html"
+    },
+    {
+      "genreName": "rock andaluz",
+      "positioning": {
+        "top": 10628,
+        "left": 650
+      },
+      "style": {
+        "color": "#b67a0f",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f0326fa645f4ab00b3302cf143f5dd4ff72becad",
+        "title": "e.g. MARTIRES DEL COMPAS \"Colores\"",
+        "trackId": "7DuGsuSO82wJJLSrVS1Mqe"
+      },
+      "elementId": "item1595",
+      "href": "https://everynoise.com/engenremap-rockandaluz.html"
+    },
+    {
+      "genreName": "cante flamenco",
+      "positioning": {
+        "top": 19416,
+        "left": 851
+      },
+      "style": {
+        "color": "#5f931d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5d50ff0c6efc73ad156a7c800b0bb5c9ba5ccd08",
+        "title": "e.g. El Chocolate \"No Quitarme la Botella - Fandango\"",
+        "trackId": "2pC1Ke7EdiZUm5A7gB8DzH"
+      },
+      "elementId": "item2050",
+      "href": "https://everynoise.com/engenremap-canteflamenco.html"
+    }
   ]
 }

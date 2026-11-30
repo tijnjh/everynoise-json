@@ -15,9 +15,44 @@
   },
   "elementId": "item75",
   "href": "https://everynoise.com/artistprofile.html?id=2ooCoJqYQKKCrYnvTYwObo",
-  "id": "2ooCoJqYQKKCrYnvTYwObo",
+  "spotifyId": "2ooCoJqYQKKCrYnvTYwObo",
+  "itunesId": null,
   "genres": [
-    "scottishindie",
-    "britishexperimental"
+    {
+      "genreName": "scottish indie",
+      "positioning": {
+        "top": 8469,
+        "left": 392
+      },
+      "style": {
+        "color": "#a47e39",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/755b6202f21285d68a490aeb763f27272ce6ecd2",
+        "title": "e.g. Teenage Fanclub \"What You Do To Me\"",
+        "trackId": "6DOJgDuUVDaJ98GQxwyLTh"
+      },
+      "elementId": "item1469",
+      "href": "https://everynoise.com/engenremap-scottishindie.html"
+    },
+    {
+      "genreName": "british experimental",
+      "positioning": {
+        "top": 13158,
+        "left": 503
+      },
+      "style": {
+        "color": "#7e7496",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c617d7c4e5b3e66570dd20a46751ad518bebaa59",
+        "title": "e.g. Coil \"Tattooed Man - Remastered\"",
+        "trackId": "6YMkdLrYm6jyOn6xq6GqgY"
+      },
+      "elementId": "item3883",
+      "href": "https://everynoise.com/engenremap-britishexperimental.html"
+    }
   ]
 }

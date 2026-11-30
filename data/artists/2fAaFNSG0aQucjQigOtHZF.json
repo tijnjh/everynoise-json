@@ -15,9 +15,44 @@
   },
   "elementId": "item144",
   "href": "https://everynoise.com/artistprofile.html?id=2fAaFNSG0aQucjQigOtHZF",
-  "id": "2fAaFNSG0aQucjQigOtHZF",
+  "spotifyId": "2fAaFNSG0aQucjQigOtHZF",
+  "itunesId": null,
   "genres": [
-    "frenchpop",
-    "popquebecois"
+    {
+      "genreName": "french pop",
+      "positioning": {
+        "top": 9855,
+        "left": 711
+      },
+      "style": {
+        "color": "#9e8708",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c4ea074194e84f4d281e0adebbcc21b660b4259b",
+        "title": "e.g. Amir \"Longtemps\"",
+        "trackId": "73yB2HMz9zu0VcueZ4P1UU"
+      },
+      "elementId": "item194",
+      "href": "https://everynoise.com/engenremap-frenchpop.html"
+    },
+    {
+      "genreName": "pop quebecois",
+      "positioning": {
+        "top": 9278,
+        "left": 612
+      },
+      "style": {
+        "color": "#928f0d",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4271d79c7be5804465165ba95edc622b1e9b8863",
+        "title": "e.g. Andréanne A. Malette \"Fou\"",
+        "trackId": "3rOZqce1BxTwNZW92Ojtzn"
+      },
+      "elementId": "item1670",
+      "href": "https://everynoise.com/engenremap-popquebecois.html"
+    }
   ]
 }

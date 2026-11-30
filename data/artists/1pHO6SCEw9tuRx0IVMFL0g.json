@@ -15,9 +15,44 @@
   },
   "elementId": "item85",
   "href": "https://everynoise.com/artistprofile.html?id=1pHO6SCEw9tuRx0IVMFL0g",
-  "id": "1pHO6SCEw9tuRx0IVMFL0g",
+  "spotifyId": "1pHO6SCEw9tuRx0IVMFL0g",
+  "itunesId": 1337840964,
   "genres": [
-    "indiepop",
-    "brooklynindie"
+    {
+      "genreName": "indie pop",
+      "positioning": {
+        "top": 11292,
+        "left": 573
+      },
+      "style": {
+        "color": "#81931e",
+        "fontSize": "112%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/24014ce72466a645baf03cee71fb065bfffef740",
+        "title": "e.g. Phoebe Bridgers \"Motion Sickness\"",
+        "trackId": "5xo8RrjJ9CVNrtRg2S3B1R"
+      },
+      "elementId": "item92",
+      "href": "https://everynoise.com/engenremap-indiepop.html"
+    },
+    {
+      "genreName": "brooklyn indie",
+      "positioning": {
+        "top": 8546,
+        "left": 447
+      },
+      "style": {
+        "color": "#a5803f",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/19c90988b5e3a3d7a53c27a6dc7434c1d46e17f0",
+        "title": "e.g. DIIV \"Doused\"",
+        "trackId": "30uvCVEYqgktyLfDcI76Hx"
+      },
+      "elementId": "item292",
+      "href": "https://everynoise.com/engenremap-brooklynindie.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item220",
   "href": "https://everynoise.com/artistprofile.html?id=78fAtGKcAeu68c4mPLo9Q9",
-  "id": "78fAtGKcAeu68c4mPLo9Q9",
+  "spotifyId": "78fAtGKcAeu68c4mPLo9Q9",
+  "itunesId": null,
   "genres": [
-    "techhouse",
-    "retechno"
+    {
+      "genreName": "tech house",
+      "positioning": {
+        "top": 555,
+        "left": 1347
+      },
+      "style": {
+        "color": "#d47b9b",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0113b58da8f8013fcf266f86819c2ac73e9b17be",
+        "title": "e.g. Deeper Purpose \"Up N' Down (feat. JmNPR)\"",
+        "trackId": "0XT1NN2f0Zb3vjW4Z46Bmi"
+      },
+      "elementId": "item408",
+      "href": "https://everynoise.com/engenremap-techhouse.html"
+    },
+    {
+      "genreName": "re:techno",
+      "positioning": {
+        "top": 44,
+        "left": 1162
+      },
+      "style": {
+        "color": "#e178d5",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5ac5f9e9bb02e2c24d56c1428f2f28ddbc4456a0",
+        "title": "e.g. Odessa Soundfreaks \"Euro Tour\"",
+        "trackId": "0KyeDfT2xOrEXRMGGqAAqg"
+      },
+      "elementId": "item5350",
+      "href": "https://everynoise.com/engenremap-retechno.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item30",
   "href": "https://everynoise.com/artistprofile.html?id=1H5Rudmkfmt5arHgaP4bap",
-  "id": "1H5Rudmkfmt5arHgaP4bap",
+  "spotifyId": "1H5Rudmkfmt5arHgaP4bap",
+  "itunesId": 1342506053,
   "genres": [
-    "laplandmetal",
-    "germanblackmetal"
+    {
+      "genreName": "lapland metal",
+      "positioning": {
+        "top": 4909,
+        "left": 245
+      },
+      "style": {
+        "color": "#d16138",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1b86202452819341b947fbca9378654c4e386aa4",
+        "title": "e.g. Sonata Arctica \"Tallulah\"",
+        "trackId": "33F4l7xj1cEeiqyUCfHlvw"
+      },
+      "elementId": "item3299",
+      "href": "https://everynoise.com/engenremap-laplandmetal.html"
+    },
+    {
+      "genreName": "german black metal",
+      "positioning": {
+        "top": 10122,
+        "left": 73
+      },
+      "style": {
+        "color": "#c94a80",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/49dd168dd5f859b2c28e81e139b4c3828d741242",
+        "title": "e.g. Totenwache \"Urteil: Niedergang\"",
+        "trackId": "5qG6pdOeRyYhLwkbL7OWkE"
+      },
+      "elementId": "item3928",
+      "href": "https://everynoise.com/engenremap-germanblackmetal.html"
+    }
   ]
 }

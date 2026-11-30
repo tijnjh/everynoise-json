@@ -15,9 +15,44 @@
   },
   "elementId": "item21",
   "href": "https://everynoise.com/artistprofile.html?id=0iqlh7H9QaMblG4YrGI4vS",
-  "id": "0iqlh7H9QaMblG4YrGI4vS",
+  "spotifyId": "0iqlh7H9QaMblG4YrGI4vS",
+  "itunesId": null,
   "genres": [
-    "synthprog",
-    "classicdanishrock"
+    {
+      "genreName": "synth prog",
+      "positioning": {
+        "top": 12734,
+        "left": 429
+      },
+      "style": {
+        "color": "#898467",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5f45f241f0b9671a37570002cb65aae7f2e9e69b",
+        "title": "e.g. Neuschwanstein \"Loafer Jack\"",
+        "trackId": "4XLBJiWoGg6BZhQsVAVHRp"
+      },
+      "elementId": "item3486",
+      "href": "https://everynoise.com/engenremap-synthprog.html"
+    },
+    {
+      "genreName": "classic danish rock",
+      "positioning": {
+        "top": 11783,
+        "left": 612
+      },
+      "style": {
+        "color": "#94841c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f0c76bc08b00ef8c7a7a939e2d35032e6f5703b9",
+        "title": "e.g. Alrune Rod \"Natskyggevej\"",
+        "trackId": "3vVDlM0teYqCgxFVt8BJT4"
+      },
+      "elementId": "item4458",
+      "href": "https://everynoise.com/engenremap-classicdanishrock.html"
+    }
   ]
 }

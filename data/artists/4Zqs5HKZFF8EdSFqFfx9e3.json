@@ -15,10 +15,62 @@
   },
   "elementId": "item162",
   "href": "https://everynoise.com/artistprofile.html?id=4Zqs5HKZFF8EdSFqFfx9e3",
-  "id": "4Zqs5HKZFF8EdSFqFfx9e3",
+  "spotifyId": "4Zqs5HKZFF8EdSFqFfx9e3",
+  "itunesId": null,
   "genres": [
-    "russianrock",
-    "russianpunk",
-    "belarusianindie"
+    {
+      "genreName": "russian rock",
+      "positioning": {
+        "top": 8726,
+        "left": 683
+      },
+      "style": {
+        "color": "#a97914",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b39af4442806bfd470acceafa83d69db5ced31b8",
+        "title": "e.g. Krematorij \"Маленькая девочка\"",
+        "trackId": "0XJ5a6k1plnnTXvhYCEDzI"
+      },
+      "elementId": "item964",
+      "href": "https://everynoise.com/engenremap-russianrock.html"
+    },
+    {
+      "genreName": "russian punk",
+      "positioning": {
+        "top": 6866,
+        "left": 540
+      },
+      "style": {
+        "color": "#c26e14",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d9fe6b3be1d03e363925b331509d52df26b3e45c",
+        "title": "e.g. НАИВ \"Часики\"",
+        "trackId": "1cLvUOtNSkQkXA7Avly67L"
+      },
+      "elementId": "item1433",
+      "href": "https://everynoise.com/engenremap-russianpunk.html"
+    },
+    {
+      "genreName": "belarusian indie",
+      "positioning": {
+        "top": 6518,
+        "left": 588
+      },
+      "style": {
+        "color": "#b07d22",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/619856309e27e711ea40aca248d2b0434f5d9de2",
+        "title": "e.g. Бяз Назвы \"Дажджамi\"",
+        "trackId": "38K8P2iMwGab1RhGlDONrf"
+      },
+      "elementId": "item2099",
+      "href": "https://everynoise.com/engenremap-belarusianindie.html"
+    }
   ]
 }

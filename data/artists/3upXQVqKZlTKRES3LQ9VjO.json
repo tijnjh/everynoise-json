@@ -15,10 +15,62 @@
   },
   "elementId": "item18",
   "href": "https://everynoise.com/artistprofile.html?id=3upXQVqKZlTKRES3LQ9VjO",
-  "id": "3upXQVqKZlTKRES3LQ9VjO",
+  "spotifyId": "3upXQVqKZlTKRES3LQ9VjO",
+  "itunesId": null,
   "genres": [
-    "levenslied",
-    "carnaval",
-    "kermis"
+    {
+      "genreName": "levenslied",
+      "positioning": {
+        "top": 7027,
+        "left": 700
+      },
+      "style": {
+        "color": "#af8007",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a1aa8bccd488801cf38be83bc5f1eea3a0da3408",
+        "title": "e.g. Rob Van Daal \"Ik Ga Leven - Goldfinger Remix\"",
+        "trackId": "5JlHAWbchjU1EwdVfUa7mn"
+      },
+      "elementId": "item962",
+      "href": "https://everynoise.com/engenremap-levenslied.html"
+    },
+    {
+      "genreName": "carnaval",
+      "positioning": {
+        "top": 3127,
+        "left": 828
+      },
+      "style": {
+        "color": "#d37505",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/66fc213b5cf443765041b32676259a9054543083",
+        "title": "e.g. Duo Knotsgek \"Liters Bier Op `n Doktersrecept\"",
+        "trackId": "5U8Zt10d0MI9Twol9MLa51"
+      },
+      "elementId": "item1241",
+      "href": "https://everynoise.com/engenremap-carnaval.html"
+    },
+    {
+      "genreName": "kermis",
+      "positioning": {
+        "top": 12734,
+        "left": 591
+      },
+      "style": {
+        "color": "#8c8b38",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1004d8d297aa085c121a4a368b77f9a61502917c",
+        "title": "e.g. John Dé \"We Gaan Nog Lang Niet Naar Bed\"",
+        "trackId": "5zErFpjeOn2yVRrdcOuLiE"
+      },
+      "elementId": "item1737",
+      "href": "https://everynoise.com/engenremap-kermis.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item29",
   "href": "https://everynoise.com/artistprofile.html?id=3TaRoxCRNfchmN7P0odIdE",
-  "id": "3TaRoxCRNfchmN7P0odIdE",
+  "spotifyId": "3TaRoxCRNfchmN7P0odIdE",
+  "itunesId": null,
   "genres": [
-    "nwocr",
-    "austinrock"
+    {
+      "genreName": "nwocr",
+      "positioning": {
+        "top": 5406,
+        "left": 287
+      },
+      "style": {
+        "color": "#d36911",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/02b4d5c9cfdfffb217a1b516327a12a262082987",
+        "title": "e.g. Collateral \"Mr. Big Shot\"",
+        "trackId": "6yl9wuOxl9EjF1ApxTziUe"
+      },
+      "elementId": "item3008",
+      "href": "https://everynoise.com/engenremap-nwocr.html"
+    },
+    {
+      "genreName": "austin rock",
+      "positioning": {
+        "top": 8552,
+        "left": 341
+      },
+      "style": {
+        "color": "#bd7037",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/28f2e19c9e03bf50ef9e9effd1f56adb705876b2",
+        "title": "e.g. Annabelle Chairlegs \"Candy Apple Red\"",
+        "trackId": "1d6hbjN5MIr37UCuIFeoMr"
+      },
+      "elementId": "item3631",
+      "href": "https://everynoise.com/engenremap-austinrock.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item54",
   "href": "https://everynoise.com/artistprofile.html?id=4LuK4R6mDMrx4DHOvUlH50",
-  "id": "4LuK4R6mDMrx4DHOvUlH50",
+  "spotifyId": "4LuK4R6mDMrx4DHOvUlH50",
+  "itunesId": null,
   "genres": [
-    "ryukoka",
-    "minyo"
+    {
+      "genreName": "ryukoka",
+      "positioning": {
+        "top": 20105,
+        "left": 573
+      },
+      "style": {
+        "color": "#48a00e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d7389c50067128e11de06534e29e64b0dda377e9",
+        "title": "e.g. Fujiyama Ichiro \"青い山脈\"",
+        "trackId": "4RHcT6jByvetkHK1dHcEIr"
+      },
+      "elementId": "item5248",
+      "href": "https://everynoise.com/engenremap-ryukoka.html"
+    },
+    {
+      "genreName": "min'yo",
+      "positioning": {
+        "top": 17125,
+        "left": 639
+      },
+      "style": {
+        "color": "#5b9e18",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/53f308e1d6bf88de480d2021af754452f29737ee",
+        "title": "e.g. 原田直之 \"東京音頭 (東京)\"",
+        "trackId": "6eYsJElcOS4pcaX3B1mUcb"
+      },
+      "elementId": "item5620",
+      "href": "https://everynoise.com/engenremap-minyo.html"
+    }
   ]
 }

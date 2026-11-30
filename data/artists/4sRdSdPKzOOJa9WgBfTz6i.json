@@ -15,9 +15,44 @@
   },
   "elementId": "item80",
   "href": "https://everynoise.com/artistprofile.html?id=4sRdSdPKzOOJa9WgBfTz6i",
-  "id": "4sRdSdPKzOOJa9WgBfTz6i",
+  "spotifyId": "4sRdSdPKzOOJa9WgBfTz6i",
+  "itunesId": null,
   "genres": [
-    "organicambient",
-    "experimentalpercussion"
+    {
+      "genreName": "organic ambient",
+      "positioning": {
+        "top": 19487,
+        "left": 67
+      },
+      "style": {
+        "color": "#319edc",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f7ca89f86d78c72d9df6886daecb9c6607042612",
+        "title": "e.g. Stilhed \"Blis\"",
+        "trackId": "7pVau53NvKbQ02gKoDgxJi"
+      },
+      "elementId": "item2028",
+      "href": "https://everynoise.com/engenremap-organicambient.html"
+    },
+    {
+      "genreName": "experimental percussion",
+      "positioning": {
+        "top": 15249,
+        "left": 561
+      },
+      "style": {
+        "color": "#6e7b92",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/73a316253e21dab7125d882ac3c562f6e4a44de6",
+        "title": "e.g. Valentina Magaletti \"Rumours of Bread\"",
+        "trackId": "3gfHadzT6UhT1CxBBCDOuH"
+      },
+      "elementId": "item5743",
+      "href": "https://everynoise.com/engenremap-experimentalpercussion.html"
+    }
   ]
 }

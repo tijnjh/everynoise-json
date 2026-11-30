@@ -15,10 +15,62 @@
   },
   "elementId": "item79",
   "href": "https://everynoise.com/artistprofile.html?id=4oLZx5FplbgfM8DEe9U8LB",
-  "id": "4oLZx5FplbgfM8DEe9U8LB",
+  "spotifyId": "4oLZx5FplbgfM8DEe9U8LB",
+  "itunesId": null,
   "genres": [
-    "eastcoasthiphop",
-    "jazzrap",
-    "bronxhiphop"
+    {
+      "genreName": "east coast hip hop",
+      "positioning": {
+        "top": 7975,
+        "left": 1112
+      },
+      "style": {
+        "color": "#b4710e",
+        "fontSize": "112%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cea4658190b7d2e1ea6d960db419f18e65e9a2e7",
+        "title": "e.g. Kool G Rap \"Fast Life (with Nas)\"",
+        "trackId": "4TyOdHslAsrWZyXuStT2Ay"
+      },
+      "elementId": "item97",
+      "href": "https://everynoise.com/engenremap-eastcoasthiphop.html"
+    },
+    {
+      "genreName": "jazz rap",
+      "positioning": {
+        "top": 6717,
+        "left": 1119
+      },
+      "style": {
+        "color": "#a37932",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/943a8bd5a5c3df04b6d40d1f0e13543f1801e100",
+        "title": "e.g. Lone Catalysts \"Renaissance\"",
+        "trackId": "2me9IwYb6MkNI9tTqtm3zi"
+      },
+      "elementId": "item832",
+      "href": "https://everynoise.com/engenremap-jazzrap.html"
+    },
+    {
+      "genreName": "bronx hip hop",
+      "positioning": {
+        "top": 6273,
+        "left": 1162
+      },
+      "style": {
+        "color": "#b47015",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9606e6dee364edd8c51b321d7370cd14a821fdd0",
+        "title": "e.g. Showbiz & A.G. \"Next Level - Nyte Time Mix\"",
+        "trackId": "2mehHNForRahnPueLQAgfv"
+      },
+      "elementId": "item1293",
+      "href": "https://everynoise.com/engenremap-bronxhiphop.html"
+    }
   ]
 }

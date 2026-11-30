@@ -15,9 +15,44 @@
   },
   "elementId": "item37",
   "href": "https://everynoise.com/artistprofile.html?id=0RqtSIYZmd4fiBKVFqyIqD",
-  "id": "0RqtSIYZmd4fiBKVFqyIqD",
+  "spotifyId": "0RqtSIYZmd4fiBKVFqyIqD",
+  "itunesId": 2307416,
   "genres": [
-    "modernrock",
-    "postgrunge"
+    {
+      "genreName": "modern rock",
+      "positioning": {
+        "top": 5689,
+        "left": 471
+      },
+      "style": {
+        "color": "#bd7812",
+        "fontSize": "127%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a7a72315d777f4ed078d955238f9db158c915fc1",
+        "title": "e.g. Cage The Elephant \"Cigarette Daydreams\"",
+        "trackId": "2tznHmp70DxMyr2XhWLOW0"
+      },
+      "elementId": "item10",
+      "href": "https://everynoise.com/engenremap-modernrock.html"
+    },
+    {
+      "genreName": "post-grunge",
+      "positioning": {
+        "top": 5075,
+        "left": 372
+      },
+      "style": {
+        "color": "#cc6c0f",
+        "fontSize": "118%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6056f92c7dcd49c7abfa4fd5454772861b2e17ba",
+        "title": "e.g. Seether \"Fake It\"",
+        "trackId": "4eAwB5pnKFTmsgc3zWoYO0"
+      },
+      "elementId": "item38",
+      "href": "https://everynoise.com/engenremap-postgrunge.html"
+    }
   ]
 }

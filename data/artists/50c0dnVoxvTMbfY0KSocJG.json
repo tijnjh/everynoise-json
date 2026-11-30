@@ -15,9 +15,44 @@
   },
   "elementId": "item40",
   "href": "https://everynoise.com/artistprofile.html?id=50c0dnVoxvTMbfY0KSocJG",
-  "id": "50c0dnVoxvTMbfY0KSocJG",
+  "spotifyId": "50c0dnVoxvTMbfY0KSocJG",
+  "itunesId": null,
   "genres": [
-    "afrofuturism",
-    "afrofuturismobrasileiro"
+    {
+      "genreName": "afrofuturism",
+      "positioning": {
+        "top": 10460,
+        "left": 845
+      },
+      "style": {
+        "color": "#908245",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f2cbe872533ae55d7d60a44c42de96850198bb9c",
+        "title": "e.g. Flying Lotus \"Crust\"",
+        "trackId": "6ri6ZQWxqIZgYd2RfsnKNa"
+      },
+      "elementId": "item333",
+      "href": "https://everynoise.com/engenremap-afrofuturism.html"
+    },
+    {
+      "genreName": "afrofuturismo brasileiro",
+      "positioning": {
+        "top": 6450,
+        "left": 1034
+      },
+      "style": {
+        "color": "#b28525",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1b4dd306b32497135be529bb462fddec1aad3937",
+        "title": "e.g. Anelis Assumpção \"Not Falling\"",
+        "trackId": "0VI3LphFvcoYo0gPVXIlmG"
+      },
+      "elementId": "item819",
+      "href": "https://everynoise.com/engenremap-afrofuturismobrasileiro.html"
+    }
   ]
 }

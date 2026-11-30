@@ -15,9 +15,44 @@
   },
   "elementId": "item43",
   "href": "https://everynoise.com/artistprofile.html?id=1nwPEi1UZdJtCxBqATpsq3",
-  "id": "1nwPEi1UZdJtCxBqATpsq3",
+  "spotifyId": "1nwPEi1UZdJtCxBqATpsq3",
+  "itunesId": null,
   "genres": [
-    "australianindie",
-    "australiangaragepunk"
+    {
+      "genreName": "australian indie",
+      "positioning": {
+        "top": 7335,
+        "left": 533
+      },
+      "style": {
+        "color": "#a6851b",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2a7e3619d9d59d98b4d3fa4103a2db4ce69946fe",
+        "title": "e.g. San Cisco \"Awkward - EP Version\"",
+        "trackId": "6Zkl0z6XpRKOASu1KkvS0l"
+      },
+      "elementId": "item545",
+      "href": "https://everynoise.com/engenremap-australianindie.html"
+    },
+    {
+      "genreName": "australian garage punk",
+      "positioning": {
+        "top": 8148,
+        "left": 270
+      },
+      "style": {
+        "color": "#d2632c",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bbc020d8dde87f21a9212c846ecc8eb249be3c7f",
+        "title": "e.g. Dumb Punts \"Chiller\"",
+        "trackId": "1m2Z5jmMe9cMpTwakkGwiD"
+      },
+      "elementId": "item2047",
+      "href": "https://everynoise.com/engenremap-australiangaragepunk.html"
+    }
   ]
 }

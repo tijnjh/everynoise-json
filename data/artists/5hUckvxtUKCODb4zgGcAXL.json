@@ -15,10 +15,62 @@
   },
   "elementId": "item58",
   "href": "https://everynoise.com/artistprofile.html?id=5hUckvxtUKCODb4zgGcAXL",
-  "id": "5hUckvxtUKCODb4zgGcAXL",
+  "spotifyId": "5hUckvxtUKCODb4zgGcAXL",
+  "itunesId": null,
   "genres": [
-    "canadianpunk",
-    "punknroll",
-    "vancouverpunk"
+    {
+      "genreName": "canadian punk",
+      "positioning": {
+        "top": 7063,
+        "left": 258
+      },
+      "style": {
+        "color": "#e3501d",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/885da2d988f70504fd9b275a721bb81f6d8fc60c",
+        "title": "e.g. The Flatliners \"Fred's Got Slacks\"",
+        "trackId": "5GPrVZItFl0cxKNeRPDcPp"
+      },
+      "elementId": "item781",
+      "href": "https://everynoise.com/engenremap-canadianpunk.html"
+    },
+    {
+      "genreName": "punk 'n' roll",
+      "positioning": {
+        "top": 8161,
+        "left": 221
+      },
+      "style": {
+        "color": "#e64c1b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/93fdb7e0b13018a5335b9f59ae1ee569257ca3d6",
+        "title": "e.g. The Turbo A.C.'s \"Puff of Smoke\"",
+        "trackId": "14Mvv0Ge6Jewsmws80v2DT"
+      },
+      "elementId": "item2268",
+      "href": "https://everynoise.com/engenremap-punknroll.html"
+    },
+    {
+      "genreName": "vancouver punk",
+      "positioning": {
+        "top": 8395,
+        "left": 292
+      },
+      "style": {
+        "color": "#da5728",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1642194de53a4c145e285feba9fa328e338d75d5",
+        "title": "e.g. AANTHEMS \"White Weapon\"",
+        "trackId": "6PvxWJ0SSZu5eFryOlCLS3"
+      },
+      "elementId": "item2762",
+      "href": "https://everynoise.com/engenremap-vancouverpunk.html"
+    }
   ]
 }

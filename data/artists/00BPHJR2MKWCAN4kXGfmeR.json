@@ -15,9 +15,44 @@
   },
   "elementId": "item91",
   "href": "https://everynoise.com/artistprofile.html?id=00BPHJR2MKWCAN4kXGfmeR",
-  "id": "00BPHJR2MKWCAN4kXGfmeR",
+  "spotifyId": "00BPHJR2MKWCAN4kXGfmeR",
+  "itunesId": null,
   "genres": [
-    "glamrock",
-    "swedishhardrock"
+    {
+      "genreName": "glam rock",
+      "positioning": {
+        "top": 11355,
+        "left": 528
+      },
+      "style": {
+        "color": "#ac711a",
+        "fontSize": "111%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/140ac147a161594b2af013c36f29ee52495df989",
+        "title": "e.g. T. Rex \"Get It On\"",
+        "trackId": "0LoQuiekvzqx7n8flgEKzF"
+      },
+      "elementId": "item133",
+      "href": "https://everynoise.com/engenremap-glamrock.html"
+    },
+    {
+      "genreName": "swedish hard rock",
+      "positioning": {
+        "top": 6394,
+        "left": 234
+      },
+      "style": {
+        "color": "#d95d1d",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/21ad4b125847294ef24a1a53445a668c89e63410",
+        "title": "e.g. Pretty Wild \"Meant for Trouble\"",
+        "trackId": "5oQWCllafSb5ujg2ocHQZZ"
+      },
+      "elementId": "item1479",
+      "href": "https://everynoise.com/engenremap-swedishhardrock.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item16",
   "href": "https://everynoise.com/artistprofile.html?id=0d7aBBLFcc4dlETnae6zcH",
-  "id": "0d7aBBLFcc4dlETnae6zcH",
+  "spotifyId": "0d7aBBLFcc4dlETnae6zcH",
+  "itunesId": null,
   "genres": [
-    "abstracthiphop",
-    "bayareaindie"
+    {
+      "genreName": "abstract hip hop",
+      "positioning": {
+        "top": 7839,
+        "left": 909
+      },
+      "style": {
+        "color": "#ae7830",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/87c0850446ba94144c5e24444528ec2733a05f8c",
+        "title": "e.g. Themselves \"Know That to Know This\"",
+        "trackId": "07rzzJaXh16SLlLMfkFg66"
+      },
+      "elementId": "item1206",
+      "href": "https://everynoise.com/engenremap-abstracthiphop.html"
+    },
+    {
+      "genreName": "bay area indie",
+      "positioning": {
+        "top": 11502,
+        "left": 484
+      },
+      "style": {
+        "color": "#a17f3a",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6a2aab5e4da1103bbc03aaa541a4313b3949eaeb",
+        "title": "e.g. Ty Segall \"My Lady's On Fire\"",
+        "trackId": "5EbTamOuKNYlEsOUGc51kE"
+      },
+      "elementId": "item1709",
+      "href": "https://everynoise.com/engenremap-bayareaindie.html"
+    }
   ]
 }

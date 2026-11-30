@@ -15,9 +15,44 @@
   },
   "elementId": "item89",
   "href": "https://everynoise.com/artistprofile.html?id=1rFRCShHvYMkOYTTLtjUKR",
-  "id": "1rFRCShHvYMkOYTTLtjUKR",
+  "spotifyId": "1rFRCShHvYMkOYTTLtjUKR",
+  "itunesId": null,
   "genres": [
-    "arrocha",
-    "musicamaranhense"
+    {
+      "genreName": "arrocha",
+      "positioning": {
+        "top": 8462,
+        "left": 961
+      },
+      "style": {
+        "color": "#bb8d00",
+        "fontSize": "116%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/125d70024c88bb1bf45666f6396dc21a181c416e",
+        "title": "e.g. Israel & Rodolffo \"Seu Brilho Sumiu - Ao Vivo\"",
+        "trackId": "3PH1nUysW7ybo3Yu8sqlPN"
+      },
+      "elementId": "item50",
+      "href": "https://everynoise.com/engenremap-arrocha.html"
+    },
+    {
+      "genreName": "musica maranhense",
+      "positioning": {
+        "top": 11754,
+        "left": 881
+      },
+      "style": {
+        "color": "#9a8704",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/19c63795d18bc5da75eac542f1eb9d2f04020e7c",
+        "title": "e.g. Bumba Boi de Maracanã \"Tempo geral (Guarnecê)\"",
+        "trackId": "7stAk9BOwOBz2hnjTWfWq7"
+      },
+      "elementId": "item2476",
+      "href": "https://everynoise.com/engenremap-musicamaranhense.html"
+    }
   ]
 }

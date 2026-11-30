@@ -15,9 +15,44 @@
   },
   "elementId": "item46",
   "href": "https://everynoise.com/artistprofile.html?id=68yjIBoc8l4GaliVFZDUcJ",
-  "id": "68yjIBoc8l4GaliVFZDUcJ",
+  "spotifyId": "68yjIBoc8l4GaliVFZDUcJ",
+  "itunesId": 13073926,
   "genres": [
-    "europop",
-    "classicschlager"
+    {
+      "genreName": "europop",
+      "positioning": {
+        "top": 2922,
+        "left": 786
+      },
+      "style": {
+        "color": "#be7f11",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/eef43d18f73d83ff358852d874dd564f55e86932",
+        "title": "e.g. Ace of Base \"All That She Wants\"",
+        "trackId": "6kWJvPfC4DgUpRsXKNa9z9"
+      },
+      "elementId": "item152",
+      "href": "https://everynoise.com/engenremap-europop.html"
+    },
+    {
+      "genreName": "classic schlager",
+      "positioning": {
+        "top": 10462,
+        "left": 686
+      },
+      "style": {
+        "color": "#9e8406",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b80181e4f53b820b7110a1a96bbc1667a9d1b0ed",
+        "title": "e.g. Katja Ebstein \"Wunder gibt es immer wieder\"",
+        "trackId": "68pun2nSn33MONTnLYKgpm"
+      },
+      "elementId": "item682",
+      "href": "https://everynoise.com/engenremap-classicschlager.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item98",
   "href": "https://everynoise.com/artistprofile.html?id=5oLdTp4J7RJtC43nBnP9Hg",
-  "id": "5oLdTp4J7RJtC43nBnP9Hg",
+  "spotifyId": "5oLdTp4J7RJtC43nBnP9Hg",
+  "itunesId": 676758150,
   "genres": [
-    "swedishpop",
-    "swedishfolkpop"
+    {
+      "genreName": "swedish pop",
+      "positioning": {
+        "top": 6679,
+        "left": 677
+      },
+      "style": {
+        "color": "#a48809",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/36cf13b4e5318f5e11e4fcd3f62db48468379492",
+        "title": "e.g. Miriam Bryant \"Under någon ny\"",
+        "trackId": "2eOLvT5HNiHZQb4BTSiwQl"
+      },
+      "elementId": "item180",
+      "href": "https://everynoise.com/engenremap-swedishpop.html"
+    },
+    {
+      "genreName": "swedish folk pop",
+      "positioning": {
+        "top": 12600,
+        "left": 612
+      },
+      "style": {
+        "color": "#729527",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0fa8b005c4b158f84b76c206b917bfbb4deb7c17",
+        "title": "e.g. Sara Zacharias \"Börja Om\"",
+        "trackId": "1voYsDwEAjE2bwTRuGAl9Y"
+      },
+      "elementId": "item3964",
+      "href": "https://everynoise.com/engenremap-swedishfolkpop.html"
+    }
   ]
 }

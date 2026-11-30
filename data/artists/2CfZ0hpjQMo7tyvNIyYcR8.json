@@ -15,9 +15,44 @@
   },
   "elementId": "item35",
   "href": "https://everynoise.com/artistprofile.html?id=2CfZ0hpjQMo7tyvNIyYcR8",
-  "id": "2CfZ0hpjQMo7tyvNIyYcR8",
+  "spotifyId": "2CfZ0hpjQMo7tyvNIyYcR8",
+  "itunesId": null,
   "genres": [
-    "spanishrenaissance",
-    "portugueseearlymusic"
+    {
+      "genreName": "spanish renaissance",
+      "positioning": {
+        "top": 21999,
+        "left": 346
+      },
+      "style": {
+        "color": "#1faa7c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e31bb8c2dadd946f87e897865ec4daf4a88575ea",
+        "title": "e.g. Juan del Encina \"Todos los bienes del mundo\"",
+        "trackId": "1JjZ3pD2CzUDrqHA7ODPJe"
+      },
+      "elementId": "item4927",
+      "href": "https://everynoise.com/engenremap-spanishrenaissance.html"
+    },
+    {
+      "genreName": "portuguese early music",
+      "positioning": {
+        "top": 21364,
+        "left": 287
+      },
+      "style": {
+        "color": "#2da25c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/130881a588ddf6dde606f76e57cb40a571829589",
+        "title": "e.g. Francisco António de Almeida \"Il trionfo d'amore, Introduzione: Introduzione: Sinfonia: Andante\"",
+        "trackId": "32OVVEsCddMUoQKoCmiI0r"
+      },
+      "elementId": "item6060",
+      "href": "https://everynoise.com/engenremap-portugueseearlymusic.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item89",
   "href": "https://everynoise.com/artistprofile.html?id=7nzEPSOVTnlaoCBFozg5rx",
-  "id": "7nzEPSOVTnlaoCBFozg5rx",
+  "spotifyId": "7nzEPSOVTnlaoCBFozg5rx",
+  "itunesId": null,
   "genres": [
-    "ecuadorianpop",
-    "metalecuatoriano"
+    {
+      "genreName": "ecuadorian pop",
+      "positioning": {
+        "top": 8372,
+        "left": 975
+      },
+      "style": {
+        "color": "#a38c06",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ffa2409884a641befd6f29c4c5d03de971cefbfa",
+        "title": "e.g. Jorge Luis Del Hierro \"Prisionero\"",
+        "trackId": "0qo8ZKyyBPHoro6iTMjJL5"
+      },
+      "elementId": "item1797",
+      "href": "https://everynoise.com/engenremap-ecuadorianpop.html"
+    },
+    {
+      "genreName": "metal ecuatoriano",
+      "positioning": {
+        "top": 8681,
+        "left": 296
+      },
+      "style": {
+        "color": "#d35c40",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/269f1487c7737ca2b52c6a26f1df9d9de27b0494",
+        "title": "e.g. Descomunal \"Punto sin retorno\"",
+        "trackId": "4g387kvAXAbuNqhONeYIPE"
+      },
+      "elementId": "item5138",
+      "href": "https://everynoise.com/engenremap-metalecuatoriano.html"
+    }
   ]
 }

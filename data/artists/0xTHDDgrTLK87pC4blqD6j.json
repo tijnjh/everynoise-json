@@ -15,9 +15,44 @@
   },
   "elementId": "item6",
   "href": "https://everynoise.com/artistprofile.html?id=0xTHDDgrTLK87pC4blqD6j",
-  "id": "0xTHDDgrTLK87pC4blqD6j",
+  "spotifyId": "0xTHDDgrTLK87pC4blqD6j",
+  "itunesId": 75699403,
   "genres": [
-    "greekhouse",
-    "greektechno"
+    {
+      "genreName": "greek house",
+      "positioning": {
+        "top": 1084,
+        "left": 1254
+      },
+      "style": {
+        "color": "#b191bb",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/532216708f41ffb87bf13fb9c08480e07a933db2",
+        "title": "e.g. Christos Fourkis \"Lonely Dance\"",
+        "trackId": "7flGEsCTBNG5jf20NtHKCf"
+      },
+      "elementId": "item3066",
+      "href": "https://everynoise.com/engenremap-greekhouse.html"
+    },
+    {
+      "genreName": "greek techno",
+      "positioning": {
+        "top": 945,
+        "left": 1180
+      },
+      "style": {
+        "color": "#be8dd4",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/afdefbcf1551ddae92ed4a0d35be52f783eb5a0f",
+        "title": "e.g. Nick Devon \"Spectra\"",
+        "trackId": "0iHzGqToy1uEM000sKlSiD"
+      },
+      "elementId": "item5265",
+      "href": "https://everynoise.com/engenremap-greektechno.html"
+    }
   ]
 }

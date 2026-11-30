@@ -15,9 +15,44 @@
   },
   "elementId": "item133",
   "href": "https://everynoise.com/artistprofile.html?id=3AjnTFeARr8klHHBBBinyp",
-  "id": "3AjnTFeARr8klHHBBBinyp",
+  "spotifyId": "3AjnTFeARr8klHHBBBinyp",
+  "itunesId": null,
   "genres": [
-    "gregorianchant",
-    "medievalensemble"
+    {
+      "genreName": "gregorian chant",
+      "positioning": {
+        "top": 20355,
+        "left": 408
+      },
+      "style": {
+        "color": "#2fa15d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0caa5652c6fa3479ed89aac5e746b7fb724b8a4d",
+        "title": "e.g. Cappella Musicale del Duomo di Milano \"Cantus Officiorum: Responsorium: Tenebrae factae sunt\"",
+        "trackId": "6KYnWycJiAg3w4cdNoXx3X"
+      },
+      "elementId": "item1833",
+      "href": "https://everynoise.com/engenremap-gregorianchant.html"
+    },
+    {
+      "genreName": "medieval ensemble",
+      "positioning": {
+        "top": 19667,
+        "left": 306
+      },
+      "style": {
+        "color": "#32a644",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3c8552e1f17b6fc99063ab0415c3fd91b1ea820f",
+        "title": "e.g. Unicorn Ensemble \"Ballo 'La Giloxia'\"",
+        "trackId": "1rc9gIRNCWNufg8wk847BC"
+      },
+      "elementId": "item5602",
+      "href": "https://everynoise.com/engenremap-medievalensemble.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item43",
   "href": "https://everynoise.com/artistprofile.html?id=5r65abz5tDYfjkTBxnymfe",
-  "id": "5r65abz5tDYfjkTBxnymfe",
+  "spotifyId": "5r65abz5tDYfjkTBxnymfe",
+  "itunesId": 376280821,
   "genres": [
-    "neokraut",
-    "dusseldorfindie"
+    {
+      "genreName": "neo-kraut",
+      "positioning": {
+        "top": 7385,
+        "left": 486
+      },
+      "style": {
+        "color": "#a184a9",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8fea1b8854719f8cfa12238868e5cfd1f5b70484",
+        "title": "e.g. Moon Duo \"Lost Heads\"",
+        "trackId": "6f8wIpMdNnL7CZ8zsfmh6v"
+      },
+      "elementId": "item3981",
+      "href": "https://everynoise.com/engenremap-neokraut.html"
+    },
+    {
+      "genreName": "dusseldorf indie",
+      "positioning": {
+        "top": 6321,
+        "left": 604
+      },
+      "style": {
+        "color": "#b17854",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8ce0b414bb5753ad7bf1392f54933f0f1d2f2dad",
+        "title": "e.g. The Düsseldorf Düsterboys \"Teneriffa\"",
+        "trackId": "2ieDZmJeRkxKhuX0moeGq4"
+      },
+      "elementId": "item5139",
+      "href": "https://everynoise.com/engenremap-dusseldorfindie.html"
+    }
   ]
 }

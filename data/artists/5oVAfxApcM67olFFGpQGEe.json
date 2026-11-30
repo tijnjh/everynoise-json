@@ -15,9 +15,44 @@
   },
   "elementId": "item8",
   "href": "https://everynoise.com/artistprofile.html?id=5oVAfxApcM67olFFGpQGEe",
-  "id": "5oVAfxApcM67olFFGpQGEe",
+  "spotifyId": "5oVAfxApcM67olFFGpQGEe",
+  "itunesId": 302850354,
   "genres": [
-    "musicacristareformada",
-    "mpbgospel"
+    {
+      "genreName": "musica crista reformada",
+      "positioning": {
+        "top": 13318,
+        "left": 460
+      },
+      "style": {
+        "color": "#799610",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2bba67c54bc958d12a6c1beaf00e657bf735fe0c",
+        "title": "e.g. Eduardo Mano \"Verdades Eternas\"",
+        "trackId": "75zwrIpRgQhn3zUdSODnJS"
+      },
+      "elementId": "item3085",
+      "href": "https://everynoise.com/engenremap-musicacristareformada.html"
+    },
+    {
+      "genreName": "mpb gospel",
+      "positioning": {
+        "top": 14118,
+        "left": 593
+      },
+      "style": {
+        "color": "#719a0a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a5438290fcbb4ff0b024f26f0575a1bed56620d4",
+        "title": "e.g. Gladir Cabral \"Rei do Universo\"",
+        "trackId": "1B6nHVhKBlbMmDRuwjhcTY"
+      },
+      "elementId": "item3823",
+      "href": "https://everynoise.com/engenremap-mpbgospel.html"
+    }
   ]
 }

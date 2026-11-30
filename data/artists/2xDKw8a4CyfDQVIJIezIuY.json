@@ -15,10 +15,62 @@
   },
   "elementId": "item123",
   "href": "https://everynoise.com/artistprofile.html?id=2xDKw8a4CyfDQVIJIezIuY",
-  "id": "2xDKw8a4CyfDQVIJIezIuY",
+  "spotifyId": "2xDKw8a4CyfDQVIJIezIuY",
+  "itunesId": null,
   "genres": [
-    "fado",
-    "fadoinstrumental",
-    "guitarraportuguesa"
+    {
+      "genreName": "fado",
+      "positioning": {
+        "top": 17797,
+        "left": 726
+      },
+      "style": {
+        "color": "#589e13",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/908d5103de6e77db69c17c0c6112002a1d724fed",
+        "title": "e.g. Maria Da Fé \"Divino Fado\"",
+        "trackId": "5WNZmij2ac5Z6YQu8blvC5"
+      },
+      "elementId": "item1799",
+      "href": "https://everynoise.com/engenremap-fado.html"
+    },
+    {
+      "genreName": "fado instrumental",
+      "positioning": {
+        "top": 17291,
+        "left": 758
+      },
+      "style": {
+        "color": "#6ba18e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b5cd78bba0d157f8ffb6116bf519d9b831ca1ff6",
+        "title": "e.g. Francisco Carvalhinho \"Fado canção\"",
+        "trackId": "5rfUbqJcHSELq4BylpJJX3"
+      },
+      "elementId": "item5223",
+      "href": "https://everynoise.com/engenremap-fadoinstrumental.html"
+    },
+    {
+      "genreName": "guitarra portuguesa",
+      "positioning": {
+        "top": 18101,
+        "left": 832
+      },
+      "style": {
+        "color": "#68a38c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7f6fe5e52d9abaf810af80d4f25bda660a19e2f9",
+        "title": "e.g. Carlos Paredes \"Canção verdes anos\"",
+        "trackId": "1DEgUHbpJNejzwuPdIIPiU"
+      },
+      "elementId": "item5500",
+      "href": "https://everynoise.com/engenremap-guitarraportuguesa.html"
+    }
   ]
 }

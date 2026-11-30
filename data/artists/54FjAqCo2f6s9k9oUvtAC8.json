@@ -15,10 +15,62 @@
   },
   "elementId": "item260",
   "href": "https://everynoise.com/artistprofile.html?id=54FjAqCo2f6s9k9oUvtAC8",
-  "id": "54FjAqCo2f6s9k9oUvtAC8",
+  "spotifyId": "54FjAqCo2f6s9k9oUvtAC8",
+  "itunesId": 1288825633,
   "genres": [
-    "banda",
-    "bandasinaloense",
-    "bandacarnavalera"
+    {
+      "genreName": "banda",
+      "positioning": {
+        "top": 11092,
+        "left": 994
+      },
+      "style": {
+        "color": "#998e06",
+        "fontSize": "118%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a9da152ba095773913e1826bfd19c78609b43496",
+        "title": "e.g. Banda Clave Nueva \"Cuál Adiós\"",
+        "trackId": "5R9lPFnoJGppR1MsI7vHxy"
+      },
+      "elementId": "item37",
+      "href": "https://everynoise.com/engenremap-banda.html"
+    },
+    {
+      "genreName": "banda sinaloense",
+      "positioning": {
+        "top": 13351,
+        "left": 909
+      },
+      "style": {
+        "color": "#8a8643",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/50aa9613556c84368dc44ada457cf5a2a142ea31",
+        "title": "e.g. Banda Sinaloense Hnos. Sanchez \"El Coyote\"",
+        "trackId": "5GpWEia0RhiMHYl2mbsOuo"
+      },
+      "elementId": "item1165",
+      "href": "https://everynoise.com/engenremap-bandasinaloense.html"
+    },
+    {
+      "genreName": "banda carnavalera",
+      "positioning": {
+        "top": 12961,
+        "left": 965
+      },
+      "style": {
+        "color": "#978b0f",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4a650909e674bd9ab8a5d7050601245e1c69e0c0",
+        "title": "e.g. Banda los Chirimoyos \"Y Claro Que Se Puede - Sones para Jaripeo\"",
+        "trackId": "5HH3ziXLVxqXYnDk7mJkLf"
+      },
+      "elementId": "item2040",
+      "href": "https://everynoise.com/engenremap-bandacarnavalera.html"
+    }
   ]
 }

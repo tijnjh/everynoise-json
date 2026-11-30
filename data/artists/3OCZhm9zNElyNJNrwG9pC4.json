@@ -15,10 +15,62 @@
   },
   "elementId": "item19",
   "href": "https://everynoise.com/artistprofile.html?id=3OCZhm9zNElyNJNrwG9pC4",
-  "id": "3OCZhm9zNElyNJNrwG9pC4",
+  "spotifyId": "3OCZhm9zNElyNJNrwG9pC4",
+  "itunesId": null,
   "genres": [
-    "russianrock",
-    "classicrussianrock",
-    "bard"
+    {
+      "genreName": "russian rock",
+      "positioning": {
+        "top": 8726,
+        "left": 683
+      },
+      "style": {
+        "color": "#a97914",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b39af4442806bfd470acceafa83d69db5ced31b8",
+        "title": "e.g. Krematorij \"Маленькая девочка\"",
+        "trackId": "0XJ5a6k1plnnTXvhYCEDzI"
+      },
+      "elementId": "item964",
+      "href": "https://everynoise.com/engenremap-russianrock.html"
+    },
+    {
+      "genreName": "classic russian rock",
+      "positioning": {
+        "top": 10664,
+        "left": 703
+      },
+      "style": {
+        "color": "#987c16",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f16a250c1bee9d19f662ecb791b04077f97a5aad",
+        "title": "e.g. Чиж & Co \"О любви\"",
+        "trackId": "4NBi5vc4d6xz9qi6rArART"
+      },
+      "elementId": "item1186",
+      "href": "https://everynoise.com/engenremap-classicrussianrock.html"
+    },
+    {
+      "genreName": "bard",
+      "positioning": {
+        "top": 17212,
+        "left": 881
+      },
+      "style": {
+        "color": "#5e910e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d79ed2bb406b649f01532165d4bd7163fd1563db",
+        "title": "e.g. Bulat Okudzhava \"Бери шинель, пошли домой (Из к/ф \"От зари до зари\")\"",
+        "trackId": "03t9agP0NqJNhtQ35VHUhK"
+      },
+      "elementId": "item3266",
+      "href": "https://everynoise.com/engenremap-bard.html"
+    }
   ]
 }

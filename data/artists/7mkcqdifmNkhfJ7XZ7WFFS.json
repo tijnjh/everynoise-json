@@ -15,10 +15,62 @@
   },
   "elementId": "item82",
   "href": "https://everynoise.com/artistprofile.html?id=7mkcqdifmNkhfJ7XZ7WFFS",
-  "id": "7mkcqdifmNkhfJ7XZ7WFFS",
+  "spotifyId": "7mkcqdifmNkhfJ7XZ7WFFS",
+  "itunesId": null,
   "genres": [
-    "classicalperformance",
-    "earlymusicensemble",
-    "opera"
+    {
+      "genreName": "classical performance",
+      "positioning": {
+        "top": 21596,
+        "left": 362
+      },
+      "style": {
+        "color": "#279a7d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e64ae1b6e789c754036bfd2db6630fe93250b688",
+        "title": "e.g. René Jacobs \"Le Nozze di Figaro, K. 492: Sinfonia\"",
+        "trackId": "4rjnWmrSRqXVkFWdKMG3pV"
+      },
+      "elementId": "item2340",
+      "href": "https://everynoise.com/engenremap-classicalperformance.html"
+    },
+    {
+      "genreName": "early music ensemble",
+      "positioning": {
+        "top": 21230,
+        "left": 327
+      },
+      "style": {
+        "color": "#21a658",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c0024769625b11ea0fbf8d6684ec8863ecca2646",
+        "title": "e.g. The Rose Consort Of Viols \"Pavan\"",
+        "trackId": "2jaVkgkBqhb6OLH3qi4Qjr"
+      },
+      "elementId": "item2482",
+      "href": "https://everynoise.com/engenremap-earlymusicensemble.html"
+    },
+    {
+      "genreName": "opera",
+      "positioning": {
+        "top": 22268,
+        "left": 315
+      },
+      "style": {
+        "color": "#329824",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9c719490a3fc20ea39b937ccb995b2f2be12d38d",
+        "title": "e.g. Joyce DiDonato \"Handel: Rinaldo, HWV 7, Act 2: \"Lascia ch'io pianga\" (Almirena)\"",
+        "trackId": "2Sbb5o2R6zci4L0xEQhsvK"
+      },
+      "elementId": "item2615",
+      "href": "https://everynoise.com/engenremap-opera.html"
+    }
   ]
 }

@@ -15,10 +15,62 @@
   },
   "elementId": "item63",
   "href": "https://everynoise.com/artistprofile.html?id=6dpTsQfLG1GDzCQBUjLxWO",
-  "id": "6dpTsQfLG1GDzCQBUjLxWO",
+  "spotifyId": "6dpTsQfLG1GDzCQBUjLxWO",
+  "itunesId": null,
   "genres": [
-    "darkcabaret",
-    "steampunk",
-    "gothicamericana"
+    {
+      "genreName": "dark cabaret",
+      "positioning": {
+        "top": 12697,
+        "left": 549
+      },
+      "style": {
+        "color": "#8e8425",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/591e376d8314c466986f5f681c9176e094ea5df9",
+        "title": "e.g. Humanwine \"Rivolta Silenziosa\"",
+        "trackId": "6MVpKpsxKiZHtO1bIV6t7H"
+      },
+      "elementId": "item1789",
+      "href": "https://everynoise.com/engenremap-darkcabaret.html"
+    },
+    {
+      "genreName": "steampunk",
+      "positioning": {
+        "top": 9999,
+        "left": 588
+      },
+      "style": {
+        "color": "#987f2c",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/12df8c2d5ccc32d11054d353547c1d019c60c6d3",
+        "title": "e.g. Vernian Process \"Something Wicked (That Way Went)\"",
+        "trackId": "54gnNFYCatf3daWXCeSFvC"
+      },
+      "elementId": "item1845",
+      "href": "https://everynoise.com/engenremap-steampunk.html"
+    },
+    {
+      "genreName": "gothic americana",
+      "positioning": {
+        "top": 12973,
+        "left": 488
+      },
+      "style": {
+        "color": "#8e8629",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9f22ab451ab1e90ddb936032995128b0a988ee0f",
+        "title": "e.g. Strawfoot \"Damnation Way\"",
+        "trackId": "16IYTFQPGLo8OPCt2JXW1o"
+      },
+      "elementId": "item3130",
+      "href": "https://everynoise.com/engenremap-gothicamericana.html"
+    }
   ]
 }

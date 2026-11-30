@@ -15,9 +15,44 @@
   },
   "elementId": "item38",
   "href": "https://everynoise.com/artistprofile.html?id=1AeD6BnYIXStJy5bcG7urr",
-  "id": "1AeD6BnYIXStJy5bcG7urr",
+  "spotifyId": "1AeD6BnYIXStJy5bcG7urr",
+  "itunesId": null,
   "genres": [
-    "folkloresurero",
-    "jazzcubano"
+    {
+      "genreName": "folklore surero",
+      "positioning": {
+        "top": 20176,
+        "left": 1086
+      },
+      "style": {
+        "color": "#509d2b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3a425e01a4d0952c06d5452c86e05c1a172395b7",
+        "title": "e.g. Gustavo Guichón \"Payada al Caballo - Milonga\"",
+        "trackId": "6t7snF2m3avgXn8MpEkEWq"
+      },
+      "elementId": "item2431",
+      "href": "https://everynoise.com/engenremap-folkloresurero.html"
+    },
+    {
+      "genreName": "jazz cubano",
+      "positioning": {
+        "top": 16832,
+        "left": 959
+      },
+      "style": {
+        "color": "#85846f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/898a76dd5d3befa4ad1efec4f40a8f588677729d",
+        "title": "e.g. Gonzalo Rubalcaba \"Rumba Callejera - En Vivo\"",
+        "trackId": "4TjXXjrJ58bpAzctqozBci"
+      },
+      "elementId": "item3317",
+      "href": "https://everynoise.com/engenremap-jazzcubano.html"
+    }
   ]
 }

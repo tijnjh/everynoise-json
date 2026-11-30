@@ -15,10 +15,62 @@
   },
   "elementId": "item29",
   "href": "https://everynoise.com/artistprofile.html?id=3TrAOZvW0MzZeKZRFnU7Ul",
-  "id": "3TrAOZvW0MzZeKZRFnU7Ul",
+  "spotifyId": "3TrAOZvW0MzZeKZRFnU7Ul",
+  "itunesId": null,
   "genres": [
-    "tribalhouse",
-    "classicprogressivehouse",
-    "japaneseelectronic"
+    {
+      "genreName": "tribal house",
+      "positioning": {
+        "top": 865,
+        "left": 1184
+      },
+      "style": {
+        "color": "#c97c8d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3d687318d44b3de6e1618ba24a392c1c78913fa6",
+        "title": "e.g. Victor Calderone \"Chemical - Intro Mix\"",
+        "trackId": "469L7W3FObqqgkIcnxJpG2"
+      },
+      "elementId": "item1982",
+      "href": "https://everynoise.com/engenremap-tribalhouse.html"
+    },
+    {
+      "genreName": "classic progressive house",
+      "positioning": {
+        "top": 1851,
+        "left": 992
+      },
+      "style": {
+        "color": "#c36eb5",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a6f3294089899cc97242f9460aaaea669566214e",
+        "title": "e.g. Bedrock \"Beautiful Strange - ambient mix\"",
+        "trackId": "1QDtdzdsz2f0cCh4PYMJGX"
+      },
+      "elementId": "item2645",
+      "href": "https://everynoise.com/engenremap-classicprogressivehouse.html"
+    },
+    {
+      "genreName": "japanese electronic",
+      "positioning": {
+        "top": 2253,
+        "left": 1105
+      },
+      "style": {
+        "color": "#a88cba",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/dbb33a8d1a3eb1d32ea22027a71dffa3171c2eea",
+        "title": "e.g. Susumu Yokota \"Kirakiraboshi\"",
+        "trackId": "3cmnCQ0h8Ae90Xbn85VmZY"
+      },
+      "elementId": "item3909",
+      "href": "https://everynoise.com/engenremap-japaneseelectronic.html"
+    }
   ]
 }

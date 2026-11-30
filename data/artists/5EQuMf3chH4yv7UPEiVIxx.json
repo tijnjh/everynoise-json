@@ -15,10 +15,62 @@
   },
   "elementId": "item5",
   "href": "https://everynoise.com/artistprofile.html?id=5EQuMf3chH4yv7UPEiVIxx",
-  "id": "5EQuMf3chH4yv7UPEiVIxx",
+  "spotifyId": "5EQuMf3chH4yv7UPEiVIxx",
+  "itunesId": 1361600278,
   "genres": [
-    "folcloresalteno",
-    "folklorenuevoargentino",
-    "zamba"
+    {
+      "genreName": "folclore salteno",
+      "positioning": {
+        "top": 16172,
+        "left": 975
+      },
+      "style": {
+        "color": "#748f0e",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ab75325b0ce165814a4cb911eb13a237bec9c0fc",
+        "title": "e.g. Facundo Toro \"Canta Canta\"",
+        "trackId": "4Iie58zC0SGbZIkNYEkJOS"
+      },
+      "elementId": "item1790",
+      "href": "https://everynoise.com/engenremap-folcloresalteno.html"
+    },
+    {
+      "genreName": "folklore nuevo argentino",
+      "positioning": {
+        "top": 14601,
+        "left": 897
+      },
+      "style": {
+        "color": "#7f9314",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5e2381f1f44609880b7071a068484f866e76fd5d",
+        "title": "e.g. Los Chaza \"La Morocha\"",
+        "trackId": "63XApGGmSQzaZmyixfpxaU"
+      },
+      "elementId": "item2909",
+      "href": "https://everynoise.com/engenremap-folklorenuevoargentino.html"
+    },
+    {
+      "genreName": "zamba",
+      "positioning": {
+        "top": 18936,
+        "left": 1058
+      },
+      "style": {
+        "color": "#549823",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/287c1de042231e4d89e08a2be87342c08924540f",
+        "title": "e.g. Los Fronterizos \"Zamba Del Negro Alegre\"",
+        "trackId": "7surOH29RMSvRAdInzGhLU"
+      },
+      "elementId": "item2942",
+      "href": "https://everynoise.com/engenremap-zamba.html"
+    }
   ]
 }

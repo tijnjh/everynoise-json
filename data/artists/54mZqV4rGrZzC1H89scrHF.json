@@ -15,9 +15,44 @@
   },
   "elementId": "item160",
   "href": "https://everynoise.com/artistprofile.html?id=54mZqV4rGrZzC1H89scrHF",
-  "id": "54mZqV4rGrZzC1H89scrHF",
+  "spotifyId": "54mZqV4rGrZzC1H89scrHF",
+  "itunesId": 394372649,
   "genres": [
-    "avantgardemetal",
-    "technicalgroovemetal"
+    {
+      "genreName": "avant-garde metal",
+      "positioning": {
+        "top": 10452,
+        "left": 220
+      },
+      "style": {
+        "color": "#c05e6d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/81b909158a2f83dabbcd6cfb96fd6bddd07be3a1",
+        "title": "e.g. Thy Catafalque \"Sirály\"",
+        "trackId": "4gwuy8dyF1WQYJlUoItxug"
+      },
+      "elementId": "item2685",
+      "href": "https://everynoise.com/engenremap-avantgardemetal.html"
+    },
+    {
+      "genreName": "technical groove metal",
+      "positioning": {
+        "top": 6236,
+        "left": 260
+      },
+      "style": {
+        "color": "#e34560",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/41a35edc2d407378728d5d57018eeceb40fd75f7",
+        "title": "e.g. Meshuggah \"Bleed\"",
+        "trackId": "4E6wpXABj8XosZEPXZz2OK"
+      },
+      "elementId": "item3119",
+      "href": "https://everynoise.com/engenremap-technicalgroovemetal.html"
+    }
   ]
 }

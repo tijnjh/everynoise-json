@@ -15,9 +15,44 @@
   },
   "elementId": "item16",
   "href": "https://everynoise.com/artistprofile.html?id=66aOj1OwKfg765P5GPMLPQ",
-  "id": "66aOj1OwKfg765P5GPMLPQ",
+  "spotifyId": "66aOj1OwKfg765P5GPMLPQ",
+  "itunesId": null,
   "genres": [
-    "emomexicano",
-    "cdmxindie"
+    {
+      "genreName": "emo mexicano",
+      "positioning": {
+        "top": 6210,
+        "left": 339
+      },
+      "style": {
+        "color": "#c77020",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4928cd5a81b73d7f7942525b8a70cc26b15168f9",
+        "title": "e.g. Sureste \"Empezar, Pt. 2\"",
+        "trackId": "2wbpmuS49PoYDfmjETmK0v"
+      },
+      "elementId": "item1872",
+      "href": "https://everynoise.com/engenremap-emomexicano.html"
+    },
+    {
+      "genreName": "cdmx indie",
+      "positioning": {
+        "top": 6766,
+        "left": 554
+      },
+      "style": {
+        "color": "#a18835",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/783e19ef4164f579c460680ab18f1a6a83761a33",
+        "title": "e.g. Communión \"Soltando Fantasmas\"",
+        "trackId": "7bHJgY6FJUlFEi9jv9WDDP"
+      },
+      "elementId": "item2617",
+      "href": "https://everynoise.com/engenremap-cdmxindie.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item43",
   "href": "https://everynoise.com/artistprofile.html?id=4suXYeRdmqURfBOpvTwViF",
-  "id": "4suXYeRdmqURfBOpvTwViF",
+  "spotifyId": "4suXYeRdmqURfBOpvTwViF",
+  "itunesId": null,
   "genres": [
-    "soca",
-    "dennerysegment"
+    {
+      "genreName": "soca",
+      "positioning": {
+        "top": 5519,
+        "left": 1084
+      },
+      "style": {
+        "color": "#bb8408",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5f3f5d2abbf7dfac2560eee92aefaf3461d1be3b",
+        "title": "e.g. Fay-Ann Lyons \"Upgrade\"",
+        "trackId": "60Sprl2dEjGGhLBpeB0fjI"
+      },
+      "elementId": "item1562",
+      "href": "https://everynoise.com/engenremap-soca.html"
+    },
+    {
+      "genreName": "dennery segment",
+      "positioning": {
+        "top": 4806,
+        "left": 1134
+      },
+      "style": {
+        "color": "#ad8d20",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/82f616dc49f94d69fb22e8236e40f470a69e8f90",
+        "title": "e.g. BlackBoy \"By Cout Tet\"",
+        "trackId": "5X2y2xBqvcL5RJl9uZut0o"
+      },
+      "elementId": "item3892",
+      "href": "https://everynoise.com/engenremap-dennerysegment.html"
+    }
   ]
 }

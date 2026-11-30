@@ -15,9 +15,44 @@
   },
   "elementId": "item74",
   "href": "https://everynoise.com/artistprofile.html?id=5mkynDUvnMnTIA1X4SDceb",
-  "id": "5mkynDUvnMnTIA1X4SDceb",
+  "spotifyId": "5mkynDUvnMnTIA1X4SDceb",
+  "itunesId": null,
   "genres": [
-    "jazzvibraphone",
-    "dutchjazz"
+    {
+      "genreName": "jazz vibraphone",
+      "positioning": {
+        "top": 17767,
+        "left": 931
+      },
+      "style": {
+        "color": "#5a965d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b9a7493f1f377fe981d81677c320f0cd5f4fc057",
+        "title": "e.g. Bobby Hutcherson \"Stardust\"",
+        "trackId": "6QqXTZUL8O3y46rgDEWnsm"
+      },
+      "elementId": "item3688",
+      "href": "https://everynoise.com/engenremap-jazzvibraphone.html"
+    },
+    {
+      "genreName": "dutch jazz",
+      "positioning": {
+        "top": 17154,
+        "left": 697
+      },
+      "style": {
+        "color": "#5a947d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/58dff04c6bc06ef6f77ab34cf3f618240f97980b",
+        "title": "e.g. Benjamin Herman \"A Place I Don’t Know\"",
+        "trackId": "6r5NsGB9lBN4YXT9NXWHDP"
+      },
+      "elementId": "item4233",
+      "href": "https://everynoise.com/engenremap-dutchjazz.html"
+    }
   ]
 }

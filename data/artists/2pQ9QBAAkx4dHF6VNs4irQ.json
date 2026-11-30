@@ -15,9 +15,44 @@
   },
   "elementId": "item106",
   "href": "https://everynoise.com/artistprofile.html?id=2pQ9QBAAkx4dHF6VNs4irQ",
-  "id": "2pQ9QBAAkx4dHF6VNs4irQ",
+  "spotifyId": "2pQ9QBAAkx4dHF6VNs4irQ",
+  "itunesId": 321068831,
   "genres": [
-    "russiantrap",
-    "russiangrime"
+    {
+      "genreName": "russian trap",
+      "positioning": {
+        "top": 6146,
+        "left": 1004
+      },
+      "style": {
+        "color": "#a98e0a",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4bafac2ade5e53de4d28d8102f298bd15d0c26c1",
+        "title": "e.g. May Wave$ \"Smokey Tears\"",
+        "trackId": "31g8uWTVBkttaPBfEj2Hre"
+      },
+      "elementId": "item555",
+      "href": "https://everynoise.com/engenremap-russiantrap.html"
+    },
+    {
+      "genreName": "russian grime",
+      "positioning": {
+        "top": 8804,
+        "left": 1009
+      },
+      "style": {
+        "color": "#b7870c",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bf51646405a3695aeb1b98ad6ea3a45d00784d08",
+        "title": "e.g. диктатор uav \"Бронепоезд\"",
+        "trackId": "6gEizgxtZuh3zLOORx4r2T"
+      },
+      "elementId": "item1624",
+      "href": "https://everynoise.com/engenremap-russiangrime.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item80",
   "href": "https://everynoise.com/artistprofile.html?id=2xv6jtN68RSYLqhHiTytOf",
-  "id": "2xv6jtN68RSYLqhHiTytOf",
+  "spotifyId": "2xv6jtN68RSYLqhHiTytOf",
+  "itunesId": null,
   "genres": [
-    "cantautoraargentina",
-    "tangocancion"
+    {
+      "genreName": "cantautora argentina",
+      "positioning": {
+        "top": 13920,
+        "left": 830
+      },
+      "style": {
+        "color": "#709a0d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b1dd3798491313c1e3fb71c109e9f957ff69ff1a",
+        "title": "e.g. Noelia Recalde \"Contacto Directo\"",
+        "trackId": "5dZ4bUdscVr4lr3iNVfvYW"
+      },
+      "elementId": "item2257",
+      "href": "https://everynoise.com/engenremap-cantautoraargentina.html"
+    },
+    {
+      "genreName": "tango cancion",
+      "positioning": {
+        "top": 21011,
+        "left": 889
+      },
+      "style": {
+        "color": "#4d9621",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fc9a4565da4ff3ab9306a9ac36719b3bb4974062",
+        "title": "e.g. Lidia Borda \"Romance de barrio\"",
+        "trackId": "7xqxRNSEGMhdsVMmxLq36e"
+      },
+      "elementId": "item4269",
+      "href": "https://everynoise.com/engenremap-tangocancion.html"
+    }
   ]
 }

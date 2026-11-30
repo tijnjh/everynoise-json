@@ -15,9 +15,44 @@
   },
   "elementId": "item151",
   "href": "https://everynoise.com/artistprofile.html?id=429vM8a9fUXKmaHy2SzC4W",
-  "id": "429vM8a9fUXKmaHy2SzC4W",
+  "spotifyId": "429vM8a9fUXKmaHy2SzC4W",
+  "itunesId": null,
   "genres": [
-    "traditionalblues",
-    "deepdeltablues"
+    {
+      "genreName": "traditional blues",
+      "positioning": {
+        "top": 18815,
+        "left": 1032
+      },
+      "style": {
+        "color": "#628823",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1ef7d8ce578d449dd20f111e5cbd1c82cb93aaaa",
+        "title": "e.g. Blind Lemon Jefferson \"Match Box Blues\"",
+        "trackId": "1c676ThK6tHWNmCZw4yWGN"
+      },
+      "elementId": "item933",
+      "href": "https://everynoise.com/engenremap-traditionalblues.html"
+    },
+    {
+      "genreName": "deep delta blues",
+      "positioning": {
+        "top": 21216,
+        "left": 891
+      },
+      "style": {
+        "color": "#409438",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/61928596ef75fffa106f96d7f85b4a87949adba0",
+        "title": "e.g. William Harris \"O what their joy and their glory must be (Regnator Orbis)\"",
+        "trackId": "6uI7v3FS0bNKuH5iXXHsnr"
+      },
+      "elementId": "item6127",
+      "href": "https://everynoise.com/engenremap-deepdeltablues.html"
+    }
   ]
 }

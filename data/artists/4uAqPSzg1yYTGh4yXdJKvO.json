@@ -15,9 +15,44 @@
   },
   "elementId": "item27",
   "href": "https://everynoise.com/artistprofile.html?id=4uAqPSzg1yYTGh4yXdJKvO",
-  "id": "4uAqPSzg1yYTGh4yXdJKvO",
+  "spotifyId": "4uAqPSzg1yYTGh4yXdJKvO",
+  "itunesId": null,
   "genres": [
-    "mexicanpostrock",
-    "indietabasqueno"
+    {
+      "genreName": "mexican post-rock",
+      "positioning": {
+        "top": 10625,
+        "left": 308
+      },
+      "style": {
+        "color": "#988baa",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3efb0954b09f47fd9c58e3f8ac24a6c16adee8fa",
+        "title": "e.g. Wohl \"Luciérnagas\"",
+        "trackId": "0kNB7AljqCOhP8SZ9WQkQT"
+      },
+      "elementId": "item5063",
+      "href": "https://everynoise.com/engenremap-mexicanpostrock.html"
+    },
+    {
+      "genreName": "indie tabasqueno",
+      "positioning": {
+        "top": 9623,
+        "left": 464
+      },
+      "style": {
+        "color": "#9b8063",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fd7cb688795c954cebc3d336df704378608bd7fa",
+        "title": "e.g. Lasitud \"El Muchacho de Los Ojos Tristes\"",
+        "trackId": "7vQIGPXOysfoQzhCLTrMef"
+      },
+      "elementId": "item6199",
+      "href": "https://everynoise.com/engenremap-indietabasqueno.html"
+    }
   ]
 }

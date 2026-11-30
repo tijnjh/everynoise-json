@@ -15,9 +15,44 @@
   },
   "elementId": "item108",
   "href": "https://everynoise.com/artistprofile.html?id=25fqWEebq6PoiGQIHIrdtv",
-  "id": "25fqWEebq6PoiGQIHIrdtv",
+  "spotifyId": "25fqWEebq6PoiGQIHIrdtv",
+  "itunesId": null,
   "genres": [
-    "electrohouse",
-    "electronictrap"
+    {
+      "genreName": "electro house",
+      "positioning": {
+        "top": 2180,
+        "left": 839
+      },
+      "style": {
+        "color": "#d07c4f",
+        "fontSize": "113%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/105556269db8065f39f5d17b348475f8bb19051b",
+        "title": "e.g. Laidback Luke \"Whistle (feat. Bertie Scott)\"",
+        "trackId": "6hEJvWfNOvTUhLuV1Or1of"
+      },
+      "elementId": "item77",
+      "href": "https://everynoise.com/engenremap-electrohouse.html"
+    },
+    {
+      "genreName": "electronic trap",
+      "positioning": {
+        "top": 3519,
+        "left": 858
+      },
+      "style": {
+        "color": "#c58240",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/55bed6188a62980f91f4fe05595e4e543ca1d4f8",
+        "title": "e.g. UZ \"Fire\"",
+        "trackId": "1ZHrfrQ9eH6TKxEqdpJumL"
+      },
+      "elementId": "item508",
+      "href": "https://everynoise.com/engenremap-electronictrap.html"
+    }
   ]
 }

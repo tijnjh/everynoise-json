@@ -15,9 +15,44 @@
   },
   "elementId": "item102",
   "href": "https://everynoise.com/artistprofile.html?id=2Zn4DNcvWrGKkBYvLrQ7p8",
-  "id": "2Zn4DNcvWrGKkBYvLrQ7p8",
+  "spotifyId": "2Zn4DNcvWrGKkBYvLrQ7p8",
+  "itunesId": null,
   "genres": [
-    "crustpunk",
-    "finnishhardcore"
+    {
+      "genreName": "crust punk",
+      "positioning": {
+        "top": 10575,
+        "left": 198
+      },
+      "style": {
+        "color": "#e23564",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/26fb8d778d90c0273a0d12d11041bf317af47f37",
+        "title": "e.g. Anti Cimex \"Braincell Battle\"",
+        "trackId": "2f3on8xxpoS808cLkdVG0E"
+      },
+      "elementId": "item2955",
+      "href": "https://everynoise.com/engenremap-crustpunk.html"
+    },
+    {
+      "genreName": "finnish hardcore",
+      "positioning": {
+        "top": 10746,
+        "left": 249
+      },
+      "style": {
+        "color": "#e3472b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/15e83322acdb4bcc086fe7fc05942b707aa76259",
+        "title": "e.g. Aivolävistys \"Sätkynukkehuorat\"",
+        "trackId": "2H3uRYe1JYkcnrmGkUwsdQ"
+      },
+      "elementId": "item5328",
+      "href": "https://everynoise.com/engenremap-finnishhardcore.html"
+    }
   ]
 }

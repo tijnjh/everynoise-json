@@ -15,9 +15,44 @@
   },
   "elementId": "item99",
   "href": "https://everynoise.com/artistprofile.html?id=1davLu58oLbQkSioYroivq",
-  "id": "1davLu58oLbQkSioYroivq",
+  "spotifyId": "1davLu58oLbQkSioYroivq",
+  "itunesId": null,
   "genres": [
-    "instrumentalmathrock",
-    "gainesvilleindie"
+    {
+      "genreName": "instrumental math rock",
+      "positioning": {
+        "top": 9884,
+        "left": 515
+      },
+      "style": {
+        "color": "#b677aa",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/05e5aa5d93b68fcaddfcfe47cf427fcfcd8d2f8c",
+        "title": "e.g. Floral \"Marsh Partition\"",
+        "trackId": "3NrmXanmUQKkbJEUQlgQUv"
+      },
+      "elementId": "item2504",
+      "href": "https://everynoise.com/engenremap-instrumentalmathrock.html"
+    },
+    {
+      "genreName": "gainesville indie",
+      "positioning": {
+        "top": 9872,
+        "left": 462
+      },
+      "style": {
+        "color": "#a37f34",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/362a7e08b4a6c9e239bfb8f167e46f800e947081",
+        "title": "e.g. Dikembe \"Scottie Spliffin\"",
+        "trackId": "4MN6AOLeIU2TTet6LLn67k"
+      },
+      "elementId": "item2806",
+      "href": "https://everynoise.com/engenremap-gainesvilleindie.html"
+    }
   ]
 }

@@ -15,10 +15,62 @@
   },
   "elementId": "item99",
   "href": "https://everynoise.com/artistprofile.html?id=3X2gxHjnxuXGLgs0nrqMuW",
-  "id": "3X2gxHjnxuXGLgs0nrqMuW",
+  "spotifyId": "3X2gxHjnxuXGLgs0nrqMuW",
+  "itunesId": null,
   "genres": [
-    "progressivemetal",
-    "modernprogressiverock",
-    "deepprogressiverock"
+    {
+      "genreName": "progressive metal",
+      "positioning": {
+        "top": 7878,
+        "left": 247
+      },
+      "style": {
+        "color": "#b67433",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/406f6564097438e1b5a6a54760ba4e3c0e97da72",
+        "title": "e.g. Pain of Salvation \"Undertow\"",
+        "trackId": "3ihYW3baWXEULD5ecp5ggn"
+      },
+      "elementId": "item605",
+      "href": "https://everynoise.com/engenremap-progressivemetal.html"
+    },
+    {
+      "genreName": "modern progressive rock",
+      "positioning": {
+        "top": 10465,
+        "left": 313
+      },
+      "style": {
+        "color": "#898e45",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/10f9c5bf0a38516c37dfa8580d7a5157377d3bed",
+        "title": "e.g. Huis \"Solilude\"",
+        "trackId": "7f8fmxh9pUFJ8pitcXXioR"
+      },
+      "elementId": "item3658",
+      "href": "https://everynoise.com/engenremap-modernprogressiverock.html"
+    },
+    {
+      "genreName": "deep progressive rock",
+      "positioning": {
+        "top": 9574,
+        "left": 296
+      },
+      "style": {
+        "color": "#988835",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ae6fae5343a821459d04dc2d099210c9a6dcff4d",
+        "title": "e.g. Nine Skies \"The Explorer\"",
+        "trackId": "6xkR0h8lmHOiGxbWgwcu7h"
+      },
+      "elementId": "item3882",
+      "href": "https://everynoise.com/engenremap-deepprogressiverock.html"
+    }
   ]
 }

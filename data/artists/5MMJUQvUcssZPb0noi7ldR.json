@@ -15,9 +15,44 @@
   },
   "elementId": "item19",
   "href": "https://everynoise.com/artistprofile.html?id=5MMJUQvUcssZPb0noi7ldR",
-  "id": "5MMJUQvUcssZPb0noi7ldR",
+  "spotifyId": "5MMJUQvUcssZPb0noi7ldR",
+  "itunesId": null,
   "genres": [
-    "streetband",
-    "indianjazz"
+    {
+      "genreName": "street band",
+      "positioning": {
+        "top": 11218,
+        "left": 851
+      },
+      "style": {
+        "color": "#a8785e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/82a27a64a781d01f43c6c1d49a43c884c2f8da65",
+        "title": "e.g. Youngblood Brass Band \"Brooklyn\"",
+        "trackId": "7aNwURnV4t19bPQM4mvpLY"
+      },
+      "elementId": "item4486",
+      "href": "https://everynoise.com/engenremap-streetband.html"
+    },
+    {
+      "genreName": "indian jazz",
+      "positioning": {
+        "top": 15423,
+        "left": 810
+      },
+      "style": {
+        "color": "#838789",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/55aadd0f2025092a3996e535cf0bd6077a9eb6a9",
+        "title": "e.g. Shakti \"Mohanam\"",
+        "trackId": "2rsG2lTkvVoAq9lhzaL94j"
+      },
+      "elementId": "item5059",
+      "href": "https://everynoise.com/engenremap-indianjazz.html"
+    }
   ]
 }

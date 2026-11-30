@@ -15,9 +15,44 @@
   },
   "elementId": "item7",
   "href": "https://everynoise.com/artistprofile.html?id=0wi4yTYlGtEnbGo4ltZTib",
-  "id": "0wi4yTYlGtEnbGo4ltZTib",
+  "spotifyId": "0wi4yTYlGtEnbGo4ltZTib",
+  "itunesId": 13478930,
   "genres": [
-    "rockabilly",
-    "classicukpop"
+    {
+      "genreName": "rockabilly",
+      "positioning": {
+        "top": 15522,
+        "left": 763
+      },
+      "style": {
+        "color": "#877d0e",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ac03d09d91b7e32a83cf73f8230d2f8e52c8c16e",
+        "title": "e.g. Gene Vincent \"Lotta Lovin'\"",
+        "trackId": "6KQvsxXgoQ6kmgabMbRGXI"
+      },
+      "elementId": "item308",
+      "href": "https://everynoise.com/engenremap-rockabilly.html"
+    },
+    {
+      "genreName": "classic uk pop",
+      "positioning": {
+        "top": 11906,
+        "left": 716
+      },
+      "style": {
+        "color": "#8a850b",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0852bd01eb654f9c9e93c76bd889edb45f94643a",
+        "title": "e.g. Gallagher And Lyle \"I Wanna Stay With You\"",
+        "trackId": "61OomBhGVIFOne2dZMiZW7"
+      },
+      "elementId": "item1176",
+      "href": "https://everynoise.com/engenremap-classicukpop.html"
+    }
   ]
 }

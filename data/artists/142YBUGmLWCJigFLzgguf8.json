@@ -15,9 +15,44 @@
   },
   "elementId": "item108",
   "href": "https://everynoise.com/artistprofile.html?id=142YBUGmLWCJigFLzgguf8",
-  "id": "142YBUGmLWCJigFLzgguf8",
+  "spotifyId": "142YBUGmLWCJigFLzgguf8",
+  "itunesId": null,
   "genres": [
-    "modernrock",
-    "australianindie"
+    {
+      "genreName": "modern rock",
+      "positioning": {
+        "top": 5689,
+        "left": 471
+      },
+      "style": {
+        "color": "#bd7812",
+        "fontSize": "127%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a7a72315d777f4ed078d955238f9db158c915fc1",
+        "title": "e.g. Cage The Elephant \"Cigarette Daydreams\"",
+        "trackId": "2tznHmp70DxMyr2XhWLOW0"
+      },
+      "elementId": "item10",
+      "href": "https://everynoise.com/engenremap-modernrock.html"
+    },
+    {
+      "genreName": "australian indie",
+      "positioning": {
+        "top": 7335,
+        "left": 533
+      },
+      "style": {
+        "color": "#a6851b",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2a7e3619d9d59d98b4d3fa4103a2db4ce69946fe",
+        "title": "e.g. San Cisco \"Awkward - EP Version\"",
+        "trackId": "6Zkl0z6XpRKOASu1KkvS0l"
+      },
+      "elementId": "item545",
+      "href": "https://everynoise.com/engenremap-australianindie.html"
+    }
   ]
 }

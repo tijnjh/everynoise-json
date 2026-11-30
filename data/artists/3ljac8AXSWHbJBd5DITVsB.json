@@ -15,9 +15,44 @@
   },
   "elementId": "item78",
   "href": "https://everynoise.com/artistprofile.html?id=3ljac8AXSWHbJBd5DITVsB",
-  "id": "3ljac8AXSWHbJBd5DITVsB",
+  "spotifyId": "3ljac8AXSWHbJBd5DITVsB",
+  "itunesId": null,
   "genres": [
-    "artpunk",
-    "manchesterindie"
+    {
+      "genreName": "art punk",
+      "positioning": {
+        "top": 10239,
+        "left": 542
+      },
+      "style": {
+        "color": "#b9643b",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/29dd9c281ae1abf5f78f17d7cb9579a78e8c55a2",
+        "title": "e.g. Wire \"Mannequin - 2006 Remastered Version\"",
+        "trackId": "5LEwYNnwG1RSVseSmMZQpo"
+      },
+      "elementId": "item1073",
+      "href": "https://everynoise.com/engenremap-artpunk.html"
+    },
+    {
+      "genreName": "manchester indie",
+      "positioning": {
+        "top": 6729,
+        "left": 380
+      },
+      "style": {
+        "color": "#b37d1d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/52582c5758e503674142b47854d8a0e886a8d292",
+        "title": "e.g. Dirty Laces \"These Days\"",
+        "trackId": "5uQy9S82q6Q6fzdVmpyrGU"
+      },
+      "elementId": "item2329",
+      "href": "https://everynoise.com/engenremap-manchesterindie.html"
+    }
   ]
 }

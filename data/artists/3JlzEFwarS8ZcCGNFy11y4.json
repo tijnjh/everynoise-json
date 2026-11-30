@@ -15,9 +15,44 @@
   },
   "elementId": "item112",
   "href": "https://everynoise.com/artistprofile.html?id=3JlzEFwarS8ZcCGNFy11y4",
-  "id": "3JlzEFwarS8ZcCGNFy11y4",
+  "spotifyId": "3JlzEFwarS8ZcCGNFy11y4",
+  "itunesId": null,
   "genres": [
-    "heartlandrock",
-    "newjerseyindie"
+    {
+      "genreName": "heartland rock",
+      "positioning": {
+        "top": 11956,
+        "left": 540
+      },
+      "style": {
+        "color": "#a17a10",
+        "fontSize": "114%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b03b592db51b8b06e0b04b538630912849195a14",
+        "title": "e.g. John Mellencamp \"Jack & Diane\"",
+        "trackId": "43btz2xjMKpcmjkuRsvxyg"
+      },
+      "elementId": "item73",
+      "href": "https://everynoise.com/engenremap-heartlandrock.html"
+    },
+    {
+      "genreName": "new jersey indie",
+      "positioning": {
+        "top": 10831,
+        "left": 408
+      },
+      "style": {
+        "color": "#a57c32",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d83ea178c2e7601e5713c51551ff8422f5aa3b41",
+        "title": "e.g. ManDancing \"Coffer\"",
+        "trackId": "65QFjz3LgppgOEzJaXwDsa"
+      },
+      "elementId": "item970",
+      "href": "https://everynoise.com/engenremap-newjerseyindie.html"
+    }
   ]
 }

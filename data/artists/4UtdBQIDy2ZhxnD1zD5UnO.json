@@ -15,10 +15,62 @@
   },
   "elementId": "item17",
   "href": "https://everynoise.com/artistprofile.html?id=4UtdBQIDy2ZhxnD1zD5UnO",
-  "id": "4UtdBQIDy2ZhxnD1zD5UnO",
+  "spotifyId": "4UtdBQIDy2ZhxnD1zD5UnO",
+  "itunesId": null,
   "genres": [
-    "southafricanhiphop",
-    "vendapop",
-    "vendarap"
+    {
+      "genreName": "south african hip hop",
+      "positioning": {
+        "top": 9644,
+        "left": 1041
+      },
+      "style": {
+        "color": "#a48908",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/847680f2b37834ac3355decf9cd345b4ed6216d7",
+        "title": "e.g. Okmalumkoolkat \"Amalobolo (Slow Jam Sase Mlazi)\"",
+        "trackId": "7EfCRUZ7MYQKtZVBpuT5Q3"
+      },
+      "elementId": "item1399",
+      "href": "https://everynoise.com/engenremap-southafricanhiphop.html"
+    },
+    {
+      "genreName": "venda pop",
+      "positioning": {
+        "top": 9319,
+        "left": 986
+      },
+      "style": {
+        "color": "#a09010",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/956b06498ca4eb42ff6b458859f30ac5e1274ed4",
+        "title": "e.g. Shufflers \"Lo Vhifha Muvhilini\"",
+        "trackId": "0minkRR5Seou3Y2aDD3kK4"
+      },
+      "elementId": "item3475",
+      "href": "https://everynoise.com/engenremap-vendapop.html"
+    },
+    {
+      "genreName": "venda rap",
+      "positioning": {
+        "top": 10623,
+        "left": 1053
+      },
+      "style": {
+        "color": "#9a940e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d1ab30479269eb2caa69d396fa26405018792fdc",
+        "title": "e.g. Geenkon \"Mulatedzi\"",
+        "trackId": "3cnz2PfhHYIo1xTmmq6Ytu"
+      },
+      "elementId": "item4266",
+      "href": "https://everynoise.com/engenremap-vendarap.html"
+    }
   ]
 }

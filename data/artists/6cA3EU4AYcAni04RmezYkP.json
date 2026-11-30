@@ -15,9 +15,44 @@
   },
   "elementId": "item25",
   "href": "https://everynoise.com/artistprofile.html?id=6cA3EU4AYcAni04RmezYkP",
-  "id": "6cA3EU4AYcAni04RmezYkP",
+  "spotifyId": "6cA3EU4AYcAni04RmezYkP",
+  "itunesId": null,
   "genres": [
-    "germanbaroque",
-    "bohemianbaroque"
+    {
+      "genreName": "german baroque",
+      "positioning": {
+        "top": 20702,
+        "left": 406
+      },
+      "style": {
+        "color": "#2ca488",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/18c61a61ce430b63c4797ca74039c3a06f7628c7",
+        "title": "e.g. Johann Gottlieb Graun \"Concerto a violono e viola da gamba in C Minor, GraunWV A:XIII:3: III. Allegro\"",
+        "trackId": "4jLINyOktrkrajW6xBk1Yu"
+      },
+      "elementId": "item726",
+      "href": "https://everynoise.com/engenremap-germanbaroque.html"
+    },
+    {
+      "genreName": "bohemian baroque",
+      "positioning": {
+        "top": 20797,
+        "left": 333
+      },
+      "style": {
+        "color": "#24a864",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/edb3fd7ca716e381a4f378af5241bda7aa4ab469",
+        "title": "e.g. Jan Dismas Zelenka \"Miserere in C Minor Psalm 50, ZWV. 57\"",
+        "trackId": "2HlogpD3MSw6oaETL4hE6l"
+      },
+      "elementId": "item4937",
+      "href": "https://everynoise.com/engenremap-bohemianbaroque.html"
+    }
   ]
 }

@@ -15,10 +15,62 @@
   },
   "elementId": "item7",
   "href": "https://everynoise.com/artistprofile.html?id=3RhKSqhIE9U22yFEobw68e",
-  "id": "3RhKSqhIE9U22yFEobw68e",
+  "spotifyId": "3RhKSqhIE9U22yFEobw68e",
+  "itunesId": 16254664,
   "genres": [
-    "frenchreggae",
-    "africanreggae",
-    "griot"
+    {
+      "genreName": "french reggae",
+      "positioning": {
+        "top": 8878,
+        "left": 1041
+      },
+      "style": {
+        "color": "#ae860b",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/68a34df63a44519b46a3b3de68a44d2db5d4c47f",
+        "title": "e.g. Yaniss Odua \"Rouge jaune vert\"",
+        "trackId": "3wvfAvFNKkT0nMOMTAzSMk"
+      },
+      "elementId": "item1166",
+      "href": "https://everynoise.com/engenremap-frenchreggae.html"
+    },
+    {
+      "genreName": "african reggae",
+      "positioning": {
+        "top": 6437,
+        "left": 1115
+      },
+      "style": {
+        "color": "#a68807",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a869a9fdfb7f396aadd968b4fb73c338f9b9a965",
+        "title": "e.g. Serges Kassy \"John Bri\"",
+        "trackId": "1k00iz5es6EnZloGvPbSds"
+      },
+      "elementId": "item2396",
+      "href": "https://everynoise.com/engenremap-africanreggae.html"
+    },
+    {
+      "genreName": "griot",
+      "positioning": {
+        "top": 12227,
+        "left": 1002
+      },
+      "style": {
+        "color": "#9b8a2b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/afe276bf195782c43b93a40f0602dcf4647c6dc9",
+        "title": "e.g. Kassé-Mady Diabaté \"Kiriké\"",
+        "trackId": "5K5TnuDvCWDcbG73DHQ9Ne"
+      },
+      "elementId": "item3368",
+      "href": "https://everynoise.com/engenremap-griot.html"
+    }
   ]
 }

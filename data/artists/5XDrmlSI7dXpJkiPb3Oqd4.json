@@ -15,10 +15,62 @@
   },
   "elementId": "item31",
   "href": "https://everynoise.com/artistprofile.html?id=5XDrmlSI7dXpJkiPb3Oqd4",
-  "id": "5XDrmlSI7dXpJkiPb3Oqd4",
+  "spotifyId": "5XDrmlSI7dXpJkiPb3Oqd4",
+  "itunesId": null,
   "genres": [
-    "newjerseyhardcore",
-    "hardcore",
-    "nyhc"
+    {
+      "genreName": "new jersey hardcore",
+      "positioning": {
+        "top": 10868,
+        "left": 304
+      },
+      "style": {
+        "color": "#d85523",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e6c230f8c0fd63bae02b456958fac037a2b4376e",
+        "title": "e.g. Floorpunch \"Intro / Changes\"",
+        "trackId": "27GXSDl8uDYZWaOoAqucPy"
+      },
+      "elementId": "item1506",
+      "href": "https://everynoise.com/engenremap-newjerseyhardcore.html"
+    },
+    {
+      "genreName": "hardcore",
+      "positioning": {
+        "top": 10415,
+        "left": 321
+      },
+      "style": {
+        "color": "#e64c27",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3cd3b82459d53d1453688bdeb1cdc714c956227f",
+        "title": "e.g. Warzone \"Always - A Friend For Life\"",
+        "trackId": "4eKXxBigaMftkFQQphl1eO"
+      },
+      "elementId": "item2033",
+      "href": "https://everynoise.com/engenremap-hardcore.html"
+    },
+    {
+      "genreName": "nyhc",
+      "positioning": {
+        "top": 10330,
+        "left": 300
+      },
+      "style": {
+        "color": "#e44a2e",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f5cd1a0a7c431965e943d29c228cdb028551c06b",
+        "title": "e.g. Killing Time \"Brightside\"",
+        "trackId": "53Wri0D3sPS5csSbIktN0M"
+      },
+      "elementId": "item2567",
+      "href": "https://everynoise.com/engenremap-nyhc.html"
+    }
   ]
 }

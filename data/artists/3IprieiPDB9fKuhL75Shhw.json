@@ -15,9 +15,44 @@
   },
   "elementId": "item17",
   "href": "https://everynoise.com/artistprofile.html?id=3IprieiPDB9fKuhL75Shhw",
-  "id": "3IprieiPDB9fKuhL75Shhw",
+  "spotifyId": "3IprieiPDB9fKuhL75Shhw",
+  "itunesId": null,
   "genres": [
-    "folcloresantiagueno",
-    "chamame"
+    {
+      "genreName": "folclore santiagueno",
+      "positioning": {
+        "top": 14699,
+        "left": 963
+      },
+      "style": {
+        "color": "#858d07",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/45fabb6ec9bf9d3c93e909a95685c51d8c0d2534",
+        "title": "e.g. Demi Carabajal \"La Simple\"",
+        "trackId": "3pzlxIp9KTyRikh8TMpuGH"
+      },
+      "elementId": "item2412",
+      "href": "https://everynoise.com/engenremap-folcloresantiagueno.html"
+    },
+    {
+      "genreName": "chamame",
+      "positioning": {
+        "top": 13913,
+        "left": 1007
+      },
+      "style": {
+        "color": "#978a1c",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/71456f5200de1cae301a0a57ffa308681a2dd8e0",
+        "title": "e.g. Monchito Merlo \"Entre Chamamé y Sapucay\"",
+        "trackId": "4CIfZ8W6QaIilsR7Ytb3LX"
+      },
+      "elementId": "item3100",
+      "href": "https://everynoise.com/engenremap-chamame.html"
+    }
   ]
 }

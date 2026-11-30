@@ -15,9 +15,44 @@
   },
   "elementId": "item6",
   "href": "https://everynoise.com/artistprofile.html?id=4ZOwX9evB8c6oLayzq2OY8",
-  "id": "4ZOwX9evB8c6oLayzq2OY8",
+  "spotifyId": "4ZOwX9evB8c6oLayzq2OY8",
+  "itunesId": 535528570,
   "genres": [
-    "persianneotraditional",
-    "santur"
+    {
+      "genreName": "persian neo-traditional",
+      "positioning": {
+        "top": 18845,
+        "left": 540
+      },
+      "style": {
+        "color": "#4da197",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/56357952bd86119880f0fd253e0ae25b780ed179",
+        "title": "e.g. Ali Samadpour \"The Original Past Memories 2\"",
+        "trackId": "0x3JwTalRf9bObmtz6xtXJ"
+      },
+      "elementId": "item4841",
+      "href": "https://everynoise.com/engenremap-persianneotraditional.html"
+    },
+    {
+      "genreName": "santur",
+      "positioning": {
+        "top": 18732,
+        "left": 542
+      },
+      "style": {
+        "color": "#6497b2",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/41cfedca5e0c29c9464ac0985bdb0ca7acf9e763",
+        "title": "e.g. Parviz Meshkatian \"A Piece for Santur & Orchestra\"",
+        "trackId": "6plJDRJ1oCgGMoToGV1S8H"
+      },
+      "elementId": "item5816",
+      "href": "https://everynoise.com/engenremap-santur.html"
+    }
   ]
 }

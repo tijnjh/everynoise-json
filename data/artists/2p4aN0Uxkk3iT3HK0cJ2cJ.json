@@ -15,9 +15,44 @@
   },
   "elementId": "item3",
   "href": "https://everynoise.com/artistprofile.html?id=2p4aN0Uxkk3iT3HK0cJ2cJ",
-  "id": "2p4aN0Uxkk3iT3HK0cJ2cJ",
+  "spotifyId": "2p4aN0Uxkk3iT3HK0cJ2cJ",
+  "itunesId": null,
   "genres": [
-    "raplatina",
-    "trapdominicano"
+    {
+      "genreName": "rap latina",
+      "positioning": {
+        "top": 5401,
+        "left": 1148
+      },
+      "style": {
+        "color": "#ad8f06",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b58e83d7ff00c1f727481d953d9edc5ae0e7ab56",
+        "title": "e.g. Sara Hebe \"Tuve que quemar\"",
+        "trackId": "0FT8y5P1ju2dsFMaM3XtMd"
+      },
+      "elementId": "item336",
+      "href": "https://everynoise.com/engenremap-raplatina.html"
+    },
+    {
+      "genreName": "trap dominicano",
+      "positioning": {
+        "top": 8446,
+        "left": 1143
+      },
+      "style": {
+        "color": "#ad8e04",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/be914e0f3096189b0f78db5221f3a64ba13bd73a",
+        "title": "e.g. Menor Bronx \"Freestyle Remix - Remix\"",
+        "trackId": "4tpfHwnCwOUwSUyYUxYIIq"
+      },
+      "elementId": "item1654",
+      "href": "https://everynoise.com/engenremap-trapdominicano.html"
+    }
   ]
 }

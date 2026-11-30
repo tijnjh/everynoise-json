@@ -15,10 +15,62 @@
   },
   "elementId": "item7",
   "href": "https://everynoise.com/artistprofile.html?id=0DR4z5jMA1eqx0CmHBUpkr",
-  "id": "0DR4z5jMA1eqx0CmHBUpkr",
+  "spotifyId": "0DR4z5jMA1eqx0CmHBUpkr",
+  "itunesId": null,
   "genres": [
-    "schlager",
-    "classicschlager",
-    "oktoberfest"
+    {
+      "genreName": "schlager",
+      "positioning": {
+        "top": 3127,
+        "left": 746
+      },
+      "style": {
+        "color": "#c77f05",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c79767545c5c468e55286a7eadd971786f7acd45",
+        "title": "e.g. Christin Stark \"Kein Plan\"",
+        "trackId": "3bybbFCvK77t8FqXOPrTd0"
+      },
+      "elementId": "item553",
+      "href": "https://everynoise.com/engenremap-schlager.html"
+    },
+    {
+      "genreName": "classic schlager",
+      "positioning": {
+        "top": 10462,
+        "left": 686
+      },
+      "style": {
+        "color": "#9e8406",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b80181e4f53b820b7110a1a96bbc1667a9d1b0ed",
+        "title": "e.g. Katja Ebstein \"Wunder gibt es immer wieder\"",
+        "trackId": "68pun2nSn33MONTnLYKgpm"
+      },
+      "elementId": "item682",
+      "href": "https://everynoise.com/engenremap-classicschlager.html"
+    },
+    {
+      "genreName": "oktoberfest",
+      "positioning": {
+        "top": 4442,
+        "left": 763
+      },
+      "style": {
+        "color": "#d06a11",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/91fa4e4b53ba15d3b815f321916f8bccd7bfff68",
+        "title": "e.g. Original Oktoberfest Band \"Liechtensteiner Polka\"",
+        "trackId": "3vkzwjaoaPumPdSoFnSSbx"
+      },
+      "elementId": "item2131",
+      "href": "https://everynoise.com/engenremap-oktoberfest.html"
+    }
   ]
 }

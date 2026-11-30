@@ -15,9 +15,44 @@
   },
   "elementId": "item141",
   "href": "https://everynoise.com/artistprofile.html?id=0NuAhoKXhbTZEQwKzvVYRm",
-  "id": "0NuAhoKXhbTZEQwKzvVYRm",
+  "spotifyId": "0NuAhoKXhbTZEQwKzvVYRm",
+  "itunesId": null,
   "genres": [
-    "rapfrancais",
-    "rapcalme"
+    {
+      "genreName": "rap francais",
+      "positioning": {
+        "top": 8502,
+        "left": 1106
+      },
+      "style": {
+        "color": "#a49202",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7d8d059f0e31f62b7637e4179130c6ecb3e1c391",
+        "title": "e.g. Shotas \"LVC\"",
+        "trackId": "1RE1SDPjuilKM6tLIMxTtP"
+      },
+      "elementId": "item161",
+      "href": "https://everynoise.com/engenremap-rapfrancais.html"
+    },
+    {
+      "genreName": "rap calme",
+      "positioning": {
+        "top": 11680,
+        "left": 1032
+      },
+      "style": {
+        "color": "#889805",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/42b9c0be7fcba9c84c6d75da55927e29bc8b7629",
+        "title": "e.g. Leith \"Entre mes mains\"",
+        "trackId": "38ePayk6FbrzzF8bHBZP6g"
+      },
+      "elementId": "item793",
+      "href": "https://everynoise.com/engenremap-rapcalme.html"
+    }
   ]
 }

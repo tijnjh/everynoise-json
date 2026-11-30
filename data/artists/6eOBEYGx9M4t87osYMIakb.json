@@ -15,9 +15,44 @@
   },
   "elementId": "item16",
   "href": "https://everynoise.com/artistprofile.html?id=6eOBEYGx9M4t87osYMIakb",
-  "id": "6eOBEYGx9M4t87osYMIakb",
+  "spotifyId": "6eOBEYGx9M4t87osYMIakb",
+  "itunesId": 1008804,
   "genres": [
-    "tribalhouse",
-    "garagehouse"
+    {
+      "genreName": "tribal house",
+      "positioning": {
+        "top": 865,
+        "left": 1184
+      },
+      "style": {
+        "color": "#c97c8d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3d687318d44b3de6e1618ba24a392c1c78913fa6",
+        "title": "e.g. Victor Calderone \"Chemical - Intro Mix\"",
+        "trackId": "469L7W3FObqqgkIcnxJpG2"
+      },
+      "elementId": "item1982",
+      "href": "https://everynoise.com/engenremap-tribalhouse.html"
+    },
+    {
+      "genreName": "garage house",
+      "positioning": {
+        "top": 889,
+        "left": 1238
+      },
+      "style": {
+        "color": "#c37b71",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/07a4d1fefb37d7f74adf43b1ff9f8ae96e37a3d6",
+        "title": "e.g. Barbara Tucker \"Beautiful People (Obskür Remix)\"",
+        "trackId": "4xqtuTUaJMrzRv2NCJ7X72"
+      },
+      "elementId": "item2979",
+      "href": "https://everynoise.com/engenremap-garagehouse.html"
+    }
   ]
 }

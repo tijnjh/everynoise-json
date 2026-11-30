@@ -15,9 +15,44 @@
   },
   "elementId": "item26",
   "href": "https://everynoise.com/artistprofile.html?id=1GGdfRdXwJd2Xm5oRFphMd",
-  "id": "1GGdfRdXwJd2Xm5oRFphMd",
+  "spotifyId": "1GGdfRdXwJd2Xm5oRFphMd",
+  "itunesId": null,
   "genres": [
-    "undergroundrap",
-    "undergroundboombap"
+    {
+      "genreName": "underground rap",
+      "positioning": {
+        "top": 10345,
+        "left": 1017
+      },
+      "style": {
+        "color": "#b5771d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7df8083698f6ad4c2e6140392556a780ce2cf44b",
+        "title": "e.g. Sandpeople \"Face in the Clouds\"",
+        "trackId": "1NnQt95hx466iNuoj4KCRM"
+      },
+      "elementId": "item2781",
+      "href": "https://everynoise.com/engenremap-undergroundrap.html"
+    },
+    {
+      "genreName": "underground boom bap",
+      "positioning": {
+        "top": 12438,
+        "left": 955
+      },
+      "style": {
+        "color": "#b57715",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7c2d3573cb4da62ccefe1c8cf2149d3a10f48641",
+        "title": "e.g. SUBSTANCE810 \"Long Nights Alone - Intro\"",
+        "trackId": "6NDoytd28adyw1ZvsJI1vL"
+      },
+      "elementId": "item4451",
+      "href": "https://everynoise.com/engenremap-undergroundboombap.html"
+    }
   ]
 }

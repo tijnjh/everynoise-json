@@ -15,9 +15,44 @@
   },
   "elementId": "item15",
   "href": "https://everynoise.com/artistprofile.html?id=0tg5uVI4VjzZOFzBryJZii",
-  "id": "0tg5uVI4VjzZOFzBryJZii",
+  "spotifyId": "0tg5uVI4VjzZOFzBryJZii",
+  "itunesId": null,
   "genres": [
-    "jazzpiano",
-    "stride"
+    {
+      "genreName": "jazz piano",
+      "positioning": {
+        "top": 19737,
+        "left": 973
+      },
+      "style": {
+        "color": "#4d918d",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fd91e3f81c61a3f1710fa441d62036bde5d6a8b1",
+        "title": "e.g. Cedar Walton \"Blues For Myself\"",
+        "trackId": "5adplcKfzKt11qY8KvL4Dd"
+      },
+      "elementId": "item985",
+      "href": "https://everynoise.com/engenremap-jazzpiano.html"
+    },
+    {
+      "genreName": "stride",
+      "positioning": {
+        "top": 20351,
+        "left": 1051
+      },
+      "style": {
+        "color": "#4d8f98",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/05c49b807c668c2ba8a5c5de1b1ca5c2d57ae3cd",
+        "title": "e.g. Don Ewell \"Good Morning Blues\"",
+        "trackId": "0p27TIJNIrckXsBHq1AeHo"
+      },
+      "elementId": "item2661",
+      "href": "https://everynoise.com/engenremap-stride.html"
+    }
   ]
 }

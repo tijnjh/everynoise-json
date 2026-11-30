@@ -15,9 +15,44 @@
   },
   "elementId": "item70",
   "href": "https://everynoise.com/artistprofile.html?id=0mZyl9YxwjM2uCFszVFC6D",
-  "id": "0mZyl9YxwjM2uCFszVFC6D",
+  "spotifyId": "0mZyl9YxwjM2uCFszVFC6D",
+  "itunesId": null,
   "genres": [
-    "scifimetal",
-    "instrumentaldeathmetal"
+    {
+      "genreName": "sci-fi metal",
+      "positioning": {
+        "top": 7112,
+        "left": 152
+      },
+      "style": {
+        "color": "#c96061",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/83b15323ddf007b9c2ebdbe445f2baaa551f3382",
+        "title": "e.g. The Zenith Passage \"Algorithmic Salvation\"",
+        "trackId": "2F5CzgmsnW9tKZY4bQZSnr"
+      },
+      "elementId": "item3591",
+      "href": "https://everynoise.com/engenremap-scifimetal.html"
+    },
+    {
+      "genreName": "instrumental death metal",
+      "positioning": {
+        "top": 6456,
+        "left": 207
+      },
+      "style": {
+        "color": "#d159ca",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3fc27e24f320fb12e0b6dbd3070e3b574eb55ff4",
+        "title": "e.g. Conquering Dystopia \"Ashes of Lesser Men\"",
+        "trackId": "09F9ERsvgwC4Kel6f9VAX1"
+      },
+      "elementId": "item5384",
+      "href": "https://everynoise.com/engenremap-instrumentaldeathmetal.html"
+    }
   ]
 }

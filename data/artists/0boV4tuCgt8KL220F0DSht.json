@@ -15,9 +15,44 @@
   },
   "elementId": "item46",
   "href": "https://everynoise.com/artistprofile.html?id=0boV4tuCgt8KL220F0DSht",
-  "id": "0boV4tuCgt8KL220F0DSht",
+  "spotifyId": "0boV4tuCgt8KL220F0DSht",
+  "itunesId": null,
   "genres": [
-    "russianfolkrock",
-    "russianfolkmetal"
+    {
+      "genreName": "russian folk rock",
+      "positioning": {
+        "top": 11069,
+        "left": 581
+      },
+      "style": {
+        "color": "#96870f",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/25b74ff6d307e2566309473eb50fe891b653131c",
+        "title": "e.g. Хелависа \"Бродяга\"",
+        "trackId": "1KMIFNwpTrOa9W4l9i99Ll"
+      },
+      "elementId": "item2316",
+      "href": "https://everynoise.com/engenremap-russianfolkrock.html"
+    },
+    {
+      "genreName": "russian folk metal",
+      "positioning": {
+        "top": 5990,
+        "left": 209
+      },
+      "style": {
+        "color": "#d06a45",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ded5ecf2b0708cd23179209b9398086541bc2ace",
+        "title": "e.g. Кот-Баюн \"Кот-Баюн\"",
+        "trackId": "1M41qUS7LNrkNPTkHK3ffC"
+      },
+      "elementId": "item5018",
+      "href": "https://everynoise.com/engenremap-russianfolkmetal.html"
+    }
   ]
 }

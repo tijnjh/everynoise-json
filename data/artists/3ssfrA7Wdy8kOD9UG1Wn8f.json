@@ -15,9 +15,44 @@
   },
   "elementId": "item40",
   "href": "https://everynoise.com/artistprofile.html?id=3ssfrA7Wdy8kOD9UG1Wn8f",
-  "id": "3ssfrA7Wdy8kOD9UG1Wn8f",
+  "spotifyId": "3ssfrA7Wdy8kOD9UG1Wn8f",
+  "itunesId": null,
   "genres": [
-    "coco",
-    "musicapernambucana"
+    {
+      "genreName": "coco",
+      "positioning": {
+        "top": 12116,
+        "left": 1030
+      },
+      "style": {
+        "color": "#b07c06",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/81753bb7d5881e0f6dea51bac1c6a3ada7465929",
+        "title": "e.g. Samba de Coco Raizes de Arcoverde \"Godê Pavão\"",
+        "trackId": "5oj2s4QSf9z0lwr4SZEO3p"
+      },
+      "elementId": "item3118",
+      "href": "https://everynoise.com/engenremap-coco.html"
+    },
+    {
+      "genreName": "musica pernambucana",
+      "positioning": {
+        "top": 11492,
+        "left": 889
+      },
+      "style": {
+        "color": "#a58114",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0e5fede7842fb579dbe38cf0fe8bdc4f20199000",
+        "title": "e.g. Maciel Salú \"Mãe do Mar\"",
+        "trackId": "4VFfmDUFZJzI3j3tjptTWR"
+      },
+      "elementId": "item4533",
+      "href": "https://everynoise.com/engenremap-musicapernambucana.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item21",
   "href": "https://everynoise.com/artistprofile.html?id=5vMtV3NswQXrEJZdnU05Nw",
-  "id": "5vMtV3NswQXrEJZdnU05Nw",
+  "spotifyId": "5vMtV3NswQXrEJZdnU05Nw",
+  "itunesId": null,
   "genres": [
-    "frenchshoegaze",
-    "frenchpostpunk"
+    {
+      "genreName": "french shoegaze",
+      "positioning": {
+        "top": 8309,
+        "left": 185
+      },
+      "style": {
+        "color": "#9b8883",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7c997a5e0eaa8fd472cd5420740930f29dba1683",
+        "title": "e.g. Bryan's Magic Tears \"Ghetto Blaster\"",
+        "trackId": "4ZTGfdpt0uJCXPogKP74fK"
+      },
+      "elementId": "item1299",
+      "href": "https://everynoise.com/engenremap-frenchshoegaze.html"
+    },
+    {
+      "genreName": "french post-punk",
+      "positioning": {
+        "top": 7618,
+        "left": 802
+      },
+      "style": {
+        "color": "#9e834a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/92b3a45726ec26de263972825f74c6bd71a2d851",
+        "title": "e.g. Guerre Froide \"Demain Berlin\"",
+        "trackId": "55PGmBgYbl3xUQgV3JUCUQ"
+      },
+      "elementId": "item4110",
+      "href": "https://everynoise.com/engenremap-frenchpostpunk.html"
+    }
   ]
 }

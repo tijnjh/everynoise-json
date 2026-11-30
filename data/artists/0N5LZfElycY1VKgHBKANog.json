@@ -15,9 +15,44 @@
   },
   "elementId": "item36",
   "href": "https://everynoise.com/artistprofile.html?id=0N5LZfElycY1VKgHBKANog",
-  "id": "0N5LZfElycY1VKgHBKANog",
+  "spotifyId": "0N5LZfElycY1VKgHBKANog",
+  "itunesId": null,
   "genres": [
-    "novacanco",
-    "musicamallorquina"
+    {
+      "genreName": "nova canco",
+      "positioning": {
+        "top": 18060,
+        "left": 760
+      },
+      "style": {
+        "color": "#5c9621",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e7870271cb7e1e20adb5aa78edb4be20b69fcf6f",
+        "title": "e.g. Ovidi Montllor \"Perquè Vull\"",
+        "trackId": "4SSmMEnCKgFskYnzxCKwKH"
+      },
+      "elementId": "item2847",
+      "href": "https://everynoise.com/engenremap-novacanco.html"
+    },
+    {
+      "genreName": "musica mallorquina",
+      "positioning": {
+        "top": 10068,
+        "left": 646
+      },
+      "style": {
+        "color": "#978821",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a5afe1fb510ff101d2af5034af8ad200fcd09d9b",
+        "title": "e.g. Roger Pistola \"Bivac\"",
+        "trackId": "3R83bmfu1D4eaclDH4ytFu"
+      },
+      "elementId": "item4414",
+      "href": "https://everynoise.com/engenremap-musicamallorquina.html"
+    }
   ]
 }

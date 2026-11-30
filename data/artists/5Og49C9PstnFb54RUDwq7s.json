@@ -15,10 +15,62 @@
   },
   "elementId": "item116",
   "href": "https://everynoise.com/artistprofile.html?id=5Og49C9PstnFb54RUDwq7s",
-  "id": "5Og49C9PstnFb54RUDwq7s",
+  "spotifyId": "5Og49C9PstnFb54RUDwq7s",
+  "itunesId": 726666589,
   "genres": [
-    "yugoslavrock",
-    "balkanpunk",
-    "serbianalternativerock"
+    {
+      "genreName": "yugoslav rock",
+      "positioning": {
+        "top": 9377,
+        "left": 599
+      },
+      "style": {
+        "color": "#a77e0b",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e57e563200bede32d3fd08a78d3c6ee982ee51a1",
+        "title": "e.g. Elektricni Orgazam \"Igra Rok En Rol Cela Jugoslavija\"",
+        "trackId": "2ZtBqDaSrcV3iA03zhNLrn"
+      },
+      "elementId": "item1500",
+      "href": "https://everynoise.com/engenremap-yugoslavrock.html"
+    },
+    {
+      "genreName": "balkan punk",
+      "positioning": {
+        "top": 8824,
+        "left": 460
+      },
+      "style": {
+        "color": "#d06119",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/92be8a530f48f056baa384f9adeda59ad1aa4236",
+        "title": "e.g. Atheist Rap \"Wartburg limuzina\"",
+        "trackId": "37s7N46timjE82J8FonmrO"
+      },
+      "elementId": "item3831",
+      "href": "https://everynoise.com/engenremap-balkanpunk.html"
+    },
+    {
+      "genreName": "serbian alternative rock",
+      "positioning": {
+        "top": 8050,
+        "left": 533
+      },
+      "style": {
+        "color": "#c06e2d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9ba2c7865e90fbbd0ca054da21cf40e11a91e0a6",
+        "title": "e.g. Obojeni Program \"Kad Se Neko Nečem Dobrom Nada\"",
+        "trackId": "6HtoRgA8te4dmObMMfqUdw"
+      },
+      "elementId": "item4970",
+      "href": "https://everynoise.com/engenremap-serbianalternativerock.html"
+    }
   ]
 }

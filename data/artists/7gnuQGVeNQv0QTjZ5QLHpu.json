@@ -15,10 +15,62 @@
   },
   "elementId": "item83",
   "href": "https://everynoise.com/artistprofile.html?id=7gnuQGVeNQv0QTjZ5QLHpu",
-  "id": "7gnuQGVeNQv0QTjZ5QLHpu",
+  "spotifyId": "7gnuQGVeNQv0QTjZ5QLHpu",
+  "itunesId": 1457643926,
   "genres": [
-    "mexicanindie",
-    "nuevofolkloremexicano",
-    "musicamexiquense"
+    {
+      "genreName": "mexican indie",
+      "positioning": {
+        "top": 5523,
+        "left": 670
+      },
+      "style": {
+        "color": "#a5882e",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ae075d5afdff8c50314fe384267bc3861f256aa2",
+        "title": "e.g. Disco Ruido \"Go Twisters\"",
+        "trackId": "2ZaGShFCTU1PptY61nLzoT"
+      },
+      "elementId": "item499",
+      "href": "https://everynoise.com/engenremap-mexicanindie.html"
+    },
+    {
+      "genreName": "nuevo folklore mexicano",
+      "positioning": {
+        "top": 13850,
+        "left": 799
+      },
+      "style": {
+        "color": "#78950d",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c92d91aded3fcd1d1ed4499a8bd49be9d2abc908",
+        "title": "e.g. Sonex \"Café\"",
+        "trackId": "1bBmF5nqaoyKKFXPT60pUg"
+      },
+      "elementId": "item1726",
+      "href": "https://everynoise.com/engenremap-nuevofolkloremexicano.html"
+    },
+    {
+      "genreName": "musica mexiquense",
+      "positioning": {
+        "top": 9026,
+        "left": 901
+      },
+      "style": {
+        "color": "#a68e14",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/832d69188deb430baf915f7b4991ef54526634cd",
+        "title": "e.g. El Fuego de Mexico \"Papel De Amigos\"",
+        "trackId": "1MgAIEEQpV0CZdH1xEAKKL"
+      },
+      "elementId": "item4554",
+      "href": "https://everynoise.com/engenremap-musicamexiquense.html"
+    }
   ]
 }

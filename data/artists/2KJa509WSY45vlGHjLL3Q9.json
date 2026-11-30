@@ -15,9 +15,44 @@
   },
   "elementId": "item21",
   "href": "https://everynoise.com/artistprofile.html?id=2KJa509WSY45vlGHjLL3Q9",
-  "id": "2KJa509WSY45vlGHjLL3Q9",
+  "spotifyId": "2KJa509WSY45vlGHjLL3Q9",
+  "itunesId": null,
   "genres": [
-    "rawtechno",
-    "hardgroove"
+    {
+      "genreName": "raw techno",
+      "positioning": {
+        "top": 395,
+        "left": 1210
+      },
+      "style": {
+        "color": "#ce82cd",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/01e6723a03706e1644fbb3a68ed44ecffa14f840",
+        "title": "e.g. Hadone \"Hope Reminds Me Of Her\"",
+        "trackId": "3MeSC2yKxENtA2xbVsWj61"
+      },
+      "elementId": "item2457",
+      "href": "https://everynoise.com/engenremap-rawtechno.html"
+    },
+    {
+      "genreName": "hardgroove",
+      "positioning": {
+        "top": 801,
+        "left": 1240
+      },
+      "style": {
+        "color": "#d383d9",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b80f2fc56c584117fb0a13cc0d1c75c0930f92a0",
+        "title": "e.g. Nicolas Vogler \"Warehouse Jazz\"",
+        "trackId": "7qp2NFrzqmarNPDK6YvMMI"
+      },
+      "elementId": "item3708",
+      "href": "https://everynoise.com/engenremap-hardgroove.html"
+    }
   ]
 }

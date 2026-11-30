@@ -15,9 +15,44 @@
   },
   "elementId": "item56",
   "href": "https://everynoise.com/artistprofile.html?id=7dIpKWlEeAljA20vFJ82RD",
-  "id": "7dIpKWlEeAljA20vFJ82RD",
+  "spotifyId": "7dIpKWlEeAljA20vFJ82RD",
+  "itunesId": null,
   "genres": [
-    "povindie",
-    "weirdcore"
+    {
+      "genreName": "pov: indie",
+      "positioning": {
+        "top": 7866,
+        "left": 615
+      },
+      "style": {
+        "color": "#9c8717",
+        "fontSize": "126%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/53c0dac3cd40e29fb0b9b6a22f03879a744f7105",
+        "title": "e.g. Cavetown \"Devil Town\"",
+        "trackId": "0vf2eBw2inhl8y61cYQMv2"
+      },
+      "elementId": "item11",
+      "href": "https://everynoise.com/engenremap-povindie.html"
+    },
+    {
+      "genreName": "weirdcore",
+      "positioning": {
+        "top": 9269,
+        "left": 847
+      },
+      "style": {
+        "color": "#81917e",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f36cfa49102244e641cf82203a5532b4beedfee0",
+        "title": "e.g. Graham Kartna \"Browser History\"",
+        "trackId": "71K5XMKY9Q3GWTIVQWrPRj"
+      },
+      "elementId": "item511",
+      "href": "https://everynoise.com/engenremap-weirdcore.html"
+    }
   ]
 }

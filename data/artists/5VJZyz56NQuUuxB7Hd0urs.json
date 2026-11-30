@@ -15,10 +15,62 @@
   },
   "elementId": "item242",
   "href": "https://everynoise.com/artistprofile.html?id=5VJZyz56NQuUuxB7Hd0urs",
-  "id": "5VJZyz56NQuUuxB7Hd0urs",
+  "spotifyId": "5VJZyz56NQuUuxB7Hd0urs",
+  "itunesId": null,
   "genres": [
-    "indianclassical",
-    "hindustaniinstrumental",
-    "sarod"
+    {
+      "genreName": "indian classical",
+      "positioning": {
+        "top": 18673,
+        "left": 694
+      },
+      "style": {
+        "color": "#798b41",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c754e0b9fa9a6e669cb95e2853bc0bcf25d368b3",
+        "title": "e.g. Shahid Parvez \"Dhun In Raga Bhairavi\"",
+        "trackId": "3iYuSL6nIf7mVNx5vjINin"
+      },
+      "elementId": "item1497",
+      "href": "https://everynoise.com/engenremap-indianclassical.html"
+    },
+    {
+      "genreName": "hindustani instrumental",
+      "positioning": {
+        "top": 18744,
+        "left": 708
+      },
+      "style": {
+        "color": "#6f8f90",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/692e0fea395c3973d34906e8f2dd2d8be84713e5",
+        "title": "e.g. Hariprasad Chaurasia \"Jogiya\"",
+        "trackId": "7oDCqI6qYIc2ebiduj7RkM"
+      },
+      "elementId": "item3771",
+      "href": "https://everynoise.com/engenremap-hindustaniinstrumental.html"
+    },
+    {
+      "genreName": "sarod",
+      "positioning": {
+        "top": 19375,
+        "left": 837
+      },
+      "style": {
+        "color": "#728d9a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/629588f0ac3e6bf15e935d73662d6a8160d46bcf",
+        "title": "e.g. Alam Khan \"Zilla Kafi\"",
+        "trackId": "7AXJAMNvxKlnighNeFlhBq"
+      },
+      "elementId": "item5315",
+      "href": "https://everynoise.com/engenremap-sarod.html"
+    }
   ]
 }

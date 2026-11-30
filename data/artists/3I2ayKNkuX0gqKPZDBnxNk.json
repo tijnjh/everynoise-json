@@ -15,9 +15,44 @@
   },
   "elementId": "item160",
   "href": "https://everynoise.com/artistprofile.html?id=3I2ayKNkuX0gqKPZDBnxNk",
-  "id": "3I2ayKNkuX0gqKPZDBnxNk",
+  "spotifyId": "3I2ayKNkuX0gqKPZDBnxNk",
+  "itunesId": 903176839,
   "genres": [
-    "rapfrancais",
-    "rapmarseille"
+    {
+      "genreName": "rap francais",
+      "positioning": {
+        "top": 8502,
+        "left": 1106
+      },
+      "style": {
+        "color": "#a49202",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7d8d059f0e31f62b7637e4179130c6ecb3e1c391",
+        "title": "e.g. Shotas \"LVC\"",
+        "trackId": "1RE1SDPjuilKM6tLIMxTtP"
+      },
+      "elementId": "item161",
+      "href": "https://everynoise.com/engenremap-rapfrancais.html"
+    },
+    {
+      "genreName": "rap marseille",
+      "positioning": {
+        "top": 8677,
+        "left": 1090
+      },
+      "style": {
+        "color": "#b78607",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e623c8a16af0275bd9a78aab2f183ae97610da9e",
+        "title": "e.g. Elams \"Libérable\"",
+        "trackId": "4bkPczRMIHfqfXNF6kjZ7o"
+      },
+      "elementId": "item438",
+      "href": "https://everynoise.com/engenremap-rapmarseille.html"
+    }
   ]
 }

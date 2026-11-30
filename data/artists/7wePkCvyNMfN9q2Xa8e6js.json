@@ -15,9 +15,44 @@
   },
   "elementId": "item31",
   "href": "https://everynoise.com/artistprofile.html?id=7wePkCvyNMfN9q2Xa8e6js",
-  "id": "7wePkCvyNMfN9q2Xa8e6js",
+  "spotifyId": "7wePkCvyNMfN9q2Xa8e6js",
+  "itunesId": null,
   "genres": [
-    "gospelantigas",
-    "fogopentecostal"
+    {
+      "genreName": "gospel antigas",
+      "positioning": {
+        "top": 12129,
+        "left": 563
+      },
+      "style": {
+        "color": "#859418",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a803ed39be65d93b6b0bde07493491b303640c20",
+        "title": "e.g. Vitorino Silva \"Há Um Porquê\"",
+        "trackId": "7Cy7MtG0BohC6E1965kL0p"
+      },
+      "elementId": "item1590",
+      "href": "https://everynoise.com/engenremap-gospelantigas.html"
+    },
+    {
+      "genreName": "fogo pentecostal",
+      "positioning": {
+        "top": 9218,
+        "left": 716
+      },
+      "style": {
+        "color": "#a08e12",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e8a775c80c8deeb2654b564108a908906fe100c5",
+        "title": "e.g. André da Carruagem \"Batalha Travada\"",
+        "trackId": "43BjRe4pL4raEOtnXQQNDU"
+      },
+      "elementId": "item2133",
+      "href": "https://everynoise.com/engenremap-fogopentecostal.html"
+    }
   ]
 }

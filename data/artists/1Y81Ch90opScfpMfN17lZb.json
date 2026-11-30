@@ -15,9 +15,44 @@
   },
   "elementId": "item16",
   "href": "https://everynoise.com/artistprofile.html?id=1Y81Ch90opScfpMfN17lZb",
-  "id": "1Y81Ch90opScfpMfN17lZb",
+  "spotifyId": "1Y81Ch90opScfpMfN17lZb",
+  "itunesId": 594801015,
   "genres": [
-    "rhythmgame",
-    "jcore"
+    {
+      "genreName": "rhythm game",
+      "positioning": {
+        "top": 4646,
+        "left": 559
+      },
+      "style": {
+        "color": "#bc7a79",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c6adca36516b4d1c17b00605230d27af4ec61964",
+        "title": "e.g. Matt$ \"Markov\"",
+        "trackId": "0DwzQyIzxPIRgyPyRXH2tP"
+      },
+      "elementId": "item1106",
+      "href": "https://everynoise.com/engenremap-rhythmgame.html"
+    },
+    {
+      "genreName": "j-core",
+      "positioning": {
+        "top": 1870,
+        "left": 479
+      },
+      "style": {
+        "color": "#ed656f",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/46f9284770289944711056d373a13bc3b3419835",
+        "title": "e.g. DJ Noriken \"Quon\"",
+        "trackId": "5ui9z0a7hZbieOSXwwzhBa"
+      },
+      "elementId": "item2936",
+      "href": "https://everynoise.com/engenremap-jcore.html"
+    }
   ]
 }

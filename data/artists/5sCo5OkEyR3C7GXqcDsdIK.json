@@ -15,9 +15,44 @@
   },
   "elementId": "item130",
   "href": "https://everynoise.com/artistprofile.html?id=5sCo5OkEyR3C7GXqcDsdIK",
-  "id": "5sCo5OkEyR3C7GXqcDsdIK",
+  "spotifyId": "5sCo5OkEyR3C7GXqcDsdIK",
+  "itunesId": null,
   "genres": [
-    "czechpop",
-    "slovakpop"
+    {
+      "genreName": "czech pop",
+      "positioning": {
+        "top": 10489,
+        "left": 612
+      },
+      "style": {
+        "color": "#988806",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f565faa968e0554c6e55943c83942d69df7d9221",
+        "title": "e.g. Poetika \"PŮLNOC\"",
+        "trackId": "3VJmBjB4drnnze28oSBSCd"
+      },
+      "elementId": "item743",
+      "href": "https://everynoise.com/engenremap-czechpop.html"
+    },
+    {
+      "genreName": "slovak pop",
+      "positioning": {
+        "top": 10288,
+        "left": 633
+      },
+      "style": {
+        "color": "#9c8610",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ae02bb412e8485619925f4b8cce00111d9394d32",
+        "title": "e.g. Jana Kirschner \"Modra\"",
+        "trackId": "6WfhZNzOioBmDUq4xb5kvz"
+      },
+      "elementId": "item2017",
+      "href": "https://everynoise.com/engenremap-slovakpop.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item121",
   "href": "https://everynoise.com/artistprofile.html?id=5n1oZahUtUcODMxsH0kwMa",
-  "id": "5n1oZahUtUcODMxsH0kwMa",
+  "spotifyId": "5n1oZahUtUcODMxsH0kwMa",
+  "itunesId": null,
   "genres": [
-    "italodisco",
-    "italiannewwave"
+    {
+      "genreName": "italo disco",
+      "positioning": {
+        "top": 2054,
+        "left": 977
+      },
+      "style": {
+        "color": "#ba823f",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/29cb5b8e51042c8c0704fcc7b41b456410404fab",
+        "title": "e.g. Miko Mission \"How old are you\"",
+        "trackId": "6hJHHOcgca3bZJsqPtg2og"
+      },
+      "elementId": "item1141",
+      "href": "https://everynoise.com/engenremap-italodisco.html"
+    },
+    {
+      "genreName": "italian new wave",
+      "positioning": {
+        "top": 6346,
+        "left": 599
+      },
+      "style": {
+        "color": "#b17947",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/eacaac1642e2a05e340cdf1614d5fca7505e71cc",
+        "title": "e.g. Gaznevada \"I.C. Love Affair - Italian Version\"",
+        "trackId": "4aANFT2GWktEmjNjnLBc9P"
+      },
+      "elementId": "item3950",
+      "href": "https://everynoise.com/engenremap-italiannewwave.html"
+    }
   ]
 }

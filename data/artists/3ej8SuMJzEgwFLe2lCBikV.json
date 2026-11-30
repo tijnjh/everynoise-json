@@ -15,9 +15,44 @@
   },
   "elementId": "item77",
   "href": "https://everynoise.com/artistprofile.html?id=3ej8SuMJzEgwFLe2lCBikV",
-  "id": "3ej8SuMJzEgwFLe2lCBikV",
+  "spotifyId": "3ej8SuMJzEgwFLe2lCBikV",
+  "itunesId": null,
   "genres": [
-    "trapqueen",
-    "houstonrap"
+    {
+      "genreName": "trap queen",
+      "positioning": {
+        "top": 4161,
+        "left": 1166
+      },
+      "style": {
+        "color": "#a88e03",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/66dbda13ccfbb397b607852e73c7d1b406e5cca8",
+        "title": "e.g. Renni Rucci \"Hands On Ya Knees (feat. Kevin Gates)\"",
+        "trackId": "3r6Y0k1n0fn8FXwq5Hbeac"
+      },
+      "elementId": "item271",
+      "href": "https://everynoise.com/engenremap-trapqueen.html"
+    },
+    {
+      "genreName": "houston rap",
+      "positioning": {
+        "top": 6993,
+        "left": 1090
+      },
+      "style": {
+        "color": "#9e8707",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/312d01ac5eab7def4514d06c9762f12663cfa57b",
+        "title": "e.g. Propain \"Rodeo\"",
+        "trackId": "0UL9ZE2UOkdtPT0Jzu6rJi"
+      },
+      "elementId": "item735",
+      "href": "https://everynoise.com/engenremap-houstonrap.html"
+    }
   ]
 }

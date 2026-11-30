@@ -15,10 +15,62 @@
   },
   "elementId": "item38",
   "href": "https://everynoise.com/artistprofile.html?id=6fYCTfRkkNoUd4ZekQRXaO",
-  "id": "6fYCTfRkkNoUd4ZekQRXaO",
+  "spotifyId": "6fYCTfRkkNoUd4ZekQRXaO",
+  "itunesId": 1523869039,
   "genres": [
-    "bostonrock",
-    "indiepunk",
-    "bostonindie"
+    {
+      "genreName": "boston rock",
+      "positioning": {
+        "top": 10662,
+        "left": 398
+      },
+      "style": {
+        "color": "#ae7225",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/eca7033266b0585faf8ced3f7ad1c9cd34f637b4",
+        "title": "e.g. The Breeders \"Cannonball\"",
+        "trackId": "1KdwPeY1WRWQGHCmRJTveb"
+      },
+      "elementId": "item910",
+      "href": "https://everynoise.com/engenremap-bostonrock.html"
+    },
+    {
+      "genreName": "indie punk",
+      "positioning": {
+        "top": 9315,
+        "left": 281
+      },
+      "style": {
+        "color": "#c36739",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7dd73cf655791f14da87e5ef35c6c3b1bb61603b",
+        "title": "e.g. Swearin' \"Grow into a Ghost\"",
+        "trackId": "6N9fpsLzS5isZUBzgwEQyQ"
+      },
+      "elementId": "item1189",
+      "href": "https://everynoise.com/engenremap-indiepunk.html"
+    },
+    {
+      "genreName": "boston indie",
+      "positioning": {
+        "top": 10907,
+        "left": 435
+      },
+      "style": {
+        "color": "#9b822f",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/766faf3442b882b6b3280068ff9faa1bb55f8fda",
+        "title": "e.g. Palehound \"Eye On The Bat\"",
+        "trackId": "7HRBGUCJQSjsPoYeB96OlM"
+      },
+      "elementId": "item1440",
+      "href": "https://everynoise.com/engenremap-bostonindie.html"
+    }
   ]
 }

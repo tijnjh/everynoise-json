@@ -15,9 +15,44 @@
   },
   "elementId": "item13",
   "href": "https://everynoise.com/artistprofile.html?id=2lTKNBeS0VpeNRzo4DYAoL",
-  "id": "2lTKNBeS0VpeNRzo4DYAoL",
+  "spotifyId": "2lTKNBeS0VpeNRzo4DYAoL",
+  "itunesId": null,
   "genres": [
-    "grandrapidsindie",
-    "powerpoppunk"
+    {
+      "genreName": "grand rapids indie",
+      "positioning": {
+        "top": 11418,
+        "left": 503
+      },
+      "style": {
+        "color": "#a57e2d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1219d742d0a607f930abe49ec803ef0dfc5863d0",
+        "title": "e.g. The Crane Wives \"The Moon Will Sing\"",
+        "trackId": "4c0tJe2ENJwrZbn9Bap2qs"
+      },
+      "elementId": "item2351",
+      "href": "https://everynoise.com/engenremap-grandrapidsindie.html"
+    },
+    {
+      "genreName": "power-pop punk",
+      "positioning": {
+        "top": 7212,
+        "left": 304
+      },
+      "style": {
+        "color": "#e1551a",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/83615d33f41b94e8077917504117c45e6a224823",
+        "title": "e.g. Teen Idols \"20 Below\"",
+        "trackId": "6VrrptphVOl9DFHL5vAKN0"
+      },
+      "elementId": "item2639",
+      "href": "https://everynoise.com/engenremap-powerpoppunk.html"
+    }
   ]
 }

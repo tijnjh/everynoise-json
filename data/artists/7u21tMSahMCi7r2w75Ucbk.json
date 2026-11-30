@@ -15,9 +15,44 @@
   },
   "elementId": "item16",
   "href": "https://everynoise.com/artistprofile.html?id=7u21tMSahMCi7r2w75Ucbk",
-  "id": "7u21tMSahMCi7r2w75Ucbk",
+  "spotifyId": "7u21tMSahMCi7r2w75Ucbk",
+  "itunesId": null,
   "genres": [
-    "japanoise",
-    "jazzcore"
+    {
+      "genreName": "japanoise",
+      "positioning": {
+        "top": 13209,
+        "left": 296
+      },
+      "style": {
+        "color": "#bc3880",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cfe8ddb6a0d5b982829bb152757d36d33f82b125",
+        "title": "e.g. Merzbow \"Woodpecker No. 1\"",
+        "trackId": "4UO1pfxi5fDbxshrwwznJ2"
+      },
+      "elementId": "item4941",
+      "href": "https://everynoise.com/engenremap-japanoise.html"
+    },
+    {
+      "genreName": "jazzcore",
+      "positioning": {
+        "top": 12338,
+        "left": 462
+      },
+      "style": {
+        "color": "#b7627e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8c66c73ef677d311339662a6420462bd1ac7d4d7",
+        "title": "e.g. Zu \"Carbon\"",
+        "trackId": "2gLPb0qvByFYlL6HAkaToU"
+      },
+      "elementId": "item5044",
+      "href": "https://everynoise.com/engenremap-jazzcore.html"
+    }
   ]
 }

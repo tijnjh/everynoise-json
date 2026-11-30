@@ -15,10 +15,62 @@
   },
   "elementId": "item33",
   "href": "https://everynoise.com/artistprofile.html?id=6OVmkM42RdJtlFYlYOycRc",
-  "id": "6OVmkM42RdJtlFYlYOycRc",
+  "spotifyId": "6OVmkM42RdJtlFYlYOycRc",
+  "itunesId": null,
   "genres": [
-    "spanishfolkmetal",
-    "symphonicdeathmetal",
-    "metalcatala"
+    {
+      "genreName": "spanish folk metal",
+      "positioning": {
+        "top": 7915,
+        "left": 229
+      },
+      "style": {
+        "color": "#cd6a27",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3edc97340e7b73ddad2e9552a699be57c47cf8e1",
+        "title": "e.g. Salduie \"Los Fuegos de Belenus\"",
+        "trackId": "7dFWF94Tp1es3dKkZ5N46a"
+      },
+      "elementId": "item1543",
+      "href": "https://everynoise.com/engenremap-spanishfolkmetal.html"
+    },
+    {
+      "genreName": "symphonic death metal",
+      "positioning": {
+        "top": 6260,
+        "left": 138
+      },
+      "style": {
+        "color": "#d75a65",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2ef2033513fc3393b39412ca3c27b503c8187eca",
+        "title": "e.g. Shade Empire \"Anti-Life Saviour\"",
+        "trackId": "6ZLvGsqHR5C5K230eFXDkb"
+      },
+      "elementId": "item3024",
+      "href": "https://everynoise.com/engenremap-symphonicdeathmetal.html"
+    },
+    {
+      "genreName": "metal catala",
+      "positioning": {
+        "top": 6248,
+        "left": 258
+      },
+      "style": {
+        "color": "#d75c4e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c28e78dfa5194677e310d54f3bfe1020a0921a67",
+        "title": "e.g. Crisix \"Ultra Thrash\"",
+        "trackId": "02DBrXnHrruEV5SvswEAqA"
+      },
+      "elementId": "item4786",
+      "href": "https://everynoise.com/engenremap-metalcatala.html"
+    }
   ]
 }

@@ -15,10 +15,62 @@
   },
   "elementId": "item22",
   "href": "https://everynoise.com/artistprofile.html?id=2YY8u7yMQyNgJWK4XOpP2x",
-  "id": "2YY8u7yMQyNgJWK4XOpP2x",
+  "spotifyId": "2YY8u7yMQyNgJWK4XOpP2x",
+  "itunesId": null,
   "genres": [
-    "frenchreggae",
-    "electrodub",
-    "frenchdub"
+    {
+      "genreName": "french reggae",
+      "positioning": {
+        "top": 8878,
+        "left": 1041
+      },
+      "style": {
+        "color": "#ae860b",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/68a34df63a44519b46a3b3de68a44d2db5d4c47f",
+        "title": "e.g. Yaniss Odua \"Rouge jaune vert\"",
+        "trackId": "3wvfAvFNKkT0nMOMTAzSMk"
+      },
+      "elementId": "item1166",
+      "href": "https://everynoise.com/engenremap-frenchreggae.html"
+    },
+    {
+      "genreName": "electro dub",
+      "positioning": {
+        "top": 2701,
+        "left": 1023
+      },
+      "style": {
+        "color": "#a49171",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cb9bc6fefd1013305941e111510b230124078b8d",
+        "title": "e.g. Brainless Sound System \"The Brainless Experience\"",
+        "trackId": "6lnjuVgjXobCFCS9kkiVxh"
+      },
+      "elementId": "item2515",
+      "href": "https://everynoise.com/engenremap-electrodub.html"
+    },
+    {
+      "genreName": "french dub",
+      "positioning": {
+        "top": 2777,
+        "left": 1023
+      },
+      "style": {
+        "color": "#a39068",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/40cfbe5072691537cfe1957d3482805e3e52ba73",
+        "title": "e.g. Mahom \"Le temps de l'amour\"",
+        "trackId": "2lbcuhTF5m5act8BVBKlcO"
+      },
+      "elementId": "item2862",
+      "href": "https://everynoise.com/engenremap-frenchdub.html"
+    }
   ]
 }

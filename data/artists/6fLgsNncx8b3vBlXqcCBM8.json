@@ -15,9 +15,44 @@
   },
   "elementId": "item63",
   "href": "https://everynoise.com/artistprofile.html?id=6fLgsNncx8b3vBlXqcCBM8",
-  "id": "6fLgsNncx8b3vBlXqcCBM8",
+  "spotifyId": "6fLgsNncx8b3vBlXqcCBM8",
+  "itunesId": null,
   "genres": [
-    "popelectronico",
-    "electronicaargentina"
+    {
+      "genreName": "pop electronico",
+      "positioning": {
+        "top": 3507,
+        "left": 815
+      },
+      "style": {
+        "color": "#ad8b2d",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3b748463145287a813814b32fb769dfdccd2a6eb",
+        "title": "e.g. Ibiza Pareo \"Hay que venir al Sur\"",
+        "trackId": "2rHam5fmV5AFgHJNk80hHi"
+      },
+      "elementId": "item835",
+      "href": "https://everynoise.com/engenremap-popelectronico.html"
+    },
+    {
+      "genreName": "electronica argentina",
+      "positioning": {
+        "top": 5933,
+        "left": 744
+      },
+      "style": {
+        "color": "#9e8d39",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4bdfda44c31ed9eeb211ea58633fc2b3cc0c0a61",
+        "title": "e.g. LUPE \"Hablarme\"",
+        "trackId": "0UFEtH48ChOsYpLN7Q3pIN"
+      },
+      "elementId": "item921",
+      "href": "https://everynoise.com/engenremap-electronicaargentina.html"
+    }
   ]
 }

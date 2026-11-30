@@ -15,9 +15,44 @@
   },
   "elementId": "item101",
   "href": "https://everynoise.com/artistprofile.html?id=1nTCpd63NkuGGpCIbo4Ywl",
-  "id": "1nTCpd63NkuGGpCIbo4Ywl",
+  "spotifyId": "1nTCpd63NkuGGpCIbo4Ywl",
+  "itunesId": null,
   "genres": [
-    "kpopboygroup",
-    "classickpop"
+    {
+      "genreName": "k-pop boy group",
+      "positioning": {
+        "top": 4033,
+        "left": 741
+      },
+      "style": {
+        "color": "#c77c11",
+        "fontSize": "114%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8142182f260301c7bd47fd24003558307e114e80",
+        "title": "e.g. NOIR \"Airplane mode\"",
+        "trackId": "3lfMz3l3YxerPX9RTPShfR"
+      },
+      "elementId": "item69",
+      "href": "https://everynoise.com/engenremap-kpopboygroup.html"
+    },
+    {
+      "genreName": "classic k-pop",
+      "positioning": {
+        "top": 4620,
+        "left": 843
+      },
+      "style": {
+        "color": "#af8015",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/47bb320edb53b8a3faacd7632f39916303730f0d",
+        "title": "e.g. Roo'RA \"3!4!\"",
+        "trackId": "5ZRS1jfampQ4mVfNidYZfk"
+      },
+      "elementId": "item2610",
+      "href": "https://everynoise.com/engenremap-classickpop.html"
+    }
   ]
 }

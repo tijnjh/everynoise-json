@@ -15,9 +15,44 @@
   },
   "elementId": "item116",
   "href": "https://everynoise.com/artistprofile.html?id=2vbFFM9R4juvT5mTFMkUth",
-  "id": "2vbFFM9R4juvT5mTFMkUth",
+  "spotifyId": "2vbFFM9R4juvT5mTFMkUth",
+  "itunesId": null,
   "genres": [
-    "classicalera",
-    "italianopera"
+    {
+      "genreName": "classical era",
+      "positioning": {
+        "top": 21693,
+        "left": 462
+      },
+      "style": {
+        "color": "#21a397",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/74ff1fa6b1b239b2207fdd3f5cf8a42e10dcd74e",
+        "title": "e.g. Christian Cannabich \"Symphony No. 51 in D Major: I. Allegro\"",
+        "trackId": "5mbRGo2Ur7SKGlzHp7t8Db"
+      },
+      "elementId": "item542",
+      "href": "https://everynoise.com/engenremap-classicalera.html"
+    },
+    {
+      "genreName": "italian opera",
+      "positioning": {
+        "top": 22122,
+        "left": 333
+      },
+      "style": {
+        "color": "#2e972e",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e3ba7a8f01561375c2f5b440bfbac71b27397ae5",
+        "title": "e.g. Gaetano Donizetti \"L'elisir d'amore / Act II: \"Una furtiva lagrima\"\"",
+        "trackId": "7DKv6FjD4xxeT4ZmEdec9W"
+      },
+      "elementId": "item1589",
+      "href": "https://everynoise.com/engenremap-italianopera.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item47",
   "href": "https://everynoise.com/artistprofile.html?id=4ATQ75qJ9ZayvjiDFcmef3",
-  "id": "4ATQ75qJ9ZayvjiDFcmef3",
+  "spotifyId": "4ATQ75qJ9ZayvjiDFcmef3",
+  "itunesId": 128866339,
   "genres": [
-    "psychedelicsoul",
-    "gospelsoul"
+    {
+      "genreName": "psychedelic soul",
+      "positioning": {
+        "top": 11206,
+        "left": 819
+      },
+      "style": {
+        "color": "#9c7732",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ce0e839d1991c4a6d6d867d18bc13cf705a39000",
+        "title": "e.g. Shuggie Otis \"Strawberry Letter 23\"",
+        "trackId": "4W8IEREeLldaSQyGXcZQ2I"
+      },
+      "elementId": "item1257",
+      "href": "https://everynoise.com/engenremap-psychedelicsoul.html"
+    },
+    {
+      "genreName": "gospel soul",
+      "positioning": {
+        "top": 15110,
+        "left": 667
+      },
+      "style": {
+        "color": "#827c0b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a4d045daed55de5739d8a2e1d400a781bbbfd316",
+        "title": "e.g. Pastor T.L. Barrett and the Youth for Christ Choir \"Nobody Knows\"",
+        "trackId": "2TM24qZOOgsmA94g6Ovy48"
+      },
+      "elementId": "item4628",
+      "href": "https://everynoise.com/engenremap-gospelsoul.html"
+    }
   ]
 }

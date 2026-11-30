@@ -15,9 +15,44 @@
   },
   "elementId": "item69",
   "href": "https://everynoise.com/artistprofile.html?id=0dkBJgPZEBsybLb4nfPUg7",
-  "id": "0dkBJgPZEBsybLb4nfPUg7",
+  "spotifyId": "0dkBJgPZEBsybLb4nfPUg7",
+  "itunesId": null,
   "genres": [
-    "countryrap",
-    "horrorcore"
+    {
+      "genreName": "country rap",
+      "positioning": {
+        "top": 4620,
+        "left": 945
+      },
+      "style": {
+        "color": "#b48405",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8d8a4b1af722253f65b66a49200e59a53e1ec411",
+        "title": "e.g. Cypress Spring \"Way of Life\"",
+        "trackId": "3ZSQnPonsWW70HwNkeADRg"
+      },
+      "elementId": "item492",
+      "href": "https://everynoise.com/engenremap-countryrap.html"
+    },
+    {
+      "genreName": "horrorcore",
+      "positioning": {
+        "top": 5237,
+        "left": 1000
+      },
+      "style": {
+        "color": "#ba790c",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f317664271bcfb1b2184b25e0b961e533a518056",
+        "title": "e.g. Troubled Mindz \"In Da Trunk - Feat. Mr. Stitchez\"",
+        "trackId": "6TWdK95CeDB6sN4AHeeZ8B"
+      },
+      "elementId": "item2377",
+      "href": "https://everynoise.com/engenremap-horrorcore.html"
+    }
   ]
 }

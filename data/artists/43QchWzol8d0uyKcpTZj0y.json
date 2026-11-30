@@ -15,9 +15,44 @@
   },
   "elementId": "item42",
   "href": "https://everynoise.com/artistprofile.html?id=43QchWzol8d0uyKcpTZj0y",
-  "id": "43QchWzol8d0uyKcpTZj0y",
+  "spotifyId": "43QchWzol8d0uyKcpTZj0y",
+  "itunesId": null,
   "genres": [
-    "hamburgelectronic",
-    "russiansynthpop"
+    {
+      "genreName": "hamburg electronic",
+      "positioning": {
+        "top": 1257,
+        "left": 1152
+      },
+      "style": {
+        "color": "#bc8699",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a13be927760294938daa86aea498e942950ed218",
+        "title": "e.g. Kollektiv Turmstrasse \"Sorry I Am Late - Summer 2016 Version\"",
+        "trackId": "4HubaPJdFWVTWzgHCeeW2f"
+      },
+      "elementId": "item1321",
+      "href": "https://everynoise.com/engenremap-hamburgelectronic.html"
+    },
+    {
+      "genreName": "russian synthpop",
+      "positioning": {
+        "top": 2833,
+        "left": 772
+      },
+      "style": {
+        "color": "#b1884a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/93d7fe33d5ffc4f4e07c6db411eeaa7dea525c92",
+        "title": "e.g. Хадн дадн \"Мы сегодня дома\"",
+        "trackId": "1kgAhvQLNQ6epNgFb1k8ZN"
+      },
+      "elementId": "item3111",
+      "href": "https://everynoise.com/engenremap-russiansynthpop.html"
+    }
   ]
 }

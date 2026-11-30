@@ -15,9 +15,44 @@
   },
   "elementId": "item117",
   "href": "https://everynoise.com/artistprofile.html?id=3NrFXraWxwImjNeZRJzXDC",
-  "id": "3NrFXraWxwImjNeZRJzXDC",
+  "spotifyId": "3NrFXraWxwImjNeZRJzXDC",
+  "itunesId": null,
   "genres": [
-    "popromantico",
-    "folcloretucumano"
+    {
+      "genreName": "pop romantico",
+      "positioning": {
+        "top": 14143,
+        "left": 607
+      },
+      "style": {
+        "color": "#888c08",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/00e62b2058395d2ada2bdacfe155458fe15a8c5b",
+        "title": "e.g. Heleno \"La Chica de la Boutique\"",
+        "trackId": "3F1cgb9Na1wDhf5OtIpqMu"
+      },
+      "elementId": "item643",
+      "href": "https://everynoise.com/engenremap-popromantico.html"
+    },
+    {
+      "genreName": "folclore tucumano",
+      "positioning": {
+        "top": 17680,
+        "left": 907
+      },
+      "style": {
+        "color": "#5c9c0c",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a6a6e31ed2af3b97ed39c4ca6308e3ca8096126e",
+        "title": "e.g. La Yunta \"Tucumán Adentro\"",
+        "trackId": "0fGHkWRqBjnVj1JhQmJe3o"
+      },
+      "elementId": "item2915",
+      "href": "https://everynoise.com/engenremap-folcloretucumano.html"
+    }
   ]
 }

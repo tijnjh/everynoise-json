@@ -15,9 +15,44 @@
   },
   "elementId": "item4",
   "href": "https://everynoise.com/artistprofile.html?id=4qtF1UEOgTv4irpgcVJHuj",
-  "id": "4qtF1UEOgTv4irpgcVJHuj",
+  "spotifyId": "4qtF1UEOgTv4irpgcVJHuj",
+  "itunesId": null,
   "genres": [
-    "trashrock",
-    "spanishblues"
+    {
+      "genreName": "trash rock",
+      "positioning": {
+        "top": 9688,
+        "left": 327
+      },
+      "style": {
+        "color": "#da5a2d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f826e210efe6111f2b994cb445c35e90c133ffc4",
+        "title": "e.g. Las Aspiradoras \"Ni Rastro de Polvo\"",
+        "trackId": "62OjmFPzPgWizsKQ722M80"
+      },
+      "elementId": "item4616",
+      "href": "https://everynoise.com/engenremap-trashrock.html"
+    },
+    {
+      "genreName": "spanish blues",
+      "positioning": {
+        "top": 11106,
+        "left": 736
+      },
+      "style": {
+        "color": "#a38126",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/49c84822da33c0a48e340dadc426a05f5fb5edc0",
+        "title": "e.g. The Limboos \"Big Shot\"",
+        "trackId": "2WhllhN6szvZmZfE5jc7zh"
+      },
+      "elementId": "item5547",
+      "href": "https://everynoise.com/engenremap-spanishblues.html"
+    }
   ]
 }

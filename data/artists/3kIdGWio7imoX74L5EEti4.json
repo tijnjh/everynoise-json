@@ -15,10 +15,62 @@
   },
   "elementId": "item34",
   "href": "https://everynoise.com/artistprofile.html?id=3kIdGWio7imoX74L5EEti4",
-  "id": "3kIdGWio7imoX74L5EEti4",
+  "spotifyId": "3kIdGWio7imoX74L5EEti4",
+  "itunesId": null,
   "genres": [
-    "slovakpop",
-    "slovakrock",
-    "slovakpunk"
+    {
+      "genreName": "slovak pop",
+      "positioning": {
+        "top": 10288,
+        "left": 633
+      },
+      "style": {
+        "color": "#9c8610",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ae02bb412e8485619925f4b8cce00111d9394d32",
+        "title": "e.g. Jana Kirschner \"Modra\"",
+        "trackId": "6WfhZNzOioBmDUq4xb5kvz"
+      },
+      "elementId": "item2017",
+      "href": "https://everynoise.com/engenremap-slovakpop.html"
+    },
+    {
+      "genreName": "slovak rock",
+      "positioning": {
+        "top": 6411,
+        "left": 646
+      },
+      "style": {
+        "color": "#b5791d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bbb452db3e47387389c00d8dd9e838e700f8ff46",
+        "title": "e.g. Gladiator \"Ked sa laska podari\"",
+        "trackId": "0yFZK1xLhirPCbfIEkAYmy"
+      },
+      "elementId": "item2171",
+      "href": "https://everynoise.com/engenremap-slovakrock.html"
+    },
+    {
+      "genreName": "slovak punk",
+      "positioning": {
+        "top": 8063,
+        "left": 517
+      },
+      "style": {
+        "color": "#c0710b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ae7225bad88eac6c6dd5c88171b4b4f0fee0768e",
+        "title": "e.g. Dimenzia X \"Herostratos\"",
+        "trackId": "4NefnQUEyBZGpPEatvVr0G"
+      },
+      "elementId": "item2964",
+      "href": "https://everynoise.com/engenremap-slovakpunk.html"
+    }
   ]
 }

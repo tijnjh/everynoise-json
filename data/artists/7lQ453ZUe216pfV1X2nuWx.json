@@ -15,9 +15,44 @@
   },
   "elementId": "item47",
   "href": "https://everynoise.com/artistprofile.html?id=7lQ453ZUe216pfV1X2nuWx",
-  "id": "7lQ453ZUe216pfV1X2nuWx",
+  "spotifyId": "7lQ453ZUe216pfV1X2nuWx",
+  "itunesId": null,
   "genres": [
-    "scandipop",
-    "deeptropicalhouse"
+    {
+      "genreName": "scandipop",
+      "positioning": {
+        "top": 3916,
+        "left": 911
+      },
+      "style": {
+        "color": "#a88e18",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/87d70d8392df65505e0caed14d3fceb8057c24d6",
+        "title": "e.g. SJUR \"Let Me Love You (feat. Chris Crone)\"",
+        "trackId": "2jfCy43LsFbCQoB6HyetlY"
+      },
+      "elementId": "item529",
+      "href": "https://everynoise.com/engenremap-scandipop.html"
+    },
+    {
+      "genreName": "deep tropical house",
+      "positioning": {
+        "top": 2752,
+        "left": 967
+      },
+      "style": {
+        "color": "#b38f3e",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4d3060a47633205144c4e8dd9f6dfc5b02564ebd",
+        "title": "e.g. Nicolas Haelg \"Mind Games\"",
+        "trackId": "5wMgfgCLaIb3dZsL6koWj9"
+      },
+      "elementId": "item1028",
+      "href": "https://everynoise.com/engenremap-deeptropicalhouse.html"
+    }
   ]
 }

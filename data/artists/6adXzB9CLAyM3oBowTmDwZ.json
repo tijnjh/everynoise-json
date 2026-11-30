@@ -15,9 +15,44 @@
   },
   "elementId": "item90",
   "href": "https://everynoise.com/artistprofile.html?id=6adXzB9CLAyM3oBowTmDwZ",
-  "id": "6adXzB9CLAyM3oBowTmDwZ",
+  "spotifyId": "6adXzB9CLAyM3oBowTmDwZ",
+  "itunesId": null,
   "genres": [
-    "pittsburghindie",
-    "pittsburghrock"
+    {
+      "genreName": "pittsburgh indie",
+      "positioning": {
+        "top": 11173,
+        "left": 456
+      },
+      "style": {
+        "color": "#9f7f2f",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8228a2d35c1631b82df55086a80b8288f46b310d",
+        "title": "e.g. Rave Ami \"I Don't Wanna Talk About It (IDWTAI)\"",
+        "trackId": "1zPv1pwTi0jRPS9f39htYZ"
+      },
+      "elementId": "item2321",
+      "href": "https://everynoise.com/engenremap-pittsburghindie.html"
+    },
+    {
+      "genreName": "pittsburgh rock",
+      "positioning": {
+        "top": 9094,
+        "left": 410
+      },
+      "style": {
+        "color": "#b6731a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/673c4f031b54b96d15023d5af17df24e0b1bf220",
+        "title": "e.g. Rusted Root \"Send Me On My Way\"",
+        "trackId": "6XK6Zw6JkFsHXzAcMWNiIr"
+      },
+      "elementId": "item3231",
+      "href": "https://everynoise.com/engenremap-pittsburghrock.html"
+    }
   ]
 }

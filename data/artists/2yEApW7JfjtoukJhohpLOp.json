@@ -15,9 +15,44 @@
   },
   "elementId": "item140",
   "href": "https://everynoise.com/artistprofile.html?id=2yEApW7JfjtoukJhohpLOp",
-  "id": "2yEApW7JfjtoukJhohpLOp",
+  "spotifyId": "2yEApW7JfjtoukJhohpLOp",
+  "itunesId": null,
   "genres": [
-    "grindcore",
-    "japanesedeathmetal"
+    {
+      "genreName": "grindcore",
+      "positioning": {
+        "top": 11319,
+        "left": 113
+      },
+      "style": {
+        "color": "#e72a8f",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e71c0f550ab39af146b0e712015d6e271e610a6d",
+        "title": "e.g. Phobia \"Beer, Bitches And Bulletbelts\"",
+        "trackId": "3z3iDXfzlPPFuHdmnxNiVJ"
+      },
+      "elementId": "item2407",
+      "href": "https://everynoise.com/engenremap-grindcore.html"
+    },
+    {
+      "genreName": "japanese death metal",
+      "positioning": {
+        "top": 7522,
+        "left": 134
+      },
+      "style": {
+        "color": "#e9417a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1b775e77b443ec6e8dafe47bec869adb1e6c49f0",
+        "title": "e.g. THOUSAND EYES \"Betrayer\"",
+        "trackId": "3qxreRdZghI4Rb7Ry8KCJz"
+      },
+      "elementId": "item4750",
+      "href": "https://everynoise.com/engenremap-japanesedeathmetal.html"
+    }
   ]
 }

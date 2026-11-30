@@ -15,10 +15,62 @@
   },
   "elementId": "item157",
   "href": "https://everynoise.com/artistprofile.html?id=1SpiBcZV000yK3aC9MsIYm",
-  "id": "1SpiBcZV000yK3aC9MsIYm",
+  "spotifyId": "1SpiBcZV000yK3aC9MsIYm",
+  "itunesId": 592508482,
   "genres": [
-    "britishchoir",
-    "universitychoir",
-    "oxfordchoir"
+    {
+      "genreName": "british choir",
+      "positioning": {
+        "top": 21391,
+        "left": 142
+      },
+      "style": {
+        "color": "#269845",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a87a643ff80858b652135129620f062f40779519",
+        "title": "e.g. Gloucester Cathedral Choir \"God Save the Queen (Arr. T. Arne for Choir & Organ)\"",
+        "trackId": "0UpQaqjV00fhEAviF6xWPL"
+      },
+      "elementId": "item3566",
+      "href": "https://everynoise.com/engenremap-britishchoir.html"
+    },
+    {
+      "genreName": "university choir",
+      "positioning": {
+        "top": 21632,
+        "left": 181
+      },
+      "style": {
+        "color": "#2d922f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c6251cc32cffed049385dd4f0cd22f582d4bff08",
+        "title": "e.g. BYU Singers \"If You Could Hie to Kolob (arr. R. Staheli for choir)\"",
+        "trackId": "16dgc9hSvY04LLsxztxF9P"
+      },
+      "elementId": "item4986",
+      "href": "https://everynoise.com/engenremap-universitychoir.html"
+    },
+    {
+      "genreName": "oxford choir",
+      "positioning": {
+        "top": 21571,
+        "left": 145
+      },
+      "style": {
+        "color": "#359d3a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e17d8f0f5d3d93581693b0b0492801f79e34580d",
+        "title": "e.g. Choir of New College, Oxford \"Sicut cervus\"",
+        "trackId": "6xzg8scb8U1jkvDFWUscPU"
+      },
+      "elementId": "item5397",
+      "href": "https://everynoise.com/engenremap-oxfordchoir.html"
+    }
   ]
 }

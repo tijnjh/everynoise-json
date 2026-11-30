@@ -15,9 +15,44 @@
   },
   "elementId": "item83",
   "href": "https://everynoise.com/artistprofile.html?id=6tcPz3BE0p2FMIUq8WFDU7",
-  "id": "6tcPz3BE0p2FMIUq8WFDU7",
+  "spotifyId": "6tcPz3BE0p2FMIUq8WFDU7",
+  "itunesId": null,
   "genres": [
-    "belgianindie",
-    "belgianmodernjazz"
+    {
+      "genreName": "belgian indie",
+      "positioning": {
+        "top": 8999,
+        "left": 526
+      },
+      "style": {
+        "color": "#908b32",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/47903639a5cc5a1cd69159a16a6e711712d169a2",
+        "title": "e.g. Admiral Freebee \"Coming Of The Light\"",
+        "trackId": "3JE4JOPxIe5xsOKfqjGHmt"
+      },
+      "elementId": "item1704",
+      "href": "https://everynoise.com/engenremap-belgianindie.html"
+    },
+    {
+      "genreName": "belgian modern jazz",
+      "positioning": {
+        "top": 15237,
+        "left": 713
+      },
+      "style": {
+        "color": "#6e9186",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/18bf2a990cee01e66d97a5cc2c2f9b41ad70646f",
+        "title": "e.g. De Beren Gieren \"Gentse Leugentjes\"",
+        "trackId": "3p0GOH8SUICpgPLKUYffze"
+      },
+      "elementId": "item4354",
+      "href": "https://everynoise.com/engenremap-belgianmodernjazz.html"
+    }
   ]
 }

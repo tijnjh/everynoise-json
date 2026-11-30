@@ -15,9 +15,44 @@
   },
   "elementId": "item103",
   "href": "https://everynoise.com/artistprofile.html?id=70PhRgboUCiZLwjXVTKHTt",
-  "id": "70PhRgboUCiZLwjXVTKHTt",
+  "spotifyId": "70PhRgboUCiZLwjXVTKHTt",
+  "itunesId": null,
   "genres": [
-    "celticpunk",
-    "pirate"
+    {
+      "genreName": "celtic punk",
+      "positioning": {
+        "top": 7743,
+        "left": 346
+      },
+      "style": {
+        "color": "#d0690f",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/37d085dda329322cf473910b423f5b8be32ec3b7",
+        "title": "e.g. Brick Top Blaggers \"Walk the Plank Again\"",
+        "trackId": "6EiQJaVP4JLBDVhKTG8tZ3"
+      },
+      "elementId": "item1591",
+      "href": "https://everynoise.com/engenremap-celticpunk.html"
+    },
+    {
+      "genreName": "pirate",
+      "positioning": {
+        "top": 8013,
+        "left": 412
+      },
+      "style": {
+        "color": "#cd5e18",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b3b411f151908706670a03cf5f6d6ae2e9d9ce01",
+        "title": "e.g. Stormfrun \"On The Sea of Thieves\"",
+        "trackId": "4WCHJ2K2xQ99Mb8h42k7RL"
+      },
+      "elementId": "item2212",
+      "href": "https://everynoise.com/engenremap-pirate.html"
+    }
   ]
 }

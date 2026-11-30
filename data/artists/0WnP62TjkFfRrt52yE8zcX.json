@@ -15,10 +15,62 @@
   },
   "elementId": "item18",
   "href": "https://everynoise.com/artistprofile.html?id=0WnP62TjkFfRrt52yE8zcX",
-  "id": "0WnP62TjkFfRrt52yE8zcX",
+  "spotifyId": "0WnP62TjkFfRrt52yE8zcX",
+  "itunesId": 956851600,
   "genres": [
-    "cumbiapop",
-    "cumbiauruguaya",
-    "cantopopularuruguayo"
+    {
+      "genreName": "cumbia pop",
+      "positioning": {
+        "top": 6412,
+        "left": 1075
+      },
+      "style": {
+        "color": "#b88802",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3a6a61d5516a571c6ca27617e17ff5fe0528311f",
+        "title": "e.g. Marka Akme \"Linda - Remix\"",
+        "trackId": "7HrgGbnNKZKhBL70aFKpXk"
+      },
+      "elementId": "item335",
+      "href": "https://everynoise.com/engenremap-cumbiapop.html"
+    },
+    {
+      "genreName": "cumbia uruguaya",
+      "positioning": {
+        "top": 11766,
+        "left": 979
+      },
+      "style": {
+        "color": "#a68f04",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6d86df145379ea8c77efba54740833a6151bcacd",
+        "title": "e.g. Sonora Palacio \"Atorrante\"",
+        "trackId": "2DMrxKAA5vhpKiTDCbuDwQ"
+      },
+      "elementId": "item2368",
+      "href": "https://everynoise.com/engenremap-cumbiauruguaya.html"
+    },
+    {
+      "genreName": "canto popular uruguayo",
+      "positioning": {
+        "top": 17095,
+        "left": 935
+      },
+      "style": {
+        "color": "#6e960f",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/624070199ae13e2ebca9f85d96d4d91a4e82feac",
+        "title": "e.g. Numa Moraes \"La Patria Compañero\"",
+        "trackId": "3VVqkN6kdq7DnEH0O1QWYl"
+      },
+      "elementId": "item2623",
+      "href": "https://everynoise.com/engenremap-cantopopularuruguayo.html"
+    }
   ]
 }

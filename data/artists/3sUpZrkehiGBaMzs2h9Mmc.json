@@ -15,9 +15,44 @@
   },
   "elementId": "item14",
   "href": "https://everynoise.com/artistprofile.html?id=3sUpZrkehiGBaMzs2h9Mmc",
-  "id": "3sUpZrkehiGBaMzs2h9Mmc",
+  "spotifyId": "3sUpZrkehiGBaMzs2h9Mmc",
+  "itunesId": null,
   "genres": [
-    "moderncountrypop",
-    "texascountry"
+    {
+      "genreName": "modern country pop",
+      "positioning": {
+        "top": 8297,
+        "left": 533
+      },
+      "style": {
+        "color": "#999000",
+        "fontSize": "113%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/edec90019e2f14e4d9725ca680c572780061c930",
+        "title": "e.g. Warren Zeiders \"Pretty Little Poison\"",
+        "trackId": "0MIp9iBm1V41ERxkZnmSUG"
+      },
+      "elementId": "item76",
+      "href": "https://everynoise.com/engenremap-moderncountrypop.html"
+    },
+    {
+      "genreName": "texas country",
+      "positioning": {
+        "top": 7448,
+        "left": 512
+      },
+      "style": {
+        "color": "#a28b02",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d3d2cf5184f2b3be38c59829c61fca85e5895dee",
+        "title": "e.g. Seth Ward \"She Was Mine\"",
+        "trackId": "7JFGM3KDT7be00SlbTTvR6"
+      },
+      "elementId": "item728",
+      "href": "https://everynoise.com/engenremap-texascountry.html"
+    }
   ]
 }

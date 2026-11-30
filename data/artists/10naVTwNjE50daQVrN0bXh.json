@@ -15,9 +15,44 @@
   },
   "elementId": "item20",
   "href": "https://everynoise.com/artistprofile.html?id=10naVTwNjE50daQVrN0bXh",
-  "id": "10naVTwNjE50daQVrN0bXh",
+  "spotifyId": "10naVTwNjE50daQVrN0bXh",
+  "itunesId": 83339580,
   "genres": [
-    "mpb",
-    "brazilianrock"
+    {
+      "genreName": "mpb",
+      "positioning": {
+        "top": 14082,
+        "left": 806
+      },
+      "style": {
+        "color": "#848c14",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0ba092ccda5e2e6237cd15a9eadac6936bb0263b",
+        "title": "e.g. Ney Matogrosso \"Poema\"",
+        "trackId": "7qvL8BbYdxvhOinapMiEeF"
+      },
+      "elementId": "item156",
+      "href": "https://everynoise.com/engenremap-mpb.html"
+    },
+    {
+      "genreName": "brazilian rock",
+      "positioning": {
+        "top": 7956,
+        "left": 596
+      },
+      "style": {
+        "color": "#b7790b",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/16e478ed3dd84061a7882efd75b79ffa8e1d6b83",
+        "title": "e.g. menores atos \"À Distância\"",
+        "trackId": "67BLxClTNYBMrzdqKe3Rqr"
+      },
+      "elementId": "item255",
+      "href": "https://everynoise.com/engenremap-brazilianrock.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item58",
   "href": "https://everynoise.com/artistprofile.html?id=0I8QsgSfyIzMtbd7b1vWNW",
-  "id": "0I8QsgSfyIzMtbd7b1vWNW",
+  "spotifyId": "0I8QsgSfyIzMtbd7b1vWNW",
+  "itunesId": null,
   "genres": [
-    "germanelectronica",
-    "dusseldorfindie"
+    {
+      "genreName": "german electronica",
+      "positioning": {
+        "top": 4714,
+        "left": 943
+      },
+      "style": {
+        "color": "#8a91ac",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/754ab3a06d2be316e74cbc69a278c5ec7fcd408f",
+        "title": "e.g. Tarwater \"Be Late\"",
+        "trackId": "79fbAlohlJ3dGOnqi1Xe6F"
+      },
+      "elementId": "item4320",
+      "href": "https://everynoise.com/engenremap-germanelectronica.html"
+    },
+    {
+      "genreName": "dusseldorf indie",
+      "positioning": {
+        "top": 6321,
+        "left": 604
+      },
+      "style": {
+        "color": "#b17854",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8ce0b414bb5753ad7bf1392f54933f0f1d2f2dad",
+        "title": "e.g. The Düsseldorf Düsterboys \"Teneriffa\"",
+        "trackId": "2ieDZmJeRkxKhuX0moeGq4"
+      },
+      "elementId": "item5139",
+      "href": "https://everynoise.com/engenremap-dusseldorfindie.html"
+    }
   ]
 }

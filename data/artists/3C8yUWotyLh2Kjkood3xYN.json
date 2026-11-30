@@ -15,10 +15,62 @@
   },
   "elementId": "item111",
   "href": "https://everynoise.com/artistprofile.html?id=3C8yUWotyLh2Kjkood3xYN",
-  "id": "3C8yUWotyLh2Kjkood3xYN",
+  "spotifyId": "3C8yUWotyLh2Kjkood3xYN",
+  "itunesId": null,
   "genres": [
-    "taiwanpop",
-    "taiwansingersongwriter",
-    "taiwanindie"
+    {
+      "genreName": "taiwan pop",
+      "positioning": {
+        "top": 8815,
+        "left": 581
+      },
+      "style": {
+        "color": "#948b0e",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a8cb1bdc83782deb3844b6ba7c66c41d0e0906e6",
+        "title": "e.g. Quarterback \"當我們不在一起\"",
+        "trackId": "2IrxQL5LAsqdXNOkDP4sAP"
+      },
+      "elementId": "item551",
+      "href": "https://everynoise.com/engenremap-taiwanpop.html"
+    },
+    {
+      "genreName": "taiwan singer-songwriter",
+      "positioning": {
+        "top": 12104,
+        "left": 571
+      },
+      "style": {
+        "color": "#7e920e",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d2182ca36e14b745de5aeaedc5910b65617f8953",
+        "title": "e.g. Sandee Chan \"成為一個厲害的普通人\"",
+        "trackId": "17nwyYPZ6vTXoLH5suqxdN"
+      },
+      "elementId": "item876",
+      "href": "https://everynoise.com/engenremap-taiwansingersongwriter.html"
+    },
+    {
+      "genreName": "taiwan indie",
+      "positioning": {
+        "top": 9024,
+        "left": 519
+      },
+      "style": {
+        "color": "#958922",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d847e13dbad2a8b23ff5093d25e3cf86993997c8",
+        "title": "e.g. 熱寫生 \"青元春朗\"",
+        "trackId": "68AD5mXgGYN3rlkAdGiFs5"
+      },
+      "elementId": "item1066",
+      "href": "https://everynoise.com/engenremap-taiwanindie.html"
+    }
   ]
 }

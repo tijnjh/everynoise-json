@@ -15,10 +15,62 @@
   },
   "elementId": "item116",
   "href": "https://everynoise.com/artistprofile.html?id=1WkxmEkOv0iGdOlPKkiAJK",
-  "id": "1WkxmEkOv0iGdOlPKkiAJK",
+  "spotifyId": "1WkxmEkOv0iGdOlPKkiAJK",
+  "itunesId": 85803113,
   "genres": [
-    "concertband",
-    "serialism",
-    "czechcontemporaryclassical"
+    {
+      "genreName": "concert band",
+      "positioning": {
+        "top": 21048,
+        "left": 368
+      },
+      "style": {
+        "color": "#3790ba",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c9c6449eac5260f148e50e06a4adc2c00a237624",
+        "title": "e.g. Samuel R. Hazo \"Arabesque\"",
+        "trackId": "6TpVExgvbQ89BEC7KEOAFh"
+      },
+      "elementId": "item3934",
+      "href": "https://everynoise.com/engenremap-concertband.html"
+    },
+    {
+      "genreName": "serialism",
+      "positioning": {
+        "top": 21828,
+        "left": 366
+      },
+      "style": {
+        "color": "#1c9a67",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0c496980d420bd64a8e8f0b48011cedaa495f68d",
+        "title": "e.g. Luciano Berio \"6 Encores for Piano (1965): No. 3, Wasserklavier\"",
+        "trackId": "0RnF44RV45by9HTtZuttgl"
+      },
+      "elementId": "item4118",
+      "href": "https://everynoise.com/engenremap-serialism.html"
+    },
+    {
+      "genreName": "czech contemporary classical",
+      "positioning": {
+        "top": 21109,
+        "left": 342
+      },
+      "style": {
+        "color": "#269d7c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d8adced547e569723172c58da4a17421b74b239a",
+        "title": "e.g. Petr Eben \"Two Invocations (1988): I. Moderato\"",
+        "trackId": "3eb4nUgloT7rOmuzMyNxi6"
+      },
+      "elementId": "item6145",
+      "href": "https://everynoise.com/engenremap-czechcontemporaryclassical.html"
+    }
   ]
 }

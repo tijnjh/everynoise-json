@@ -15,9 +15,44 @@
   },
   "elementId": "item115",
   "href": "https://everynoise.com/artistprofile.html?id=7lcBGkVtCX5nwX9elErO0P",
-  "id": "7lcBGkVtCX5nwX9elErO0P",
+  "spotifyId": "7lcBGkVtCX5nwX9elErO0P",
+  "itunesId": null,
   "genres": [
-    "ukdoommetal",
-    "funeraldoom"
+    {
+      "genreName": "uk doom metal",
+      "positioning": {
+        "top": 11563,
+        "left": 172
+      },
+      "style": {
+        "color": "#b26d65",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7e6c349684540bd20f9b9812a32542f7218ea904",
+        "title": "e.g. Slomatics \"Seven Echoes\"",
+        "trackId": "3wgxqqklJjngKStA5K3nls"
+      },
+      "elementId": "item1089",
+      "href": "https://everynoise.com/engenremap-ukdoommetal.html"
+    },
+    {
+      "genreName": "funeral doom",
+      "positioning": {
+        "top": 11357,
+        "left": 50
+      },
+      "style": {
+        "color": "#8882b0",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b4d49070405fa7391579f1c881c6a1635c003af4",
+        "title": "e.g. Mournful Congregation \"The Indwelling Ascent\"",
+        "trackId": "05hK5CVkjtvdsb5A5EZrYQ"
+      },
+      "elementId": "item4977",
+      "href": "https://everynoise.com/engenremap-funeraldoom.html"
+    }
   ]
 }

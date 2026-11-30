@@ -15,9 +15,44 @@
   },
   "elementId": "item56",
   "href": "https://everynoise.com/artistprofile.html?id=53ODrbz9dJiAZ6ikXa8l3F",
-  "id": "53ODrbz9dJiAZ6ikXa8l3F",
+  "spotifyId": "53ODrbz9dJiAZ6ikXa8l3F",
+  "itunesId": null,
   "genres": [
-    "bluegrass",
-    "mandolin"
+    {
+      "genreName": "bluegrass",
+      "positioning": {
+        "top": 15287,
+        "left": 834
+      },
+      "style": {
+        "color": "#729527",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c6aebdc93af4e622c9fac485c9ee4a4640c3ad40",
+        "title": "e.g. Del McCoury \"High On A Mountain\"",
+        "trackId": "2irrKhyx2kbg7BsWnpy4Jg"
+      },
+      "elementId": "item1487",
+      "href": "https://everynoise.com/engenremap-bluegrass.html"
+    },
+    {
+      "genreName": "mandolin",
+      "positioning": {
+        "top": 15693,
+        "left": 860
+      },
+      "style": {
+        "color": "#709b5b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4cdf7113a6f7e5df0438f59fd2deece0174e6a8b",
+        "title": "e.g. Mike Marshall \"Big Country - Instrumental\"",
+        "trackId": "7N3SAicdAPqwRXu7luvNl2"
+      },
+      "elementId": "item3077",
+      "href": "https://everynoise.com/engenremap-mandolin.html"
+    }
   ]
 }

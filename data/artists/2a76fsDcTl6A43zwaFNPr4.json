@@ -15,9 +15,44 @@
   },
   "elementId": "item30",
   "href": "https://everynoise.com/artistprofile.html?id=2a76fsDcTl6A43zwaFNPr4",
-  "id": "2a76fsDcTl6A43zwaFNPr4",
+  "spotifyId": "2a76fsDcTl6A43zwaFNPr4",
+  "itunesId": null,
   "genres": [
-    "israelipop",
-    "israeliindie"
+    {
+      "genreName": "israeli pop",
+      "positioning": {
+        "top": 8828,
+        "left": 621
+      },
+      "style": {
+        "color": "#998f0a",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/682829d47beb2117e8935949c93e6345ed567891",
+        "title": "e.g. Harel Skaat \"משהו ממני\"",
+        "trackId": "7D9SA930v2PGOEmQEBYwrs"
+      },
+      "elementId": "item732",
+      "href": "https://everynoise.com/engenremap-israelipop.html"
+    },
+    {
+      "genreName": "israeli indie",
+      "positioning": {
+        "top": 9727,
+        "left": 621
+      },
+      "style": {
+        "color": "#908d3c",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/69a06fb79dc1b430a0c8450bbacc22a183899cf5",
+        "title": "e.g. Yehu Yaron \"מי מפריע לך לרקוד כפרה\"",
+        "trackId": "3PmsTqKSOUAjK395NzVELB"
+      },
+      "elementId": "item3022",
+      "href": "https://everynoise.com/engenremap-israeliindie.html"
+    }
   ]
 }

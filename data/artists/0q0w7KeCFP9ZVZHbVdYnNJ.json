@@ -15,9 +15,44 @@
   },
   "elementId": "item148",
   "href": "https://everynoise.com/artistprofile.html?id=0q0w7KeCFP9ZVZHbVdYnNJ",
-  "id": "0q0w7KeCFP9ZVZHbVdYnNJ",
+  "spotifyId": "0q0w7KeCFP9ZVZHbVdYnNJ",
+  "itunesId": null,
   "genres": [
-    "kompa",
-    "haitiangospel"
+    {
+      "genreName": "kompa",
+      "positioning": {
+        "top": 7409,
+        "left": 929
+      },
+      "style": {
+        "color": "#b98610",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ae2a9f2ceffa2994c076102596f599c6fe6d20d9",
+        "title": "e.g. Djakout Mizik \"La Familia\"",
+        "trackId": "5CarmzrKgb2VJIv1VOZMIx"
+      },
+      "elementId": "item2334",
+      "href": "https://everynoise.com/engenremap-kompa.html"
+    },
+    {
+      "genreName": "haitian gospel",
+      "positioning": {
+        "top": 11095,
+        "left": 599
+      },
+      "style": {
+        "color": "#98890b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/03f14b9d256c5c65e3e614c276bf01befb697232",
+        "title": "e.g. Peeterson St Dic \"Anyo Imole\"",
+        "trackId": "1yQSRCjvbNIAvPAYTtgL7U"
+      },
+      "elementId": "item3145",
+      "href": "https://everynoise.com/engenremap-haitiangospel.html"
+    }
   ]
 }

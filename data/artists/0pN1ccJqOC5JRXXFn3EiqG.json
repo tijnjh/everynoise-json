@@ -15,9 +15,44 @@
   },
   "elementId": "item49",
   "href": "https://everynoise.com/artistprofile.html?id=0pN1ccJqOC5JRXXFn3EiqG",
-  "id": "0pN1ccJqOC5JRXXFn3EiqG",
+  "spotifyId": "0pN1ccJqOC5JRXXFn3EiqG",
+  "itunesId": null,
   "genres": [
-    "popparaguayo",
-    "paraguayanindie"
+    {
+      "genreName": "pop paraguayo",
+      "positioning": {
+        "top": 5772,
+        "left": 913
+      },
+      "style": {
+        "color": "#a98d06",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8c20296ad2ddbb4517066d277cd530a01119bd18",
+        "title": "e.g. LaNuestra \"Pegaría\"",
+        "trackId": "6JAQbcylNJXTw1znCGpCse"
+      },
+      "elementId": "item3449",
+      "href": "https://everynoise.com/engenremap-popparaguayo.html"
+    },
+    {
+      "genreName": "paraguayan indie",
+      "positioning": {
+        "top": 7631,
+        "left": 655
+      },
+      "style": {
+        "color": "#a1861f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e0bff66fd744c2c50085e5e60985c42bee86fcae",
+        "title": "e.g. El Culto Casero \"Te Quiero\"",
+        "trackId": "6uAfHK8pf9qZVB1BFMSapl"
+      },
+      "elementId": "item5463",
+      "href": "https://everynoise.com/engenremap-paraguayanindie.html"
+    }
   ]
 }

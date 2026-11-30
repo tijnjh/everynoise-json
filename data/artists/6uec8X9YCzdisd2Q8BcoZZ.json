@@ -15,9 +15,44 @@
   },
   "elementId": "item33",
   "href": "https://everynoise.com/artistprofile.html?id=6uec8X9YCzdisd2Q8BcoZZ",
-  "id": "6uec8X9YCzdisd2Q8BcoZZ",
+  "spotifyId": "6uec8X9YCzdisd2Q8BcoZZ",
+  "itunesId": 944958386,
   "genres": [
-    "universitychoir",
-    "finnishchoir"
+    {
+      "genreName": "university choir",
+      "positioning": {
+        "top": 21632,
+        "left": 181
+      },
+      "style": {
+        "color": "#2d922f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c6251cc32cffed049385dd4f0cd22f582d4bff08",
+        "title": "e.g. BYU Singers \"If You Could Hie to Kolob (arr. R. Staheli for choir)\"",
+        "trackId": "16dgc9hSvY04LLsxztxF9P"
+      },
+      "elementId": "item4986",
+      "href": "https://everynoise.com/engenremap-universitychoir.html"
+    },
+    {
+      "genreName": "finnish choir",
+      "positioning": {
+        "top": 22180,
+        "left": 158
+      },
+      "style": {
+        "color": "#259a3e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/643ab19e92f761d199aa69dca12673b97fd6d343",
+        "title": "e.g. SRK:n kamarikuoro (Kuopio) \"Virsi 178 Myös isämme uskoivat ennen\"",
+        "trackId": "7dOajk4mF18G0pqA76aW8V"
+      },
+      "elementId": "item5264",
+      "href": "https://everynoise.com/engenremap-finnishchoir.html"
+    }
   ]
 }

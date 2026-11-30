@@ -15,9 +15,44 @@
   },
   "elementId": "item10",
   "href": "https://everynoise.com/artistprofile.html?id=1tP3R35TdPW8BMwmTPOoVZ",
-  "id": "1tP3R35TdPW8BMwmTPOoVZ",
+  "spotifyId": "1tP3R35TdPW8BMwmTPOoVZ",
+  "itunesId": null,
   "genres": [
-    "brazilianjazz",
-    "psicodeliabrasileira"
+    {
+      "genreName": "brazilian jazz",
+      "positioning": {
+        "top": 17370,
+        "left": 851
+      },
+      "style": {
+        "color": "#5b9951",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ed6214dc6473707fb9c71788958157b88d0c03c5",
+        "title": "e.g. Zimbo Trio \"Que Maravilha / Chove Chuva\"",
+        "trackId": "39JDxc2pA6pBI9HAnL3pht"
+      },
+      "elementId": "item1102",
+      "href": "https://everynoise.com/engenremap-brazilianjazz.html"
+    },
+    {
+      "genreName": "psicodelia brasileira",
+      "positioning": {
+        "top": 12896,
+        "left": 716
+      },
+      "style": {
+        "color": "#998036",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f81912113efb61a5014f65008e321a6f5570fbbc",
+        "title": "e.g. Som Imaginario \"Mar Azul\"",
+        "trackId": "6kvy0ok0wGY0kI9hJ61c8E"
+      },
+      "elementId": "item1898",
+      "href": "https://everynoise.com/engenremap-psicodeliabrasileira.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item36",
   "href": "https://everynoise.com/artistprofile.html?id=7gfe5QLXqo9NnJfKapZZ5l",
-  "id": "7gfe5QLXqo9NnJfKapZZ5l",
+  "spotifyId": "7gfe5QLXqo9NnJfKapZZ5l",
+  "itunesId": 323062199,
   "genres": [
-    "musiquepourenfants",
-    "comptine"
+    {
+      "genreName": "musique pour enfants",
+      "positioning": {
+        "top": 17400,
+        "left": 194
+      },
+      "style": {
+        "color": "#2ba3b1",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4f7a2bc7f7e7fc214598f711a212d5920b3b81b6",
+        "title": "e.g. Gérard Dalton \"La sorcière Grabouilla\"",
+        "trackId": "5rQxVUIYgZd09EzbbsKX2t"
+      },
+      "elementId": "item1342",
+      "href": "https://everynoise.com/engenremap-musiquepourenfants.html"
+    },
+    {
+      "genreName": "comptine",
+      "positioning": {
+        "top": 13578,
+        "left": 953
+      },
+      "style": {
+        "color": "#46a154",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/345c3e636c75bc23d2382ea3c77c040912a4fea9",
+        "title": "e.g. Laurent Lahaye \"Le petit cheval\"",
+        "trackId": "1PdvLeFef5J3ntKuGTXAog"
+      },
+      "elementId": "item2646",
+      "href": "https://everynoise.com/engenremap-comptine.html"
+    }
   ]
 }

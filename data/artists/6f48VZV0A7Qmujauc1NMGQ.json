@@ -15,9 +15,44 @@
   },
   "elementId": "item75",
   "href": "https://everynoise.com/artistprofile.html?id=6f48VZV0A7Qmujauc1NMGQ",
-  "id": "6f48VZV0A7Qmujauc1NMGQ",
+  "spotifyId": "6f48VZV0A7Qmujauc1NMGQ",
+  "itunesId": null,
   "genres": [
-    "irishrock",
-    "modrevival"
+    {
+      "genreName": "irish rock",
+      "positioning": {
+        "top": 10337,
+        "left": 449
+      },
+      "style": {
+        "color": "#9b841a",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c544ab744cbf6ac2d9bde244e45b224072620b8c",
+        "title": "e.g. Bell X1 \"The Great Defector\"",
+        "trackId": "5r1y7XYDcTtDLJHzFgODOu"
+      },
+      "elementId": "item370",
+      "href": "https://everynoise.com/engenremap-irishrock.html"
+    },
+    {
+      "genreName": "mod revival",
+      "positioning": {
+        "top": 9488,
+        "left": 469
+      },
+      "style": {
+        "color": "#bf6a21",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/334fd8dbca4c6a725b6e13d72ce9614f0fa7bf00",
+        "title": "e.g. The Directions \"Three Bands Tonite\"",
+        "trackId": "6FvFLJjRGTGak0CyKnzeQF"
+      },
+      "elementId": "item2456",
+      "href": "https://everynoise.com/engenremap-modrevival.html"
+    }
   ]
 }

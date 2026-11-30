@@ -15,9 +15,44 @@
   },
   "elementId": "item6",
   "href": "https://everynoise.com/artistprofile.html?id=5dHVbvG406fNJooaWErg6n",
-  "id": "5dHVbvG406fNJooaWErg6n",
+  "spotifyId": "5dHVbvG406fNJooaWErg6n",
+  "itunesId": null,
   "genres": [
-    "jazztuba",
-    "classicaltuba"
+    {
+      "genreName": "jazz tuba",
+      "positioning": {
+        "top": 17224,
+        "left": 832
+      },
+      "style": {
+        "color": "#4a969d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a4c0d8449e4f4c91fb049031725d565453c00b36",
+        "title": "e.g. Sam Pilafian \"Don't Get Around Much Anymore\"",
+        "trackId": "5WNg0bPlqg9Dg9TuuPPJlr"
+      },
+      "elementId": "item5495",
+      "href": "https://everynoise.com/engenremap-jazztuba.html"
+    },
+    {
+      "genreName": "classical tuba",
+      "positioning": {
+        "top": 21474,
+        "left": 501
+      },
+      "style": {
+        "color": "#20a3d6",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/50062d9130e36af77cf736034a94b175887c1b59",
+        "title": "e.g. David Zerkel \"Tuba Suite: I. Allegro maestoso\"",
+        "trackId": "5I4ibmQxoRHcabsfmAPXdO"
+      },
+      "elementId": "item6034",
+      "href": "https://everynoise.com/engenremap-classicaltuba.html"
+    }
   ]
 }

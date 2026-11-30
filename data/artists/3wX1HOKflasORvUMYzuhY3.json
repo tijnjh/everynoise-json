@@ -15,9 +15,44 @@
   },
   "elementId": "item16",
   "href": "https://everynoise.com/artistprofile.html?id=3wX1HOKflasORvUMYzuhY3",
-  "id": "3wX1HOKflasORvUMYzuhY3",
+  "spotifyId": "3wX1HOKflasORvUMYzuhY3",
+  "itunesId": null,
   "genres": [
-    "pittsburghmetal",
-    "neotraddoommetal"
+    {
+      "genreName": "pittsburgh metal",
+      "positioning": {
+        "top": 11186,
+        "left": 187
+      },
+      "style": {
+        "color": "#d8485a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/655ced05b316f7389c56e4d7f942d1b87c461b07",
+        "title": "e.g. Lady Beast \"Metal Machine\"",
+        "trackId": "7BXz7i9rFoE5LQThw4vAyL"
+      },
+      "elementId": "item4008",
+      "href": "https://everynoise.com/engenremap-pittsburghmetal.html"
+    },
+    {
+      "genreName": "neo-trad doom metal",
+      "positioning": {
+        "top": 11283,
+        "left": 247
+      },
+      "style": {
+        "color": "#b57443",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/89575bd5044de15ea9c66dd9b77e58bb1a64b8d6",
+        "title": "e.g. Iron Void \"Grave Dance\"",
+        "trackId": "3xjz4cZDFCGUKkjxlP348b"
+      },
+      "elementId": "item5947",
+      "href": "https://everynoise.com/engenremap-neotraddoommetal.html"
+    }
   ]
 }

@@ -15,10 +15,62 @@
   },
   "elementId": "item103",
   "href": "https://everynoise.com/artistprofile.html?id=1MCMR8to1h6P5x6kAaLtlc",
-  "id": "1MCMR8to1h6P5x6kAaLtlc",
+  "spotifyId": "1MCMR8to1h6P5x6kAaLtlc",
+  "itunesId": 499269493,
   "genres": [
-    "worldworship",
-    "frenchworship",
-    "haitiangospel"
+    {
+      "genreName": "world worship",
+      "positioning": {
+        "top": 9426,
+        "left": 275
+      },
+      "style": {
+        "color": "#918d0e",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9f5231a76ac7f7e2d828098fe229aa4e9b042c1d",
+        "title": "e.g. Hillsong Young & Free \"Sinking Deep\"",
+        "trackId": "3QntQwzIBV704yqCHLLmyH"
+      },
+      "elementId": "item275",
+      "href": "https://everynoise.com/engenremap-worldworship.html"
+    },
+    {
+      "genreName": "french worship",
+      "positioning": {
+        "top": 12019,
+        "left": 486
+      },
+      "style": {
+        "color": "#829118",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/758e5a27fb12e010de536ce0e836b38910961a94",
+        "title": "e.g. Embrase nos coeurs \"Yahwe\"",
+        "trackId": "0Zg6R88Wpvt7DpDMhNxgrT"
+      },
+      "elementId": "item2700",
+      "href": "https://everynoise.com/engenremap-frenchworship.html"
+    },
+    {
+      "genreName": "haitian gospel",
+      "positioning": {
+        "top": 11095,
+        "left": 599
+      },
+      "style": {
+        "color": "#98890b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/03f14b9d256c5c65e3e614c276bf01befb697232",
+        "title": "e.g. Peeterson St Dic \"Anyo Imole\"",
+        "trackId": "1yQSRCjvbNIAvPAYTtgL7U"
+      },
+      "elementId": "item3145",
+      "href": "https://everynoise.com/engenremap-haitiangospel.html"
+    }
   ]
 }

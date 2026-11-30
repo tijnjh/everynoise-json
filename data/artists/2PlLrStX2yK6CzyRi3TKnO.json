@@ -15,9 +15,44 @@
   },
   "elementId": "item29",
   "href": "https://everynoise.com/artistprofile.html?id=2PlLrStX2yK6CzyRi3TKnO",
-  "id": "2PlLrStX2yK6CzyRi3TKnO",
+  "spotifyId": "2PlLrStX2yK6CzyRi3TKnO",
+  "itunesId": 643320255,
   "genres": [
-    "bostonrock",
-    "noiserock"
+    {
+      "genreName": "boston rock",
+      "positioning": {
+        "top": 10662,
+        "left": 398
+      },
+      "style": {
+        "color": "#ae7225",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/eca7033266b0585faf8ced3f7ad1c9cd34f637b4",
+        "title": "e.g. The Breeders \"Cannonball\"",
+        "trackId": "1KdwPeY1WRWQGHCmRJTveb"
+      },
+      "elementId": "item910",
+      "href": "https://everynoise.com/engenremap-bostonrock.html"
+    },
+    {
+      "genreName": "noise rock",
+      "positioning": {
+        "top": 11002,
+        "left": 285
+      },
+      "style": {
+        "color": "#c05772",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/20fb571834b261ce0c7d236940cbf985c685db5c",
+        "title": "e.g. The Jesus Lizard \"Mouth Breather\"",
+        "trackId": "6YRslm9ng5QIwlqaU7BSHr"
+      },
+      "elementId": "item1231",
+      "href": "https://everynoise.com/engenremap-noiserock.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item80",
   "href": "https://everynoise.com/artistprofile.html?id=2qVuzGuGrGVA0JXOphHn3F",
-  "id": "2qVuzGuGrGVA0JXOphHn3F",
+  "spotifyId": "2qVuzGuGrGVA0JXOphHn3F",
+  "itunesId": null,
   "genres": [
-    "dronefolk",
-    "freefolk"
+    {
+      "genreName": "drone folk",
+      "positioning": {
+        "top": 17400,
+        "left": 578
+      },
+      "style": {
+        "color": "#5a9f9e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/73a1f0a60b1d843480d3fa78d24fa81931998b8a",
+        "title": "e.g. Jack Rose \"Sunflower River Blues\"",
+        "trackId": "0kJFRbW5xTEuiYEKPaP8q3"
+      },
+      "elementId": "item3182",
+      "href": "https://everynoise.com/engenremap-dronefolk.html"
+    },
+    {
+      "genreName": "free folk",
+      "positioning": {
+        "top": 17504,
+        "left": 337
+      },
+      "style": {
+        "color": "#70808d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b0b3aeac4da718652a8b42612b380715759ec983",
+        "title": "e.g. Six Organs Of Admittance \"Words For Two\"",
+        "trackId": "5eSoRa2cyxTtfpfbWV4bJu"
+      },
+      "elementId": "item4904",
+      "href": "https://everynoise.com/engenremap-freefolk.html"
+    }
   ]
 }

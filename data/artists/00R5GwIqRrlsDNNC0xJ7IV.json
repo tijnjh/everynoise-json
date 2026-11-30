@@ -15,9 +15,44 @@
   },
   "elementId": "item63",
   "href": "https://everynoise.com/artistprofile.html?id=00R5GwIqRrlsDNNC0xJ7IV",
-  "id": "00R5GwIqRrlsDNNC0xJ7IV",
+  "spotifyId": "00R5GwIqRrlsDNNC0xJ7IV",
+  "itunesId": 3504551,
   "genres": [
-    "bigband",
-    "jazzorchestra"
+    {
+      "genreName": "big band",
+      "positioning": {
+        "top": 19608,
+        "left": 935
+      },
+      "style": {
+        "color": "#5a7f6c",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8fe76bb3ca0b93d16e4654b2c39b43b7c4b44b70",
+        "title": "e.g. Tommy Dorsey Orchestra \"Swanee River\"",
+        "trackId": "54mhWzphzXhNi5dNaIh8KY"
+      },
+      "elementId": "item1735",
+      "href": "https://everynoise.com/engenremap-bigband.html"
+    },
+    {
+      "genreName": "jazz orchestra",
+      "positioning": {
+        "top": 17651,
+        "left": 563
+      },
+      "style": {
+        "color": "#648367",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/908be4ba764330e365a39346fb04020319c2c80c",
+        "title": "e.g. Gordon Goodwin's Big Phat Band \"Sing Sang Sung\"",
+        "trackId": "4gb74G69RVuBBn8I9RViqh"
+      },
+      "elementId": "item4510",
+      "href": "https://everynoise.com/engenremap-jazzorchestra.html"
+    }
   ]
 }

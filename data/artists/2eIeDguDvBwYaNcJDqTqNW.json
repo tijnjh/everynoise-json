@@ -15,9 +15,44 @@
   },
   "elementId": "item112",
   "href": "https://everynoise.com/artistprofile.html?id=2eIeDguDvBwYaNcJDqTqNW",
-  "id": "2eIeDguDvBwYaNcJDqTqNW",
+  "spotifyId": "2eIeDguDvBwYaNcJDqTqNW",
+  "itunesId": null,
   "genres": [
-    "swissmetal",
-    "symphonicdeathmetal"
+    {
+      "genreName": "swiss metal",
+      "positioning": {
+        "top": 6185,
+        "left": 203
+      },
+      "style": {
+        "color": "#d9554b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/479059fd22756ef4aa4994fa0ebccd1ae92dec91",
+        "title": "e.g. Comaniac \"Desolation Manifest\"",
+        "trackId": "4nr3X7JLDZ0LXw5xFQZ0Ub"
+      },
+      "elementId": "item2696",
+      "href": "https://everynoise.com/engenremap-swissmetal.html"
+    },
+    {
+      "genreName": "symphonic death metal",
+      "positioning": {
+        "top": 6260,
+        "left": 138
+      },
+      "style": {
+        "color": "#d75a65",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2ef2033513fc3393b39412ca3c27b503c8187eca",
+        "title": "e.g. Shade Empire \"Anti-Life Saviour\"",
+        "trackId": "6ZLvGsqHR5C5K230eFXDkb"
+      },
+      "elementId": "item3024",
+      "href": "https://everynoise.com/engenremap-symphonicdeathmetal.html"
+    }
   ]
 }

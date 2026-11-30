@@ -15,9 +15,44 @@
   },
   "elementId": "item30",
   "href": "https://everynoise.com/artistprofile.html?id=0rVkv5DwsmIbQg2ECWMQGT",
-  "id": "0rVkv5DwsmIbQg2ECWMQGT",
+  "spotifyId": "0rVkv5DwsmIbQg2ECWMQGT",
+  "itunesId": null,
   "genres": [
-    "retrosoul",
-    "modrevival"
+    {
+      "genreName": "retro soul",
+      "positioning": {
+        "top": 9534,
+        "left": 828
+      },
+      "style": {
+        "color": "#a08316",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/42a4349935a11ecc081c494ed4e6191858ef4cb3",
+        "title": "e.g. The Dip \"Sure Don't Miss You\"",
+        "trackId": "0lEWIegMNMQ7W1ooB1zWT2"
+      },
+      "elementId": "item1110",
+      "href": "https://everynoise.com/engenremap-retrosoul.html"
+    },
+    {
+      "genreName": "mod revival",
+      "positioning": {
+        "top": 9488,
+        "left": 469
+      },
+      "style": {
+        "color": "#bf6a21",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/334fd8dbca4c6a725b6e13d72ce9614f0fa7bf00",
+        "title": "e.g. The Directions \"Three Bands Tonite\"",
+        "trackId": "6FvFLJjRGTGak0CyKnzeQF"
+      },
+      "elementId": "item2456",
+      "href": "https://everynoise.com/engenremap-modrevival.html"
+    }
   ]
 }

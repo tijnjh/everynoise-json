@@ -15,10 +15,62 @@
   },
   "elementId": "item100",
   "href": "https://everynoise.com/artistprofile.html?id=0N4rdCv0xy3ontQXyF3iRX",
-  "id": "0N4rdCv0xy3ontQXyF3iRX",
+  "spotifyId": "0N4rdCv0xy3ontQXyF3iRX",
+  "itunesId": null,
   "genres": [
-    "rapcristiano",
-    "reggaetoncristiano",
-    "popcristiano"
+    {
+      "genreName": "rap cristiano",
+      "positioning": {
+        "top": 7459,
+        "left": 1079
+      },
+      "style": {
+        "color": "#b78905",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ebbff2e9a6b36d85dbe781f4b02fd5efa855e3b0",
+        "title": "e.g. Michael Pratts \"El Nazareno\"",
+        "trackId": "0CCGmlB7Z02xzNsREzPV0e"
+      },
+      "elementId": "item973",
+      "href": "https://everynoise.com/engenremap-rapcristiano.html"
+    },
+    {
+      "genreName": "reggaeton cristiano",
+      "positioning": {
+        "top": 5793,
+        "left": 1023
+      },
+      "style": {
+        "color": "#ba8b04",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e9caac0f2dbefde27e433e838828ccbd35ab05be",
+        "title": "e.g. Jeiby \"Cuando Te Busco\"",
+        "trackId": "107uPHoX1P1O007mQvLw7u"
+      },
+      "elementId": "item1190",
+      "href": "https://everynoise.com/engenremap-reggaetoncristiano.html"
+    },
+    {
+      "genreName": "pop cristiano",
+      "positioning": {
+        "top": 7556,
+        "left": 506
+      },
+      "style": {
+        "color": "#9a9111",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/39183f8df055f9cd716397a8e2efd00dec13c8dc",
+        "title": "e.g. Mariannah y Diego \"Profundo II\"",
+        "trackId": "4kcinHtEUDG9O0NYgNo2IN"
+      },
+      "elementId": "item2896",
+      "href": "https://everynoise.com/engenremap-popcristiano.html"
+    }
   ]
 }

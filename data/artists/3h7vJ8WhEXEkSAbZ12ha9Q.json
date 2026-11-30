@@ -15,9 +15,44 @@
   },
   "elementId": "item32",
   "href": "https://everynoise.com/artistprofile.html?id=3h7vJ8WhEXEkSAbZ12ha9Q",
-  "id": "3h7vJ8WhEXEkSAbZ12ha9Q",
+  "spotifyId": "3h7vJ8WhEXEkSAbZ12ha9Q",
+  "itunesId": null,
   "genres": [
-    "mundart",
-    "chinderlieder"
+    {
+      "genreName": "mundart",
+      "positioning": {
+        "top": 9002,
+        "left": 874
+      },
+      "style": {
+        "color": "#9f840b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c6f32ca86b5fbb8809d8034a08b0d32e4a8a85d5",
+        "title": "e.g. Baschi \"Ehrlich\"",
+        "trackId": "6fmkv459cODmFEhrU4mNZP"
+      },
+      "elementId": "item2195",
+      "href": "https://everynoise.com/engenremap-mundart.html"
+    },
+    {
+      "genreName": "chinderlieder",
+      "positioning": {
+        "top": 14933,
+        "left": 1177
+      },
+      "style": {
+        "color": "#698209",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ce0dc097fc60b6220a2e71f2174ff375f574c936",
+        "title": "e.g. Kinder Schweizerdeutsch \"Räge, Rägetröpfli\"",
+        "trackId": "7aimqCY8aZGhV8BSYr3wlO"
+      },
+      "elementId": "item2319",
+      "href": "https://everynoise.com/engenremap-chinderlieder.html"
+    }
   ]
 }

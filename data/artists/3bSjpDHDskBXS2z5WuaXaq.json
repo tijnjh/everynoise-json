@@ -15,9 +15,44 @@
   },
   "elementId": "item71",
   "href": "https://everynoise.com/artistprofile.html?id=3bSjpDHDskBXS2z5WuaXaq",
-  "id": "3bSjpDHDskBXS2z5WuaXaq",
+  "spotifyId": "3bSjpDHDskBXS2z5WuaXaq",
+  "itunesId": 256512491,
   "genres": [
-    "rockcatala",
-    "reggaecatala"
+    {
+      "genreName": "rock catala",
+      "positioning": {
+        "top": 11056,
+        "left": 694
+      },
+      "style": {
+        "color": "#928812",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e167bc842fc3bfd750c7cc0aa726c73f6b0c856e",
+        "title": "e.g. Gossos \"Corren\"",
+        "trackId": "05PSmIGYiyhu3h4woxunJz"
+      },
+      "elementId": "item1630",
+      "href": "https://everynoise.com/engenremap-rockcatala.html"
+    },
+    {
+      "genreName": "reggae catala",
+      "positioning": {
+        "top": 5575,
+        "left": 913
+      },
+      "style": {
+        "color": "#b88407",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8ca824a4be79eb1e929a4a386898ffe1bf262e3d",
+        "title": "e.g. Pirat's Sound Sistema \"Poemes i cançons\"",
+        "trackId": "38IXc9QBBOGliyvCXvlqnx"
+      },
+      "elementId": "item2666",
+      "href": "https://everynoise.com/engenremap-reggaecatala.html"
+    }
   ]
 }

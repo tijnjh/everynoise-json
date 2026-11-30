@@ -15,9 +15,44 @@
   },
   "elementId": "item18",
   "href": "https://everynoise.com/artistprofile.html?id=31VvD4fBsqHZ1n2mDy8BtM",
-  "id": "31VvD4fBsqHZ1n2mDy8BtM",
+  "spotifyId": "31VvD4fBsqHZ1n2mDy8BtM",
+  "itunesId": null,
   "genres": [
-    "newcastleindie",
-    "gypsyfusion"
+    {
+      "genreName": "newcastle indie",
+      "positioning": {
+        "top": 9676,
+        "left": 366
+      },
+      "style": {
+        "color": "#a87c2b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/143be084bea93fffd22cbc9b1eed7ee576707649",
+        "title": "e.g. The Pale White \"That Dress - Demo\"",
+        "trackId": "0Owkb88GE9Zp1NQex6vpaj"
+      },
+      "elementId": "item3818",
+      "href": "https://everynoise.com/engenremap-newcastleindie.html"
+    },
+    {
+      "genreName": "gypsy fusion",
+      "positioning": {
+        "top": 7508,
+        "left": 907
+      },
+      "style": {
+        "color": "#ac8444",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5966239deb94a6c29671f58214eb8dea5de406c5",
+        "title": "e.g. Mahala Rai Banda \"Mahalageasca\"",
+        "trackId": "7vwY9VRwkKBOwTmFC9u06d"
+      },
+      "elementId": "item4172",
+      "href": "https://everynoise.com/engenremap-gypsyfusion.html"
+    }
   ]
 }

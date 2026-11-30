@@ -15,10 +15,62 @@
   },
   "elementId": "item43",
   "href": "https://everynoise.com/artistprofile.html?id=44QdJBYwuJdDED3Pu3ksNn",
-  "id": "44QdJBYwuJdDED3Pu3ksNn",
+  "spotifyId": "44QdJBYwuJdDED3Pu3ksNn",
+  "itunesId": null,
   "genres": [
-    "romanianrock",
-    "romanianfolk",
-    "muzicausoara"
+    {
+      "genreName": "romanian rock",
+      "positioning": {
+        "top": 7360,
+        "left": 596
+      },
+      "style": {
+        "color": "#a28619",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5f0e5045d9ab2052841c1265be753cb3ec52dcf6",
+        "title": "e.g. Timpuri Noi \"Adeline\"",
+        "trackId": "7cgq9Q0vsC8zC6WuMNSSnj"
+      },
+      "elementId": "item2918",
+      "href": "https://everynoise.com/engenremap-romanianrock.html"
+    },
+    {
+      "genreName": "romanian folk",
+      "positioning": {
+        "top": 17797,
+        "left": 627
+      },
+      "style": {
+        "color": "#6f9a22",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e60bd5d82a286e14155c2d2a45f2368d50eebceb",
+        "title": "e.g. Ileana Sărăroiu \"Unde E Târgoviștea?\"",
+        "trackId": "2XRqZ5D4gqmFgpblB5W2AB"
+      },
+      "elementId": "item4074",
+      "href": "https://everynoise.com/engenremap-romanianfolk.html"
+    },
+    {
+      "genreName": "muzica usoara",
+      "positioning": {
+        "top": 14180,
+        "left": 588
+      },
+      "style": {
+        "color": "#7c8f06",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2db68c449c5d71f6921b0321186f40a949529859",
+        "title": "e.g. Angela Similea \"Să Mori De Dragoste Rănită\"",
+        "trackId": "5eHkRGFNl9eOIzvTxbh8W3"
+      },
+      "elementId": "item4629",
+      "href": "https://everynoise.com/engenremap-muzicausoara.html"
+    }
   ]
 }

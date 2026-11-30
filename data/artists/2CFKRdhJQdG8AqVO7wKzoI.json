@@ -15,9 +15,44 @@
   },
   "elementId": "item149",
   "href": "https://everynoise.com/artistprofile.html?id=2CFKRdhJQdG8AqVO7wKzoI",
-  "id": "2CFKRdhJQdG8AqVO7wKzoI",
+  "spotifyId": "2CFKRdhJQdG8AqVO7wKzoI",
+  "itunesId": null,
   "genres": [
-    "peruvianrock",
-    "nuevaolaperuana"
+    {
+      "genreName": "peruvian rock",
+      "positioning": {
+        "top": 8546,
+        "left": 588
+      },
+      "style": {
+        "color": "#b77a1c",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0823814c5199e90a5c2e7d254cc1a06eb110bddc",
+        "title": "e.g. Cementerio Club \"Inmortales\"",
+        "trackId": "79VP5Ap32a7ilnhZL0nn8v"
+      },
+      "elementId": "item1535",
+      "href": "https://everynoise.com/engenremap-peruvianrock.html"
+    },
+    {
+      "genreName": "nueva ola peruana",
+      "positioning": {
+        "top": 13651,
+        "left": 581
+      },
+      "style": {
+        "color": "#a28327",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/818eb370c3a809061aa2304a2785ea32fd690e4a",
+        "title": "e.g. Los Datsuns \"Otra Mejor Que Tú\"",
+        "trackId": "5gUp2GYPSZulV3q5ilvY7a"
+      },
+      "elementId": "item4923",
+      "href": "https://everynoise.com/engenremap-nuevaolaperuana.html"
+    }
   ]
 }

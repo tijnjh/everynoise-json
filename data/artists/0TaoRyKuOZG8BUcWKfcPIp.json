@@ -15,9 +15,44 @@
   },
   "elementId": "item157",
   "href": "https://everynoise.com/artistprofile.html?id=0TaoRyKuOZG8BUcWKfcPIp",
-  "id": "0TaoRyKuOZG8BUcWKfcPIp",
+  "spotifyId": "0TaoRyKuOZG8BUcWKfcPIp",
+  "itunesId": null,
   "genres": [
-    "anime",
-    "danseiseiyu"
+    {
+      "genreName": "anime",
+      "positioning": {
+        "top": 5555,
+        "left": 414
+      },
+      "style": {
+        "color": "#b9792d",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/65c332d8b05c373ab3bbee46ceafe2d1a55059da",
+        "title": "e.g. 亜咲花 \"SHINY DAYS\"",
+        "trackId": "3exMduVgbfvLO7FiKgO3tk"
+      },
+      "elementId": "item167",
+      "href": "https://everynoise.com/engenremap-anime.html"
+    },
+    {
+      "genreName": "dansei seiyu",
+      "positioning": {
+        "top": 4530,
+        "left": 481
+      },
+      "style": {
+        "color": "#c27315",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b3895cd641cee626ff4620f22622dcde78bad749",
+        "title": "e.g. 浪川大輔 \"君に届け\"",
+        "trackId": "69TZ1UZ1qoJZhjari7sIQW"
+      },
+      "elementId": "item3679",
+      "href": "https://everynoise.com/engenremap-danseiseiyu.html"
+    }
   ]
 }

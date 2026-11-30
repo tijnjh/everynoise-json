@@ -15,10 +15,62 @@
   },
   "elementId": "item42",
   "href": "https://everynoise.com/artistprofile.html?id=2ymj9CH2kUrvYhbs9T0pqh",
-  "id": "2ymj9CH2kUrvYhbs9T0pqh",
+  "spotifyId": "2ymj9CH2kUrvYhbs9T0pqh",
+  "itunesId": null,
   "genres": [
-    "russianrock",
-    "russianmetal",
-    "russianfolkrock"
+    {
+      "genreName": "russian rock",
+      "positioning": {
+        "top": 8726,
+        "left": 683
+      },
+      "style": {
+        "color": "#a97914",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b39af4442806bfd470acceafa83d69db5ced31b8",
+        "title": "e.g. Krematorij \"Маленькая девочка\"",
+        "trackId": "0XJ5a6k1plnnTXvhYCEDzI"
+      },
+      "elementId": "item964",
+      "href": "https://everynoise.com/engenremap-russianrock.html"
+    },
+    {
+      "genreName": "russian metal",
+      "positioning": {
+        "top": 6149,
+        "left": 249
+      },
+      "style": {
+        "color": "#d16931",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b0280f682d6d9fcf264495bf850dce4f6ecf763f",
+        "title": "e.g. Артерия \"Один на один\"",
+        "trackId": "0QB5TnQBaEVLu7GGeCactC"
+      },
+      "elementId": "item1978",
+      "href": "https://everynoise.com/engenremap-russianmetal.html"
+    },
+    {
+      "genreName": "russian folk rock",
+      "positioning": {
+        "top": 11069,
+        "left": 581
+      },
+      "style": {
+        "color": "#96870f",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/25b74ff6d307e2566309473eb50fe891b653131c",
+        "title": "e.g. Хелависа \"Бродяга\"",
+        "trackId": "1KMIFNwpTrOa9W4l9i99Ll"
+      },
+      "elementId": "item2316",
+      "href": "https://everynoise.com/engenremap-russianfolkrock.html"
+    }
   ]
 }

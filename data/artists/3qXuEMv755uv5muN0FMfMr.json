@@ -15,9 +15,44 @@
   },
   "elementId": "item100",
   "href": "https://everynoise.com/artistprofile.html?id=3qXuEMv755uv5muN0FMfMr",
-  "id": "3qXuEMv755uv5muN0FMfMr",
+  "spotifyId": "3qXuEMv755uv5muN0FMfMr",
+  "itunesId": null,
   "genres": [
-    "miamiindie",
-    "mathrocklatinoamericano"
+    {
+      "genreName": "miami indie",
+      "positioning": {
+        "top": 7299,
+        "left": 490
+      },
+      "style": {
+        "color": "#ad7b29",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5fee79180a42cde9bb484edbe5a26379a4a05470",
+        "title": "e.g. Cannibal Kids \"Troubled Mind\"",
+        "trackId": "1RbdVGt8TF9ovqhTOUO6MG"
+      },
+      "elementId": "item3043",
+      "href": "https://everynoise.com/engenremap-miamiindie.html"
+    },
+    {
+      "genreName": "math rock latinoamericano",
+      "positioning": {
+        "top": 9712,
+        "left": 346
+      },
+      "style": {
+        "color": "#bc7793",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/90a335b60a6733d66e63da8dbaafbc3ad3f1c4d6",
+        "title": "e.g. Puerto Austral \"Bambú\"",
+        "trackId": "0blSP29ZqkQxUGImV3rB2o"
+      },
+      "elementId": "item5221",
+      "href": "https://everynoise.com/engenremap-mathrocklatinoamericano.html"
+    }
   ]
 }

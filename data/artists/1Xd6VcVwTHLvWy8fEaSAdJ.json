@@ -15,9 +15,44 @@
   },
   "elementId": "item92",
   "href": "https://everynoise.com/artistprofile.html?id=1Xd6VcVwTHLvWy8fEaSAdJ",
-  "id": "1Xd6VcVwTHLvWy8fEaSAdJ",
+  "spotifyId": "1Xd6VcVwTHLvWy8fEaSAdJ",
+  "itunesId": 168631318,
   "genres": [
-    "freestyle",
-    "deepfreestyle"
+    {
+      "genreName": "freestyle",
+      "positioning": {
+        "top": 2302,
+        "left": 992
+      },
+      "style": {
+        "color": "#b47d23",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c6bc05c970e19a920f7768a5d479a88bf74a351a",
+        "title": "e.g. Lisette Melendez \"Together Forever\"",
+        "trackId": "2JejWNHxYQ71rwoJnERnZP"
+      },
+      "elementId": "item1363",
+      "href": "https://everynoise.com/engenremap-freestyle.html"
+    },
+    {
+      "genreName": "deep freestyle",
+      "positioning": {
+        "top": 2228,
+        "left": 986
+      },
+      "style": {
+        "color": "#ba7d28",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9d9d47b652a3d312b30bfe5e92576e254e63ed7b",
+        "title": "e.g. Willie Valentin \"Take Me Far Away (feat. Daisy)\"",
+        "trackId": "3QBODnF0S32JI8ONCzR8Rh"
+      },
+      "elementId": "item4560",
+      "href": "https://everynoise.com/engenremap-deepfreestyle.html"
+    }
   ]
 }

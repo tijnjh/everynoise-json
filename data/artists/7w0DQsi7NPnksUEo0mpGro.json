@@ -15,9 +15,44 @@
   },
   "elementId": "item34",
   "href": "https://everynoise.com/artistprofile.html?id=7w0DQsi7NPnksUEo0mpGro",
-  "id": "7w0DQsi7NPnksUEo0mpGro",
+  "spotifyId": "7w0DQsi7NPnksUEo0mpGro",
+  "itunesId": null,
   "genres": [
-    "tuna",
-    "fadodecoimbra"
+    {
+      "genreName": "tuna",
+      "positioning": {
+        "top": 14648,
+        "left": 566
+      },
+      "style": {
+        "color": "#798f0d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e7efb86ad2fb7c3d875ee945b25cd05eaaf417f5",
+        "title": "e.g. Tuna Universitária do Minho \"Adeus É Sempre Adeus\"",
+        "trackId": "4bjzhzPg1UWPurJCCh9yb5"
+      },
+      "elementId": "item3806",
+      "href": "https://everynoise.com/engenremap-tuna.html"
+    },
+    {
+      "genreName": "fado de coimbra",
+      "positioning": {
+        "top": 20602,
+        "left": 697
+      },
+      "style": {
+        "color": "#41a312",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0b47476ab85ae6abe0317c255a298d2fd4321836",
+        "title": "e.g. Luiz Goes \"Fado Do Estudante\"",
+        "trackId": "1rhiHX0yLIUkH660U43zB9"
+      },
+      "elementId": "item4985",
+      "href": "https://everynoise.com/engenremap-fadodecoimbra.html"
+    }
   ]
 }

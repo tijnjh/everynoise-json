@@ -15,9 +15,44 @@
   },
   "elementId": "item36",
   "href": "https://everynoise.com/artistprofile.html?id=4wdK3zLMWPQK6CD0dpHh8F",
-  "id": "4wdK3zLMWPQK6CD0dpHh8F",
+  "spotifyId": "4wdK3zLMWPQK6CD0dpHh8F",
+  "itunesId": null,
   "genres": [
-    "britishsoul",
-    "ukalternativepop"
+    {
+      "genreName": "british soul",
+      "positioning": {
+        "top": 6791,
+        "left": 847
+      },
+      "style": {
+        "color": "#998a0f",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7c85f376ca9618554d26d16c4768431da5ce20af",
+        "title": "e.g. GABRIELLE \"Out Of Reach\"",
+        "trackId": "0HKD13PLq2WicViBBhSrOl"
+      },
+      "elementId": "item171",
+      "href": "https://everynoise.com/engenremap-britishsoul.html"
+    },
+    {
+      "genreName": "uk alternative pop",
+      "positioning": {
+        "top": 7643,
+        "left": 650
+      },
+      "style": {
+        "color": "#968d1c",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5c70671d300023689f92f565aa23cfa82c6daf39",
+        "title": "e.g. James Blake \"Mile High (feat. Travis Scott & Metro Boomin)\"",
+        "trackId": "4cQrSREMqBSvJ8ZzBZjVb8"
+      },
+      "elementId": "item482",
+      "href": "https://everynoise.com/engenremap-ukalternativepop.html"
+    }
   ]
 }

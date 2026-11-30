@@ -15,9 +15,44 @@
   },
   "elementId": "item33",
   "href": "https://everynoise.com/artistprofile.html?id=7juKTDFlPesGeWQ1GmjmOv",
-  "id": "7juKTDFlPesGeWQ1GmjmOv",
+  "spotifyId": "7juKTDFlPesGeWQ1GmjmOv",
+  "itunesId": null,
   "genres": [
-    "pinoyhiphop",
-    "chicagobop"
+    {
+      "genreName": "pinoy hip hop",
+      "positioning": {
+        "top": 6678,
+        "left": 1081
+      },
+      "style": {
+        "color": "#959009",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bacfe144949c072702ce29bb5a34a7487bb58e19",
+        "title": "e.g. Loonie \"ARÁL\"",
+        "trackId": "0b58IHPRtTbBv48sOwc6Vr"
+      },
+      "elementId": "item460",
+      "href": "https://everynoise.com/engenremap-pinoyhiphop.html"
+    },
+    {
+      "genreName": "chicago bop",
+      "positioning": {
+        "top": 5224,
+        "left": 965
+      },
+      "style": {
+        "color": "#9b9403",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f1b2f8cd4631846c2068be2592d00005d3434297",
+        "title": "e.g. Lil Mouse \"Get Smoked (Explicit)\"",
+        "trackId": "3PbsqhAJ69bpyPkFWIJ7KJ"
+      },
+      "elementId": "item905",
+      "href": "https://everynoise.com/engenremap-chicagobop.html"
+    }
   ]
 }

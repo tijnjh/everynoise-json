@@ -15,10 +15,62 @@
   },
   "elementId": "item101",
   "href": "https://everynoise.com/artistprofile.html?id=1ox5d33PnNcdgPRsu4R0hF",
-  "id": "1ox5d33PnNcdgPRsu4R0hF",
+  "spotifyId": "1ox5d33PnNcdgPRsu4R0hF",
+  "itunesId": 160417233,
   "genres": [
-    "soundart",
-    "soundcollage",
-    "czechexperimental"
+    {
+      "genreName": "sound art",
+      "positioning": {
+        "top": 16803,
+        "left": 220
+      },
+      "style": {
+        "color": "#5078b5",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/de9033c13238bb254902a6ef5e0f170b65f74c03",
+        "title": "e.g. William Basinski \"Melancholia II\"",
+        "trackId": "243SYVzBHECQf3paZxeHGd"
+      },
+      "elementId": "item3400",
+      "href": "https://everynoise.com/engenremap-soundart.html"
+    },
+    {
+      "genreName": "sound collage",
+      "positioning": {
+        "top": 14897,
+        "left": 650
+      },
+      "style": {
+        "color": "#876b5e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4e1934a3f0136829d0773941b24d739464b03948",
+        "title": "e.g. Nurse With Wound \"Monument To Perez Prado\"",
+        "trackId": "7o1eXMf4YabzTxChOB3fci"
+      },
+      "elementId": "item5830",
+      "href": "https://everynoise.com/engenremap-soundcollage.html"
+    },
+    {
+      "genreName": "czech experimental",
+      "positioning": {
+        "top": 12869,
+        "left": 380
+      },
+      "style": {
+        "color": "#8077ab",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e0a81868a0eb332d6e1eba387dc1c6cdf0e014a5",
+        "title": "e.g. Bols/Slob \"CARBON\"",
+        "trackId": "0T1lwJcoOu4dzIqobgC2xb"
+      },
+      "elementId": "item6202",
+      "href": "https://everynoise.com/engenremap-czechexperimental.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item150",
   "href": "https://everynoise.com/artistprofile.html?id=2DjajzNCZ9A1J9JQ2esQvf",
-  "id": "2DjajzNCZ9A1J9JQ2esQvf",
+  "spotifyId": "2DjajzNCZ9A1J9JQ2esQvf",
+  "itunesId": null,
   "genres": [
-    "darktechno",
-    "technorave"
+    {
+      "genreName": "dark techno",
+      "positioning": {
+        "top": 307,
+        "left": 1223
+      },
+      "style": {
+        "color": "#c986d3",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d26d79f1537c7e59c1ddd4fbcab8fa6c0351dca0",
+        "title": "e.g. T78 \"Steam Room\"",
+        "trackId": "49vBCqsbEYutjf4klDISVT"
+      },
+      "elementId": "item1437",
+      "href": "https://everynoise.com/engenremap-darktechno.html"
+    },
+    {
+      "genreName": "techno rave",
+      "positioning": {
+        "top": 611,
+        "left": 963
+      },
+      "style": {
+        "color": "#e26ac9",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f17aac00718c65fc0d69038da4b997b77c7029c7",
+        "title": "e.g. YÅ \"Come On Venoms - Original Mix\"",
+        "trackId": "22lYJk7vHxm25sudl8tAq8"
+      },
+      "elementId": "item2602",
+      "href": "https://everynoise.com/engenremap-technorave.html"
+    }
   ]
 }

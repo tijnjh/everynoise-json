@@ -15,9 +15,44 @@
   },
   "elementId": "item89",
   "href": "https://everynoise.com/artistprofile.html?id=3sFn8HRnBP6g4twNNy9Tzz",
-  "id": "3sFn8HRnBP6g4twNNy9Tzz",
+  "spotifyId": "3sFn8HRnBP6g4twNNy9Tzz",
+  "itunesId": null,
   "genres": [
-    "newfrenchtouch",
-    "destroytechno"
+    {
+      "genreName": "new french touch",
+      "positioning": {
+        "top": 2964,
+        "left": 955
+      },
+      "style": {
+        "color": "#a7925c",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6c3ee961bebf059f47afc6a120d61a12f2c4b03a",
+        "title": "e.g. Møme \"Aloha\"",
+        "trackId": "7IfOWyh4jTfkcGVrXKVNq0"
+      },
+      "elementId": "item480",
+      "href": "https://everynoise.com/engenremap-newfrenchtouch.html"
+    },
+    {
+      "genreName": "destroy techno",
+      "positioning": {
+        "top": 1688,
+        "left": 1132
+      },
+      "style": {
+        "color": "#c182a2",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b06556027ac9aa6db4cdcb4da11592953aa3c061",
+        "title": "e.g. Jensen Interceptor \"Boy U Nasty\"",
+        "trackId": "4aVEsdnZrP2borAsVin48m"
+      },
+      "elementId": "item4203",
+      "href": "https://everynoise.com/engenremap-destroytechno.html"
+    }
   ]
 }

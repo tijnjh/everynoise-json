@@ -15,9 +15,44 @@
   },
   "elementId": "item71",
   "href": "https://everynoise.com/artistprofile.html?id=6Unfdj8aqCMy5RpGlLyFXp",
-  "id": "6Unfdj8aqCMy5RpGlLyFXp",
+  "spotifyId": "6Unfdj8aqCMy5RpGlLyFXp",
+  "itunesId": null,
   "genres": [
-    "serbianelectronic",
-    "retechno"
+    {
+      "genreName": "serbian electronic",
+      "positioning": {
+        "top": 395,
+        "left": 1303
+      },
+      "style": {
+        "color": "#c689c5",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/dd2b0398e596751f20f11ba3a7a855430aeb46fd",
+        "title": "e.g. Ilija Djokovic \"Vega\"",
+        "trackId": "7cEbICGWeFyBTmijsRtbjr"
+      },
+      "elementId": "item3873",
+      "href": "https://everynoise.com/engenremap-serbianelectronic.html"
+    },
+    {
+      "genreName": "re:techno",
+      "positioning": {
+        "top": 44,
+        "left": 1162
+      },
+      "style": {
+        "color": "#e178d5",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5ac5f9e9bb02e2c24d56c1428f2f28ddbc4456a0",
+        "title": "e.g. Odessa Soundfreaks \"Euro Tour\"",
+        "trackId": "0KyeDfT2xOrEXRMGGqAAqg"
+      },
+      "elementId": "item5350",
+      "href": "https://everynoise.com/engenremap-retechno.html"
+    }
   ]
 }

@@ -15,10 +15,62 @@
   },
   "elementId": "item104",
   "href": "https://everynoise.com/artistprofile.html?id=3PXR1cXkJk5aOekoGOtWFA",
-  "id": "3PXR1cXkJk5aOekoGOtWFA",
+  "spotifyId": "3PXR1cXkJk5aOekoGOtWFA",
+  "itunesId": null,
   "genres": [
-    "cloudrap",
-    "darktrap",
-    "emorap"
+    {
+      "genreName": "cloud rap",
+      "positioning": {
+        "top": 8664,
+        "left": 866
+      },
+      "style": {
+        "color": "#7d9328",
+        "fontSize": "111%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a0e1301cc3d01afc3d523742ce76fe53cc82a5bf",
+        "title": "e.g. Cold Hart \"Me and You\"",
+        "trackId": "3f1ChZHm6v4KdUaEW5y5qd"
+      },
+      "elementId": "item110",
+      "href": "https://everynoise.com/engenremap-cloudrap.html"
+    },
+    {
+      "genreName": "dark trap",
+      "positioning": {
+        "top": 4354,
+        "left": 973
+      },
+      "style": {
+        "color": "#a58e16",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/654b151fb3c0c74e3805cabede80dd45f4d3ffdb",
+        "title": "e.g. Kamiyada+ \"ProductOfDrugs (Prod. The Virus and Antidote)\"",
+        "trackId": "2Z4luUc9BQHrEwSSJ1eg0q"
+      },
+      "elementId": "item137",
+      "href": "https://everynoise.com/engenremap-darktrap.html"
+    },
+    {
+      "genreName": "emo rap",
+      "positioning": {
+        "top": 6791,
+        "left": 758
+      },
+      "style": {
+        "color": "#909711",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7dfde7160ac2845663372b1da8fbf744326ef2fb",
+        "title": "e.g. 93FEETOFSMOKE \"TOOTHPASTE - DEDLINE PHONK REMIX\"",
+        "trackId": "6RZBBle1IHtR2TGIHRRhCI"
+      },
+      "elementId": "item195",
+      "href": "https://everynoise.com/engenremap-emorap.html"
+    }
   ]
 }

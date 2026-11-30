@@ -15,10 +15,62 @@
   },
   "elementId": "item79",
   "href": "https://everynoise.com/artistprofile.html?id=2qzYtiwABDEql4L7JpZ59Y",
-  "id": "2qzYtiwABDEql4L7JpZ59Y",
+  "spotifyId": "2qzYtiwABDEql4L7JpZ59Y",
+  "itunesId": 14778119,
   "genres": [
-    "rockenespanol",
-    "rockurbanomexicano",
-    "latinmetal"
+    {
+      "genreName": "rock en espanol",
+      "positioning": {
+        "top": 5172,
+        "left": 739
+      },
+      "style": {
+        "color": "#b6800d",
+        "fontSize": "115%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1687c34f87c13a2c8f76e7608e065218527fa295",
+        "title": "e.g. Maldita Vecindad Y Los Hijos Del 5to. Patio \"Kumbala\"",
+        "trackId": "5EfHXTq8UPCFyPDvCNIKMm"
+      },
+      "elementId": "item65",
+      "href": "https://everynoise.com/engenremap-rockenespanol.html"
+    },
+    {
+      "genreName": "rock urbano mexicano",
+      "positioning": {
+        "top": 10711,
+        "left": 495
+      },
+      "style": {
+        "color": "#be7210",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/08cf79cddde20cd10b22fa774b961b68c3d7d366",
+        "title": "e.g. Alma Callejera \"Me Hiciste Soñar\"",
+        "trackId": "1s2D23aUfClRj33idZhoky"
+      },
+      "elementId": "item794",
+      "href": "https://everynoise.com/engenremap-rockurbanomexicano.html"
+    },
+    {
+      "genreName": "latin metal",
+      "positioning": {
+        "top": 9081,
+        "left": 298
+      },
+      "style": {
+        "color": "#d65b20",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1ccdd1056d95ad460f530a6345dd44e9ea3b6c8f",
+        "title": "e.g. Tren Loco \"Pueblo Motoquero\"",
+        "trackId": "3Qwk2xcvEh6VDp5QiKdmS4"
+      },
+      "elementId": "item1365",
+      "href": "https://everynoise.com/engenremap-latinmetal.html"
+    }
   ]
 }

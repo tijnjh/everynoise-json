@@ -15,10 +15,62 @@
   },
   "elementId": "item145",
   "href": "https://everynoise.com/artistprofile.html?id=0kJO65h553i1iGsZutBuqz",
-  "id": "0kJO65h553i1iGsZutBuqz",
+  "spotifyId": "0kJO65h553i1iGsZutBuqz",
+  "itunesId": null,
   "genres": [
-    "filmi",
-    "modernbollywood",
-    "classicpakistanipop"
+    {
+      "genreName": "filmi",
+      "positioning": {
+        "top": 15070,
+        "left": 772
+      },
+      "style": {
+        "color": "#8b8719",
+        "fontSize": "124%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2fae1d6e0e7a0c6ffdeb22472b8df6ddc9cef296",
+        "title": "e.g. Kavita Krishnamurthy \"Koi Mil Gaya\"",
+        "trackId": "5L9fLNHSj5SuGvJRljdWJb"
+      },
+      "elementId": "item15",
+      "href": "https://everynoise.com/engenremap-filmi.html"
+    },
+    {
+      "genreName": "modern bollywood",
+      "positioning": {
+        "top": 8901,
+        "left": 783
+      },
+      "style": {
+        "color": "#a68308",
+        "fontSize": "119%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/330e51578b83cabf38fdffb11d7308bc86bad29a",
+        "title": "e.g. Amaal Mallik \"Soch Na Sake\"",
+        "trackId": "6mTvwBzWTGDOVeCNQEqtOE"
+      },
+      "elementId": "item35",
+      "href": "https://everynoise.com/engenremap-modernbollywood.html"
+    },
+    {
+      "genreName": "classic pakistani pop",
+      "positioning": {
+        "top": 14490,
+        "left": 739
+      },
+      "style": {
+        "color": "#9b7f12",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/576519e9ba85e5e0149ff4486efb0e6e9c05de6e",
+        "title": "e.g. Abrar Ul Haq \"Chamkeeli\"",
+        "trackId": "46sg1YT6SJ48buHbUnQiMR"
+      },
+      "elementId": "item509",
+      "href": "https://everynoise.com/engenremap-classicpakistanipop.html"
+    }
   ]
 }

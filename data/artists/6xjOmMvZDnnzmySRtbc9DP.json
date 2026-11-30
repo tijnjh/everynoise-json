@@ -15,9 +15,44 @@
   },
   "elementId": "item80",
   "href": "https://everynoise.com/artistprofile.html?id=6xjOmMvZDnnzmySRtbc9DP",
-  "id": "6xjOmMvZDnnzmySRtbc9DP",
+  "spotifyId": "6xjOmMvZDnnzmySRtbc9DP",
+  "itunesId": null,
   "genres": [
-    "grungegaze",
-    "alabamahardcore"
+    {
+      "genreName": "grungegaze",
+      "positioning": {
+        "top": 6530,
+        "left": 143
+      },
+      "style": {
+        "color": "#b9737b",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/28584f73b398e4af72bacc1fada4f3cfcf489cec",
+        "title": "e.g. Downward \"Your Way\"",
+        "trackId": "35vNfLChAWby8ybNdhARNK"
+      },
+      "elementId": "item1352",
+      "href": "https://everynoise.com/engenremap-grungegaze.html"
+    },
+    {
+      "genreName": "alabama hardcore",
+      "positioning": {
+        "top": 9463,
+        "left": 187
+      },
+      "style": {
+        "color": "#e04c4d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/faacf50d404bd2e9c4b98658f647f289a927ea05",
+        "title": "e.g. Apprehend \"Pain\"",
+        "trackId": "0LOGuTVic3ENlIIMJbsn95"
+      },
+      "elementId": "item5773",
+      "href": "https://everynoise.com/engenremap-alabamahardcore.html"
+    }
   ]
 }

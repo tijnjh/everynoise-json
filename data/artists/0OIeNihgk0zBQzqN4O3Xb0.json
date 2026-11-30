@@ -15,9 +15,44 @@
   },
   "elementId": "item102",
   "href": "https://everynoise.com/artistprofile.html?id=0OIeNihgk0zBQzqN4O3Xb0",
-  "id": "0OIeNihgk0zBQzqN4O3Xb0",
+  "spotifyId": "0OIeNihgk0zBQzqN4O3Xb0",
+  "itunesId": null,
   "genres": [
-    "chillstep",
-    "deepliquid"
+    {
+      "genreName": "chillstep",
+      "positioning": {
+        "top": 6653,
+        "left": 506
+      },
+      "style": {
+        "color": "#939890",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a2147dc64351b6b99505d682728489f564663ff9",
+        "title": "e.g. Rameses B \"Children\"",
+        "trackId": "1K6gyNdEjiap8P5IBELG6t"
+      },
+      "elementId": "item1408",
+      "href": "https://everynoise.com/engenremap-chillstep.html"
+    },
+    {
+      "genreName": "deep liquid",
+      "positioning": {
+        "top": 1417,
+        "left": 872
+      },
+      "style": {
+        "color": "#d493aa",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b3057ab33e9fa384cd35c6f0a529c53302fd7a20",
+        "title": "e.g. Nelver \"Gravity\"",
+        "trackId": "1v5fuqbTwqR0svopTAylaS"
+      },
+      "elementId": "item4066",
+      "href": "https://everynoise.com/engenremap-deepliquid.html"
+    }
   ]
 }

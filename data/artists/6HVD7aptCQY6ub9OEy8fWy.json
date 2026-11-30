@@ -15,9 +15,44 @@
   },
   "elementId": "item30",
   "href": "https://everynoise.com/artistprofile.html?id=6HVD7aptCQY6ub9OEy8fWy",
-  "id": "6HVD7aptCQY6ub9OEy8fWy",
+  "spotifyId": "6HVD7aptCQY6ub9OEy8fWy",
+  "itunesId": null,
   "genres": [
-    "electroacousticimprovisation",
-    "newenglandexperimental"
+    {
+      "genreName": "electroacoustic improvisation",
+      "positioning": {
+        "top": 16318,
+        "left": 384
+      },
+      "style": {
+        "color": "#5a788b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7a6b34811868d930a25f0d4f5e6547725dd473c4",
+        "title": "e.g. Fennesz \"oto\"",
+        "trackId": "5RbyOEJsxOVIOGUk1sxX6j"
+      },
+      "elementId": "item5372",
+      "href": "https://everynoise.com/engenremap-electroacousticimprovisation.html"
+    },
+    {
+      "genreName": "new england experimental",
+      "positioning": {
+        "top": 14500,
+        "left": 376
+      },
+      "style": {
+        "color": "#737cac",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6f9e04614bfe95c6b852f11ff1ab7587685984fa",
+        "title": "e.g. Keith Fullerton Whitman \"Track3a (2waynice)\"",
+        "trackId": "0jV5pkyZByn7pV12Rzbtuu"
+      },
+      "elementId": "item5934",
+      "href": "https://everynoise.com/engenremap-newenglandexperimental.html"
+    }
   ]
 }

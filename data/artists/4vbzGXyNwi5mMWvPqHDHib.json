@@ -15,9 +15,44 @@
   },
   "elementId": "item62",
   "href": "https://everynoise.com/artistprofile.html?id=4vbzGXyNwi5mMWvPqHDHib",
-  "id": "4vbzGXyNwi5mMWvPqHDHib",
+  "spotifyId": "4vbzGXyNwi5mMWvPqHDHib",
+  "itunesId": null,
   "genres": [
-    "khaliji",
-    "yemenipop"
+    {
+      "genreName": "khaliji",
+      "positioning": {
+        "top": 10613,
+        "left": 739
+      },
+      "style": {
+        "color": "#a78203",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/debd917f64a9fc2de9ab096f4b03aa0705a92dca",
+        "title": "e.g. Majid Almohandis \"جننت قلبي\"",
+        "trackId": "6PnSITYfgUE5vTCLRy3Y8S"
+      },
+      "elementId": "item1467",
+      "href": "https://everynoise.com/engenremap-khaliji.html"
+    },
+    {
+      "genreName": "yemeni pop",
+      "positioning": {
+        "top": 11403,
+        "left": 885
+      },
+      "style": {
+        "color": "#a0860d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ba66d1ce21f75e7dcd43edd397f602f52f3faca1",
+        "title": "e.g. Hussain Moheb \"فائق الغزلان\"",
+        "trackId": "48OuCA67DLWGPuPAIy7cZm"
+      },
+      "elementId": "item4625",
+      "href": "https://everynoise.com/engenremap-yemenipop.html"
+    }
   ]
 }

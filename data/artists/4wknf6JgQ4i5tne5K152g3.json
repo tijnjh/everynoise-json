@@ -15,9 +15,44 @@
   },
   "elementId": "item102",
   "href": "https://everynoise.com/artistprofile.html?id=4wknf6JgQ4i5tne5K152g3",
-  "id": "4wknf6JgQ4i5tne5K152g3",
+  "spotifyId": "4wknf6JgQ4i5tne5K152g3",
+  "itunesId": null,
   "genres": [
-    "popquebecois",
-    "countryquebecois"
+    {
+      "genreName": "pop quebecois",
+      "positioning": {
+        "top": 9278,
+        "left": 612
+      },
+      "style": {
+        "color": "#928f0d",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4271d79c7be5804465165ba95edc622b1e9b8863",
+        "title": "e.g. Andréanne A. Malette \"Fou\"",
+        "trackId": "3rOZqce1BxTwNZW92Ojtzn"
+      },
+      "elementId": "item1670",
+      "href": "https://everynoise.com/engenremap-popquebecois.html"
+    },
+    {
+      "genreName": "country quebecois",
+      "positioning": {
+        "top": 10552,
+        "left": 615
+      },
+      "style": {
+        "color": "#928f05",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4ee16beb7b74787a30f05727cf8b2a8390b85609",
+        "title": "e.g. Véronique Labbé \"Fermez les Honky Tonks\"",
+        "trackId": "7x3vsh68CUYueJMPfj46HA"
+      },
+      "elementId": "item2840",
+      "href": "https://everynoise.com/engenremap-countryquebecois.html"
+    }
   ]
 }

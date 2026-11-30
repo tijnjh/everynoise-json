@@ -15,9 +15,44 @@
   },
   "elementId": "item62",
   "href": "https://everynoise.com/artistprofile.html?id=1P1MZXlpOUdjWiiyZrLddU",
-  "id": "1P1MZXlpOUdjWiiyZrLddU",
+  "spotifyId": "1P1MZXlpOUdjWiiyZrLddU",
+  "itunesId": null,
   "genres": [
-    "afrobeat",
-    "brassband"
+    {
+      "genreName": "afrobeat",
+      "positioning": {
+        "top": 13034,
+        "left": 1038
+      },
+      "style": {
+        "color": "#a97b50",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4543c3010b7a3459ffde4693eb0f8e9d435b2b7e",
+        "title": "e.g. Antibalas \"Tattletale, Pt. 2\"",
+        "trackId": "2Ixq1C9vBHDMyHkIb4LdXQ"
+      },
+      "elementId": "item1600",
+      "href": "https://everynoise.com/engenremap-afrobeat.html"
+    },
+    {
+      "genreName": "brass band",
+      "positioning": {
+        "top": 14638,
+        "left": 758
+      },
+      "style": {
+        "color": "#818480",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/80e5bd5b7252905f16816803c16a322affa5294b",
+        "title": "e.g. Rebirth Brass Band \"Do Whatcha Wanna\"",
+        "trackId": "5UqzRN9qi2oxmKWff9oIRC"
+      },
+      "elementId": "item2595",
+      "href": "https://everynoise.com/engenremap-brassband.html"
+    }
   ]
 }

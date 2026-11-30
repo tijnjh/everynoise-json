@@ -15,9 +15,44 @@
   },
   "elementId": "item52",
   "href": "https://everynoise.com/artistprofile.html?id=4V8sGORXxZsA7OhudqwA4S",
-  "id": "4V8sGORXxZsA7OhudqwA4S",
+  "spotifyId": "4V8sGORXxZsA7OhudqwA4S",
+  "itunesId": null,
   "genres": [
-    "garagerockrevival",
-    "trashrock"
+    {
+      "genreName": "garage rock revival",
+      "positioning": {
+        "top": 8493,
+        "left": 358
+      },
+      "style": {
+        "color": "#c86722",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cb001a47c4a06f5e3d9cd986e60fabd388efacfb",
+        "title": "e.g. Black Rebel Motorcycle Club \"Beat the Devil's Tattoo\"",
+        "trackId": "61OOEzfcJvTLHhFiLZOGRN"
+      },
+      "elementId": "item1244",
+      "href": "https://everynoise.com/engenremap-garagerockrevival.html"
+    },
+    {
+      "genreName": "trash rock",
+      "positioning": {
+        "top": 9688,
+        "left": 327
+      },
+      "style": {
+        "color": "#da5a2d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f826e210efe6111f2b994cb445c35e90c133ffc4",
+        "title": "e.g. Las Aspiradoras \"Ni Rastro de Polvo\"",
+        "trackId": "62OjmFPzPgWizsKQ722M80"
+      },
+      "elementId": "item4616",
+      "href": "https://everynoise.com/engenremap-trashrock.html"
+    }
   ]
 }

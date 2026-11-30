@@ -15,9 +15,44 @@
   },
   "elementId": "item159",
   "href": "https://everynoise.com/artistprofile.html?id=6zuKZ8dwAsS828nS4xyZ9y",
-  "id": "6zuKZ8dwAsS828nS4xyZ9y",
+  "spotifyId": "6zuKZ8dwAsS828nS4xyZ9y",
+  "itunesId": null,
   "genres": [
-    "ccm",
-    "christianpop"
+    {
+      "genreName": "ccm",
+      "positioning": {
+        "top": 7174,
+        "left": 346
+      },
+      "style": {
+        "color": "#9d8a0d",
+        "fontSize": "111%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/54802293b470f01b099abe7dbd42284da5d3fc23",
+        "title": "e.g. Ryan Stevenson \"Amadeo (Still My God)\"",
+        "trackId": "7BhvOAA8kaGhd2dsa27XP8"
+      },
+      "elementId": "item124",
+      "href": "https://everynoise.com/engenremap-ccm.html"
+    },
+    {
+      "genreName": "christian pop",
+      "positioning": {
+        "top": 6704,
+        "left": 551
+      },
+      "style": {
+        "color": "#9b8f0f",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/40c8fd3ab34da056ad4b518fbc8850e2fc5c5801",
+        "title": "e.g. Branan Murphy \"Father\"",
+        "trackId": "6WOC0K8SGct3PSB2F8iQJP"
+      },
+      "elementId": "item1173",
+      "href": "https://everynoise.com/engenremap-christianpop.html"
+    }
   ]
 }

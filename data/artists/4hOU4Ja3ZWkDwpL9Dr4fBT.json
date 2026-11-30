@@ -15,9 +15,44 @@
   },
   "elementId": "item28",
   "href": "https://everynoise.com/artistprofile.html?id=4hOU4Ja3ZWkDwpL9Dr4fBT",
-  "id": "4hOU4Ja3ZWkDwpL9Dr4fBT",
+  "spotifyId": "4hOU4Ja3ZWkDwpL9Dr4fBT",
+  "itunesId": null,
   "genres": [
-    "pianoblues",
-    "swingrevival"
+    {
+      "genreName": "piano blues",
+      "positioning": {
+        "top": 18247,
+        "left": 913
+      },
+      "style": {
+        "color": "#66882e",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/874cb01616800577a04c7dcb97b41090443991cf",
+        "title": "e.g. Big Maceo \"Worried Life Blues\"",
+        "trackId": "75GGQpqQwXVnIK5UPKEveI"
+      },
+      "elementId": "item1496",
+      "href": "https://everynoise.com/engenremap-pianoblues.html"
+    },
+    {
+      "genreName": "swing revival",
+      "positioning": {
+        "top": 14490,
+        "left": 917
+      },
+      "style": {
+        "color": "#8b7d1d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5ff1590d4d2ed8b0ac098a97f119cb9f081a4f54",
+        "title": "e.g. Steve Lucky & The Rhumba Bums \"How Come\"",
+        "trackId": "3bY0gPh4oxJDqN6BZKJCGO"
+      },
+      "elementId": "item3225",
+      "href": "https://everynoise.com/engenremap-swingrevival.html"
+    }
   ]
 }

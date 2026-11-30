@@ -15,9 +15,44 @@
   },
   "elementId": "item139",
   "href": "https://everynoise.com/artistprofile.html?id=3POYQjWgOXYC7ES0roKu4Y",
-  "id": "3POYQjWgOXYC7ES0roKu4Y",
+  "spotifyId": "3POYQjWgOXYC7ES0roKu4Y",
+  "itunesId": null,
   "genres": [
-    "hammondorgan",
-    "easternblocgroove"
+    {
+      "genreName": "hammond organ",
+      "positioning": {
+        "top": 14662,
+        "left": 893
+      },
+      "style": {
+        "color": "#82877a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/99f2f8044d9d2391d598619e6f2a7b83ed995805",
+        "title": "e.g. Jimmy Smith \"Midnight Special - Remastered 2007/Rudy Van Gelder Edition\"",
+        "trackId": "6oWhUfePc5h9r5pfw7wvPN"
+      },
+      "elementId": "item3125",
+      "href": "https://everynoise.com/engenremap-hammondorgan.html"
+    },
+    {
+      "genreName": "eastern bloc groove",
+      "positioning": {
+        "top": 14291,
+        "left": 633
+      },
+      "style": {
+        "color": "#87843e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/35907b90336b4d815ee3b431286b4f91ee0d9e21",
+        "title": "e.g. Synkopy 61 \"Válka Je Vůl\"",
+        "trackId": "7eJGtxzWUgHSZ2zoJk8GJp"
+      },
+      "elementId": "item5559",
+      "href": "https://everynoise.com/engenremap-easternblocgroove.html"
+    }
   ]
 }

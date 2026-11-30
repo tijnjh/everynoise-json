@@ -15,9 +15,44 @@
   },
   "elementId": "item80",
   "href": "https://everynoise.com/artistprofile.html?id=5LS640DUuQoFagBK4JMHOM",
-  "id": "5LS640DUuQoFagBK4JMHOM",
+  "spotifyId": "5LS640DUuQoFagBK4JMHOM",
+  "itunesId": null,
   "genres": [
-    "mexicanmetal",
-    "hardrockmexicano"
+    {
+      "genreName": "mexican metal",
+      "positioning": {
+        "top": 8613,
+        "left": 251
+      },
+      "style": {
+        "color": "#dc5342",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/deb3c86c1f72f85a20f5b96b2308183492fcdaea",
+        "title": "e.g. Lethal Creation \"Oídos Sordos\"",
+        "trackId": "2O5p5Q5wxrzTD1MUePdeGL"
+      },
+      "elementId": "item2783",
+      "href": "https://everynoise.com/engenremap-mexicanmetal.html"
+    },
+    {
+      "genreName": "hard rock mexicano",
+      "positioning": {
+        "top": 6321,
+        "left": 337
+      },
+      "style": {
+        "color": "#c76e1a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e3bd72ba9d0df5868bd4e37fae660a1ec3916bb7",
+        "title": "e.g. Coda \"Aun\"",
+        "trackId": "1JTewgSxH7jQjolSwCn69u"
+      },
+      "elementId": "item4735",
+      "href": "https://everynoise.com/engenremap-hardrockmexicano.html"
+    }
   ]
 }

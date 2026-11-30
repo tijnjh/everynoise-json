@@ -15,9 +15,44 @@
   },
   "elementId": "item16",
   "href": "https://everynoise.com/artistprofile.html?id=6YyA5ux5SvDHlCS5b7kAg4",
-  "id": "6YyA5ux5SvDHlCS5b7kAg4",
+  "spotifyId": "6YyA5ux5SvDHlCS5b7kAg4",
+  "itunesId": null,
   "genres": [
-    "ramonescore",
-    "diypoppunk"
+    {
+      "genreName": "ramonescore",
+      "positioning": {
+        "top": 5455,
+        "left": 294
+      },
+      "style": {
+        "color": "#e45819",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/21d8831f9399fde4a542a907303d124eeb5c63fe",
+        "title": "e.g. The Mugwumps \"Love Is Out\"",
+        "trackId": "0Kus8w8HvjYPQN5Cqemfr6"
+      },
+      "elementId": "item3585",
+      "href": "https://everynoise.com/engenremap-ramonescore.html"
+    },
+    {
+      "genreName": "diy pop punk",
+      "positioning": {
+        "top": 6309,
+        "left": 327
+      },
+      "style": {
+        "color": "#de5a19",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/53c51394e935e25d0ae7d04de7adb90d8638e6a9",
+        "title": "e.g. Jagger Holly \"Automatic\"",
+        "trackId": "5nfExA4ImHba4OtrsGOx1z"
+      },
+      "elementId": "item5409",
+      "href": "https://everynoise.com/engenremap-diypoppunk.html"
+    }
   ]
 }

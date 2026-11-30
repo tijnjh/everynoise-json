@@ -15,9 +15,44 @@
   },
   "elementId": "item211",
   "href": "https://everynoise.com/artistprofile.html?id=2Ruz18KUgVaQXSbc6mqdOn",
-  "id": "2Ruz18KUgVaQXSbc6mqdOn",
+  "spotifyId": "2Ruz18KUgVaQXSbc6mqdOn",
+  "itunesId": null,
   "genres": [
-    "techhouse",
-    "electronicaperuana"
+    {
+      "genreName": "tech house",
+      "positioning": {
+        "top": 555,
+        "left": 1347
+      },
+      "style": {
+        "color": "#d47b9b",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0113b58da8f8013fcf266f86819c2ac73e9b17be",
+        "title": "e.g. Deeper Purpose \"Up N' Down (feat. JmNPR)\"",
+        "trackId": "0XT1NN2f0Zb3vjW4Z46Bmi"
+      },
+      "elementId": "item408",
+      "href": "https://everynoise.com/engenremap-techhouse.html"
+    },
+    {
+      "genreName": "electronica peruana",
+      "positioning": {
+        "top": 921,
+        "left": 1364
+      },
+      "style": {
+        "color": "#c288a6",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/eb5be87cc549a161937c0a2cb6d4efc1763c90d6",
+        "title": "e.g. Dengue Dengue Dengue \"Serpiente Dorada\"",
+        "trackId": "1lAwqRBdQOnGltiX0oNm9I"
+      },
+      "elementId": "item4522",
+      "href": "https://everynoise.com/engenremap-electronicaperuana.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item34",
   "href": "https://everynoise.com/artistprofile.html?id=2e02wACgnPCZ1lPeQEUCom",
-  "id": "2e02wACgnPCZ1lPeQEUCom",
+  "spotifyId": "2e02wACgnPCZ1lPeQEUCom",
+  "itunesId": null,
   "genres": [
-    "countryblues",
-    "dutchblues"
+    {
+      "genreName": "country blues",
+      "positioning": {
+        "top": 20193,
+        "left": 1092
+      },
+      "style": {
+        "color": "#4d9226",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/515b6e0a268fa4ee926cfaae1190f4a80e6a1910",
+        "title": "e.g. Mance Lipscomb \"Sugar Babe\"",
+        "trackId": "4Er5rZBXn4DHdSRpnyLgRb"
+      },
+      "elementId": "item2066",
+      "href": "https://everynoise.com/engenremap-countryblues.html"
+    },
+    {
+      "genreName": "dutch blues",
+      "positioning": {
+        "top": 12474,
+        "left": 593
+      },
+      "style": {
+        "color": "#978221",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5b096c6ff67cd122fdca06e9a8a50869f9dcc337",
+        "title": "e.g. Cuby & The Blizzards \"Window Of My Eyes - From \"The American\" Soundtrack\"",
+        "trackId": "5sTFozFnwuXbWyw0Qaj4LX"
+      },
+      "elementId": "item4208",
+      "href": "https://everynoise.com/engenremap-dutchblues.html"
+    }
   ]
 }

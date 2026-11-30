@@ -15,9 +15,44 @@
   },
   "elementId": "item48",
   "href": "https://everynoise.com/artistprofile.html?id=4jvWz4nWHydlBAWu1wIbvm",
-  "id": "4jvWz4nWHydlBAWu1wIbvm",
+  "spotifyId": "4jvWz4nWHydlBAWu1wIbvm",
+  "itunesId": null,
   "genres": [
-    "truckdrivingcountry",
-    "classicnzcountry"
+    {
+      "genreName": "truck-driving country",
+      "positioning": {
+        "top": 13761,
+        "left": 883
+      },
+      "style": {
+        "color": "#7b8813",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8a9d5ea2a483015a463eb3ad3a960f28c5afda10",
+        "title": "e.g. Dave Dudley \"Six Days on the Road\"",
+        "trackId": "1tswBQlL2Bklbb82GHxKoW"
+      },
+      "elementId": "item3485",
+      "href": "https://everynoise.com/engenremap-truckdrivingcountry.html"
+    },
+    {
+      "genreName": "classic nz country",
+      "positioning": {
+        "top": 15461,
+        "left": 763
+      },
+      "style": {
+        "color": "#5f962b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/59112c62a5e44cd3f494f119ea513196e22354c6",
+        "title": "e.g. Brendan Dugan \"Honky Tonk Heroes\"",
+        "trackId": "5Xe3gbV5iyE6HSDUhe0luD"
+      },
+      "elementId": "item5795",
+      "href": "https://everynoise.com/engenremap-classicnzcountry.html"
+    }
   ]
 }

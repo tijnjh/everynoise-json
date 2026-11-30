@@ -15,9 +15,44 @@
   },
   "elementId": "item8",
   "href": "https://everynoise.com/artistprofile.html?id=3MyFDtqB80WZvbtCZRsekM",
-  "id": "3MyFDtqB80WZvbtCZRsekM",
+  "spotifyId": "3MyFDtqB80WZvbtCZRsekM",
+  "itunesId": null,
   "genres": [
-    "tropicalhouse",
-    "minimaltechhouse"
+    {
+      "genreName": "tropical house",
+      "positioning": {
+        "top": 3569,
+        "left": 864
+      },
+      "style": {
+        "color": "#b2911b",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/de865e819c2ba4d4e2dbf04f505fe5a5c75dc99c",
+        "title": "e.g. FPXL \"Hold On To The Night\"",
+        "trackId": "2Ou5bIxrNTwNFrwfNaOr3R"
+      },
+      "elementId": "item158",
+      "href": "https://everynoise.com/engenremap-tropicalhouse.html"
+    },
+    {
+      "genreName": "minimal tech house",
+      "positioning": {
+        "top": 726,
+        "left": 1365
+      },
+      "style": {
+        "color": "#ad90c6",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0cf0b75ae7b2e89c1fec13ec9d40207b012fdd30",
+        "title": "e.g. Burnski \"Pacific\"",
+        "trackId": "1LZthX8JbKcffC5QYhHtMd"
+      },
+      "elementId": "item1390",
+      "href": "https://everynoise.com/engenremap-minimaltechhouse.html"
+    }
   ]
 }

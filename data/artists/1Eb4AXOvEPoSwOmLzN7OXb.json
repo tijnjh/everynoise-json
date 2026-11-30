@@ -15,9 +15,44 @@
   },
   "elementId": "item10",
   "href": "https://everynoise.com/artistprofile.html?id=1Eb4AXOvEPoSwOmLzN7OXb",
-  "id": "1Eb4AXOvEPoSwOmLzN7OXb",
+  "spotifyId": "1Eb4AXOvEPoSwOmLzN7OXb",
+  "itunesId": null,
   "genres": [
-    "musicaoccitana",
-    "balfolk"
+    {
+      "genreName": "musica occitana",
+      "positioning": {
+        "top": 11366,
+        "left": 810
+      },
+      "style": {
+        "color": "#91880d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7adae4fefe121d6b09883262e653ee0f90b0c8df",
+        "title": "e.g. La Talvera \"Lo meu país\"",
+        "trackId": "6Kw7dmfWtu8JzxUq4WcumJ"
+      },
+      "elementId": "item4213",
+      "href": "https://everynoise.com/engenremap-musicaoccitana.html"
+    },
+    {
+      "genreName": "balfolk",
+      "positioning": {
+        "top": 14562,
+        "left": 547
+      },
+      "style": {
+        "color": "#749b39",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5a91bcaab58b9580a8a207a380caf96df641b09a",
+        "title": "e.g. Kv Express \"Poedelkes bourrée\"",
+        "trackId": "26loVAdGRMlKu7JtyOkreW"
+      },
+      "elementId": "item4550",
+      "href": "https://everynoise.com/engenremap-balfolk.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item84",
   "href": "https://everynoise.com/artistprofile.html?id=4iXaV8MoL2JmP9yhsPYv0Q",
-  "id": "4iXaV8MoL2JmP9yhsPYv0Q",
+  "spotifyId": "4iXaV8MoL2JmP9yhsPYv0Q",
+  "itunesId": null,
   "genres": [
-    "trapargentino",
-    "raplatina"
+    {
+      "genreName": "trap argentino",
+      "positioning": {
+        "top": 6336,
+        "left": 1103
+      },
+      "style": {
+        "color": "#9c9707",
+        "fontSize": "113%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f2c1a85ee07437b3f29905e5975608608de617c6",
+        "title": "e.g. Bhavi \"AEROBICO REMIX\"",
+        "trackId": "4I9WKQdCuHMzQSFpP1k6Tu"
+      },
+      "elementId": "item86",
+      "href": "https://everynoise.com/engenremap-trapargentino.html"
+    },
+    {
+      "genreName": "rap latina",
+      "positioning": {
+        "top": 5401,
+        "left": 1148
+      },
+      "style": {
+        "color": "#ad8f06",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b58e83d7ff00c1f727481d953d9edc5ae0e7ab56",
+        "title": "e.g. Sara Hebe \"Tuve que quemar\"",
+        "trackId": "0FT8y5P1ju2dsFMaM3XtMd"
+      },
+      "elementId": "item336",
+      "href": "https://everynoise.com/engenremap-raplatina.html"
+    }
   ]
 }

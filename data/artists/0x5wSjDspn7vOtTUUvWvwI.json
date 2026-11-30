@@ -15,10 +15,62 @@
   },
   "elementId": "item105",
   "href": "https://everynoise.com/artistprofile.html?id=0x5wSjDspn7vOtTUUvWvwI",
-  "id": "0x5wSjDspn7vOtTUUvWvwI",
+  "spotifyId": "0x5wSjDspn7vOtTUUvWvwI",
+  "itunesId": 724648656,
   "genres": [
-    "hardcore",
-    "straightedge",
-    "bostonhardcore"
+    {
+      "genreName": "hardcore",
+      "positioning": {
+        "top": 10415,
+        "left": 321
+      },
+      "style": {
+        "color": "#e64c27",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3cd3b82459d53d1453688bdeb1cdc714c956227f",
+        "title": "e.g. Warzone \"Always - A Friend For Life\"",
+        "trackId": "4eKXxBigaMftkFQQphl1eO"
+      },
+      "elementId": "item2033",
+      "href": "https://everynoise.com/engenremap-hardcore.html"
+    },
+    {
+      "genreName": "straight edge",
+      "positioning": {
+        "top": 11088,
+        "left": 277
+      },
+      "style": {
+        "color": "#e44c2a",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4fa89fd96b168b1b4ac97f809b38b3e774fcd75d",
+        "title": "e.g. Ten Yard Fight \"The Only Way\"",
+        "trackId": "5JulWUBhN6WFpF2fyM1Pyq"
+      },
+      "elementId": "item2614",
+      "href": "https://everynoise.com/engenremap-straightedge.html"
+    },
+    {
+      "genreName": "boston hardcore",
+      "positioning": {
+        "top": 11259,
+        "left": 236
+      },
+      "style": {
+        "color": "#e4463b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5bd9eb059efef7ca14791e4355d7412c8c8a533f",
+        "title": "e.g. Righteous Jams \"Rage Of Discipline\"",
+        "trackId": "1JyOc1xM18KAiHUYBPUo3N"
+      },
+      "elementId": "item3646",
+      "href": "https://everynoise.com/engenremap-bostonhardcore.html"
+    }
   ]
 }

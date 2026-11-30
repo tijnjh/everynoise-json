@@ -15,9 +15,44 @@
   },
   "elementId": "item5",
   "href": "https://everynoise.com/artistprofile.html?id=3VHAySZQPlfGlNLslzXYpN",
-  "id": "3VHAySZQPlfGlNLslzXYpN",
+  "spotifyId": "3VHAySZQPlfGlNLslzXYpN",
+  "itunesId": null,
   "genres": [
-    "rbenespanol",
-    "raplatina"
+    {
+      "genreName": "r&b en espanol",
+      "positioning": {
+        "top": 5718,
+        "left": 1073
+      },
+      "style": {
+        "color": "#9c9607",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2af7375deca4e01a75e489b1c836be677d1f673e",
+        "title": "e.g. Jesse Baez \"Malibú\"",
+        "trackId": "4GR2VDGNBpGyE4wZy0VTSj"
+      },
+      "elementId": "item294",
+      "href": "https://everynoise.com/engenremap-rbenespanol.html"
+    },
+    {
+      "genreName": "rap latina",
+      "positioning": {
+        "top": 5401,
+        "left": 1148
+      },
+      "style": {
+        "color": "#ad8f06",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b58e83d7ff00c1f727481d953d9edc5ae0e7ab56",
+        "title": "e.g. Sara Hebe \"Tuve que quemar\"",
+        "trackId": "0FT8y5P1ju2dsFMaM3XtMd"
+      },
+      "elementId": "item336",
+      "href": "https://everynoise.com/engenremap-raplatina.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item98",
   "href": "https://everynoise.com/artistprofile.html?id=4BrSvpXSgT02JhhNULggJk",
-  "id": "4BrSvpXSgT02JhhNULggJk",
+  "spotifyId": "4BrSvpXSgT02JhhNULggJk",
+  "itunesId": 1441897617,
   "genres": [
-    "experimentalpop",
-    "glitchpop"
+    {
+      "genreName": "experimental pop",
+      "positioning": {
+        "top": 11609,
+        "left": 535
+      },
+      "style": {
+        "color": "#90855b",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c81e893da972563a6a02572781f3d35fbdb8b92e",
+        "title": "e.g. U.S. Girls \"L-Over\"",
+        "trackId": "1bmI4c3p9OxjLrSrorcVUr"
+      },
+      "elementId": "item687",
+      "href": "https://everynoise.com/engenremap-experimentalpop.html"
+    },
+    {
+      "genreName": "glitch pop",
+      "positioning": {
+        "top": 7694,
+        "left": 760
+      },
+      "style": {
+        "color": "#90887c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0141d7ee8f2e1685af402b6d8aba8d54f50b190a",
+        "title": "e.g. Thom Yorke \"Hearing Damage\"",
+        "trackId": "1fTtPH0xGwFOXM5VlkxOX1"
+      },
+      "elementId": "item3107",
+      "href": "https://everynoise.com/engenremap-glitchpop.html"
+    }
   ]
 }

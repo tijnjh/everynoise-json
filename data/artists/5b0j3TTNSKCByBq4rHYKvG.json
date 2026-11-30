@@ -15,9 +15,44 @@
   },
   "elementId": "item9",
   "href": "https://everynoise.com/artistprofile.html?id=5b0j3TTNSKCByBq4rHYKvG",
-  "id": "5b0j3TTNSKCByBq4rHYKvG",
+  "spotifyId": "5b0j3TTNSKCByBq4rHYKvG",
+  "itunesId": null,
   "genres": [
-    "aestheticrap",
-    "sadlofi"
+    {
+      "genreName": "aesthetic rap",
+      "positioning": {
+        "top": 5088,
+        "left": 1011
+      },
+      "style": {
+        "color": "#919610",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3a84cf7f0af712b08271570139902232de3a018f",
+        "title": "e.g. Pay4n \"nobody on my line (solo)\"",
+        "trackId": "3DNCVTLoayr41yoZqWIxOI"
+      },
+      "elementId": "item361",
+      "href": "https://everynoise.com/engenremap-aestheticrap.html"
+    },
+    {
+      "genreName": "sad lo-fi",
+      "positioning": {
+        "top": 10894,
+        "left": 975
+      },
+      "style": {
+        "color": "#639d3a",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ea498629b7ae53b5610619c5ab3f902ab7078da4",
+        "title": "e.g. itssvd \"Losing Interest\"",
+        "trackId": "55XrFge2dEZwYzNl128DwN"
+      },
+      "elementId": "item394",
+      "href": "https://everynoise.com/engenremap-sadlofi.html"
+    }
   ]
 }

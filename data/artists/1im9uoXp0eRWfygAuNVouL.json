@@ -15,10 +15,62 @@
   },
   "elementId": "item83",
   "href": "https://everynoise.com/artistprofile.html?id=1im9uoXp0eRWfygAuNVouL",
-  "id": "1im9uoXp0eRWfygAuNVouL",
+  "spotifyId": "1im9uoXp0eRWfygAuNVouL",
+  "itunesId": null,
   "genres": [
-    "animescore",
-    "shamisen",
-    "japanesetraditional"
+    {
+      "genreName": "anime score",
+      "positioning": {
+        "top": 14733,
+        "left": 454
+      },
+      "style": {
+        "color": "#509ab6",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/82ab4ee41c4ca181d96bcaac1d78ec8d8acc4ba1",
+        "title": "e.g. Katsu Hoshi \"Safflower - Piano Version\"",
+        "trackId": "6TYRnUhbIi830ERWtGKbSy"
+      },
+      "elementId": "item537",
+      "href": "https://everynoise.com/engenremap-animescore.html"
+    },
+    {
+      "genreName": "shamisen",
+      "positioning": {
+        "top": 13770,
+        "left": 1108
+      },
+      "style": {
+        "color": "#7a9298",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e8a8f35a42e14438d22680852ddd509037b64cdc",
+        "title": "e.g. Shinobu Kawashima \"弾-DAN-\"",
+        "trackId": "6PmdE9jNKCVELbdX4yqkRo"
+      },
+      "elementId": "item4167",
+      "href": "https://everynoise.com/engenremap-shamisen.html"
+    },
+    {
+      "genreName": "japanese traditional",
+      "positioning": {
+        "top": 19182,
+        "left": 354
+      },
+      "style": {
+        "color": "#219ac7",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/67b8699ca44b3e411e49a880a77918a6ae1e8332",
+        "title": "e.g. Aiko Hasegawa \"The Moment of Spring: Part II\"",
+        "trackId": "0vLIj5OEcgdSv6zUxOuX4O"
+      },
+      "elementId": "item4181",
+      "href": "https://everynoise.com/engenremap-japanesetraditional.html"
+    }
   ]
 }

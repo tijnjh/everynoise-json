@@ -15,11 +15,80 @@
   },
   "elementId": "item53",
   "href": "https://everynoise.com/artistprofile.html?id=4KnXMlHb6c0xiwsmFMv1Pw",
-  "id": "4KnXMlHb6c0xiwsmFMv1Pw",
+  "spotifyId": "4KnXMlHb6c0xiwsmFMv1Pw",
+  "itunesId": null,
   "genres": [
-    "acousmatic",
-    "turkishexperimental",
-    "musiqueconcrete",
-    "electroacousticcomposition"
+    {
+      "genreName": "acousmatic",
+      "positioning": {
+        "top": 19784,
+        "left": 456
+      },
+      "style": {
+        "color": "#3d7e7f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8dfaf59c06e6a963b9b625c36f9947d97c33c617",
+        "title": "e.g. Laurie Spiegel \"The Unquestioned Answer\"",
+        "trackId": "2Xi2uBeFHI8zs5spiNmyqg"
+      },
+      "elementId": "item4676",
+      "href": "https://everynoise.com/engenremap-acousmatic.html"
+    },
+    {
+      "genreName": "turkish experimental",
+      "positioning": {
+        "top": 13404,
+        "left": 378
+      },
+      "style": {
+        "color": "#74849e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/21f4483a14173cfbb87d128fe2e966669b3aa597",
+        "title": "e.g. Replikas \"Yaş Elli\"",
+        "trackId": "3XZTWkCxAQ108WKEs1A4eU"
+      },
+      "elementId": "item5485",
+      "href": "https://everynoise.com/engenremap-turkishexperimental.html"
+    },
+    {
+      "genreName": "musique concrete",
+      "positioning": {
+        "top": 19521,
+        "left": 425
+      },
+      "style": {
+        "color": "#43767b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/af16d538bad6b366ec21a609121156a6a091b498",
+        "title": "e.g. Pierre Henry \"Messe pour le temps présent: 2. Psyché rock\"",
+        "trackId": "1SeFJKXiXP8o374gDUylL9"
+      },
+      "elementId": "item5594",
+      "href": "https://everynoise.com/engenremap-musiqueconcrete.html"
+    },
+    {
+      "genreName": "electroacoustic composition",
+      "positioning": {
+        "top": 18469,
+        "left": 374
+      },
+      "style": {
+        "color": "#516777",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e7f859c4d9fbd40e62b488ae4530a32fe118bd64",
+        "title": "e.g. Daphne Oram \"Rotolock\"",
+        "trackId": "6UAaByvqqfvzVVLBbsj6MC"
+      },
+      "elementId": "item5868",
+      "href": "https://everynoise.com/engenremap-electroacousticcomposition.html"
+    }
   ]
 }

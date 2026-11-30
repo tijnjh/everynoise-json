@@ -15,9 +15,44 @@
   },
   "elementId": "item19",
   "href": "https://everynoise.com/artistprofile.html?id=2V8WfIoklQj7vVwuRHy7kt",
-  "id": "2V8WfIoklQj7vVwuRHy7kt",
+  "spotifyId": "2V8WfIoklQj7vVwuRHy7kt",
+  "itunesId": 252760840,
   "genres": [
-    "musicaantigua",
-    "recorder"
+    {
+      "genreName": "musica antigua",
+      "positioning": {
+        "top": 20439,
+        "left": 515
+      },
+      "style": {
+        "color": "#2aa460",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8895875cfdb887fbe3573e3976daeca8fe099f02",
+        "title": "e.g. Jordi Savall \"Mozart : Requiem K. 626 - Lacrimosa\"",
+        "trackId": "3hj6jHDmZfoQdukMi6bWF6"
+      },
+      "elementId": "item4590",
+      "href": "https://everynoise.com/engenremap-musicaantigua.html"
+    },
+    {
+      "genreName": "recorder",
+      "positioning": {
+        "top": 20164,
+        "left": 456
+      },
+      "style": {
+        "color": "#25a96e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/83c6a629e4fe80ae86fa3456a3d4b3caf92ea8b9",
+        "title": "e.g. Dan Laurin \"Recorder Concerto in C Major, TWV 51:C1: IV. Tempo di Minuet\"",
+        "trackId": "7J1GLXjM0LAW3MMG0wEMFi"
+      },
+      "elementId": "item5881",
+      "href": "https://everynoise.com/engenremap-recorder.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item123",
   "href": "https://everynoise.com/artistprofile.html?id=00oR5nYTpquGp8gOUcXw5P",
-  "id": "00oR5nYTpquGp8gOUcXw5P",
+  "spotifyId": "00oR5nYTpquGp8gOUcXw5P",
+  "itunesId": null,
   "genres": [
-    "sambamoderno",
-    "musicapotiguar"
+    {
+      "genreName": "samba moderno",
+      "positioning": {
+        "top": 12909,
+        "left": 881
+      },
+      "style": {
+        "color": "#a38402",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0df9c5e99f348554977e70ca6a6e11cf32b1fbda",
+        "title": "e.g. Inácio Rios \"Formando Par\"",
+        "trackId": "5ZePeL1ugBJfZgwfhLR9F2"
+      },
+      "elementId": "item1362",
+      "href": "https://everynoise.com/engenremap-sambamoderno.html"
+    },
+    {
+      "genreName": "musica potiguar",
+      "positioning": {
+        "top": 11292,
+        "left": 872
+      },
+      "style": {
+        "color": "#8c920e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/de9b1a209eb5fe0251c975a08d3a2ceae52735b1",
+        "title": "e.g. Simona Talma \"Quase Sem Querer - The Voice Brasil\"",
+        "trackId": "6BzFJbjBCNhxtJPXf7fi2L"
+      },
+      "elementId": "item4131",
+      "href": "https://everynoise.com/engenremap-musicapotiguar.html"
+    }
   ]
 }

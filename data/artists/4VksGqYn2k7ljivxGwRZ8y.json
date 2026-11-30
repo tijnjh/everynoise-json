@@ -15,10 +15,62 @@
   },
   "elementId": "item43",
   "href": "https://everynoise.com/artistprofile.html?id=4VksGqYn2k7ljivxGwRZ8y",
-  "id": "4VksGqYn2k7ljivxGwRZ8y",
+  "spotifyId": "4VksGqYn2k7ljivxGwRZ8y",
+  "itunesId": 60846544,
   "genres": [
-    "jazzguitar",
-    "ecmstylejazz",
-    "experimentalguitar"
+    {
+      "genreName": "jazz guitar",
+      "positioning": {
+        "top": 18644,
+        "left": 1009
+      },
+      "style": {
+        "color": "#52978b",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f5d819b6688ed2884408aec2b5e53ff37b75b3f4",
+        "title": "e.g. George Van Eps \"Cheek To Cheek\"",
+        "trackId": "2LVOU6LzhwTwEnwsGWEy7B"
+      },
+      "elementId": "item1105",
+      "href": "https://everynoise.com/engenremap-jazzguitar.html"
+    },
+    {
+      "genreName": "ecm-style jazz",
+      "positioning": {
+        "top": 18995,
+        "left": 593
+      },
+      "style": {
+        "color": "#3f9a9d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/825a66bbc4981b589c6a54d72730eb4efb3d3047",
+        "title": "e.g. Ralph Towner \"Father Time\"",
+        "trackId": "4GuzBvxkGq1MHaeYVWO7dL"
+      },
+      "elementId": "item1859",
+      "href": "https://everynoise.com/engenremap-ecmstylejazz.html"
+    },
+    {
+      "genreName": "experimental guitar",
+      "positioning": {
+        "top": 17271,
+        "left": 540
+      },
+      "style": {
+        "color": "#5c8ba9",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cd0a00181162eb89a364e7e39d9a9ff2efd622d8",
+        "title": "e.g. Loren Connors \"Now Who Are These Guys?\"",
+        "trackId": "6DBGn5MePqP07MppK1s8Vo"
+      },
+      "elementId": "item4111",
+      "href": "https://everynoise.com/engenremap-experimentalguitar.html"
+    }
   ]
 }

@@ -15,11 +15,80 @@
   },
   "elementId": "item48",
   "href": "https://everynoise.com/artistprofile.html?id=4YuN1boMv1LQmVgV9prSs8",
-  "id": "4YuN1boMv1LQmVgV9prSs8",
+  "spotifyId": "4YuN1boMv1LQmVgV9prSs8",
+  "itunesId": null,
   "genres": [
-    "brazilianjazz",
-    "sambajazz",
-    "jazztrombone",
-    "trombonebrasileiro"
+    {
+      "genreName": "brazilian jazz",
+      "positioning": {
+        "top": 17370,
+        "left": 851
+      },
+      "style": {
+        "color": "#5b9951",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ed6214dc6473707fb9c71788958157b88d0c03c5",
+        "title": "e.g. Zimbo Trio \"Que Maravilha / Chove Chuva\"",
+        "trackId": "39JDxc2pA6pBI9HAnL3pht"
+      },
+      "elementId": "item1102",
+      "href": "https://everynoise.com/engenremap-brazilianjazz.html"
+    },
+    {
+      "genreName": "samba-jazz",
+      "positioning": {
+        "top": 18819,
+        "left": 856
+      },
+      "style": {
+        "color": "#519a68",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a19d55f3cab01548d0eed6593920764c36cd73e3",
+        "title": "e.g. Milton Banana Trio \"Cidade Vazia\"",
+        "trackId": "6IY2P99JNJXMYEPCEUoXRy"
+      },
+      "elementId": "item1618",
+      "href": "https://everynoise.com/engenremap-sambajazz.html"
+    },
+    {
+      "genreName": "jazz trombone",
+      "positioning": {
+        "top": 19428,
+        "left": 858
+      },
+      "style": {
+        "color": "#568470",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/685ddc9feeb44ba686a56e8293dd4851368ff39b",
+        "title": "e.g. Frank Rosolino \"Autumn Leaves\"",
+        "trackId": "2Es56C4pQg3pDyVoh6Ujkq"
+      },
+      "elementId": "item2708",
+      "href": "https://everynoise.com/engenremap-jazztrombone.html"
+    },
+    {
+      "genreName": "trombone brasileiro",
+      "positioning": {
+        "top": 16039,
+        "left": 971
+      },
+      "style": {
+        "color": "#77919c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0422fe416dea294708dbab80e7818b3066ed2d44",
+        "title": "e.g. Raul De Souza \"Ilha do Mel\"",
+        "trackId": "2ZhFj4NWqDgfnIpYs2COxC"
+      },
+      "elementId": "item5860",
+      "href": "https://everynoise.com/engenremap-trombonebrasileiro.html"
+    }
   ]
 }

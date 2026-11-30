@@ -15,9 +15,44 @@
   },
   "elementId": "item25",
   "href": "https://everynoise.com/artistprofile.html?id=1boNniXDmCKAEnAmyqQWdq",
-  "id": "1boNniXDmCKAEnAmyqQWdq",
+  "spotifyId": "1boNniXDmCKAEnAmyqQWdq",
+  "itunesId": 291897929,
   "genres": [
-    "welshmetal",
-    "britishpowermetal"
+    {
+      "genreName": "welsh metal",
+      "positioning": {
+        "top": 7310,
+        "left": 240
+      },
+      "style": {
+        "color": "#d95b3a",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cbd4808277ab41fa02f6f90c2b0b9e3b0f15572a",
+        "title": "e.g. Skindred \"Nobody\"",
+        "trackId": "581mukhDjta60CCwpvnjL9"
+      },
+      "elementId": "item1700",
+      "href": "https://everynoise.com/engenremap-welshmetal.html"
+    },
+    {
+      "genreName": "british power metal",
+      "positioning": {
+        "top": 4688,
+        "left": 194
+      },
+      "style": {
+        "color": "#e3591b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5b55d3c860299f97ea1d78223858e7c00b9143c7",
+        "title": "e.g. Memories Of Old \"Some Day Soon\"",
+        "trackId": "0zxtp9x4mUurrcxZTZXPSg"
+      },
+      "elementId": "item2181",
+      "href": "https://everynoise.com/engenremap-britishpowermetal.html"
+    }
   ]
 }

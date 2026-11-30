@@ -15,10 +15,62 @@
   },
   "elementId": "item22",
   "href": "https://everynoise.com/artistprofile.html?id=4pFUriuYqqAmBCvqF9o6LW",
-  "id": "4pFUriuYqqAmBCvqF9o6LW",
+  "spotifyId": "4pFUriuYqqAmBCvqF9o6LW",
+  "itunesId": 649477558,
   "genres": [
-    "raplatina",
-    "argentineindie",
-    "rappolitico"
+    {
+      "genreName": "rap latina",
+      "positioning": {
+        "top": 5401,
+        "left": 1148
+      },
+      "style": {
+        "color": "#ad8f06",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b58e83d7ff00c1f727481d953d9edc5ae0e7ab56",
+        "title": "e.g. Sara Hebe \"Tuve que quemar\"",
+        "trackId": "0FT8y5P1ju2dsFMaM3XtMd"
+      },
+      "elementId": "item336",
+      "href": "https://everynoise.com/engenremap-raplatina.html"
+    },
+    {
+      "genreName": "argentine indie",
+      "positioning": {
+        "top": 9193,
+        "left": 655
+      },
+      "style": {
+        "color": "#968a2b",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cd242912b9b2e9bd7d247e6ffc2a78e8ac6207f0",
+        "title": "e.g. Los Besos \"Helados Verdes\"",
+        "trackId": "1RfqoUWIhPB7hCwMAC65CD"
+      },
+      "elementId": "item599",
+      "href": "https://everynoise.com/engenremap-argentineindie.html"
+    },
+    {
+      "genreName": "rap politico",
+      "positioning": {
+        "top": 12413,
+        "left": 1045
+      },
+      "style": {
+        "color": "#b87b09",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/81ef61df4144c658bb60edb8abed72756fd3cae7",
+        "title": "e.g. Los Chikos del Maiz \"Paraísos Artificiales\"",
+        "trackId": "4NRhgNtobQUhWQM0kOez7a"
+      },
+      "elementId": "item717",
+      "href": "https://everynoise.com/engenremap-rappolitico.html"
+    }
   ]
 }

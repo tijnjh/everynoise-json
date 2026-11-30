@@ -15,9 +15,44 @@
   },
   "elementId": "item55",
   "href": "https://everynoise.com/artistprofile.html?id=6TLywjDgcz3M1rTrX7ht5k",
-  "id": "6TLywjDgcz3M1rTrX7ht5k",
+  "spotifyId": "6TLywjDgcz3M1rTrX7ht5k",
+  "itunesId": null,
   "genres": [
-    "classicswedishpop",
-    "svenskprogg"
+    {
+      "genreName": "classic swedish pop",
+      "positioning": {
+        "top": 11193,
+        "left": 686
+      },
+      "style": {
+        "color": "#8f8809",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/82fd5159ca860623c820b252b2643087a4b4adf2",
+        "title": "e.g. Marie Fredriksson \"Ännu doftar kärlek\"",
+        "trackId": "2cvgUpzXjHLtoE6P8SccL6"
+      },
+      "elementId": "item538",
+      "href": "https://everynoise.com/engenremap-classicswedishpop.html"
+    },
+    {
+      "genreName": "svensk progg",
+      "positioning": {
+        "top": 14192,
+        "left": 724
+      },
+      "style": {
+        "color": "#858824",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/12ab05ae4ce34bedb4d6cdee6c5659843330f332",
+        "title": "e.g. Nynningen \"För full hals\"",
+        "trackId": "6uSE9eulNuUzTaNdJasByL"
+      },
+      "elementId": "item2986",
+      "href": "https://everynoise.com/engenremap-svenskprogg.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item27",
   "href": "https://everynoise.com/artistprofile.html?id=6ZX4eVTPQBJ7q0cIShOmKD",
-  "id": "6ZX4eVTPQBJ7q0cIShOmKD",
+  "spotifyId": "6ZX4eVTPQBJ7q0cIShOmKD",
+  "itunesId": null,
   "genres": [
-    "ambienttechno",
-    "dubtechno"
+    {
+      "genreName": "ambient techno",
+      "positioning": {
+        "top": 4997,
+        "left": 837
+      },
+      "style": {
+        "color": "#948bc4",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/abdd699d5a991f4c8080e1673af133aa6de3a29d",
+        "title": "e.g. Shed \"The Traveller\"",
+        "trackId": "3P5e77I40H0fzHFjJ9q7xJ"
+      },
+      "elementId": "item3305",
+      "href": "https://everynoise.com/engenremap-ambienttechno.html"
+    },
+    {
+      "genreName": "dub techno",
+      "positioning": {
+        "top": 2951,
+        "left": 1058
+      },
+      "style": {
+        "color": "#8c91d3",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5e3faa2f69b12e2171f065cbbf721b8da24758e3",
+        "title": "e.g. Fluxion \"Broadcast\"",
+        "trackId": "3Iu53XRWr4soEDlRPhki3b"
+      },
+      "elementId": "item3331",
+      "href": "https://everynoise.com/engenremap-dubtechno.html"
+    }
   ]
 }

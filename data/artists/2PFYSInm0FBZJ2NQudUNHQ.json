@@ -15,9 +15,44 @@
   },
   "elementId": "item119",
   "href": "https://everynoise.com/artistprofile.html?id=2PFYSInm0FBZJ2NQudUNHQ",
-  "id": "2PFYSInm0FBZJ2NQudUNHQ",
+  "spotifyId": "2PFYSInm0FBZJ2NQudUNHQ",
+  "itunesId": null,
   "genres": [
-    "norwegianpop",
-    "sami"
+    {
+      "genreName": "norwegian pop",
+      "positioning": {
+        "top": 8802,
+        "left": 624
+      },
+      "style": {
+        "color": "#8e9112",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e786a574eb5ba9cf3cf84a88b6024d19584b55eb",
+        "title": "e.g. Sondre Justad \"Ikke som de andre\"",
+        "trackId": "3lYlbSVfxrSDE7FwO5fzzI"
+      },
+      "elementId": "item502",
+      "href": "https://everynoise.com/engenremap-norwegianpop.html"
+    },
+    {
+      "genreName": "sami",
+      "positioning": {
+        "top": 13108,
+        "left": 568
+      },
+      "style": {
+        "color": "#6d9621",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/349a7e23ef0c78933a64311426b7049ae6c237a2",
+        "title": "e.g. Inger Marie Nilut \"Min duovdagat\"",
+        "trackId": "0J4uwk3YZjvBY3nsayJMCT"
+      },
+      "elementId": "item3684",
+      "href": "https://everynoise.com/engenremap-sami.html"
+    }
   ]
 }

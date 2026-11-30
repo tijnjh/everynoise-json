@@ -15,9 +15,44 @@
   },
   "elementId": "item43",
   "href": "https://everynoise.com/artistprofile.html?id=284fAcjDaBYlPBLZnQkZU0",
-  "id": "284fAcjDaBYlPBLZnQkZU0",
+  "spotifyId": "284fAcjDaBYlPBLZnQkZU0",
+  "itunesId": 18604101,
   "genres": [
-    "britishinvasion",
-    "rockandroll"
+    {
+      "genreName": "british invasion",
+      "positioning": {
+        "top": 12646,
+        "left": 642
+      },
+      "style": {
+        "color": "#987d20",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e9ef32f32f8ecd35001b0d4a9edcbf992330094e",
+        "title": "e.g. Billy J. Kramer \"Bad to Me\"",
+        "trackId": "5fSMV4bZ7qaSIdvUMlxDpR"
+      },
+      "elementId": "item184",
+      "href": "https://everynoise.com/engenremap-britishinvasion.html"
+    },
+    {
+      "genreName": "rock-and-roll",
+      "positioning": {
+        "top": 15435,
+        "left": 739
+      },
+      "style": {
+        "color": "#84800e",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9ec42ccff69fddc168527bbb16e7aebf2d4e3476",
+        "title": "e.g. The Big Bopper \"Chantilly Lace\"",
+        "trackId": "07GtDOCxmye5KDWsTSACPk"
+      },
+      "elementId": "item230",
+      "href": "https://everynoise.com/engenremap-rockandroll.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item33",
   "href": "https://everynoise.com/artistprofile.html?id=3Xy9NaVDeAgSxBwXqXu7J0",
-  "id": "3Xy9NaVDeAgSxBwXqXu7J0",
+  "spotifyId": "3Xy9NaVDeAgSxBwXqXu7J0",
+  "itunesId": null,
   "genres": [
-    "traditionalenglishfolk",
-    "cornwallindie"
+    {
+      "genreName": "traditional english folk",
+      "positioning": {
+        "top": 17955,
+        "left": 781
+      },
+      "style": {
+        "color": "#47a114",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/de387b2253dd3dd07d23d4a98e5d9abd0e361ffa",
+        "title": "e.g. Fay Hield \"Hare Spell\"",
+        "trackId": "6T4z6YNlwJVyBHyO4HXYap"
+      },
+      "elementId": "item4531",
+      "href": "https://everynoise.com/engenremap-traditionalenglishfolk.html"
+    },
+    {
+      "genreName": "cornwall indie",
+      "positioning": {
+        "top": 11392,
+        "left": 460
+      },
+      "style": {
+        "color": "#958525",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/90449d7fa16bf4ab60ddf1e35e25b8a5dd2c39d5",
+        "title": "e.g. Milo Gore \"Green Eyes\"",
+        "trackId": "7ulZ4PGCrXyUaPuYeRmkyd"
+      },
+      "elementId": "item4619",
+      "href": "https://everynoise.com/engenremap-cornwallindie.html"
+    }
   ]
 }

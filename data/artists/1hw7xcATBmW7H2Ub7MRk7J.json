@@ -15,9 +15,44 @@
   },
   "elementId": "item32",
   "href": "https://everynoise.com/artistprofile.html?id=1hw7xcATBmW7H2Ub7MRk7J",
-  "id": "1hw7xcATBmW7H2Ub7MRk7J",
+  "spotifyId": "1hw7xcATBmW7H2Ub7MRk7J",
+  "itunesId": 260890560,
   "genres": [
-    "horrorpunk",
-    "psychobilly"
+    {
+      "genreName": "horror punk",
+      "positioning": {
+        "top": 8407,
+        "left": 298
+      },
+      "style": {
+        "color": "#d6551a",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/09f11f4c08ddcf986bef4d06e5f8a858ff1183fc",
+        "title": "e.g. Argyle Goolsby \"Mister Babadook\"",
+        "trackId": "7ifRspA2feHDTe8dToJ9cK"
+      },
+      "elementId": "item1498",
+      "href": "https://everynoise.com/engenremap-horrorpunk.html"
+    },
+    {
+      "genreName": "psychobilly",
+      "positioning": {
+        "top": 9206,
+        "left": 429
+      },
+      "style": {
+        "color": "#db5324",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c39f248d83d9615d5fdddf783efbe95d38618c48",
+        "title": "e.g. The Quakes \"Paint it black\"",
+        "trackId": "331SBcTVAaP8zeQ7zX1wBw"
+      },
+      "elementId": "item2064",
+      "href": "https://everynoise.com/engenremap-psychobilly.html"
+    }
   ]
 }

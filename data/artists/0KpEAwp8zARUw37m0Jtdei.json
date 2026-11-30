@@ -15,9 +15,44 @@
   },
   "elementId": "item12",
   "href": "https://everynoise.com/artistprofile.html?id=0KpEAwp8zARUw37m0Jtdei",
-  "id": "0KpEAwp8zARUw37m0Jtdei",
+  "spotifyId": "0KpEAwp8zARUw37m0Jtdei",
+  "itunesId": null,
   "genres": [
-    "westernswing",
-    "traditionalcountry"
+    {
+      "genreName": "western swing",
+      "positioning": {
+        "top": 17278,
+        "left": 911
+      },
+      "style": {
+        "color": "#5d8f14",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a0122b69f9302121300460ee814cbc6d04878981",
+        "title": "e.g. Bob Wills & His Texas Playboys \"Bubbles In My Beer\"",
+        "trackId": "1F3mSC4XyYA7h7xlo85bjt"
+      },
+      "elementId": "item1939",
+      "href": "https://everynoise.com/engenremap-westernswing.html"
+    },
+    {
+      "genreName": "traditional country",
+      "positioning": {
+        "top": 17926,
+        "left": 901
+      },
+      "style": {
+        "color": "#539411",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e65d9d027f74707829b248443bc657a716b232ef",
+        "title": "e.g. Roy Acuff \"Wabash Cannonball\"",
+        "trackId": "5RKPe1oN9lGayUCKn00fYi"
+      },
+      "elementId": "item1961",
+      "href": "https://everynoise.com/engenremap-traditionalcountry.html"
+    }
   ]
 }

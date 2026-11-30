@@ -15,9 +15,44 @@
   },
   "elementId": "item4",
   "href": "https://everynoise.com/artistprofile.html?id=3Ukh6LMN2U82RqwlaDA5sd",
-  "id": "3Ukh6LMN2U82RqwlaDA5sd",
+  "spotifyId": "3Ukh6LMN2U82RqwlaDA5sd",
+  "itunesId": 1469921619,
   "genres": [
-    "irishclassical",
-    "celticharp"
+    {
+      "genreName": "irish classical",
+      "positioning": {
+        "top": 21902,
+        "left": 310
+      },
+      "style": {
+        "color": "#1fa085",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fd0593c5de6c785e64725cfd36b87733615aad2a",
+        "title": "e.g. John Field \"Nocturne No. 2 in C Minor\"",
+        "trackId": "6cDytuMZ5Z4iMEhK65HiHL"
+      },
+      "elementId": "item4163",
+      "href": "https://everynoise.com/engenremap-irishclassical.html"
+    },
+    {
+      "genreName": "celtic harp",
+      "positioning": {
+        "top": 20456,
+        "left": 763
+      },
+      "style": {
+        "color": "#2eb1ad",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4fd82998d2353faadc41d8e0ef8e8db90701cbf8",
+        "title": "e.g. Gráinne Hambly \"Sir Arthur Shaen\"",
+        "trackId": "3mrhQayC2vDbqp1ArINfFT"
+      },
+      "elementId": "item4351",
+      "href": "https://everynoise.com/engenremap-celticharp.html"
+    }
   ]
 }

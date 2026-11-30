@@ -15,9 +15,44 @@
   },
   "elementId": "item70",
   "href": "https://everynoise.com/artistprofile.html?id=1Zlb4fNLrc1c9MTkgYlFyh",
-  "id": "1Zlb4fNLrc1c9MTkgYlFyh",
+  "spotifyId": "1Zlb4fNLrc1c9MTkgYlFyh",
+  "itunesId": null,
   "genres": [
-    "baroque",
-    "dutchbaroque"
+    {
+      "genreName": "baroque",
+      "positioning": {
+        "top": 20573,
+        "left": 394
+      },
+      "style": {
+        "color": "#2ba479",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1fdcd5a816088700d4180db1f57c68cdcbdb2a3b",
+        "title": "e.g. Giovanni Legrenzi \"Lumi, potete piangere\"",
+        "trackId": "6b68ZFSmSx94TfV3K6kDie"
+      },
+      "elementId": "item488",
+      "href": "https://everynoise.com/engenremap-baroque.html"
+    },
+    {
+      "genreName": "dutch baroque",
+      "positioning": {
+        "top": 21352,
+        "left": 289
+      },
+      "style": {
+        "color": "#1ea982",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3a74093a22304747b0a23d0882ab5e6805e10558",
+        "title": "e.g. Jan Pieterszoon Sweelinck \"Pseaumes de David, Livre 2: No. 30, Resveillez-vous, chacun fidèle\"",
+        "trackId": "6aFgeazT8FPb8jaAyHleBs"
+      },
+      "elementId": "item5767",
+      "href": "https://everynoise.com/engenremap-dutchbaroque.html"
+    }
   ]
 }

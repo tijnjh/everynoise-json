@@ -15,11 +15,80 @@
   },
   "elementId": "item41",
   "href": "https://everynoise.com/artistprofile.html?id=5pDXC7kLwFougTLVv2KFNJ",
-  "id": "5pDXC7kLwFougTLVv2KFNJ",
+  "spotifyId": "5pDXC7kLwFougTLVv2KFNJ",
+  "itunesId": 13702499,
   "genres": [
-    "contemporaryclassical",
-    "minimalism",
-    "21stcenturyclassical",
-    "balticclassical"
+    {
+      "genreName": "contemporary classical",
+      "positioning": {
+        "top": 21803,
+        "left": 329
+      },
+      "style": {
+        "color": "#1d9e96",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bffd59b41d8743374db2f2e44ca756d0ef02ce74",
+        "title": "e.g. Sofia Gubaidulina \"String Quartet No. 2\"",
+        "trackId": "0SmH4R3Crc2MjeKXZRWszq"
+      },
+      "elementId": "item1655",
+      "href": "https://everynoise.com/engenremap-contemporaryclassical.html"
+    },
+    {
+      "genreName": "minimalism",
+      "positioning": {
+        "top": 20923,
+        "left": 354
+      },
+      "style": {
+        "color": "#23a7af",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2ebf816cc705544460cc05dab25b874e149f624f",
+        "title": "e.g. Terry Riley \"A Rainbow in the Curved Air - Instrumental\"",
+        "trackId": "0aGvcIUEdMq9PelZIGJOBU"
+      },
+      "elementId": "item1716",
+      "href": "https://everynoise.com/engenremap-minimalism.html"
+    },
+    {
+      "genreName": "21st century classical",
+      "positioning": {
+        "top": 21303,
+        "left": 272
+      },
+      "style": {
+        "color": "#219b79",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8bdd921b862a94ac918984e3eb71710d036b2e0f",
+        "title": "e.g. Thomas Adès \"Arcadiana, Op. 12: VI. O Albion\"",
+        "trackId": "5qU2ayuH27qR9pN8YzzOo4"
+      },
+      "elementId": "item2382",
+      "href": "https://everynoise.com/engenremap-21stcenturyclassical.html"
+    },
+    {
+      "genreName": "baltic classical",
+      "positioning": {
+        "top": 21889,
+        "left": 221
+      },
+      "style": {
+        "color": "#1aa374",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/73fad68b4108659817910dbf3a08ea7c4a3b9086",
+        "title": "e.g. Arvo Pärt \"Spiegel im spiegel\"",
+        "trackId": "7zHd9LxIZB8WKosSWN9Umj"
+      },
+      "elementId": "item3689",
+      "href": "https://everynoise.com/engenremap-balticclassical.html"
+    }
   ]
 }

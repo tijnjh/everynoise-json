@@ -15,9 +15,44 @@
   },
   "elementId": "item127",
   "href": "https://everynoise.com/artistprofile.html?id=385tW2q0gMaQTkswc9lMSe",
-  "id": "385tW2q0gMaQTkswc9lMSe",
+  "spotifyId": "385tW2q0gMaQTkswc9lMSe",
+  "itunesId": null,
   "genres": [
-    "electricblues",
-    "britishblues"
+    {
+      "genreName": "electric blues",
+      "positioning": {
+        "top": 15634,
+        "left": 887
+      },
+      "style": {
+        "color": "#847d23",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/91ab849d9751ec0157d1e54dce38042400178e0f",
+        "title": "e.g. Albert Collins \"Cold, Cold Feeling\"",
+        "trackId": "6kucNn22HB0qb2ZPa1BrNl"
+      },
+      "elementId": "item510",
+      "href": "https://everynoise.com/engenremap-electricblues.html"
+    },
+    {
+      "genreName": "british blues",
+      "positioning": {
+        "top": 12154,
+        "left": 586
+      },
+      "style": {
+        "color": "#a27824",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7158555616ff08c18b474500d258817bde01c08b",
+        "title": "e.g. Savoy Brown \"Hellbound Train\"",
+        "trackId": "3IPpgcViKQ2E81XgMnT3yw"
+      },
+      "elementId": "item795",
+      "href": "https://everynoise.com/engenremap-britishblues.html"
+    }
   ]
 }

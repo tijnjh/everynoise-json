@@ -15,9 +15,44 @@
   },
   "elementId": "item55",
   "href": "https://everynoise.com/artistprofile.html?id=6ZYSFPdcFerbbexi2Fsk7M",
-  "id": "6ZYSFPdcFerbbexi2Fsk7M",
+  "spotifyId": "6ZYSFPdcFerbbexi2Fsk7M",
+  "itunesId": null,
   "genres": [
-    "fussball",
-    "fanchant"
+    {
+      "genreName": "fussball",
+      "positioning": {
+        "top": 10295,
+        "left": 899
+      },
+      "style": {
+        "color": "#a76e1d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/29024776b7eddd6559d75cc91727d9d01f7c64fe",
+        "title": "e.g. Andy Schade \"Am Borsigplatz geboren - Single Version\"",
+        "trackId": "6gIm2dsKKhj1rRUEXNLpIM"
+      },
+      "elementId": "item2757",
+      "href": "https://everynoise.com/engenremap-fussball.html"
+    },
+    {
+      "genreName": "fan chant",
+      "positioning": {
+        "top": 18878,
+        "left": 412
+      },
+      "style": {
+        "color": "#b0436e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c895a1c8ba0ca9c11c14441a12c30cdceda82cf8",
+        "title": "e.g. Football Chants \"boca juniors Musica\"",
+        "trackId": "0heHSXJyXSfD7EPUvD2TRS"
+      },
+      "elementId": "item3574",
+      "href": "https://everynoise.com/engenremap-fanchant.html"
+    }
   ]
 }

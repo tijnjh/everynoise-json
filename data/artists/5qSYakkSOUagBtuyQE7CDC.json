@@ -15,9 +15,44 @@
   },
   "elementId": "item67",
   "href": "https://everynoise.com/artistprofile.html?id=5qSYakkSOUagBtuyQE7CDC",
-  "id": "5qSYakkSOUagBtuyQE7CDC",
+  "spotifyId": "5qSYakkSOUagBtuyQE7CDC",
+  "itunesId": null,
   "genres": [
-    "kenyanpop",
-    "swahiligospel"
+    {
+      "genreName": "kenyan pop",
+      "positioning": {
+        "top": 7236,
+        "left": 1005
+      },
+      "style": {
+        "color": "#ad890f",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/dbda4d7f7fdd95165bcd6b9814178bf0deda7144",
+        "title": "e.g. Naiboi \"Rada\"",
+        "trackId": "6zaH4RfnYZJc6d3fjUM5wu"
+      },
+      "elementId": "item2425",
+      "href": "https://everynoise.com/engenremap-kenyanpop.html"
+    },
+    {
+      "genreName": "swahili gospel",
+      "positioning": {
+        "top": 10007,
+        "left": 746
+      },
+      "style": {
+        "color": "#a38803",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9853a1c823ace07614931e882e3b10d61abae1be",
+        "title": "e.g. Evelyn Wanjiru \"Tulia\"",
+        "trackId": "79yJ1Y0bUyuxHaURFxmHFw"
+      },
+      "elementId": "item3725",
+      "href": "https://everynoise.com/engenremap-swahiligospel.html"
+    }
   ]
 }

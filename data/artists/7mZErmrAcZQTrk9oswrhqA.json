@@ -15,10 +15,62 @@
   },
   "elementId": "item28",
   "href": "https://everynoise.com/artistprofile.html?id=7mZErmrAcZQTrk9oswrhqA",
-  "id": "7mZErmrAcZQTrk9oswrhqA",
+  "spotifyId": "7mZErmrAcZQTrk9oswrhqA",
+  "itunesId": null,
   "genres": [
-    "deathgrass",
-    "alabamaindie",
-    "northalabamaindie"
+    {
+      "genreName": "deathgrass",
+      "positioning": {
+        "top": 12500,
+        "left": 549
+      },
+      "style": {
+        "color": "#b66d1c",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8c4b434a3cd991a4513cb449cb2c1320d81472a1",
+        "title": "e.g. Filthy Still \"Everyone's Sinnin' but Me\"",
+        "trackId": "6avorRD8J6bRhI13xfQ4br"
+      },
+      "elementId": "item1847",
+      "href": "https://everynoise.com/engenremap-deathgrass.html"
+    },
+    {
+      "genreName": "alabama indie",
+      "positioning": {
+        "top": 11318,
+        "left": 460
+      },
+      "style": {
+        "color": "#a27d33",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0197211b9e031598cd11b4713c52c0e7a71b2aef",
+        "title": "e.g. Taylor Hollingsworth \"Tap Dancin' daddy\"",
+        "trackId": "0HCO4yCCpVqYAyh7PdVSiT"
+      },
+      "elementId": "item1938",
+      "href": "https://everynoise.com/engenremap-alabamaindie.html"
+    },
+    {
+      "genreName": "north alabama indie",
+      "positioning": {
+        "top": 10970,
+        "left": 593
+      },
+      "style": {
+        "color": "#9a8319",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b13b4018458fcdaeb258a7b16169028a32e500a1",
+        "title": "e.g. Carver Commodore \"Drown Me In Emotions\"",
+        "trackId": "3mPFQwHIMIRLheTICb02YP"
+      },
+      "elementId": "item4936",
+      "href": "https://everynoise.com/engenremap-northalabamaindie.html"
+    }
   ]
 }

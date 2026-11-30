@@ -15,9 +15,44 @@
   },
   "elementId": "item48",
   "href": "https://everynoise.com/artistprofile.html?id=7BIt8dmieIJhheLq5UVQaH",
-  "id": "7BIt8dmieIJhheLq5UVQaH",
+  "spotifyId": "7BIt8dmieIJhheLq5UVQaH",
+  "itunesId": null,
   "genres": [
-    "spacerock",
-    "dutchstonerrock"
+    {
+      "genreName": "space rock",
+      "positioning": {
+        "top": 11308,
+        "left": 339
+      },
+      "style": {
+        "color": "#a37482",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c3cd8499a48a9aa96fd2e110fd17d1466c7257dd",
+        "title": "e.g. Causa Sui \"Fichelscher Sun\"",
+        "trackId": "4jtD1uTTYq35r56erCd469"
+      },
+      "elementId": "item2882",
+      "href": "https://everynoise.com/engenremap-spacerock.html"
+    },
+    {
+      "genreName": "dutch stoner rock",
+      "positioning": {
+        "top": 10917,
+        "left": 214
+      },
+      "style": {
+        "color": "#bb7066",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d4f357e302aff210bbaedb884cab8214f44ebd15",
+        "title": "e.g. 35007 \"Evaporate\"",
+        "trackId": "3KmM9GEunX8IGyup6rne2z"
+      },
+      "elementId": "item5709",
+      "href": "https://everynoise.com/engenremap-dutchstonerrock.html"
+    }
   ]
 }

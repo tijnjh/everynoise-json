@@ -15,9 +15,44 @@
   },
   "elementId": "item211",
   "href": "https://everynoise.com/artistprofile.html?id=2ZEOC8FatCSFTFVtt1laOt",
-  "id": "2ZEOC8FatCSFTFVtt1laOt",
+  "spotifyId": "2ZEOC8FatCSFTFVtt1laOt",
+  "itunesId": null,
   "genres": [
-    "jrap",
-    "japanesedrill"
+    {
+      "genreName": "j-rap",
+      "positioning": {
+        "top": 5655,
+        "left": 1005
+      },
+      "style": {
+        "color": "#b28513",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/52809ac1d191dc602fe184cbeee7a93bbe6697dd",
+        "title": "e.g. IO \"左利きのBenz\"",
+        "trackId": "2aC3fh9QFYTHHE0VoIlOSE"
+      },
+      "elementId": "item750",
+      "href": "https://everynoise.com/engenremap-jrap.html"
+    },
+    {
+      "genreName": "japanese drill",
+      "positioning": {
+        "top": 5076,
+        "left": 1049
+      },
+      "style": {
+        "color": "#aa9210",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fd2e8927e2647f5d6630d32ebb9b84a5686c7dff",
+        "title": "e.g. Showy \"Take over\"",
+        "trackId": "3Mjj9hpfSp8c7lkOgvrNF4"
+      },
+      "elementId": "item2240",
+      "href": "https://everynoise.com/engenremap-japanesedrill.html"
+    }
   ]
 }

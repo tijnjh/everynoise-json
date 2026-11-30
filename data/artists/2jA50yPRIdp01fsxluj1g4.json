@@ -15,9 +15,44 @@
   },
   "elementId": "item25",
   "href": "https://everynoise.com/artistprofile.html?id=2jA50yPRIdp01fsxluj1g4",
-  "id": "2jA50yPRIdp01fsxluj1g4",
+  "spotifyId": "2jA50yPRIdp01fsxluj1g4",
+  "itunesId": 573383506,
   "genres": [
-    "droneambient",
-    "darkambient"
+    {
+      "genreName": "drone ambient",
+      "positioning": {
+        "top": 19287,
+        "left": 29
+      },
+      "style": {
+        "color": "#418bda",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c20d6cf5c46c7757a5d3967e3d444b2787473410",
+        "title": "e.g. zakè \"A Pale Shelter\"",
+        "trackId": "7hY7SElaTapgwcvFo2LR4i"
+      },
+      "elementId": "item4105",
+      "href": "https://everynoise.com/engenremap-droneambient.html"
+    },
+    {
+      "genreName": "dark ambient",
+      "positioning": {
+        "top": 13796,
+        "left": 260
+      },
+      "style": {
+        "color": "#677cbb",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/753dc7dac314ebe05afa2aabfe69a3fda3dcccf6",
+        "title": "e.g. Sinke Dûs \"That Which Lies Beyond\"",
+        "trackId": "25Dy49um1MbZVN96c1dS6m"
+      },
+      "elementId": "item4557",
+      "href": "https://everynoise.com/engenremap-darkambient.html"
+    }
   ]
 }

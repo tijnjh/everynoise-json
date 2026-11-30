@@ -15,11 +15,80 @@
   },
   "elementId": "item60",
   "href": "https://everynoise.com/artistprofile.html?id=3TOqt5oJwL9BE2NG9MEwDa",
-  "id": "3TOqt5oJwL9BE2NG9MEwDa",
+  "spotifyId": "3TOqt5oJwL9BE2NG9MEwDa",
+  "itunesId": null,
   "genres": [
-    "rock",
-    "alternativemetal",
-    "numetal",
-    "rapmetal"
+    {
+      "genreName": "rock",
+      "positioning": {
+        "top": 11552,
+        "left": 563
+      },
+      "style": {
+        "color": "#ac7119",
+        "fontSize": "141%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c5efbed38649f0676181dc6bb6e3c8644925726e",
+        "title": "e.g. Black Sabbath \"Paranoid - 2012 - Remaster\"",
+        "trackId": "1Y373MqadDRtclJNdnUXVc"
+      },
+      "elementId": "item3",
+      "href": "https://everynoise.com/engenremap-rock.html"
+    },
+    {
+      "genreName": "alternative metal",
+      "positioning": {
+        "top": 6864,
+        "left": 306
+      },
+      "style": {
+        "color": "#d65c23",
+        "fontSize": "124%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5efe16cd96fbb2c320332c1ba8f120909db22d21",
+        "title": "e.g. Drowning Pool \"Bodies\"",
+        "trackId": "7CpbhqKUedOIrcvc94p60Y"
+      },
+      "elementId": "item18",
+      "href": "https://everynoise.com/engenremap-alternativemetal.html"
+    },
+    {
+      "genreName": "nu metal",
+      "positioning": {
+        "top": 5839,
+        "left": 335
+      },
+      "style": {
+        "color": "#d75e20",
+        "fontSize": "118%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/902dacc92715211e588270b1f4e62fd3681e218e",
+        "title": "e.g. Mudvayne \"Happy?\"",
+        "trackId": "0INUE1K7cEiE8VH63Rv5RJ"
+      },
+      "elementId": "item41",
+      "href": "https://everynoise.com/engenremap-numetal.html"
+    },
+    {
+      "genreName": "rap metal",
+      "positioning": {
+        "top": 5651,
+        "left": 433
+      },
+      "style": {
+        "color": "#d95d18",
+        "fontSize": "113%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/63ad5c729897a9e7c044d1868f569d49e9be05c0",
+        "title": "e.g. Sevendust \"Denial\"",
+        "trackId": "25LbeGnYJuqbkxqc8VyhTs"
+      },
+      "elementId": "item85",
+      "href": "https://everynoise.com/engenremap-rapmetal.html"
+    }
   ]
 }

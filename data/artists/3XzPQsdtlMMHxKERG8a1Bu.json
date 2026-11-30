@@ -15,9 +15,44 @@
   },
   "elementId": "item56",
   "href": "https://everynoise.com/artistprofile.html?id=3XzPQsdtlMMHxKERG8a1Bu",
-  "id": "3XzPQsdtlMMHxKERG8a1Bu",
+  "spotifyId": "3XzPQsdtlMMHxKERG8a1Bu",
+  "itunesId": 259000082,
   "genres": [
-    "jazzfusion",
-    "electricbass"
+    {
+      "genreName": "jazz fusion",
+      "positioning": {
+        "top": 16752,
+        "left": 746
+      },
+      "style": {
+        "color": "#678c5d",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/698dba358765406d233768cfe749d73a29ae9ca6",
+        "title": "e.g. Return To Forever \"Where Have I Known You Before\"",
+        "trackId": "3sfkTYFCbRhJaIaO0Or0Za"
+      },
+      "elementId": "item1111",
+      "href": "https://everynoise.com/engenremap-jazzfusion.html"
+    },
+    {
+      "genreName": "electric bass",
+      "positioning": {
+        "top": 15547,
+        "left": 806
+      },
+      "style": {
+        "color": "#698d7b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1da7c469d3c323fd625118b8123d89adef71dfb7",
+        "title": "e.g. Alain Caron \"P.A.C. Man\"",
+        "trackId": "3zvq4tHlCZCNor1HpUtKnU"
+      },
+      "elementId": "item2357",
+      "href": "https://everynoise.com/engenremap-electricbass.html"
+    }
   ]
 }

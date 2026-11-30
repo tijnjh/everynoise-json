@@ -15,9 +15,44 @@
   },
   "elementId": "item3",
   "href": "https://everynoise.com/artistprofile.html?id=7icDj3mEmk3X2phthD7iA2",
-  "id": "7icDj3mEmk3X2phthD7iA2",
+  "spotifyId": "7icDj3mEmk3X2phthD7iA2",
+  "itunesId": null,
   "genres": [
-    "bolivianrock",
-    "reggaeboliviano"
+    {
+      "genreName": "bolivian rock",
+      "positioning": {
+        "top": 6480,
+        "left": 639
+      },
+      "style": {
+        "color": "#b17f1d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/75d3f3d87c3c3dfa077e3229ce0409d6d2c428bb",
+        "title": "e.g. Krauss \"Quimeras\"",
+        "trackId": "5RccumggHslTaeCJ8fyyYS"
+      },
+      "elementId": "item4503",
+      "href": "https://everynoise.com/engenremap-bolivianrock.html"
+    },
+    {
+      "genreName": "reggae boliviano",
+      "positioning": {
+        "top": 5051,
+        "left": 897
+      },
+      "style": {
+        "color": "#b18529",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ebf494b30e6aff36720ad61fb1eaabdf11e94f81",
+        "title": "e.g. Suyana \"Positiva Actitud\"",
+        "trackId": "6F9xxcIdosTJoUd6kRaKVp"
+      },
+      "elementId": "item5403",
+      "href": "https://everynoise.com/engenremap-reggaeboliviano.html"
+    }
   ]
 }

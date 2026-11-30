@@ -15,11 +15,80 @@
   },
   "elementId": "item76",
   "href": "https://everynoise.com/artistprofile.html?id=2WKdxPFRD7IqZvlIAvhMgY",
-  "id": "2WKdxPFRD7IqZvlIAvhMgY",
+  "spotifyId": "2WKdxPFRD7IqZvlIAvhMgY",
+  "itunesId": null,
   "genres": [
-    "hiphop",
-    "eastcoasthiphop",
-    "neosoul",
-    "newjerseyrap"
+    {
+      "genreName": "hip hop",
+      "positioning": {
+        "top": 6854,
+        "left": 1086
+      },
+      "style": {
+        "color": "#ac7f08",
+        "fontSize": "135%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f27225424bca80900ee9a32f4a494c900a012200",
+        "title": "e.g. Nas \"N.Y. State of Mind\"",
+        "trackId": "0trHOzAhNpGCsGBEu7dOJo"
+      },
+      "elementId": "item5",
+      "href": "https://everynoise.com/engenremap-hiphop.html"
+    },
+    {
+      "genreName": "east coast hip hop",
+      "positioning": {
+        "top": 7975,
+        "left": 1112
+      },
+      "style": {
+        "color": "#b4710e",
+        "fontSize": "112%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cea4658190b7d2e1ea6d960db419f18e65e9a2e7",
+        "title": "e.g. Kool G Rap \"Fast Life (with Nas)\"",
+        "trackId": "4TyOdHslAsrWZyXuStT2Ay"
+      },
+      "elementId": "item97",
+      "href": "https://everynoise.com/engenremap-eastcoasthiphop.html"
+    },
+    {
+      "genreName": "neo soul",
+      "positioning": {
+        "top": 13763,
+        "left": 772
+      },
+      "style": {
+        "color": "#7c8a0d",
+        "fontSize": "111%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/426cd317745626f2b0f3acd09f32bc986363084e",
+        "title": "e.g. Angie Stone \"Wish I Didn't Miss You\"",
+        "trackId": "3tZm76otWH20xzJC7icHCk"
+      },
+      "elementId": "item108",
+      "href": "https://everynoise.com/engenremap-neosoul.html"
+    },
+    {
+      "genreName": "new jersey rap",
+      "positioning": {
+        "top": 9907,
+        "left": 1047
+      },
+      "style": {
+        "color": "#ac7907",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f5eac67146e7d66b8247651baf074bdebdf6495d",
+        "title": "e.g. El Da Sensei \"Crowd Pleasa\"",
+        "trackId": "2FOZLOCBPbreUdYehvaEDh"
+      },
+      "elementId": "item739",
+      "href": "https://everynoise.com/engenremap-newjerseyrap.html"
+    }
   ]
 }

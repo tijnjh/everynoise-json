@@ -15,9 +15,44 @@
   },
   "elementId": "item10",
   "href": "https://everynoise.com/artistprofile.html?id=6cjuHeJM6CHRUhIhApwFwx",
-  "id": "6cjuHeJM6CHRUhIhApwFwx",
+  "spotifyId": "6cjuHeJM6CHRUhIhApwFwx",
+  "itunesId": null,
   "genres": [
-    "fingerstyle",
-    "americanprimitive"
+    {
+      "genreName": "fingerstyle",
+      "positioning": {
+        "top": 18030,
+        "left": 969
+      },
+      "style": {
+        "color": "#4fa6b4",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8d6750f7a93ebc556cd183b1c71c799cc2ecd6b4",
+        "title": "e.g. Isato Nakagawa \"Sky Scraper\"",
+        "trackId": "7hmfnWD66xxYHXyhG5QyXN"
+      },
+      "elementId": "item2290",
+      "href": "https://everynoise.com/engenremap-fingerstyle.html"
+    },
+    {
+      "genreName": "american primitive",
+      "positioning": {
+        "top": 17621,
+        "left": 551
+      },
+      "style": {
+        "color": "#5aa2bf",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/83f0e16e331a00cf2dab84cb1c86b76c1799ef38",
+        "title": "e.g. Daniel Bachman \"Little Lady Blues\"",
+        "trackId": "7p8OHFQhzWLZgrXQmowSqN"
+      },
+      "elementId": "item3723",
+      "href": "https://everynoise.com/engenremap-americanprimitive.html"
+    }
   ]
 }

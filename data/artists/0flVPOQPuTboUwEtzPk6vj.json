@@ -15,10 +15,62 @@
   },
   "elementId": "item102",
   "href": "https://everynoise.com/artistprofile.html?id=0flVPOQPuTboUwEtzPk6vj",
-  "id": "0flVPOQPuTboUwEtzPk6vj",
+  "spotifyId": "0flVPOQPuTboUwEtzPk6vj",
+  "itunesId": null,
   "genres": [
-    "metropopolis",
-    "swedishelectropop",
-    "vaporpop"
+    {
+      "genreName": "metropopolis",
+      "positioning": {
+        "top": 5410,
+        "left": 535
+      },
+      "style": {
+        "color": "#a78926",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/60c0795cc706877dc802903376c2d3a2ac370644",
+        "title": "e.g. MS MR \"Hurricane\"",
+        "trackId": "4YLrDf8qrpEfGo8Btndj08"
+      },
+      "elementId": "item147",
+      "href": "https://everynoise.com/engenremap-metropopolis.html"
+    },
+    {
+      "genreName": "swedish electropop",
+      "positioning": {
+        "top": 3039,
+        "left": 783
+      },
+      "style": {
+        "color": "#af8a30",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e769e43b715b75d65b8a0c6a7bd11369c345b903",
+        "title": "e.g. Little Jinder \"Säg mig var du står\"",
+        "trackId": "492z4HhkIEmaKS7lbXzeDK"
+      },
+      "elementId": "item468",
+      "href": "https://everynoise.com/engenremap-swedishelectropop.html"
+    },
+    {
+      "genreName": "vapor pop",
+      "positioning": {
+        "top": 6605,
+        "left": 639
+      },
+      "style": {
+        "color": "#969127",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c6b4004311cce47de37c598f53fdad43103fe71d",
+        "title": "e.g. Vaults \"One Last Night\"",
+        "trackId": "157wQAD7Lvxvz3J0R3ixYk"
+      },
+      "elementId": "item1447",
+      "href": "https://everynoise.com/engenremap-vaporpop.html"
+    }
   ]
 }

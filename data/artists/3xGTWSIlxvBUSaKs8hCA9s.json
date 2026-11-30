@@ -15,11 +15,80 @@
   },
   "elementId": "item63",
   "href": "https://everynoise.com/artistprofile.html?id=3xGTWSIlxvBUSaKs8hCA9s",
-  "id": "3xGTWSIlxvBUSaKs8hCA9s",
+  "spotifyId": "3xGTWSIlxvBUSaKs8hCA9s",
+  "itunesId": null,
   "genres": [
-    "thrashmetal",
-    "spanishmetal",
-    "newwaveofthrashmetal",
-    "metalcatala"
+    {
+      "genreName": "thrash metal",
+      "positioning": {
+        "top": 10007,
+        "left": 221
+      },
+      "style": {
+        "color": "#e64349",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/018e926df98287b0e47c5d7abcfe0c57fca235dd",
+        "title": "e.g. Nuclear Assault \"Critical Mass\"",
+        "trackId": "4uOq76srFzt94o98QrCVRO"
+      },
+      "elementId": "item323",
+      "href": "https://everynoise.com/engenremap-thrashmetal.html"
+    },
+    {
+      "genreName": "spanish metal",
+      "positioning": {
+        "top": 5940,
+        "left": 283
+      },
+      "style": {
+        "color": "#d7621d",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1040c4f003ddf0325ca6a7aaf079329fc45d4df5",
+        "title": "e.g. Sylvania \"Vivo en tu Memoria\"",
+        "trackId": "2GtR4SAXYT3hexO0TxJza2"
+      },
+      "elementId": "item1156",
+      "href": "https://everynoise.com/engenremap-spanishmetal.html"
+    },
+    {
+      "genreName": "new wave of thrash metal",
+      "positioning": {
+        "top": 7088,
+        "left": 242
+      },
+      "style": {
+        "color": "#f1443a",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6a1478f0ad469b953e1202a22a4072146cf0d4aa",
+        "title": "e.g. Thrashback \"Night of the Sacrifice\"",
+        "trackId": "7tOhVCRwE93AodlnPuyKwA"
+      },
+      "elementId": "item2870",
+      "href": "https://everynoise.com/engenremap-newwaveofthrashmetal.html"
+    },
+    {
+      "genreName": "metal catala",
+      "positioning": {
+        "top": 6248,
+        "left": 258
+      },
+      "style": {
+        "color": "#d75c4e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c28e78dfa5194677e310d54f3bfe1020a0921a67",
+        "title": "e.g. Crisix \"Ultra Thrash\"",
+        "trackId": "02DBrXnHrruEV5SvswEAqA"
+      },
+      "elementId": "item4786",
+      "href": "https://everynoise.com/engenremap-metalcatala.html"
+    }
   ]
 }

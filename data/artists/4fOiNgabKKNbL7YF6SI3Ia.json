@@ -15,9 +15,44 @@
   },
   "elementId": "item23",
   "href": "https://everynoise.com/artistprofile.html?id=4fOiNgabKKNbL7YF6SI3Ia",
-  "id": "4fOiNgabKKNbL7YF6SI3Ia",
+  "spotifyId": "4fOiNgabKKNbL7YF6SI3Ia",
+  "itunesId": 204614465,
   "genres": [
-    "novacanco",
-    "classicaljazzfusion"
+    {
+      "genreName": "nova canco",
+      "positioning": {
+        "top": 18060,
+        "left": 760
+      },
+      "style": {
+        "color": "#5c9621",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e7870271cb7e1e20adb5aa78edb4be20b69fcf6f",
+        "title": "e.g. Ovidi Montllor \"Perquè Vull\"",
+        "trackId": "4SSmMEnCKgFskYnzxCKwKH"
+      },
+      "elementId": "item2847",
+      "href": "https://everynoise.com/engenremap-novacanco.html"
+    },
+    {
+      "genreName": "classical jazz fusion",
+      "positioning": {
+        "top": 17353,
+        "left": 777
+      },
+      "style": {
+        "color": "#3fa390",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e81e6e6e300c383cace49a4fa239190b88ddd5cf",
+        "title": "e.g. Jacques Loussier Trio \"Gymnopédie No. 1: Var. 1\"",
+        "trackId": "7tuBXfH4s4poxtOvepteUg"
+      },
+      "elementId": "item4767",
+      "href": "https://everynoise.com/engenremap-classicaljazzfusion.html"
+    }
   ]
 }

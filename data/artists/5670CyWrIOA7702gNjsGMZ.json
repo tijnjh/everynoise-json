@@ -15,11 +15,80 @@
   },
   "elementId": "item175",
   "href": "https://everynoise.com/artistprofile.html?id=5670CyWrIOA7702gNjsGMZ",
-  "id": "5670CyWrIOA7702gNjsGMZ",
+  "spotifyId": "5670CyWrIOA7702gNjsGMZ",
+  "itunesId": null,
   "genres": [
-    "classicrock",
-    "singersongwriter",
-    "britishinvasion",
-    "britishblues"
+    {
+      "genreName": "classic rock",
+      "positioning": {
+        "top": 13282,
+        "left": 646
+      },
+      "style": {
+        "color": "#9a7917",
+        "fontSize": "125%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6c1f5377ae30c65577835dce021c23bcf198591f",
+        "title": "e.g. Steppenwolf \"Born To Be Wild\"",
+        "trackId": "63OFKbMaZSDZ4wtesuuq6f"
+      },
+      "elementId": "item14",
+      "href": "https://everynoise.com/engenremap-classicrock.html"
+    },
+    {
+      "genreName": "singer-songwriter",
+      "positioning": {
+        "top": 14451,
+        "left": 670
+      },
+      "style": {
+        "color": "#7b8813",
+        "fontSize": "116%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6a17ed2e1ee8d45a933c4a86dd268ba8f12299a4",
+        "title": "e.g. Paul Simon \"You Can Call Me Al\"",
+        "trackId": "0qxYx4F3vm1AOnfux6dDxP"
+      },
+      "elementId": "item48",
+      "href": "https://everynoise.com/engenremap-singersongwriter.html"
+    },
+    {
+      "genreName": "british invasion",
+      "positioning": {
+        "top": 12646,
+        "left": 642
+      },
+      "style": {
+        "color": "#987d20",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e9ef32f32f8ecd35001b0d4a9edcbf992330094e",
+        "title": "e.g. Billy J. Kramer \"Bad to Me\"",
+        "trackId": "5fSMV4bZ7qaSIdvUMlxDpR"
+      },
+      "elementId": "item184",
+      "href": "https://everynoise.com/engenremap-britishinvasion.html"
+    },
+    {
+      "genreName": "british blues",
+      "positioning": {
+        "top": 12154,
+        "left": 586
+      },
+      "style": {
+        "color": "#a27824",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7158555616ff08c18b474500d258817bde01c08b",
+        "title": "e.g. Savoy Brown \"Hellbound Train\"",
+        "trackId": "3IPpgcViKQ2E81XgMnT3yw"
+      },
+      "elementId": "item795",
+      "href": "https://everynoise.com/engenremap-britishblues.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item48",
   "href": "https://everynoise.com/artistprofile.html?id=0cmMtXdvPj5KIcx5Q67Eud",
-  "id": "0cmMtXdvPj5KIcx5Q67Eud",
+  "spotifyId": "0cmMtXdvPj5KIcx5Q67Eud",
+  "itunesId": null,
   "genres": [
-    "spiritualjazz",
-    "swissexperimental"
+    {
+      "genreName": "spiritual jazz",
+      "positioning": {
+        "top": 17212,
+        "left": 680
+      },
+      "style": {
+        "color": "#6e8360",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/089cc3f9b9a67642a4726347e41f086772e28254",
+        "title": "e.g. Alice Coltrane \"Turiya & Ramakrishna\"",
+        "trackId": "4DVu7YgHVJaeN0C7HNpy2q"
+      },
+      "elementId": "item3630",
+      "href": "https://everynoise.com/engenremap-spiritualjazz.html"
+    },
+    {
+      "genreName": "swiss experimental",
+      "positioning": {
+        "top": 12523,
+        "left": 810
+      },
+      "style": {
+        "color": "#7f7b93",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d318a618d37b1b1f407cf4897a9983ade4923c2c",
+        "title": "e.g. Aïsha Devi \"Immortelle\"",
+        "trackId": "0nPHfpThJ2eugV71lcUgN1"
+      },
+      "elementId": "item5739",
+      "href": "https://everynoise.com/engenremap-swissexperimental.html"
+    }
   ]
 }

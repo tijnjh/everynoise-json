@@ -15,9 +15,44 @@
   },
   "elementId": "item126",
   "href": "https://everynoise.com/artistprofile.html?id=4gNXJAY6H5uE9CzFEDMnqR",
-  "id": "4gNXJAY6H5uE9CzFEDMnqR",
+  "spotifyId": "4gNXJAY6H5uE9CzFEDMnqR",
+  "itunesId": 334055783,
   "genres": [
-    "czechrock",
-    "christianpowermetal"
+    {
+      "genreName": "czech rock",
+      "positioning": {
+        "top": 9856,
+        "left": 573
+      },
+      "style": {
+        "color": "#aa7a10",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7125724b4d260322a87993956f0f55e3efd25e8c",
+        "title": "e.g. Vitacit \"Dragon\"",
+        "trackId": "4Q9JQC7KZl1UIwIu8msEaf"
+      },
+      "elementId": "item1026",
+      "href": "https://everynoise.com/engenremap-czechrock.html"
+    },
+    {
+      "genreName": "christian power metal",
+      "positioning": {
+        "top": 5541,
+        "left": 210
+      },
+      "style": {
+        "color": "#d6621a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9339cdd40d32e6d0fd7421cd73acbae5d47d961e",
+        "title": "e.g. Millennial Reign \"More Than Scars\"",
+        "trackId": "0EwP7a765ksITEQkSHhyDc"
+      },
+      "elementId": "item3565",
+      "href": "https://everynoise.com/engenremap-christianpowermetal.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item146",
   "href": "https://everynoise.com/artistprofile.html?id=6vuCVVtFoLrpKn5wKyXeJz",
-  "id": "6vuCVVtFoLrpKn5wKyXeJz",
+  "spotifyId": "6vuCVVtFoLrpKn5wKyXeJz",
+  "itunesId": null,
   "genres": [
-    "southafricanhouse",
-    "afrohouse"
+    {
+      "genreName": "south african house",
+      "positioning": {
+        "top": 1416,
+        "left": 1242
+      },
+      "style": {
+        "color": "#a39474",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e121527bcf05ca7c6cb60f8c8cff8ec20d4d211f",
+        "title": "e.g. House Victimz \"Amen for 8 years prayer\"",
+        "trackId": "0ftA73FDoU70sss4OWaK5c"
+      },
+      "elementId": "item1517",
+      "href": "https://everynoise.com/engenremap-southafricanhouse.html"
+    },
+    {
+      "genreName": "afro house",
+      "positioning": {
+        "top": 1134,
+        "left": 1252
+      },
+      "style": {
+        "color": "#b1939d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/98e8c6b7f44c50e3fad20cb7f9cd5a237aa0666b",
+        "title": "e.g. Saint Evo \"Babe\"",
+        "trackId": "5ZJGyncNmrFfqGlst1hcdF"
+      },
+      "elementId": "item1958",
+      "href": "https://everynoise.com/engenremap-afrohouse.html"
+    }
   ]
 }

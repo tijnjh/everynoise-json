@@ -15,9 +15,44 @@
   },
   "elementId": "item111",
   "href": "https://everynoise.com/artistprofile.html?id=4vvDpSyIco1oUkGqhJxWX8",
-  "id": "4vvDpSyIco1oUkGqhJxWX8",
+  "spotifyId": "4vvDpSyIco1oUkGqhJxWX8",
+  "itunesId": null,
   "genres": [
-    "colombianhiphop",
-    "colombianrock"
+    {
+      "genreName": "colombian hip hop",
+      "positioning": {
+        "top": 8151,
+        "left": 1099
+      },
+      "style": {
+        "color": "#ab830f",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/05a00179ed01180db45f3431509687dce72c6806",
+        "title": "e.g. No Rules Clan \"Quien Va\"",
+        "trackId": "21WsQHnPcE2nGM7RUyuEay"
+      },
+      "elementId": "item862",
+      "href": "https://everynoise.com/engenremap-colombianhiphop.html"
+    },
+    {
+      "genreName": "colombian rock",
+      "positioning": {
+        "top": 6493,
+        "left": 692
+      },
+      "style": {
+        "color": "#b67a1c",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/98d2d011aac201f7e430a4bda2a7ee8810658b1b",
+        "title": "e.g. 1280 Almas \"Tu Sonrisa\"",
+        "trackId": "0KBEpTAJPI8U23yP8wSuEo"
+      },
+      "elementId": "item1733",
+      "href": "https://everynoise.com/engenremap-colombianrock.html"
+    }
   ]
 }

@@ -15,10 +15,62 @@
   },
   "elementId": "item23",
   "href": "https://everynoise.com/artistprofile.html?id=5zGxYEPyynjUkIBgKRI1Wt",
-  "id": "5zGxYEPyynjUkIBgKRI1Wt",
+  "spotifyId": "5zGxYEPyynjUkIBgKRI1Wt",
+  "itunesId": null,
   "genres": [
-    "neocrust",
-    "blackenedcrust",
-    "blackenedhardcore"
+    {
+      "genreName": "neo-crust",
+      "positioning": {
+        "top": 10612,
+        "left": 117
+      },
+      "style": {
+        "color": "#d24b8b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3d98c49b5a513c22c47025bdb440cde666fd0f91",
+        "title": "e.g. Alpinist \"Abgerichtet\"",
+        "trackId": "0OdVVg7hW9CBTwYGJnZY3S"
+      },
+      "elementId": "item4480",
+      "href": "https://everynoise.com/engenremap-neocrust.html"
+    },
+    {
+      "genreName": "blackened crust",
+      "positioning": {
+        "top": 11428,
+        "left": 40
+      },
+      "style": {
+        "color": "#de3489",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/673f95317890643f5218da28511ab579fdfd9019",
+        "title": "e.g. Martyrdöd \"List\"",
+        "trackId": "49LYtFEYshPTzWkE9JQSvE"
+      },
+      "elementId": "item4485",
+      "href": "https://everynoise.com/engenremap-blackenedcrust.html"
+    },
+    {
+      "genreName": "blackened hardcore",
+      "positioning": {
+        "top": 9843,
+        "left": 88
+      },
+      "style": {
+        "color": "#d74c8b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ac4d4556d0fc355a7aaf6a6994217ce06e47e6c0",
+        "title": "e.g. Svalbard \"Faking It\"",
+        "trackId": "4yRqoKU4KlQIYlVFP4MiuJ"
+      },
+      "elementId": "item4890",
+      "href": "https://everynoise.com/engenremap-blackenedhardcore.html"
+    }
   ]
 }

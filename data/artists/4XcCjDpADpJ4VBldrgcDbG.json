@@ -15,9 +15,44 @@
   },
   "elementId": "item13",
   "href": "https://everynoise.com/artistprofile.html?id=4XcCjDpADpJ4VBldrgcDbG",
-  "id": "4XcCjDpADpJ4VBldrgcDbG",
+  "spotifyId": "4XcCjDpADpJ4VBldrgcDbG",
+  "itunesId": null,
   "genres": [
-    "veracruzindie",
-    "jazzmexicano"
+    {
+      "genreName": "veracruz indie",
+      "positioning": {
+        "top": 10350,
+        "left": 726
+      },
+      "style": {
+        "color": "#918d1b",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/94bda3a970049a2a3470f23024577a4f39819c00",
+        "title": "e.g. Los Aguas Aguas \"Damaris\"",
+        "trackId": "2zRbKWgKi1E5ljaBxLCIWl"
+      },
+      "elementId": "item1277",
+      "href": "https://everynoise.com/engenremap-veracruzindie.html"
+    },
+    {
+      "genreName": "jazz mexicano",
+      "positioning": {
+        "top": 15110,
+        "left": 788
+      },
+      "style": {
+        "color": "#729164",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4ad214b14ac1df935a254c4bc15f755facc41d60",
+        "title": "e.g. Iraida Noriega \"La Puerta\"",
+        "trackId": "43ZmGAx61ddujbcz63hAVm"
+      },
+      "elementId": "item2981",
+      "href": "https://everynoise.com/engenremap-jazzmexicano.html"
+    }
   ]
 }

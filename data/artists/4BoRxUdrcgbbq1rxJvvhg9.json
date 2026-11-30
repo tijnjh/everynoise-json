@@ -15,12 +15,98 @@
   },
   "elementId": "item44",
   "href": "https://everynoise.com/artistprofile.html?id=4BoRxUdrcgbbq1rxJvvhg9",
-  "id": "4BoRxUdrcgbbq1rxJvvhg9",
+  "spotifyId": "4BoRxUdrcgbbq1rxJvvhg9",
+  "itunesId": null,
   "genres": [
-    "softrock",
-    "mellowgold",
-    "adultstandards",
-    "disco",
-    "australiandance"
+    {
+      "genreName": "soft rock",
+      "positioning": {
+        "top": 10613,
+        "left": 630
+      },
+      "style": {
+        "color": "#97800f",
+        "fontSize": "121%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0408c4e5f1d51b6b605429205342fde6930d96ea",
+        "title": "e.g. Kenny Loggins \"Footloose\"",
+        "trackId": "4O4Z8VFczL8MxIOmqVWc1b"
+      },
+      "elementId": "item26",
+      "href": "https://everynoise.com/engenremap-softrock.html"
+    },
+    {
+      "genreName": "mellow gold",
+      "positioning": {
+        "top": 12672,
+        "left": 621
+      },
+      "style": {
+        "color": "#8e820e",
+        "fontSize": "119%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/64de489763e2f6f83f1ea86152f322656fc494b6",
+        "title": "e.g. Carly Simon \"You're So Vain\"",
+        "trackId": "2DnJjbjNTV9Nd5NOa1KGba"
+      },
+      "elementId": "item32",
+      "href": "https://everynoise.com/engenremap-mellowgold.html"
+    },
+    {
+      "genreName": "adult standards",
+      "positioning": {
+        "top": 18832,
+        "left": 700
+      },
+      "style": {
+        "color": "#508f1b",
+        "fontSize": "112%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5d608551226ae776c0f90d719b0efc6486368b7b",
+        "title": "e.g. Perry Como \"Papa Loves Mambo\"",
+        "trackId": "62eAoNfrrS84177LOzJMQx"
+      },
+      "elementId": "item106",
+      "href": "https://everynoise.com/engenremap-adultstandards.html"
+    },
+    {
+      "genreName": "disco",
+      "positioning": {
+        "top": 8690,
+        "left": 881
+      },
+      "style": {
+        "color": "#a07912",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c8e62c272be0fd81117f2059aaa6b5eaaa1e5b73",
+        "title": "e.g. Sister Sledge \"We Are Family - 1995 Remaster\"",
+        "trackId": "5IKLwqBQG6KU6MP2zP80Nu"
+      },
+      "elementId": "item169",
+      "href": "https://everynoise.com/engenremap-disco.html"
+    },
+    {
+      "genreName": "australian dance",
+      "positioning": {
+        "top": 2762,
+        "left": 839
+      },
+      "style": {
+        "color": "#bf803a",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0a867948616af8b4ac128bcf2010f03a3bdbdaba",
+        "title": "e.g. The Presets \"My People\"",
+        "trackId": "6EibHPCIskXUCnGwVB9zNC"
+      },
+      "elementId": "item251",
+      "href": "https://everynoise.com/engenremap-australiandance.html"
+    }
   ]
 }

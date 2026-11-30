@@ -15,9 +15,44 @@
   },
   "elementId": "item64",
   "href": "https://everynoise.com/artistprofile.html?id=4xymX6VDkZXYtx15QNfV9o",
-  "id": "4xymX6VDkZXYtx15QNfV9o",
+  "spotifyId": "4xymX6VDkZXYtx15QNfV9o",
+  "itunesId": 23533513,
   "genres": [
-    "gothicrock",
-    "irishpostpunk"
+    {
+      "genreName": "gothic rock",
+      "positioning": {
+        "top": 5639,
+        "left": 356
+      },
+      "style": {
+        "color": "#b56f47",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e54d492eabb3cc8fd8fe48f6dce80ebe769505e2",
+        "title": "e.g. The March Violets \"Snake Dance\"",
+        "trackId": "20CMNatKGvGsH9H1WjSYYZ"
+      },
+      "elementId": "item1587",
+      "href": "https://everynoise.com/engenremap-gothicrock.html"
+    },
+    {
+      "genreName": "irish post-punk",
+      "positioning": {
+        "top": 7719,
+        "left": 350
+      },
+      "style": {
+        "color": "#b76e41",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5966b77ca2c6d81b4a81077fec3f34969ebaadb8",
+        "title": "e.g. SPRINTS \"Up and Comer\"",
+        "trackId": "1lWpfA8amG5s4BCryJAGkZ"
+      },
+      "elementId": "item2963",
+      "href": "https://everynoise.com/engenremap-irishpostpunk.html"
+    }
   ]
 }

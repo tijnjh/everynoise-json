@@ -15,9 +15,44 @@
   },
   "elementId": "item19",
   "href": "https://everynoise.com/artistprofile.html?id=04qb6cybCKy72Dt5AC1bfc",
-  "id": "04qb6cybCKy72Dt5AC1bfc",
+  "spotifyId": "04qb6cybCKy72Dt5AC1bfc",
+  "itunesId": null,
   "genres": [
-    "musicadeintervencao",
-    "musicaacoriana"
+    {
+      "genreName": "musica de intervencao",
+      "positioning": {
+        "top": 16026,
+        "left": 758
+      },
+      "style": {
+        "color": "#69960e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cb904584e28563987841b29050303259b3e85ee0",
+        "title": "e.g. Vitorino \"Queda do império\"",
+        "trackId": "6jnAuVYq24jwNMG9VmtiLn"
+      },
+      "elementId": "item4691",
+      "href": "https://everynoise.com/engenremap-musicadeintervencao.html"
+    },
+    {
+      "genreName": "musica acoriana",
+      "positioning": {
+        "top": 10246,
+        "left": 815
+      },
+      "style": {
+        "color": "#849731",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9acc9c50629b2f78bb701ef2d3ff99c3789238ed",
+        "title": "e.g. Cristóvam \"The Spin - Acoustic\"",
+        "trackId": "1vU05fAoK1FdlXILOyyWZl"
+      },
+      "elementId": "item5869",
+      "href": "https://everynoise.com/engenremap-musicaacoriana.html"
+    }
   ]
 }

@@ -15,10 +15,62 @@
   },
   "elementId": "item130",
   "href": "https://everynoise.com/artistprofile.html?id=6TKIRWfoeP4sf8ZO1WEOSw",
-  "id": "6TKIRWfoeP4sf8ZO1WEOSw",
+  "spotifyId": "6TKIRWfoeP4sf8ZO1WEOSw",
+  "itunesId": 595643508,
   "genres": [
-    "germanmetal",
-    "fantasymetal",
-    "symphonicpowermetal"
+    {
+      "genreName": "german metal",
+      "positioning": {
+        "top": 5890,
+        "left": 249
+      },
+      "style": {
+        "color": "#d95926",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f6857a2ec6f8e6d5950c8a93e956b04cc653e6a2",
+        "title": "e.g. Iron Savior \"Heavy Metal Never Dies\"",
+        "trackId": "4mJmi9z3o1B6k2vry39Ufh"
+      },
+      "elementId": "item397",
+      "href": "https://everynoise.com/engenremap-germanmetal.html"
+    },
+    {
+      "genreName": "fantasy metal",
+      "positioning": {
+        "top": 5688,
+        "left": 176
+      },
+      "style": {
+        "color": "#d0622d",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9fe25c73a71d2d5cdc46c47992d95ad774aea0bd",
+        "title": "e.g. Marius Danielsen \"Temple of the Ancient God\"",
+        "trackId": "5nLO2S1OyG1hB0rYTlvwVj"
+      },
+      "elementId": "item1211",
+      "href": "https://everynoise.com/engenremap-fantasymetal.html"
+    },
+    {
+      "genreName": "symphonic power metal",
+      "positioning": {
+        "top": 4413,
+        "left": 185
+      },
+      "style": {
+        "color": "#d86219",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a8a6c6c19ced2727ec425a04d3fc1eaeb0c9ee39",
+        "title": "e.g. Thornbridge \"Theatrical Masterpiece\"",
+        "trackId": "6l1Ijsf6clOeSAcmtqrmqn"
+      },
+      "elementId": "item2323",
+      "href": "https://everynoise.com/engenremap-symphonicpowermetal.html"
+    }
   ]
 }

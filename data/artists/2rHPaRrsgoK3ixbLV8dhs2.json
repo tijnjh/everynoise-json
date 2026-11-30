@@ -15,10 +15,62 @@
   },
   "elementId": "item4",
   "href": "https://everynoise.com/artistprofile.html?id=2rHPaRrsgoK3ixbLV8dhs2",
-  "id": "2rHPaRrsgoK3ixbLV8dhs2",
+  "spotifyId": "2rHPaRrsgoK3ixbLV8dhs2",
+  "itunesId": null,
   "genres": [
-    "musicasarda",
-    "italianfolk",
-    "musicaetnica"
+    {
+      "genreName": "musica sarda",
+      "positioning": {
+        "top": 14688,
+        "left": 642
+      },
+      "style": {
+        "color": "#7d8d13",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/eb9cca3e25393ef0911e2c4a360bf699caae6268",
+        "title": "e.g. Bertas \"Como cheria\"",
+        "trackId": "2L0BFA84Cg0myc4OokPovn"
+      },
+      "elementId": "item2784",
+      "href": "https://everynoise.com/engenremap-musicasarda.html"
+    },
+    {
+      "genreName": "italian folk",
+      "positioning": {
+        "top": 14465,
+        "left": 748
+      },
+      "style": {
+        "color": "#769119",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ee11f747c3583aeda56e8da3cb47dbedccc2a295",
+        "title": "e.g. I Cantori Di Carpino \"Povero Cuoro Mio\"",
+        "trackId": "570g7Y5PGiA6yfhnvuzM70"
+      },
+      "elementId": "item4048",
+      "href": "https://everynoise.com/engenremap-italianfolk.html"
+    },
+    {
+      "genreName": "musica etnica",
+      "positioning": {
+        "top": 13713,
+        "left": 604
+      },
+      "style": {
+        "color": "#7b9122",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3a75f33d38ad9e0ae0994c116150d852a34a5833",
+        "title": "e.g. Arakne mediterranea \"Rirolla lla\"",
+        "trackId": "0g3EYGu4su5mmwV5oNf55h"
+      },
+      "elementId": "item4801",
+      "href": "https://everynoise.com/engenremap-musicaetnica.html"
+    }
   ]
 }

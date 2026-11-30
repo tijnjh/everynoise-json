@@ -15,9 +15,44 @@
   },
   "elementId": "item42",
   "href": "https://everynoise.com/artistprofile.html?id=26vvDMY0SNr27F2CiWTxLa",
-  "id": "26vvDMY0SNr27F2CiWTxLa",
+  "spotifyId": "26vvDMY0SNr27F2CiWTxLa",
+  "itunesId": null,
   "genres": [
-    "nordicfolk",
-    "finnishfolk"
+    {
+      "genreName": "nordic folk",
+      "positioning": {
+        "top": 15196,
+        "left": 469
+      },
+      "style": {
+        "color": "#629c40",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e9271e9f2b81bba62d234fece60114f9aba5c8e8",
+        "title": "e.g. Hedningarna \"Räven\"",
+        "trackId": "1tzL0ZN9RGFPROrFikLVZk"
+      },
+      "elementId": "item2754",
+      "href": "https://everynoise.com/engenremap-nordicfolk.html"
+    },
+    {
+      "genreName": "finnish folk",
+      "positioning": {
+        "top": 14847,
+        "left": 524
+      },
+      "style": {
+        "color": "#6b9a35",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/900155408150baacc1908e401b13a598df06cc9b",
+        "title": "e.g. Puhti \"Jumala Rankaisee\"",
+        "trackId": "0De6BKcnj619JCfrBvSUg2"
+      },
+      "elementId": "item4830",
+      "href": "https://everynoise.com/engenremap-finnishfolk.html"
+    }
   ]
 }

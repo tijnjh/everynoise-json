@@ -15,9 +15,44 @@
   },
   "elementId": "item19",
   "href": "https://everynoise.com/artistprofile.html?id=3c7Z5RLRmbWfa26cEZCiLN",
-  "id": "3c7Z5RLRmbWfa26cEZCiLN",
+  "spotifyId": "3c7Z5RLRmbWfa26cEZCiLN",
+  "itunesId": 1362770250,
   "genres": [
-    "musicapitiusa",
-    "metalbalear"
+    {
+      "genreName": "musica pitiusa",
+      "positioning": {
+        "top": 12007,
+        "left": 515
+      },
+      "style": {
+        "color": "#9b8816",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a3040d8378847cbb275d5d916aec6c640eb6d10a",
+        "title": "e.g. Ressonadors \"Jo Tenc una Enamorada\"",
+        "trackId": "5k7InqBMqKn1brZc2RrPw2"
+      },
+      "elementId": "item4000",
+      "href": "https://everynoise.com/engenremap-musicapitiusa.html"
+    },
+    {
+      "genreName": "metal balear",
+      "positioning": {
+        "top": 5903,
+        "left": 249
+      },
+      "style": {
+        "color": "#dc5838",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0d2d2ac1c3701c1f748f040cfd84677d96a55eb1",
+        "title": "e.g. Aeolian \"The Miracle\"",
+        "trackId": "3VMSWakh4dlZJ9DbG3Grdc"
+      },
+      "elementId": "item6056",
+      "href": "https://everynoise.com/engenremap-metalbalear.html"
+    }
   ]
 }

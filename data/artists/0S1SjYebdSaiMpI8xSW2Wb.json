@@ -15,9 +15,44 @@
   },
   "elementId": "item41",
   "href": "https://everynoise.com/artistprofile.html?id=0S1SjYebdSaiMpI8xSW2Wb",
-  "id": "0S1SjYebdSaiMpI8xSW2Wb",
+  "spotifyId": "0S1SjYebdSaiMpI8xSW2Wb",
+  "itunesId": 155517,
   "genres": [
-    "yachtrock",
-    "sophistipop"
+    {
+      "genreName": "yacht rock",
+      "positioning": {
+        "top": 10904,
+        "left": 746
+      },
+      "style": {
+        "color": "#8d8418",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/881049d7c8b8c47468326b0b1a4c57e70ff28944",
+        "title": "e.g. Ambrosia \"Biggest Part of Me\"",
+        "trackId": "6JHXiRD1QjMK1N6AQEnL04"
+      },
+      "elementId": "item155",
+      "href": "https://everynoise.com/engenremap-yachtrock.html"
+    },
+    {
+      "genreName": "sophisti-pop",
+      "positioning": {
+        "top": 5961,
+        "left": 748
+      },
+      "style": {
+        "color": "#a2801e",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ad9ef06d5f0b61e72c9e2b2fc9ecdb385b47b522",
+        "title": "e.g. ABC \"The Look Of Love, Pt.1\"",
+        "trackId": "6HvUtPLqkP0t6zd6YNdWby"
+      },
+      "elementId": "item302",
+      "href": "https://everynoise.com/engenremap-sophistipop.html"
+    }
   ]
 }

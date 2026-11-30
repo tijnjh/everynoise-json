@@ -15,9 +15,44 @@
   },
   "elementId": "item47",
   "href": "https://everynoise.com/artistprofile.html?id=3FuWS9kj1ByZvXZaK3L2xG",
-  "id": "3FuWS9kj1ByZvXZaK3L2xG",
+  "spotifyId": "3FuWS9kj1ByZvXZaK3L2xG",
+  "itunesId": null,
   "genres": [
-    "instrumentalgrime",
-    "purplesound"
+    {
+      "genreName": "instrumental grime",
+      "positioning": {
+        "top": 3485,
+        "left": 1066
+      },
+      "style": {
+        "color": "#b3885c",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4739904c53410b4c740000d06878e7d22b43d60f",
+        "title": "e.g. Trends \"Nocturnal\"",
+        "trackId": "4b8reI6rIBecbxJU0lMVTH"
+      },
+      "elementId": "item1464",
+      "href": "https://everynoise.com/engenremap-instrumentalgrime.html"
+    },
+    {
+      "genreName": "purple sound",
+      "positioning": {
+        "top": 3054,
+        "left": 933
+      },
+      "style": {
+        "color": "#ae8b85",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/87e7b6625909b6651690cf74c78a22cf818da5de",
+        "title": "e.g. Joker \"Midnight - Bassnectar Remix\"",
+        "trackId": "6FOW4afZzzl8eqNKnvNTsV"
+      },
+      "elementId": "item4175",
+      "href": "https://everynoise.com/engenremap-purplesound.html"
+    }
   ]
 }

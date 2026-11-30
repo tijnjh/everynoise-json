@@ -15,9 +15,44 @@
   },
   "elementId": "item43",
   "href": "https://everynoise.com/artistprofile.html?id=1TYZpmNJCpmN38laFCVkCm",
-  "id": "1TYZpmNJCpmN38laFCVkCm",
+  "spotifyId": "1TYZpmNJCpmN38laFCVkCm",
+  "itunesId": 123757709,
   "genres": [
-    "modrevival",
-    "freakbeat"
+    {
+      "genreName": "mod revival",
+      "positioning": {
+        "top": 9488,
+        "left": 469
+      },
+      "style": {
+        "color": "#bf6a21",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/334fd8dbca4c6a725b6e13d72ce9614f0fa7bf00",
+        "title": "e.g. The Directions \"Three Bands Tonite\"",
+        "trackId": "6FvFLJjRGTGak0CyKnzeQF"
+      },
+      "elementId": "item2456",
+      "href": "https://everynoise.com/engenremap-modrevival.html"
+    },
+    {
+      "genreName": "freakbeat",
+      "positioning": {
+        "top": 12611,
+        "left": 530
+      },
+      "style": {
+        "color": "#a67620",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/026c9d84eb7923568216b94934341ecdb610cc50",
+        "title": "e.g. The Smoke \"Wake Up Cherylina\"",
+        "trackId": "1cD0IY5vKsQFcPQpKoU8v5"
+      },
+      "elementId": "item4103",
+      "href": "https://everynoise.com/engenremap-freakbeat.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item266",
   "href": "https://everynoise.com/artistprofile.html?id=6uvXill2mowLCBEB5Ig1mU",
-  "id": "6uvXill2mowLCBEB5Ig1mU",
+  "spotifyId": "6uvXill2mowLCBEB5Ig1mU",
+  "itunesId": 999603671,
   "genres": [
-    "otacore",
-    "vgminstrumental"
+    {
+      "genreName": "otacore",
+      "positioning": {
+        "top": 7261,
+        "left": 607
+      },
+      "style": {
+        "color": "#a48251",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/68f4a36446bd960ce5460109650ba4990d4e9dee",
+        "title": "e.g. PegasYs \"Hinterland (Rabbit Hole)\"",
+        "trackId": "1tNeldRcnAZt6oQnXju0qA"
+      },
+      "elementId": "item229",
+      "href": "https://everynoise.com/engenremap-otacore.html"
+    },
+    {
+      "genreName": "vgm instrumental",
+      "positioning": {
+        "top": 15033,
+        "left": 711
+      },
+      "style": {
+        "color": "#52a4c1",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5bff5a2d017dff7d28c7fcf9d09aec967c9ae2e2",
+        "title": "e.g. Giulio Capone \"Metal Man - Piano Instrumental\"",
+        "trackId": "2HyPo4pscnJj3CZJ6sXnUt"
+      },
+      "elementId": "item2775",
+      "href": "https://everynoise.com/engenremap-vgminstrumental.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item12",
   "href": "https://everynoise.com/artistprofile.html?id=3UROQ34SGxV7h71Z3Gqp8u",
-  "id": "3UROQ34SGxV7h71Z3Gqp8u",
+  "spotifyId": "3UROQ34SGxV7h71Z3Gqp8u",
+  "itunesId": null,
   "genres": [
-    "canadiantrap",
-    "torontorap"
+    {
+      "genreName": "canadian trap",
+      "positioning": {
+        "top": 5453,
+        "left": 1071
+      },
+      "style": {
+        "color": "#949802",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cb3b1c7669323d89a63f8861beeff6a9412a4374",
+        "title": "e.g. APBabyyy \"Company\"",
+        "trackId": "5F2wKV4VOwZOdizpiKwtxs"
+      },
+      "elementId": "item436",
+      "href": "https://everynoise.com/engenremap-canadiantrap.html"
+    },
+    {
+      "genreName": "toronto rap",
+      "positioning": {
+        "top": 6729,
+        "left": 1081
+      },
+      "style": {
+        "color": "#9c9403",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d5616a721294f20a1894fe2c6fe8436b3be0239c",
+        "title": "e.g. Acerrr \"Don't Panic\"",
+        "trackId": "4ASyDt4DHy930hbjGkzd0F"
+      },
+      "elementId": "item2713",
+      "href": "https://everynoise.com/engenremap-torontorap.html"
+    }
   ]
 }

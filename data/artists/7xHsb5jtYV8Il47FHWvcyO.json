@@ -15,10 +15,62 @@
   },
   "elementId": "item116",
   "href": "https://everynoise.com/artistprofile.html?id=7xHsb5jtYV8Il47FHWvcyO",
-  "id": "7xHsb5jtYV8Il47FHWvcyO",
+  "spotifyId": "7xHsb5jtYV8Il47FHWvcyO",
+  "itunesId": null,
   "genres": [
-    "ranchera",
-    "musicaaguascalentense",
-    "mexicantraditional"
+    {
+      "genreName": "ranchera",
+      "positioning": {
+        "top": 14637,
+        "left": 834
+      },
+      "style": {
+        "color": "#769507",
+        "fontSize": "115%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c854bfb4703a1edc834234811c4d89119b6ae116",
+        "title": "e.g. Lucha Villa \"No Discutamos\"",
+        "trackId": "1kEWmwBPNkG1LtMb1H0xtZ"
+      },
+      "elementId": "item60",
+      "href": "https://everynoise.com/engenremap-ranchera.html"
+    },
+    {
+      "genreName": "musica aguascalentense",
+      "positioning": {
+        "top": 13022,
+        "left": 990
+      },
+      "style": {
+        "color": "#9c8f09",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/13f8eb8e8648b56d0d7c1c8378b60a2a6d2708b7",
+        "title": "e.g. Espanto \"La Bertha\"",
+        "trackId": "4d5GspgERQmikeddDkn5ni"
+      },
+      "elementId": "item3982",
+      "href": "https://everynoise.com/engenremap-musicaaguascalentense.html"
+    },
+    {
+      "genreName": "mexican traditional",
+      "positioning": {
+        "top": 15070,
+        "left": 947
+      },
+      "style": {
+        "color": "#779310",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/599ada7e7cfecac100cc0d35c5f4e14dd5f81f1b",
+        "title": "e.g. El Palomo Y El Gorrion \"Ingratos Ojos Mios\"",
+        "trackId": "3FjRafiedw6oeuRwMT0MKF"
+      },
+      "elementId": "item4088",
+      "href": "https://everynoise.com/engenremap-mexicantraditional.html"
+    }
   ]
 }

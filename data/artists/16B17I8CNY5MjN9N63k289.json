@@ -15,14 +15,134 @@
   },
   "elementId": "item99",
   "href": "https://everynoise.com/artistprofile.html?id=16B17I8CNY5MjN9N63k289",
-  "id": "16B17I8CNY5MjN9N63k289",
+  "spotifyId": "16B17I8CNY5MjN9N63k289",
+  "itunesId": null,
   "genres": [
-    "industrialrock",
-    "industrial",
-    "vancouverindie",
-    "cyberpunk",
-    "newbeat",
-    "ebm",
-    "electroindustrial"
+    {
+      "genreName": "industrial rock",
+      "positioning": {
+        "top": 3390,
+        "left": 508
+      },
+      "style": {
+        "color": "#c16660",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e775a13fabb5c7172b542fe7b7aabd2005c166db",
+        "title": "e.g. KMFDM \"Megalomaniac\"",
+        "trackId": "1d3iQh4fTm5D6iRtgrZPZ9"
+      },
+      "elementId": "item380",
+      "href": "https://everynoise.com/engenremap-industrialrock.html"
+    },
+    {
+      "genreName": "industrial",
+      "positioning": {
+        "top": 6075,
+        "left": 508
+      },
+      "style": {
+        "color": "#ae676c",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/427563d67617ed14441021b41b16e935751aa5f4",
+        "title": "e.g. Throbbing Gristle \"Hamburger Lady - Remastered\"",
+        "trackId": "7eAewwhDIvqRKaIuRp71Sv"
+      },
+      "elementId": "item481",
+      "href": "https://everynoise.com/engenremap-industrial.html"
+    },
+    {
+      "genreName": "vancouver indie",
+      "positioning": {
+        "top": 10374,
+        "left": 473
+      },
+      "style": {
+        "color": "#9c8331",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3bd265945183461bed93c8a3affb28e89d7fdc16",
+        "title": "e.g. The Zolas \"Ancient Mars\"",
+        "trackId": "07AG7Pg08JSUKIJEWuh20r"
+      },
+      "elementId": "item968",
+      "href": "https://everynoise.com/engenremap-vancouverindie.html"
+    },
+    {
+      "genreName": "cyberpunk",
+      "positioning": {
+        "top": 3828,
+        "left": 447
+      },
+      "style": {
+        "color": "#b87788",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c580b6ee1692073de238ff753c2cb81fe23b2ea6",
+        "title": "e.g. Street Cleaner \"Nightlife\"",
+        "trackId": "3eOnpUxxM5FjSETY4fWXhd"
+      },
+      "elementId": "item1125",
+      "href": "https://everynoise.com/engenremap-cyberpunk.html"
+    },
+    {
+      "genreName": "new beat",
+      "positioning": {
+        "top": 2194,
+        "left": 883
+      },
+      "style": {
+        "color": "#c2746d",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/30e05d5adcbfd1ce27cc8c7ca5d27d572a79b5d5",
+        "title": "e.g. A Split Second \"Flesh\"",
+        "trackId": "2s0lndhJ7f1Sg1oChArGmD"
+      },
+      "elementId": "item1462",
+      "href": "https://everynoise.com/engenremap-newbeat.html"
+    },
+    {
+      "genreName": "ebm",
+      "positioning": {
+        "top": 1826,
+        "left": 680
+      },
+      "style": {
+        "color": "#cb7264",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5e28fa95dc56c171145a0349174e8195ce0fb469",
+        "title": "e.g. Leæther Strip \"Strap Me Down\"",
+        "trackId": "6GngTlNeYAXE0v0U3Xd3aI"
+      },
+      "elementId": "item2103",
+      "href": "https://everynoise.com/engenremap-ebm.html"
+    },
+    {
+      "genreName": "electro-industrial",
+      "positioning": {
+        "top": 1593,
+        "left": 646
+      },
+      "style": {
+        "color": "#cf6e6c",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6f63f8569484579e47ba3f479a7b4c71c326c218",
+        "title": "e.g. Decoded Feedback \"Phoenix\"",
+        "trackId": "4PYpMLZwzqJbQBlUrz3j0J"
+      },
+      "elementId": "item2815",
+      "href": "https://everynoise.com/engenremap-electroindustrial.html"
+    }
   ]
 }

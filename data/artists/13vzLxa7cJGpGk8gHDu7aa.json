@@ -15,10 +15,62 @@
   },
   "elementId": "item23",
   "href": "https://everynoise.com/artistprofile.html?id=13vzLxa7cJGpGk8gHDu7aa",
-  "id": "13vzLxa7cJGpGk8gHDu7aa",
+  "spotifyId": "13vzLxa7cJGpGk8gHDu7aa",
+  "itunesId": null,
   "genres": [
-    "orientalmetal",
-    "taiwanmetal",
-    "charreddeath"
+    {
+      "genreName": "oriental metal",
+      "positioning": {
+        "top": 6616,
+        "left": 214
+      },
+      "style": {
+        "color": "#d25e5a",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b10a5f2fbb2bf639986d77593b98eeca45a7b672",
+        "title": "e.g. Melechesh \"Ladders To Sumeria\"",
+        "trackId": "0MHj9bCzoNtKVIuEGnUeH6"
+      },
+      "elementId": "item2512",
+      "href": "https://everynoise.com/engenremap-orientalmetal.html"
+    },
+    {
+      "genreName": "taiwan metal",
+      "positioning": {
+        "top": 4834,
+        "left": 183
+      },
+      "style": {
+        "color": "#de505a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bb75d9328cfea72271bbe834c4c0d7e0e3f58693",
+        "title": "e.g. Infernal Chaos \"Return Of Chaos\"",
+        "trackId": "1aVQ9HCavOyHNCw3mX1GpL"
+      },
+      "elementId": "item4969",
+      "href": "https://everynoise.com/engenremap-taiwanmetal.html"
+    },
+    {
+      "genreName": "charred death",
+      "positioning": {
+        "top": 7012,
+        "left": 129
+      },
+      "style": {
+        "color": "#e0456c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/19534545e3ca3a0f46b8246ec3352cb0cad9e9ed",
+        "title": "e.g. Noctem \"Sulphur\"",
+        "trackId": "4YGWqQ46C1zuwzeHlsRoUT"
+      },
+      "elementId": "item5906",
+      "href": "https://everynoise.com/engenremap-charreddeath.html"
+    }
   ]
 }

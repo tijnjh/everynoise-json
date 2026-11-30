@@ -15,9 +15,44 @@
   },
   "elementId": "item161",
   "href": "https://everynoise.com/artistprofile.html?id=6ge3BssssRfg9RGsndmWoA",
-  "id": "6ge3BssssRfg9RGsndmWoA",
+  "spotifyId": "6ge3BssssRfg9RGsndmWoA",
+  "itunesId": null,
   "genres": [
-    "dutchhouse",
-    "circuit"
+    {
+      "genreName": "dutch house",
+      "positioning": {
+        "top": 2339,
+        "left": 832
+      },
+      "style": {
+        "color": "#d27a52",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f81e2e8a2bb25f1c8eedd11622ca9cfdb8eb9cd4",
+        "title": "e.g. Blasterjaxx \"Narco\"",
+        "trackId": "4TuNI3WEMyLQAKRMJmcQdA"
+      },
+      "elementId": "item216",
+      "href": "https://everynoise.com/engenremap-dutchhouse.html"
+    },
+    {
+      "genreName": "circuit",
+      "positioning": {
+        "top": 801,
+        "left": 1157
+      },
+      "style": {
+        "color": "#dd778a",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c4377edca950893dc4523aabe06aa3d4bb83b1b5",
+        "title": "e.g. J Zuart \"This Sound - Radio Mix\"",
+        "trackId": "6wKAXhB9IRA36q1tJs9Uo6"
+      },
+      "elementId": "item2106",
+      "href": "https://everynoise.com/engenremap-circuit.html"
+    }
   ]
 }

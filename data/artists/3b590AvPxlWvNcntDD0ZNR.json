@@ -15,9 +15,44 @@
   },
   "elementId": "item24",
   "href": "https://everynoise.com/artistprofile.html?id=3b590AvPxlWvNcntDD0ZNR",
-  "id": "3b590AvPxlWvNcntDD0ZNR",
+  "spotifyId": "3b590AvPxlWvNcntDD0ZNR",
+  "itunesId": null,
   "genres": [
-    "lofiproduct",
-    "focusbeats"
+    {
+      "genreName": "lo-fi product",
+      "positioning": {
+        "top": 12797,
+        "left": 1084
+      },
+      "style": {
+        "color": "#5b96cb",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bea4a58102cb2b040442809fb911bfd44bf871da",
+        "title": "e.g. Sad LoFi Boy \"Lofi Forgetting To Study\"",
+        "trackId": "1eJ2KX9bNkOQJmcXMBLl5H"
+      },
+      "elementId": "item980",
+      "href": "https://everynoise.com/engenremap-lofiproduct.html"
+    },
+    {
+      "genreName": "focus beats",
+      "positioning": {
+        "top": 13148,
+        "left": 1015
+      },
+      "style": {
+        "color": "#5c9cb4",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/35a79ba6a085b7392eaf8a4908ab69bf2f960bc9",
+        "title": "e.g. Electricsheep42 \"Aburaya\"",
+        "trackId": "1MVc6pgEg4YUrToIAAxkTv"
+      },
+      "elementId": "item1596",
+      "href": "https://everynoise.com/engenremap-focusbeats.html"
+    }
   ]
 }

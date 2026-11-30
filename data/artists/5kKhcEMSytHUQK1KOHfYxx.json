@@ -15,9 +15,44 @@
   },
   "elementId": "item112",
   "href": "https://everynoise.com/artistprofile.html?id=5kKhcEMSytHUQK1KOHfYxx",
-  "id": "5kKhcEMSytHUQK1KOHfYxx",
+  "spotifyId": "5kKhcEMSytHUQK1KOHfYxx",
+  "itunesId": 15190074,
   "genres": [
-    "midwestemo",
-    "frenchemo"
+    {
+      "genreName": "midwest emo",
+      "positioning": {
+        "top": 9871,
+        "left": 333
+      },
+      "style": {
+        "color": "#b87430",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4b116b496f898e4b8f03d4e5dc7a2acba70bedc7",
+        "title": "e.g. Brave Bird \"Scared Enough\"",
+        "trackId": "6iw9Lzmdseky8d3BNerzB9"
+      },
+      "elementId": "item1475",
+      "href": "https://everynoise.com/engenremap-midwestemo.html"
+    },
+    {
+      "genreName": "french emo",
+      "positioning": {
+        "top": 10624,
+        "left": 174
+      },
+      "style": {
+        "color": "#cf5f5e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/771b7497a0f29581e517337840509826a79b118e",
+        "title": "e.g. Sed Non Satiata \"Les hommes sans visage\"",
+        "trackId": "6GeyPP2uOEx2jnqo7YyoSI"
+      },
+      "elementId": "item5087",
+      "href": "https://everynoise.com/engenremap-frenchemo.html"
+    }
   ]
 }

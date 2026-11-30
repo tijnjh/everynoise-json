@@ -15,9 +15,44 @@
   },
   "elementId": "item110",
   "href": "https://everynoise.com/artistprofile.html?id=5F9DUEYKHpGbOeSFGnAKeW",
-  "id": "5F9DUEYKHpGbOeSFGnAKeW",
+  "spotifyId": "5F9DUEYKHpGbOeSFGnAKeW",
+  "itunesId": 325770721,
   "genres": [
-    "postteenpop",
-    "musicaladvocacy"
+    {
+      "genreName": "post-teen pop",
+      "positioning": {
+        "top": 4676,
+        "left": 711
+      },
+      "style": {
+        "color": "#b18604",
+        "fontSize": "112%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5c12459078663a786a28fc43ad3dd306f6bf6bc5",
+        "title": "e.g. Jesse McCartney \"Beautiful Soul\"",
+        "trackId": "1HwpWwa6bnqqRhK8agG4RS"
+      },
+      "elementId": "item107",
+      "href": "https://everynoise.com/engenremap-postteenpop.html"
+    },
+    {
+      "genreName": "musical advocacy",
+      "positioning": {
+        "top": 9230,
+        "left": 490
+      },
+      "style": {
+        "color": "#8e870a",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a07a1ae9d8e9a9ef04e27bc2be38828af0ee373a",
+        "title": "e.g. X Factor Finalists 2009 \"You Are Not Alone\"",
+        "trackId": "2F8PtXLzVEXA5c7xzINCAD"
+      },
+      "elementId": "item2613",
+      "href": "https://everynoise.com/engenremap-musicaladvocacy.html"
+    }
   ]
 }

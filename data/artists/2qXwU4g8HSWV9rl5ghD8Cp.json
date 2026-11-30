@@ -15,9 +15,44 @@
   },
   "elementId": "item15",
   "href": "https://everynoise.com/artistprofile.html?id=2qXwU4g8HSWV9rl5ghD8Cp",
-  "id": "2qXwU4g8HSWV9rl5ghD8Cp",
+  "spotifyId": "2qXwU4g8HSWV9rl5ghD8Cp",
+  "itunesId": null,
   "genres": [
-    "pianissimo",
-    "brainwaves"
+    {
+      "genreName": "pianissimo",
+      "positioning": {
+        "top": 19725,
+        "left": 751
+      },
+      "style": {
+        "color": "#13afe6",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bddbbd65a8a088398e830e6c40739d595ef0f6c4",
+        "title": "e.g. Eleonore Baumann \"Watching the Sunset\"",
+        "trackId": "7ukqqilHzOGgONHa0eRjCh"
+      },
+      "elementId": "item1290",
+      "href": "https://everynoise.com/engenremap-pianissimo.html"
+    },
+    {
+      "genreName": "brain waves",
+      "positioning": {
+        "top": 17855,
+        "left": 161
+      },
+      "style": {
+        "color": "#2670d4",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8583aa3c82007def630ac32b940184487e510092",
+        "title": "e.g. Clark Hamilton \"Clear Your Mind\"",
+        "trackId": "7sPyO6J2SUYQBEzFN4rsmC"
+      },
+      "elementId": "item1609",
+      "href": "https://everynoise.com/engenremap-brainwaves.html"
+    }
   ]
 }

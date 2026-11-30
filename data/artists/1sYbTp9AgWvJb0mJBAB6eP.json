@@ -15,9 +15,44 @@
   },
   "elementId": "item27",
   "href": "https://everynoise.com/artistprofile.html?id=1sYbTp9AgWvJb0mJBAB6eP",
-  "id": "1sYbTp9AgWvJb0mJBAB6eP",
+  "spotifyId": "1sYbTp9AgWvJb0mJBAB6eP",
+  "itunesId": null,
   "genres": [
-    "bossbeat",
-    "rebelblues"
+    {
+      "genreName": "bossbeat",
+      "positioning": {
+        "top": 4367,
+        "left": 781
+      },
+      "style": {
+        "color": "#a68958",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9ddfa494c6e3a24a0ac2d82909432d13a13d2365",
+        "title": "e.g. Skinny Beats \"This Feeling\"",
+        "trackId": "6YevhEdqWRoU0UilJShzJA"
+      },
+      "elementId": "item808",
+      "href": "https://everynoise.com/engenremap-bossbeat.html"
+    },
+    {
+      "genreName": "rebel blues",
+      "positioning": {
+        "top": 4951,
+        "left": 559
+      },
+      "style": {
+        "color": "#ab8447",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/26568a57fcd5719eddf13424a4cac3efa6c8645c",
+        "title": "e.g. JAXSON GAMBLE \"Let's Go\"",
+        "trackId": "6RSuGXM9GVMdXaI8ifGm8d"
+      },
+      "elementId": "item986",
+      "href": "https://everynoise.com/engenremap-rebelblues.html"
+    }
   ]
 }

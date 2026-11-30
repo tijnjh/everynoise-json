@@ -15,9 +15,44 @@
   },
   "elementId": "item117",
   "href": "https://everynoise.com/artistprofile.html?id=2hPcTWItqk71rEzyaHQn7R",
-  "id": "2hPcTWItqk71rEzyaHQn7R",
+  "spotifyId": "2hPcTWItqk71rEzyaHQn7R",
+  "itunesId": null,
   "genres": [
-    "kindermusik",
-    "kinderchor"
+    {
+      "genreName": "kindermusik",
+      "positioning": {
+        "top": 13578,
+        "left": 1077
+      },
+      "style": {
+        "color": "#7c7f1e",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a5f5feb418f2650a84490888768965a0d584d978",
+        "title": "e.g. Simone Sommerland \"La-Le-Lu\"",
+        "trackId": "4fvriHKtGQhSBBKOi6z4Tg"
+      },
+      "elementId": "item327",
+      "href": "https://everynoise.com/engenremap-kindermusik.html"
+    },
+    {
+      "genreName": "kinderchor",
+      "positioning": {
+        "top": 15926,
+        "left": 795
+      },
+      "style": {
+        "color": "#40a627",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/558392c3005d9cdc37b73f62ce6081946d453dbc",
+        "title": "e.g. Berlin Radio Children's Choir \"Mein Körper gehört mir\"",
+        "trackId": "7IrGrdzthrHVSjVbFAUk7K"
+      },
+      "elementId": "item5530",
+      "href": "https://everynoise.com/engenremap-kinderchor.html"
+    }
   ]
 }

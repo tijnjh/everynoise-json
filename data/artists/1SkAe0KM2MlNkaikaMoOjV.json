@@ -15,9 +15,44 @@
   },
   "elementId": "item193",
   "href": "https://everynoise.com/artistprofile.html?id=1SkAe0KM2MlNkaikaMoOjV",
-  "id": "1SkAe0KM2MlNkaikaMoOjV",
+  "spotifyId": "1SkAe0KM2MlNkaikaMoOjV",
+  "itunesId": null,
   "genres": [
-    "turkishfolk",
-    "turkishclassical"
+    {
+      "genreName": "turkish folk",
+      "positioning": {
+        "top": 15746,
+        "left": 609
+      },
+      "style": {
+        "color": "#779212",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8a34e5df38d6d6d255373f2dd026f536982cb5b8",
+        "title": "e.g. Hüseyin Turan \"Edremit'in Gelini\"",
+        "trackId": "4u6nd30NTdh5sjE815I6N3"
+      },
+      "elementId": "item571",
+      "href": "https://everynoise.com/engenremap-turkishfolk.html"
+    },
+    {
+      "genreName": "turkish classical",
+      "positioning": {
+        "top": 19901,
+        "left": 447
+      },
+      "style": {
+        "color": "#49a472",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1a6e0ee8a75497b5b94358f71f4fec59dfc40ef1",
+        "title": "e.g. Ihsan Özgen \"Hicazkar Peşrevi\"",
+        "trackId": "4wMMqnw9FAJRIgWSIK1iYP"
+      },
+      "elementId": "item4723",
+      "href": "https://everynoise.com/engenremap-turkishclassical.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item200",
   "href": "https://everynoise.com/artistprofile.html?id=2PZEd7yktruWruOqORRChA",
-  "id": "2PZEd7yktruWruOqORRChA",
+  "spotifyId": "2PZEd7yktruWruOqORRChA",
+  "itunesId": null,
   "genres": [
-    "albumrock",
-    "rockdrums"
+    {
+      "genreName": "album rock",
+      "positioning": {
+        "top": 10880,
+        "left": 490
+      },
+      "style": {
+        "color": "#ae7119",
+        "fontSize": "121%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4e8704349932ecb754e3c03cdf3b1563309627a0",
+        "title": "e.g. Boston \"More Than a Feeling\"",
+        "trackId": "1QEEqeFIZktqIpPI4jSVSF"
+      },
+      "elementId": "item25",
+      "href": "https://everynoise.com/engenremap-albumrock.html"
+    },
+    {
+      "genreName": "rock drums",
+      "positioning": {
+        "top": 9231,
+        "left": 663
+      },
+      "style": {
+        "color": "#a47743",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c9fb1873b13684eddd0538783354025a0a413724",
+        "title": "e.g. Vinnie Colaiuta \"I'm Tweeked / Attack Of The 20lb Pizza\"",
+        "trackId": "2OYuTa9FD8rIIxvxD3nKgt"
+      },
+      "elementId": "item960",
+      "href": "https://everynoise.com/engenremap-rockdrums.html"
+    }
   ]
 }

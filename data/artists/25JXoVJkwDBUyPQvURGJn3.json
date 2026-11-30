@@ -15,10 +15,62 @@
   },
   "elementId": "item84",
   "href": "https://everynoise.com/artistprofile.html?id=25JXoVJkwDBUyPQvURGJn3",
-  "id": "25JXoVJkwDBUyPQvURGJn3",
+  "spotifyId": "25JXoVJkwDBUyPQvURGJn3",
+  "itunesId": null,
   "genres": [
-    "raplatina",
-    "rapundergroundmexicano",
-    "rapfemeninomexicano"
+    {
+      "genreName": "rap latina",
+      "positioning": {
+        "top": 5401,
+        "left": 1148
+      },
+      "style": {
+        "color": "#ad8f06",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b58e83d7ff00c1f727481d953d9edc5ae0e7ab56",
+        "title": "e.g. Sara Hebe \"Tuve que quemar\"",
+        "trackId": "0FT8y5P1ju2dsFMaM3XtMd"
+      },
+      "elementId": "item336",
+      "href": "https://everynoise.com/engenremap-raplatina.html"
+    },
+    {
+      "genreName": "rap underground mexicano",
+      "positioning": {
+        "top": 7496,
+        "left": 1106
+      },
+      "style": {
+        "color": "#ae7e0a",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a634ba0fce8b7af66ed38f39f05c511f240dc402",
+        "title": "e.g. Tankeone \"Sueño Eterno\"",
+        "trackId": "2qz7kDmufSCuAhfaye9ZMd"
+      },
+      "elementId": "item1651",
+      "href": "https://everynoise.com/engenremap-rapundergroundmexicano.html"
+    },
+    {
+      "genreName": "rap femenino mexicano",
+      "positioning": {
+        "top": 7484,
+        "left": 1110
+      },
+      "style": {
+        "color": "#a18d06",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/396f05555ea8d8c260b83abd5f18b39dc1e2c322",
+        "title": "e.g. Ximbo \"El Cardón\"",
+        "trackId": "1h9pPtB6LTbXLZDgNKgsMR"
+      },
+      "elementId": "item3355",
+      "href": "https://everynoise.com/engenremap-rapfemeninomexicano.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item58",
   "href": "https://everynoise.com/artistprofile.html?id=7rCtCv9kpoHV2ajYOqEGbx",
-  "id": "7rCtCv9kpoHV2ajYOqEGbx",
+  "spotifyId": "7rCtCv9kpoHV2ajYOqEGbx",
+  "itunesId": null,
   "genres": [
-    "sungpoetry",
-    "classicbulgarianpop"
+    {
+      "genreName": "sung poetry",
+      "positioning": {
+        "top": 15374,
+        "left": 751
+      },
+      "style": {
+        "color": "#6f930b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/634ce1a46a03fe4eab06cc5d54ded504feaeef69",
+        "title": "e.g. Wojciech Młynarski \"Nie ma jak u mamy\"",
+        "trackId": "7p40ClatdXb2ZG1o29ODP2"
+      },
+      "elementId": "item2400",
+      "href": "https://everynoise.com/engenremap-sungpoetry.html"
+    },
+    {
+      "genreName": "classic bulgarian pop",
+      "positioning": {
+        "top": 10576,
+        "left": 639
+      },
+      "style": {
+        "color": "#a0840e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6a3f872c0c8aa7de024f853cb4498b5400a1fbe4",
+        "title": "e.g. Margarita Hranova \"Ostavame\"",
+        "trackId": "6sNhfy2s9YIRgGEnySSAdW"
+      },
+      "elementId": "item4194",
+      "href": "https://everynoise.com/engenremap-classicbulgarianpop.html"
+    }
   ]
 }

@@ -15,10 +15,62 @@
   },
   "elementId": "item63",
   "href": "https://everynoise.com/artistprofile.html?id=48vEuFP44nj7nvy6JUx5Vw",
-  "id": "48vEuFP44nj7nvy6JUx5Vw",
+  "spotifyId": "48vEuFP44nj7nvy6JUx5Vw",
+  "itunesId": 252117231,
   "genres": [
-    "entehno",
-    "rebetiko",
-    "bouzouki"
+    {
+      "genreName": "entehno",
+      "positioning": {
+        "top": 15095,
+        "left": 607
+      },
+      "style": {
+        "color": "#749614",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0f6d2c82b9be1900f3a4100e0a2a02b910856eec",
+        "title": "e.g. Tania Tsanaklidou \"Ta Paidia Zografizoun\"",
+        "trackId": "6bBlXTIDMnNLOxa1xlB4hB"
+      },
+      "elementId": "item1693",
+      "href": "https://everynoise.com/engenremap-entehno.html"
+    },
+    {
+      "genreName": "rebetiko",
+      "positioning": {
+        "top": 17008,
+        "left": 866
+      },
+      "style": {
+        "color": "#759314",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/554307dd7d70a7190fb3e7dbe571c223871eed77",
+        "title": "e.g. Stellakis Perpiniadis \"Αραπίνες\"",
+        "trackId": "5oRZdVTDHe9mqY9XYpOfR8"
+      },
+      "elementId": "item2704",
+      "href": "https://everynoise.com/engenremap-rebetiko.html"
+    },
+    {
+      "genreName": "bouzouki",
+      "positioning": {
+        "top": 15510,
+        "left": 770
+      },
+      "style": {
+        "color": "#6f985d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f368f89e1a4b0adf1a5f544dd38665a1e5aa5ce8",
+        "title": "e.g. Thanasis Vasilas \"Varka Sto Yialo\"",
+        "trackId": "0WKkg9F1TEC6ZnzaUG6h3T"
+      },
+      "elementId": "item3504",
+      "href": "https://everynoise.com/engenremap-bouzouki.html"
+    }
   ]
 }

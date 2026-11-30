@@ -15,9 +15,44 @@
   },
   "elementId": "item59",
   "href": "https://everynoise.com/artistprofile.html?id=6gDZ5N0CN5VXivqzC02oZH",
-  "id": "6gDZ5N0CN5VXivqzC02oZH",
+  "spotifyId": "6gDZ5N0CN5VXivqzC02oZH",
+  "itunesId": null,
   "genres": [
-    "cabaret",
-    "classicfemaleblues"
+    {
+      "genreName": "cabaret",
+      "positioning": {
+        "top": 21099,
+        "left": 849
+      },
+      "style": {
+        "color": "#419112",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0829a40981ec4710e3536b48464d2ec0643b04f6",
+        "title": "e.g. Joséphine Baker \"De Temps en Temps\"",
+        "trackId": "76jd74pjVZT9MlEozWQM5u"
+      },
+      "elementId": "item4331",
+      "href": "https://everynoise.com/engenremap-cabaret.html"
+    },
+    {
+      "genreName": "classic female blues",
+      "positioning": {
+        "top": 21070,
+        "left": 1032
+      },
+      "style": {
+        "color": "#3e931f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7154d93cee9eac243adb8d3d88ff691e77d5694f",
+        "title": "e.g. Eva Taylor \"Baby Won't You Please Come Home?\"",
+        "trackId": "72eLmAkk1xoJPYnvId5NtN"
+      },
+      "elementId": "item5613",
+      "href": "https://everynoise.com/engenremap-classicfemaleblues.html"
+    }
   ]
 }

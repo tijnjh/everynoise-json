@@ -15,9 +15,44 @@
   },
   "elementId": "item20",
   "href": "https://everynoise.com/artistprofile.html?id=2T20aaYGdJf8M24Cwn80MX",
-  "id": "2T20aaYGdJf8M24Cwn80MX",
+  "spotifyId": "2T20aaYGdJf8M24Cwn80MX",
+  "itunesId": null,
   "genres": [
-    "nwothm",
-    "neotradmetal"
+    {
+      "genreName": "nwothm",
+      "positioning": {
+        "top": 7136,
+        "left": 216
+      },
+      "style": {
+        "color": "#df562e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cc3777a5caf624c3dbc2d8ab39f71a2dbc6b5d50",
+        "title": "e.g. HIGH SPIRITS \"This Is the Night\"",
+        "trackId": "3NFbjY7c562BrA6KgNTazz"
+      },
+      "elementId": "item3620",
+      "href": "https://everynoise.com/engenremap-nwothm.html"
+    },
+    {
+      "genreName": "neo-trad metal",
+      "positioning": {
+        "top": 5590,
+        "left": 207
+      },
+      "style": {
+        "color": "#e25521",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/603144957bc5f972fdfef3d18b9cb96db90d43bd",
+        "title": "e.g. Jack Starr's Burning Starr \"Sands Of Time\"",
+        "trackId": "7ImFDdwt6EcB6AJUd3vavc"
+      },
+      "elementId": "item4502",
+      "href": "https://everynoise.com/engenremap-neotradmetal.html"
+    }
   ]
 }

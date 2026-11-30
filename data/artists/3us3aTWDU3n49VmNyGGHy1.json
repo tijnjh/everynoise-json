@@ -15,9 +15,44 @@
   },
   "elementId": "item55",
   "href": "https://everynoise.com/artistprofile.html?id=3us3aTWDU3n49VmNyGGHy1",
-  "id": "3us3aTWDU3n49VmNyGGHy1",
+  "spotifyId": "3us3aTWDU3n49VmNyGGHy1",
+  "itunesId": null,
   "genres": [
-    "manguebeat",
-    "novamusicapernambucana"
+    {
+      "genreName": "manguebeat",
+      "positioning": {
+        "top": 9180,
+        "left": 870
+      },
+      "style": {
+        "color": "#a97f16",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/095dc809b2f0273b9e55cb2ce5f6dd74c41d8cd4",
+        "title": "e.g. Mundo Livre S/A \"Meu Esquema\"",
+        "trackId": "5hO3HgwIygwqjkGsw6wdP3"
+      },
+      "elementId": "item923",
+      "href": "https://everynoise.com/engenremap-manguebeat.html"
+    },
+    {
+      "genreName": "nova musica pernambucana",
+      "positioning": {
+        "top": 10448,
+        "left": 793
+      },
+      "style": {
+        "color": "#968b22",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7cf9b59d9bc89ce42e014d457eada2654d283457",
+        "title": "e.g. Siba \"Coruja Muda\"",
+        "trackId": "6p8icuHHSKO4U0QhIb89wU"
+      },
+      "elementId": "item1809",
+      "href": "https://everynoise.com/engenremap-novamusicapernambucana.html"
+    }
   ]
 }

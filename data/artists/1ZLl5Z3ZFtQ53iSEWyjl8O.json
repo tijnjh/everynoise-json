@@ -15,10 +15,62 @@
   },
   "elementId": "item45",
   "href": "https://everynoise.com/artistprofile.html?id=1ZLl5Z3ZFtQ53iSEWyjl8O",
-  "id": "1ZLl5Z3ZFtQ53iSEWyjl8O",
+  "spotifyId": "1ZLl5Z3ZFtQ53iSEWyjl8O",
+  "itunesId": null,
   "genres": [
-    "hamburghiphop",
-    "germanalternativerap",
-    "germantrap"
+    {
+      "genreName": "hamburg hip hop",
+      "positioning": {
+        "top": 9090,
+        "left": 1075
+      },
+      "style": {
+        "color": "#a7841b",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/46ba01007fb3db4ac45dec2144e7b4ca415271a4",
+        "title": "e.g. Dynamite Deluxe \"Grüne Brille\"",
+        "trackId": "3TGXkgak9QCwa631dSKwT7"
+      },
+      "elementId": "item578",
+      "href": "https://everynoise.com/engenremap-hamburghiphop.html"
+    },
+    {
+      "genreName": "german alternative rap",
+      "positioning": {
+        "top": 10320,
+        "left": 1051
+      },
+      "style": {
+        "color": "#a88512",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fb7fef15fb15cc24d5208e17685dfaca6b0acd27",
+        "title": "e.g. Edgar Wasser \"Jesus war geil\"",
+        "trackId": "0IxdKNolVXfkAc3uuNNSZP"
+      },
+      "elementId": "item633",
+      "href": "https://everynoise.com/engenremap-germanalternativerap.html"
+    },
+    {
+      "genreName": "german trap",
+      "positioning": {
+        "top": 5273,
+        "left": 1019
+      },
+      "style": {
+        "color": "#939a08",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/073b5cb9f1ad505eaf8774925d4c184ca838a29f",
+        "title": "e.g. Mo$art \"Bitte Bleib\"",
+        "trackId": "7ppMsyDILA2crL64lhnDa5"
+      },
+      "elementId": "item1031",
+      "href": "https://everynoise.com/engenremap-germantrap.html"
+    }
   ]
 }

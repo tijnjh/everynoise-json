@@ -15,10 +15,62 @@
   },
   "elementId": "item29",
   "href": "https://everynoise.com/artistprofile.html?id=4OAAqMxguLB32DWG6CR6IP",
-  "id": "4OAAqMxguLB32DWG6CR6IP",
+  "spotifyId": "4OAAqMxguLB32DWG6CR6IP",
+  "itunesId": null,
   "genres": [
-    "jazzmexicano",
-    "chapmanstick",
-    "rockprogresivomexicano"
+    {
+      "genreName": "jazz mexicano",
+      "positioning": {
+        "top": 15110,
+        "left": 788
+      },
+      "style": {
+        "color": "#729164",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4ad214b14ac1df935a254c4bc15f755facc41d60",
+        "title": "e.g. Iraida Noriega \"La Puerta\"",
+        "trackId": "43ZmGAx61ddujbcz63hAVm"
+      },
+      "elementId": "item2981",
+      "href": "https://everynoise.com/engenremap-jazzmexicano.html"
+    },
+    {
+      "genreName": "chapman stick",
+      "positioning": {
+        "top": 14500,
+        "left": 591
+      },
+      "style": {
+        "color": "#6899bb",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/edc503e6eeaa1a14a854b17f847ff5fc98213368",
+        "title": "e.g. Greg Howard \"Charmed Life\"",
+        "trackId": "6Ofx9Wc7neEZRRd9MuBr0d"
+      },
+      "elementId": "item5125",
+      "href": "https://everynoise.com/engenremap-chapmanstick.html"
+    },
+    {
+      "genreName": "rock progresivo mexicano",
+      "positioning": {
+        "top": 13231,
+        "left": 495
+      },
+      "style": {
+        "color": "#8e8474",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a4f9db9cde2289a4be100b2a6d6a287e88b2be73",
+        "title": "e.g. Iconoclasta \"Vivir Con El Deseo Sin La Esperanza\"",
+        "trackId": "3KHHRwE7y3RD04bVQkeR8d"
+      },
+      "elementId": "item5557",
+      "href": "https://everynoise.com/engenremap-rockprogresivomexicano.html"
+    }
   ]
 }

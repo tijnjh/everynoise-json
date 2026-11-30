@@ -15,10 +15,62 @@
   },
   "elementId": "item12",
   "href": "https://everynoise.com/artistprofile.html?id=6AZ89uxvjtR2Cpe1hE3kpX",
-  "id": "6AZ89uxvjtR2Cpe1hE3kpX",
+  "spotifyId": "6AZ89uxvjtR2Cpe1hE3kpX",
+  "itunesId": 27396421,
   "genres": [
-    "spanishpunk",
-    "punkurbano",
-    "galicianrock"
+    {
+      "genreName": "spanish punk",
+      "positioning": {
+        "top": 6852,
+        "left": 416
+      },
+      "style": {
+        "color": "#df5a10",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/88392f747558a8a7efd4fe12bf054e0482636d9a",
+        "title": "e.g. Segismundo Toxicómano \"Por Ti\"",
+        "trackId": "02DFLIT4ctTWHJeGstT7ON"
+      },
+      "elementId": "item1122",
+      "href": "https://everynoise.com/engenremap-spanishpunk.html"
+    },
+    {
+      "genreName": "punk urbano",
+      "positioning": {
+        "top": 5386,
+        "left": 396
+      },
+      "style": {
+        "color": "#db6509",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/413448221058800679ea4cfbafefe415adaa4d80",
+        "title": "e.g. Los Reconoces \"La Risa\"",
+        "trackId": "7A1jIoB4KKIeN4gCQEPcsO"
+      },
+      "elementId": "item1465",
+      "href": "https://everynoise.com/engenremap-punkurbano.html"
+    },
+    {
+      "genreName": "galician rock",
+      "positioning": {
+        "top": 6689,
+        "left": 460
+      },
+      "style": {
+        "color": "#cd6618",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/02ae26518bef87eca30cef59a61810bd8b2f1483",
+        "title": "e.g. Os Diplomaticos de Monte-Alto \"Gaiteiro\"",
+        "trackId": "45jF1AU42p4r4BlwjG7mmQ"
+      },
+      "elementId": "item3284",
+      "href": "https://everynoise.com/engenremap-galicianrock.html"
+    }
   ]
 }

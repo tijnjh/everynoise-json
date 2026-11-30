@@ -15,9 +15,44 @@
   },
   "elementId": "item135",
   "href": "https://everynoise.com/artistprofile.html?id=13F9LNBUeRx3FYLr96Bge1",
-  "id": "13F9LNBUeRx3FYLr96Bge1",
+  "spotifyId": "13F9LNBUeRx3FYLr96Bge1",
+  "itunesId": 491187,
   "genres": [
-    "classicalperformance",
-    "orchestralperformance"
+    {
+      "genreName": "classical performance",
+      "positioning": {
+        "top": 21596,
+        "left": 362
+      },
+      "style": {
+        "color": "#279a7d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e64ae1b6e789c754036bfd2db6630fe93250b688",
+        "title": "e.g. René Jacobs \"Le Nozze di Figaro, K. 492: Sinfonia\"",
+        "trackId": "4rjnWmrSRqXVkFWdKMG3pV"
+      },
+      "elementId": "item2340",
+      "href": "https://everynoise.com/engenremap-classicalperformance.html"
+    },
+    {
+      "genreName": "orchestral performance",
+      "positioning": {
+        "top": 21254,
+        "left": 368
+      },
+      "style": {
+        "color": "#2c958b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8ac312ba9a42cb2700b887147f2379738b5b7976",
+        "title": "e.g. Eugen Jochum \"Bach, JS: Mass in B Minor, BWV 232: Crucifixus\"",
+        "trackId": "5TdNSTXwCP9uXD4OFi7WVd"
+      },
+      "elementId": "item3762",
+      "href": "https://everynoise.com/engenremap-orchestralperformance.html"
+    }
   ]
 }

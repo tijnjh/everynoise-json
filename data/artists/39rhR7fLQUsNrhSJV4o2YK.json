@@ -15,10 +15,62 @@
   },
   "elementId": "item63",
   "href": "https://everynoise.com/artistprofile.html?id=39rhR7fLQUsNrhSJV4o2YK",
-  "id": "39rhR7fLQUsNrhSJV4o2YK",
+  "spotifyId": "39rhR7fLQUsNrhSJV4o2YK",
+  "itunesId": null,
   "genres": [
-    "celticmetal",
-    "spanishfolkmetal",
-    "metalcatala"
+    {
+      "genreName": "celtic metal",
+      "positioning": {
+        "top": 7445,
+        "left": 203
+      },
+      "style": {
+        "color": "#ca692d",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/93a24cafadad8f15c254a70189e96ec392a9850a",
+        "title": "e.g. Cruachan \"The Marching Song of Fiach Mac Hugh\"",
+        "trackId": "7tQA4As6Oqq1DxHBa8Mh0K"
+      },
+      "elementId": "item1403",
+      "href": "https://everynoise.com/engenremap-celticmetal.html"
+    },
+    {
+      "genreName": "spanish folk metal",
+      "positioning": {
+        "top": 7915,
+        "left": 229
+      },
+      "style": {
+        "color": "#cd6a27",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3edc97340e7b73ddad2e9552a699be57c47cf8e1",
+        "title": "e.g. Salduie \"Los Fuegos de Belenus\"",
+        "trackId": "7dFWF94Tp1es3dKkZ5N46a"
+      },
+      "elementId": "item1543",
+      "href": "https://everynoise.com/engenremap-spanishfolkmetal.html"
+    },
+    {
+      "genreName": "metal catala",
+      "positioning": {
+        "top": 6248,
+        "left": 258
+      },
+      "style": {
+        "color": "#d75c4e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c28e78dfa5194677e310d54f3bfe1020a0921a67",
+        "title": "e.g. Crisix \"Ultra Thrash\"",
+        "trackId": "02DBrXnHrruEV5SvswEAqA"
+      },
+      "elementId": "item4786",
+      "href": "https://everynoise.com/engenremap-metalcatala.html"
+    }
   ]
 }

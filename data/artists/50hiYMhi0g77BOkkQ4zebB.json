@@ -15,10 +15,62 @@
   },
   "elementId": "item89",
   "href": "https://everynoise.com/artistprofile.html?id=50hiYMhi0g77BOkkQ4zebB",
-  "id": "50hiYMhi0g77BOkkQ4zebB",
+  "spotifyId": "50hiYMhi0g77BOkkQ4zebB",
+  "itunesId": 616531,
   "genres": [
-    "classical",
-    "classicalperformance",
-    "classicalcello"
+    {
+      "genreName": "classical",
+      "positioning": {
+        "top": 21730,
+        "left": 380
+      },
+      "style": {
+        "color": "#24a193",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/13025c200f29b51f981e9821274b18090cd7d2d0",
+        "title": "e.g. Richard Strauss \"Morgen, Op. 27 No. 4 (Arr. Reger for Piano)\"",
+        "trackId": "1YHB1xwXPgCkuGjQ0prNdb"
+      },
+      "elementId": "item151",
+      "href": "https://everynoise.com/engenremap-classical.html"
+    },
+    {
+      "genreName": "classical performance",
+      "positioning": {
+        "top": 21596,
+        "left": 362
+      },
+      "style": {
+        "color": "#279a7d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e64ae1b6e789c754036bfd2db6630fe93250b688",
+        "title": "e.g. René Jacobs \"Le Nozze di Figaro, K. 492: Sinfonia\"",
+        "trackId": "4rjnWmrSRqXVkFWdKMG3pV"
+      },
+      "elementId": "item2340",
+      "href": "https://everynoise.com/engenremap-classicalperformance.html"
+    },
+    {
+      "genreName": "classical cello",
+      "positioning": {
+        "top": 21864,
+        "left": 302
+      },
+      "style": {
+        "color": "#21a5b4",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bb2870e03e47d9c75aa4893bab4237f84ed79d37",
+        "title": "e.g. Lynn Harrell \"Orfeo ed Euridice, Wq. 30 / Act 2: Dance of the Blessed Spirits (Melody in B minor)\"",
+        "trackId": "1xKqK9hrIRN0rnHbRfmbv5"
+      },
+      "elementId": "item3757",
+      "href": "https://everynoise.com/engenremap-classicalcello.html"
+    }
   ]
 }

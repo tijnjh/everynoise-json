@@ -15,9 +15,44 @@
   },
   "elementId": "item77",
   "href": "https://everynoise.com/artistprofile.html?id=2yI2kcdxWbdnP2RCCChHxQ",
-  "id": "2yI2kcdxWbdnP2RCCChHxQ",
+  "spotifyId": "2yI2kcdxWbdnP2RCCChHxQ",
+  "itunesId": null,
   "genres": [
-    "pittsburghrock",
-    "indiepoprock"
+    {
+      "genreName": "pittsburgh rock",
+      "positioning": {
+        "top": 9094,
+        "left": 410
+      },
+      "style": {
+        "color": "#b6731a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/673c4f031b54b96d15023d5af17df24e0b1bf220",
+        "title": "e.g. Rusted Root \"Send Me On My Way\"",
+        "trackId": "6XK6Zw6JkFsHXzAcMWNiIr"
+      },
+      "elementId": "item3231",
+      "href": "https://everynoise.com/engenremap-pittsburghrock.html"
+    },
+    {
+      "genreName": "indie pop rock",
+      "positioning": {
+        "top": 5741,
+        "left": 479
+      },
+      "style": {
+        "color": "#a38229",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5b9509ba445bdb9ba3833d81392e859726dc0c52",
+        "title": "e.g. Kingsfoil \"Grapevine Valentine\"",
+        "trackId": "0r2vPIbVws8qESpX99Ii4H"
+      },
+      "elementId": "item4212",
+      "href": "https://everynoise.com/engenremap-indiepoprock.html"
+    }
   ]
 }

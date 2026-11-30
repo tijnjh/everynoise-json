@@ -15,9 +15,44 @@
   },
   "elementId": "item163",
   "href": "https://everynoise.com/artistprofile.html?id=7BaSOOhWzKYXrLxYoBvMax",
-  "id": "7BaSOOhWzKYXrLxYoBvMax",
+  "spotifyId": "7BaSOOhWzKYXrLxYoBvMax",
+  "itunesId": null,
   "genres": [
-    "germanhiphop",
-    "germantrap"
+    {
+      "genreName": "german hip hop",
+      "positioning": {
+        "top": 9579,
+        "left": 1070
+      },
+      "style": {
+        "color": "#a68e12",
+        "fontSize": "115%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fde79b7f740702c6e292119e6ece55764b247d5d",
+        "title": "e.g. Jamule \"Liege wieder wach\"",
+        "trackId": "2knDuFWczh1Wv92eBAdPTa"
+      },
+      "elementId": "item63",
+      "href": "https://everynoise.com/engenremap-germanhiphop.html"
+    },
+    {
+      "genreName": "german trap",
+      "positioning": {
+        "top": 5273,
+        "left": 1019
+      },
+      "style": {
+        "color": "#939a08",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/073b5cb9f1ad505eaf8774925d4c184ca838a29f",
+        "title": "e.g. Mo$art \"Bitte Bleib\"",
+        "trackId": "7ppMsyDILA2crL64lhnDa5"
+      },
+      "elementId": "item1031",
+      "href": "https://everynoise.com/engenremap-germantrap.html"
+    }
   ]
 }

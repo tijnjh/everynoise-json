@@ -15,10 +15,62 @@
   },
   "elementId": "item128",
   "href": "https://everynoise.com/artistprofile.html?id=0kgzsELkTqlBM4FAnOwra5",
-  "id": "0kgzsELkTqlBM4FAnOwra5",
+  "spotifyId": "0kgzsELkTqlBM4FAnOwra5",
+  "itunesId": null,
   "genres": [
-    "czechpop",
-    "slovakpop",
-    "slovakrock"
+    {
+      "genreName": "czech pop",
+      "positioning": {
+        "top": 10489,
+        "left": 612
+      },
+      "style": {
+        "color": "#988806",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f565faa968e0554c6e55943c83942d69df7d9221",
+        "title": "e.g. Poetika \"PŮLNOC\"",
+        "trackId": "3VJmBjB4drnnze28oSBSCd"
+      },
+      "elementId": "item743",
+      "href": "https://everynoise.com/engenremap-czechpop.html"
+    },
+    {
+      "genreName": "slovak pop",
+      "positioning": {
+        "top": 10288,
+        "left": 633
+      },
+      "style": {
+        "color": "#9c8610",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ae02bb412e8485619925f4b8cce00111d9394d32",
+        "title": "e.g. Jana Kirschner \"Modra\"",
+        "trackId": "6WfhZNzOioBmDUq4xb5kvz"
+      },
+      "elementId": "item2017",
+      "href": "https://everynoise.com/engenremap-slovakpop.html"
+    },
+    {
+      "genreName": "slovak rock",
+      "positioning": {
+        "top": 6411,
+        "left": 646
+      },
+      "style": {
+        "color": "#b5791d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bbb452db3e47387389c00d8dd9e838e700f8ff46",
+        "title": "e.g. Gladiator \"Ked sa laska podari\"",
+        "trackId": "0yFZK1xLhirPCbfIEkAYmy"
+      },
+      "elementId": "item2171",
+      "href": "https://everynoise.com/engenremap-slovakrock.html"
+    }
   ]
 }

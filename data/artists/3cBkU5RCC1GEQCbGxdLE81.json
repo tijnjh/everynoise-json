@@ -15,9 +15,44 @@
   },
   "elementId": "item11",
   "href": "https://everynoise.com/artistprofile.html?id=3cBkU5RCC1GEQCbGxdLE81",
-  "id": "3cBkU5RCC1GEQCbGxdLE81",
+  "spotifyId": "3cBkU5RCC1GEQCbGxdLE81",
+  "itunesId": 579706858,
   "genres": [
-    "tradquebecois",
-    "folklorequebecois"
+    {
+      "genreName": "trad quebecois",
+      "positioning": {
+        "top": 12798,
+        "left": 821
+      },
+      "style": {
+        "color": "#a38422",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0492b5d28c505fbbacb6a306d90e5b03af4459a7",
+        "title": "e.g. Le Bal À L’Huile \"Daniel Boone\"",
+        "trackId": "5MoEr2XhT5PMQvXOHxFgSX"
+      },
+      "elementId": "item4044",
+      "href": "https://everynoise.com/engenremap-tradquebecois.html"
+    },
+    {
+      "genreName": "folklore quebecois",
+      "positioning": {
+        "top": 15008,
+        "left": 1002
+      },
+      "style": {
+        "color": "#9d8a3c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9c69e91d2a2d215d890b4f45e41e398c1836899a",
+        "title": "e.g. Oscar Thiffault \"Y mouillera pu pantoute\"",
+        "trackId": "7L6iOPwcAzLuQ7Gw0HgCNu"
+      },
+      "elementId": "item5996",
+      "href": "https://everynoise.com/engenremap-folklorequebecois.html"
+    }
   ]
 }

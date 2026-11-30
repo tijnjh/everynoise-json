@@ -15,9 +15,44 @@
   },
   "elementId": "item5",
   "href": "https://everynoise.com/artistprofile.html?id=1caoBfXJrbKCwIaTzGkyHn",
-  "id": "1caoBfXJrbKCwIaTzGkyHn",
+  "spotifyId": "1caoBfXJrbKCwIaTzGkyHn",
+  "itunesId": null,
   "genres": [
-    "nzpop",
-    "nzreggae"
+    {
+      "genreName": "nz pop",
+      "positioning": {
+        "top": 7631,
+        "left": 804
+      },
+      "style": {
+        "color": "#899310",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/aca7247c4bb224065d94177597842f9e15078237",
+        "title": "e.g. Drax Project \"Catching Feelings (feat. SIX60)\"",
+        "trackId": "0gCNs3jCCDhObAK0MRghtv"
+      },
+      "elementId": "item556",
+      "href": "https://everynoise.com/engenremap-nzpop.html"
+    },
+    {
+      "genreName": "nz reggae",
+      "positioning": {
+        "top": 4520,
+        "left": 1055
+      },
+      "style": {
+        "color": "#9b8c30",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cb0eefd5b759e42c3101ee2d6a6ca2e8e8cc0a62",
+        "title": "e.g. 1814 \"Jah Rastafari\"",
+        "trackId": "2EYh1D0vwuMKmkYxdykhX9"
+      },
+      "elementId": "item1380",
+      "href": "https://everynoise.com/engenremap-nzreggae.html"
+    }
   ]
 }

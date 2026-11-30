@@ -15,9 +15,44 @@
   },
   "elementId": "item1",
   "href": "https://everynoise.com/artistprofile.html?id=5CK0g8yxcuauorabPxsA5K",
-  "id": "5CK0g8yxcuauorabPxsA5K",
+  "spotifyId": "5CK0g8yxcuauorabPxsA5K",
+  "itunesId": 1483534567,
   "genres": [
-    "naat",
-    "malayalammadh"
+    {
+      "genreName": "naat",
+      "positioning": {
+        "top": 16920,
+        "left": 674
+      },
+      "style": {
+        "color": "#828b01",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3eaa186d852d16688f0bd65b0d34ddaa682fd84c",
+        "title": "e.g. Hafiz Ahmed Raza Qadri \"Bulalo Ya Rasulallah\"",
+        "trackId": "3wpyQ2ici0PJZ4EpiHcCmF"
+      },
+      "elementId": "item3150",
+      "href": "https://everynoise.com/engenremap-naat.html"
+    },
+    {
+      "genreName": "malayalam madh",
+      "positioning": {
+        "top": 13908,
+        "left": 834
+      },
+      "style": {
+        "color": "#968001",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/346668164eef29d2563de381dd52d94f4c5b12e6",
+        "title": "e.g. Hisham Kochanoor \"Piranna Mann Piriyalaay\"",
+        "trackId": "08H3f0upSyDKHPjWpUkuM0"
+      },
+      "elementId": "item3729",
+      "href": "https://everynoise.com/engenremap-malayalammadh.html"
+    }
   ]
 }

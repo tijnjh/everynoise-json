@@ -15,9 +15,44 @@
   },
   "elementId": "item25",
   "href": "https://everynoise.com/artistprofile.html?id=7M0riT0CRD7caslbS9CD0U",
-  "id": "7M0riT0CRD7caslbS9CD0U",
+  "spotifyId": "7M0riT0CRD7caslbS9CD0U",
+  "itunesId": null,
   "genres": [
-    "hardbass",
-    "russianrave"
+    {
+      "genreName": "hard bass",
+      "positioning": {
+        "top": 1454,
+        "left": 1070
+      },
+      "style": {
+        "color": "#e7685f",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/54466a7111e26152d2717d50d7434279aef8b8b0",
+        "title": "e.g. Hard Liner \"Fuck My Brain\"",
+        "trackId": "3WveMYltAQSdEOX8sORUrG"
+      },
+      "elementId": "item1823",
+      "href": "https://everynoise.com/engenremap-hardbass.html"
+    },
+    {
+      "genreName": "russian rave",
+      "positioning": {
+        "top": 2776,
+        "left": 907
+      },
+      "style": {
+        "color": "#d07925",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/82c07022db4c73e9b02541904c5f8dcc1738bcfe",
+        "title": "e.g. ФРИК ПАТИ \"Влюбиться и плакать\"",
+        "trackId": "37s3I2iMWXt1TahI1eznoi"
+      },
+      "elementId": "item1892",
+      "href": "https://everynoise.com/engenremap-russianrave.html"
+    }
   ]
 }

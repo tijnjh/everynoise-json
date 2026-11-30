@@ -15,9 +15,44 @@
   },
   "elementId": "item150",
   "href": "https://everynoise.com/artistprofile.html?id=5clpSPFnVCUghQIGEXgzcE",
-  "id": "5clpSPFnVCUghQIGEXgzcE",
+  "spotifyId": "5clpSPFnVCUghQIGEXgzcE",
+  "itunesId": 1204411332,
   "genres": [
-    "norwegianpop",
-    "scandinavianrb"
+    {
+      "genreName": "norwegian pop",
+      "positioning": {
+        "top": 8802,
+        "left": 624
+      },
+      "style": {
+        "color": "#8e9112",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e786a574eb5ba9cf3cf84a88b6024d19584b55eb",
+        "title": "e.g. Sondre Justad \"Ikke som de andre\"",
+        "trackId": "3lYlbSVfxrSDE7FwO5fzzI"
+      },
+      "elementId": "item502",
+      "href": "https://everynoise.com/engenremap-norwegianpop.html"
+    },
+    {
+      "genreName": "scandinavian r&b",
+      "positioning": {
+        "top": 7115,
+        "left": 905
+      },
+      "style": {
+        "color": "#8e910f",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fb9b4cb15d764320d7d12fdf93b26f004fbc5fa6",
+        "title": "e.g. Bette \"Fin Regn\"",
+        "trackId": "6bSW1ulgeoD2wSHP017uXe"
+      },
+      "elementId": "item1756",
+      "href": "https://everynoise.com/engenremap-scandinavianrb.html"
+    }
   ]
 }

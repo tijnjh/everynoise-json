@@ -15,9 +15,44 @@
   },
   "elementId": "item130",
   "href": "https://everynoise.com/artistprofile.html?id=2ePYUsltJRIYXCcMPN81Vx",
-  "id": "2ePYUsltJRIYXCcMPN81Vx",
+  "spotifyId": "2ePYUsltJRIYXCcMPN81Vx",
+  "itunesId": null,
   "genres": [
-    "speedmetal",
-    "swedishheavymetal"
+    {
+      "genreName": "speed metal",
+      "positioning": {
+        "top": 8222,
+        "left": 203
+      },
+      "style": {
+        "color": "#e24a31",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fef6939070f877d0d6670492eeb2b8ae253ecc1a",
+        "title": "e.g. Metal Church \"Metal Church\"",
+        "trackId": "34LXW73avo8xz0NLiVuiow"
+      },
+      "elementId": "item435",
+      "href": "https://everynoise.com/engenremap-speedmetal.html"
+    },
+    {
+      "genreName": "swedish heavy metal",
+      "positioning": {
+        "top": 5777,
+        "left": 218
+      },
+      "style": {
+        "color": "#e05920",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cfb1cfbcc213765543ab1fac512d6abd01632735",
+        "title": "e.g. Air Raid \"Entering the Zone Zero\"",
+        "trackId": "4U3ZldRN77YHc23gx7sW9c"
+      },
+      "elementId": "item2562",
+      "href": "https://everynoise.com/engenremap-swedishheavymetal.html"
+    }
   ]
 }

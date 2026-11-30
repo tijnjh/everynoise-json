@@ -15,9 +15,44 @@
   },
   "elementId": "item68",
   "href": "https://everynoise.com/artistprofile.html?id=5d2POCYAVv4ardPLgc6kH0",
-  "id": "5d2POCYAVv4ardPLgc6kH0",
+  "spotifyId": "5d2POCYAVv4ardPLgc6kH0",
+  "itunesId": 469870367,
   "genres": [
-    "rockcatala",
-    "musicamenorquina"
+    {
+      "genreName": "rock catala",
+      "positioning": {
+        "top": 11056,
+        "left": 694
+      },
+      "style": {
+        "color": "#928812",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e167bc842fc3bfd750c7cc0aa726c73f6b0c856e",
+        "title": "e.g. Gossos \"Corren\"",
+        "trackId": "05PSmIGYiyhu3h4woxunJz"
+      },
+      "elementId": "item1630",
+      "href": "https://everynoise.com/engenremap-rockcatala.html"
+    },
+    {
+      "genreName": "musica menorquina",
+      "positioning": {
+        "top": 14651,
+        "left": 739
+      },
+      "style": {
+        "color": "#7c8f1d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/017f9ff8a72ff2e08b6cf6b23660af8b07955350",
+        "title": "e.g. Pèl De Gall \"Paradís\"",
+        "trackId": "5RZNOfCnhURjTFqacuAijj"
+      },
+      "elementId": "item5527",
+      "href": "https://everynoise.com/engenremap-musicamenorquina.html"
+    }
   ]
 }

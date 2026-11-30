@@ -15,9 +15,44 @@
   },
   "elementId": "item100",
   "href": "https://everynoise.com/artistprofile.html?id=43ggPpqJfURlt9LZ0Xmqv2",
-  "id": "43ggPpqJfURlt9LZ0Xmqv2",
+  "spotifyId": "43ggPpqJfURlt9LZ0Xmqv2",
+  "itunesId": null,
   "genres": [
-    "blackthrash",
-    "blackenedcrust"
+    {
+      "genreName": "black thrash",
+      "positioning": {
+        "top": 10018,
+        "left": 129
+      },
+      "style": {
+        "color": "#e43773",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2efe88664fd76358e3bc43e051fdd7a103135c56",
+        "title": "e.g. Deathhammer \"Warriors of Evil\"",
+        "trackId": "6jwaOZS3PhZk4SNxII4Uof"
+      },
+      "elementId": "item2650",
+      "href": "https://everynoise.com/engenremap-blackthrash.html"
+    },
+    {
+      "genreName": "blackened crust",
+      "positioning": {
+        "top": 11428,
+        "left": 40
+      },
+      "style": {
+        "color": "#de3489",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/673f95317890643f5218da28511ab579fdfd9019",
+        "title": "e.g. Martyrdöd \"List\"",
+        "trackId": "49LYtFEYshPTzWkE9JQSvE"
+      },
+      "elementId": "item4485",
+      "href": "https://everynoise.com/engenremap-blackenedcrust.html"
+    }
   ]
 }

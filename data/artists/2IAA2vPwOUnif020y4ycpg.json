@@ -15,9 +15,44 @@
   },
   "elementId": "item178",
   "href": "https://everynoise.com/artistprofile.html?id=2IAA2vPwOUnif020y4ycpg",
-  "id": "2IAA2vPwOUnif020y4ycpg",
+  "spotifyId": "2IAA2vPwOUnif020y4ycpg",
+  "itunesId": null,
   "genres": [
-    "banjo",
-    "michiganindie"
+    {
+      "genreName": "banjo",
+      "positioning": {
+        "top": 16318,
+        "left": 885
+      },
+      "style": {
+        "color": "#709231",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7dc20a1799c5603653180febde3b68c49a1104e2",
+        "title": "e.g. J.D. Crowe & The New South \"Old Home Place\"",
+        "trackId": "4JQYyvk9dOqYNTyBzUoPxU"
+      },
+      "elementId": "item1851",
+      "href": "https://everynoise.com/engenremap-banjo.html"
+    },
+    {
+      "genreName": "michigan indie",
+      "positioning": {
+        "top": 12860,
+        "left": 559
+      },
+      "style": {
+        "color": "#8a8722",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/28c15c65f22c540e077b62608757c490cf85f56c",
+        "title": "e.g. May Erlewine \"Days Go By\"",
+        "trackId": "5NgXLG5PSZ3ANr25I6cDJu"
+      },
+      "elementId": "item2308",
+      "href": "https://everynoise.com/engenremap-michiganindie.html"
+    }
   ]
 }

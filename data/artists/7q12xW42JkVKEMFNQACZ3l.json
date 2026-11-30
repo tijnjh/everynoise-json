@@ -15,11 +15,80 @@
   },
   "elementId": "item62",
   "href": "https://everynoise.com/artistprofile.html?id=7q12xW42JkVKEMFNQACZ3l",
-  "id": "7q12xW42JkVKEMFNQACZ3l",
+  "spotifyId": "7q12xW42JkVKEMFNQACZ3l",
+  "itunesId": null,
   "genres": [
-    "suomirock",
-    "finnishmetal",
-    "finnishheavymetal",
-    "rautalanka"
+    {
+      "genreName": "suomi rock",
+      "positioning": {
+        "top": 8934,
+        "left": 599
+      },
+      "style": {
+        "color": "#a97e10",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cbdf284169459662d42bdb6a244dcaed53fe7029",
+        "title": "e.g. Ismo Alanko \"Taiteilijaelämää\"",
+        "trackId": "5Jrw5bbvh56dZVDwQGs23d"
+      },
+      "elementId": "item940",
+      "href": "https://everynoise.com/engenremap-suomirock.html"
+    },
+    {
+      "genreName": "finnish metal",
+      "positioning": {
+        "top": 5063,
+        "left": 179
+      },
+      "style": {
+        "color": "#d26749",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9dd7b1a37049d6fe7846fe73310978274f08f5e1",
+        "title": "e.g. Kaunis Kuolematon \"Surussa Uinuva\"",
+        "trackId": "0yQuxwILJyBMaMPbnDHUrK"
+      },
+      "elementId": "item1198",
+      "href": "https://everynoise.com/engenremap-finnishmetal.html"
+    },
+    {
+      "genreName": "finnish heavy metal",
+      "positioning": {
+        "top": 4646,
+        "left": 227
+      },
+      "style": {
+        "color": "#d86329",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/82d3aff95d9d699a22a44b4dcd935f7aa1512cee",
+        "title": "e.g. Stam1na \"Vereen piirretty viiva\"",
+        "trackId": "1Gx9WNMMRQaDlfTs44OPmQ"
+      },
+      "elementId": "item1985",
+      "href": "https://everynoise.com/engenremap-finnishheavymetal.html"
+    },
+    {
+      "genreName": "rautalanka",
+      "positioning": {
+        "top": 9770,
+        "left": 479
+      },
+      "style": {
+        "color": "#ad8879",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d9ae546c3a938c673c1e17132813113a63e35d3e",
+        "title": "e.g. The Aftons \"Emma\"",
+        "trackId": "3xxegI0OwjPm6J06uMsZEo"
+      },
+      "elementId": "item4751",
+      "href": "https://everynoise.com/engenremap-rautalanka.html"
+    }
   ]
 }

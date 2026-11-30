@@ -15,9 +15,44 @@
   },
   "elementId": "item125",
   "href": "https://everynoise.com/artistprofile.html?id=13fQpdj4xMKM4gbQUcB00T",
-  "id": "13fQpdj4xMKM4gbQUcB00T",
+  "spotifyId": "13fQpdj4xMKM4gbQUcB00T",
+  "itunesId": null,
   "genres": [
-    "popurbaine",
-    "cloudrapfrancais"
+    {
+      "genreName": "pop urbaine",
+      "positioning": {
+        "top": 9076,
+        "left": 1092
+      },
+      "style": {
+        "color": "#ab9003",
+        "fontSize": "115%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d1f8288c1c6a5b26d3cbcb31c1718837757d88e1",
+        "title": "e.g. Niro \"Qui sait ? (feat. ElGrandeToto)\"",
+        "trackId": "3ejjmzEsUfObGdmmQRVmM2"
+      },
+      "elementId": "item64",
+      "href": "https://everynoise.com/engenremap-popurbaine.html"
+    },
+    {
+      "genreName": "cloud rap francais",
+      "positioning": {
+        "top": 11315,
+        "left": 1047
+      },
+      "style": {
+        "color": "#8d9803",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d8775cc66d27d1bce8bed3d761798fee5f123354",
+        "title": "e.g. Roshi \"Journal de bord\"",
+        "trackId": "7ATSdSIJfgcaIiJz0U7WCT"
+      },
+      "elementId": "item452",
+      "href": "https://everynoise.com/engenremap-cloudrapfrancais.html"
+    }
   ]
 }

@@ -15,11 +15,80 @@
   },
   "elementId": "item77",
   "href": "https://everynoise.com/artistprofile.html?id=6O2zJ0tId7g07yzHtX0yap",
-  "id": "6O2zJ0tId7g07yzHtX0yap",
+  "spotifyId": "6O2zJ0tId7g07yzHtX0yap",
+  "itunesId": null,
   "genres": [
-    "hiphop",
-    "eastcoasthiphop",
-    "queenshiphop",
-    "hardcorehiphop"
+    {
+      "genreName": "hip hop",
+      "positioning": {
+        "top": 6854,
+        "left": 1086
+      },
+      "style": {
+        "color": "#ac7f08",
+        "fontSize": "135%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f27225424bca80900ee9a32f4a494c900a012200",
+        "title": "e.g. Nas \"N.Y. State of Mind\"",
+        "trackId": "0trHOzAhNpGCsGBEu7dOJo"
+      },
+      "elementId": "item5",
+      "href": "https://everynoise.com/engenremap-hiphop.html"
+    },
+    {
+      "genreName": "east coast hip hop",
+      "positioning": {
+        "top": 7975,
+        "left": 1112
+      },
+      "style": {
+        "color": "#b4710e",
+        "fontSize": "112%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cea4658190b7d2e1ea6d960db419f18e65e9a2e7",
+        "title": "e.g. Kool G Rap \"Fast Life (with Nas)\"",
+        "trackId": "4TyOdHslAsrWZyXuStT2Ay"
+      },
+      "elementId": "item97",
+      "href": "https://everynoise.com/engenremap-eastcoasthiphop.html"
+    },
+    {
+      "genreName": "queens hip hop",
+      "positioning": {
+        "top": 9606,
+        "left": 1070
+      },
+      "style": {
+        "color": "#b67408",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0f64f9256df3a68f05e59f6478fb4de8e1b79c29",
+        "title": "e.g. Tragedy Khadafi \"1st Day of Spring\"",
+        "trackId": "5IOa30P7Tgik2fvPnZlD1v"
+      },
+      "elementId": "item218",
+      "href": "https://everynoise.com/engenremap-queenshiphop.html"
+    },
+    {
+      "genreName": "hardcore hip hop",
+      "positioning": {
+        "top": 10245,
+        "left": 1086
+      },
+      "style": {
+        "color": "#b37309",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8062e443b38b4722016771eefe939c5b4de62c34",
+        "title": "e.g. Raekwon \"Ice Cream (feat. Ghostface Killah, Method Man & Cappadonna)\"",
+        "trackId": "6SI4JD7iyQ0rrudhCNtMv0"
+      },
+      "elementId": "item249",
+      "href": "https://everynoise.com/engenremap-hardcorehiphop.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item15",
   "href": "https://everynoise.com/artistprofile.html?id=6ik9bjjFeSdO1cue8p2V7G",
-  "id": "6ik9bjjFeSdO1cue8p2V7G",
+  "spotifyId": "6ik9bjjFeSdO1cue8p2V7G",
+  "itunesId": null,
   "genres": [
-    "popreggaeton",
-    "venezuelanrock"
+    {
+      "genreName": "pop reggaeton",
+      "positioning": {
+        "top": 4793,
+        "left": 1115
+      },
+      "style": {
+        "color": "#b78b01",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8f78ea09b3efe7211c95f7cde273219b074164d2",
+        "title": "e.g. Gustavo Elis \"No Me Dejes Solo\"",
+        "trackId": "4LNGo6d8IwTdAuIeJlmALt"
+      },
+      "elementId": "item227",
+      "href": "https://everynoise.com/engenremap-popreggaeton.html"
+    },
+    {
+      "genreName": "venezuelan rock",
+      "positioning": {
+        "top": 8964,
+        "left": 804
+      },
+      "style": {
+        "color": "#a88019",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/80d0d1a3b3dcf64ae7b52b3e8d2170c3ab9ec1fa",
+        "title": "e.g. Sentimiento Muerto \"Una Extraña Sensación de Soledad\"",
+        "trackId": "6mtlnE4RJ6jpJ4K6HoUEE5"
+      },
+      "elementId": "item1227",
+      "href": "https://everynoise.com/engenremap-venezuelanrock.html"
+    }
   ]
 }

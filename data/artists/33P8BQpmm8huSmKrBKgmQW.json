@@ -15,11 +15,80 @@
   },
   "elementId": "item215",
   "href": "https://everynoise.com/artistprofile.html?id=33P8BQpmm8huSmKrBKgmQW",
-  "id": "33P8BQpmm8huSmKrBKgmQW",
+  "spotifyId": "33P8BQpmm8huSmKrBKgmQW",
+  "itunesId": null,
   "genres": [
-    "blackmetal",
-    "slavicmetal",
-    "ukrainianblackmetal",
-    "rawblackmetal"
+    {
+      "genreName": "black metal",
+      "positioning": {
+        "top": 10538,
+        "left": 85
+      },
+      "style": {
+        "color": "#db3d80",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4ce024462ad73817d5c7d61bb0134ebbc4eba6ec",
+        "title": "e.g. Taake \"Myr\"",
+        "trackId": "45zV1C4nVWMRz7yLcQ5Rmo"
+      },
+      "elementId": "item1154",
+      "href": "https://everynoise.com/engenremap-blackmetal.html"
+    },
+    {
+      "genreName": "slavic metal",
+      "positioning": {
+        "top": 7731,
+        "left": 161
+      },
+      "style": {
+        "color": "#cf5c63",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/14e6776d2f00df66ef7598e7f933442f9268f87b",
+        "title": "e.g. SatanaKozel \"Битва\"",
+        "trackId": "5xO2t9YvLFp5Nuty8XkRge"
+      },
+      "elementId": "item3842",
+      "href": "https://everynoise.com/engenremap-slavicmetal.html"
+    },
+    {
+      "genreName": "ukrainian black metal",
+      "positioning": {
+        "top": 9500,
+        "left": 64
+      },
+      "style": {
+        "color": "#b657a8",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/37275338f98ea4b83f546615f4158a1075f2ad1d",
+        "title": "e.g. Dead Christ Cult \"Я Син України\"",
+        "trackId": "0L7aLtIa1MV6KykW4mr12b"
+      },
+      "elementId": "item4684",
+      "href": "https://everynoise.com/engenremap-ukrainianblackmetal.html"
+    },
+    {
+      "genreName": "raw black metal",
+      "positioning": {
+        "top": 10452,
+        "left": 76
+      },
+      "style": {
+        "color": "#c83b9c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4537d47bb0b766063db3f288865b2e528bb4100f",
+        "title": "e.g. Vampirska \"Dreamblack: Drowning in Anhedonia\"",
+        "trackId": "1JSQhSugvOlAPWvpXJUdin"
+      },
+      "elementId": "item5351",
+      "href": "https://everynoise.com/engenremap-rawblackmetal.html"
+    }
   ]
 }

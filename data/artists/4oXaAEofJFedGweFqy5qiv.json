@@ -15,9 +15,44 @@
   },
   "elementId": "item131",
   "href": "https://everynoise.com/artistprofile.html?id=4oXaAEofJFedGweFqy5qiv",
-  "id": "4oXaAEofJFedGweFqy5qiv",
+  "spotifyId": "4oXaAEofJFedGweFqy5qiv",
+  "itunesId": null,
   "genres": [
-    "easylistening",
-    "vocalharmonygroup"
+    {
+      "genreName": "easy listening",
+      "positioning": {
+        "top": 18744,
+        "left": 519
+      },
+      "style": {
+        "color": "#519139",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f82e4e42d99db8c1808469d66b287c3f81dcc63f",
+        "title": "e.g. Percy Faith \"The Song from Moulin Rouge (Alternate Take)\"",
+        "trackId": "1fcGLyglvnCDoaZivomA0H"
+      },
+      "elementId": "item243",
+      "href": "https://everynoise.com/engenremap-easylistening.html"
+    },
+    {
+      "genreName": "vocal harmony group",
+      "positioning": {
+        "top": 19500,
+        "left": 901
+      },
+      "style": {
+        "color": "#468f0e",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/715762aa5aa3586249c37400ef6e83002b9861a5",
+        "title": "e.g. The McGuire Sisters \"Sincerely\"",
+        "trackId": "50AhgOXYVm9ASB6PlKdKk0"
+      },
+      "elementId": "item2111",
+      "href": "https://everynoise.com/engenremap-vocalharmonygroup.html"
+    }
   ]
 }

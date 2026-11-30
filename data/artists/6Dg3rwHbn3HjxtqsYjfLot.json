@@ -15,9 +15,44 @@
   },
   "elementId": "item201",
   "href": "https://everynoise.com/artistprofile.html?id=6Dg3rwHbn3HjxtqsYjfLot",
-  "id": "6Dg3rwHbn3HjxtqsYjfLot",
+  "spotifyId": "6Dg3rwHbn3HjxtqsYjfLot",
+  "itunesId": null,
   "genres": [
-    "baroque",
-    "spanishbaroque"
+    {
+      "genreName": "baroque",
+      "positioning": {
+        "top": 20573,
+        "left": 394
+      },
+      "style": {
+        "color": "#2ba479",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1fdcd5a816088700d4180db1f57c68cdcbdb2a3b",
+        "title": "e.g. Giovanni Legrenzi \"Lumi, potete piangere\"",
+        "trackId": "6b68ZFSmSx94TfV3K6kDie"
+      },
+      "elementId": "item488",
+      "href": "https://everynoise.com/engenremap-baroque.html"
+    },
+    {
+      "genreName": "spanish baroque",
+      "positioning": {
+        "top": 20807,
+        "left": 596
+      },
+      "style": {
+        "color": "#25a679",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/094deba0e505215d6a89c8ed0fa00342362c88c1",
+        "title": "e.g. Gaspar Sanz \"Canarios\"",
+        "trackId": "6GUGZQ7sYacEfhDc1wTvM1"
+      },
+      "elementId": "item5587",
+      "href": "https://everynoise.com/engenremap-spanishbaroque.html"
+    }
   ]
 }

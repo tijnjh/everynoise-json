@@ -15,9 +15,44 @@
   },
   "elementId": "item38",
   "href": "https://everynoise.com/artistprofile.html?id=2d1EZUWVQZ4JizYgNdSBzS",
-  "id": "2d1EZUWVQZ4JizYgNdSBzS",
+  "spotifyId": "2d1EZUWVQZ4JizYgNdSBzS",
+  "itunesId": null,
   "genres": [
-    "jambient",
-    "japaneseguitar"
+    {
+      "genreName": "j-ambient",
+      "positioning": {
+        "top": 16014,
+        "left": 441
+      },
+      "style": {
+        "color": "#5498b1",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d6700c89578179c6744d9a16f4e45f5a7aab1495",
+        "title": "e.g. Daisuke Miyatani \"Memories of Furniture\"",
+        "trackId": "4rMUYNfP8tZGSr9oojyhGA"
+      },
+      "elementId": "item1850",
+      "href": "https://everynoise.com/engenremap-jambient.html"
+    },
+    {
+      "genreName": "japanese guitar",
+      "positioning": {
+        "top": 17008,
+        "left": 937
+      },
+      "style": {
+        "color": "#4fa9c7",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/323793bc81209b5a0071c0b74390170b531e3b56",
+        "title": "e.g. paniyolo \"Color\"",
+        "trackId": "2uuykQmIKK4g0vjowVChO3"
+      },
+      "elementId": "item3133",
+      "href": "https://everynoise.com/engenremap-japaneseguitar.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item87",
   "href": "https://everynoise.com/artistprofile.html?id=5cBADwUPRxJlLlfMdmnke7",
-  "id": "5cBADwUPRxJlLlfMdmnke7",
+  "spotifyId": "5cBADwUPRxJlLlfMdmnke7",
+  "itunesId": null,
   "genres": [
-    "dutchpunk",
-    "dutchpunkrock"
+    {
+      "genreName": "dutch punk",
+      "positioning": {
+        "top": 8224,
+        "left": 313
+      },
+      "style": {
+        "color": "#de5420",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ecae7e997d6eecaa1a79797fb8d13e34e0df12f5",
+        "title": "e.g. Gewapend Beton \"Alles in De Fik\"",
+        "trackId": "4qYa4htfPnDRWLic4QsF8M"
+      },
+      "elementId": "item5207",
+      "href": "https://everynoise.com/engenremap-dutchpunk.html"
+    },
+    {
+      "genreName": "dutch punk rock",
+      "positioning": {
+        "top": 5928,
+        "left": 292
+      },
+      "style": {
+        "color": "#de5d11",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c76e1f0347e53bd8449b5a62e34f4988f546e584",
+        "title": "e.g. St. Plaster \"Run to Your Shelters\"",
+        "trackId": "0pf0Zn52CQPc1OQyBrVp2m"
+      },
+      "elementId": "item5684",
+      "href": "https://everynoise.com/engenremap-dutchpunkrock.html"
+    }
   ]
 }

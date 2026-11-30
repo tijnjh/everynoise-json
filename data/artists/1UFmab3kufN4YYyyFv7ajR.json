@@ -15,9 +15,44 @@
   },
   "elementId": "item27",
   "href": "https://everynoise.com/artistprofile.html?id=1UFmab3kufN4YYyyFv7ajR",
-  "id": "1UFmab3kufN4YYyyFv7ajR",
+  "spotifyId": "1UFmab3kufN4YYyyFv7ajR",
+  "itunesId": 701064651,
   "genres": [
-    "hammondorgan",
-    "australianblues"
+    {
+      "genreName": "hammond organ",
+      "positioning": {
+        "top": 14662,
+        "left": 893
+      },
+      "style": {
+        "color": "#82877a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/99f2f8044d9d2391d598619e6f2a7b83ed995805",
+        "title": "e.g. Jimmy Smith \"Midnight Special - Remastered 2007/Rudy Van Gelder Edition\"",
+        "trackId": "6oWhUfePc5h9r5pfw7wvPN"
+      },
+      "elementId": "item3125",
+      "href": "https://everynoise.com/engenremap-hammondorgan.html"
+    },
+    {
+      "genreName": "australian blues",
+      "positioning": {
+        "top": 12872,
+        "left": 783
+      },
+      "style": {
+        "color": "#8d8620",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/47a4476d37840fa599eec44605fa330966e835f7",
+        "title": "e.g. Lloyd Spiegel \"Let Your Love Lie Down\"",
+        "trackId": "19qU17ROnEypC51tA3IS4c"
+      },
+      "elementId": "item4124",
+      "href": "https://everynoise.com/engenremap-australianblues.html"
+    }
   ]
 }

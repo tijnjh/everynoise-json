@@ -15,10 +15,62 @@
   },
   "elementId": "item10",
   "href": "https://everynoise.com/artistprofile.html?id=6wvkwvDNBOQ9FXRQGfBxIv",
-  "id": "6wvkwvDNBOQ9FXRQGfBxIv",
+  "spotifyId": "6wvkwvDNBOQ9FXRQGfBxIv",
+  "itunesId": 268045,
   "genres": [
-    "synthesizer",
-    "moog",
-    "syntheticclassical"
+    {
+      "genreName": "synthesizer",
+      "positioning": {
+        "top": 11563,
+        "left": 388
+      },
+      "style": {
+        "color": "#6e949c",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b44fc87137b5c9d24a8f382eed100b23d56c0089",
+        "title": "e.g. Vangelis \"La petite fille de la mer - Remastered\"",
+        "trackId": "3uNFRvQVEIEsQgHdZFw6Dk"
+      },
+      "elementId": "item1877",
+      "href": "https://everynoise.com/engenremap-synthesizer.html"
+    },
+    {
+      "genreName": "moog",
+      "positioning": {
+        "top": 16139,
+        "left": 581
+      },
+      "style": {
+        "color": "#5c8da3",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5f634eee46bee7a6345175727bfbd49b7a87ed78",
+        "title": "e.g. Mort Garson \"Plantasia\"",
+        "trackId": "2XV5CUyw7gPVi18d718D4f"
+      },
+      "elementId": "item3667",
+      "href": "https://everynoise.com/engenremap-moog.html"
+    },
+    {
+      "genreName": "synthetic classical",
+      "positioning": {
+        "top": 14463,
+        "left": 431
+      },
+      "style": {
+        "color": "#599ea8",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ab8aad3eb93978707a249bc30a346b41efe4b9d3",
+        "title": "e.g. Isao Tomita \"Suite Bergamasque: Clair de Lune, No. 3\"",
+        "trackId": "7Lcz0kdcDOdt5IVBr4M2Od"
+      },
+      "elementId": "item5801",
+      "href": "https://everynoise.com/engenremap-syntheticclassical.html"
+    }
   ]
 }

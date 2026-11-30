@@ -15,9 +15,44 @@
   },
   "elementId": "item44",
   "href": "https://everynoise.com/artistprofile.html?id=0g2hONkPFY1FbTjSYMwXC6",
-  "id": "0g2hONkPFY1FbTjSYMwXC6",
+  "spotifyId": "0g2hONkPFY1FbTjSYMwXC6",
+  "itunesId": null,
   "genres": [
-    "frenchtechno",
-    "psytech"
+    {
+      "genreName": "french techno",
+      "positioning": {
+        "top": 760,
+        "left": 1203
+      },
+      "style": {
+        "color": "#bd89c8",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/821bf68438e88c7e261749544708a41db8e60171",
+        "title": "e.g. AIROD \"Golden Pills\"",
+        "trackId": "7xowrgAZVHQGOrITSXFHw3"
+      },
+      "elementId": "item1508",
+      "href": "https://everynoise.com/engenremap-frenchtechno.html"
+    },
+    {
+      "genreName": "psytech",
+      "positioning": {
+        "top": 524,
+        "left": 1340
+      },
+      "style": {
+        "color": "#ad94d0",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b1cf0acd2333bd5688e0f94cb658a00b2929aea9",
+        "title": "e.g. Ben Rama \"The 5th World - Trilingo Remix\"",
+        "trackId": "4xSt8djy5zyb4dFzrZv1lR"
+      },
+      "elementId": "item4990",
+      "href": "https://everynoise.com/engenremap-psytech.html"
+    }
   ]
 }

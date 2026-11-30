@@ -15,9 +15,44 @@
   },
   "elementId": "item99",
   "href": "https://everynoise.com/artistprofile.html?id=47cTayMO3AGWKw116o1OYJ",
-  "id": "47cTayMO3AGWKw116o1OYJ",
+  "spotifyId": "47cTayMO3AGWKw116o1OYJ",
+  "itunesId": null,
   "genres": [
-    "kayokyoku",
-    "enka"
+    {
+      "genreName": "kayokyoku",
+      "positioning": {
+        "top": 12240,
+        "left": 588
+      },
+      "style": {
+        "color": "#848f0b",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7ff6aaeb593acd36db4b03acbdd7746ac1ab11cf",
+        "title": "e.g. Hitomi Ishikawa \"まちぶせ\"",
+        "trackId": "08vpJLMyKhYe5RZa5TVgRe"
+      },
+      "elementId": "item1291",
+      "href": "https://everynoise.com/engenremap-kayokyoku.html"
+    },
+    {
+      "genreName": "enka",
+      "positioning": {
+        "top": 14991,
+        "left": 427
+      },
+      "style": {
+        "color": "#6c9d10",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/67390eae89872149438901b8bca6ae778e8678b6",
+        "title": "e.g. Eisaku Okawa \"さざんかの宿\"",
+        "trackId": "0KDuoTEuIKKIjsB5ljqBpm"
+      },
+      "elementId": "item2369",
+      "href": "https://everynoise.com/engenremap-enka.html"
+    }
   ]
 }

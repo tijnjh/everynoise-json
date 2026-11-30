@@ -15,9 +15,44 @@
   },
   "elementId": "item29",
   "href": "https://everynoise.com/artistprofile.html?id=51L2AeN0Y2VWSA5w7Q3oeg",
-  "id": "51L2AeN0Y2VWSA5w7Q3oeg",
+  "spotifyId": "51L2AeN0Y2VWSA5w7Q3oeg",
+  "itunesId": null,
   "genres": [
-    "kosovanpop",
-    "tallava"
+    {
+      "genreName": "kosovan pop",
+      "positioning": {
+        "top": 6278,
+        "left": 945
+      },
+      "style": {
+        "color": "#ad8507",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/39b1b52ae473afbd575e8672a3ee5dd014e0fd5c",
+        "title": "e.g. Nora Istrefi \"Amanet\"",
+        "trackId": "5x4BHcYbgeTbKh5129zWHW"
+      },
+      "elementId": "item1532",
+      "href": "https://everynoise.com/engenremap-kosovanpop.html"
+    },
+    {
+      "genreName": "tallava",
+      "positioning": {
+        "top": 7817,
+        "left": 828
+      },
+      "style": {
+        "color": "#b67d03",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/39a8233fd7fb3a50424b427689d8f05dbb0972f1",
+        "title": "e.g. Sefe Duraj \"Kafe E Dynja\"",
+        "trackId": "7xNiEIhnvLb9PcKq4iAzyT"
+      },
+      "elementId": "item2467",
+      "href": "https://everynoise.com/engenremap-tallava.html"
+    }
   ]
 }

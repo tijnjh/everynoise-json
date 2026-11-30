@@ -15,9 +15,44 @@
   },
   "elementId": "item33",
   "href": "https://everynoise.com/artistprofile.html?id=6ep4Az6YtBXK0Qf6uknKQO",
-  "id": "6ep4Az6YtBXK0Qf6uknKQO",
+  "spotifyId": "6ep4Az6YtBXK0Qf6uknKQO",
+  "itunesId": null,
   "genres": [
-    "muzikalyeladim",
-    "judaica"
+    {
+      "genreName": "muzika l'yeladim",
+      "positioning": {
+        "top": 14871,
+        "left": 996
+      },
+      "style": {
+        "color": "#66930c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d5b41a06d3817dde848e326abd437fcbed63efb2",
+        "title": "e.g. Effi Ben Israel \"אני\"",
+        "trackId": "0dTDQ5a34LqYqqPgFPckO1"
+      },
+      "elementId": "item3694",
+      "href": "https://everynoise.com/engenremap-muzikalyeladim.html"
+    },
+    {
+      "genreName": "judaica",
+      "positioning": {
+        "top": 15693,
+        "left": 721
+      },
+      "style": {
+        "color": "#499316",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b34cf447db5f42e21268c280501bef65e099dbca",
+        "title": "e.g. Craig Taubman \"Hashkivenu\"",
+        "trackId": "4FntpUwF45AjeOpPJo3TAh"
+      },
+      "elementId": "item4416",
+      "href": "https://everynoise.com/engenremap-judaica.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item59",
   "href": "https://everynoise.com/artistprofile.html?id=6iQ35vbjuK5T4QkhihmNih",
-  "id": "6iQ35vbjuK5T4QkhihmNih",
+  "spotifyId": "6iQ35vbjuK5T4QkhihmNih",
+  "itunesId": null,
   "genres": [
-    "funkmetal",
-    "grunge"
+    {
+      "genreName": "funk metal",
+      "positioning": {
+        "top": 7273,
+        "left": 499
+      },
+      "style": {
+        "color": "#ca651d",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5a7418b48e2ce653e9f2fd5c68b74973d1ff18bf",
+        "title": "e.g. Faith No More \"Epic\"",
+        "trackId": "4ReyTz0y3TGkX48wO3Llot"
+      },
+      "elementId": "item192",
+      "href": "https://everynoise.com/engenremap-funkmetal.html"
+    },
+    {
+      "genreName": "grunge",
+      "positioning": {
+        "top": 10489,
+        "left": 308
+      },
+      "style": {
+        "color": "#c36437",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1bc6b4e391d3d3f093a3b236bcf3ff91170c3e43",
+        "title": "e.g. Mudhoney \"Touch Me I'm Sick\"",
+        "trackId": "2x5FYXo5rL4Phmn3UPdkK3"
+      },
+      "elementId": "item193",
+      "href": "https://everynoise.com/engenremap-grunge.html"
+    }
   ]
 }

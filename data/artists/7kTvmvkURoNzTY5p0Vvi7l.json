@@ -15,9 +15,44 @@
   },
   "elementId": "item146",
   "href": "https://everynoise.com/artistprofile.html?id=7kTvmvkURoNzTY5p0Vvi7l",
-  "id": "7kTvmvkURoNzTY5p0Vvi7l",
+  "spotifyId": "7kTvmvkURoNzTY5p0Vvi7l",
+  "itunesId": null,
   "genres": [
-    "banjo",
-    "clawhammerbanjo"
+    {
+      "genreName": "banjo",
+      "positioning": {
+        "top": 16318,
+        "left": 885
+      },
+      "style": {
+        "color": "#709231",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7dc20a1799c5603653180febde3b68c49a1104e2",
+        "title": "e.g. J.D. Crowe & The New South \"Old Home Place\"",
+        "trackId": "4JQYyvk9dOqYNTyBzUoPxU"
+      },
+      "elementId": "item1851",
+      "href": "https://everynoise.com/engenremap-banjo.html"
+    },
+    {
+      "genreName": "clawhammer banjo",
+      "positioning": {
+        "top": 17154,
+        "left": 921
+      },
+      "style": {
+        "color": "#5ea169",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/21126dbdce7dfcad833771f51be48510b301b1f1",
+        "title": "e.g. Bob Carlin \"The Falls Of Richmond\"",
+        "trackId": "0deoJb69CaQdZ1PXNw0khP"
+      },
+      "elementId": "item5362",
+      "href": "https://everynoise.com/engenremap-clawhammerbanjo.html"
+    }
   ]
 }

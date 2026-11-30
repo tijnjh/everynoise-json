@@ -15,9 +15,44 @@
   },
   "elementId": "item114",
   "href": "https://everynoise.com/artistprofile.html?id=64tT0KKbU4AFWkO6v1VvXv",
-  "id": "64tT0KKbU4AFWkO6v1VvXv",
+  "spotifyId": "64tT0KKbU4AFWkO6v1VvXv",
+  "itunesId": null,
   "genres": [
-    "modernalternativerock",
-    "canadianrock"
+    {
+      "genreName": "modern alternative rock",
+      "positioning": {
+        "top": 5114,
+        "left": 443
+      },
+      "style": {
+        "color": "#be7713",
+        "fontSize": "112%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/19089162cd7d61e5cc80fbc1623332df0c59baa3",
+        "title": "e.g. Nothing But Thieves \"Overcome\"",
+        "trackId": "2YmJZWGcy0yONMCsEKOuVD"
+      },
+      "elementId": "item91",
+      "href": "https://everynoise.com/engenremap-modernalternativerock.html"
+    },
+    {
+      "genreName": "canadian rock",
+      "positioning": {
+        "top": 6124,
+        "left": 400
+      },
+      "style": {
+        "color": "#c07413",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/57c64f81c911bcc5ab8bf5061c95f18e69f6b54d",
+        "title": "e.g. Headstones \"Tweeter And The Monkey Man\"",
+        "trackId": "5Q1kDli74zvXpNYFhQKrxU"
+      },
+      "elementId": "item326",
+      "href": "https://everynoise.com/engenremap-canadianrock.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item16",
   "href": "https://everynoise.com/artistprofile.html?id=1chxqFyOvUe6uNFH1Lz2hO",
-  "id": "1chxqFyOvUe6uNFH1Lz2hO",
+  "spotifyId": "1chxqFyOvUe6uNFH1Lz2hO",
+  "itunesId": null,
   "genres": [
-    "melodicgroovemetal",
-    "deepmetalcore"
+    {
+      "genreName": "melodic groove metal",
+      "positioning": {
+        "top": 4783,
+        "left": 183
+      },
+      "style": {
+        "color": "#ee4827",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e145be335d133181eac890e7688a4d7690997422",
+        "title": "e.g. Soilwork \"Distortion Sleep\"",
+        "trackId": "3yPQrLnNIthn4I5wQ51X26"
+      },
+      "elementId": "item2445",
+      "href": "https://everynoise.com/engenremap-melodicgroovemetal.html"
+    },
+    {
+      "genreName": "deep metalcore",
+      "positioning": {
+        "top": 3924,
+        "left": 227
+      },
+      "style": {
+        "color": "#e1572c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c96ecf803d5d07dc26ccc459f4287cae8133b32c",
+        "title": "e.g. Wake Up Hate \"I Just Don't Love You Anymore\"",
+        "trackId": "4pRbnsND1rDBXJk6lFLMne"
+      },
+      "elementId": "item4159",
+      "href": "https://everynoise.com/engenremap-deepmetalcore.html"
+    }
   ]
 }

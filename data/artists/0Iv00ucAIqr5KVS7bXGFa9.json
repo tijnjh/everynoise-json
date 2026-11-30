@@ -15,9 +15,44 @@
   },
   "elementId": "item25",
   "href": "https://everynoise.com/artistprofile.html?id=0Iv00ucAIqr5KVS7bXGFa9",
-  "id": "0Iv00ucAIqr5KVS7bXGFa9",
+  "spotifyId": "0Iv00ucAIqr5KVS7bXGFa9",
+  "itunesId": 464266722,
   "genres": [
-    "instrumentalrock",
-    "spacerock"
+    {
+      "genreName": "instrumental rock",
+      "positioning": {
+        "top": 11343,
+        "left": 404
+      },
+      "style": {
+        "color": "#ae7085",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/76e8776be2f4c4f3352fa7bb091b25271746aa04",
+        "title": "e.g. Tony MacAlpine \"Chrome Castles\"",
+        "trackId": "38DzeSvpFtWlBVleELTTKp"
+      },
+      "elementId": "item1002",
+      "href": "https://everynoise.com/engenremap-instrumentalrock.html"
+    },
+    {
+      "genreName": "space rock",
+      "positioning": {
+        "top": 11308,
+        "left": 339
+      },
+      "style": {
+        "color": "#a37482",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c3cd8499a48a9aa96fd2e110fd17d1466c7257dd",
+        "title": "e.g. Causa Sui \"Fichelscher Sun\"",
+        "trackId": "4jtD1uTTYq35r56erCd469"
+      },
+      "elementId": "item2882",
+      "href": "https://everynoise.com/engenremap-spacerock.html"
+    }
   ]
 }

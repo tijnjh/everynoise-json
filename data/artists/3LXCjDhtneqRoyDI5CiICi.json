@@ -15,11 +15,80 @@
   },
   "elementId": "item103",
   "href": "https://everynoise.com/artistprofile.html?id=3LXCjDhtneqRoyDI5CiICi",
-  "id": "3LXCjDhtneqRoyDI5CiICi",
+  "spotifyId": "3LXCjDhtneqRoyDI5CiICi",
+  "itunesId": 395854605,
   "genres": [
-    "classicpolishpop",
-    "poezjaspiewana",
-    "sungpoetry",
-    "polishjazz"
+    {
+      "genreName": "classic polish pop",
+      "positioning": {
+        "top": 15225,
+        "left": 741
+      },
+      "style": {
+        "color": "#718e07",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a9726889a2ff87b640b0d70fbea1a0df858fcbdd",
+        "title": "e.g. Zbigniew Zamachowski \"Kobiety jak te kwiaty\"",
+        "trackId": "0EUxk35x2a4KhZj9OE9uMC"
+      },
+      "elementId": "item1855",
+      "href": "https://everynoise.com/engenremap-classicpolishpop.html"
+    },
+    {
+      "genreName": "poezja spiewana",
+      "positioning": {
+        "top": 15046,
+        "left": 779
+      },
+      "style": {
+        "color": "#6f9409",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/50369de252b49790d4c52728a936dd7252850f74",
+        "title": "e.g. Czerwony Tulipan \"Jedyne co mam\"",
+        "trackId": "5WWK07aVRFrnOhcYw3jOHl"
+      },
+      "elementId": "item2286",
+      "href": "https://everynoise.com/engenremap-poezjaspiewana.html"
+    },
+    {
+      "genreName": "sung poetry",
+      "positioning": {
+        "top": 15374,
+        "left": 751
+      },
+      "style": {
+        "color": "#6f930b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/634ce1a46a03fe4eab06cc5d54ded504feaeef69",
+        "title": "e.g. Wojciech Młynarski \"Nie ma jak u mamy\"",
+        "trackId": "7p40ClatdXb2ZG1o29ODP2"
+      },
+      "elementId": "item2400",
+      "href": "https://everynoise.com/engenremap-sungpoetry.html"
+    },
+    {
+      "genreName": "polish jazz",
+      "positioning": {
+        "top": 16891,
+        "left": 793
+      },
+      "style": {
+        "color": "#4e9b7f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c4d579f428b11dd861a4649e3644344749d3ad01",
+        "title": "e.g. Zbigniew Namysłowski \"Very Sad Bossa Nova\"",
+        "trackId": "0gqOoIXUXqgR4k9PjN8ZYs"
+      },
+      "elementId": "item3480",
+      "href": "https://everynoise.com/engenremap-polishjazz.html"
+    }
   ]
 }

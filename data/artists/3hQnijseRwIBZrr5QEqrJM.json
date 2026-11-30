@@ -15,9 +15,44 @@
   },
   "elementId": "item31",
   "href": "https://everynoise.com/artistprofile.html?id=3hQnijseRwIBZrr5QEqrJM",
-  "id": "3hQnijseRwIBZrr5QEqrJM",
+  "spotifyId": "3hQnijseRwIBZrr5QEqrJM",
+  "itunesId": null,
   "genres": [
-    "nasheed",
-    "naat"
+    {
+      "genreName": "nasheed",
+      "positioning": {
+        "top": 15809,
+        "left": 686
+      },
+      "style": {
+        "color": "#6f9409",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c31001da908ea49efc11fc625b6dd74267fd4029",
+        "title": "e.g. Nazeel Azami \"Ya Ummi\"",
+        "trackId": "151v4JOYgaXbszMMMb1yCh"
+      },
+      "elementId": "item1029",
+      "href": "https://everynoise.com/engenremap-nasheed.html"
+    },
+    {
+      "genreName": "naat",
+      "positioning": {
+        "top": 16920,
+        "left": 674
+      },
+      "style": {
+        "color": "#828b01",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3eaa186d852d16688f0bd65b0d34ddaa682fd84c",
+        "title": "e.g. Hafiz Ahmed Raza Qadri \"Bulalo Ya Rasulallah\"",
+        "trackId": "3wpyQ2ici0PJZ4EpiHcCmF"
+      },
+      "elementId": "item3150",
+      "href": "https://everynoise.com/engenremap-naat.html"
+    }
   ]
 }

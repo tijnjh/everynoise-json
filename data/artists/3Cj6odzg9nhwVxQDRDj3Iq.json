@@ -15,9 +15,44 @@
   },
   "elementId": "item88",
   "href": "https://everynoise.com/artistprofile.html?id=3Cj6odzg9nhwVxQDRDj3Iq",
-  "id": "3Cj6odzg9nhwVxQDRDj3Iq",
+  "spotifyId": "3Cj6odzg9nhwVxQDRDj3Iq",
+  "itunesId": null,
   "genres": [
-    "atmosphericdoom",
-    "braziliandoommetal"
+    {
+      "genreName": "atmospheric doom",
+      "positioning": {
+        "top": 10941,
+        "left": 138
+      },
+      "style": {
+        "color": "#a2777e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0abf2f5eee36ee100c75098070c12cf84aedd564",
+        "title": "e.g. Trees of Eternity \"My Requiem\"",
+        "trackId": "0HOzDQkixIbysuYXxonLTE"
+      },
+      "elementId": "item4455",
+      "href": "https://everynoise.com/engenremap-atmosphericdoom.html"
+    },
+    {
+      "genreName": "brazilian doom metal",
+      "positioning": {
+        "top": 11392,
+        "left": 127
+      },
+      "style": {
+        "color": "#b07371",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/775e9446385e0f49c2bc7e3eac2a760c4a78ccc2",
+        "title": "e.g. Mythological Cold Towers \"The Lost Path to Ma-Noa\"",
+        "trackId": "2wIu30L13dhaJPrhPkNMnm"
+      },
+      "elementId": "item6174",
+      "href": "https://everynoise.com/engenremap-braziliandoommetal.html"
+    }
   ]
 }

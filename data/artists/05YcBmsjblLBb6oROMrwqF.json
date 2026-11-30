@@ -15,9 +15,44 @@
   },
   "elementId": "item31",
   "href": "https://everynoise.com/artistprofile.html?id=05YcBmsjblLBb6oROMrwqF",
-  "id": "05YcBmsjblLBb6oROMrwqF",
+  "spotifyId": "05YcBmsjblLBb6oROMrwqF",
+  "itunesId": null,
   "genres": [
-    "africanpercussion",
-    "swazitraditional"
+    {
+      "genreName": "african percussion",
+      "positioning": {
+        "top": 17400,
+        "left": 763
+      },
+      "style": {
+        "color": "#4c9fb2",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/57ca44919433aeb1ac0c0ab58ad1c3c3146d0280",
+        "title": "e.g. Koungbanan Conde Ensemble \"Kassa\"",
+        "trackId": "2TGKSbYXuEqulfA1ENlGnW"
+      },
+      "elementId": "item4438",
+      "href": "https://everynoise.com/engenremap-africanpercussion.html"
+    },
+    {
+      "genreName": "swazi traditional",
+      "positioning": {
+        "top": 19842,
+        "left": 1002
+      },
+      "style": {
+        "color": "#3e8625",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/dbd32835937fea11665a1685ddc6aae7ef178476",
+        "title": "e.g. Group of Young Unmarried Swazi Girls \"U Zulu Azi Ahihlome\"",
+        "trackId": "0CYYv4s2D78D4eJXXGXHz9"
+      },
+      "elementId": "item6280",
+      "href": "https://everynoise.com/engenremap-swazitraditional.html"
+    }
   ]
 }

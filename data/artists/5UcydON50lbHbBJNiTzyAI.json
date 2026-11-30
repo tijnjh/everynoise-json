@@ -15,9 +15,44 @@
   },
   "elementId": "item17",
   "href": "https://everynoise.com/artistprofile.html?id=5UcydON50lbHbBJNiTzyAI",
-  "id": "5UcydON50lbHbBJNiTzyAI",
+  "spotifyId": "5UcydON50lbHbBJNiTzyAI",
+  "itunesId": null,
   "genres": [
-    "classicpsychedelicrock",
-    "ragarock"
+    {
+      "genreName": "classic psychedelic rock",
+      "positioning": {
+        "top": 13219,
+        "left": 477
+      },
+      "style": {
+        "color": "#977d31",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5e4b766063ed957416e257bb2389c0e265615534",
+        "title": "e.g. Sapphire Thinkers \"From Within\"",
+        "trackId": "3FjFfakeTvdL3octXxrQmB"
+      },
+      "elementId": "item5095",
+      "href": "https://everynoise.com/engenremap-classicpsychedelicrock.html"
+    },
+    {
+      "genreName": "raga rock",
+      "positioning": {
+        "top": 13527,
+        "left": 439
+      },
+      "style": {
+        "color": "#808876",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/28c60b385adcb6e4f0b33891ad67997fb5da7129",
+        "title": "e.g. Ananda Shankar \"Jumpin' Jack Flash\"",
+        "trackId": "6BkeuHmO4P69Ln2BSonrXi"
+      },
+      "elementId": "item5636",
+      "href": "https://everynoise.com/engenremap-ragarock.html"
+    }
   ]
 }

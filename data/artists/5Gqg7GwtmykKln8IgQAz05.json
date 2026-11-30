@@ -15,9 +15,44 @@
   },
   "elementId": "item16",
   "href": "https://everynoise.com/artistprofile.html?id=5Gqg7GwtmykKln8IgQAz05",
-  "id": "5Gqg7GwtmykKln8IgQAz05",
+  "spotifyId": "5Gqg7GwtmykKln8IgQAz05",
+  "itunesId": null,
   "genres": [
-    "technicalgroovemetal",
-    "indianmetal"
+    {
+      "genreName": "technical groove metal",
+      "positioning": {
+        "top": 6236,
+        "left": 260
+      },
+      "style": {
+        "color": "#e34560",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/41a35edc2d407378728d5d57018eeceb40fd75f7",
+        "title": "e.g. Meshuggah \"Bleed\"",
+        "trackId": "4E6wpXABj8XosZEPXZz2OK"
+      },
+      "elementId": "item3119",
+      "href": "https://everynoise.com/engenremap-technicalgroovemetal.html"
+    },
+    {
+      "genreName": "indian metal",
+      "positioning": {
+        "top": 6309,
+        "left": 232
+      },
+      "style": {
+        "color": "#dd545e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b5b7ecc09a4a4cd434c445673db8f63d914899d4",
+        "title": "e.g. Inner Sanctum \"The Face of Evil\"",
+        "trackId": "1K19Coo8HeljD4h87WKddq"
+      },
+      "elementId": "item4794",
+      "href": "https://everynoise.com/engenremap-indianmetal.html"
+    }
   ]
 }

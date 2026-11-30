@@ -15,10 +15,62 @@
   },
   "elementId": "item88",
   "href": "https://everynoise.com/artistprofile.html?id=7lMgpN1tEBQKpRoUMKB8iw",
-  "id": "7lMgpN1tEBQKpRoUMKB8iw",
+  "spotifyId": "7lMgpN1tEBQKpRoUMKB8iw",
+  "itunesId": 337164278,
   "genres": [
-    "popurbaine",
-    "frenchpop",
-    "rapconscient"
+    {
+      "genreName": "pop urbaine",
+      "positioning": {
+        "top": 9076,
+        "left": 1092
+      },
+      "style": {
+        "color": "#ab9003",
+        "fontSize": "115%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d1f8288c1c6a5b26d3cbcb31c1718837757d88e1",
+        "title": "e.g. Niro \"Qui sait ? (feat. ElGrandeToto)\"",
+        "trackId": "3ejjmzEsUfObGdmmQRVmM2"
+      },
+      "elementId": "item64",
+      "href": "https://everynoise.com/engenremap-popurbaine.html"
+    },
+    {
+      "genreName": "french pop",
+      "positioning": {
+        "top": 9855,
+        "left": 711
+      },
+      "style": {
+        "color": "#9e8708",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c4ea074194e84f4d281e0adebbcc21b660b4259b",
+        "title": "e.g. Amir \"Longtemps\"",
+        "trackId": "73yB2HMz9zu0VcueZ4P1UU"
+      },
+      "elementId": "item194",
+      "href": "https://everynoise.com/engenremap-frenchpop.html"
+    },
+    {
+      "genreName": "rap conscient",
+      "positioning": {
+        "top": 10771,
+        "left": 1051
+      },
+      "style": {
+        "color": "#ac8907",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a4d3630f17d3decd9889c6518292cc4fc090a521",
+        "title": "e.g. Médine \"Grand Paris\"",
+        "trackId": "1jCnQf9BhMMnIvq8ETzFry"
+      },
+      "elementId": "item240",
+      "href": "https://everynoise.com/engenremap-rapconscient.html"
+    }
   ]
 }

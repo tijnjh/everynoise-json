@@ -15,9 +15,44 @@
   },
   "elementId": "item14",
   "href": "https://everynoise.com/artistprofile.html?id=2UJJsa8asung0zlN0tAQlO",
-  "id": "2UJJsa8asung0zlN0tAQlO",
+  "spotifyId": "2UJJsa8asung0zlN0tAQlO",
+  "itunesId": null,
   "genres": [
-    "spanishjazz",
-    "harmonicajazz"
+    {
+      "genreName": "spanish jazz",
+      "positioning": {
+        "top": 18673,
+        "left": 851
+      },
+      "style": {
+        "color": "#5b997a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/dd1a3f3d8743953dd0cf3a65f839dd799524de13",
+        "title": "e.g. Chano Dominguez \"Olé y Olé\"",
+        "trackId": "3zZjQqJKY4b2OK4NgFISlL"
+      },
+      "elementId": "item4737",
+      "href": "https://everynoise.com/engenremap-spanishjazz.html"
+    },
+    {
+      "genreName": "harmonica jazz",
+      "positioning": {
+        "top": 17750,
+        "left": 891
+      },
+      "style": {
+        "color": "#5b9959",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b66813777c58c6370ca52fc155334318810634d9",
+        "title": "e.g. Howard Levy \"Bb Blues\"",
+        "trackId": "5CnnXwAB55ilI6l5qmfqA9"
+      },
+      "elementId": "item4854",
+      "href": "https://everynoise.com/engenremap-harmonicajazz.html"
+    }
   ]
 }

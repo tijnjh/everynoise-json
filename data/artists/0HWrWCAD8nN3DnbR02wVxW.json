@@ -15,9 +15,44 @@
   },
   "elementId": "item40",
   "href": "https://everynoise.com/artistprofile.html?id=0HWrWCAD8nN3DnbR02wVxW",
-  "id": "0HWrWCAD8nN3DnbR02wVxW",
+  "spotifyId": "0HWrWCAD8nN3DnbR02wVxW",
+  "itunesId": 560683692,
   "genres": [
-    "italianjazz",
-    "pugliaindie"
+    {
+      "genreName": "italian jazz",
+      "positioning": {
+        "top": 18469,
+        "left": 729
+      },
+      "style": {
+        "color": "#4d9c80",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/632e6e5aaf97efa01c6fad522dce260585c6ec30",
+        "title": "e.g. Roberto Gatto \"Il cielo (feat. Max Gazzè)\"",
+        "trackId": "2oqkxndclVVZYsZvVrhZdC"
+      },
+      "elementId": "item2894",
+      "href": "https://everynoise.com/engenremap-italianjazz.html"
+    },
+    {
+      "genreName": "puglia indie",
+      "positioning": {
+        "top": 5640,
+        "left": 627
+      },
+      "style": {
+        "color": "#a68850",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5b9c4c2546e18140e08a02b351c4a7df3749cfee",
+        "title": "e.g. La Municipàl \"I tuoi bellissimi difetti\"",
+        "trackId": "24lbERL63ugYZzT5FLoveW"
+      },
+      "elementId": "item4142",
+      "href": "https://everynoise.com/engenremap-pugliaindie.html"
+    }
   ]
 }

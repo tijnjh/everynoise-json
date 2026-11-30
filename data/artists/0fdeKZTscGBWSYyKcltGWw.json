@@ -15,10 +15,62 @@
   },
   "elementId": "item91",
   "href": "https://everynoise.com/artistprofile.html?id=0fdeKZTscGBWSYyKcltGWw",
-  "id": "0fdeKZTscGBWSYyKcltGWw",
+  "spotifyId": "0fdeKZTscGBWSYyKcltGWw",
+  "itunesId": null,
   "genres": [
-    "norwegianjazz",
-    "norwegiancontemporaryjazz",
-    "experimentalbigband"
+    {
+      "genreName": "norwegian jazz",
+      "positioning": {
+        "top": 17504,
+        "left": 581
+      },
+      "style": {
+        "color": "#449a87",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f705763fac0e0992f2a7ed65d64c8a5f78845411",
+        "title": "e.g. Nils Petter Molvær \"Little Indian - Live\"",
+        "trackId": "0OqIsXiz1T2dXUdzSih8WM"
+      },
+      "elementId": "item2550",
+      "href": "https://everynoise.com/engenremap-norwegianjazz.html"
+    },
+    {
+      "genreName": "norwegian contemporary jazz",
+      "positioning": {
+        "top": 15998,
+        "left": 636
+      },
+      "style": {
+        "color": "#57958c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5e56ecd980cf168f024232fbf2c68ccea7921a96",
+        "title": "e.g. Ellen Andrea Wang \"Strange Flower\"",
+        "trackId": "5yXxlQuUaPjIrHe3e6QKrb"
+      },
+      "elementId": "item4436",
+      "href": "https://everynoise.com/engenremap-norwegiancontemporaryjazz.html"
+    },
+    {
+      "genreName": "experimental big band",
+      "positioning": {
+        "top": 16306,
+        "left": 542
+      },
+      "style": {
+        "color": "#6e7f64",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3856a5586aa102a540d14b5657f526e367d59f34",
+        "title": "e.g. Fire! Orchestra \"ECHOES: Forest without shadows\"",
+        "trackId": "0EnDCl05LSKGmvgRhXh7Y9"
+      },
+      "elementId": "item5776",
+      "href": "https://everynoise.com/engenremap-experimentalbigband.html"
+    }
   ]
 }

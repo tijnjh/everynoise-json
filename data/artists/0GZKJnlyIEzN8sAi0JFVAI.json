@@ -15,9 +15,44 @@
   },
   "elementId": "item205",
   "href": "https://everynoise.com/artistprofile.html?id=0GZKJnlyIEzN8sAi0JFVAI",
-  "id": "0GZKJnlyIEzN8sAi0JFVAI",
+  "spotifyId": "0GZKJnlyIEzN8sAi0JFVAI",
+  "itunesId": null,
   "genres": [
-    "arabpop",
-    "moroccanpop"
+    {
+      "genreName": "arab pop",
+      "positioning": {
+        "top": 9599,
+        "left": 746
+      },
+      "style": {
+        "color": "#a48108",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3dc6f08b070c42fb3bc6a769fbbd324452c0cc62",
+        "title": "e.g. Ramy Ayach \"قصة حب - نسخة شرقي\"",
+        "trackId": "6ojYumgu8f7i15xshyg6Bj"
+      },
+      "elementId": "item403",
+      "href": "https://everynoise.com/engenremap-arabpop.html"
+    },
+    {
+      "genreName": "moroccan pop",
+      "positioning": {
+        "top": 8186,
+        "left": 837
+      },
+      "style": {
+        "color": "#ba7d0b",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/883f3b339b7353d9918c379babcaba11f044ee50",
+        "title": "e.g. Ihab Amir \"Mallina\"",
+        "trackId": "1hAwxGDmy4cSkI6qOTsRfA"
+      },
+      "elementId": "item928",
+      "href": "https://everynoise.com/engenremap-moroccanpop.html"
+    }
   ]
 }

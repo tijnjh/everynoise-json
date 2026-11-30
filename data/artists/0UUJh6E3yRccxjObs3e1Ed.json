@@ -15,9 +15,44 @@
   },
   "elementId": "item182",
   "href": "https://everynoise.com/artistprofile.html?id=0UUJh6E3yRccxjObs3e1Ed",
-  "id": "0UUJh6E3yRccxjObs3e1Ed",
+  "spotifyId": "0UUJh6E3yRccxjObs3e1Ed",
+  "itunesId": null,
   "genres": [
-    "greekpop",
-    "entehno"
+    {
+      "genreName": "greek pop",
+      "positioning": {
+        "top": 7519,
+        "left": 741
+      },
+      "style": {
+        "color": "#af8603",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/56191c0af625985156d4bb7da7077c86b81af504",
+        "title": "e.g. Vasilis Dimas \"Ragizei I Kardia Mou\"",
+        "trackId": "0QroTHt0k9qWsbxyKB303O"
+      },
+      "elementId": "item729",
+      "href": "https://everynoise.com/engenremap-greekpop.html"
+    },
+    {
+      "genreName": "entehno",
+      "positioning": {
+        "top": 15095,
+        "left": 607
+      },
+      "style": {
+        "color": "#749614",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0f6d2c82b9be1900f3a4100e0a2a02b910856eec",
+        "title": "e.g. Tania Tsanaklidou \"Ta Paidia Zografizoun\"",
+        "trackId": "6bBlXTIDMnNLOxa1xlB4hB"
+      },
+      "elementId": "item1693",
+      "href": "https://everynoise.com/engenremap-entehno.html"
+    }
   ]
 }

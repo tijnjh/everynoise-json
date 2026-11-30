@@ -15,9 +15,44 @@
   },
   "elementId": "item133",
   "href": "https://everynoise.com/artistprofile.html?id=77KWdzgHrogcLsRRta1QU4",
-  "id": "77KWdzgHrogcLsRRta1QU4",
+  "spotifyId": "77KWdzgHrogcLsRRta1QU4",
+  "itunesId": null,
   "genres": [
-    "fado",
-    "classicportuguesepop"
+    {
+      "genreName": "fado",
+      "positioning": {
+        "top": 17797,
+        "left": 726
+      },
+      "style": {
+        "color": "#589e13",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/908d5103de6e77db69c17c0c6112002a1d724fed",
+        "title": "e.g. Maria Da Fé \"Divino Fado\"",
+        "trackId": "5WNZmij2ac5Z6YQu8blvC5"
+      },
+      "elementId": "item1799",
+      "href": "https://everynoise.com/engenremap-fado.html"
+    },
+    {
+      "genreName": "classic portuguese pop",
+      "positioning": {
+        "top": 5818,
+        "left": 832
+      },
+      "style": {
+        "color": "#b28306",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cd69b0680a347016b38aa669930d9929e932d2ce",
+        "title": "e.g. Broa de Mel \"O fim de uma vida a dois\"",
+        "trackId": "10fvG6zEL2bZcUZla7MzUx"
+      },
+      "elementId": "item2581",
+      "href": "https://everynoise.com/engenremap-classicportuguesepop.html"
+    }
   ]
 }

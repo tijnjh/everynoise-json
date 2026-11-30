@@ -15,9 +15,44 @@
   },
   "elementId": "item11",
   "href": "https://everynoise.com/artistprofile.html?id=4MBr9OSalM5lcFFcmtACoF",
-  "id": "4MBr9OSalM5lcFFcmtACoF",
+  "spotifyId": "4MBr9OSalM5lcFFcmtACoF",
+  "itunesId": 7669720,
   "genres": [
-    "schlager",
-    "classicschlager"
+    {
+      "genreName": "schlager",
+      "positioning": {
+        "top": 3127,
+        "left": 746
+      },
+      "style": {
+        "color": "#c77f05",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c79767545c5c468e55286a7eadd971786f7acd45",
+        "title": "e.g. Christin Stark \"Kein Plan\"",
+        "trackId": "3bybbFCvK77t8FqXOPrTd0"
+      },
+      "elementId": "item553",
+      "href": "https://everynoise.com/engenremap-schlager.html"
+    },
+    {
+      "genreName": "classic schlager",
+      "positioning": {
+        "top": 10462,
+        "left": 686
+      },
+      "style": {
+        "color": "#9e8406",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b80181e4f53b820b7110a1a96bbc1667a9d1b0ed",
+        "title": "e.g. Katja Ebstein \"Wunder gibt es immer wieder\"",
+        "trackId": "68pun2nSn33MONTnLYKgpm"
+      },
+      "elementId": "item682",
+      "href": "https://everynoise.com/engenremap-classicschlager.html"
+    }
   ]
 }

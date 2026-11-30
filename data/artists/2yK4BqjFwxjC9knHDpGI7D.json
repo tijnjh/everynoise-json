@@ -15,9 +15,44 @@
   },
   "elementId": "item96",
   "href": "https://everynoise.com/artistprofile.html?id=2yK4BqjFwxjC9knHDpGI7D",
-  "id": "2yK4BqjFwxjC9knHDpGI7D",
+  "spotifyId": "2yK4BqjFwxjC9knHDpGI7D",
+  "itunesId": null,
   "genres": [
-    "macedonianfolk",
-    "sufichant"
+    {
+      "genreName": "macedonian folk",
+      "positioning": {
+        "top": 12872,
+        "left": 517
+      },
+      "style": {
+        "color": "#a08829",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/446a08040def52617560f922c9f45ae52f0a89f3",
+        "title": "e.g. Selimova - Zelceski \"Makedonsko Devojce\"",
+        "trackId": "7cIx1qKVxTpbaRW2VOaHU6"
+      },
+      "elementId": "item5143",
+      "href": "https://everynoise.com/engenremap-macedonianfolk.html"
+    },
+    {
+      "genreName": "sufi chant",
+      "positioning": {
+        "top": 17446,
+        "left": 544
+      },
+      "style": {
+        "color": "#5e9820",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4f364111e0e0ef89600456b213e6d1b6760f0af1",
+        "title": "e.g. Ahmed Şahin \"Besmele Ve Salavat\"",
+        "trackId": "6ejFeW3jKTlvL6VcEeACmz"
+      },
+      "elementId": "item5201",
+      "href": "https://everynoise.com/engenremap-sufichant.html"
+    }
   ]
 }

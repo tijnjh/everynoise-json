@@ -15,9 +15,44 @@
   },
   "elementId": "item71",
   "href": "https://everynoise.com/artistprofile.html?id=1MCkIPVjX5MQHUTjmBhRFF",
-  "id": "1MCkIPVjX5MQHUTjmBhRFF",
+  "spotifyId": "1MCkIPVjX5MQHUTjmBhRFF",
+  "itunesId": null,
   "genres": [
-    "neworleansjazz",
-    "brassband"
+    {
+      "genreName": "new orleans jazz",
+      "positioning": {
+        "top": 19433,
+        "left": 1002
+      },
+      "style": {
+        "color": "#5a8472",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/09c87fc7d722f72143f38c6e9cb85bd4d8c678b2",
+        "title": "e.g. Kid Ory \"The Bucket's Got a Hole in It\"",
+        "trackId": "6ZRsVuvtvim8tY5H3gWBxG"
+      },
+      "elementId": "item1329",
+      "href": "https://everynoise.com/engenremap-neworleansjazz.html"
+    },
+    {
+      "genreName": "brass band",
+      "positioning": {
+        "top": 14638,
+        "left": 758
+      },
+      "style": {
+        "color": "#818480",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/80e5bd5b7252905f16816803c16a322affa5294b",
+        "title": "e.g. Rebirth Brass Band \"Do Whatcha Wanna\"",
+        "trackId": "5UqzRN9qi2oxmKWff9oIRC"
+      },
+      "elementId": "item2595",
+      "href": "https://everynoise.com/engenremap-brassband.html"
+    }
   ]
 }

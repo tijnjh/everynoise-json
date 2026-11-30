@@ -15,10 +15,62 @@
   },
   "elementId": "item71",
   "href": "https://everynoise.com/artistprofile.html?id=3rpg4ZYZD022PbJxXLUJ8z",
-  "id": "3rpg4ZYZD022PbJxXLUJ8z",
+  "spotifyId": "3rpg4ZYZD022PbJxXLUJ8z",
+  "itunesId": null,
   "genres": [
-    "earlymodernclassical",
-    "serialism",
-    "austrogermanmodernism"
+    {
+      "genreName": "early modern classical",
+      "positioning": {
+        "top": 21889,
+        "left": 370
+      },
+      "style": {
+        "color": "#209d99",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/657f11208b7634b7e309a9e2f59e4af51633e838",
+        "title": "e.g. Arnold Bax \"Folk Tale\"",
+        "trackId": "43RnDSM6Odhajk4TVhwxAa"
+      },
+      "elementId": "item816",
+      "href": "https://everynoise.com/engenremap-earlymodernclassical.html"
+    },
+    {
+      "genreName": "serialism",
+      "positioning": {
+        "top": 21828,
+        "left": 366
+      },
+      "style": {
+        "color": "#1c9a67",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0c496980d420bd64a8e8f0b48011cedaa495f68d",
+        "title": "e.g. Luciano Berio \"6 Encores for Piano (1965): No. 3, Wasserklavier\"",
+        "trackId": "0RnF44RV45by9HTtZuttgl"
+      },
+      "elementId": "item4118",
+      "href": "https://everynoise.com/engenremap-serialism.html"
+    },
+    {
+      "genreName": "austro-german modernism",
+      "positioning": {
+        "top": 21926,
+        "left": 372
+      },
+      "style": {
+        "color": "#1e9b6a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cd1cff361456d3fd6e4ae50b99a83ed4a808e123",
+        "title": "e.g. Arnold Schoenberg \"Notturno for Strings and Harp\"",
+        "trackId": "7nGA1sRfLDWXYb3VPstnZf"
+      },
+      "elementId": "item4158",
+      "href": "https://everynoise.com/engenremap-austrogermanmodernism.html"
+    }
   ]
 }

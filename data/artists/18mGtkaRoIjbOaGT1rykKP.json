@@ -15,9 +15,44 @@
   },
   "elementId": "item51",
   "href": "https://everynoise.com/artistprofile.html?id=18mGtkaRoIjbOaGT1rykKP",
-  "id": "18mGtkaRoIjbOaGT1rykKP",
+  "spotifyId": "18mGtkaRoIjbOaGT1rykKP",
+  "itunesId": null,
   "genres": [
-    "classicschlager",
-    "seemannslieder"
+    {
+      "genreName": "classic schlager",
+      "positioning": {
+        "top": 10462,
+        "left": 686
+      },
+      "style": {
+        "color": "#9e8406",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b80181e4f53b820b7110a1a96bbc1667a9d1b0ed",
+        "title": "e.g. Katja Ebstein \"Wunder gibt es immer wieder\"",
+        "trackId": "68pun2nSn33MONTnLYKgpm"
+      },
+      "elementId": "item682",
+      "href": "https://everynoise.com/engenremap-classicschlager.html"
+    },
+    {
+      "genreName": "seemannslieder",
+      "positioning": {
+        "top": 16289,
+        "left": 716
+      },
+      "style": {
+        "color": "#609026",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b57e607364e8b01dbbbb641a2e768355f3b6284a",
+        "title": "e.g. Shanty Chor Frische Brise \"Lieder, so schön wie der Norden\"",
+        "trackId": "2uhaMOQW50lHCdzVNE1pAJ"
+      },
+      "elementId": "item2776",
+      "href": "https://everynoise.com/engenremap-seemannslieder.html"
+    }
   ]
 }

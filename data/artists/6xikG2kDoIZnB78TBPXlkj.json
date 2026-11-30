@@ -15,9 +15,44 @@
   },
   "elementId": "item33",
   "href": "https://everynoise.com/artistprofile.html?id=6xikG2kDoIZnB78TBPXlkj",
-  "id": "6xikG2kDoIZnB78TBPXlkj",
+  "spotifyId": "6xikG2kDoIZnB78TBPXlkj",
+  "itunesId": null,
   "genres": [
-    "desihiphop",
-    "teluguhiphop"
+    {
+      "genreName": "desi hip hop",
+      "positioning": {
+        "top": 6488,
+        "left": 1056
+      },
+      "style": {
+        "color": "#ae8b0f",
+        "fontSize": "111%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b9c94b4e10a8e42716652ef0270e25b07a2e95d8",
+        "title": "e.g. Raga \"Rap Ka Mausam\"",
+        "trackId": "6C7cAEtIyaPbQC8IZFBlZp"
+      },
+      "elementId": "item123",
+      "href": "https://everynoise.com/engenremap-desihiphop.html"
+    },
+    {
+      "genreName": "telugu hip hop",
+      "positioning": {
+        "top": 5818,
+        "left": 1135
+      },
+      "style": {
+        "color": "#a28d11",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/714ec80a04aefb26b679c788f4b413cae021b18d",
+        "title": "e.g. Rival Mob \"Love Tales\"",
+        "trackId": "2IESxKv8cawwg7SAKaaRWt"
+      },
+      "elementId": "item5010",
+      "href": "https://everynoise.com/engenremap-teluguhiphop.html"
+    }
   ]
 }

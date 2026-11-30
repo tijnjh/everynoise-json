@@ -15,9 +15,44 @@
   },
   "elementId": "item53",
   "href": "https://everynoise.com/artistprofile.html?id=1MhtQPaDoN8855SmyUOE5M",
-  "id": "1MhtQPaDoN8855SmyUOE5M",
+  "spotifyId": "1MhtQPaDoN8855SmyUOE5M",
+  "itunesId": 214535470,
   "genres": [
-    "canzonedautore",
-    "italianprogressiverock"
+    {
+      "genreName": "canzone d'autore",
+      "positioning": {
+        "top": 15299,
+        "left": 633
+      },
+      "style": {
+        "color": "#729009",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/43722c585e7d786e07d87996146fca1713b5a730",
+        "title": "e.g. Ivan Graziani \"Firenze - Canzone triste\"",
+        "trackId": "3amvYLhoSybydugR5Vr9oL"
+      },
+      "elementId": "item1037",
+      "href": "https://everynoise.com/engenremap-canzonedautore.html"
+    },
+    {
+      "genreName": "italian progressive rock",
+      "positioning": {
+        "top": 13676,
+        "left": 420
+      },
+      "style": {
+        "color": "#898748",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/37afba02946e328f1bcf507ee34db8ecfc2d36b5",
+        "title": "e.g. Latte E Miele \"Menestrello\"",
+        "trackId": "4j4JFpQ7dHBQyYt1cF1fws"
+      },
+      "elementId": "item2773",
+      "href": "https://everynoise.com/engenremap-italianprogressiverock.html"
+    }
   ]
 }

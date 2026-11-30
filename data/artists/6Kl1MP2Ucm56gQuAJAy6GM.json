@@ -15,9 +15,44 @@
   },
   "elementId": "item88",
   "href": "https://everynoise.com/artistprofile.html?id=6Kl1MP2Ucm56gQuAJAy6GM",
-  "id": "6Kl1MP2Ucm56gQuAJAy6GM",
+  "spotifyId": "6Kl1MP2Ucm56gQuAJAy6GM",
+  "itunesId": null,
   "genres": [
-    "newenglandamericana",
-    "westernmassindie"
+    {
+      "genreName": "new england americana",
+      "positioning": {
+        "top": 14303,
+        "left": 599
+      },
+      "style": {
+        "color": "#779415",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7a4a2d7d43ec4ceb319dd3c50586b7bef8894c48",
+        "title": "e.g. The Ballroom Thieves \"In the Morning\"",
+        "trackId": "4CAdFDe8JiL6P992pHAGwy"
+      },
+      "elementId": "item2681",
+      "href": "https://everynoise.com/engenremap-newenglandamericana.html"
+    },
+    {
+      "genreName": "western mass indie",
+      "positioning": {
+        "top": 11994,
+        "left": 481
+      },
+      "style": {
+        "color": "#9a8134",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b0fa67441e34d8b45474609aa4c334737a0be4ba",
+        "title": "e.g. Sebadoh \"Skull - Remastered\"",
+        "trackId": "56Q8GaEPssuYI7VyqxPzxh"
+      },
+      "elementId": "item3416",
+      "href": "https://everynoise.com/engenremap-westernmassindie.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item103",
   "href": "https://everynoise.com/artistprofile.html?id=1cTPQ3MVSZR39deW6e7jnt",
-  "id": "1cTPQ3MVSZR39deW6e7jnt",
+  "spotifyId": "1cTPQ3MVSZR39deW6e7jnt",
+  "itunesId": null,
   "genres": [
-    "funkpaulista",
-    "funkconsciente"
+    {
+      "genreName": "funk paulista",
+      "positioning": {
+        "top": 8507,
+        "left": 1256
+      },
+      "style": {
+        "color": "#a29103",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/236050632395ace120057bc92556125f4bf0e1dd",
+        "title": "e.g. Mc Magal \"Ilhabela\"",
+        "trackId": "19kWtOsPvipOVF0WDzpmpz"
+      },
+      "elementId": "item256",
+      "href": "https://everynoise.com/engenremap-funkpaulista.html"
+    },
+    {
+      "genreName": "funk consciente",
+      "positioning": {
+        "top": 8812,
+        "left": 1258
+      },
+      "style": {
+        "color": "#9c9401",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5f1aaf35d29b2ae8d291b0f60e37980b18795fae",
+        "title": "e.g. MC Marks \"Cheiro de Riqueza\"",
+        "trackId": "7kT4KpSaw9IadKoiyoLckW"
+      },
+      "elementId": "item347",
+      "href": "https://everynoise.com/engenremap-funkconsciente.html"
+    }
   ]
 }

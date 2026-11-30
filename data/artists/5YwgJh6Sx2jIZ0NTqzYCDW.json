@@ -15,10 +15,62 @@
   },
   "elementId": "item123",
   "href": "https://everynoise.com/artistprofile.html?id=5YwgJh6Sx2jIZ0NTqzYCDW",
-  "id": "5YwgJh6Sx2jIZ0NTqzYCDW",
+  "spotifyId": "5YwgJh6Sx2jIZ0NTqzYCDW",
+  "itunesId": null,
   "genres": [
-    "sleep",
-    "rain",
-    "water"
+    {
+      "genreName": "sleep",
+      "positioning": {
+        "top": 17972,
+        "left": 83
+      },
+      "style": {
+        "color": "#7800c8",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2b6424283a97df5182999ca7f640d6f0edafbe1e",
+        "title": "e.g. One Stop \"Sleep Drone\"",
+        "trackId": "2lRINOduUGo6lyIMP8kUh4"
+      },
+      "elementId": "item165",
+      "href": "https://everynoise.com/engenremap-sleep.html"
+    },
+    {
+      "genreName": "rain",
+      "positioning": {
+        "top": 16949,
+        "left": 45
+      },
+      "style": {
+        "color": "#a900c3",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/78526a03bdf71e1293c825f8f65b9bc54560d971",
+        "title": "e.g. The Wet \"Starting to rain\"",
+        "trackId": "7dkQRyEnWGmki1fGtkvGAW"
+      },
+      "elementId": "item197",
+      "href": "https://everynoise.com/engenremap-rain.html"
+    },
+    {
+      "genreName": "water",
+      "positioning": {
+        "top": 17241,
+        "left": 22
+      },
+      "style": {
+        "color": "#b700cb",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2d02bec3ebde9ff3ae4f3932edc407309c306b9c",
+        "title": "e.g. Sea Bright Waves \"Timeless Ocean Serenade\"",
+        "trackId": "7yRChsISQZp3z58fm1HPS4"
+      },
+      "elementId": "item852",
+      "href": "https://everynoise.com/engenremap-water.html"
+    }
   ]
 }

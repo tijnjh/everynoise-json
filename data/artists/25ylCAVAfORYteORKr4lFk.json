@@ -15,9 +15,44 @@
   },
   "elementId": "item103",
   "href": "https://everynoise.com/artistprofile.html?id=25ylCAVAfORYteORKr4lFk",
-  "id": "25ylCAVAfORYteORKr4lFk",
+  "spotifyId": "25ylCAVAfORYteORKr4lFk",
+  "itunesId": 657616086,
   "genres": [
-    "newamericana",
-    "deepnewamericana"
+    {
+      "genreName": "new americana",
+      "positioning": {
+        "top": 14205,
+        "left": 618
+      },
+      "style": {
+        "color": "#799210",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a61f0bc45c93c97763ab3e4d84b1c89e9a355251",
+        "title": "e.g. Justin Townes Earle \"Maybe A Moment\"",
+        "trackId": "5tZGN34gCAwk7Rz3RXy3Dv"
+      },
+      "elementId": "item353",
+      "href": "https://everynoise.com/engenremap-newamericana.html"
+    },
+    {
+      "genreName": "deep new americana",
+      "positioning": {
+        "top": 12117,
+        "left": 593
+      },
+      "style": {
+        "color": "#888d11",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d54c4b1fbd3edc43b17f58bc7d416b384533ccce",
+        "title": "e.g. Susto \"Get Down\"",
+        "trackId": "1uWp3OTBE1pryDJ4igGD1q"
+      },
+      "elementId": "item1878",
+      "href": "https://everynoise.com/engenremap-deepnewamericana.html"
+    }
   ]
 }

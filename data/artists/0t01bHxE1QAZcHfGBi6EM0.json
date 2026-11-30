@@ -15,9 +15,44 @@
   },
   "elementId": "item243",
   "href": "https://everynoise.com/artistprofile.html?id=0t01bHxE1QAZcHfGBi6EM0",
-  "id": "0t01bHxE1QAZcHfGBi6EM0",
+  "spotifyId": "0t01bHxE1QAZcHfGBi6EM0",
+  "itunesId": null,
   "genres": [
-    "metalcore",
-    "swedishmetalcore"
+    {
+      "genreName": "metalcore",
+      "positioning": {
+        "top": 5143,
+        "left": 207
+      },
+      "style": {
+        "color": "#e65121",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8e092b34292c9e65ebb185de3e118d15bfd39093",
+        "title": "e.g. Kingdom Of Giants \"Wasted Space\"",
+        "trackId": "2swqb0ij8Xpksi4A7tqE6i"
+      },
+      "elementId": "item172",
+      "href": "https://everynoise.com/engenremap-metalcore.html"
+    },
+    {
+      "genreName": "swedish metalcore",
+      "positioning": {
+        "top": 2981,
+        "left": 194
+      },
+      "style": {
+        "color": "#e85517",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/efd9ca73cffbe06f19e21557b5786ec91973d200",
+        "title": "e.g. dEMOTIONAL \"Boiling Point\"",
+        "trackId": "7LnGlMWlxEdAELtFKJP0zF"
+      },
+      "elementId": "item2461",
+      "href": "https://everynoise.com/engenremap-swedishmetalcore.html"
+    }
   ]
 }

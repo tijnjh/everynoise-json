@@ -15,10 +15,62 @@
   },
   "elementId": "item9",
   "href": "https://everynoise.com/artistprofile.html?id=1DiaZsjdOzFCdk7Dw9KIs0",
-  "id": "1DiaZsjdOzFCdk7Dw9KIs0",
+  "spotifyId": "1DiaZsjdOzFCdk7Dw9KIs0",
+  "itunesId": 3736941,
   "genres": [
-    "musicacriolla",
-    "folkloreperuano",
-    "musicaafroperuana"
+    {
+      "genreName": "musica criolla",
+      "positioning": {
+        "top": 15254,
+        "left": 1130
+      },
+      "style": {
+        "color": "#8d8b0a",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e5142343d45dcd8e29b58d0d6a38a86cabf1fa06",
+        "title": "e.g. Rafael Matallana \"Alejandrina\"",
+        "trackId": "45bJc9tBuDmEn2zwWww6p4"
+      },
+      "elementId": "item2608",
+      "href": "https://everynoise.com/engenremap-musicacriolla.html"
+    },
+    {
+      "genreName": "folklore peruano",
+      "positioning": {
+        "top": 14810,
+        "left": 939
+      },
+      "style": {
+        "color": "#908d0f",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d8843a0fe152549847b3223b035ff5de6f11c2a6",
+        "title": "e.g. Estudiantina Perú \"Escrito Está\"",
+        "trackId": "182sf5HUunwkr5dd6odmhM"
+      },
+      "elementId": "item2651",
+      "href": "https://everynoise.com/engenremap-folkloreperuano.html"
+    },
+    {
+      "genreName": "musica afroperuana",
+      "positioning": {
+        "top": 13745,
+        "left": 1105
+      },
+      "style": {
+        "color": "#908b19",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1b04baa6b8488be84238be193d15ed4d13f71be0",
+        "title": "e.g. Lucila Campos \"Mayoral\"",
+        "trackId": "06v2OmtKReKin7AcjMtGrW"
+      },
+      "elementId": "item3301",
+      "href": "https://everynoise.com/engenremap-musicaafroperuana.html"
+    }
   ]
 }

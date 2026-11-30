@@ -15,9 +15,44 @@
   },
   "elementId": "item54",
   "href": "https://everynoise.com/artistprofile.html?id=1aSIXmBKKrEVIbGLwhedIe",
-  "id": "1aSIXmBKKrEVIbGLwhedIe",
+  "spotifyId": "1aSIXmBKKrEVIbGLwhedIe",
+  "itunesId": null,
   "genres": [
-    "countrydawn",
-    "queercountry"
+    {
+      "genreName": "country dawn",
+      "positioning": {
+        "top": 10957,
+        "left": 578
+      },
+      "style": {
+        "color": "#8d8e02",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/940467459b73c6524c61ade32527ab1a7d0288a2",
+        "title": "e.g. Jo Dee Messina \"Heads Carolina, Tails California\"",
+        "trackId": "6Lmx6bz3PGYuNSjKMnYBOa"
+      },
+      "elementId": "item318",
+      "href": "https://everynoise.com/engenremap-countrydawn.html"
+    },
+    {
+      "genreName": "queer country",
+      "positioning": {
+        "top": 13404,
+        "left": 581
+      },
+      "style": {
+        "color": "#78940a",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/24be79cfcba71cdd134c220b40ae4fb9bfb1d5eb",
+        "title": "e.g. Paisley Fields \"Ride Me Cowboy\"",
+        "trackId": "3TdwOxeKcl7yhvTas8mqiB"
+      },
+      "elementId": "item2769",
+      "href": "https://everynoise.com/engenremap-queercountry.html"
+    }
   ]
 }

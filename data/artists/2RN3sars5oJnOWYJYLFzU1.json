@@ -15,10 +15,62 @@
   },
   "elementId": "item32",
   "href": "https://everynoise.com/artistprofile.html?id=2RN3sars5oJnOWYJYLFzU1",
-  "id": "2RN3sars5oJnOWYJYLFzU1",
+  "spotifyId": "2RN3sars5oJnOWYJYLFzU1",
+  "itunesId": null,
   "genres": [
-    "arabichiphop",
-    "rai",
-    "tunisianpop"
+    {
+      "genreName": "arabic hip hop",
+      "positioning": {
+        "top": 8978,
+        "left": 1026
+      },
+      "style": {
+        "color": "#ab870e",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/36d36149c34fda11d1ebc18fc5fae6f7e06107a7",
+        "title": "e.g. 7liwa \"Hallelujah\"",
+        "trackId": "79ywMZ4XzXmwfL9NM1QQSz"
+      },
+      "elementId": "item969",
+      "href": "https://everynoise.com/engenremap-arabichiphop.html"
+    },
+    {
+      "genreName": "rai",
+      "positioning": {
+        "top": 7864,
+        "left": 824
+      },
+      "style": {
+        "color": "#c07708",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9e9428d20deb2c95f1a3a331078c48d6a90696c1",
+        "title": "e.g. Bilal Sghir \"عمي صالح\"",
+        "trackId": "2WS40EKnfgsLAO7iTtDkCi"
+      },
+      "elementId": "item1284",
+      "href": "https://everynoise.com/engenremap-rai.html"
+    },
+    {
+      "genreName": "tunisian pop",
+      "positioning": {
+        "top": 8037,
+        "left": 793
+      },
+      "style": {
+        "color": "#af7e08",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fc6cf3af052c60a113f4ca3cad1e0cf1cde1d239",
+        "title": "e.g. Cheb Bachir \"Sabeba - الصبابة\"",
+        "trackId": "39BsyJeLe68OfBaNHtJBWT"
+      },
+      "elementId": "item3012",
+      "href": "https://everynoise.com/engenremap-tunisianpop.html"
+    }
   ]
 }

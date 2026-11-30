@@ -15,9 +15,44 @@
   },
   "elementId": "item34",
   "href": "https://everynoise.com/artistprofile.html?id=00gh6kmKYOu8xyorRxQm6a",
-  "id": "00gh6kmKYOu8xyorRxQm6a",
+  "spotifyId": "00gh6kmKYOu8xyorRxQm6a",
+  "itunesId": null,
   "genres": [
-    "ambient",
-    "moog"
+    {
+      "genreName": "ambient",
+      "positioning": {
+        "top": 15167,
+        "left": 234
+      },
+      "style": {
+        "color": "#4f94c4",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fa4c9f32b8a404941292e7a05f7156b04c6223b7",
+        "title": "e.g. Loscil \"Angle of List\"",
+        "trackId": "6lgDvkxcWNnCefaT2qeJPf"
+      },
+      "elementId": "item995",
+      "href": "https://everynoise.com/engenremap-ambient.html"
+    },
+    {
+      "genreName": "moog",
+      "positioning": {
+        "top": 16139,
+        "left": 581
+      },
+      "style": {
+        "color": "#5c8da3",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5f634eee46bee7a6345175727bfbd49b7a87ed78",
+        "title": "e.g. Mort Garson \"Plantasia\"",
+        "trackId": "2XV5CUyw7gPVi18d718D4f"
+      },
+      "elementId": "item3667",
+      "href": "https://everynoise.com/engenremap-moog.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item32",
   "href": "https://everynoise.com/artistprofile.html?id=3h9X1RMf1TfyNGntWJZdJ2",
-  "id": "3h9X1RMf1TfyNGntWJZdJ2",
+  "spotifyId": "3h9X1RMf1TfyNGntWJZdJ2",
+  "itunesId": null,
   "genres": [
-    "arabgroove",
-    "arabexperimental"
+    {
+      "genreName": "arab groove",
+      "positioning": {
+        "top": 11255,
+        "left": 834
+      },
+      "style": {
+        "color": "#918831",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5b985bcaa6e0f02497f1830705ef5946571c6530",
+        "title": "e.g. Ahmed Malek \"Autopsie d'un complot\"",
+        "trackId": "0nJPzwRclRWEniqHGQxdUv"
+      },
+      "elementId": "item3241",
+      "href": "https://everynoise.com/engenremap-arabgroove.html"
+    },
+    {
+      "genreName": "arab experimental",
+      "positioning": {
+        "top": 13886,
+        "left": 466
+      },
+      "style": {
+        "color": "#719097",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fa86bd1a1dd70a6d2f0c13796762099e44af7e42",
+        "title": "e.g. Nadah El Shazly \"Bānit - A COLORS SHOW\"",
+        "trackId": "5COLX8j9LSiHU0hFK2gqmg"
+      },
+      "elementId": "item5573",
+      "href": "https://everynoise.com/engenremap-arabexperimental.html"
+    }
   ]
 }

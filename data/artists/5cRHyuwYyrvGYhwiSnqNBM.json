@@ -15,10 +15,62 @@
   },
   "elementId": "item110",
   "href": "https://everynoise.com/artistprofile.html?id=5cRHyuwYyrvGYhwiSnqNBM",
-  "id": "5cRHyuwYyrvGYhwiSnqNBM",
+  "spotifyId": "5cRHyuwYyrvGYhwiSnqNBM",
+  "itunesId": null,
   "genres": [
-    "melodicdeathmetal",
-    "swedishmelodeath",
-    "cybermetal"
+    {
+      "genreName": "melodic death metal",
+      "positioning": {
+        "top": 6051,
+        "left": 138
+      },
+      "style": {
+        "color": "#e4505c",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7d741b24134624be65f8ff0aac13d2a997909ef7",
+        "title": "e.g. Mors Principium Est \"Reclaim the Sun\"",
+        "trackId": "6gkIo1NdnBsHm0S4pCp3Mw"
+      },
+      "elementId": "item895",
+      "href": "https://everynoise.com/engenremap-melodicdeathmetal.html"
+    },
+    {
+      "genreName": "swedish melodeath",
+      "positioning": {
+        "top": 5839,
+        "left": 158
+      },
+      "style": {
+        "color": "#e9475b",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/958dafa4ee8ad60485dc39b2726ac760b23ae850",
+        "title": "e.g. Nightrage \"Affliction\"",
+        "trackId": "4qYZqA8jZ9etOfvxgawV5D"
+      },
+      "elementId": "item1250",
+      "href": "https://everynoise.com/engenremap-swedishmelodeath.html"
+    },
+    {
+      "genreName": "cyber metal",
+      "positioning": {
+        "top": 2878,
+        "left": 216
+      },
+      "style": {
+        "color": "#e75747",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d7ac1613356dd328bfb551a086b10108ec8b58c1",
+        "title": "e.g. Sybreed \"Doomsday Party\"",
+        "trackId": "6VvmZqYbfJlO9RhKt3KfTF"
+      },
+      "elementId": "item3329",
+      "href": "https://everynoise.com/engenremap-cybermetal.html"
+    }
   ]
 }

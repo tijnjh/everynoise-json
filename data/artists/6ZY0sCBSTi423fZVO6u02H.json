@@ -15,10 +15,62 @@
   },
   "elementId": "item201",
   "href": "https://everynoise.com/artistprofile.html?id=6ZY0sCBSTi423fZVO6u02H",
-  "id": "6ZY0sCBSTi423fZVO6u02H",
+  "spotifyId": "6ZY0sCBSTi423fZVO6u02H",
+  "itunesId": null,
   "genres": [
-    "indietronica",
-    "jacksonvilleindie",
-    "indieelectronica"
+    {
+      "genreName": "indietronica",
+      "positioning": {
+        "top": 5143,
+        "left": 677
+      },
+      "style": {
+        "color": "#a78747",
+        "fontSize": "115%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5f13f4fe96ec9766dfcf0ea5b977190245502a4b",
+        "title": "e.g. Phantogram \"Black Out Days\"",
+        "trackId": "6xWIuPEnPIODp4dCRsAd5I"
+      },
+      "elementId": "item62",
+      "href": "https://everynoise.com/engenremap-indietronica.html"
+    },
+    {
+      "genreName": "jacksonville indie",
+      "positioning": {
+        "top": 11870,
+        "left": 475
+      },
+      "style": {
+        "color": "#818e27",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c838b1f3adf2eee23fbd968539bb0550be5ab131",
+        "title": "e.g. flipturn \"August\"",
+        "trackId": "0elCmyfISzkP5tAYTVuYjS"
+      },
+      "elementId": "item2255",
+      "href": "https://everynoise.com/engenremap-jacksonvilleindie.html"
+    },
+    {
+      "genreName": "indie electronica",
+      "positioning": {
+        "top": 6830,
+        "left": 815
+      },
+      "style": {
+        "color": "#8a929d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3828dfa701de8b35312e77fa771390a7ed8c1e85",
+        "title": "e.g. B. Fleischmann \"Composure\"",
+        "trackId": "5t3x4ZyaDgxwC6AfYrNokO"
+      },
+      "elementId": "item4018",
+      "href": "https://everynoise.com/engenremap-indieelectronica.html"
+    }
   ]
 }

@@ -15,10 +15,62 @@
   },
   "elementId": "item64",
   "href": "https://everynoise.com/artistprofile.html?id=4D2YRyCBg2cbMEHhHbFyLM",
-  "id": "4D2YRyCBg2cbMEHhHbFyLM",
+  "spotifyId": "4D2YRyCBg2cbMEHhHbFyLM",
+  "itunesId": 500061949,
   "genres": [
-    "blackgaze",
-    "avantgardeblackmetal",
-    "nycmetal"
+    {
+      "genreName": "blackgaze",
+      "positioning": {
+        "top": 9884,
+        "left": 87
+      },
+      "style": {
+        "color": "#b4609f",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/851b3485a1f3ddb46ceb671d86724ed35eaeee58",
+        "title": "e.g. Heretoir \"Golden Dust\"",
+        "trackId": "4nVuebCW2HxCAmTEpBSapc"
+      },
+      "elementId": "item2493",
+      "href": "https://everynoise.com/engenremap-blackgaze.html"
+    },
+    {
+      "genreName": "avant-garde black metal",
+      "positioning": {
+        "top": 10098,
+        "left": 106
+      },
+      "style": {
+        "color": "#c6507b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b66c75f1fb67cc09bba98ac763deab93d6864be4",
+        "title": "e.g. Ved Buens Ende \"I Sang for the Swans\"",
+        "trackId": "0hi38sQ6FM69mepBRJEpmq"
+      },
+      "elementId": "item4602",
+      "href": "https://everynoise.com/engenremap-avantgardeblackmetal.html"
+    },
+    {
+      "genreName": "nyc metal",
+      "positioning": {
+        "top": 10055,
+        "left": 122
+      },
+      "style": {
+        "color": "#cd5390",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f180c836ef7be24d3e1d1188437ea8cce1479c8e",
+        "title": "e.g. Krallice \"IIIIIII\"",
+        "trackId": "50x1mJ6S8hShxdl7MdKwmY"
+      },
+      "elementId": "item4674",
+      "href": "https://everynoise.com/engenremap-nycmetal.html"
+    }
   ]
 }

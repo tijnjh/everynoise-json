@@ -15,9 +15,44 @@
   },
   "elementId": "item64",
   "href": "https://everynoise.com/artistprofile.html?id=1owVLcE9xFjYWsf75CNYmk",
-  "id": "1owVLcE9xFjYWsf75CNYmk",
+  "spotifyId": "1owVLcE9xFjYWsf75CNYmk",
+  "itunesId": 1687518806,
   "genres": [
-    "doomgaze",
-    "minnesotametal"
+    {
+      "genreName": "doomgaze",
+      "positioning": {
+        "top": 10042,
+        "left": 88
+      },
+      "style": {
+        "color": "#8b80ab",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7ad9cc8c7c2c76569e0ea2c09d117cbbe27bae8e",
+        "title": "e.g. Holy Fawn \"Dark Stone\"",
+        "trackId": "4WVb36fxYnEHVKDKiMRZHw"
+      },
+      "elementId": "item2649",
+      "href": "https://everynoise.com/engenremap-doomgaze.html"
+    },
+    {
+      "genreName": "minnesota metal",
+      "positioning": {
+        "top": 8589,
+        "left": 154
+      },
+      "style": {
+        "color": "#d64f74",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ae8ab95b166681523bea9d50d5640da20e1bc96c",
+        "title": "e.g. Sentenced 2 Die \"Desecrated Tombstones\"",
+        "trackId": "5tAPrkNPCWrUSd7NwwOjA3"
+      },
+      "elementId": "item5720",
+      "href": "https://everynoise.com/engenremap-minnesotametal.html"
+    }
   ]
 }

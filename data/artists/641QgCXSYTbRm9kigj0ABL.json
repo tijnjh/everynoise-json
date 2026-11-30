@@ -15,10 +15,62 @@
   },
   "elementId": "item79",
   "href": "https://everynoise.com/artistprofile.html?id=641QgCXSYTbRm9kigj0ABL",
-  "id": "641QgCXSYTbRm9kigj0ABL",
+  "spotifyId": "641QgCXSYTbRm9kigj0ABL",
+  "itunesId": null,
   "genres": [
-    "electricblues",
-    "blues",
-    "texasblues"
+    {
+      "genreName": "electric blues",
+      "positioning": {
+        "top": 15634,
+        "left": 887
+      },
+      "style": {
+        "color": "#847d23",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/91ab849d9751ec0157d1e54dce38042400178e0f",
+        "title": "e.g. Albert Collins \"Cold, Cold Feeling\"",
+        "trackId": "6kucNn22HB0qb2ZPa1BrNl"
+      },
+      "elementId": "item510",
+      "href": "https://everynoise.com/engenremap-electricblues.html"
+    },
+    {
+      "genreName": "blues",
+      "positioning": {
+        "top": 17792,
+        "left": 1000
+      },
+      "style": {
+        "color": "#718321",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ab0f2a6dc2daf301ed78d02c8adc7b931675088d",
+        "title": "e.g. T-Bone Walker \"Call It Stormy Monday But Tuesday Is Just As Bad\"",
+        "trackId": "7uMiAVsZy9Iash5gPsoTxe"
+      },
+      "elementId": "item523",
+      "href": "https://everynoise.com/engenremap-blues.html"
+    },
+    {
+      "genreName": "texas blues",
+      "positioning": {
+        "top": 18235,
+        "left": 1015
+      },
+      "style": {
+        "color": "#648b26",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/84b49a4e2156da513439748449d7fa5337f77bf8",
+        "title": "e.g. Jimmie Vaughan \"Just a Game\"",
+        "trackId": "2HCG5XvSejkjtGnUx0A8Sb"
+      },
+      "elementId": "item1658",
+      "href": "https://everynoise.com/engenremap-texasblues.html"
+    }
   ]
 }

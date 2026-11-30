@@ -15,9 +15,44 @@
   },
   "elementId": "item24",
   "href": "https://everynoise.com/artistprofile.html?id=5RqJLoiJOPk9QsQu634A8q",
-  "id": "5RqJLoiJOPk9QsQu634A8q",
+  "spotifyId": "5RqJLoiJOPk9QsQu634A8q",
+  "itunesId": null,
   "genres": [
-    "galicianrock",
-    "punkgalego"
+    {
+      "genreName": "galician rock",
+      "positioning": {
+        "top": 6689,
+        "left": 460
+      },
+      "style": {
+        "color": "#cd6618",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/02ae26518bef87eca30cef59a61810bd8b2f1483",
+        "title": "e.g. Os Diplomaticos de Monte-Alto \"Gaiteiro\"",
+        "trackId": "45jF1AU42p4r4BlwjG7mmQ"
+      },
+      "elementId": "item3284",
+      "href": "https://everynoise.com/engenremap-galicianrock.html"
+    },
+    {
+      "genreName": "punk galego",
+      "positioning": {
+        "top": 6825,
+        "left": 441
+      },
+      "style": {
+        "color": "#d4641a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8e0a02cae4b128ce07c85e015dbbc944558d80ff",
+        "title": "e.g. Tecor Societário \"Velhos Contos\"",
+        "trackId": "1FqnzMNp5ZNY8fWMHHPJtN"
+      },
+      "elementId": "item4577",
+      "href": "https://everynoise.com/engenremap-punkgalego.html"
+    }
   ]
 }

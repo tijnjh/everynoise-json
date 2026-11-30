@@ -15,12 +15,98 @@
   },
   "elementId": "item104",
   "href": "https://everynoise.com/artistprofile.html?id=1kYsYRtVq1Po3luPqeAnm2",
-  "id": "1kYsYRtVq1Po3luPqeAnm2",
+  "spotifyId": "1kYsYRtVq1Po3luPqeAnm2",
+  "itunesId": null,
   "genres": [
-    "instrumentalrock",
-    "djent",
-    "progressivejazzfusion",
-    "jazzmetal",
-    "instrumentaldeathmetal"
+    {
+      "genreName": "instrumental rock",
+      "positioning": {
+        "top": 11343,
+        "left": 404
+      },
+      "style": {
+        "color": "#ae7085",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/76e8776be2f4c4f3352fa7bb091b25271746aa04",
+        "title": "e.g. Tony MacAlpine \"Chrome Castles\"",
+        "trackId": "38DzeSvpFtWlBVleELTTKp"
+      },
+      "elementId": "item1002",
+      "href": "https://everynoise.com/engenremap-instrumentalrock.html"
+    },
+    {
+      "genreName": "djent",
+      "positioning": {
+        "top": 5602,
+        "left": 232
+      },
+      "style": {
+        "color": "#da5c68",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5841015c4b3b3c246af99d1082f8e31c9e525838",
+        "title": "e.g. Uneven Structure \"Delusions of Grandeur\"",
+        "trackId": "1MWkY3WaCq0QppyfBqTEeH"
+      },
+      "elementId": "item1077",
+      "href": "https://everynoise.com/engenremap-djent.html"
+    },
+    {
+      "genreName": "progressive jazz fusion",
+      "positioning": {
+        "top": 11771,
+        "left": 510
+      },
+      "style": {
+        "color": "#a08293",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/29fb3d8c3ee92eb0550b8d14101c6375ee96cf80",
+        "title": "e.g. Mestís \"Gentle Giant\"",
+        "trackId": "3KUzngWbwJ5a38toqxM1HY"
+      },
+      "elementId": "item1996",
+      "href": "https://everynoise.com/engenremap-progressivejazzfusion.html"
+    },
+    {
+      "genreName": "jazz metal",
+      "positioning": {
+        "top": 10428,
+        "left": 308
+      },
+      "style": {
+        "color": "#b46a78",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/17523d7babdd6a3defa13c8dac2408d2a35fbe09",
+        "title": "e.g. Exivious \"Entrust\"",
+        "trackId": "4bieJtAzd1p1GaDgYTjNUJ"
+      },
+      "elementId": "item3171",
+      "href": "https://everynoise.com/engenremap-jazzmetal.html"
+    },
+    {
+      "genreName": "instrumental death metal",
+      "positioning": {
+        "top": 6456,
+        "left": 207
+      },
+      "style": {
+        "color": "#d159ca",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3fc27e24f320fb12e0b6dbd3070e3b574eb55ff4",
+        "title": "e.g. Conquering Dystopia \"Ashes of Lesser Men\"",
+        "trackId": "09F9ERsvgwC4Kel6f9VAX1"
+      },
+      "elementId": "item5384",
+      "href": "https://everynoise.com/engenremap-instrumentaldeathmetal.html"
+    }
   ]
 }

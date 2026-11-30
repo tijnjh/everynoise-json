@@ -15,9 +15,44 @@
   },
   "elementId": "item65",
   "href": "https://everynoise.com/artistprofile.html?id=3FigIEWJYmIeHGP7IYDaq2",
-  "id": "3FigIEWJYmIeHGP7IYDaq2",
+  "spotifyId": "3FigIEWJYmIeHGP7IYDaq2",
+  "itunesId": null,
   "genres": [
-    "experimentalelectronic",
-    "bostonelectronic"
+    {
+      "genreName": "experimental electronic",
+      "positioning": {
+        "top": 8199,
+        "left": 718
+      },
+      "style": {
+        "color": "#938a93",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/df4912edc782f7c25e4efbb07208a9c13301591c",
+        "title": "e.g. 7038634357 \"Square Heart\"",
+        "trackId": "1gug3DMDSRUvVabjWaH39s"
+      },
+      "elementId": "item3669",
+      "href": "https://everynoise.com/engenremap-experimentalelectronic.html"
+    },
+    {
+      "genreName": "boston electronic",
+      "positioning": {
+        "top": 2338,
+        "left": 1126
+      },
+      "style": {
+        "color": "#aa878c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d02298b53a401b9633431fd9391bd113c1ec3999",
+        "title": "e.g. Nik Thrine \"The Secret - Santé & Re.You Remix\"",
+        "trackId": "5HzVIQ50i7Avg7x1iyhTVt"
+      },
+      "elementId": "item4958",
+      "href": "https://everynoise.com/engenremap-bostonelectronic.html"
+    }
   ]
 }

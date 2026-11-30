@@ -15,9 +15,44 @@
   },
   "elementId": "item11",
   "href": "https://everynoise.com/artistprofile.html?id=56CdoDVe4SMPTqSr7rfYwv",
-  "id": "56CdoDVe4SMPTqSr7rfYwv",
+  "spotifyId": "56CdoDVe4SMPTqSr7rfYwv",
+  "itunesId": 1356276488,
   "genres": [
-    "metalnoirquebecois",
-    "quebecmetal"
+    {
+      "genreName": "metal noir quebecois",
+      "positioning": {
+        "top": 9194,
+        "left": 78
+      },
+      "style": {
+        "color": "#d54196",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0288dbcd5ff2d9a7505a83a8e367433d06caf001",
+        "title": "e.g. Spectral Wound \"Frigid and Spellbound\"",
+        "trackId": "5klHRNUA4G6EFplcFbL17q"
+      },
+      "elementId": "item5689",
+      "href": "https://everynoise.com/engenremap-metalnoirquebecois.html"
+    },
+    {
+      "genreName": "quebec metal",
+      "positioning": {
+        "top": 6370,
+        "left": 285
+      },
+      "style": {
+        "color": "#e25135",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/074fcab7b56b53d6ac73cbcea470ecb55afbe4a6",
+        "title": "e.g. Last Dance Among Wolves \"Werewolves\"",
+        "trackId": "1qSJe7rGv6uryMD5LCeF84"
+      },
+      "elementId": "item5769",
+      "href": "https://everynoise.com/engenremap-quebecmetal.html"
+    }
   ]
 }

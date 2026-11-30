@@ -15,9 +15,44 @@
   },
   "elementId": "item85",
   "href": "https://everynoise.com/artistprofile.html?id=6bAnctMp9llxUBgL2rPXnO",
-  "id": "6bAnctMp9llxUBgL2rPXnO",
+  "spotifyId": "6bAnctMp9llxUBgL2rPXnO",
+  "itunesId": null,
   "genres": [
-    "greekmetal",
-    "symphonicdeathmetal"
+    {
+      "genreName": "greek metal",
+      "positioning": {
+        "top": 6493,
+        "left": 212
+      },
+      "style": {
+        "color": "#d65d50",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b499387bad86b43f71326a4c4d4df2b690e295b2",
+        "title": "e.g. Varathron \"Flowers of My Youth\"",
+        "trackId": "3kwyBGSCfJuE5MNbPZqbph"
+      },
+      "elementId": "item2908",
+      "href": "https://everynoise.com/engenremap-greekmetal.html"
+    },
+    {
+      "genreName": "symphonic death metal",
+      "positioning": {
+        "top": 6260,
+        "left": 138
+      },
+      "style": {
+        "color": "#d75a65",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2ef2033513fc3393b39412ca3c27b503c8187eca",
+        "title": "e.g. Shade Empire \"Anti-Life Saviour\"",
+        "trackId": "6ZLvGsqHR5C5K230eFXDkb"
+      },
+      "elementId": "item3024",
+      "href": "https://everynoise.com/engenremap-symphonicdeathmetal.html"
+    }
   ]
 }

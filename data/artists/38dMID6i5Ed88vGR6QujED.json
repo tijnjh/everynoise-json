@@ -15,9 +15,44 @@
   },
   "elementId": "item70",
   "href": "https://everynoise.com/artistprofile.html?id=38dMID6i5Ed88vGR6QujED",
-  "id": "38dMID6i5Ed88vGR6QujED",
+  "spotifyId": "38dMID6i5Ed88vGR6QujED",
+  "itunesId": null,
   "genres": [
-    "japaneseclassicalperformance",
-    "historicallyinformedperformance"
+    {
+      "genreName": "japanese classical performance",
+      "positioning": {
+        "top": 21036,
+        "left": 382
+      },
+      "style": {
+        "color": "#29a0a4",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/09fb578e8b626c2b7809c2cbcdbb95dd802a7f8f",
+        "title": "e.g. Mariko Senju \"愛の挨拶\"",
+        "trackId": "1OHuOUHY1xJWdko2nnjCik"
+      },
+      "elementId": "item4706",
+      "href": "https://everynoise.com/engenremap-japaneseclassicalperformance.html"
+    },
+    {
+      "genreName": "historically informed performance",
+      "positioning": {
+        "top": 20342,
+        "left": 422
+      },
+      "style": {
+        "color": "#26a157",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bc7e8d7b89a853fcad13e675057855d23a030f49",
+        "title": "e.g. Akademie für Alte Musik Berlin \"Overture (Suite) No. 2 in B Minor, BWV 1067: V. Polonaise - Double\"",
+        "trackId": "0ojI1ZWoFx4F3yCHL1wMW6"
+      },
+      "elementId": "item5546",
+      "href": "https://everynoise.com/engenremap-historicallyinformedperformance.html"
+    }
   ]
 }

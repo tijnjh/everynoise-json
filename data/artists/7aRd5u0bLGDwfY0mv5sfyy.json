@@ -15,9 +15,44 @@
   },
   "elementId": "item64",
   "href": "https://everynoise.com/artistprofile.html?id=7aRd5u0bLGDwfY0mv5sfyy",
-  "id": "7aRd5u0bLGDwfY0mv5sfyy",
+  "spotifyId": "7aRd5u0bLGDwfY0mv5sfyy",
+  "itunesId": null,
   "genres": [
-    "sleazerock",
-    "glampunk"
+    {
+      "genreName": "sleaze rock",
+      "positioning": {
+        "top": 6075,
+        "left": 275
+      },
+      "style": {
+        "color": "#d95c16",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c653b7cd75443452d3ff34aa5916de27e5faa497",
+        "title": "e.g. Dirty Penny \"Midnight Ride\"",
+        "trackId": "5odcsQIIb5KnBBEJfiurfg"
+      },
+      "elementId": "item1101",
+      "href": "https://everynoise.com/engenremap-sleazerock.html"
+    },
+    {
+      "genreName": "glam punk",
+      "positioning": {
+        "top": 8454,
+        "left": 274
+      },
+      "style": {
+        "color": "#d75319",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/683212513907c3623026c3280cf98acca3da5f04",
+        "title": "e.g. Demolition 23 \"Nothin's Alright\"",
+        "trackId": "4PygpdjZd6PGhpjx1Gidf9"
+      },
+      "elementId": "item1935",
+      "href": "https://everynoise.com/engenremap-glampunk.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item48",
   "href": "https://everynoise.com/artistprofile.html?id=107aGwSQb5nMjjdRCnKE2K",
-  "id": "107aGwSQb5nMjjdRCnKE2K",
+  "spotifyId": "107aGwSQb5nMjjdRCnKE2K",
+  "itunesId": 158238577,
   "genres": [
-    "frenchsoundtrack",
-    "balkanbrass"
+    {
+      "genreName": "french soundtrack",
+      "positioning": {
+        "top": 17534,
+        "left": 350
+      },
+      "style": {
+        "color": "#3e9fa9",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/29c571db42bf56de28ddb468959b2d543bd6d64d",
+        "title": "e.g. Philippe Sarde \"Les Choses De La Vie\"",
+        "trackId": "4YvI6J1WvQWIJccExRQRFr"
+      },
+      "elementId": "item1130",
+      "href": "https://everynoise.com/engenremap-frenchsoundtrack.html"
+    },
+    {
+      "genreName": "balkan brass",
+      "positioning": {
+        "top": 9282,
+        "left": 874
+      },
+      "style": {
+        "color": "#a38449",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4fb39b04fde84e534cbd1a876015d28f66277460",
+        "title": "e.g. Fanfare Ciocarlia \"Moliendo Café\"",
+        "trackId": "7eOtKm3fNAeAhAoIZmJuEY"
+      },
+      "elementId": "item2795",
+      "href": "https://everynoise.com/engenremap-balkanbrass.html"
+    }
   ]
 }

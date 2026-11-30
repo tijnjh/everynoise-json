@@ -15,9 +15,44 @@
   },
   "elementId": "item101",
   "href": "https://everynoise.com/artistprofile.html?id=1Z8Khxem5wcnSoH3WpwMbF",
-  "id": "1Z8Khxem5wcnSoH3WpwMbF",
+  "spotifyId": "1Z8Khxem5wcnSoH3WpwMbF",
+  "itunesId": 1474379691,
   "genres": [
-    "kindie",
-    "koreanjazz"
+    {
+      "genreName": "k-indie",
+      "positioning": {
+        "top": 11094,
+        "left": 705
+      },
+      "style": {
+        "color": "#7e962e",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/856a79ad51277c14778593dccc705891ffddb294",
+        "title": "e.g. Zitten \"I'll Be There\"",
+        "trackId": "46Dj1mRpPLotsozWRlUvIy"
+      },
+      "elementId": "item1239",
+      "href": "https://everynoise.com/engenremap-kindie.html"
+    },
+    {
+      "genreName": "korean jazz",
+      "positioning": {
+        "top": 16373,
+        "left": 781
+      },
+      "style": {
+        "color": "#589d59",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a09e7f2ad279253cac7ac42ee32f96c0f0e1346e",
+        "title": "e.g. Ju Yoon Ha \"Quando Quando Quando\"",
+        "trackId": "4J9S36AI3JRTU3DJiqYIPv"
+      },
+      "elementId": "item5172",
+      "href": "https://everynoise.com/engenremap-koreanjazz.html"
+    }
   ]
 }

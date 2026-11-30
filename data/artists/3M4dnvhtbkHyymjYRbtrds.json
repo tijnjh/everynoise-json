@@ -15,9 +15,44 @@
   },
   "elementId": "item143",
   "href": "https://everynoise.com/artistprofile.html?id=3M4dnvhtbkHyymjYRbtrds",
-  "id": "3M4dnvhtbkHyymjYRbtrds",
+  "spotifyId": "3M4dnvhtbkHyymjYRbtrds",
+  "itunesId": null,
   "genres": [
-    "nobeat",
-    "megafunk"
+    {
+      "genreName": "no beat",
+      "positioning": {
+        "top": 4267,
+        "left": 1384
+      },
+      "style": {
+        "color": "#b48d19",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8547a7b629d6b69df593adeb41c36c896ca980e5",
+        "title": "e.g. Putão No Beat \"A Júlia Desce (feat. Mc Mr. Bim & Mc Rd)\"",
+        "trackId": "1SHrD3zpfhVttAbOyPnd6Q"
+      },
+      "elementId": "item1681",
+      "href": "https://everynoise.com/engenremap-nobeat.html"
+    },
+    {
+      "genreName": "mega funk",
+      "positioning": {
+        "top": 3010,
+        "left": 1275
+      },
+      "style": {
+        "color": "#a2880b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3e892d4c00cecb5ce99c9230387bf717ba608371",
+        "title": "e.g. DJ Ghost Floripa \"Mega Funk Sento E Me Acabo\"",
+        "trackId": "4KF7is87i7meHupBzeSWzU"
+      },
+      "elementId": "item2860",
+      "href": "https://everynoise.com/engenremap-megafunk.html"
+    }
   ]
 }

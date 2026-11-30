@@ -15,9 +15,44 @@
   },
   "elementId": "item12",
   "href": "https://everynoise.com/artistprofile.html?id=6v4jPZO3UIDNJIgdxRxtr9",
-  "id": "6v4jPZO3UIDNJIgdxRxtr9",
+  "spotifyId": "6v4jPZO3UIDNJIgdxRxtr9",
+  "itunesId": 4688110,
   "genres": [
-    "modernfolkrock",
-    "jamband"
+    {
+      "genreName": "modern folk rock",
+      "positioning": {
+        "top": 13170,
+        "left": 515
+      },
+      "style": {
+        "color": "#848e1b",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6f3778b6bbbcf8517b820501da1d5ef05cd4c89b",
+        "title": "e.g. Deer Tick \"Baltimore Blues No. 1\"",
+        "trackId": "14irPxTJLePlTfUd9U5hWL"
+      },
+      "elementId": "item497",
+      "href": "https://everynoise.com/engenremap-modernfolkrock.html"
+    },
+    {
+      "genreName": "jam band",
+      "positioning": {
+        "top": 12961,
+        "left": 677
+      },
+      "style": {
+        "color": "#9c7d3a",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/200e9d6f400bb3bbd51f880d78a7705b38ffbac6",
+        "title": "e.g. moe. \"In A Big Country\"",
+        "trackId": "11WtZDdbNlLxLyMo9xozCb"
+      },
+      "elementId": "item566",
+      "href": "https://everynoise.com/engenremap-jamband.html"
+    }
   ]
 }

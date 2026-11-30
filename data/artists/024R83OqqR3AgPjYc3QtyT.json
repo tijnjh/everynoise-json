@@ -15,9 +15,44 @@
   },
   "elementId": "item183",
   "href": "https://everynoise.com/artistprofile.html?id=024R83OqqR3AgPjYc3QtyT",
-  "id": "024R83OqqR3AgPjYc3QtyT",
+  "spotifyId": "024R83OqqR3AgPjYc3QtyT",
+  "itunesId": null,
   "genres": [
-    "latinalternative",
-    "cubanalternative"
+    {
+      "genreName": "latin alternative",
+      "positioning": {
+        "top": 5892,
+        "left": 765
+      },
+      "style": {
+        "color": "#b18212",
+        "fontSize": "115%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0c11ad00229b2e9a03c0c9b1bfbdbfd34ac4f0c4",
+        "title": "e.g. Aterciopelados \"Bolero Falaz\"",
+        "trackId": "5yMXpZhVnUAFT154F3MQ8G"
+      },
+      "elementId": "item66",
+      "href": "https://everynoise.com/engenremap-latinalternative.html"
+    },
+    {
+      "genreName": "cuban alternative",
+      "positioning": {
+        "top": 12624,
+        "left": 1002
+      },
+      "style": {
+        "color": "#9d871b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f0711d87314db53129436f6d6de8c52d39d5874c",
+        "title": "e.g. William Vivanco \"El Mundo Está Cambia'o\"",
+        "trackId": "2SDcbePDxwMo4jWIiJV22a"
+      },
+      "elementId": "item2468",
+      "href": "https://everynoise.com/engenremap-cubanalternative.html"
+    }
   ]
 }

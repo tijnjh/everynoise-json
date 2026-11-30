@@ -15,9 +15,44 @@
   },
   "elementId": "item12",
   "href": "https://everynoise.com/artistprofile.html?id=7iBY1RLWDV5zX9NDNQxurm",
-  "id": "7iBY1RLWDV5zX9NDNQxurm",
+  "spotifyId": "7iBY1RLWDV5zX9NDNQxurm",
+  "itunesId": null,
   "genres": [
-    "dutchpop",
-    "dutchrappop"
+    {
+      "genreName": "dutch pop",
+      "positioning": {
+        "top": 9749,
+        "left": 708
+      },
+      "style": {
+        "color": "#8c8d09",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e58a6b3c59fd208fa3a7e1ffecd0fd22ede4baca",
+        "title": "e.g. Maan \"Stiekem\"",
+        "trackId": "4fWyBvLIPO68D2Ff87t1em"
+      },
+      "elementId": "item367",
+      "href": "https://everynoise.com/engenremap-dutchpop.html"
+    },
+    {
+      "genreName": "dutch rap pop",
+      "positioning": {
+        "top": 6829,
+        "left": 1150
+      },
+      "style": {
+        "color": "#a0940e",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2105c3845bdbaf838801117dafafa7d6343ec284",
+        "title": "e.g. Equalz \"Stop Met Typen\"",
+        "trackId": "2fBHmGi4cnKynlXd7P6GZD"
+      },
+      "elementId": "item569",
+      "href": "https://everynoise.com/engenremap-dutchrappop.html"
+    }
   ]
 }

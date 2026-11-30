@@ -15,9 +15,44 @@
   },
   "elementId": "item41",
   "href": "https://everynoise.com/artistprofile.html?id=6JzPBm3fiZPoZFDSxjoXk4",
-  "id": "6JzPBm3fiZPoZFDSxjoXk4",
+  "spotifyId": "6JzPBm3fiZPoZFDSxjoXk4",
+  "itunesId": 412247193,
   "genres": [
-    "jazzrock",
-    "psychedelicbluesrock"
+    {
+      "genreName": "jazz rock",
+      "positioning": {
+        "top": 14488,
+        "left": 537
+      },
+      "style": {
+        "color": "#967243",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/093c792105c2f8ee6fab05c1f66c52d8ef42e567",
+        "title": "e.g. Hatfield & The North \"Didn't Matter Anyway\"",
+        "trackId": "6BohshBOIjQpbwEyuBBYQA"
+      },
+      "elementId": "item2432",
+      "href": "https://everynoise.com/engenremap-jazzrock.html"
+    },
+    {
+      "genreName": "psychedelic blues-rock",
+      "positioning": {
+        "top": 12832,
+        "left": 490
+      },
+      "style": {
+        "color": "#a97432",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ec6b3f214bf93771a79ec70ffc13e39d3e3990af",
+        "title": "e.g. Ancient Grease \"Mother Grease The Cat\"",
+        "trackId": "1UPfRJpEOCWUjq19OoCpdD"
+      },
+      "elementId": "item4378",
+      "href": "https://everynoise.com/engenremap-psychedelicbluesrock.html"
+    }
   ]
 }

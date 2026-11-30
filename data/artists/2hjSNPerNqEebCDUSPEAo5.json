@@ -15,9 +15,44 @@
   },
   "elementId": "item72",
   "href": "https://everynoise.com/artistprofile.html?id=2hjSNPerNqEebCDUSPEAo5",
-  "id": "2hjSNPerNqEebCDUSPEAo5",
+  "spotifyId": "2hjSNPerNqEebCDUSPEAo5",
+  "itunesId": null,
   "genres": [
-    "jazztrombone",
-    "deepfreejazz"
+    {
+      "genreName": "jazz trombone",
+      "positioning": {
+        "top": 19428,
+        "left": 858
+      },
+      "style": {
+        "color": "#568470",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/685ddc9feeb44ba686a56e8293dd4851368ff39b",
+        "title": "e.g. Frank Rosolino \"Autumn Leaves\"",
+        "trackId": "2Es56C4pQg3pDyVoh6Ujkq"
+      },
+      "elementId": "item2708",
+      "href": "https://everynoise.com/engenremap-jazztrombone.html"
+    },
+    {
+      "genreName": "deep free jazz",
+      "positioning": {
+        "top": 18732,
+        "left": 659
+      },
+      "style": {
+        "color": "#4b8d68",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fdf1ec65ef4ccc0a41ceb4b6eca6fd9522e33caa",
+        "title": "e.g. Roberto Musci \"Claudia, Wilhelm R And Me\"",
+        "trackId": "4jR8SmpJ76qsD1TlaD6TIY"
+      },
+      "elementId": "item5693",
+      "href": "https://everynoise.com/engenremap-deepfreejazz.html"
+    }
   ]
 }

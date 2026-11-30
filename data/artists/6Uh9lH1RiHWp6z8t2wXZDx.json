@@ -15,9 +15,44 @@
   },
   "elementId": "item12",
   "href": "https://everynoise.com/artistprofile.html?id=6Uh9lH1RiHWp6z8t2wXZDx",
-  "id": "6Uh9lH1RiHWp6z8t2wXZDx",
+  "spotifyId": "6Uh9lH1RiHWp6z8t2wXZDx",
+  "itunesId": null,
   "genres": [
-    "synthpunk",
-    "eggpunk"
+    {
+      "genreName": "synth punk",
+      "positioning": {
+        "top": 5729,
+        "left": 479
+      },
+      "style": {
+        "color": "#c3665a",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4922b7d1da8aee837d5a53101438979e73ed1ef8",
+        "title": "e.g. Powerplant \"Dungen\"",
+        "trackId": "72f3lxZoBqtgNasIAopOVy"
+      },
+      "elementId": "item2669",
+      "href": "https://everynoise.com/engenremap-synthpunk.html"
+    },
+    {
+      "genreName": "egg punk",
+      "positioning": {
+        "top": 8026,
+        "left": 464
+      },
+      "style": {
+        "color": "#c1655d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5d3f2e1795ca526ace3b7e8fbe7f05bda37e3e64",
+        "title": "e.g. Erik Nervous \"Violent Dreams\"",
+        "trackId": "1fPb3w4VlXOEuqMvDmL4Dj"
+      },
+      "elementId": "item2742",
+      "href": "https://everynoise.com/engenremap-eggpunk.html"
+    }
   ]
 }

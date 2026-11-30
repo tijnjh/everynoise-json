@@ -15,9 +15,44 @@
   },
   "elementId": "item21",
   "href": "https://everynoise.com/artistprofile.html?id=7EWU4FhUJM1sZQgQKdENeT",
-  "id": "7EWU4FhUJM1sZQgQKdENeT",
+  "spotifyId": "7EWU4FhUJM1sZQgQKdENeT",
+  "itunesId": null,
   "genres": [
-    "conscioushiphop",
-    "indiepoprap"
+    {
+      "genreName": "conscious hip hop",
+      "positioning": {
+        "top": 10057,
+        "left": 1041
+      },
+      "style": {
+        "color": "#b0780c",
+        "fontSize": "112%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/74e3a56842f5000be3a9f26a27e37ac90dcf7363",
+        "title": "e.g. Mos Def \"Ms. Fat Booty\"",
+        "trackId": "0IVAlb0cFCH1cQ974iR1TU"
+      },
+      "elementId": "item95",
+      "href": "https://everynoise.com/engenremap-conscioushiphop.html"
+    },
+    {
+      "genreName": "indie pop rap",
+      "positioning": {
+        "top": 6955,
+        "left": 990
+      },
+      "style": {
+        "color": "#a88a05",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7978d938e16b0508bc2cdf6d591784a3dea18569",
+        "title": "e.g. Huey Mack \"Call Me When You're Lonely\"",
+        "trackId": "1GjFzQNsLzYUoGYjUMon0L"
+      },
+      "elementId": "item372",
+      "href": "https://everynoise.com/engenremap-indiepoprap.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item20",
   "href": "https://everynoise.com/artistprofile.html?id=7aY9PtsNws5AdwbdktfbaN",
-  "id": "7aY9PtsNws5AdwbdktfbaN",
+  "spotifyId": "7aY9PtsNws5AdwbdktfbaN",
+  "itunesId": null,
   "genres": [
-    "classicprogressivehouse",
-    "bristolelectronic"
+    {
+      "genreName": "classic progressive house",
+      "positioning": {
+        "top": 1851,
+        "left": 992
+      },
+      "style": {
+        "color": "#c36eb5",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a6f3294089899cc97242f9460aaaea669566214e",
+        "title": "e.g. Bedrock \"Beautiful Strange - ambient mix\"",
+        "trackId": "1QDtdzdsz2f0cCh4PYMJGX"
+      },
+      "elementId": "item2645",
+      "href": "https://everynoise.com/engenremap-classicprogressivehouse.html"
+    },
+    {
+      "genreName": "bristol electronic",
+      "positioning": {
+        "top": 2765,
+        "left": 1011
+      },
+      "style": {
+        "color": "#b58799",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a32f31d51b80a0d7d3230ad5cb8ef3fe60aaec47",
+        "title": "e.g. Peverelist \"Roll with the Punches\"",
+        "trackId": "1DxvkBAExfcsgq8H916RUL"
+      },
+      "elementId": "item3320",
+      "href": "https://everynoise.com/engenremap-bristolelectronic.html"
+    }
   ]
 }

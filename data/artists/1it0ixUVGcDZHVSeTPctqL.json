@@ -15,9 +15,44 @@
   },
   "elementId": "item41",
   "href": "https://everynoise.com/artistprofile.html?id=1it0ixUVGcDZHVSeTPctqL",
-  "id": "1it0ixUVGcDZHVSeTPctqL",
+  "spotifyId": "1it0ixUVGcDZHVSeTPctqL",
+  "itunesId": null,
   "genres": [
-    "austrianpunk",
-    "czechhardcore"
+    {
+      "genreName": "austrian punk",
+      "positioning": {
+        "top": 5443,
+        "left": 325
+      },
+      "style": {
+        "color": "#de5d18",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bed8d9ea6c8cb1f9239407d2f49f0530100411c7",
+        "title": "e.g. TURBOBIER \"Arbeitslos durch den Tag\"",
+        "trackId": "3oMvVA0abhrBqnzI4jbkWk"
+      },
+      "elementId": "item5377",
+      "href": "https://everynoise.com/engenremap-austrianpunk.html"
+    },
+    {
+      "genreName": "czech hardcore",
+      "positioning": {
+        "top": 5651,
+        "left": 325
+      },
+      "style": {
+        "color": "#e35619",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c07345f00a420156f62ee8c86c3ef58f35225024",
+        "title": "e.g. Hopes \"Swallow\"",
+        "trackId": "0F44TJWNTKHeb3qFFCoY1x"
+      },
+      "elementId": "item6038",
+      "href": "https://everynoise.com/engenremap-czechhardcore.html"
+    }
   ]
 }

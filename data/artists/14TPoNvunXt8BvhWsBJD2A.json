@@ -15,9 +15,44 @@
   },
   "elementId": "item23",
   "href": "https://everynoise.com/artistprofile.html?id=14TPoNvunXt8BvhWsBJD2A",
-  "id": "14TPoNvunXt8BvhWsBJD2A",
+  "spotifyId": "14TPoNvunXt8BvhWsBJD2A",
+  "itunesId": null,
   "genres": [
-    "womenschoir",
-    "schoolchoir"
+    {
+      "genreName": "women's choir",
+      "positioning": {
+        "top": 19608,
+        "left": 272
+      },
+      "style": {
+        "color": "#489136",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/84f55a414bf8b5609b547803e4f87691ba3cab94",
+        "title": "e.g. Bulgarian Voices Angelite \"Legend\"",
+        "trackId": "7hAK6BNmKkuH4TukUoGgFY"
+      },
+      "elementId": "item5128",
+      "href": "https://everynoise.com/engenremap-womenschoir.html"
+    },
+    {
+      "genreName": "school choir",
+      "positioning": {
+        "top": 17329,
+        "left": 420
+      },
+      "style": {
+        "color": "#4c9119",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/545aadc60bc956577ec7a0c24e1208643328a922",
+        "title": "e.g. The Choir of Kings School, Canterbury \"St. Columba \"The King of Love My Shepherd Is\"\"",
+        "trackId": "3vSPkAcdkvmMIO23LQAOTa"
+      },
+      "elementId": "item6151",
+      "href": "https://everynoise.com/engenremap-schoolchoir.html"
+    }
   ]
 }

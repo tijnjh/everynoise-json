@@ -15,9 +15,44 @@
   },
   "elementId": "item30",
   "href": "https://everynoise.com/artistprofile.html?id=6SYIsHAQ1sPokVxmzpaDBU",
-  "id": "6SYIsHAQ1sPokVxmzpaDBU",
+  "spotifyId": "6SYIsHAQ1sPokVxmzpaDBU",
+  "itunesId": 491456811,
   "genres": [
-    "ukalternativepop",
-    "chillwave"
+    {
+      "genreName": "uk alternative pop",
+      "positioning": {
+        "top": 7643,
+        "left": 650
+      },
+      "style": {
+        "color": "#968d1c",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5c70671d300023689f92f565aa23cfa82c6daf39",
+        "title": "e.g. James Blake \"Mile High (feat. Travis Scott & Metro Boomin)\"",
+        "trackId": "4cQrSREMqBSvJ8ZzBZjVb8"
+      },
+      "elementId": "item482",
+      "href": "https://everynoise.com/engenremap-ukalternativepop.html"
+    },
+    {
+      "genreName": "chillwave",
+      "positioning": {
+        "top": 6296,
+        "left": 599
+      },
+      "style": {
+        "color": "#a08b6b",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e142d104ffe00ff322e44e071f0b1b64c29efb01",
+        "title": "e.g. Washed Out \"Feel It All Around\"",
+        "trackId": "4V0x90QcMh4ZxwHzEWOdtK"
+      },
+      "elementId": "item667",
+      "href": "https://everynoise.com/engenremap-chillwave.html"
+    }
   ]
 }

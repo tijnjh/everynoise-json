@@ -15,9 +15,44 @@
   },
   "elementId": "item104",
   "href": "https://everynoise.com/artistprofile.html?id=4XqvGNerSiG0SfIFToKP3H",
-  "id": "4XqvGNerSiG0SfIFToKP3H",
+  "spotifyId": "4XqvGNerSiG0SfIFToKP3H",
+  "itunesId": 192444062,
   "genres": [
-    "britishfolk",
-    "traditionalbritishfolk"
+    {
+      "genreName": "british folk",
+      "positioning": {
+        "top": 16565,
+        "left": 777
+      },
+      "style": {
+        "color": "#569b1c",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ed51c02cb2e8fc384dfc838869c9ec364d8eac3a",
+        "title": "e.g. Sandy Denny \"It'll Take A Long Time\"",
+        "trackId": "5Hc8WIK7qgBQ2vRSn19gG6"
+      },
+      "elementId": "item1004",
+      "href": "https://everynoise.com/engenremap-britishfolk.html"
+    },
+    {
+      "genreName": "traditional british folk",
+      "positioning": {
+        "top": 17488,
+        "left": 777
+      },
+      "style": {
+        "color": "#4ba112",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d72dee794a983dac12fb446a87b6d3107bae1306",
+        "title": "e.g. Jon Boden \"How Long Will I Love You\"",
+        "trackId": "74RjCYWXEq02lyMumMTKDI"
+      },
+      "elementId": "item3949",
+      "href": "https://everynoise.com/engenremap-traditionalbritishfolk.html"
+    }
   ]
 }

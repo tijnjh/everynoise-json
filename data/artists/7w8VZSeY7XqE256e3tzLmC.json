@@ -15,10 +15,62 @@
   },
   "elementId": "item27",
   "href": "https://everynoise.com/artistprofile.html?id=7w8VZSeY7XqE256e3tzLmC",
-  "id": "7w8VZSeY7XqE256e3tzLmC",
+  "spotifyId": "7w8VZSeY7XqE256e3tzLmC",
+  "itunesId": 211539758,
   "genres": [
-    "comedyrap",
-    "pirate",
-    "nerdcore"
+    {
+      "genreName": "comedy rap",
+      "positioning": {
+        "top": 7228,
+        "left": 1135
+      },
+      "style": {
+        "color": "#9a7b0c",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f81d737dc34409653a189478eedc09138b0a62e8",
+        "title": "e.g. Jon Lajoie \"Everyday Normal Guy 2\"",
+        "trackId": "2hhFpD32iXUd4GaCu6T4wn"
+      },
+      "elementId": "item1617",
+      "href": "https://everynoise.com/engenremap-comedyrap.html"
+    },
+    {
+      "genreName": "pirate",
+      "positioning": {
+        "top": 8013,
+        "left": 412
+      },
+      "style": {
+        "color": "#cd5e18",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b3b411f151908706670a03cf5f6d6ae2e9d9ce01",
+        "title": "e.g. Stormfrun \"On The Sea of Thieves\"",
+        "trackId": "4WCHJ2K2xQ99Mb8h42k7RL"
+      },
+      "elementId": "item2212",
+      "href": "https://everynoise.com/engenremap-pirate.html"
+    },
+    {
+      "genreName": "nerdcore",
+      "positioning": {
+        "top": 6575,
+        "left": 1011
+      },
+      "style": {
+        "color": "#b3791c",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f9322c274cf0b68287bc42a3b9f24897b4c30e2b",
+        "title": "e.g. Beefy \"Game Store Girl\"",
+        "trackId": "3ESfTgqBuA8rUR1APQ97Zh"
+      },
+      "elementId": "item2655",
+      "href": "https://everynoise.com/engenremap-nerdcore.html"
+    }
   ]
 }

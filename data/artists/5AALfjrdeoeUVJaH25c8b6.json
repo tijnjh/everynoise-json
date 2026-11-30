@@ -15,9 +15,44 @@
   },
   "elementId": "item49",
   "href": "https://everynoise.com/artistprofile.html?id=5AALfjrdeoeUVJaH25c8b6",
-  "id": "5AALfjrdeoeUVJaH25c8b6",
+  "spotifyId": "5AALfjrdeoeUVJaH25c8b6",
+  "itunesId": null,
   "genres": [
-    "nzdnb",
-    "drumfunk"
+    {
+      "genreName": "nz dnb",
+      "positioning": {
+        "top": 2309,
+        "left": 891
+      },
+      "style": {
+        "color": "#cd868e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/889460dfd14b8a5aefec9ee1e578b239627de860",
+        "title": "e.g. The Upbeats \"We Don't Lie\"",
+        "trackId": "2dodOQN1L3h2RUJwSEC3kE"
+      },
+      "elementId": "item3691",
+      "href": "https://everynoise.com/engenremap-nzdnb.html"
+    },
+    {
+      "genreName": "drumfunk",
+      "positioning": {
+        "top": 2315,
+        "left": 957
+      },
+      "style": {
+        "color": "#c684be",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7e9a7478da219fb4a9ee89cc2b757185a61c248c",
+        "title": "e.g. Alaska \"Back From Eternity\"",
+        "trackId": "5VzTlPziBb0Qia49rOgnDE"
+      },
+      "elementId": "item4241",
+      "href": "https://everynoise.com/engenremap-drumfunk.html"
+    }
   ]
 }

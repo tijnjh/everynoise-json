@@ -15,10 +15,62 @@
   },
   "elementId": "item49",
   "href": "https://everynoise.com/artistprofile.html?id=3bE11yTlWRtZxf6koQcfx4",
-  "id": "3bE11yTlWRtZxf6koQcfx4",
+  "spotifyId": "3bE11yTlWRtZxf6koQcfx4",
+  "itunesId": null,
   "genres": [
-    "traditionalcountry",
-    "countryblues",
-    "harmonicablues"
+    {
+      "genreName": "traditional country",
+      "positioning": {
+        "top": 17926,
+        "left": 901
+      },
+      "style": {
+        "color": "#539411",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e65d9d027f74707829b248443bc657a716b232ef",
+        "title": "e.g. Roy Acuff \"Wabash Cannonball\"",
+        "trackId": "5RKPe1oN9lGayUCKn00fYi"
+      },
+      "elementId": "item1961",
+      "href": "https://everynoise.com/engenremap-traditionalcountry.html"
+    },
+    {
+      "genreName": "country blues",
+      "positioning": {
+        "top": 20193,
+        "left": 1092
+      },
+      "style": {
+        "color": "#4d9226",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/515b6e0a268fa4ee926cfaae1190f4a80e6a1910",
+        "title": "e.g. Mance Lipscomb \"Sugar Babe\"",
+        "trackId": "4Er5rZBXn4DHdSRpnyLgRb"
+      },
+      "elementId": "item2066",
+      "href": "https://everynoise.com/engenremap-countryblues.html"
+    },
+    {
+      "genreName": "harmonica blues",
+      "positioning": {
+        "top": 16494,
+        "left": 945
+      },
+      "style": {
+        "color": "#827c1e",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b6db02a6a697a7ea185220f6cc9ccb076e002791",
+        "title": "e.g. Mark Hummel \"Creeper Returns\"",
+        "trackId": "1YoHclLiSPHSsCTZHPVE7x"
+      },
+      "elementId": "item2279",
+      "href": "https://everynoise.com/engenremap-harmonicablues.html"
+    }
   ]
 }

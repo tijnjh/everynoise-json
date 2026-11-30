@@ -15,13 +15,116 @@
   },
   "elementId": "item201",
   "href": "https://everynoise.com/artistprofile.html?id=10rzK0sLCXsUlDhl8ed0MV",
-  "id": "10rzK0sLCXsUlDhl8ed0MV",
+  "spotifyId": "10rzK0sLCXsUlDhl8ed0MV",
+  "itunesId": null,
   "genres": [
-    "classicrock",
-    "albumrock",
-    "hardrock",
-    "countryrock",
-    "southernrock",
-    "nativeamericantraditional"
+    {
+      "genreName": "classic rock",
+      "positioning": {
+        "top": 13282,
+        "left": 646
+      },
+      "style": {
+        "color": "#9a7917",
+        "fontSize": "125%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6c1f5377ae30c65577835dce021c23bcf198591f",
+        "title": "e.g. Steppenwolf \"Born To Be Wild\"",
+        "trackId": "63OFKbMaZSDZ4wtesuuq6f"
+      },
+      "elementId": "item14",
+      "href": "https://everynoise.com/engenremap-classicrock.html"
+    },
+    {
+      "genreName": "album rock",
+      "positioning": {
+        "top": 10880,
+        "left": 490
+      },
+      "style": {
+        "color": "#ae7119",
+        "fontSize": "121%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4e8704349932ecb754e3c03cdf3b1563309627a0",
+        "title": "e.g. Boston \"More Than a Feeling\"",
+        "trackId": "1QEEqeFIZktqIpPI4jSVSF"
+      },
+      "elementId": "item25",
+      "href": "https://everynoise.com/engenremap-albumrock.html"
+    },
+    {
+      "genreName": "hard rock",
+      "positioning": {
+        "top": 10110,
+        "left": 368
+      },
+      "style": {
+        "color": "#c26220",
+        "fontSize": "120%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ad97ce828e504498e211b6525c5ccee86642786b",
+        "title": "e.g. Blue Öyster Cult \"(Don't Fear) The Reaper\"",
+        "trackId": "5QTxFnGygVM4jFQiBovmRo"
+      },
+      "elementId": "item30",
+      "href": "https://everynoise.com/engenremap-hardrock.html"
+    },
+    {
+      "genreName": "country rock",
+      "positioning": {
+        "top": 13862,
+        "left": 680
+      },
+      "style": {
+        "color": "#878213",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/13d49e04b9b549cf258c142773f90c2e457dd392",
+        "title": "e.g. Pure Prairie League \"Amie - Remastered January 1992\"",
+        "trackId": "0jxcw9bsXmHbPUSZqscNai"
+      },
+      "elementId": "item142",
+      "href": "https://everynoise.com/engenremap-countryrock.html"
+    },
+    {
+      "genreName": "southern rock",
+      "positioning": {
+        "top": 12031,
+        "left": 547
+      },
+      "style": {
+        "color": "#ae741d",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cce2af85a8eb18fb3799d6e0329b6365e02e1585",
+        "title": "e.g. Rossington Collins Band \"Don't Misunderstand Me\"",
+        "trackId": "7uODrkf1XnlIGMyUSCLbLU"
+      },
+      "elementId": "item301",
+      "href": "https://everynoise.com/engenremap-southernrock.html"
+    },
+    {
+      "genreName": "native american traditional",
+      "positioning": {
+        "top": 16577,
+        "left": 479
+      },
+      "style": {
+        "color": "#589470",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/63b85aa0273ccbdf349d6cca71d044c5081cae0e",
+        "title": "e.g. Keith Bear \"Hidatsa Garden Song\"",
+        "trackId": "3ZreroL7Ddc2I90Cz08ucA"
+      },
+      "elementId": "item1633",
+      "href": "https://everynoise.com/engenremap-nativeamericantraditional.html"
+    }
   ]
 }

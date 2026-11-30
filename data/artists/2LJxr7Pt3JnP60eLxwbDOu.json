@@ -15,10 +15,62 @@
   },
   "elementId": "item106",
   "href": "https://everynoise.com/artistprofile.html?id=2LJxr7Pt3JnP60eLxwbDOu",
-  "id": "2LJxr7Pt3JnP60eLxwbDOu",
+  "spotifyId": "2LJxr7Pt3JnP60eLxwbDOu",
+  "itunesId": null,
   "genres": [
-    "dancepop",
-    "neomellow",
-    "postteenpop"
+    {
+      "genreName": "dance pop",
+      "positioning": {
+        "top": 3478,
+        "left": 862
+      },
+      "style": {
+        "color": "#b7840b",
+        "fontSize": "131%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6de2791f84c1d637a0e24734b6df3997cc742da4",
+        "title": "e.g. Britney Spears \"Toxic\"",
+        "trackId": "6I9VzXrHxO9rA9A5euc8Ak"
+      },
+      "elementId": "item8",
+      "href": "https://everynoise.com/engenremap-dancepop.html"
+    },
+    {
+      "genreName": "neo mellow",
+      "positioning": {
+        "top": 10411,
+        "left": 568
+      },
+      "style": {
+        "color": "#908e06",
+        "fontSize": "113%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c1b502bb0df9f6392a788ef786bf7cb14b9bf070",
+        "title": "e.g. Matt Nathanson \"Come On Get Higher\"",
+        "trackId": "38YgZVHPWOWsKrsCXz6JyP"
+      },
+      "elementId": "item81",
+      "href": "https://everynoise.com/engenremap-neomellow.html"
+    },
+    {
+      "genreName": "post-teen pop",
+      "positioning": {
+        "top": 4676,
+        "left": 711
+      },
+      "style": {
+        "color": "#b18604",
+        "fontSize": "112%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5c12459078663a786a28fc43ad3dd306f6bf6bc5",
+        "title": "e.g. Jesse McCartney \"Beautiful Soul\"",
+        "trackId": "1HwpWwa6bnqqRhK8agG4RS"
+      },
+      "elementId": "item107",
+      "href": "https://everynoise.com/engenremap-postteenpop.html"
+    }
   ]
 }

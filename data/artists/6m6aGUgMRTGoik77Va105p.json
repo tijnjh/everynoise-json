@@ -15,9 +15,44 @@
   },
   "elementId": "item64",
   "href": "https://everynoise.com/artistprofile.html?id=6m6aGUgMRTGoik77Va105p",
-  "id": "6m6aGUgMRTGoik77Va105p",
+  "spotifyId": "6m6aGUgMRTGoik77Va105p",
+  "itunesId": 14617396,
   "genres": [
-    "canteflamenco",
-    "sevillanas"
+    {
+      "genreName": "cante flamenco",
+      "positioning": {
+        "top": 19416,
+        "left": 851
+      },
+      "style": {
+        "color": "#5f931d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5d50ff0c6efc73ad156a7c800b0bb5c9ba5ccd08",
+        "title": "e.g. El Chocolate \"No Quitarme la Botella - Fandango\"",
+        "trackId": "2pC1Ke7EdiZUm5A7gB8DzH"
+      },
+      "elementId": "item2050",
+      "href": "https://everynoise.com/engenremap-canteflamenco.html"
+    },
+    {
+      "genreName": "sevillanas",
+      "positioning": {
+        "top": 12947,
+        "left": 799
+      },
+      "style": {
+        "color": "#9e8311",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/80bdf4dd909f9433f4db7e950e3755f43368a8ea",
+        "title": "e.g. Los Del Guadalquivir \"A cantar, a bailar, a reir\"",
+        "trackId": "3BcTHarxtJYfqV7VVpZLJQ"
+      },
+      "elementId": "item2711",
+      "href": "https://everynoise.com/engenremap-sevillanas.html"
+    }
   ]
 }

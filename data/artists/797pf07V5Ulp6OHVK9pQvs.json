@@ -15,9 +15,44 @@
   },
   "elementId": "item162",
   "href": "https://everynoise.com/artistprofile.html?id=797pf07V5Ulp6OHVK9pQvs",
-  "id": "797pf07V5Ulp6OHVK9pQvs",
+  "spotifyId": "797pf07V5Ulp6OHVK9pQvs",
+  "itunesId": null,
   "genres": [
-    "lofiindie",
-    "countrygaze"
+    {
+      "genreName": "lo-fi indie",
+      "positioning": {
+        "top": 13701,
+        "left": 501
+      },
+      "style": {
+        "color": "#768e76",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/dd8f04fca96a2c2d748776f5c96eb48e09a5ff2f",
+        "title": "e.g. The Loners With Parentheses \"#2\"",
+        "trackId": "7zHDZ31DUFnCO6FdfWxkbf"
+      },
+      "elementId": "item387",
+      "href": "https://everynoise.com/engenremap-lofiindie.html"
+    },
+    {
+      "genreName": "countrygaze",
+      "positioning": {
+        "top": 13763,
+        "left": 466
+      },
+      "style": {
+        "color": "#71933c",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e2d939054c9d00c2d5a63619daa6f787c05cef2a",
+        "title": "e.g. Adrianne Lenker \"anything\"",
+        "trackId": "4PwWESSlTwzvw9B7bmtTLS"
+      },
+      "elementId": "item608",
+      "href": "https://everynoise.com/engenremap-countrygaze.html"
+    }
   ]
 }

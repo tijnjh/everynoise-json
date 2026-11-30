@@ -15,9 +15,44 @@
   },
   "elementId": "item108",
   "href": "https://everynoise.com/artistprofile.html?id=3bKz4csciLk9sAJZhj8AJ7",
-  "id": "3bKz4csciLk9sAJZhj8AJ7",
+  "spotifyId": "3bKz4csciLk9sAJZhj8AJ7",
+  "itunesId": null,
   "genres": [
-    "americancontemporaryclassical",
-    "africanamericanclassical"
+    {
+      "genreName": "american contemporary classical",
+      "positioning": {
+        "top": 21316,
+        "left": 384
+      },
+      "style": {
+        "color": "#1ea1a1",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a2aeaffc67625ec826307b8215ad569d085e35a6",
+        "title": "e.g. John Cage \"In a Landscape\"",
+        "trackId": "1qbrS9PKOzsack0g7LiBhh"
+      },
+      "elementId": "item2314",
+      "href": "https://everynoise.com/engenremap-americancontemporaryclassical.html"
+    },
+    {
+      "genreName": "african-american classical",
+      "positioning": {
+        "top": 19696,
+        "left": 891
+      },
+      "style": {
+        "color": "#498e85",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/664334adee6a32299974d8b77ed37440efbc53b3",
+        "title": "e.g. William Grant Still \"3 Visions: No. 2, Summerland\"",
+        "trackId": "1XJMRdFSgkrmw2cXLJOD0b"
+      },
+      "elementId": "item2647",
+      "href": "https://everynoise.com/engenremap-africanamericanclassical.html"
+    }
   ]
 }

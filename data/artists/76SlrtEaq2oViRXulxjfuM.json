@@ -15,9 +15,44 @@
   },
   "elementId": "item19",
   "href": "https://everynoise.com/artistprofile.html?id=76SlrtEaq2oViRXulxjfuM",
-  "id": "76SlrtEaq2oViRXulxjfuM",
+  "spotifyId": "76SlrtEaq2oViRXulxjfuM",
+  "itunesId": null,
   "genres": [
-    "chicagorap",
-    "trapqueen"
+    {
+      "genreName": "chicago rap",
+      "positioning": {
+        "top": 6791,
+        "left": 1011
+      },
+      "style": {
+        "color": "#a58d08",
+        "fontSize": "114%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5e37e03c759ee2aecb93090018eb90aa9e2efb3d",
+        "title": "e.g. Edai \"War\"",
+        "trackId": "3I7TyZyuculDUCCe57K41z"
+      },
+      "elementId": "item71",
+      "href": "https://everynoise.com/engenremap-chicagorap.html"
+    },
+    {
+      "genreName": "trap queen",
+      "positioning": {
+        "top": 4161,
+        "left": 1166
+      },
+      "style": {
+        "color": "#a88e03",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/66dbda13ccfbb397b607852e73c7d1b406e5cca8",
+        "title": "e.g. Renni Rucci \"Hands On Ya Knees (feat. Kevin Gates)\"",
+        "trackId": "3r6Y0k1n0fn8FXwq5Hbeac"
+      },
+      "elementId": "item271",
+      "href": "https://everynoise.com/engenremap-trapqueen.html"
+    }
   ]
 }

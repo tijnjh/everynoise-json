@@ -15,9 +15,44 @@
   },
   "elementId": "item169",
   "href": "https://everynoise.com/artistprofile.html?id=2PLaITIwJ2PSGwid7cvMfm",
-  "id": "2PLaITIwJ2PSGwid7cvMfm",
+  "spotifyId": "2PLaITIwJ2PSGwid7cvMfm",
+  "itunesId": null,
   "genres": [
-    "nederpop",
-    "vintagedutchpop"
+    {
+      "genreName": "nederpop",
+      "positioning": {
+        "top": 12338,
+        "left": 615
+      },
+      "style": {
+        "color": "#868713",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/25242b870979fd70243b80448294fc4b5f85b5fe",
+        "title": "e.g. Earth & Fire \"Weekend\"",
+        "trackId": "5COEZEGmgolCyrMZPvWviH"
+      },
+      "elementId": "item1188",
+      "href": "https://everynoise.com/engenremap-nederpop.html"
+    },
+    {
+      "genreName": "vintage dutch pop",
+      "positioning": {
+        "top": 14823,
+        "left": 689
+      },
+      "style": {
+        "color": "#728f14",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/49471a0e80f7d958fbb8d8c299de46359183570f",
+        "title": "e.g. Annie De Reuver \"Kijk Eens In De Poppetjes Van Mijn Ogen\"",
+        "trackId": "5MVJfY1JctagK7EzeQMYUw"
+      },
+      "elementId": "item2802",
+      "href": "https://everynoise.com/engenremap-vintagedutchpop.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item18",
   "href": "https://everynoise.com/artistprofile.html?id=49qnSNt8EO6ppsKVddyInS",
-  "id": "49qnSNt8EO6ppsKVddyInS",
+  "spotifyId": "49qnSNt8EO6ppsKVddyInS",
+  "itunesId": null,
   "genres": [
-    "folclorafrocolombiano",
-    "cumbiafunk"
+    {
+      "genreName": "folclor afrocolombiano",
+      "positioning": {
+        "top": 12784,
+        "left": 1094
+      },
+      "style": {
+        "color": "#aa8711",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e1380aa458812c8a2b0c3e0faa1713551fbfebcf",
+        "title": "e.g. Grupo Bahia \"Kilele\"",
+        "trackId": "5JP0h4RzOslJk1jpPZNMlu"
+      },
+      "elementId": "item2886",
+      "href": "https://everynoise.com/engenremap-folclorafrocolombiano.html"
+    },
+    {
+      "genreName": "cumbia funk",
+      "positioning": {
+        "top": 13010,
+        "left": 1026
+      },
+      "style": {
+        "color": "#b27a18",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9733c5fd31e0603bf7e5d9a72395030f3f37c01c",
+        "title": "e.g. Canalón de Timbiquí \"Tío Guachupesito\"",
+        "trackId": "7AzIWxOIJOqOt6GXZKhDUD"
+      },
+      "elementId": "item5465",
+      "href": "https://everynoise.com/engenremap-cumbiafunk.html"
+    }
   ]
 }

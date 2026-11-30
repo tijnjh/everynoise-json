@@ -15,9 +15,44 @@
   },
   "elementId": "item38",
   "href": "https://everynoise.com/artistprofile.html?id=0VD8vX2wvCYYD0SMFCZeRR",
-  "id": "0VD8vX2wvCYYD0SMFCZeRR",
+  "spotifyId": "0VD8vX2wvCYYD0SMFCZeRR",
+  "itunesId": null,
   "genres": [
-    "spanishhiphop",
-    "rappolitico"
+    {
+      "genreName": "spanish hip hop",
+      "positioning": {
+        "top": 12141,
+        "left": 1040
+      },
+      "style": {
+        "color": "#b97d0c",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c83540ca17405c55686d13453d2fc8576a440cbb",
+        "title": "e.g. Capaz \"Lemmingz\"",
+        "trackId": "3wA84fXbPMAdJ9nzxDIW9j"
+      },
+      "elementId": "item267",
+      "href": "https://everynoise.com/engenremap-spanishhiphop.html"
+    },
+    {
+      "genreName": "rap politico",
+      "positioning": {
+        "top": 12413,
+        "left": 1045
+      },
+      "style": {
+        "color": "#b87b09",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/81ef61df4144c658bb60edb8abed72756fd3cae7",
+        "title": "e.g. Los Chikos del Maiz \"Paraísos Artificiales\"",
+        "trackId": "4NRhgNtobQUhWQM0kOez7a"
+      },
+      "elementId": "item717",
+      "href": "https://everynoise.com/engenremap-rappolitico.html"
+    }
   ]
 }

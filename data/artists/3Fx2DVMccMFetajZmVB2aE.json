@@ -15,9 +15,44 @@
   },
   "elementId": "item18",
   "href": "https://everynoise.com/artistprofile.html?id=3Fx2DVMccMFetajZmVB2aE",
-  "id": "3Fx2DVMccMFetajZmVB2aE",
+  "spotifyId": "3Fx2DVMccMFetajZmVB2aE",
+  "itunesId": null,
   "genres": [
-    "atlantametal",
-    "melodicblackmetal"
+    {
+      "genreName": "atlanta metal",
+      "positioning": {
+        "top": 5978,
+        "left": 201
+      },
+      "style": {
+        "color": "#e44f42",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8b34dc989432523386f059bda8ef6217b35ee9d2",
+        "title": "e.g. Mastodon \"Blood and Thunder\"",
+        "trackId": "3jagGO7eHHuaD53ibehkux"
+      },
+      "elementId": "item2194",
+      "href": "https://everynoise.com/engenremap-atlantametal.html"
+    },
+    {
+      "genreName": "melodic black metal",
+      "positioning": {
+        "top": 9254,
+        "left": 94
+      },
+      "style": {
+        "color": "#d74c80",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/caeface8432ca695db00871ae3b3f334f0a6d3f4",
+        "title": "e.g. Naglfar \"Téras\"",
+        "trackId": "1hDfbbmpitji3eK0MFXLoa"
+      },
+      "elementId": "item3478",
+      "href": "https://everynoise.com/engenremap-melodicblackmetal.html"
+    }
   ]
 }

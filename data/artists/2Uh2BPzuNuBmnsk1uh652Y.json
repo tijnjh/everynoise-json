@@ -15,9 +15,44 @@
   },
   "elementId": "item10",
   "href": "https://everynoise.com/artistprofile.html?id=2Uh2BPzuNuBmnsk1uh652Y",
-  "id": "2Uh2BPzuNuBmnsk1uh652Y",
+  "spotifyId": "2Uh2BPzuNuBmnsk1uh652Y",
+  "itunesId": null,
   "genres": [
-    "musicaayacuchana",
-    "tunantada"
+    {
+      "genreName": "musica ayacuchana",
+      "positioning": {
+        "top": 14168,
+        "left": 1007
+      },
+      "style": {
+        "color": "#a3900a",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/dfedeb6180c4a140957d478113dd471dc9addc6c",
+        "title": "e.g. Trio Ayacucho \"Adiós Pueblo De Ayacucho\"",
+        "trackId": "43qqoWGmOa8UAXJZtScAfe"
+      },
+      "elementId": "item2969",
+      "href": "https://everynoise.com/engenremap-musicaayacuchana.html"
+    },
+    {
+      "genreName": "tunantada",
+      "positioning": {
+        "top": 14143,
+        "left": 913
+      },
+      "style": {
+        "color": "#a5880b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4a447fe5668f5d40dc85ba6ce0bc4fedf7320ce1",
+        "title": "e.g. Renacer Perú \"Cariño malo (Enamorado de ti)\"",
+        "trackId": "4YPvLIvTpUM8CIcXwnMTwK"
+      },
+      "elementId": "item3462",
+      "href": "https://everynoise.com/engenremap-tunantada.html"
+    }
   ]
 }

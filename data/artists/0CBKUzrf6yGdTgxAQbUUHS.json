@@ -15,9 +15,44 @@
   },
   "elementId": "item2",
   "href": "https://everynoise.com/artistprofile.html?id=0CBKUzrf6yGdTgxAQbUUHS",
-  "id": "0CBKUzrf6yGdTgxAQbUUHS",
+  "spotifyId": "0CBKUzrf6yGdTgxAQbUUHS",
+  "itunesId": 110969183,
   "genres": [
-    "cumbiavillera",
-    "cumbiachilena"
+    {
+      "genreName": "cumbia villera",
+      "positioning": {
+        "top": 9668,
+        "left": 1011
+      },
+      "style": {
+        "color": "#bb8703",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d16c3658f45b37e4c159ee12931dda3e15c763ec",
+        "title": "e.g. Altos Cumbieros \"No voy a llorar\"",
+        "trackId": "0bCzLxE6tIXD9RNYErYrIE"
+      },
+      "elementId": "item398",
+      "href": "https://everynoise.com/engenremap-cumbiavillera.html"
+    },
+    {
+      "genreName": "cumbia chilena",
+      "positioning": {
+        "top": 7298,
+        "left": 927
+      },
+      "style": {
+        "color": "#bc8504",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/035e617243ce6cd43a2e9d7ad958f6a579cee305",
+        "title": "e.g. Garras de Amor \"Báilalo\"",
+        "trackId": "6alTFoL40Dus2VxxlDDuIP"
+      },
+      "elementId": "item771",
+      "href": "https://everynoise.com/engenremap-cumbiachilena.html"
+    }
   ]
 }

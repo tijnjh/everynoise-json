@@ -15,9 +15,44 @@
   },
   "elementId": "item130",
   "href": "https://everynoise.com/artistprofile.html?id=18v1ufNBDjmD1UXYrZz73T",
-  "id": "18v1ufNBDjmD1UXYrZz73T",
+  "spotifyId": "18v1ufNBDjmD1UXYrZz73T",
+  "itunesId": null,
   "genres": [
-    "germanjazz",
-    "jazzviolin"
+    {
+      "genreName": "german jazz",
+      "positioning": {
+        "top": 17692,
+        "left": 724
+      },
+      "style": {
+        "color": "#539798",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1fc84f3f3cf9564d680c1a6a1f76299e9cc705cf",
+        "title": "e.g. Michael Wollny \"Velvet Gloves & Spit\"",
+        "trackId": "5AbvIJTlfp52S6b9WipNBC"
+      },
+      "elementId": "item2730",
+      "href": "https://everynoise.com/engenremap-germanjazz.html"
+    },
+    {
+      "genreName": "jazz violin",
+      "positioning": {
+        "top": 18293,
+        "left": 808
+      },
+      "style": {
+        "color": "#5c9269",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b74030db0313f034b93b6cf8cece096ac6b45947",
+        "title": "e.g. Stéphane Grappelli \"Les Valseuses\"",
+        "trackId": "0iPBmj4tOQjQv1k20vVf77"
+      },
+      "elementId": "item4346",
+      "href": "https://everynoise.com/engenremap-jazzviolin.html"
+    }
   ]
 }

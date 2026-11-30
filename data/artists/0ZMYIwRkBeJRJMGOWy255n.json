@@ -15,9 +15,44 @@
   },
   "elementId": "item164",
   "href": "https://everynoise.com/artistprofile.html?id=0ZMYIwRkBeJRJMGOWy255n",
-  "id": "0ZMYIwRkBeJRJMGOWy255n",
+  "spotifyId": "0ZMYIwRkBeJRJMGOWy255n",
+  "itunesId": null,
   "genres": [
-    "otacore",
-    "movietunes"
+    {
+      "genreName": "otacore",
+      "positioning": {
+        "top": 7261,
+        "left": 607
+      },
+      "style": {
+        "color": "#a48251",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/68f4a36446bd960ce5460109650ba4990d4e9dee",
+        "title": "e.g. PegasYs \"Hinterland (Rabbit Hole)\"",
+        "trackId": "1tNeldRcnAZt6oQnXju0qA"
+      },
+      "elementId": "item229",
+      "href": "https://everynoise.com/engenremap-otacore.html"
+    },
+    {
+      "genreName": "movie tunes",
+      "positioning": {
+        "top": 16335,
+        "left": 705
+      },
+      "style": {
+        "color": "#5d8e2b",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3994419c9a602c540f11b33ede826192599f5b42",
+        "title": "e.g. Robby Benson \"Something There\"",
+        "trackId": "7qQDSdhFkh0MMAE1LO5c3K"
+      },
+      "elementId": "item264",
+      "href": "https://everynoise.com/engenremap-movietunes.html"
+    }
   ]
 }

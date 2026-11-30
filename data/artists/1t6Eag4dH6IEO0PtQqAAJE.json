@@ -15,9 +15,44 @@
   },
   "elementId": "item62",
   "href": "https://everynoise.com/artistprofile.html?id=1t6Eag4dH6IEO0PtQqAAJE",
-  "id": "1t6Eag4dH6IEO0PtQqAAJE",
+  "spotifyId": "1t6Eag4dH6IEO0PtQqAAJE",
+  "itunesId": null,
   "genres": [
-    "austropop",
-    "kabarett"
+    {
+      "genreName": "austropop",
+      "positioning": {
+        "top": 11329,
+        "left": 832
+      },
+      "style": {
+        "color": "#91820b",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f69633c5fd69140d8d6a7b6407e25b30390a69f9",
+        "title": "e.g. Ostbahn-Kurti & Die Chefpartie \"Feuer\"",
+        "trackId": "0N6s9EmhiZv7mCOqyIUp4s"
+      },
+      "elementId": "item1053",
+      "href": "https://everynoise.com/engenremap-austropop.html"
+    },
+    {
+      "genreName": "kabarett",
+      "positioning": {
+        "top": 17300,
+        "left": 1207
+      },
+      "style": {
+        "color": "#7a6502",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e328249507d78c18e07e9f01869bac33151c648a",
+        "title": "e.g. Claus von Wagner \"Claus von Wagner Korr#1\"",
+        "trackId": "5v8J7VjrWxAHU9QARKxI4m"
+      },
+      "elementId": "item1575",
+      "href": "https://everynoise.com/engenremap-kabarett.html"
+    }
   ]
 }

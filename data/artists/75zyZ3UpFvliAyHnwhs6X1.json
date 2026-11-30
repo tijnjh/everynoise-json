@@ -15,9 +15,44 @@
   },
   "elementId": "item31",
   "href": "https://everynoise.com/artistprofile.html?id=75zyZ3UpFvliAyHnwhs6X1",
-  "id": "75zyZ3UpFvliAyHnwhs6X1",
+  "spotifyId": "75zyZ3UpFvliAyHnwhs6X1",
+  "itunesId": 887330596,
   "genres": [
-    "ukdoommetal",
-    "sludgecore"
+    {
+      "genreName": "uk doom metal",
+      "positioning": {
+        "top": 11563,
+        "left": 172
+      },
+      "style": {
+        "color": "#b26d65",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7e6c349684540bd20f9b9812a32542f7218ea904",
+        "title": "e.g. Slomatics \"Seven Echoes\"",
+        "trackId": "3wgxqqklJjngKStA5K3nls"
+      },
+      "elementId": "item1089",
+      "href": "https://everynoise.com/engenremap-ukdoommetal.html"
+    },
+    {
+      "genreName": "sludgecore",
+      "positioning": {
+        "top": 10831,
+        "left": 95
+      },
+      "style": {
+        "color": "#d24f88",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/51ddd3ba75a2273584d4afe07350e828b0a8c3e3",
+        "title": "e.g. Cult Leader \"to: Achlys\"",
+        "trackId": "4SuMs8JHla5ClmNU8ZIfNV"
+      },
+      "elementId": "item5052",
+      "href": "https://everynoise.com/engenremap-sludgecore.html"
+    }
   ]
 }

@@ -15,10 +15,62 @@
   },
   "elementId": "item30",
   "href": "https://everynoise.com/artistprofile.html?id=68EB3QvNdVLkC7SAgDbHIR",
-  "id": "68EB3QvNdVLkC7SAgDbHIR",
+  "spotifyId": "68EB3QvNdVLkC7SAgDbHIR",
+  "itunesId": null,
   "genres": [
-    "neonpoppunk",
-    "canadianrock",
-    "pixie"
+    {
+      "genreName": "neon pop punk",
+      "positioning": {
+        "top": 4483,
+        "left": 344
+      },
+      "style": {
+        "color": "#cb6f06",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6e23fcc4affb471e1a2077e1b23cc7ff240c0060",
+        "title": "e.g. Every Avenue \"Tell Me I'm A Wreck\"",
+        "trackId": "203zTFd1zbfG0fiOG9OREv"
+      },
+      "elementId": "item252",
+      "href": "https://everynoise.com/engenremap-neonpoppunk.html"
+    },
+    {
+      "genreName": "canadian rock",
+      "positioning": {
+        "top": 6124,
+        "left": 400
+      },
+      "style": {
+        "color": "#c07413",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/57c64f81c911bcc5ab8bf5061c95f18e69f6b54d",
+        "title": "e.g. Headstones \"Tweeter And The Monkey Man\"",
+        "trackId": "5Q1kDli74zvXpNYFhQKrxU"
+      },
+      "elementId": "item326",
+      "href": "https://everynoise.com/engenremap-canadianrock.html"
+    },
+    {
+      "genreName": "pixie",
+      "positioning": {
+        "top": 4062,
+        "left": 370
+      },
+      "style": {
+        "color": "#c67409",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9fc458670f0269e07dfa659e1fb0362b9b7a734a",
+        "title": "e.g. Tonight Alive \"Little Lion Man\"",
+        "trackId": "6oyJip5XQHRqcsy6hOTqw3"
+      },
+      "elementId": "item384",
+      "href": "https://everynoise.com/engenremap-pixie.html"
+    }
   ]
 }

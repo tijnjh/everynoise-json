@@ -15,9 +15,44 @@
   },
   "elementId": "item61",
   "href": "https://everynoise.com/artistprofile.html?id=6y19CFp09asBzBBCnsL8mO",
-  "id": "6y19CFp09asBzBBCnsL8mO",
+  "spotifyId": "6y19CFp09asBzBBCnsL8mO",
+  "itunesId": null,
   "genres": [
-    "dutchdeathmetal",
-    "grimdeathmetal"
+    {
+      "genreName": "dutch death metal",
+      "positioning": {
+        "top": 10330,
+        "left": 138
+      },
+      "style": {
+        "color": "#e83e78",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fdb417c8c16a33f19f6e2604fed3955443a2b67b",
+        "title": "e.g. Asphyx \"Deathhammer\"",
+        "trackId": "2ksYrC3madk64jdG4XMt10"
+      },
+      "elementId": "item4778",
+      "href": "https://everynoise.com/engenremap-dutchdeathmetal.html"
+    },
+    {
+      "genreName": "grim death metal",
+      "positioning": {
+        "top": 11636,
+        "left": 163
+      },
+      "style": {
+        "color": "#da4294",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1296d849e71f56eae5d6ccbb00e343468e978b52",
+        "title": "e.g. Inverted \"Diabolical Ceremonies\"",
+        "trackId": "596fAyhuQ6qq9sVeBkHARA"
+      },
+      "elementId": "item5663",
+      "href": "https://everynoise.com/engenremap-grimdeathmetal.html"
+    }
   ]
 }

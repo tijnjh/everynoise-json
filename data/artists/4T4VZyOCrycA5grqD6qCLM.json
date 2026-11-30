@@ -15,10 +15,62 @@
   },
   "elementId": "item50",
   "href": "https://everynoise.com/artistprofile.html?id=4T4VZyOCrycA5grqD6qCLM",
-  "id": "4T4VZyOCrycA5grqD6qCLM",
+  "spotifyId": "4T4VZyOCrycA5grqD6qCLM",
+  "itunesId": null,
   "genres": [
-    "musiqueconcrete",
-    "canadiancontemporaryclassical",
-    "electroacousticcomposition"
+    {
+      "genreName": "musique concrete",
+      "positioning": {
+        "top": 19521,
+        "left": 425
+      },
+      "style": {
+        "color": "#43767b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/af16d538bad6b366ec21a609121156a6a091b498",
+        "title": "e.g. Pierre Henry \"Messe pour le temps présent: 2. Psyché rock\"",
+        "trackId": "1SeFJKXiXP8o374gDUylL9"
+      },
+      "elementId": "item5594",
+      "href": "https://everynoise.com/engenremap-musiqueconcrete.html"
+    },
+    {
+      "genreName": "canadian contemporary classical",
+      "positioning": {
+        "top": 21182,
+        "left": 304
+      },
+      "style": {
+        "color": "#259e83",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6536dbd02d921f03eae803007388c5ba5a5d77fa",
+        "title": "e.g. Marjan Mozetich \"Violin Concerto \"Affairs of the Heart\": Affairs of the Heart - Concerto for Violin and String Orchestra\"",
+        "trackId": "33kmFf0aTq32ZqmwhiHcsB"
+      },
+      "elementId": "item5699",
+      "href": "https://everynoise.com/engenremap-canadiancontemporaryclassical.html"
+    },
+    {
+      "genreName": "electroacoustic composition",
+      "positioning": {
+        "top": 18469,
+        "left": 374
+      },
+      "style": {
+        "color": "#516777",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e7f859c4d9fbd40e62b488ae4530a32fe118bd64",
+        "title": "e.g. Daphne Oram \"Rotolock\"",
+        "trackId": "6UAaByvqqfvzVVLBbsj6MC"
+      },
+      "elementId": "item5868",
+      "href": "https://everynoise.com/engenremap-electroacousticcomposition.html"
+    }
   ]
 }

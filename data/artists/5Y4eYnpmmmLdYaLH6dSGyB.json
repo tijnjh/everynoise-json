@@ -15,9 +15,44 @@
   },
   "elementId": "item40",
   "href": "https://everynoise.com/artistprofile.html?id=5Y4eYnpmmmLdYaLH6dSGyB",
-  "id": "5Y4eYnpmmmLdYaLH6dSGyB",
+  "spotifyId": "5Y4eYnpmmmLdYaLH6dSGyB",
+  "itunesId": null,
   "genres": [
-    "trancebrasileiro",
-    "zenonesque"
+    {
+      "genreName": "trance brasileiro",
+      "positioning": {
+        "top": 1515,
+        "left": 1150
+      },
+      "style": {
+        "color": "#cd839e",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3b79f0fbb8d4dc8f2ba7b4a0d62d759038986571",
+        "title": "e.g. Basscannon \"MoonWorld\"",
+        "trackId": "27klMTFL36Noec4ITXWQ0g"
+      },
+      "elementId": "item2013",
+      "href": "https://everynoise.com/engenremap-trancebrasileiro.html"
+    },
+    {
+      "genreName": "zenonesque",
+      "positioning": {
+        "top": 979,
+        "left": 1202
+      },
+      "style": {
+        "color": "#b191c1",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7d4a0d15cd1b0bea9ffbfc2e3fb24c00d2d4b543",
+        "title": "e.g. SourOne \"Haptic Drift\"",
+        "trackId": "3NI6qNoGMBe3OdjKXZ1CBy"
+      },
+      "elementId": "item4711",
+      "href": "https://everynoise.com/engenremap-zenonesque.html"
+    }
   ]
 }

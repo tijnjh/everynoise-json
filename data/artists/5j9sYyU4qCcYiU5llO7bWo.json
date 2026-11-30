@@ -15,9 +15,44 @@
   },
   "elementId": "item230",
   "href": "https://everynoise.com/artistprofile.html?id=5j9sYyU4qCcYiU5llO7bWo",
-  "id": "5j9sYyU4qCcYiU5llO7bWo",
+  "spotifyId": "5j9sYyU4qCcYiU5llO7bWo",
+  "itunesId": 390780200,
   "genres": [
-    "czechrock",
-    "czechhardcore"
+    {
+      "genreName": "czech rock",
+      "positioning": {
+        "top": 9856,
+        "left": 573
+      },
+      "style": {
+        "color": "#aa7a10",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7125724b4d260322a87993956f0f55e3efd25e8c",
+        "title": "e.g. Vitacit \"Dragon\"",
+        "trackId": "4Q9JQC7KZl1UIwIu8msEaf"
+      },
+      "elementId": "item1026",
+      "href": "https://everynoise.com/engenremap-czechrock.html"
+    },
+    {
+      "genreName": "czech hardcore",
+      "positioning": {
+        "top": 5651,
+        "left": 325
+      },
+      "style": {
+        "color": "#e35619",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c07345f00a420156f62ee8c86c3ef58f35225024",
+        "title": "e.g. Hopes \"Swallow\"",
+        "trackId": "0F44TJWNTKHeb3qFFCoY1x"
+      },
+      "elementId": "item6038",
+      "href": "https://everynoise.com/engenremap-czechhardcore.html"
+    }
   ]
 }

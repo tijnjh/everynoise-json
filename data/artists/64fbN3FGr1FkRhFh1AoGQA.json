@@ -15,9 +15,44 @@
   },
   "elementId": "item86",
   "href": "https://everynoise.com/artistprofile.html?id=64fbN3FGr1FkRhFh1AoGQA",
-  "id": "64fbN3FGr1FkRhFh1AoGQA",
+  "spotifyId": "64fbN3FGr1FkRhFh1AoGQA",
+  "itunesId": null,
   "genres": [
-    "europop",
-    "australiandance"
+    {
+      "genreName": "europop",
+      "positioning": {
+        "top": 2922,
+        "left": 786
+      },
+      "style": {
+        "color": "#be7f11",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/eef43d18f73d83ff358852d874dd564f55e86932",
+        "title": "e.g. Ace of Base \"All That She Wants\"",
+        "trackId": "6kWJvPfC4DgUpRsXKNa9z9"
+      },
+      "elementId": "item152",
+      "href": "https://everynoise.com/engenremap-europop.html"
+    },
+    {
+      "genreName": "australian dance",
+      "positioning": {
+        "top": 2762,
+        "left": 839
+      },
+      "style": {
+        "color": "#bf803a",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0a867948616af8b4ac128bcf2010f03a3bdbdaba",
+        "title": "e.g. The Presets \"My People\"",
+        "trackId": "6EibHPCIskXUCnGwVB9zNC"
+      },
+      "elementId": "item251",
+      "href": "https://everynoise.com/engenremap-australiandance.html"
+    }
   ]
 }

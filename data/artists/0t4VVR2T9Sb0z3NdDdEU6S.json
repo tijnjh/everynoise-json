@@ -15,9 +15,44 @@
   },
   "elementId": "item19",
   "href": "https://everynoise.com/artistprofile.html?id=0t4VVR2T9Sb0z3NdDdEU6S",
-  "id": "0t4VVR2T9Sb0z3NdDdEU6S",
+  "spotifyId": "0t4VVR2T9Sb0z3NdDdEU6S",
+  "itunesId": null,
   "genres": [
-    "neworleansjazz",
-    "hotjazz"
+    {
+      "genreName": "new orleans jazz",
+      "positioning": {
+        "top": 19433,
+        "left": 1002
+      },
+      "style": {
+        "color": "#5a8472",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/09c87fc7d722f72143f38c6e9cb85bd4d8c678b2",
+        "title": "e.g. Kid Ory \"The Bucket's Got a Hole in It\"",
+        "trackId": "6ZRsVuvtvim8tY5H3gWBxG"
+      },
+      "elementId": "item1329",
+      "href": "https://everynoise.com/engenremap-neworleansjazz.html"
+    },
+    {
+      "genreName": "hot jazz",
+      "positioning": {
+        "top": 20456,
+        "left": 1019
+      },
+      "style": {
+        "color": "#588674",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5557326c741b5c404be804b68fbc04ff1021d301",
+        "title": "e.g. The Missourians \"Prohibition Blues\"",
+        "trackId": "0bALbxCuieU272yFxsJEqo"
+      },
+      "elementId": "item5034",
+      "href": "https://everynoise.com/engenremap-hotjazz.html"
+    }
   ]
 }

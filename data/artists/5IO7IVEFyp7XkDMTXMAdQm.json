@@ -15,10 +15,62 @@
   },
   "elementId": "item107",
   "href": "https://everynoise.com/artistprofile.html?id=5IO7IVEFyp7XkDMTXMAdQm",
-  "id": "5IO7IVEFyp7XkDMTXMAdQm",
+  "spotifyId": "5IO7IVEFyp7XkDMTXMAdQm",
+  "itunesId": null,
   "genres": [
-    "norwegianblackmetal",
-    "blackgaze",
-    "voidgaze"
+    {
+      "genreName": "norwegian black metal",
+      "positioning": {
+        "top": 10514,
+        "left": 53
+      },
+      "style": {
+        "color": "#d73c84",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fe8a5853c863dcbcac7250db068f6d0d82d4a90c",
+        "title": "e.g. Djevel \"Englene som falt ned i min seng, skal jeg sette fri med brukne vinger og torneglorier\"",
+        "trackId": "1KbI7HrSQRT2MukgWXHBJG"
+      },
+      "elementId": "item2235",
+      "href": "https://everynoise.com/engenremap-norwegianblackmetal.html"
+    },
+    {
+      "genreName": "blackgaze",
+      "positioning": {
+        "top": 9884,
+        "left": 87
+      },
+      "style": {
+        "color": "#b4609f",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/851b3485a1f3ddb46ceb671d86724ed35eaeee58",
+        "title": "e.g. Heretoir \"Golden Dust\"",
+        "trackId": "4nVuebCW2HxCAmTEpBSapc"
+      },
+      "elementId": "item2493",
+      "href": "https://everynoise.com/engenremap-blackgaze.html"
+    },
+    {
+      "genreName": "voidgaze",
+      "positioning": {
+        "top": 10575,
+        "left": 34
+      },
+      "style": {
+        "color": "#bf50b3",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/dd3b9bc0d7e430b6ddcbdf8516328e24a578f8dd",
+        "title": "e.g. Akhlys \"Somniloquy\"",
+        "trackId": "2VcUCQOHipFsstRNAublQD"
+      },
+      "elementId": "item2901",
+      "href": "https://everynoise.com/engenremap-voidgaze.html"
+    }
   ]
 }

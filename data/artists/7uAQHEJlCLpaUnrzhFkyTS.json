@@ -15,9 +15,44 @@
   },
   "elementId": "item31",
   "href": "https://everynoise.com/artistprofile.html?id=7uAQHEJlCLpaUnrzhFkyTS",
-  "id": "7uAQHEJlCLpaUnrzhFkyTS",
+  "spotifyId": "7uAQHEJlCLpaUnrzhFkyTS",
+  "itunesId": 218279789,
   "genres": [
-    "musiquemilitaire",
-    "militaryband"
+    {
+      "genreName": "musique militaire",
+      "positioning": {
+        "top": 20410,
+        "left": 517
+      },
+      "style": {
+        "color": "#677451",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5c7297e4e4bb609a87ecc7cbde91b8bf3b707802",
+        "title": "e.g. Musique Principale De La Région Militaire De Défense Nord-Est \"Louis Xiv\"",
+        "trackId": "7H3XQnInLdDCD8wro1hslF"
+      },
+      "elementId": "item3473",
+      "href": "https://everynoise.com/engenremap-musiquemilitaire.html"
+    },
+    {
+      "genreName": "military band",
+      "positioning": {
+        "top": 19212,
+        "left": 549
+      },
+      "style": {
+        "color": "#5480b0",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f2da43f7f1d0ace9721d32a9790d4ec4d7f2c520",
+        "title": "e.g. The Band Of The Life Guards \"Post Horn Galop\"",
+        "trackId": "3Oi5ocG639Ko8HrtjU75sf"
+      },
+      "elementId": "item3884",
+      "href": "https://everynoise.com/engenremap-militaryband.html"
+    }
   ]
 }

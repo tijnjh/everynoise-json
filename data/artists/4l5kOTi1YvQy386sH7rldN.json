@@ -15,9 +15,44 @@
   },
   "elementId": "item123",
   "href": "https://everynoise.com/artistprofile.html?id=4l5kOTi1YvQy386sH7rldN",
-  "id": "4l5kOTi1YvQy386sH7rldN",
+  "spotifyId": "4l5kOTi1YvQy386sH7rldN",
+  "itunesId": 1534729629,
   "genres": [
-    "thaipop",
-    "thaipoprap"
+    {
+      "genreName": "thai pop",
+      "positioning": {
+        "top": 7743,
+        "left": 708
+      },
+      "style": {
+        "color": "#978e0b",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/92cef0dce8ab6b4ed3e6bd581c081f8bd766a96e",
+        "title": "e.g. bamm \"ใครเพื่อนแก\"",
+        "trackId": "47WfK6QKlLwIOxJaonJ3bA"
+      },
+      "elementId": "item297",
+      "href": "https://everynoise.com/engenremap-thaipop.html"
+    },
+    {
+      "genreName": "thai pop rap",
+      "positioning": {
+        "top": 10599,
+        "left": 1002
+      },
+      "style": {
+        "color": "#809d0b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/de40a1fc51b5db9aa032ddc667dd61a541451908",
+        "title": "e.g. Legendboy \"กฎของคนแพ้\"",
+        "trackId": "6bDgUsayxbE6r8Vs2URM6Z"
+      },
+      "elementId": "item2987",
+      "href": "https://everynoise.com/engenremap-thaipoprap.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item22",
   "href": "https://everynoise.com/artistprofile.html?id=63OMTYC88PAsd7ffM3ErQv",
-  "id": "63OMTYC88PAsd7ffM3ErQv",
+  "spotifyId": "63OMTYC88PAsd7ffM3ErQv",
+  "itunesId": null,
   "genres": [
-    "egyptianpop",
-    "mahraganat"
+    {
+      "genreName": "egyptian pop",
+      "positioning": {
+        "top": 7285,
+        "left": 858
+      },
+      "style": {
+        "color": "#a78406",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/84a4ef3db8f370fc815fcce53d99b3d84c244328",
+        "title": "e.g. Medhat Saleh \"El Pelyatshow\"",
+        "trackId": "5gRYe8mS7Ajv2RzACrrt2U"
+      },
+      "elementId": "item498",
+      "href": "https://everynoise.com/engenremap-egyptianpop.html"
+    },
+    {
+      "genreName": "mahraganat",
+      "positioning": {
+        "top": 4199,
+        "left": 1114
+      },
+      "style": {
+        "color": "#ce7d0a",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1358255d09ae2134d8d1a3d4c217560c6560898f",
+        "title": "e.g. G. Oka \"Ana Msh Faker El Kobleh\"",
+        "trackId": "1yJt6UC4eFykMMhT1CrUyD"
+      },
+      "elementId": "item1184",
+      "href": "https://everynoise.com/engenremap-mahraganat.html"
+    }
   ]
 }

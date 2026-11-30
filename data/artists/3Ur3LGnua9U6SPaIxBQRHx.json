@@ -15,10 +15,62 @@
   },
   "elementId": "item22",
   "href": "https://everynoise.com/artistprofile.html?id=3Ur3LGnua9U6SPaIxBQRHx",
-  "id": "3Ur3LGnua9U6SPaIxBQRHx",
+  "spotifyId": "3Ur3LGnua9U6SPaIxBQRHx",
+  "itunesId": null,
   "genres": [
-    "britishdeathmetal",
-    "scifimetal",
-    "cosmicdeathmetal"
+    {
+      "genreName": "british death metal",
+      "positioning": {
+        "top": 10867,
+        "left": 138
+      },
+      "style": {
+        "color": "#e33988",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4b029a5e29b381c2e73706f2c55c5df66badddb9",
+        "title": "e.g. Benediction \"Stormcrow\"",
+        "trackId": "2vEU8DLZzKSiouUtL9UnZ9"
+      },
+      "elementId": "item3324",
+      "href": "https://everynoise.com/engenremap-britishdeathmetal.html"
+    },
+    {
+      "genreName": "sci-fi metal",
+      "positioning": {
+        "top": 7112,
+        "left": 152
+      },
+      "style": {
+        "color": "#c96061",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/83b15323ddf007b9c2ebdbe445f2baaa551f3382",
+        "title": "e.g. The Zenith Passage \"Algorithmic Salvation\"",
+        "trackId": "2F5CzgmsnW9tKZY4bQZSnr"
+      },
+      "elementId": "item3591",
+      "href": "https://everynoise.com/engenremap-scifimetal.html"
+    },
+    {
+      "genreName": "cosmic death metal",
+      "positioning": {
+        "top": 10502,
+        "left": 138
+      },
+      "style": {
+        "color": "#e63fab",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4baecc798801c14dee061b04111bfd164c903824",
+        "title": "e.g. Cosmic Putrefaction \"The Acrimonious Darkness\"",
+        "trackId": "2Vam79C7arxbwrpwKMqXh5"
+      },
+      "elementId": "item3750",
+      "href": "https://everynoise.com/engenremap-cosmicdeathmetal.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item12",
   "href": "https://everynoise.com/artistprofile.html?id=4fjC4XQqR0L6tdvIgujs8I",
-  "id": "4fjC4XQqR0L6tdvIgujs8I",
+  "spotifyId": "4fjC4XQqR0L6tdvIgujs8I",
+  "itunesId": null,
   "genres": [
-    "polishviralrap",
-    "smutnyrap"
+    {
+      "genreName": "polish viral rap",
+      "positioning": {
+        "top": 6010,
+        "left": 1108
+      },
+      "style": {
+        "color": "#ac8803",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/607036c65fcda0551a46f003e19cb337493ecb48",
+        "title": "e.g. Cezary Nykiel \"Jesteś Ty\"",
+        "trackId": "4bqruX2lDBDv0rQ5WpSEh0"
+      },
+      "elementId": "item1516",
+      "href": "https://everynoise.com/engenremap-polishviralrap.html"
+    },
+    {
+      "genreName": "smutny rap",
+      "positioning": {
+        "top": 7140,
+        "left": 935
+      },
+      "style": {
+        "color": "#939704",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8773b127764a1188f08e0405f4cbb6b66d1ee054",
+        "title": "e.g. Kapitalny \"Piękne suki ranią\"",
+        "trackId": "53fokgGungyTPH2VYCV80y"
+      },
+      "elementId": "item2193",
+      "href": "https://everynoise.com/engenremap-smutnyrap.html"
+    }
   ]
 }

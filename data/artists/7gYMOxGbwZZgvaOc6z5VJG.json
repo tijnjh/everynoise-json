@@ -15,9 +15,44 @@
   },
   "elementId": "item18",
   "href": "https://everynoise.com/artistprofile.html?id=7gYMOxGbwZZgvaOc6z5VJG",
-  "id": "7gYMOxGbwZZgvaOc6z5VJG",
+  "spotifyId": "7gYMOxGbwZZgvaOc6z5VJG",
+  "itunesId": 1366340960,
   "genres": [
-    "liquidfunk",
-    "ukdnb"
+    {
+      "genreName": "liquid funk",
+      "positioning": {
+        "top": 1534,
+        "left": 1025
+      },
+      "style": {
+        "color": "#d48ba0",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cb08b6f0ed22eb8950a8fca358e46eef078b2739",
+        "title": "e.g. Villem \"Let It Breathe\"",
+        "trackId": "6U0JZJpmm2oVcExBoincx4"
+      },
+      "elementId": "item1286",
+      "href": "https://everynoise.com/engenremap-liquidfunk.html"
+    },
+    {
+      "genreName": "uk dnb",
+      "positioning": {
+        "top": 1663,
+        "left": 1055
+      },
+      "style": {
+        "color": "#db828b",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bd11813b73f3adc93cd553bb71576c3ac9f34b05",
+        "title": "e.g. T>I \"Dye Migration - Serum Remix\"",
+        "trackId": "6IHboLrDcouVmw1nVuMtx1"
+      },
+      "elementId": "item1302",
+      "href": "https://everynoise.com/engenremap-ukdnb.html"
+    }
   ]
 }

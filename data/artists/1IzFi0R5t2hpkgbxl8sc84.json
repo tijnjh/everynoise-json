@@ -15,9 +15,44 @@
   },
   "elementId": "item40",
   "href": "https://everynoise.com/artistprofile.html?id=1IzFi0R5t2hpkgbxl8sc84",
-  "id": "1IzFi0R5t2hpkgbxl8sc84",
+  "spotifyId": "1IzFi0R5t2hpkgbxl8sc84",
+  "itunesId": null,
   "genres": [
-    "australiansurfrock",
-    "australiangaragepunk"
+    {
+      "genreName": "australian surf rock",
+      "positioning": {
+        "top": 5431,
+        "left": 364
+      },
+      "style": {
+        "color": "#c3790e",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/dcd067ecdd68afc5f7c2e371545b9a48fd1268ff",
+        "title": "e.g. Old Mervs \"Out Of Luck\"",
+        "trackId": "3ITiZ7MiBhQ4yCYrWpHhVK"
+      },
+      "elementId": "item898",
+      "href": "https://everynoise.com/engenremap-australiansurfrock.html"
+    },
+    {
+      "genreName": "australian garage punk",
+      "positioning": {
+        "top": 8148,
+        "left": 270
+      },
+      "style": {
+        "color": "#d2632c",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bbc020d8dde87f21a9212c846ecc8eb249be3c7f",
+        "title": "e.g. Dumb Punts \"Chiller\"",
+        "trackId": "1m2Z5jmMe9cMpTwakkGwiD"
+      },
+      "elementId": "item2047",
+      "href": "https://everynoise.com/engenremap-australiangaragepunk.html"
+    }
   ]
 }

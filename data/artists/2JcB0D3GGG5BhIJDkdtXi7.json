@@ -15,9 +15,44 @@
   },
   "elementId": "item44",
   "href": "https://everynoise.com/artistprofile.html?id=2JcB0D3GGG5BhIJDkdtXi7",
-  "id": "2JcB0D3GGG5BhIJDkdtXi7",
+  "spotifyId": "2JcB0D3GGG5BhIJDkdtXi7",
+  "itunesId": null,
   "genres": [
-    "sleep",
-    "lullaby"
+    {
+      "genreName": "sleep",
+      "positioning": {
+        "top": 17972,
+        "left": 83
+      },
+      "style": {
+        "color": "#7800c8",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2b6424283a97df5182999ca7f640d6f0edafbe1e",
+        "title": "e.g. One Stop \"Sleep Drone\"",
+        "trackId": "2lRINOduUGo6lyIMP8kUh4"
+      },
+      "elementId": "item165",
+      "href": "https://everynoise.com/engenremap-sleep.html"
+    },
+    {
+      "genreName": "lullaby",
+      "positioning": {
+        "top": 17797,
+        "left": 462
+      },
+      "style": {
+        "color": "#2994ae",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f3915ec4f5404b6c93dfd1a8c2ef0de283ea3330",
+        "title": "e.g. Zee Zee Sleeps \"Mummy Love You\"",
+        "trackId": "3dzk98kSoXR4eZTDeK0YrP"
+      },
+      "elementId": "item425",
+      "href": "https://everynoise.com/engenremap-lullaby.html"
+    }
   ]
 }

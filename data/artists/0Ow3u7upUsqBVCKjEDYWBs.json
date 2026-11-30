@@ -15,9 +15,44 @@
   },
   "elementId": "item110",
   "href": "https://everynoise.com/artistprofile.html?id=0Ow3u7upUsqBVCKjEDYWBs",
-  "id": "0Ow3u7upUsqBVCKjEDYWBs",
+  "spotifyId": "0Ow3u7upUsqBVCKjEDYWBs",
+  "itunesId": 527459941,
   "genres": [
-    "rocknacional",
-    "blueslatinoamericano"
+    {
+      "genreName": "rock nacional",
+      "positioning": {
+        "top": 15196,
+        "left": 718
+      },
+      "style": {
+        "color": "#768d2e",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b6d38fbaa3bc9cf9fd33d936e182edc955cb29ef",
+        "title": "e.g. Manal \"Jugo de Tomate\"",
+        "trackId": "0agzpJR3jRbfLKhG5nWxx3"
+      },
+      "elementId": "item1118",
+      "href": "https://everynoise.com/engenremap-rocknacional.html"
+    },
+    {
+      "genreName": "blues latinoamericano",
+      "positioning": {
+        "top": 11218,
+        "left": 633
+      },
+      "style": {
+        "color": "#a97d1a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6a1d9363264c507beb44d5ac85a1fbb64d63a425",
+        "title": "e.g. Pappo's Blues \"Ruta 66\"",
+        "trackId": "2X9gEPPboRpGLLRv0Blc6Y"
+      },
+      "elementId": "item3676",
+      "href": "https://everynoise.com/engenremap-blueslatinoamericano.html"
+    }
   ]
 }

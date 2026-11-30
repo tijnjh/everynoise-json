@@ -15,9 +15,44 @@
   },
   "elementId": "item17",
   "href": "https://everynoise.com/artistprofile.html?id=3FlXXv8lfSt3ZWk9epMxe7",
-  "id": "3FlXXv8lfSt3ZWk9epMxe7",
+  "spotifyId": "3FlXXv8lfSt3ZWk9epMxe7",
+  "itunesId": null,
   "genres": [
-    "modularsynth",
-    "modernelectroacoustic"
+    {
+      "genreName": "modular synth",
+      "positioning": {
+        "top": 12921,
+        "left": 473
+      },
+      "style": {
+        "color": "#6d96c6",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2346d77e147d540a6666b40df4e27d18e5ff0d22",
+        "title": "e.g. r beny \"Cascade Symmetry\"",
+        "trackId": "385Oid3inOxoC8Jpgax6Au"
+      },
+      "elementId": "item3003",
+      "href": "https://everynoise.com/engenremap-modularsynth.html"
+    },
+    {
+      "genreName": "modern electroacoustic",
+      "positioning": {
+        "top": 16231,
+        "left": 247
+      },
+      "style": {
+        "color": "#5b88a8",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bad4375e67d646a62d68099f02d0f4a81686070d",
+        "title": "e.g. Oren Ambarchi \"Live Hubris Part 2\"",
+        "trackId": "5lWbhfJcggkOu2apCxwvUv"
+      },
+      "elementId": "item5524",
+      "href": "https://everynoise.com/engenremap-modernelectroacoustic.html"
+    }
   ]
 }

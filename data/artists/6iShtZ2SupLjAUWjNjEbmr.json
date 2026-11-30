@@ -15,10 +15,62 @@
   },
   "elementId": "item42",
   "href": "https://everynoise.com/artistprofile.html?id=6iShtZ2SupLjAUWjNjEbmr",
-  "id": "6iShtZ2SupLjAUWjNjEbmr",
+  "spotifyId": "6iShtZ2SupLjAUWjNjEbmr",
+  "itunesId": 410161386,
   "genres": [
-    "blackdeath",
-    "warmetal",
-    "brazilianblackmetal"
+    {
+      "genreName": "black death",
+      "positioning": {
+        "top": 11748,
+        "left": 87
+      },
+      "style": {
+        "color": "#dc3587",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/23f03e8f4f148ee74448770e24335b3b1d21dd45",
+        "title": "e.g. Diocletian \"Wretched Sons\"",
+        "trackId": "1rbPdy3TmvQYHEtqZKDGHZ"
+      },
+      "elementId": "item4651",
+      "href": "https://everynoise.com/engenremap-blackdeath.html"
+    },
+    {
+      "genreName": "war metal",
+      "positioning": {
+        "top": 11441,
+        "left": 31
+      },
+      "style": {
+        "color": "#de27a2",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5df51316c6ab7d654c4ede08b4b18d2a418c459c",
+        "title": "e.g. Abysmal Lord \"Sabbat\"",
+        "trackId": "35AEAjQRo4PkjuBieP1pEn"
+      },
+      "elementId": "item5036",
+      "href": "https://everynoise.com/engenremap-warmetal.html"
+    },
+    {
+      "genreName": "brazilian black metal",
+      "positioning": {
+        "top": 10966,
+        "left": 92
+      },
+      "style": {
+        "color": "#d24277",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8c7bc34fddedf27f8a466af276a8203ba8a15a23",
+        "title": "e.g. Amen Corner \"Black Thorn\"",
+        "trackId": "3MbuAojMzHXIL8YyzkeD8L"
+      },
+      "elementId": "item5169",
+      "href": "https://everynoise.com/engenremap-brazilianblackmetal.html"
+    }
   ]
 }

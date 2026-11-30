@@ -15,9 +15,44 @@
   },
   "elementId": "item108",
   "href": "https://everynoise.com/artistprofile.html?id=7425WI92CnD8NyZFNY1blh",
-  "id": "7425WI92CnD8NyZFNY1blh",
+  "spotifyId": "7425WI92CnD8NyZFNY1blh",
+  "itunesId": 298913991,
   "genres": [
-    "avantgardemetal",
-    "avantgardeblackmetal"
+    {
+      "genreName": "avant-garde metal",
+      "positioning": {
+        "top": 10452,
+        "left": 220
+      },
+      "style": {
+        "color": "#c05e6d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/81b909158a2f83dabbcd6cfb96fd6bddd07be3a1",
+        "title": "e.g. Thy Catafalque \"Sirály\"",
+        "trackId": "4gwuy8dyF1WQYJlUoItxug"
+      },
+      "elementId": "item2685",
+      "href": "https://everynoise.com/engenremap-avantgardemetal.html"
+    },
+    {
+      "genreName": "avant-garde black metal",
+      "positioning": {
+        "top": 10098,
+        "left": 106
+      },
+      "style": {
+        "color": "#c6507b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b66c75f1fb67cc09bba98ac763deab93d6864be4",
+        "title": "e.g. Ved Buens Ende \"I Sang for the Swans\"",
+        "trackId": "0hi38sQ6FM69mepBRJEpmq"
+      },
+      "elementId": "item4602",
+      "href": "https://everynoise.com/engenremap-avantgardeblackmetal.html"
+    }
   ]
 }

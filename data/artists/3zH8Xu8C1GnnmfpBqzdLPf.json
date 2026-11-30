@@ -15,9 +15,44 @@
   },
   "elementId": "item103",
   "href": "https://everynoise.com/artistprofile.html?id=3zH8Xu8C1GnnmfpBqzdLPf",
-  "id": "3zH8Xu8C1GnnmfpBqzdLPf",
+  "spotifyId": "3zH8Xu8C1GnnmfpBqzdLPf",
+  "itunesId": 346979572,
   "genres": [
-    "kindie",
-    "krock"
+    {
+      "genreName": "k-indie",
+      "positioning": {
+        "top": 11094,
+        "left": 705
+      },
+      "style": {
+        "color": "#7e962e",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/856a79ad51277c14778593dccc705891ffddb294",
+        "title": "e.g. Zitten \"I'll Be There\"",
+        "trackId": "46Dj1mRpPLotsozWRlUvIy"
+      },
+      "elementId": "item1239",
+      "href": "https://everynoise.com/engenremap-kindie.html"
+    },
+    {
+      "genreName": "k-rock",
+      "positioning": {
+        "top": 7273,
+        "left": 431
+      },
+      "style": {
+        "color": "#b47917",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/417bdb903836f9a1c9321faf022f36057565c36c",
+        "title": "e.g. No Brain \"Your Crush On Me\"",
+        "trackId": "2sDQ1EB8BvyL6YFxzXymoy"
+      },
+      "elementId": "item2267",
+      "href": "https://everynoise.com/engenremap-krock.html"
+    }
   ]
 }

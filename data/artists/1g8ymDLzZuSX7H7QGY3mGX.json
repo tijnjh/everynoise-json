@@ -15,9 +15,44 @@
   },
   "elementId": "item11",
   "href": "https://everynoise.com/artistprofile.html?id=1g8ymDLzZuSX7H7QGY3mGX",
-  "id": "1g8ymDLzZuSX7H7QGY3mGX",
+  "spotifyId": "1g8ymDLzZuSX7H7QGY3mGX",
+  "itunesId": null,
   "genres": [
-    "polishindie",
-    "polishelectronica"
+    {
+      "genreName": "polish indie",
+      "positioning": {
+        "top": 7594,
+        "left": 618
+      },
+      "style": {
+        "color": "#948d34",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1348edc3a54bbe963e0ec509c48cf6954e1ca43c",
+        "title": "e.g. SKUBAS \"Co i tak nadejdzie\"",
+        "trackId": "5HCKfxiRdjw6Zbr8VorNhY"
+      },
+      "elementId": "item1680",
+      "href": "https://everynoise.com/engenremap-polishindie.html"
+    },
+    {
+      "genreName": "polish electronica",
+      "positioning": {
+        "top": 4559,
+        "left": 770
+      },
+      "style": {
+        "color": "#9a8f87",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d267ec3b5dad0269a464532ee458e28803fa5876",
+        "title": "e.g. RYSY \"88 - Prometh Remix\"",
+        "trackId": "76c2zSnadXgqOWb2hvjjvp"
+      },
+      "elementId": "item3508",
+      "href": "https://everynoise.com/engenremap-polishelectronica.html"
+    }
   ]
 }

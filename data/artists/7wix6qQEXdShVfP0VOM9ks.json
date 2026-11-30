@@ -15,9 +15,44 @@
   },
   "elementId": "item25",
   "href": "https://everynoise.com/artistprofile.html?id=7wix6qQEXdShVfP0VOM9ks",
-  "id": "7wix6qQEXdShVfP0VOM9ks",
+  "spotifyId": "7wix6qQEXdShVfP0VOM9ks",
+  "itunesId": null,
   "genres": [
-    "denvermetal",
-    "blackenedhardcore"
+    {
+      "genreName": "denver metal",
+      "positioning": {
+        "top": 8061,
+        "left": 172
+      },
+      "style": {
+        "color": "#df4e71",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f23d270d08cc2dd76c5a532b169922188eef7146",
+        "title": "e.g. Blood Incantation \"Obliquity of the Ecliptic\"",
+        "trackId": "0c1EnTUEQoXVH73NbVDi3D"
+      },
+      "elementId": "item4287",
+      "href": "https://everynoise.com/engenremap-denvermetal.html"
+    },
+    {
+      "genreName": "blackened hardcore",
+      "positioning": {
+        "top": 9843,
+        "left": 88
+      },
+      "style": {
+        "color": "#d74c8b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ac4d4556d0fc355a7aaf6a6994217ce06e47e6c0",
+        "title": "e.g. Svalbard \"Faking It\"",
+        "trackId": "4yRqoKU4KlQIYlVFP4MiuJ"
+      },
+      "elementId": "item4890",
+      "href": "https://everynoise.com/engenremap-blackenedhardcore.html"
+    }
   ]
 }

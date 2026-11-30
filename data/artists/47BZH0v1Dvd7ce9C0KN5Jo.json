@@ -15,10 +15,62 @@
   },
   "elementId": "item101",
   "href": "https://everynoise.com/artistprofile.html?id=47BZH0v1Dvd7ce9C0KN5Jo",
-  "id": "47BZH0v1Dvd7ce9C0KN5Jo",
+  "spotifyId": "47BZH0v1Dvd7ce9C0KN5Jo",
+  "itunesId": null,
   "genres": [
-    "velhaguarda",
-    "popnacionalantigas",
-    "brega"
+    {
+      "genreName": "velha guarda",
+      "positioning": {
+        "top": 16361,
+        "left": 781
+      },
+      "style": {
+        "color": "#71901c",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3f66042149423f04cdbbc903b4a95a3907011553",
+        "title": "e.g. Ataulfo Alves \"Laranja madura\"",
+        "trackId": "70D9DOI7QR2spj2NtT1FaN"
+      },
+      "elementId": "item716",
+      "href": "https://everynoise.com/engenremap-velhaguarda.html"
+    },
+    {
+      "genreName": "pop nacional antigas",
+      "positioning": {
+        "top": 12860,
+        "left": 674
+      },
+      "style": {
+        "color": "#858f07",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/03261b548cf30bca5adc62858bf8bb2ce90fdd9d",
+        "title": "e.g. Antonio Marcos \"Volte Amor (Torneró)\"",
+        "trackId": "0cJhwTDrYPDhse2CCbEvYe"
+      },
+      "elementId": "item1237",
+      "href": "https://everynoise.com/engenremap-popnacionalantigas.html"
+    },
+    {
+      "genreName": "brega",
+      "positioning": {
+        "top": 8928,
+        "left": 845
+      },
+      "style": {
+        "color": "#a18d05",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/65787ed7882c94ef2fe4092c6b4f7501d15ba740",
+        "title": "e.g. Roberto Muller \"Entre Espumas\"",
+        "trackId": "5ty0zO4Ikz01MiwcLbnx0p"
+      },
+      "elementId": "item1385",
+      "href": "https://everynoise.com/engenremap-brega.html"
+    }
   ]
 }

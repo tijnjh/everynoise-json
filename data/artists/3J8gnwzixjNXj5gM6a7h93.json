@@ -15,9 +15,44 @@
   },
   "elementId": "item81",
   "href": "https://everynoise.com/artistprofile.html?id=3J8gnwzixjNXj5gM6a7h93",
-  "id": "3J8gnwzixjNXj5gM6a7h93",
+  "spotifyId": "3J8gnwzixjNXj5gM6a7h93",
+  "itunesId": null,
   "genres": [
-    "deephouse",
-    "nudisco"
+    {
+      "genreName": "deep house",
+      "positioning": {
+        "top": 1121,
+        "left": 1226
+      },
+      "style": {
+        "color": "#bb8480",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bb78c73622dde03a395fdf42db71fc61a59fe1cc",
+        "title": "e.g. Kerri Chandler \"You Are In My System - Faster Horses Sport Mix\"",
+        "trackId": "4cxpgHXbVh4sGwb1C7TAG2"
+      },
+      "elementId": "item479",
+      "href": "https://everynoise.com/engenremap-deephouse.html"
+    },
+    {
+      "genreName": "nu disco",
+      "positioning": {
+        "top": 1515,
+        "left": 1084
+      },
+      "style": {
+        "color": "#b7896d",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/64f0a04a8c88b9962a3361eb3b8659f71195f063",
+        "title": "e.g. Classixx \"1 More Sng - Lazywax Remix\"",
+        "trackId": "2MybfULnK3iJ4mfkFpyxj9"
+      },
+      "elementId": "item821",
+      "href": "https://everynoise.com/engenremap-nudisco.html"
+    }
   ]
 }

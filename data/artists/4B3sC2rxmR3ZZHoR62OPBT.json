@@ -15,9 +15,44 @@
   },
   "elementId": "item88",
   "href": "https://everynoise.com/artistprofile.html?id=4B3sC2rxmR3ZZHoR62OPBT",
-  "id": "4B3sC2rxmR3ZZHoR62OPBT",
+  "spotifyId": "4B3sC2rxmR3ZZHoR62OPBT",
+  "itunesId": 25341884,
   "genres": [
-    "classicbelgianpop",
-    "vlaamsekinderliedje"
+    {
+      "genreName": "classic belgian pop",
+      "positioning": {
+        "top": 8638,
+        "left": 724
+      },
+      "style": {
+        "color": "#9d8707",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1426ae05f5fec7b7078ed026f7e6211e99b2e016",
+        "title": "e.g. Bart Van Den Bossche \"Ga Met Me Mee (Jij Bent De Zon)\"",
+        "trackId": "2x6dUEbXJQK4juw7mt3Pmi"
+      },
+      "elementId": "item1915",
+      "href": "https://everynoise.com/engenremap-classicbelgianpop.html"
+    },
+    {
+      "genreName": "vlaamse kinderliedje",
+      "positioning": {
+        "top": 11278,
+        "left": 1002
+      },
+      "style": {
+        "color": "#98840c",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c533fbad6ada5e7749c2fc7114b0f6113c72d93c",
+        "title": "e.g. Studio 100 \"Festival\"",
+        "trackId": "036aZkwaxB3xrK7gIypqpg"
+      },
+      "elementId": "item2307",
+      "href": "https://everynoise.com/engenremap-vlaamsekinderliedje.html"
+    }
   ]
 }

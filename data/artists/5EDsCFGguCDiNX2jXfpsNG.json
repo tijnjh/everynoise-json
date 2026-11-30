@@ -15,9 +15,44 @@
   },
   "elementId": "item40",
   "href": "https://everynoise.com/artistprofile.html?id=5EDsCFGguCDiNX2jXfpsNG",
-  "id": "5EDsCFGguCDiNX2jXfpsNG",
+  "spotifyId": "5EDsCFGguCDiNX2jXfpsNG",
+  "itunesId": 168491284,
   "genres": [
-    "newjerseyhardcore",
-    "grimdeathmetal"
+    {
+      "genreName": "new jersey hardcore",
+      "positioning": {
+        "top": 10868,
+        "left": 304
+      },
+      "style": {
+        "color": "#d85523",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e6c230f8c0fd63bae02b456958fac037a2b4376e",
+        "title": "e.g. Floorpunch \"Intro / Changes\"",
+        "trackId": "27GXSDl8uDYZWaOoAqucPy"
+      },
+      "elementId": "item1506",
+      "href": "https://everynoise.com/engenremap-newjerseyhardcore.html"
+    },
+    {
+      "genreName": "grim death metal",
+      "positioning": {
+        "top": 11636,
+        "left": 163
+      },
+      "style": {
+        "color": "#da4294",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1296d849e71f56eae5d6ccbb00e343468e978b52",
+        "title": "e.g. Inverted \"Diabolical Ceremonies\"",
+        "trackId": "596fAyhuQ6qq9sVeBkHARA"
+      },
+      "elementId": "item5663",
+      "href": "https://everynoise.com/engenremap-grimdeathmetal.html"
+    }
   ]
 }

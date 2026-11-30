@@ -15,11 +15,80 @@
   },
   "elementId": "item100",
   "href": "https://everynoise.com/artistprofile.html?id=1Px6nQCyIRM4Gj0tyvZ1TU",
-  "id": "1Px6nQCyIRM4Gj0tyvZ1TU",
+  "spotifyId": "1Px6nQCyIRM4Gj0tyvZ1TU",
+  "itunesId": null,
   "genres": [
-    "punk",
-    "crossoverthrash",
-    "hardcore",
-    "nyhc"
+    {
+      "genreName": "punk",
+      "positioning": {
+        "top": 8873,
+        "left": 350
+      },
+      "style": {
+        "color": "#d75421",
+        "fontSize": "111%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fca55654c7bbd62eaa1455a33b0dfaf8c9503d1c",
+        "title": "e.g. Dead Kennedys \"Holiday in Cambodia - Single Version\"",
+        "trackId": "6ZR7gzHIvcj4qvo5q4kqXN"
+      },
+      "elementId": "item114",
+      "href": "https://everynoise.com/engenremap-punk.html"
+    },
+    {
+      "genreName": "crossover thrash",
+      "positioning": {
+        "top": 10855,
+        "left": 240
+      },
+      "style": {
+        "color": "#e73e38",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/40e1ab2159aad0f1dd6cd997c6e30eb631c62b43",
+        "title": "e.g. Cryptic Slaughter \"Lowlife\"",
+        "trackId": "5BPPlNliU7Ddz1uU20MQcG"
+      },
+      "elementId": "item1891",
+      "href": "https://everynoise.com/engenremap-crossoverthrash.html"
+    },
+    {
+      "genreName": "hardcore",
+      "positioning": {
+        "top": 10415,
+        "left": 321
+      },
+      "style": {
+        "color": "#e64c27",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3cd3b82459d53d1453688bdeb1cdc714c956227f",
+        "title": "e.g. Warzone \"Always - A Friend For Life\"",
+        "trackId": "4eKXxBigaMftkFQQphl1eO"
+      },
+      "elementId": "item2033",
+      "href": "https://everynoise.com/engenremap-hardcore.html"
+    },
+    {
+      "genreName": "nyhc",
+      "positioning": {
+        "top": 10330,
+        "left": 300
+      },
+      "style": {
+        "color": "#e44a2e",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f5cd1a0a7c431965e943d29c228cdb028551c06b",
+        "title": "e.g. Killing Time \"Brightside\"",
+        "trackId": "53Wri0D3sPS5csSbIktN0M"
+      },
+      "elementId": "item2567",
+      "href": "https://everynoise.com/engenremap-nyhc.html"
+    }
   ]
 }

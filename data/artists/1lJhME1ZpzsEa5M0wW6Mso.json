@@ -15,9 +15,44 @@
   },
   "elementId": "item6",
   "href": "https://everynoise.com/artistprofile.html?id=1lJhME1ZpzsEa5M0wW6Mso",
-  "id": "1lJhME1ZpzsEa5M0wW6Mso",
+  "spotifyId": "1lJhME1ZpzsEa5M0wW6Mso",
+  "itunesId": 768227318,
   "genres": [
-    "electra",
-    "belgiantechno"
+    {
+      "genreName": "electra",
+      "positioning": {
+        "top": 5202,
+        "left": 885
+      },
+      "style": {
+        "color": "#999192",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3094334e7322da567442f5e3e4a42c360a18eb8b",
+        "title": "e.g. Laurel Halo \"Atlas\"",
+        "trackId": "2fRj10zHMEuzwNCGOirFmb"
+      },
+      "elementId": "item628",
+      "href": "https://everynoise.com/engenremap-electra.html"
+    },
+    {
+      "genreName": "belgian techno",
+      "positioning": {
+        "top": 570,
+        "left": 1221
+      },
+      "style": {
+        "color": "#c089ce",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6859af4e99b6d8f94f0232f750f0f27fd45c976b",
+        "title": "e.g. Charlotte de Witte \"Pria\"",
+        "trackId": "5NLu9XiiF80Txfg2Pl8zE8"
+      },
+      "elementId": "item2587",
+      "href": "https://everynoise.com/engenremap-belgiantechno.html"
+    }
   ]
 }

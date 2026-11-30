@@ -15,10 +15,62 @@
   },
   "elementId": "item112",
   "href": "https://everynoise.com/artistprofile.html?id=1OVz51k2GvPZDHU3paqJMr",
-  "id": "1OVz51k2GvPZDHU3paqJMr",
+  "spotifyId": "1OVz51k2GvPZDHU3paqJMr",
+  "itunesId": 1130075492,
   "genres": [
-    "spanishmetal",
-    "argentineheavymetal",
-    "argentinemetal"
+    {
+      "genreName": "spanish metal",
+      "positioning": {
+        "top": 5940,
+        "left": 283
+      },
+      "style": {
+        "color": "#d7621d",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1040c4f003ddf0325ca6a7aaf079329fc45d4df5",
+        "title": "e.g. Sylvania \"Vivo en tu Memoria\"",
+        "trackId": "2GtR4SAXYT3hexO0TxJza2"
+      },
+      "elementId": "item1156",
+      "href": "https://everynoise.com/engenremap-spanishmetal.html"
+    },
+    {
+      "genreName": "argentine heavy metal",
+      "positioning": {
+        "top": 8370,
+        "left": 287
+      },
+      "style": {
+        "color": "#d36220",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b5810f8c8e051a631c4ab378c1f3cf5741478ad2",
+        "title": "e.g. Tano Romano \"Te Quiero Contar\"",
+        "trackId": "4kKqAy3LfxiQhH3nnPY9et"
+      },
+      "elementId": "item1610",
+      "href": "https://everynoise.com/engenremap-argentineheavymetal.html"
+    },
+    {
+      "genreName": "argentine metal",
+      "positioning": {
+        "top": 7780,
+        "left": 264
+      },
+      "style": {
+        "color": "#e1572e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9d58ff0b56a81456942da80f370c3c15840d8c7f",
+        "title": "e.g. Güemes \"Traidores de Mierda\"",
+        "trackId": "0Aex6mlMf0iyfp5jmeMQ1i"
+      },
+      "elementId": "item3929",
+      "href": "https://everynoise.com/engenremap-argentinemetal.html"
+    }
   ]
 }

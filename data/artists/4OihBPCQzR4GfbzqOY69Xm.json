@@ -15,13 +15,116 @@
   },
   "elementId": "item72",
   "href": "https://everynoise.com/artistprofile.html?id=4OihBPCQzR4GfbzqOY69Xm",
-  "id": "4OihBPCQzR4GfbzqOY69Xm",
+  "spotifyId": "4OihBPCQzR4GfbzqOY69Xm",
+  "itunesId": null,
   "genres": [
-    "classical",
-    "lateromanticera",
-    "germanromanticism",
-    "frenchromanticism",
-    "frenchopera",
-    "operetta"
+    {
+      "genreName": "classical",
+      "positioning": {
+        "top": 21730,
+        "left": 380
+      },
+      "style": {
+        "color": "#24a193",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/13025c200f29b51f981e9821274b18090cd7d2d0",
+        "title": "e.g. Richard Strauss \"Morgen, Op. 27 No. 4 (Arr. Reger for Piano)\"",
+        "trackId": "1YHB1xwXPgCkuGjQ0prNdb"
+      },
+      "elementId": "item151",
+      "href": "https://everynoise.com/engenremap-classical.html"
+    },
+    {
+      "genreName": "late romantic era",
+      "positioning": {
+        "top": 22024,
+        "left": 325
+      },
+      "style": {
+        "color": "#269a8d",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c9e05bb351dfdbe1544172ea1911c1951be48a24",
+        "title": "e.g. Alexander Borodin \"Prince Igor (Knyaz Igor): Act II: Polovtsian Dances - Ulyetay na kril'yahk vyetra (Fly away on the wings of the wind) (version for chorus)\"",
+        "trackId": "4Dcm4KMuDz0l01weeSpD4J"
+      },
+      "elementId": "item512",
+      "href": "https://everynoise.com/engenremap-lateromanticera.html"
+    },
+    {
+      "genreName": "german romanticism",
+      "positioning": {
+        "top": 22049,
+        "left": 386
+      },
+      "style": {
+        "color": "#219fa0",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/121693ec6f113cb422d120feb975a9b13a35f942",
+        "title": "e.g. Robert Schumann \"Carnaval, Op. 9: No. 12. Chopin\"",
+        "trackId": "5i2SrkKMPRSgKosCNhZG4G"
+      },
+      "elementId": "item736",
+      "href": "https://everynoise.com/engenremap-germanromanticism.html"
+    },
+    {
+      "genreName": "french romanticism",
+      "positioning": {
+        "top": 21877,
+        "left": 296
+      },
+      "style": {
+        "color": "#259d82",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d46d807c6b9ceac3fbffc9dda368e6f031bd665e",
+        "title": "e.g. Camille Saint-Saëns \"The Carnival of the Animals, R. 125: XIII. The Swan (Arr. for Cello and Piano)\"",
+        "trackId": "0xT2UAggBzSsJqve5tuq7X"
+      },
+      "elementId": "item1304",
+      "href": "https://everynoise.com/engenremap-frenchromanticism.html"
+    },
+    {
+      "genreName": "french opera",
+      "positioning": {
+        "top": 21510,
+        "left": 360
+      },
+      "style": {
+        "color": "#2c995b",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5868d2753985645807ff1d44c1ce92972d1e2181",
+        "title": "e.g. Jules Massenet \"Méditation from Thaïs\"",
+        "trackId": "0XfFRLi9G87t57kqZAzeef"
+      },
+      "elementId": "item1626",
+      "href": "https://everynoise.com/engenremap-frenchopera.html"
+    },
+    {
+      "genreName": "operetta",
+      "positioning": {
+        "top": 21486,
+        "left": 524
+      },
+      "style": {
+        "color": "#369154",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/52693bcf22847d1ef1f1044891316550f7e40feb",
+        "title": "e.g. Paul Lincke \"Berliner Luft\"",
+        "trackId": "4YbiqmFbX4myggbLZ8qK5q"
+      },
+      "elementId": "item2956",
+      "href": "https://everynoise.com/engenremap-operetta.html"
+    }
   ]
 }

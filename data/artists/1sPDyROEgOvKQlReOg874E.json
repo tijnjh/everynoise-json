@@ -15,9 +15,44 @@
   },
   "elementId": "item15",
   "href": "https://everynoise.com/artistprofile.html?id=1sPDyROEgOvKQlReOg874E",
-  "id": "1sPDyROEgOvKQlReOg874E",
+  "spotifyId": "1sPDyROEgOvKQlReOg874E",
+  "itunesId": null,
   "genres": [
-    "vintageswing",
-    "classicfemaleblues"
+    {
+      "genreName": "vintage swing",
+      "positioning": {
+        "top": 20281,
+        "left": 1205
+      },
+      "style": {
+        "color": "#4a8842",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/12f5882b84b2bfa0280132c800b955b021fd3e65",
+        "title": "e.g. Bea Foote \"Weeds\"",
+        "trackId": "1OhNAuAINpaij1nimavedT"
+      },
+      "elementId": "item5565",
+      "href": "https://everynoise.com/engenremap-vintageswing.html"
+    },
+    {
+      "genreName": "classic female blues",
+      "positioning": {
+        "top": 21070,
+        "left": 1032
+      },
+      "style": {
+        "color": "#3e931f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7154d93cee9eac243adb8d3d88ff691e77d5694f",
+        "title": "e.g. Eva Taylor \"Baby Won't You Please Come Home?\"",
+        "trackId": "72eLmAkk1xoJPYnvId5NtN"
+      },
+      "elementId": "item5613",
+      "href": "https://everynoise.com/engenremap-classicfemaleblues.html"
+    }
   ]
 }

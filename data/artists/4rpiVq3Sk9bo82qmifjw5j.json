@@ -15,9 +15,44 @@
   },
   "elementId": "item31",
   "href": "https://everynoise.com/artistprofile.html?id=4rpiVq3Sk9bo82qmifjw5j",
-  "id": "4rpiVq3Sk9bo82qmifjw5j",
+  "spotifyId": "4rpiVq3Sk9bo82qmifjw5j",
+  "itunesId": null,
   "genres": [
-    "tekno",
-    "raggatek"
+    {
+      "genreName": "tekno",
+      "positioning": {
+        "top": 1198,
+        "left": 965
+      },
+      "style": {
+        "color": "#e1779b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e8564e34c70e362855f7f876e99e51171c8444bf",
+        "title": "e.g. Guigoo \"La Teuf du Farfadet\"",
+        "trackId": "5UD7lUztoHE12aTkwUWw7x"
+      },
+      "elementId": "item2801",
+      "href": "https://everynoise.com/engenremap-tekno.html"
+    },
+    {
+      "genreName": "raggatek",
+      "positioning": {
+        "top": 1576,
+        "left": 915
+      },
+      "style": {
+        "color": "#ea7a77",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/80fd21aa3f4489ce4a44769c5126c5eb0e4bfb97",
+        "title": "e.g. NeuroKontrol \"Asylum23\"",
+        "trackId": "1bZH66RuwJRlrrpBv0yTMV"
+      },
+      "elementId": "item3568",
+      "href": "https://everynoise.com/engenremap-raggatek.html"
+    }
   ]
 }

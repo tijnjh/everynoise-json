@@ -15,9 +15,44 @@
   },
   "elementId": "item27",
   "href": "https://everynoise.com/artistprofile.html?id=2I57IxnW6Ee0lhtQTcwNrn",
-  "id": "2I57IxnW6Ee0lhtQTcwNrn",
+  "spotifyId": "2I57IxnW6Ee0lhtQTcwNrn",
+  "itunesId": null,
   "genres": [
-    "chainpunk",
-    "australianhardcore"
+    {
+      "genreName": "chain punk",
+      "positioning": {
+        "top": 10416,
+        "left": 129
+      },
+      "style": {
+        "color": "#e62e88",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2bc4c7a84966849bd0fe6843bd132c78861a89fa",
+        "title": "e.g. Gas Rag \"Body Bags\"",
+        "trackId": "0qiV9v2KW8Xdm4BzTQjtwH"
+      },
+      "elementId": "item3957",
+      "href": "https://everynoise.com/engenremap-chainpunk.html"
+    },
+    {
+      "genreName": "australian hardcore",
+      "positioning": {
+        "top": 10134,
+        "left": 216
+      },
+      "style": {
+        "color": "#e74742",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d1a7dcaeecbbac76d516747dc9b814e0018d3c21",
+        "title": "e.g. Iron Mind \"Assume Your Ultimate Form\"",
+        "trackId": "3AV4Hwma9jsmY6RR2B1cmK"
+      },
+      "elementId": "item4607",
+      "href": "https://everynoise.com/engenremap-australianhardcore.html"
+    }
   ]
 }

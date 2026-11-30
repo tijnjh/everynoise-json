@@ -15,9 +15,44 @@
   },
   "elementId": "item30",
   "href": "https://everynoise.com/artistprofile.html?id=3oKgJ6083BjtllXxDN3TD5",
-  "id": "3oKgJ6083BjtllXxDN3TD5",
+  "spotifyId": "3oKgJ6083BjtllXxDN3TD5",
+  "itunesId": 1510772432,
   "genres": [
-    "doomgaze",
-    "belgianpostrock"
+    {
+      "genreName": "doomgaze",
+      "positioning": {
+        "top": 10042,
+        "left": 88
+      },
+      "style": {
+        "color": "#8b80ab",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7ad9cc8c7c2c76569e0ea2c09d117cbbe27bae8e",
+        "title": "e.g. Holy Fawn \"Dark Stone\"",
+        "trackId": "4WVb36fxYnEHVKDKiMRZHw"
+      },
+      "elementId": "item2649",
+      "href": "https://everynoise.com/engenremap-doomgaze.html"
+    },
+    {
+      "genreName": "belgian post-rock",
+      "positioning": {
+        "top": 10724,
+        "left": 327
+      },
+      "style": {
+        "color": "#858fa4",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1edbd30d980f840337bcdce156c7edc83c1056d1",
+        "title": "e.g. MIAVA \"Every Heart Is A Beating Piece Of Shit\"",
+        "trackId": "7mtJeiA4HQiWoTY2OtoxFZ"
+      },
+      "elementId": "item5297",
+      "href": "https://everynoise.com/engenremap-belgianpostrock.html"
+    }
   ]
 }

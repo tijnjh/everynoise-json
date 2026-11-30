@@ -15,9 +15,44 @@
   },
   "elementId": "item13",
   "href": "https://everynoise.com/artistprofile.html?id=1KAc915a4U4M9Ir711R4Ny",
-  "id": "1KAc915a4U4M9Ir711R4Ny",
+  "spotifyId": "1KAc915a4U4M9Ir711R4Ny",
+  "itunesId": null,
   "genres": [
-    "musicapotosina",
-    "cumbiacolombianaregia"
+    {
+      "genreName": "musica potosina",
+      "positioning": {
+        "top": 12562,
+        "left": 1081
+      },
+      "style": {
+        "color": "#b48808",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7d3763e354ccdc440ca857789976298853748a95",
+        "title": "e.g. Los Halcones De San Luis \"Que Al Cabo Y Que\"",
+        "trackId": "28y67ZTqtwa7BrRc5sPeaq"
+      },
+      "elementId": "item1893",
+      "href": "https://everynoise.com/engenremap-musicapotosina.html"
+    },
+    {
+      "genreName": "cumbia colombiana regia",
+      "positioning": {
+        "top": 9319,
+        "left": 1126
+      },
+      "style": {
+        "color": "#9f9109",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0699a5bb962db56935ce1c0dd8fb7cb81868c4b0",
+        "title": "e.g. Javier López y Sus Reyes Vallenatos \"Quizá\"",
+        "trackId": "1XKIjovcLucTWxMJKQYPIq"
+      },
+      "elementId": "item2114",
+      "href": "https://everynoise.com/engenremap-cumbiacolombianaregia.html"
+    }
   ]
 }

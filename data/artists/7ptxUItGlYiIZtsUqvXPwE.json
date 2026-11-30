@@ -15,9 +15,44 @@
   },
   "elementId": "item37",
   "href": "https://everynoise.com/artistprofile.html?id=7ptxUItGlYiIZtsUqvXPwE",
-  "id": "7ptxUItGlYiIZtsUqvXPwE",
+  "spotifyId": "7ptxUItGlYiIZtsUqvXPwE",
+  "itunesId": null,
   "genres": [
-    "experimentalclassical",
-    "moderncello"
+    {
+      "genreName": "experimental classical",
+      "positioning": {
+        "top": 19521,
+        "left": 218
+      },
+      "style": {
+        "color": "#2da1bb",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/42407a4c50129a5230c82334afd2ff2c007be6f2",
+        "title": "e.g. John Luther Adams \"Canticles of the Sky: I. Sky with Four Suns\"",
+        "trackId": "0QlZY0HcpofkMGvewP3tS1"
+      },
+      "elementId": "item2113",
+      "href": "https://everynoise.com/engenremap-experimentalclassical.html"
+    },
+    {
+      "genreName": "modern cello",
+      "positioning": {
+        "top": 17797,
+        "left": 272
+      },
+      "style": {
+        "color": "#3e9fac",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ec95d97a2707e3851a0ec2adb41ec70b603a65c7",
+        "title": "e.g. Julia Kent \"Sailing\"",
+        "trackId": "7hu77bBh7cXP1EkcwoepGO"
+      },
+      "elementId": "item3160",
+      "href": "https://everynoise.com/engenremap-moderncello.html"
+    }
   ]
 }

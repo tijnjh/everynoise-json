@@ -15,9 +15,44 @@
   },
   "elementId": "item12",
   "href": "https://everynoise.com/artistprofile.html?id=0knct7JG5RQiyPz803hzLJ",
-  "id": "0knct7JG5RQiyPz803hzLJ",
+  "spotifyId": "0knct7JG5RQiyPz803hzLJ",
+  "itunesId": 1463585771,
   "genres": [
-    "metalparanaense",
-    "braziliangrindcore"
+    {
+      "genreName": "metal paranaense",
+      "positioning": {
+        "top": 8800,
+        "left": 214
+      },
+      "style": {
+        "color": "#d9505c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/63f6e3c11499f79d6b70b42ef65c4009e8f5efba",
+        "title": "e.g. Semblant \"What Lies Ahead\"",
+        "trackId": "0r1z4x797gTR4lf6z6UkXR"
+      },
+      "elementId": "item5352",
+      "href": "https://everynoise.com/engenremap-metalparanaense.html"
+    },
+    {
+      "genreName": "brazilian grindcore",
+      "positioning": {
+        "top": 11124,
+        "left": 147
+      },
+      "style": {
+        "color": "#e92a6d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4ed242e13b86757b1918a92c1ac27b74df5b7342",
+        "title": "e.g. OBITTO \"Fome\"",
+        "trackId": "1fRuheAaywTRuwROqcPNbM"
+      },
+      "elementId": "item5941",
+      "href": "https://everynoise.com/engenremap-braziliangrindcore.html"
+    }
   ]
 }

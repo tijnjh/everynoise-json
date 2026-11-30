@@ -15,9 +15,44 @@
   },
   "elementId": "item31",
   "href": "https://everynoise.com/artistprofile.html?id=0OlWkzqEdsi0QqVte0MUCA",
-  "id": "0OlWkzqEdsi0QqVte0MUCA",
+  "spotifyId": "0OlWkzqEdsi0QqVte0MUCA",
+  "itunesId": null,
   "genres": [
-    "indiefolkargentino",
-    "indietucumano"
+    {
+      "genreName": "indie folk argentino",
+      "positioning": {
+        "top": 13376,
+        "left": 826
+      },
+      "style": {
+        "color": "#659d17",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/247cad51ebd2df329a14d690dde18e564bac2f54",
+        "title": "e.g. Adrián Berra \"Un Beso en la Nariz\"",
+        "trackId": "3oaRTAxjOMrN1SwKUUbQVa"
+      },
+      "elementId": "item3597",
+      "href": "https://everynoise.com/engenremap-indiefolkargentino.html"
+    },
+    {
+      "genreName": "indie tucumano",
+      "positioning": {
+        "top": 9254,
+        "left": 512
+      },
+      "style": {
+        "color": "#9e8728",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/46f3933976aa622a93be94dabecd655592c3624e",
+        "title": "e.g. Alem \"Opuestos Complementarios\"",
+        "trackId": "6kaQPXBGzWlfppPJludvCM"
+      },
+      "elementId": "item5944",
+      "href": "https://everynoise.com/engenremap-indietucumano.html"
+    }
   ]
 }

@@ -15,10 +15,62 @@
   },
   "elementId": "item101",
   "href": "https://everynoise.com/artistprofile.html?id=3Audw8TSMp31rTRr6FXFjt",
-  "id": "3Audw8TSMp31rTRr6FXFjt",
+  "spotifyId": "3Audw8TSMp31rTRr6FXFjt",
+  "itunesId": null,
   "genres": [
-    "finnishdeathmetal",
-    "oulumetal",
-    "grislydeathmetal"
+    {
+      "genreName": "finnish death metal",
+      "positioning": {
+        "top": 6027,
+        "left": 127
+      },
+      "style": {
+        "color": "#e15766",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7e97625f5302e18c3090d7a6031f1fdf3e354d58",
+        "title": "e.g. Eternal Tears Of Sorrow \"Sakura No Rei\"",
+        "trackId": "3BiMXYAy3O9NGByIPNcyt0"
+      },
+      "elementId": "item2197",
+      "href": "https://everynoise.com/engenremap-finnishdeathmetal.html"
+    },
+    {
+      "genreName": "oulu metal",
+      "positioning": {
+        "top": 7039,
+        "left": 160
+      },
+      "style": {
+        "color": "#dc594f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6332302dd1d5e662d4b2ea3ab263dd15f94eaaf6",
+        "title": "e.g. Sentenced \"Mourn\"",
+        "trackId": "4KcNupwVIuM2AOoiKdgpRf"
+      },
+      "elementId": "item3502",
+      "href": "https://everynoise.com/engenremap-oulumetal.html"
+    },
+    {
+      "genreName": "grisly death metal",
+      "positioning": {
+        "top": 8322,
+        "left": 147
+      },
+      "style": {
+        "color": "#e94189",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3d2c5233139e062e98bc25c54c65a9760379d90d",
+        "title": "e.g. Skeletal Remains \"Void of Despair\"",
+        "trackId": "7KfqeyqviGbEwOKDziI4Ay"
+      },
+      "elementId": "item5510",
+      "href": "https://everynoise.com/engenremap-grislydeathmetal.html"
+    }
   ]
 }

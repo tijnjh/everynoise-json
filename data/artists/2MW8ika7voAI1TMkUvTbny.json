@@ -15,9 +15,44 @@
   },
   "elementId": "item55",
   "href": "https://everynoise.com/artistprofile.html?id=2MW8ika7voAI1TMkUvTbny",
-  "id": "2MW8ika7voAI1TMkUvTbny",
+  "spotifyId": "2MW8ika7voAI1TMkUvTbny",
+  "itunesId": null,
   "genres": [
-    "galego",
-    "punkgalego"
+    {
+      "genreName": "galego",
+      "positioning": {
+        "top": 10799,
+        "left": 615
+      },
+      "style": {
+        "color": "#9c8314",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9b1cb4ce94d2a19beedc96f2b4081a2cf6690392",
+        "title": "e.g. Ataque Escampe \"Noites de agosto\"",
+        "trackId": "1gg2em6Pmwg5RTpYPK0kx2"
+      },
+      "elementId": "item4314",
+      "href": "https://everynoise.com/engenremap-galego.html"
+    },
+    {
+      "genreName": "punk galego",
+      "positioning": {
+        "top": 6825,
+        "left": 441
+      },
+      "style": {
+        "color": "#d4641a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8e0a02cae4b128ce07c85e015dbbc944558d80ff",
+        "title": "e.g. Tecor Societário \"Velhos Contos\"",
+        "trackId": "1FqnzMNp5ZNY8fWMHHPJtN"
+      },
+      "elementId": "item4577",
+      "href": "https://everynoise.com/engenremap-punkgalego.html"
+    }
   ]
 }

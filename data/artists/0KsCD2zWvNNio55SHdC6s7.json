@@ -15,9 +15,44 @@
   },
   "elementId": "item56",
   "href": "https://everynoise.com/artistprofile.html?id=0KsCD2zWvNNio55SHdC6s7",
-  "id": "0KsCD2zWvNNio55SHdC6s7",
+  "spotifyId": "0KsCD2zWvNNio55SHdC6s7",
+  "itunesId": null,
   "genres": [
-    "vocalhouse",
-    "classichouse"
+    {
+      "genreName": "vocal house",
+      "positioning": {
+        "top": 1170,
+        "left": 1101
+      },
+      "style": {
+        "color": "#c77c5d",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/154e5416c913491a1fbb6f5ba1573253da1764ed",
+        "title": "e.g. David Morales \"Needin' U (I Needed U) - Radio Mix\"",
+        "trackId": "7GCdYWykXhqB91Wnnjvqhu"
+      },
+      "elementId": "item915",
+      "href": "https://everynoise.com/engenremap-vocalhouse.html"
+    },
+    {
+      "genreName": "classic house",
+      "positioning": {
+        "top": 772,
+        "left": 1223
+      },
+      "style": {
+        "color": "#c37d7f",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3457a1862d85b2fadbc3db86aec6efee8eccb5cf",
+        "title": "e.g. Marshall Jefferson \"Move Your Body\"",
+        "trackId": "3OrcEhLzxv1YX597jGjEI7"
+      },
+      "elementId": "item1527",
+      "href": "https://everynoise.com/engenremap-classichouse.html"
+    }
   ]
 }

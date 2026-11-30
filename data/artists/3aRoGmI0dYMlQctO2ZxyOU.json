@@ -15,9 +15,44 @@
   },
   "elementId": "item66",
   "href": "https://everynoise.com/artistprofile.html?id=3aRoGmI0dYMlQctO2ZxyOU",
-  "id": "3aRoGmI0dYMlQctO2ZxyOU",
+  "spotifyId": "3aRoGmI0dYMlQctO2ZxyOU",
+  "itunesId": null,
   "genres": [
-    "brassensemble",
-    "baroquebrass"
+    {
+      "genreName": "brass ensemble",
+      "positioning": {
+        "top": 20748,
+        "left": 492
+      },
+      "style": {
+        "color": "#3997bf",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/72f95b60ba770eab130960aa1c17aaa4735edd3e",
+        "title": "e.g. The Philip Jones Brass Ensemble \"Entry of the Gladiators (Arr. for Brass Ensemble)\"",
+        "trackId": "2x0iD3KWQJq42iizPCMg3e"
+      },
+      "elementId": "item4817",
+      "href": "https://everynoise.com/engenremap-brassensemble.html"
+    },
+    {
+      "genreName": "baroque brass",
+      "positioning": {
+        "top": 21169,
+        "left": 464
+      },
+      "style": {
+        "color": "#27a4c8",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/486da717ad72439dfd3bc80580ece35a642e574c",
+        "title": "e.g. Niklas Eklund \"Trumpet Concerto in D Major, G. 28: I. Allegro\"",
+        "trackId": "5T5k4XS2s6xeKZz1eIv8sD"
+      },
+      "elementId": "item6282",
+      "href": "https://everynoise.com/engenremap-baroquebrass.html"
+    }
   ]
 }

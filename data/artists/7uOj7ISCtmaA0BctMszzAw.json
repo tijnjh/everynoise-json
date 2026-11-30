@@ -15,9 +15,44 @@
   },
   "elementId": "item127",
   "href": "https://everynoise.com/artistprofile.html?id=7uOj7ISCtmaA0BctMszzAw",
-  "id": "7uOj7ISCtmaA0BctMszzAw",
+  "spotifyId": "7uOj7ISCtmaA0BctMszzAw",
+  "itunesId": null,
   "genres": [
-    "heartlandrock",
-    "countrypop"
+    {
+      "genreName": "heartland rock",
+      "positioning": {
+        "top": 11956,
+        "left": 540
+      },
+      "style": {
+        "color": "#a17a10",
+        "fontSize": "114%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b03b592db51b8b06e0b04b538630912849195a14",
+        "title": "e.g. John Mellencamp \"Jack & Diane\"",
+        "trackId": "43btz2xjMKpcmjkuRsvxyg"
+      },
+      "elementId": "item73",
+      "href": "https://everynoise.com/engenremap-heartlandrock.html"
+    },
+    {
+      "genreName": "country pop",
+      "positioning": {
+        "top": 6394,
+        "left": 537
+      },
+      "style": {
+        "color": "#a78902",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7f89d9a7d71a197df028f78f82fea448eea66730",
+        "title": "e.g. Brandon Ray \"Hold On (feat. Lauren Weintraub)\"",
+        "trackId": "1SaOxracjoBQ9I49nHP4a6"
+      },
+      "elementId": "item430",
+      "href": "https://everynoise.com/engenremap-countrypop.html"
+    }
   ]
 }

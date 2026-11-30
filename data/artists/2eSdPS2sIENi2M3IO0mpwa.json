@@ -15,9 +15,44 @@
   },
   "elementId": "item175",
   "href": "https://everynoise.com/artistprofile.html?id=2eSdPS2sIENi2M3IO0mpwa",
-  "id": "2eSdPS2sIENi2M3IO0mpwa",
+  "spotifyId": "2eSdPS2sIENi2M3IO0mpwa",
+  "itunesId": null,
   "genres": [
-    "englishindierock",
-    "coventryindie"
+    {
+      "genreName": "english indie rock",
+      "positioning": {
+        "top": 5569,
+        "left": 380
+      },
+      "style": {
+        "color": "#bc7813",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/27d58691bdfb406fa7c12e2fd5305dffa3c63c03",
+        "title": "e.g. The Clause \"In My Element\"",
+        "trackId": "6Q71bcXvWORzgnxvWRYSmq"
+      },
+      "elementId": "item974",
+      "href": "https://everynoise.com/engenremap-englishindierock.html"
+    },
+    {
+      "genreName": "coventry indie",
+      "positioning": {
+        "top": 4822,
+        "left": 547
+      },
+      "style": {
+        "color": "#b9731f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/337a6cab5f55f70a69bc8c948fcd4af7a731bc54",
+        "title": "e.g. The Enemy \"We'll Live and Die in These Towns\"",
+        "trackId": "2XWAPRiW50qgKBU1T7MfN7"
+      },
+      "elementId": "item4896",
+      "href": "https://everynoise.com/engenremap-coventryindie.html"
+    }
   ]
 }

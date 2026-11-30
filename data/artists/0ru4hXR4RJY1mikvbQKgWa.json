@@ -15,10 +15,62 @@
   },
   "elementId": "item9",
   "href": "https://everynoise.com/artistprofile.html?id=0ru4hXR4RJY1mikvbQKgWa",
-  "id": "0ru4hXR4RJY1mikvbQKgWa",
+  "spotifyId": "0ru4hXR4RJY1mikvbQKgWa",
+  "itunesId": 304413811,
   "genres": [
-    "comic",
-    "comedyrap",
-    "parody"
+    {
+      "genreName": "comic",
+      "positioning": {
+        "top": 14502,
+        "left": 961
+      },
+      "style": {
+        "color": "#84790c",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/357692e8a1f439a69e3ed2ed87b451ba8cf39a15",
+        "title": "e.g. \"Weird Al\" Yankovic \"Amish Paradise (Parody of \"Gangsta's Paradise\" by Coolio)\"",
+        "trackId": "5r96TaQquRrlo3Ym3ZlSL2"
+      },
+      "elementId": "item624",
+      "href": "https://everynoise.com/engenremap-comic.html"
+    },
+    {
+      "genreName": "comedy rap",
+      "positioning": {
+        "top": 7228,
+        "left": 1135
+      },
+      "style": {
+        "color": "#9a7b0c",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f81d737dc34409653a189478eedc09138b0a62e8",
+        "title": "e.g. Jon Lajoie \"Everyday Normal Guy 2\"",
+        "trackId": "2hhFpD32iXUd4GaCu6T4wn"
+      },
+      "elementId": "item1617",
+      "href": "https://everynoise.com/engenremap-comedyrap.html"
+    },
+    {
+      "genreName": "parody",
+      "positioning": {
+        "top": 12055,
+        "left": 945
+      },
+      "style": {
+        "color": "#917707",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0b516801ec0a770edee38f4436ae26cbbc3c0e5f",
+        "title": "e.g. Tenacious D \"Tribute\"",
+        "trackId": "6crBy2sODw2HS53xquM6us"
+      },
+      "elementId": "item1725",
+      "href": "https://everynoise.com/engenremap-parody.html"
+    }
   ]
 }

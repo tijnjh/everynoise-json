@@ -15,9 +15,44 @@
   },
   "elementId": "item43",
   "href": "https://everynoise.com/artistprofile.html?id=5OiICeeNubhIo750yEeYKk",
-  "id": "5OiICeeNubhIo750yEeYKk",
+  "spotifyId": "5OiICeeNubhIo750yEeYKk",
+  "itunesId": null,
   "genres": [
-    "rapmarseille",
-    "oldschoolrapfrancais"
+    {
+      "genreName": "rap marseille",
+      "positioning": {
+        "top": 8677,
+        "left": 1090
+      },
+      "style": {
+        "color": "#b78607",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e623c8a16af0275bd9a78aab2f183ae97610da9e",
+        "title": "e.g. Elams \"Libérable\"",
+        "trackId": "4bkPczRMIHfqfXNF6kjZ7o"
+      },
+      "elementId": "item438",
+      "href": "https://everynoise.com/engenremap-rapmarseille.html"
+    },
+    {
+      "genreName": "old school rap francais",
+      "positioning": {
+        "top": 10308,
+        "left": 1068
+      },
+      "style": {
+        "color": "#b47b0f",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e6e98b26fc6a5c8f9e7a974e5435653f6578a025",
+        "title": "e.g. Zoxea \"Rap musique que j'aime\"",
+        "trackId": "6jVRwmtx22kpy4Qz8vUqkZ"
+      },
+      "elementId": "item1022",
+      "href": "https://everynoise.com/engenremap-oldschoolrapfrancais.html"
+    }
   ]
 }

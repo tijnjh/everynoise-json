@@ -15,9 +15,44 @@
   },
   "elementId": "item65",
   "href": "https://everynoise.com/artistprofile.html?id=2fp8cMr2uADjQf2s6OLRMN",
-  "id": "2fp8cMr2uADjQf2s6OLRMN",
+  "spotifyId": "2fp8cMr2uADjQf2s6OLRMN",
+  "itunesId": null,
   "genres": [
-    "cowboywestern",
-    "vintagewestern"
+    {
+      "genreName": "cowboy western",
+      "positioning": {
+        "top": 17241,
+        "left": 860
+      },
+      "style": {
+        "color": "#5c8f0f",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d6049c0a06d4853a6c7c863c0a10d5d7c1ce8598",
+        "title": "e.g. Tex Ritter \"Rye Whiskey\"",
+        "trackId": "6qLqK9ThIBanu5f9ZrNAce"
+      },
+      "elementId": "item1697",
+      "href": "https://everynoise.com/engenremap-cowboywestern.html"
+    },
+    {
+      "genreName": "vintage western",
+      "positioning": {
+        "top": 18410,
+        "left": 1123
+      },
+      "style": {
+        "color": "#588660",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9b4cc06caed40720de05493ef7d580fc22d80479",
+        "title": "e.g. Bill Mounce \"I Found a New Baby (Original Mix)\"",
+        "trackId": "6YuOoZE5iQLv4QsbrR7JgQ"
+      },
+      "elementId": "item6284",
+      "href": "https://everynoise.com/engenremap-vintagewestern.html"
+    }
   ]
 }

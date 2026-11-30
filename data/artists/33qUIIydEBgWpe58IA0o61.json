@@ -15,10 +15,62 @@
   },
   "elementId": "item18",
   "href": "https://everynoise.com/artistprofile.html?id=33qUIIydEBgWpe58IA0o61",
-  "id": "33qUIIydEBgWpe58IA0o61",
+  "spotifyId": "33qUIIydEBgWpe58IA0o61",
+  "itunesId": null,
   "genres": [
-    "postrock",
-    "instrumentalpostrock",
-    "britishpostrock"
+    {
+      "genreName": "post-rock",
+      "positioning": {
+        "top": 11835,
+        "left": 234
+      },
+      "style": {
+        "color": "#8187b2",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0b8207f7a56ed3fd491176b96a0789555d00a987",
+        "title": "e.g. MONO \"Silent Flight, Sleeping Dawn\"",
+        "trackId": "2wjKSNOc132gQx8wcHl0kI"
+      },
+      "elementId": "item1454",
+      "href": "https://everynoise.com/engenremap-postrock.html"
+    },
+    {
+      "genreName": "instrumental post-rock",
+      "positioning": {
+        "top": 11161,
+        "left": 225
+      },
+      "style": {
+        "color": "#8291c7",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/32cc74becb4ff69d013d77570f1ede592ebc771b",
+        "title": "e.g. Collapse Under The Empire \"Captured Moments\"",
+        "trackId": "4ckmG9O7QH2qNA67QbDzjk"
+      },
+      "elementId": "item1674",
+      "href": "https://everynoise.com/engenremap-instrumentalpostrock.html"
+    },
+    {
+      "genreName": "british post-rock",
+      "positioning": {
+        "top": 11404,
+        "left": 275
+      },
+      "style": {
+        "color": "#7d91b5",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/941a2f1852d4c550697a15bdff97c0cc0c4559e0",
+        "title": "e.g. Maybeshewill \"He Films The Clouds Pt. 2\"",
+        "trackId": "07nYZZQT49i7yAIs3k3tOe"
+      },
+      "elementId": "item3687",
+      "href": "https://everynoise.com/engenremap-britishpostrock.html"
+    }
   ]
 }

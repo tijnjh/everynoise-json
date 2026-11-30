@@ -15,9 +15,44 @@
   },
   "elementId": "item10",
   "href": "https://everynoise.com/artistprofile.html?id=5yR9X7FUjIAk2gQiymdLBn",
-  "id": "5yR9X7FUjIAk2gQiymdLBn",
+  "spotifyId": "5yR9X7FUjIAk2gQiymdLBn",
+  "itunesId": 62883304,
   "genres": [
-    "musiquepourenfants",
-    "frenchfolk"
+    {
+      "genreName": "musique pour enfants",
+      "positioning": {
+        "top": 17400,
+        "left": 194
+      },
+      "style": {
+        "color": "#2ba3b1",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4f7a2bc7f7e7fc214598f711a212d5920b3b81b6",
+        "title": "e.g. Gérard Dalton \"La sorcière Grabouilla\"",
+        "trackId": "5rQxVUIYgZd09EzbbsKX2t"
+      },
+      "elementId": "item1342",
+      "href": "https://everynoise.com/engenremap-musiquepourenfants.html"
+    },
+    {
+      "genreName": "french folk",
+      "positioning": {
+        "top": 17884,
+        "left": 841
+      },
+      "style": {
+        "color": "#4f9b0d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f7d670dbb4b7ac27e44f76484f46d5dbcd554685",
+        "title": "e.g. Marc Robine \"Le pieu (l'estaque)\"",
+        "trackId": "1CKo7cmrH8wF6teIh5dlDT"
+      },
+      "elementId": "item4462",
+      "href": "https://everynoise.com/engenremap-frenchfolk.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item130",
   "href": "https://everynoise.com/artistprofile.html?id=2mv67XD0axo69gfdyvzdTI",
-  "id": "2mv67XD0axo69gfdyvzdTI",
+  "spotifyId": "2mv67XD0axo69gfdyvzdTI",
+  "itunesId": null,
   "genres": [
-    "banjo",
-    "irishbanjo"
+    {
+      "genreName": "banjo",
+      "positioning": {
+        "top": 16318,
+        "left": 885
+      },
+      "style": {
+        "color": "#709231",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7dc20a1799c5603653180febde3b68c49a1104e2",
+        "title": "e.g. J.D. Crowe & The New South \"Old Home Place\"",
+        "trackId": "4JQYyvk9dOqYNTyBzUoPxU"
+      },
+      "elementId": "item1851",
+      "href": "https://everynoise.com/engenremap-banjo.html"
+    },
+    {
+      "genreName": "irish banjo",
+      "positioning": {
+        "top": 16745,
+        "left": 877
+      },
+      "style": {
+        "color": "#789c62",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/231f587acca7bb0621307cf5623969f124c55993",
+        "title": "e.g. Peter Carberry and Angelina Carberry and John Blake \"Reels: Patsy Cambell's:Tie The Bonnet : Mick Finn's\"",
+        "trackId": "1y4rwW2PwLk6ukef9AxwIe"
+      },
+      "elementId": "item4683",
+      "href": "https://everynoise.com/engenremap-irishbanjo.html"
+    }
   ]
 }

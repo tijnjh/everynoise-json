@@ -15,9 +15,44 @@
   },
   "elementId": "item31",
   "href": "https://everynoise.com/artistprofile.html?id=4xx3PjUWxXY0qEXUdDhrwx",
-  "id": "4xx3PjUWxXY0qEXUdDhrwx",
+  "spotifyId": "4xx3PjUWxXY0qEXUdDhrwx",
+  "itunesId": null,
   "genres": [
-    "raplatina",
-    "nucumbia"
+    {
+      "genreName": "rap latina",
+      "positioning": {
+        "top": 5401,
+        "left": 1148
+      },
+      "style": {
+        "color": "#ad8f06",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b58e83d7ff00c1f727481d953d9edc5ae0e7ab56",
+        "title": "e.g. Sara Hebe \"Tuve que quemar\"",
+        "trackId": "0FT8y5P1ju2dsFMaM3XtMd"
+      },
+      "elementId": "item336",
+      "href": "https://everynoise.com/engenremap-raplatina.html"
+    },
+    {
+      "genreName": "nu-cumbia",
+      "positioning": {
+        "top": 4893,
+        "left": 1055
+      },
+      "style": {
+        "color": "#a9903c",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/560b9c5e4e2fb91191068d1e421ca0618ef6aa64",
+        "title": "e.g. El Hijo De La Cumbia \"Para Bailar - Alika Y Nueva Alianza Remix\"",
+        "trackId": "6j35G4WM4iU9yeJaKlL9C2"
+      },
+      "elementId": "item535",
+      "href": "https://everynoise.com/engenremap-nucumbia.html"
+    }
   ]
 }

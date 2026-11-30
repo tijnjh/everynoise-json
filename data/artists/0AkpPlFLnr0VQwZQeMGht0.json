@@ -15,9 +15,44 @@
   },
   "elementId": "item7",
   "href": "https://everynoise.com/artistprofile.html?id=0AkpPlFLnr0VQwZQeMGht0",
-  "id": "0AkpPlFLnr0VQwZQeMGht0",
+  "spotifyId": "0AkpPlFLnr0VQwZQeMGht0",
+  "itunesId": null,
   "genres": [
-    "filterhouse",
-    "discohouse"
+    {
+      "genreName": "filter house",
+      "positioning": {
+        "top": 1973,
+        "left": 982
+      },
+      "style": {
+        "color": "#bd8064",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d620951f963688301eab90755263d97f8bef6fac",
+        "title": "e.g. Étienne de Crécy \"You\"",
+        "trackId": "0UViccSfxzfv9ffJzYTJFX"
+      },
+      "elementId": "item409",
+      "href": "https://everynoise.com/engenremap-filterhouse.html"
+    },
+    {
+      "genreName": "disco house",
+      "positioning": {
+        "top": 1121,
+        "left": 1112
+      },
+      "style": {
+        "color": "#cc795d",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9c99487aeafe63788bdf8a698aa872419e13d56e",
+        "title": "e.g. The Shapeshifters \"Lola's Theme - Radio Edit\"",
+        "trackId": "2SCP5oOX5OSp5RT83h2rs0"
+      },
+      "elementId": "item706",
+      "href": "https://everynoise.com/engenremap-discohouse.html"
+    }
   ]
 }

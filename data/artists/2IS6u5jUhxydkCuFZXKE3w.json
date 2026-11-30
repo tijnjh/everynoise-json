@@ -15,9 +15,44 @@
   },
   "elementId": "item41",
   "href": "https://everynoise.com/artistprofile.html?id=2IS6u5jUhxydkCuFZXKE3w",
-  "id": "2IS6u5jUhxydkCuFZXKE3w",
+  "spotifyId": "2IS6u5jUhxydkCuFZXKE3w",
+  "itunesId": 1202968455,
   "genres": [
-    "hungarianpop",
-    "hungarianundergroundrap"
+    {
+      "genreName": "hungarian pop",
+      "positioning": {
+        "top": 5906,
+        "left": 858
+      },
+      "style": {
+        "color": "#b47f0c",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3f0d89c56f1a6d4359e11ed9b0b1356c05978375",
+        "title": "e.g. Dér Heni \"Ég Veled\"",
+        "trackId": "0LFvSXQYM0Z2anlD3iqJ8x"
+      },
+      "elementId": "item798",
+      "href": "https://everynoise.com/engenremap-hungarianpop.html"
+    },
+    {
+      "genreName": "hungarian underground rap",
+      "positioning": {
+        "top": 9793,
+        "left": 1097
+      },
+      "style": {
+        "color": "#af7d1d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/aaecec9d50a60f62a204fec1462eaba4172f78d7",
+        "title": "e.g. Bankos \"A Vándor - A Bankos Mappa\"",
+        "trackId": "6H6ZaUgWsfEqe9Sb2kkEoU"
+      },
+      "elementId": "item3674",
+      "href": "https://everynoise.com/engenremap-hungarianundergroundrap.html"
+    }
   ]
 }

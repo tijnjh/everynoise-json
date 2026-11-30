@@ -15,9 +15,44 @@
   },
   "elementId": "item71",
   "href": "https://everynoise.com/artistprofile.html?id=7jarLTx5jTbcix5XFQKoHJ",
-  "id": "7jarLTx5jTbcix5XFQKoHJ",
+  "spotifyId": "7jarLTx5jTbcix5XFQKoHJ",
+  "itunesId": 1264044112,
   "genres": [
-    "medievalrock",
-    "pirate"
+    {
+      "genreName": "medieval rock",
+      "positioning": {
+        "top": 5582,
+        "left": 435
+      },
+      "style": {
+        "color": "#c56d1c",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/84f91931325703bd63c3997cf7bce807b83da100",
+        "title": "e.g. Ignis Fatuu \"Spiel des Lebens\"",
+        "trackId": "3WKAp41p6HpTA0bdH3khKl"
+      },
+      "elementId": "item997",
+      "href": "https://everynoise.com/engenremap-medievalrock.html"
+    },
+    {
+      "genreName": "pirate",
+      "positioning": {
+        "top": 8013,
+        "left": 412
+      },
+      "style": {
+        "color": "#cd5e18",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b3b411f151908706670a03cf5f6d6ae2e9d9ce01",
+        "title": "e.g. Stormfrun \"On The Sea of Thieves\"",
+        "trackId": "4WCHJ2K2xQ99Mb8h42k7RL"
+      },
+      "elementId": "item2212",
+      "href": "https://everynoise.com/engenremap-pirate.html"
+    }
   ]
 }

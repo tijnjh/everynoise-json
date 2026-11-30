@@ -15,10 +15,62 @@
   },
   "elementId": "item69",
   "href": "https://everynoise.com/artistprofile.html?id=756A3jsp3xunGsWkJl5slM",
-  "id": "756A3jsp3xunGsWkJl5slM",
+  "spotifyId": "756A3jsp3xunGsWkJl5slM",
+  "itunesId": null,
   "genres": [
-    "goregrind",
-    "deathnroll",
-    "grimdeathmetal"
+    {
+      "genreName": "goregrind",
+      "positioning": {
+        "top": 10843,
+        "left": 165
+      },
+      "style": {
+        "color": "#e13390",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ac1aef4ebeb4468ecb1241f646aeef2b6eeea3fc",
+        "title": "e.g. Dead Infection \"From the Anatomical Deeps\"",
+        "trackId": "5zFZWe9jezCSSEeKEr8oGE"
+      },
+      "elementId": "item2803",
+      "href": "https://everynoise.com/engenremap-goregrind.html"
+    },
+    {
+      "genreName": "death 'n' roll",
+      "positioning": {
+        "top": 10073,
+        "left": 176
+      },
+      "style": {
+        "color": "#e6476d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a36f77a328283e31661517f2a2784bb10ed76ac2",
+        "title": "e.g. Entombed \"Wolverine Blues\"",
+        "trackId": "6WBdwdLLif4kuG3s6ot8uB"
+      },
+      "elementId": "item3672",
+      "href": "https://everynoise.com/engenremap-deathnroll.html"
+    },
+    {
+      "genreName": "grim death metal",
+      "positioning": {
+        "top": 11636,
+        "left": 163
+      },
+      "style": {
+        "color": "#da4294",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1296d849e71f56eae5d6ccbb00e343468e978b52",
+        "title": "e.g. Inverted \"Diabolical Ceremonies\"",
+        "trackId": "596fAyhuQ6qq9sVeBkHARA"
+      },
+      "elementId": "item5663",
+      "href": "https://everynoise.com/engenremap-grimdeathmetal.html"
+    }
   ]
 }

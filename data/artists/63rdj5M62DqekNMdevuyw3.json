@@ -15,9 +15,44 @@
   },
   "elementId": "item50",
   "href": "https://everynoise.com/artistprofile.html?id=63rdj5M62DqekNMdevuyw3",
-  "id": "63rdj5M62DqekNMdevuyw3",
+  "spotifyId": "63rdj5M62DqekNMdevuyw3",
+  "itunesId": null,
   "genres": [
-    "ukrainianindie",
-    "ukrainianfolk"
+    {
+      "genreName": "ukrainian indie",
+      "positioning": {
+        "top": 8075,
+        "left": 692
+      },
+      "style": {
+        "color": "#8f8f37",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8baf86a202bc3a72e966f9a6d396867659a03e4b",
+        "title": "e.g. Гурт [О] \"Там, куди я йду\"",
+        "trackId": "6IfFRnrEaMBIRdLnJRiJGy"
+      },
+      "elementId": "item2024",
+      "href": "https://everynoise.com/engenremap-ukrainianindie.html"
+    },
+    {
+      "genreName": "ukrainian folk",
+      "positioning": {
+        "top": 8411,
+        "left": 808
+      },
+      "style": {
+        "color": "#a58215",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c366983c635883fb5367b39243b8826688120be7",
+        "title": "e.g. Rushnychok (Рушничок) \"Chaban - Чабан\"",
+        "trackId": "64XoXM1eLetvkNqcYvf4Tx"
+      },
+      "elementId": "item4476",
+      "href": "https://everynoise.com/engenremap-ukrainianfolk.html"
+    }
   ]
 }

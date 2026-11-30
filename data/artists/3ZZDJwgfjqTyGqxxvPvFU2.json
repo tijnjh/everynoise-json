@@ -15,9 +15,44 @@
   },
   "elementId": "item109",
   "href": "https://everynoise.com/artistprofile.html?id=3ZZDJwgfjqTyGqxxvPvFU2",
-  "id": "3ZZDJwgfjqTyGqxxvPvFU2",
+  "spotifyId": "3ZZDJwgfjqTyGqxxvPvFU2",
+  "itunesId": null,
   "genres": [
-    "slamdeathmetal",
-    "belgiandeathmetal"
+    {
+      "genreName": "slam death metal",
+      "positioning": {
+        "top": 9291,
+        "left": 187
+      },
+      "style": {
+        "color": "#e741b5",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c7e28123086215b47180a2becb0f3890ccaa04d0",
+        "title": "e.g. Guttural Corpora Cavernosa \"See You in Disneyland\"",
+        "trackId": "5AzfwGNzOrQhfM1xOntRDY"
+      },
+      "elementId": "item3619",
+      "href": "https://everynoise.com/engenremap-slamdeathmetal.html"
+    },
+    {
+      "genreName": "belgian death metal",
+      "positioning": {
+        "top": 7964,
+        "left": 160
+      },
+      "style": {
+        "color": "#e34581",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/144f94e0d14caa7552c49972d88eb48abe738cbc",
+        "title": "e.g. Aborted \"Infinite Terror\"",
+        "trackId": "799oyNdfrUgicei5MEi1nC"
+      },
+      "elementId": "item5255",
+      "href": "https://everynoise.com/engenremap-belgiandeathmetal.html"
+    }
   ]
 }

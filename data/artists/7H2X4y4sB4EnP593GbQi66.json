@@ -15,9 +15,44 @@
   },
   "elementId": "item23",
   "href": "https://everynoise.com/artistprofile.html?id=7H2X4y4sB4EnP593GbQi66",
-  "id": "7H2X4y4sB4EnP593GbQi66",
+  "spotifyId": "7H2X4y4sB4EnP593GbQi66",
+  "itunesId": null,
   "genres": [
-    "northernsoul",
-    "psychedelicsoul"
+    {
+      "genreName": "northern soul",
+      "positioning": {
+        "top": 12909,
+        "left": 746
+      },
+      "style": {
+        "color": "#917c0b",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b0316e1acba1fc49318cca666c05af45011cac05",
+        "title": "e.g. Dean Parrish \"I'm on My Way\"",
+        "trackId": "7sw0dqaBBobrSiQY5fUZQb"
+      },
+      "elementId": "item854",
+      "href": "https://everynoise.com/engenremap-northernsoul.html"
+    },
+    {
+      "genreName": "psychedelic soul",
+      "positioning": {
+        "top": 11206,
+        "left": 819
+      },
+      "style": {
+        "color": "#9c7732",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ce0e839d1991c4a6d6d867d18bc13cf705a39000",
+        "title": "e.g. Shuggie Otis \"Strawberry Letter 23\"",
+        "trackId": "4W8IEREeLldaSQyGXcZQ2I"
+      },
+      "elementId": "item1257",
+      "href": "https://everynoise.com/engenremap-psychedelicsoul.html"
+    }
   ]
 }

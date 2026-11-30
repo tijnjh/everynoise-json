@@ -15,9 +15,44 @@
   },
   "elementId": "item15",
   "href": "https://everynoise.com/artistprofile.html?id=2D1iW3XCQlyJsSY5nXlIQm",
-  "id": "2D1iW3XCQlyJsSY5nXlIQm",
+  "spotifyId": "2D1iW3XCQlyJsSY5nXlIQm",
+  "itunesId": null,
   "genres": [
-    "frenchopera",
-    "operetta"
+    {
+      "genreName": "french opera",
+      "positioning": {
+        "top": 21510,
+        "left": 360
+      },
+      "style": {
+        "color": "#2c995b",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5868d2753985645807ff1d44c1ce92972d1e2181",
+        "title": "e.g. Jules Massenet \"Méditation from Thaïs\"",
+        "trackId": "0XfFRLi9G87t57kqZAzeef"
+      },
+      "elementId": "item1626",
+      "href": "https://everynoise.com/engenremap-frenchopera.html"
+    },
+    {
+      "genreName": "operetta",
+      "positioning": {
+        "top": 21486,
+        "left": 524
+      },
+      "style": {
+        "color": "#369154",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/52693bcf22847d1ef1f1044891316550f7e40feb",
+        "title": "e.g. Paul Lincke \"Berliner Luft\"",
+        "trackId": "4YbiqmFbX4myggbLZ8qK5q"
+      },
+      "elementId": "item2956",
+      "href": "https://everynoise.com/engenremap-operetta.html"
+    }
   ]
 }

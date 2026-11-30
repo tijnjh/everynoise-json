@@ -15,9 +15,44 @@
   },
   "elementId": "item20",
   "href": "https://everynoise.com/artistprofile.html?id=0te4j9deAol1V0ENp08xal",
-  "id": "0te4j9deAol1V0ENp08xal",
+  "spotifyId": "0te4j9deAol1V0ENp08xal",
+  "itunesId": null,
   "genres": [
-    "rapuruguayo",
-    "uruguayanindie"
+    {
+      "genreName": "rap uruguayo",
+      "positioning": {
+        "top": 7926,
+        "left": 1075
+      },
+      "style": {
+        "color": "#a78a12",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5a4f0cf838ccb96271046ee44bbb58e1ab1f8364",
+        "title": "e.g. Zalo Solo \"Crème Sessions Ep. 5 T3\"",
+        "trackId": "4fPpZ0yPnu6TmKT3BOc7Mf"
+      },
+      "elementId": "item1601",
+      "href": "https://everynoise.com/engenremap-rapuruguayo.html"
+    },
+    {
+      "genreName": "uruguayan indie",
+      "positioning": {
+        "top": 9637,
+        "left": 659
+      },
+      "style": {
+        "color": "#8c8e35",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/88a07b6ae01e014008cd1a28589f24188be6f0fd",
+        "title": "e.g. Eté & Los Problems \"Jordan\"",
+        "trackId": "1bpveopWYjxTP97NEgbBhr"
+      },
+      "elementId": "item4187",
+      "href": "https://everynoise.com/engenremap-uruguayanindie.html"
+    }
   ]
 }

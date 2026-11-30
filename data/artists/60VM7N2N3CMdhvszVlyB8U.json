@@ -15,9 +15,44 @@
   },
   "elementId": "item133",
   "href": "https://everynoise.com/artistprofile.html?id=60VM7N2N3CMdhvszVlyB8U",
-  "id": "60VM7N2N3CMdhvszVlyB8U",
+  "spotifyId": "60VM7N2N3CMdhvszVlyB8U",
+  "itunesId": null,
   "genres": [
-    "chicagorap",
-    "chicagodrill"
+    {
+      "genreName": "chicago rap",
+      "positioning": {
+        "top": 6791,
+        "left": 1011
+      },
+      "style": {
+        "color": "#a58d08",
+        "fontSize": "114%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5e37e03c759ee2aecb93090018eb90aa9e2efb3d",
+        "title": "e.g. Edai \"War\"",
+        "trackId": "3I7TyZyuculDUCCe57K41z"
+      },
+      "elementId": "item71",
+      "href": "https://everynoise.com/engenremap-chicagorap.html"
+    },
+    {
+      "genreName": "chicago drill",
+      "positioning": {
+        "top": 6425,
+        "left": 1005
+      },
+      "style": {
+        "color": "#9f9202",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/755df753eec675bf7d8b6783fcb4118304b599d8",
+        "title": "e.g. P.Rico \"Cooking Up\"",
+        "trackId": "40ET5RbkNorUK45Y28rygX"
+      },
+      "elementId": "item463",
+      "href": "https://everynoise.com/engenremap-chicagodrill.html"
+    }
   ]
 }

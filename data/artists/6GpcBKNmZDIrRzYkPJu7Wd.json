@@ -15,10 +15,62 @@
   },
   "elementId": "item34",
   "href": "https://everynoise.com/artistprofile.html?id=6GpcBKNmZDIrRzYkPJu7Wd",
-  "id": "6GpcBKNmZDIrRzYkPJu7Wd",
+  "spotifyId": "6GpcBKNmZDIrRzYkPJu7Wd",
+  "itunesId": null,
   "genres": [
-    "indiepop",
-    "scandipop",
-    "swedishindiefolk"
+    {
+      "genreName": "indie pop",
+      "positioning": {
+        "top": 11292,
+        "left": 573
+      },
+      "style": {
+        "color": "#81931e",
+        "fontSize": "112%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/24014ce72466a645baf03cee71fb065bfffef740",
+        "title": "e.g. Phoebe Bridgers \"Motion Sickness\"",
+        "trackId": "5xo8RrjJ9CVNrtRg2S3B1R"
+      },
+      "elementId": "item92",
+      "href": "https://everynoise.com/engenremap-indiepop.html"
+    },
+    {
+      "genreName": "scandipop",
+      "positioning": {
+        "top": 3916,
+        "left": 911
+      },
+      "style": {
+        "color": "#a88e18",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/87d70d8392df65505e0caed14d3fceb8057c24d6",
+        "title": "e.g. SJUR \"Let Me Love You (feat. Chris Crone)\"",
+        "trackId": "2jfCy43LsFbCQoB6HyetlY"
+      },
+      "elementId": "item529",
+      "href": "https://everynoise.com/engenremap-scandipop.html"
+    },
+    {
+      "genreName": "swedish indie folk",
+      "positioning": {
+        "top": 14786,
+        "left": 542
+      },
+      "style": {
+        "color": "#659f39",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/608e7ed762960e7af6714a2411203f26487ce4b9",
+        "title": "e.g. José González \"Heartbeats\"",
+        "trackId": "5YqpHuXpFjDVZ7tY1ClFll"
+      },
+      "elementId": "item1653",
+      "href": "https://everynoise.com/engenremap-swedishindiefolk.html"
+    }
   ]
 }

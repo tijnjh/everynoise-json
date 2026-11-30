@@ -15,9 +15,44 @@
   },
   "elementId": "item23",
   "href": "https://everynoise.com/artistprofile.html?id=4CoUjdEQkXfacQbY1ciFIj",
-  "id": "4CoUjdEQkXfacQbY1ciFIj",
+  "spotifyId": "4CoUjdEQkXfacQbY1ciFIj",
+  "itunesId": null,
   "genres": [
-    "ndombolo",
-    "soukous"
+    {
+      "genreName": "ndombolo",
+      "positioning": {
+        "top": 11129,
+        "left": 868
+      },
+      "style": {
+        "color": "#c28014",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1bd388bdddd7fd1df48e6a852981b7aeb49b3022",
+        "title": "e.g. Wenge BCBG Les Anges Adorables \"Omba\"",
+        "trackId": "2qSeCSS35TOBtjkvpJiS9b"
+      },
+      "elementId": "item2355",
+      "href": "https://everynoise.com/engenremap-ndombolo.html"
+    },
+    {
+      "genreName": "soukous",
+      "positioning": {
+        "top": 12067,
+        "left": 951
+      },
+      "style": {
+        "color": "#b38110",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0fe9ef8bd240809c3ebb46a42fd0070d0773cc27",
+        "title": "e.g. Bozi Boziana \"Doukoure\"",
+        "trackId": "6kLrcSwRvhVBK86eJqpNND"
+      },
+      "elementId": "item2491",
+      "href": "https://everynoise.com/engenremap-soukous.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item20",
   "href": "https://everynoise.com/artistprofile.html?id=3XaWW8U0eaxkasFcl47qPU",
-  "id": "3XaWW8U0eaxkasFcl47qPU",
+  "spotifyId": "3XaWW8U0eaxkasFcl47qPU",
+  "itunesId": null,
   "genres": [
-    "instrumentalblackmetal",
-    "chaoticblackmetal"
+    {
+      "genreName": "instrumental black metal",
+      "positioning": {
+        "top": 9475,
+        "left": 27
+      },
+      "style": {
+        "color": "#9c67c6",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/338786174d57097f30638697a3f95a396998a473",
+        "title": "e.g. Lustre \"The First Snow\"",
+        "trackId": "6vzi2VdyRFaD70XSNXTAo1"
+      },
+      "elementId": "item5855",
+      "href": "https://everynoise.com/engenremap-instrumentalblackmetal.html"
+    },
+    {
+      "genreName": "chaotic black metal",
+      "positioning": {
+        "top": 11502,
+        "left": 103
+      },
+      "style": {
+        "color": "#ba5092",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0d9434476963cb86c4ce97e26ad5a9771837a23c",
+        "title": "e.g. Jute Gyte \"Only Castles Burning\"",
+        "trackId": "60qCSGgJiBwQ2BkmFrN2V1"
+      },
+      "elementId": "item5961",
+      "href": "https://everynoise.com/engenremap-chaoticblackmetal.html"
+    }
   ]
 }

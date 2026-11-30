@@ -15,9 +15,44 @@
   },
   "elementId": "item23",
   "href": "https://everynoise.com/artistprofile.html?id=4wPR8PhvdOB0vksHMUWDZY",
-  "id": "4wPR8PhvdOB0vksHMUWDZY",
+  "spotifyId": "4wPR8PhvdOB0vksHMUWDZY",
+  "itunesId": null,
   "genres": [
-    "deeptechno",
-    "portuguesetechno"
+    {
+      "genreName": "deep techno",
+      "positioning": {
+        "top": 902,
+        "left": 1256
+      },
+      "style": {
+        "color": "#af96cc",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f2fa880b1f502ddde4f2776eb735329a142ba6e8",
+        "title": "e.g. Woo York \"Samum - 8Kays Remix\"",
+        "trackId": "1h7E73gjm0VELmrT4TcLHo"
+      },
+      "elementId": "item3157",
+      "href": "https://everynoise.com/engenremap-deeptechno.html"
+    },
+    {
+      "genreName": "portuguese techno",
+      "positioning": {
+        "top": 500,
+        "left": 1221
+      },
+      "style": {
+        "color": "#cf86d7",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c43a4a9c8abd2a3a1aa4276508dff4de793a5a70",
+        "title": "e.g. The Advent \"Stronger\"",
+        "trackId": "4kLeI1f9UxfvKhszaWUsXe"
+      },
+      "elementId": "item4426",
+      "href": "https://everynoise.com/engenremap-portuguesetechno.html"
+    }
   ]
 }

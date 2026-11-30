@@ -15,9 +15,44 @@
   },
   "elementId": "item100",
   "href": "https://everynoise.com/artistprofile.html?id=6PpzqtApJshU464suTQZB1",
-  "id": "6PpzqtApJshU464suTQZB1",
+  "spotifyId": "6PpzqtApJshU464suTQZB1",
+  "itunesId": null,
   "genres": [
-    "classicindopop",
-    "indonesiancitypop"
+    {
+      "genreName": "classic indo pop",
+      "positioning": {
+        "top": 10338,
+        "left": 563
+      },
+      "style": {
+        "color": "#899810",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e46f123edd27c5c50a4c5b868eaf17fa6aa71e51",
+        "title": "e.g. Nur Afni Octavia \"Ayah\"",
+        "trackId": "7xhpeQJe9dS3T3zaqxpsns"
+      },
+      "elementId": "item1392",
+      "href": "https://everynoise.com/engenremap-classicindopop.html"
+    },
+    {
+      "genreName": "indonesian city pop",
+      "positioning": {
+        "top": 11081,
+        "left": 599
+      },
+      "style": {
+        "color": "#8d960f",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f006befa08d5995784af3fdc7d0de59366f668eb",
+        "title": "e.g. Rafika Duri \"Kemesraan\"",
+        "trackId": "0MEhh5CMliz1GxCsSUYG7k"
+      },
+      "elementId": "item1599",
+      "href": "https://everynoise.com/engenremap-indonesiancitypop.html"
+    }
   ]
 }

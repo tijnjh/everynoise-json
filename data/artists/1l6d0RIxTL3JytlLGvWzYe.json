@@ -15,10 +15,62 @@
   },
   "elementId": "item7",
   "href": "https://everynoise.com/artistprofile.html?id=1l6d0RIxTL3JytlLGvWzYe",
-  "id": "1l6d0RIxTL3JytlLGvWzYe",
+  "spotifyId": "1l6d0RIxTL3JytlLGvWzYe",
+  "itunesId": null,
   "genres": [
-    "hoerspiel",
-    "kleinehoerspiel",
-    "kindermusik"
+    {
+      "genreName": "hoerspiel",
+      "positioning": {
+        "top": 16131,
+        "left": 1325
+      },
+      "style": {
+        "color": "#5e6700",
+        "fontSize": "112%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bf6f16f3fd476f2bdc730f533a2ccb98f5c69a5a",
+        "title": "e.g. Die Originale \"076 - Die Bremer Stadtmusikanten - Teil 01\"",
+        "trackId": "5xBTZ0lcvIGxCOrOMIjJBj"
+      },
+      "elementId": "item104",
+      "href": "https://everynoise.com/engenremap-hoerspiel.html"
+    },
+    {
+      "genreName": "kleine hoerspiel",
+      "positioning": {
+        "top": 16248,
+        "left": 1259
+      },
+      "style": {
+        "color": "#766901",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c1b1ae1b74839ea4544d4a87583472d8e1fa5fdf",
+        "title": "e.g. Susi und Strolch Hörspiel \"Kapitel 02: Susi und Strolch 2: Kleine Strolche - Großes Abenteuer!\"",
+        "trackId": "5o91GfUeqN2kYKX966Igcp"
+      },
+      "elementId": "item237",
+      "href": "https://everynoise.com/engenremap-kleinehoerspiel.html"
+    },
+    {
+      "genreName": "kindermusik",
+      "positioning": {
+        "top": 13578,
+        "left": 1077
+      },
+      "style": {
+        "color": "#7c7f1e",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a5f5feb418f2650a84490888768965a0d584d978",
+        "title": "e.g. Simone Sommerland \"La-Le-Lu\"",
+        "trackId": "4fvriHKtGQhSBBKOi6z4Tg"
+      },
+      "elementId": "item327",
+      "href": "https://everynoise.com/engenremap-kindermusik.html"
+    }
   ]
 }

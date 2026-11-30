@@ -15,9 +15,44 @@
   },
   "elementId": "item132",
   "href": "https://everynoise.com/artistprofile.html?id=2L3No6XsgXMtQNRS3ULaGg",
-  "id": "2L3No6XsgXMtQNRS3ULaGg",
+  "spotifyId": "2L3No6XsgXMtQNRS3ULaGg",
+  "itunesId": null,
   "genres": [
-    "modernreggae",
-    "traditionalreggae"
+    {
+      "genreName": "modern reggae",
+      "positioning": {
+        "top": 9262,
+        "left": 1099
+      },
+      "style": {
+        "color": "#a58e05",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a6a14cae50c8a79e20224b2c2b5a7f2ae221ae89",
+        "title": "e.g. Jesse Royal \"Modern Day Judas\"",
+        "trackId": "2JxuxsEZiSZQkvAEb1bf1A"
+      },
+      "elementId": "item1266",
+      "href": "https://everynoise.com/engenremap-modernreggae.html"
+    },
+    {
+      "genreName": "traditional reggae",
+      "positioning": {
+        "top": 5830,
+        "left": 1146
+      },
+      "style": {
+        "color": "#9b8f11",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/66f2eb0c23749f059d40afd67e3856bb5e66cfbb",
+        "title": "e.g. Biblical \"Let Him In\"",
+        "trackId": "48l5WvKZcpN7DxTFpvrsfE"
+      },
+      "elementId": "item4393",
+      "href": "https://everynoise.com/engenremap-traditionalreggae.html"
+    }
   ]
 }

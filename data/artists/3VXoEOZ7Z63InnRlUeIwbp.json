@@ -15,10 +15,62 @@
   },
   "elementId": "item41",
   "href": "https://everynoise.com/artistprofile.html?id=3VXoEOZ7Z63InnRlUeIwbp",
-  "id": "3VXoEOZ7Z63InnRlUeIwbp",
+  "spotifyId": "3VXoEOZ7Z63InnRlUeIwbp",
+  "itunesId": 272278750,
   "genres": [
-    "newweirdamerica",
-    "experimentalguitar",
-    "experimentalpsych"
+    {
+      "genreName": "new weird america",
+      "positioning": {
+        "top": 15771,
+        "left": 501
+      },
+      "style": {
+        "color": "#6f8b54",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2c19ed939289bd2d1e770d1060c76620303e1f9c",
+        "title": "e.g. Fursaxa \"Alone In The Dark Wood\"",
+        "trackId": "7H7Cb2xJkWFbvcFWgS81u1"
+      },
+      "elementId": "item1732",
+      "href": "https://everynoise.com/engenremap-newweirdamerica.html"
+    },
+    {
+      "genreName": "experimental guitar",
+      "positioning": {
+        "top": 17271,
+        "left": 540
+      },
+      "style": {
+        "color": "#5c8ba9",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cd0a00181162eb89a364e7e39d9a9ff2efd622d8",
+        "title": "e.g. Loren Connors \"Now Who Are These Guys?\"",
+        "trackId": "6DBGn5MePqP07MppK1s8Vo"
+      },
+      "elementId": "item4111",
+      "href": "https://everynoise.com/engenremap-experimentalguitar.html"
+    },
+    {
+      "genreName": "experimental psych",
+      "positioning": {
+        "top": 15722,
+        "left": 274
+      },
+      "style": {
+        "color": "#7684a2",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4daa2614c876333ffd60ce7d429db30ac19ea67e",
+        "title": "e.g. Marisa Anderson \"Hesitation Theme and Variation Blues\"",
+        "trackId": "2h4KmvKPMxvZjTpHTpq2FE"
+      },
+      "elementId": "item4869",
+      "href": "https://everynoise.com/engenremap-experimentalpsych.html"
+    }
   ]
 }

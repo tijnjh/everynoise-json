@@ -15,9 +15,44 @@
   },
   "elementId": "item5",
   "href": "https://everynoise.com/artistprofile.html?id=7JuLr3YC53QjWBcw2el44G",
-  "id": "7JuLr3YC53QjWBcw2el44G",
+  "spotifyId": "7JuLr3YC53QjWBcw2el44G",
+  "itunesId": 1161703189,
   "genres": [
-    "russianfolkrock",
-    "gypsypunk"
+    {
+      "genreName": "russian folk rock",
+      "positioning": {
+        "top": 11069,
+        "left": 581
+      },
+      "style": {
+        "color": "#96870f",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/25b74ff6d307e2566309473eb50fe891b653131c",
+        "title": "e.g. Хелависа \"Бродяга\"",
+        "trackId": "1KMIFNwpTrOa9W4l9i99Ll"
+      },
+      "elementId": "item2316",
+      "href": "https://everynoise.com/engenremap-russianfolkrock.html"
+    },
+    {
+      "genreName": "gypsy punk",
+      "positioning": {
+        "top": 8625,
+        "left": 726
+      },
+      "style": {
+        "color": "#b37824",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ab3a7673c7673ece9950b3a51309c52f91a29860",
+        "title": "e.g. Gogol Bordello \"Start Wearing Purple\"",
+        "trackId": "3q2e5D6NGrfh9Mx7WlrnHq"
+      },
+      "elementId": "item3038",
+      "href": "https://everynoise.com/engenremap-gypsypunk.html"
+    }
   ]
 }

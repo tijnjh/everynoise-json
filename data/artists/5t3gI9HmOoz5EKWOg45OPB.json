@@ -15,9 +15,44 @@
   },
   "elementId": "item183",
   "href": "https://everynoise.com/artistprofile.html?id=5t3gI9HmOoz5EKWOg45OPB",
-  "id": "5t3gI9HmOoz5EKWOg45OPB",
+  "spotifyId": "5t3gI9HmOoz5EKWOg45OPB",
+  "itunesId": null,
   "genres": [
-    "corrido",
-    "corridostumbados"
+    {
+      "genreName": "corrido",
+      "positioning": {
+        "top": 13324,
+        "left": 1062
+      },
+      "style": {
+        "color": "#a28b01",
+        "fontSize": "122%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cdb979187e3efd6a89c8cd8d3688f5818d8adb48",
+        "title": "e.g. Código FN \"Mood Malandro\"",
+        "trackId": "0zhymr6RqNuvp0RMIvdpdA"
+      },
+      "elementId": "item21",
+      "href": "https://everynoise.com/engenremap-corrido.html"
+    },
+    {
+      "genreName": "corridos tumbados",
+      "positioning": {
+        "top": 13363,
+        "left": 1009
+      },
+      "style": {
+        "color": "#a28f01",
+        "fontSize": "118%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/737e02df2101ae364cdc908c68f50bc56ebdd633",
+        "title": "e.g. Esteban Gabriel \"Piel de Seda\"",
+        "trackId": "5BGVjoFtSSYov2pMpmo1La"
+      },
+      "elementId": "item39",
+      "href": "https://everynoise.com/engenremap-corridostumbados.html"
+    }
   ]
 }

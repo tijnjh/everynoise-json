@@ -15,10 +15,62 @@
   },
   "elementId": "item113",
   "href": "https://everynoise.com/artistprofile.html?id=6QR0aIEAemEigDCKjOVxe0",
-  "id": "6QR0aIEAemEigDCKjOVxe0",
+  "spotifyId": "6QR0aIEAemEigDCKjOVxe0",
+  "itunesId": null,
   "genres": [
-    "anime",
-    "jdivision",
-    "animerap"
+    {
+      "genreName": "anime",
+      "positioning": {
+        "top": 5555,
+        "left": 414
+      },
+      "style": {
+        "color": "#b9792d",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/65c332d8b05c373ab3bbee46ceafe2d1a55059da",
+        "title": "e.g. 亜咲花 \"SHINY DAYS\"",
+        "trackId": "3exMduVgbfvLO7FiKgO3tk"
+      },
+      "elementId": "item167",
+      "href": "https://everynoise.com/engenremap-anime.html"
+    },
+    {
+      "genreName": "j-division",
+      "positioning": {
+        "top": 3857,
+        "left": 535
+      },
+      "style": {
+        "color": "#c87517",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/195e8acec6f4d89787f7bec35392519a22212aa9",
+        "title": "e.g. キタコレ(cv.小野大輔、岸尾だいすけ) \"Karma\"",
+        "trackId": "6rjRNemWyzcfkF2ItaMjSg"
+      },
+      "elementId": "item358",
+      "href": "https://everynoise.com/engenremap-jdivision.html"
+    },
+    {
+      "genreName": "anime rap",
+      "positioning": {
+        "top": 5923,
+        "left": 1013
+      },
+      "style": {
+        "color": "#a68b0b",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7f23a1a71f45e42e4d39c6d543e0d67d442c74df",
+        "title": "e.g. Diggz Da Prophecy \"Akaza (Demon Slayer Rap)\"",
+        "trackId": "6tSQv0x3CrI9CTeAnrdLe1"
+      },
+      "elementId": "item1147",
+      "href": "https://everynoise.com/engenremap-animerap.html"
+    }
   ]
 }

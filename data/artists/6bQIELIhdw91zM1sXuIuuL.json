@@ -15,9 +15,44 @@
   },
   "elementId": "item18",
   "href": "https://everynoise.com/artistprofile.html?id=6bQIELIhdw91zM1sXuIuuL",
-  "id": "6bQIELIhdw91zM1sXuIuuL",
+  "spotifyId": "6bQIELIhdw91zM1sXuIuuL",
+  "itunesId": null,
   "genres": [
-    "musicacaririense",
-    "metalcearense"
+    {
+      "genreName": "musica caririense",
+      "positioning": {
+        "top": 9895,
+        "left": 821
+      },
+      "style": {
+        "color": "#8f9004",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5f705e5e9f847fc9c09e23d8248c9c62a6003fdc",
+        "title": "e.g. Dude Casado \"Seu Nome\"",
+        "trackId": "7AiDVGuFgSRaKrYZqVTsEe"
+      },
+      "elementId": "item5954",
+      "href": "https://everynoise.com/engenremap-musicacaririense.html"
+    },
+    {
+      "genreName": "metal cearense",
+      "positioning": {
+        "top": 9957,
+        "left": 167
+      },
+      "style": {
+        "color": "#e93a45",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f717c088467c60fa1a0782aba746b90805298474",
+        "title": "e.g. Warbiff \"Blessed for What?\"",
+        "trackId": "0LDdtijBhR7SDrIX4ScC1v"
+      },
+      "elementId": "item6078",
+      "href": "https://everynoise.com/engenremap-metalcearense.html"
+    }
   ]
 }

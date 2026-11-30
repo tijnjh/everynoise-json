@@ -15,9 +15,44 @@
   },
   "elementId": "item109",
   "href": "https://everynoise.com/artistprofile.html?id=4fbu2dDVjGpuRdpO4UyPkE",
-  "id": "4fbu2dDVjGpuRdpO4UyPkE",
+  "spotifyId": "4fbu2dDVjGpuRdpO4UyPkE",
+  "itunesId": null,
   "genres": [
-    "bboy",
-    "brassband"
+    {
+      "genreName": "bboy",
+      "positioning": {
+        "top": 3244,
+        "left": 1094
+      },
+      "style": {
+        "color": "#b97d5c",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e614baf91c61bb512aeef3b2a9c2c5ad165d4bc9",
+        "title": "e.g. Mr. Confuse \"Time to Move (feat. Alicia Cibola)\"",
+        "trackId": "2ho3qg0CbNupfUTsnJ3YpB"
+      },
+      "elementId": "item1230",
+      "href": "https://everynoise.com/engenremap-bboy.html"
+    },
+    {
+      "genreName": "brass band",
+      "positioning": {
+        "top": 14638,
+        "left": 758
+      },
+      "style": {
+        "color": "#818480",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/80e5bd5b7252905f16816803c16a322affa5294b",
+        "title": "e.g. Rebirth Brass Band \"Do Whatcha Wanna\"",
+        "trackId": "5UqzRN9qi2oxmKWff9oIRC"
+      },
+      "elementId": "item2595",
+      "href": "https://everynoise.com/engenremap-brassband.html"
+    }
   ]
 }

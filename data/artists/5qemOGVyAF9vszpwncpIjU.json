@@ -15,9 +15,44 @@
   },
   "elementId": "item32",
   "href": "https://everynoise.com/artistprofile.html?id=5qemOGVyAF9vszpwncpIjU",
-  "id": "5qemOGVyAF9vszpwncpIjU",
+  "spotifyId": "5qemOGVyAF9vszpwncpIjU",
+  "itunesId": null,
   "genres": [
-    "newjerseyhardcore",
-    "battlerap"
+    {
+      "genreName": "new jersey hardcore",
+      "positioning": {
+        "top": 10868,
+        "left": 304
+      },
+      "style": {
+        "color": "#d85523",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e6c230f8c0fd63bae02b456958fac037a2b4376e",
+        "title": "e.g. Floorpunch \"Intro / Changes\"",
+        "trackId": "27GXSDl8uDYZWaOoAqucPy"
+      },
+      "elementId": "item1506",
+      "href": "https://everynoise.com/engenremap-newjerseyhardcore.html"
+    },
+    {
+      "genreName": "battle rap",
+      "positioning": {
+        "top": 10882,
+        "left": 996
+      },
+      "style": {
+        "color": "#b57605",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/115e49824473b46b3fbdabecb8c315f1c6c33e00",
+        "title": "e.g. Styles P \"Good Times\"",
+        "trackId": "7cFpB4ozcSwXuhqjvNbrbP"
+      },
+      "elementId": "item1926",
+      "href": "https://everynoise.com/engenremap-battlerap.html"
+    }
   ]
 }

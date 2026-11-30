@@ -15,9 +15,44 @@
   },
   "elementId": "item99",
   "href": "https://everynoise.com/artistprofile.html?id=5Mbaa181nhwKuOXtrrXKVQ",
-  "id": "5Mbaa181nhwKuOXtrrXKVQ",
+  "spotifyId": "5Mbaa181nhwKuOXtrrXKVQ",
+  "itunesId": null,
   "genres": [
-    "rockuruguayo",
-    "candombe"
+    {
+      "genreName": "rock uruguayo",
+      "positioning": {
+        "top": 10423,
+        "left": 703
+      },
+      "style": {
+        "color": "#a18217",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/29ceb176b41c08b0b0e1ea3343b4b80164edffa3",
+        "title": "e.g. Hereford \"Bienvenida al Show\"",
+        "trackId": "22C6ipjx9USumbpTMlFCpH"
+      },
+      "elementId": "item924",
+      "href": "https://everynoise.com/engenremap-rockuruguayo.html"
+    },
+    {
+      "genreName": "candombe",
+      "positioning": {
+        "top": 11378,
+        "left": 969
+      },
+      "style": {
+        "color": "#9f8127",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/59ce2ca80f91e2f38db1b0b8e91fbb6d0e2b2d3a",
+        "title": "e.g. Jorginho Gularte \"Tambor, Tambora\"",
+        "trackId": "2zzGusC3mwl7UwNiJ8TQwA"
+      },
+      "elementId": "item5567",
+      "href": "https://everynoise.com/engenremap-candombe.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item386",
   "href": "https://everynoise.com/artistprofile.html?id=3NFbUzq93dowxr0IsiINMv",
-  "id": "3NFbUzq93dowxr0IsiINMv",
+  "spotifyId": "3NFbUzq93dowxr0IsiINMv",
+  "itunesId": null,
   "genres": [
-    "movietunes",
-    "broadway"
+    {
+      "genreName": "movie tunes",
+      "positioning": {
+        "top": 16335,
+        "left": 705
+      },
+      "style": {
+        "color": "#5d8e2b",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3994419c9a602c540f11b33ede826192599f5b42",
+        "title": "e.g. Robby Benson \"Something There\"",
+        "trackId": "7qQDSdhFkh0MMAE1LO5c3K"
+      },
+      "elementId": "item264",
+      "href": "https://everynoise.com/engenremap-movietunes.html"
+    },
+    {
+      "genreName": "broadway",
+      "positioning": {
+        "top": 18218,
+        "left": 521
+      },
+      "style": {
+        "color": "#50942c",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/63d19d7e59df5f8e35e75f433d4d0f58c451dfd5",
+        "title": "e.g. Christian Borle \"Hard to Be the Bard\"",
+        "trackId": "7MV1c2eclBShziAJRf3Q0Q"
+      },
+      "elementId": "item405",
+      "href": "https://everynoise.com/engenremap-broadway.html"
+    }
   ]
 }

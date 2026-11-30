@@ -15,9 +15,44 @@
   },
   "elementId": "item125",
   "href": "https://everynoise.com/artistprofile.html?id=0zr7LEzM2ZqJqc3PbDByDB",
-  "id": "0zr7LEzM2ZqJqc3PbDByDB",
+  "spotifyId": "0zr7LEzM2ZqJqc3PbDByDB",
+  "itunesId": null,
   "genres": [
-    "swedishmetal",
-    "industrialblackmetal"
+    {
+      "genreName": "swedish metal",
+      "positioning": {
+        "top": 7891,
+        "left": 156
+      },
+      "style": {
+        "color": "#d9515e",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b50626139688fb2d89577134403b88f96607c41d",
+        "title": "e.g. Necrophobic \"Black Moon Rising\"",
+        "trackId": "07joZaONeftWMUyrXi7F7a"
+      },
+      "elementId": "item731",
+      "href": "https://everynoise.com/engenremap-swedishmetal.html"
+    },
+    {
+      "genreName": "industrial black metal",
+      "positioning": {
+        "top": 6517,
+        "left": 133
+      },
+      "style": {
+        "color": "#d34582",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ac46055589ed767cf30cffd560f2bd5d46b27f60",
+        "title": "e.g. Dødheimsgard \"Tankespinnerens Smerte\"",
+        "trackId": "30MySJq9LgkwyqOuMVCyvR"
+      },
+      "elementId": "item4981",
+      "href": "https://everynoise.com/engenremap-industrialblackmetal.html"
+    }
   ]
 }

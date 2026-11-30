@@ -15,9 +15,44 @@
   },
   "elementId": "item138",
   "href": "https://everynoise.com/artistprofile.html?id=26qyNAR6eN05rUTTl1ASNR",
-  "id": "26qyNAR6eN05rUTTl1ASNR",
+  "spotifyId": "26qyNAR6eN05rUTTl1ASNR",
+  "itunesId": null,
   "genres": [
-    "finnishmelodeath",
-    "symphonicdeathmetal"
+    {
+      "genreName": "finnish melodeath",
+      "positioning": {
+        "top": 4759,
+        "left": 131
+      },
+      "style": {
+        "color": "#e05c56",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/94d52b2b7fe9dea03cbbece64ad0e73f68bd68f5",
+        "title": "e.g. Before The Dawn \"Deadsong\"",
+        "trackId": "70uBwhlKqPLWDPu49q9Rut"
+      },
+      "elementId": "item2082",
+      "href": "https://everynoise.com/engenremap-finnishmelodeath.html"
+    },
+    {
+      "genreName": "symphonic death metal",
+      "positioning": {
+        "top": 6260,
+        "left": 138
+      },
+      "style": {
+        "color": "#d75a65",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2ef2033513fc3393b39412ca3c27b503c8187eca",
+        "title": "e.g. Shade Empire \"Anti-Life Saviour\"",
+        "trackId": "6ZLvGsqHR5C5K230eFXDkb"
+      },
+      "elementId": "item3024",
+      "href": "https://everynoise.com/engenremap-symphonicdeathmetal.html"
+    }
   ]
 }

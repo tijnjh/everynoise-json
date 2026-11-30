@@ -15,9 +15,44 @@
   },
   "elementId": "item54",
   "href": "https://everynoise.com/artistprofile.html?id=3QSGN32OsRgtyPZGnWeCNC",
-  "id": "3QSGN32OsRgtyPZGnWeCNC",
+  "spotifyId": "3QSGN32OsRgtyPZGnWeCNC",
+  "itunesId": null,
   "genres": [
-    "swissrock",
-    "swissalternativerock"
+    {
+      "genreName": "swiss rock",
+      "positioning": {
+        "top": 8273,
+        "left": 547
+      },
+      "style": {
+        "color": "#a1831e",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3f09362f81a53e5c0e9caf21af54ce73a3fda2db",
+        "title": "e.g. Züri West \"I schänke dr mis Härz\"",
+        "trackId": "16yQMAq01OKNB5oiEFajio"
+      },
+      "elementId": "item2370",
+      "href": "https://everynoise.com/engenremap-swissrock.html"
+    },
+    {
+      "genreName": "swiss alternative rock",
+      "positioning": {
+        "top": 6677,
+        "left": 458
+      },
+      "style": {
+        "color": "#b67729",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e67f995fa2b3c90e0811e3fa9da4402b5ed07405",
+        "title": "e.g. Velvet Two Stripes \"Boots Walkin' All over You\"",
+        "trackId": "26FT7b8OmWRAQvxV2KSvIM"
+      },
+      "elementId": "item4050",
+      "href": "https://everynoise.com/engenremap-swissalternativerock.html"
+    }
   ]
 }

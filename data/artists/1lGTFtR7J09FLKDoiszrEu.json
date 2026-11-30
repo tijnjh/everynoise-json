@@ -15,11 +15,80 @@
   },
   "elementId": "item118",
   "href": "https://everynoise.com/artistprofile.html?id=1lGTFtR7J09FLKDoiszrEu",
-  "id": "1lGTFtR7J09FLKDoiszrEu",
+  "spotifyId": "1lGTFtR7J09FLKDoiszrEu",
+  "itunesId": null,
   "genres": [
-    "russianrock",
-    "russianpunk",
-    "russianheavymetal",
-    "russianthrashmetal"
+    {
+      "genreName": "russian rock",
+      "positioning": {
+        "top": 8726,
+        "left": 683
+      },
+      "style": {
+        "color": "#a97914",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b39af4442806bfd470acceafa83d69db5ced31b8",
+        "title": "e.g. Krematorij \"Маленькая девочка\"",
+        "trackId": "0XJ5a6k1plnnTXvhYCEDzI"
+      },
+      "elementId": "item964",
+      "href": "https://everynoise.com/engenremap-russianrock.html"
+    },
+    {
+      "genreName": "russian punk",
+      "positioning": {
+        "top": 6866,
+        "left": 540
+      },
+      "style": {
+        "color": "#c26e14",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d9fe6b3be1d03e363925b331509d52df26b3e45c",
+        "title": "e.g. НАИВ \"Часики\"",
+        "trackId": "1cLvUOtNSkQkXA7Avly67L"
+      },
+      "elementId": "item1433",
+      "href": "https://everynoise.com/engenremap-russianpunk.html"
+    },
+    {
+      "genreName": "russian heavy metal",
+      "positioning": {
+        "top": 6677,
+        "left": 289
+      },
+      "style": {
+        "color": "#d16813",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/826ceffbaaf2a77edc6a30f79307e1b0655d0c86",
+        "title": "e.g. Гран-Куражъ \"Адреналин\"",
+        "trackId": "0c5ylqDo3d5t0zwBygXPBS"
+      },
+      "elementId": "item4467",
+      "href": "https://everynoise.com/engenremap-russianheavymetal.html"
+    },
+    {
+      "genreName": "russian thrash metal",
+      "positioning": {
+        "top": 5039,
+        "left": 313
+      },
+      "style": {
+        "color": "#e4522d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/26d3a93d075d1b7547a3f70061e5bc2799d939a6",
+        "title": "e.g. Коррозия Металла \"В шторме викинг и меч\"",
+        "trackId": "4aRgKeZALYOpihfRBYE2sg"
+      },
+      "elementId": "item5829",
+      "href": "https://everynoise.com/engenremap-russianthrashmetal.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item23",
   "href": "https://everynoise.com/artistprofile.html?id=2zX7J3ydyvxfDZWqLAmNFs",
-  "id": "2zX7J3ydyvxfDZWqLAmNFs",
+  "spotifyId": "2zX7J3ydyvxfDZWqLAmNFs",
+  "itunesId": 375725536,
   "genres": [
-    "keroncong",
-    "lagubetawi"
+    {
+      "genreName": "keroncong",
+      "positioning": {
+        "top": 11581,
+        "left": 604
+      },
+      "style": {
+        "color": "#819a11",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/484e052ccc4412f685be3e013fa28088c3e2b0ee",
+        "title": "e.g. Sri Widadi \"Kr. Idaman Hati\"",
+        "trackId": "0UXEGBqp5CmoLBekkF597g"
+      },
+      "elementId": "item2822",
+      "href": "https://everynoise.com/engenremap-keroncong.html"
+    },
+    {
+      "genreName": "lagu betawi",
+      "positioning": {
+        "top": 10812,
+        "left": 868
+      },
+      "style": {
+        "color": "#9b8d13",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/72fcb28f6ea1c0cdabc59be99008298b628b6c02",
+        "title": "e.g. Gambang Kromong Setia Muda \"Ondel-Ondel\"",
+        "trackId": "6APYX7Z5oHXJJnIDVkHp78"
+      },
+      "elementId": "item5678",
+      "href": "https://everynoise.com/engenremap-lagubetawi.html"
+    }
   ]
 }

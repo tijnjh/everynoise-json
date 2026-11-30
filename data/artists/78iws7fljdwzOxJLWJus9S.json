@@ -15,10 +15,62 @@
   },
   "elementId": "item104",
   "href": "https://everynoise.com/artistprofile.html?id=78iws7fljdwzOxJLWJus9S",
-  "id": "78iws7fljdwzOxJLWJus9S",
+  "spotifyId": "78iws7fljdwzOxJLWJus9S",
+  "itunesId": null,
   "genres": [
-    "indiecatala",
-    "spanishindierock",
-    "musicamenorquina"
+    {
+      "genreName": "indie catala",
+      "positioning": {
+        "top": 11019,
+        "left": 627
+      },
+      "style": {
+        "color": "#878f29",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9e3403bba0698fe87fa60271035d78881bd97647",
+        "title": "e.g. Mishima \"Qui més estima\"",
+        "trackId": "1wdxBQn8jZ5aO5VWQ9Kcyd"
+      },
+      "elementId": "item2126",
+      "href": "https://everynoise.com/engenremap-indiecatala.html"
+    },
+    {
+      "genreName": "spanish indie rock",
+      "positioning": {
+        "top": 7051,
+        "left": 306
+      },
+      "style": {
+        "color": "#c46e3e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/93a09257ff49abd5e40625533291147b939a5e16",
+        "title": "e.g. Nueva Vulcano \"Te Debo Un Baile\"",
+        "trackId": "13lLSDKLaugfGQwmqqiezF"
+      },
+      "elementId": "item4242",
+      "href": "https://everynoise.com/engenremap-spanishindierock.html"
+    },
+    {
+      "genreName": "musica menorquina",
+      "positioning": {
+        "top": 14651,
+        "left": 739
+      },
+      "style": {
+        "color": "#7c8f1d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/017f9ff8a72ff2e08b6cf6b23660af8b07955350",
+        "title": "e.g. Pèl De Gall \"Paradís\"",
+        "trackId": "5RZNOfCnhURjTFqacuAijj"
+      },
+      "elementId": "item5527",
+      "href": "https://everynoise.com/engenremap-musicamenorquina.html"
+    }
   ]
 }

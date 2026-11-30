@@ -15,10 +15,62 @@
   },
   "elementId": "item124",
   "href": "https://everynoise.com/artistprofile.html?id=3FwNjtXQCdxpDOXmgJQGnG",
-  "id": "3FwNjtXQCdxpDOXmgJQGnG",
+  "spotifyId": "3FwNjtXQCdxpDOXmgJQGnG",
+  "itunesId": null,
   "genres": [
-    "opm",
-    "pinoyhiphop",
-    "tagalograp"
+    {
+      "genreName": "opm",
+      "positioning": {
+        "top": 12474,
+        "left": 563
+      },
+      "style": {
+        "color": "#799711",
+        "fontSize": "111%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c41f36887dbab20b60ca7da3ab210abe6ad9db73",
+        "title": "e.g. Moonstar88 \"Migraine\"",
+        "trackId": "7sW3f7PqDV7BQ7qqeVBJIA"
+      },
+      "elementId": "item118",
+      "href": "https://everynoise.com/engenremap-opm.html"
+    },
+    {
+      "genreName": "pinoy hip hop",
+      "positioning": {
+        "top": 6678,
+        "left": 1081
+      },
+      "style": {
+        "color": "#959009",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bacfe144949c072702ce29bb5a34a7487bb58e19",
+        "title": "e.g. Loonie \"ARÁL\"",
+        "trackId": "0b58IHPRtTbBv48sOwc6Vr"
+      },
+      "elementId": "item460",
+      "href": "https://everynoise.com/engenremap-pinoyhiphop.html"
+    },
+    {
+      "genreName": "tagalog rap",
+      "positioning": {
+        "top": 8841,
+        "left": 1056
+      },
+      "style": {
+        "color": "#869808",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/774d2957354fe9b00dcefe6f6b3146d0df44c416",
+        "title": "e.g. A$tro \"Pabalik Balik\"",
+        "trackId": "1V8rqenAYdSJby3TfJL7sW"
+      },
+      "elementId": "item637",
+      "href": "https://everynoise.com/engenremap-tagalograp.html"
+    }
   ]
 }

@@ -15,10 +15,62 @@
   },
   "elementId": "item30",
   "href": "https://everynoise.com/artistprofile.html?id=5bjXyzUjaDhe7azH8qkIRu",
-  "id": "5bjXyzUjaDhe7azH8qkIRu",
+  "spotifyId": "5bjXyzUjaDhe7azH8qkIRu",
+  "itunesId": 1513985235,
   "genres": [
-    "dissonantdeathmetal",
-    "canadiandeathmetal",
-    "progressivetechnicaldeathmetal"
+    {
+      "genreName": "dissonant death metal",
+      "positioning": {
+        "top": 11685,
+        "left": 94
+      },
+      "style": {
+        "color": "#dd3ba1",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/801a8392c256ce0dff24c2862aad0517d40223eb",
+        "title": "e.g. Artificial Brain \"Celestial Cyst\"",
+        "trackId": "3m758NcN0GwiZN5WqvAzgF"
+      },
+      "elementId": "item3128",
+      "href": "https://everynoise.com/engenremap-dissonantdeathmetal.html"
+    },
+    {
+      "genreName": "canadian death metal",
+      "positioning": {
+        "top": 6991,
+        "left": 160
+      },
+      "style": {
+        "color": "#e6437b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f7c10b3d4b2daca636c65d20ade6402f7f6fad92",
+        "title": "e.g. Eye Of Horus \"Modern Meat Grinder\"",
+        "trackId": "3gyx4L35P5IWinIssCq7XD"
+      },
+      "elementId": "item4532",
+      "href": "https://everynoise.com/engenremap-canadiandeathmetal.html"
+    },
+    {
+      "genreName": "progressive technical death metal",
+      "positioning": {
+        "top": 8861,
+        "left": 161
+      },
+      "style": {
+        "color": "#e14d8a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fa64bb3bdb70a51dded75c84ee99b0f6059cd5de",
+        "title": "e.g. Inanimate Existence \"Endless Waves\"",
+        "trackId": "4pa94pLPVc3RYrAl0YRFLQ"
+      },
+      "elementId": "item5039",
+      "href": "https://everynoise.com/engenremap-progressivetechnicaldeathmetal.html"
+    }
   ]
 }

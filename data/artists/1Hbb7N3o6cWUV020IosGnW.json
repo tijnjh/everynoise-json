@@ -15,9 +15,44 @@
   },
   "elementId": "item159",
   "href": "https://everynoise.com/artistprofile.html?id=1Hbb7N3o6cWUV020IosGnW",
-  "id": "1Hbb7N3o6cWUV020IosGnW",
+  "spotifyId": "1Hbb7N3o6cWUV020IosGnW",
+  "itunesId": null,
   "genres": [
-    "dangdut",
-    "javanesedangdut"
+    {
+      "genreName": "dangdut",
+      "positioning": {
+        "top": 7668,
+        "left": 677
+      },
+      "style": {
+        "color": "#9a950f",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/15a9848ad7bb4fc17fc47026d815930277158d60",
+        "title": "e.g. Ikke Nurjanah \"Memandangmu\"",
+        "trackId": "3fxjxW6tchPM6zYfOZH4zZ"
+      },
+      "elementId": "item477",
+      "href": "https://everynoise.com/engenremap-dangdut.html"
+    },
+    {
+      "genreName": "javanese dangdut",
+      "positioning": {
+        "top": 6016,
+        "left": 858
+      },
+      "style": {
+        "color": "#ad9a0b",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/899d04331a1b751ecc06051802c05d65a454675b",
+        "title": "e.g. Ndarboy Genk \"Koyo Jogja Istimewa - From \"Cidro Asmoro\"\"",
+        "trackId": "1GVygn86oLm8eDLNPUtC2N"
+      },
+      "elementId": "item573",
+      "href": "https://everynoise.com/engenremap-javanesedangdut.html"
+    }
   ]
 }

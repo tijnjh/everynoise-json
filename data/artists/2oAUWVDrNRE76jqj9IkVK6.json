@@ -15,10 +15,62 @@
   },
   "elementId": "item100",
   "href": "https://everynoise.com/artistprofile.html?id=2oAUWVDrNRE76jqj9IkVK6",
-  "id": "2oAUWVDrNRE76jqj9IkVK6",
+  "spotifyId": "2oAUWVDrNRE76jqj9IkVK6",
+  "itunesId": 4526325,
   "genres": [
-    "intelligentdancemusic",
-    "glitch",
-    "dubtechno"
+    {
+      "genreName": "intelligent dance music",
+      "positioning": {
+        "top": 6136,
+        "left": 772
+      },
+      "style": {
+        "color": "#9885b0",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b938d7e5addec0a27260b7002b94fce4fe53f152",
+        "title": "e.g. Autechre \"Bike\"",
+        "trackId": "65aOpbmM4eUogQaVEx8fCp"
+      },
+      "elementId": "item887",
+      "href": "https://everynoise.com/engenremap-intelligentdancemusic.html"
+    },
+    {
+      "genreName": "glitch",
+      "positioning": {
+        "top": 10664,
+        "left": 646
+      },
+      "style": {
+        "color": "#7f829d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/dce521b6eeb19252ae7c0127956cefc83184d7fa",
+        "title": "e.g. Frank Bretschneider \"A soft throbbing of time\"",
+        "trackId": "1IRR93lVJMvpGYSeGSyIAl"
+      },
+      "elementId": "item1987",
+      "href": "https://everynoise.com/engenremap-glitch.html"
+    },
+    {
+      "genreName": "dub techno",
+      "positioning": {
+        "top": 2951,
+        "left": 1058
+      },
+      "style": {
+        "color": "#8c91d3",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5e3faa2f69b12e2171f065cbbf721b8da24758e3",
+        "title": "e.g. Fluxion \"Broadcast\"",
+        "trackId": "3Iu53XRWr4soEDlRPhki3b"
+      },
+      "elementId": "item3331",
+      "href": "https://everynoise.com/engenremap-dubtechno.html"
+    }
   ]
 }

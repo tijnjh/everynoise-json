@@ -15,9 +15,44 @@
   },
   "elementId": "item13",
   "href": "https://everynoise.com/artistprofile.html?id=206W0oLEf4mLQiOsFNtnH2",
-  "id": "206W0oLEf4mLQiOsFNtnH2",
+  "spotifyId": "206W0oLEf4mLQiOsFNtnH2",
+  "itunesId": null,
   "genres": [
-    "puertoricanfolk",
-    "musicajibara"
+    {
+      "genreName": "puerto rican folk",
+      "positioning": {
+        "top": 15119,
+        "left": 994
+      },
+      "style": {
+        "color": "#8f880d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/28e48566905ca882aa24a983d2c56e77ff81bdc2",
+        "title": "e.g. Chuito El De Bayamon \"El Zorzal\"",
+        "trackId": "4Kqj0NL7XhyPdyk6BEhImO"
+      },
+      "elementId": "item2948",
+      "href": "https://everynoise.com/engenremap-puertoricanfolk.html"
+    },
+    {
+      "genreName": "musica jibara",
+      "positioning": {
+        "top": 14711,
+        "left": 1015
+      },
+      "style": {
+        "color": "#828f10",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/814723ac80945987f67311b128f2a7fea7e3c73d",
+        "title": "e.g. Luis Miranda \"La Muerte del Riseñor - Seis Milonguero\"",
+        "trackId": "6okBjgjsXNZjzneZ2lCptL"
+      },
+      "elementId": "item3942",
+      "href": "https://everynoise.com/engenremap-musicajibara.html"
+    }
   ]
 }

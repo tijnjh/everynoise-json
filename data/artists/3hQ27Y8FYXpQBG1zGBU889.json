@@ -15,9 +15,44 @@
   },
   "elementId": "item196",
   "href": "https://everynoise.com/artistprofile.html?id=3hQ27Y8FYXpQBG1zGBU889",
-  "id": "3hQ27Y8FYXpQBG1zGBU889",
+  "spotifyId": "3hQ27Y8FYXpQBG1zGBU889",
+  "itunesId": null,
   "genres": [
-    "rapfrancais",
-    "rbfrancais"
+    {
+      "genreName": "rap francais",
+      "positioning": {
+        "top": 8502,
+        "left": 1106
+      },
+      "style": {
+        "color": "#a49202",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7d8d059f0e31f62b7637e4179130c6ecb3e1c391",
+        "title": "e.g. Shotas \"LVC\"",
+        "trackId": "1RE1SDPjuilKM6tLIMxTtP"
+      },
+      "elementId": "item161",
+      "href": "https://everynoise.com/engenremap-rapfrancais.html"
+    },
+    {
+      "genreName": "r&b francais",
+      "positioning": {
+        "top": 8210,
+        "left": 1015
+      },
+      "style": {
+        "color": "#a59602",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/620e4ead4be92e33aeda73aeaa54046830c5bc5c",
+        "title": "e.g. KeBlack \"LAISSE MOI\"",
+        "trackId": "2ImdwbujxKFxN1UxEvf2dD"
+      },
+      "elementId": "item198",
+      "href": "https://everynoise.com/engenremap-rbfrancais.html"
+    }
   ]
 }

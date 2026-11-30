@@ -15,9 +15,44 @@
   },
   "elementId": "item36",
   "href": "https://everynoise.com/artistprofile.html?id=2cauhM67gAJ8ilHvkNNZa4",
-  "id": "2cauhM67gAJ8ilHvkNNZa4",
+  "spotifyId": "2cauhM67gAJ8ilHvkNNZa4",
+  "itunesId": null,
   "genres": [
-    "nightrun",
-    "melodichardrock"
+    {
+      "genreName": "nightrun",
+      "positioning": {
+        "top": 2747,
+        "left": 348
+      },
+      "style": {
+        "color": "#ca7933",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0e74fa6602edb0a42b7f2e408a33f5d7c1a66a25",
+        "title": "e.g. Cry of Dawn \"Tell Me\"",
+        "trackId": "45v7HJSnKKHYd0CxZJtI2x"
+      },
+      "elementId": "item1929",
+      "href": "https://everynoise.com/engenremap-nightrun.html"
+    },
+    {
+      "genreName": "melodic hard rock",
+      "positioning": {
+        "top": 4087,
+        "left": 264
+      },
+      "style": {
+        "color": "#d26b09",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6e434131057bcb5104ed0e376b5131da0c0dc866",
+        "title": "e.g. First Signal \"Rain for Your Roses\"",
+        "trackId": "6VrU0lltLsU5k13xrP76Da"
+      },
+      "elementId": "item2975",
+      "href": "https://everynoise.com/engenremap-melodichardrock.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item156",
   "href": "https://everynoise.com/artistprofile.html?id=5BF8BVCMnUEmglLKCOcwSQ",
-  "id": "5BF8BVCMnUEmglLKCOcwSQ",
+  "spotifyId": "5BF8BVCMnUEmglLKCOcwSQ",
+  "itunesId": null,
   "genres": [
-    "iskelma",
-    "classiciskelma"
+    {
+      "genreName": "iskelma",
+      "positioning": {
+        "top": 9611,
+        "left": 674
+      },
+      "style": {
+        "color": "#968a04",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4fb445d3bd8dfceb77b37c93522f70c030bc7eb5",
+        "title": "e.g. Anne Mattila \"Asfalttiviidakko\"",
+        "trackId": "37azAJKE5UT79amuLveJv3"
+      },
+      "elementId": "item1114",
+      "href": "https://everynoise.com/engenremap-iskelma.html"
+    },
+    {
+      "genreName": "classic iskelma",
+      "positioning": {
+        "top": 14132,
+        "left": 711
+      },
+      "style": {
+        "color": "#7c8f07",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ec3fdd6d19eb98e1093ded5be17d89f6f9784f9c",
+        "title": "e.g. Marita Taavitsainen \"André\"",
+        "trackId": "7u8VaxyRzg4ZTcUIrCfxDt"
+      },
+      "elementId": "item1731",
+      "href": "https://everynoise.com/engenremap-classiciskelma.html"
+    }
   ]
 }

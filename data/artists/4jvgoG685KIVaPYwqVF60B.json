@@ -15,10 +15,62 @@
   },
   "elementId": "item44",
   "href": "https://everynoise.com/artistprofile.html?id=4jvgoG685KIVaPYwqVF60B",
-  "id": "4jvgoG685KIVaPYwqVF60B",
+  "spotifyId": "4jvgoG685KIVaPYwqVF60B",
+  "itunesId": null,
   "genres": [
-    "oldschoolthrash",
-    "thrashmetal",
-    "canadianmetal"
+    {
+      "genreName": "old school thrash",
+      "positioning": {
+        "top": 10048,
+        "left": 238
+      },
+      "style": {
+        "color": "#e4443e",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a0c497784123f075a8a9997aa5d19d5008fa5e97",
+        "title": "e.g. Sadus \"Certain Death\"",
+        "trackId": "6K6bdBIpKj3pL0IrA4b1Kt"
+      },
+      "elementId": "item312",
+      "href": "https://everynoise.com/engenremap-oldschoolthrash.html"
+    },
+    {
+      "genreName": "thrash metal",
+      "positioning": {
+        "top": 10007,
+        "left": 221
+      },
+      "style": {
+        "color": "#e64349",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/018e926df98287b0e47c5d7abcfe0c57fca235dd",
+        "title": "e.g. Nuclear Assault \"Critical Mass\"",
+        "trackId": "4uOq76srFzt94o98QrCVRO"
+      },
+      "elementId": "item323",
+      "href": "https://everynoise.com/engenremap-thrashmetal.html"
+    },
+    {
+      "genreName": "canadian metal",
+      "positioning": {
+        "top": 8122,
+        "left": 232
+      },
+      "style": {
+        "color": "#da533e",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2a9701ee77a836a0e77310babdc7b3899dabd6a4",
+        "title": "e.g. Beyond Creation \"Omnipresent Perception\"",
+        "trackId": "37tmFNDLCoe1U9zfZqQ1Qf"
+      },
+      "elementId": "item606",
+      "href": "https://everynoise.com/engenremap-canadianmetal.html"
+    }
   ]
 }

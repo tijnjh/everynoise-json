@@ -15,9 +15,44 @@
   },
   "elementId": "item102",
   "href": "https://everynoise.com/artistprofile.html?id=3nW4eBX4dSq171wQ2sYq9M",
-  "id": "3nW4eBX4dSq171wQ2sYq9M",
+  "spotifyId": "3nW4eBX4dSq171wQ2sYq9M",
+  "itunesId": 210582341,
   "genres": [
-    "nzpop",
-    "dunedinindie"
+    {
+      "genreName": "nz pop",
+      "positioning": {
+        "top": 7631,
+        "left": 804
+      },
+      "style": {
+        "color": "#899310",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/aca7247c4bb224065d94177597842f9e15078237",
+        "title": "e.g. Drax Project \"Catching Feelings (feat. SIX60)\"",
+        "trackId": "0gCNs3jCCDhObAK0MRghtv"
+      },
+      "elementId": "item556",
+      "href": "https://everynoise.com/engenremap-nzpop.html"
+    },
+    {
+      "genreName": "dunedin indie",
+      "positioning": {
+        "top": 12191,
+        "left": 456
+      },
+      "style": {
+        "color": "#94834e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c6b40b8aed258f05d1853646cb9eaf5fa176e947",
+        "title": "e.g. The Chills \"Pink Frost\"",
+        "trackId": "6RcbMVH18ReFMHdBzA0sE9"
+      },
+      "elementId": "item3418",
+      "href": "https://everynoise.com/engenremap-dunedinindie.html"
+    }
   ]
 }

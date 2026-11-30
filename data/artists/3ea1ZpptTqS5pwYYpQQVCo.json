@@ -15,10 +15,62 @@
   },
   "elementId": "item15",
   "href": "https://everynoise.com/artistprofile.html?id=3ea1ZpptTqS5pwYYpQQVCo",
-  "id": "3ea1ZpptTqS5pwYYpQQVCo",
+  "spotifyId": "3ea1ZpptTqS5pwYYpQQVCo",
+  "itunesId": null,
   "genres": [
-    "nujazz",
-    "electroswing",
-    "electrojazz"
+    {
+      "genreName": "nu jazz",
+      "positioning": {
+        "top": 5453,
+        "left": 967
+      },
+      "style": {
+        "color": "#9c8b6a",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a006b643d6c7bcfd6af72b8ea0653899d99f2698",
+        "title": "e.g. Waldeck \"Make My Day\"",
+        "trackId": "3NQbkhzvrro9W7XbshnJUW"
+      },
+      "elementId": "item737",
+      "href": "https://everynoise.com/engenremap-nujazz.html"
+    },
+    {
+      "genreName": "electro swing",
+      "positioning": {
+        "top": 2937,
+        "left": 1123
+      },
+      "style": {
+        "color": "#b28351",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/dc894e1873f0c8d4585232be37bf640e75514195",
+        "title": "e.g. Lyre Le Temps \"Looking Like This\"",
+        "trackId": "4prKnlKzzw1O8KoxjqExdR"
+      },
+      "elementId": "item1117",
+      "href": "https://everynoise.com/engenremap-electroswing.html"
+    },
+    {
+      "genreName": "electro jazz",
+      "positioning": {
+        "top": 4670,
+        "left": 971
+      },
+      "style": {
+        "color": "#9c8d78",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d517c7a72e3ba070bc74af01b7df30305f0ca3b3",
+        "title": "e.g. Michael Robinson \"The Bonny Light Horseman\"",
+        "trackId": "42RwmNjC12ZIadqRQJHQcG"
+      },
+      "elementId": "item1776",
+      "href": "https://everynoise.com/engenremap-electrojazz.html"
+    }
   ]
 }

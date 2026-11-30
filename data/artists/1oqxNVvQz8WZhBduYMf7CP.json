@@ -15,9 +15,44 @@
   },
   "elementId": "item54",
   "href": "https://everynoise.com/artistprofile.html?id=1oqxNVvQz8WZhBduYMf7CP",
-  "id": "1oqxNVvQz8WZhBduYMf7CP",
+  "spotifyId": "1oqxNVvQz8WZhBduYMf7CP",
+  "itunesId": null,
   "genres": [
-    "austrianpop",
-    "germanindierock"
+    {
+      "genreName": "austrian pop",
+      "positioning": {
+        "top": 5974,
+        "left": 765
+      },
+      "style": {
+        "color": "#999021",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c19e89cef08bba048588aa9884c1f78dea835698",
+        "title": "e.g. Bilderbuch \"Maschin\"",
+        "trackId": "2Lg1njXKvhgv72U9QkrwXi"
+      },
+      "elementId": "item1401",
+      "href": "https://everynoise.com/engenremap-austrianpop.html"
+    },
+    {
+      "genreName": "german indie rock",
+      "positioning": {
+        "top": 6432,
+        "left": 473
+      },
+      "style": {
+        "color": "#af7f25",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/523643fa3eeec3f1a92989fdcafb9d08eeabb431",
+        "title": "e.g. Tomte \"Ich sang die ganze Zeit von dir\"",
+        "trackId": "2Yr4E5B39z8Te3FMPUS9Q5"
+      },
+      "elementId": "item3252",
+      "href": "https://everynoise.com/engenremap-germanindierock.html"
+    }
   ]
 }

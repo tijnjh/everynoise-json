@@ -15,9 +15,44 @@
   },
   "elementId": "item34",
   "href": "https://everynoise.com/artistprofile.html?id=6QX2pSYq1TGZPu0R8GV2wH",
-  "id": "6QX2pSYq1TGZPu0R8GV2wH",
+  "spotifyId": "6QX2pSYq1TGZPu0R8GV2wH",
+  "itunesId": 1385347643,
   "genres": [
-    "kentuckymetal",
-    "tennesseemetal"
+    {
+      "genreName": "kentucky metal",
+      "positioning": {
+        "top": 10306,
+        "left": 210
+      },
+      "style": {
+        "color": "#d1535d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d98df251e113cebd483aacb1106074dd0c0e621d",
+        "title": "e.g. ISOLATOR \"Cutting Teeth\"",
+        "trackId": "4FPbvrRAbAl1uxuK2G98Zc"
+      },
+      "elementId": "item3196",
+      "href": "https://everynoise.com/engenremap-kentuckymetal.html"
+    },
+    {
+      "genreName": "tennessee metal",
+      "positioning": {
+        "top": 9267,
+        "left": 196
+      },
+      "style": {
+        "color": "#d55366",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/377266d426c3911b03f7767b73cb7b8c1a387429",
+        "title": "e.g. Whitechapel \"The Saw Is the Law\"",
+        "trackId": "6rLEeo9rNT87t2xHry8xUl"
+      },
+      "elementId": "item3474",
+      "href": "https://everynoise.com/engenremap-tennesseemetal.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item36",
   "href": "https://everynoise.com/artistprofile.html?id=7DAQ0MYm1LQ00GbF7OrtZO",
-  "id": "7DAQ0MYm1LQ00GbF7OrtZO",
+  "spotifyId": "7DAQ0MYm1LQ00GbF7OrtZO",
+  "itunesId": null,
   "genres": [
-    "shabad",
-    "classicbhangra"
+    {
+      "genreName": "shabad",
+      "positioning": {
+        "top": 16014,
+        "left": 847
+      },
+      "style": {
+        "color": "#8e8a0f",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/08687ef9ad6a64f4f86ee180e9230d48b4537349",
+        "title": "e.g. Bhai Gurdev Singh Ji \"Satgur Sache Diya Bhej\"",
+        "trackId": "1VPkkDYl4JCWAZgX0W8spj"
+      },
+      "elementId": "item2027",
+      "href": "https://everynoise.com/engenremap-shabad.html"
+    },
+    {
+      "genreName": "classic bhangra",
+      "positioning": {
+        "top": 8728,
+        "left": 980
+      },
+      "style": {
+        "color": "#bf7413",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0af8d6bebaf868eaa0b2e45a2ba6ad4f0fd54114",
+        "title": "e.g. Balwinder Safri \"O Chan Mere Makhna\"",
+        "trackId": "3BwIB1htsJYLioczh5ogwD"
+      },
+      "elementId": "item2220",
+      "href": "https://everynoise.com/engenremap-classicbhangra.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item68",
   "href": "https://everynoise.com/artistprofile.html?id=2m1UpFT2Ipus7e89fLNccL",
-  "id": "2m1UpFT2Ipus7e89fLNccL",
+  "spotifyId": "2m1UpFT2Ipus7e89fLNccL",
+  "itunesId": null,
   "genres": [
-    "cantautoraargentina",
-    "nuevotango"
+    {
+      "genreName": "cantautora argentina",
+      "positioning": {
+        "top": 13920,
+        "left": 830
+      },
+      "style": {
+        "color": "#709a0d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b1dd3798491313c1e3fb71c109e9f957ff69ff1a",
+        "title": "e.g. Noelia Recalde \"Contacto Directo\"",
+        "trackId": "5dZ4bUdscVr4lr3iNVfvYW"
+      },
+      "elementId": "item2257",
+      "href": "https://everynoise.com/engenremap-cantautoraargentina.html"
+    },
+    {
+      "genreName": "nuevo tango",
+      "positioning": {
+        "top": 19901,
+        "left": 633
+      },
+      "style": {
+        "color": "#4f9c73",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c8a017bf4c3cb02f2f67dbefcd11cd5b70c56501",
+        "title": "e.g. Orquesta Típica Andariega \"Gira Gira\"",
+        "trackId": "6GF1qgnO1LwPsOAiLRsawo"
+      },
+      "elementId": "item3653",
+      "href": "https://everynoise.com/engenremap-nuevotango.html"
+    }
   ]
 }

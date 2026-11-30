@@ -15,9 +15,44 @@
   },
   "elementId": "item21",
   "href": "https://everynoise.com/artistprofile.html?id=69XSEEApRV8Ta268Bi8DCU",
-  "id": "69XSEEApRV8Ta268Bi8DCU",
+  "spotifyId": "69XSEEApRV8Ta268Bi8DCU",
+  "itunesId": 2604153,
   "genres": [
-    "swamprock",
-    "bostonrock"
+    {
+      "genreName": "swamp rock",
+      "positioning": {
+        "top": 12067,
+        "left": 788
+      },
+      "style": {
+        "color": "#a07914",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/08a2729cae813f8d91443a38944409725c61a2e4",
+        "title": "e.g. Little Feat \"Willin'\"",
+        "trackId": "0jMyU6bO52IYhAEoWbT4K9"
+      },
+      "elementId": "item540",
+      "href": "https://everynoise.com/engenremap-swamprock.html"
+    },
+    {
+      "genreName": "boston rock",
+      "positioning": {
+        "top": 10662,
+        "left": 398
+      },
+      "style": {
+        "color": "#ae7225",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/eca7033266b0585faf8ced3f7ad1c9cd34f637b4",
+        "title": "e.g. The Breeders \"Cannonball\"",
+        "trackId": "1KdwPeY1WRWQGHCmRJTveb"
+      },
+      "elementId": "item910",
+      "href": "https://everynoise.com/engenremap-bostonrock.html"
+    }
   ]
 }

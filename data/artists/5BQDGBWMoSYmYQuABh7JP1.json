@@ -15,9 +15,44 @@
   },
   "elementId": "item89",
   "href": "https://everynoise.com/artistprofile.html?id=5BQDGBWMoSYmYQuABh7JP1",
-  "id": "5BQDGBWMoSYmYQuABh7JP1",
+  "spotifyId": "5BQDGBWMoSYmYQuABh7JP1",
+  "itunesId": 777859969,
   "genres": [
-    "argentineindie",
-    "latinafrobeat"
+    {
+      "genreName": "argentine indie",
+      "positioning": {
+        "top": 9193,
+        "left": 655
+      },
+      "style": {
+        "color": "#968a2b",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cd242912b9b2e9bd7d247e6ffc2a78e8ac6207f0",
+        "title": "e.g. Los Besos \"Helados Verdes\"",
+        "trackId": "1RfqoUWIhPB7hCwMAC65CD"
+      },
+      "elementId": "item599",
+      "href": "https://everynoise.com/engenremap-argentineindie.html"
+    },
+    {
+      "genreName": "latin afrobeat",
+      "positioning": {
+        "top": 6641,
+        "left": 979
+      },
+      "style": {
+        "color": "#b58048",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/436b7f81a5c8776944738e1bfc5bb25a618d58ad",
+        "title": "e.g. Abayomy Afrobeat Orquestra \"Malunguinho\"",
+        "trackId": "6s15msjreg2553uO47iWz2"
+      },
+      "elementId": "item1112",
+      "href": "https://everynoise.com/engenremap-latinafrobeat.html"
+    }
   ]
 }

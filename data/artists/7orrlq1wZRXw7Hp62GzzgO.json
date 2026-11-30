@@ -15,9 +15,44 @@
   },
   "elementId": "item102",
   "href": "https://everynoise.com/artistprofile.html?id=7orrlq1wZRXw7Hp62GzzgO",
-  "id": "7orrlq1wZRXw7Hp62GzzgO",
+  "spotifyId": "7orrlq1wZRXw7Hp62GzzgO",
+  "itunesId": null,
   "genres": [
-    "driftphonk",
-    "phonk"
+    {
+      "genreName": "drift phonk",
+      "positioning": {
+        "top": 2339,
+        "left": 939
+      },
+      "style": {
+        "color": "#bb9480",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e52056a3d33db0970f54c7e11279f249f22c240e",
+        "title": "e.g. JXXPSINNXR \"Live Forever\"",
+        "trackId": "6NeRtYhZp5M94MGKCsRpda"
+      },
+      "elementId": "item260",
+      "href": "https://everynoise.com/engenremap-driftphonk.html"
+    },
+    {
+      "genreName": "phonk",
+      "positioning": {
+        "top": 2818,
+        "left": 1066
+      },
+      "style": {
+        "color": "#9f935c",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a80fda2a1e113e71a4656a44e87cf6c049aeb98c",
+        "title": "e.g. Hymbeats \"Money N Choppas\"",
+        "trackId": "3PSKfTUnf7AkwTjiRj5je7"
+      },
+      "elementId": "item791",
+      "href": "https://everynoise.com/engenremap-phonk.html"
+    }
   ]
 }

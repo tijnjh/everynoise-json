@@ -15,9 +15,44 @@
   },
   "elementId": "item37",
   "href": "https://everynoise.com/artistprofile.html?id=1sYEfoqZszXTTmZbsVj36v",
-  "id": "1sYEfoqZszXTTmZbsVj36v",
+  "spotifyId": "1sYEfoqZszXTTmZbsVj36v",
+  "itunesId": null,
   "genres": [
-    "jamgrass",
-    "midwestamericana"
+    {
+      "genreName": "jamgrass",
+      "positioning": {
+        "top": 13896,
+        "left": 783
+      },
+      "style": {
+        "color": "#908a3e",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ccb1926ca4757ae69c6f4b85dc67e3f848014792",
+        "title": "e.g. Railroad Earth \"Long Way To Go\"",
+        "trackId": "71aoPq0Cez3dtsSMXJHqXI"
+      },
+      "elementId": "item2280",
+      "href": "https://everynoise.com/engenremap-jamgrass.html"
+    },
+    {
+      "genreName": "midwest americana",
+      "positioning": {
+        "top": 13244,
+        "left": 554
+      },
+      "style": {
+        "color": "#829115",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/61ab6501f087824443e36c5b22414def24f9b257",
+        "title": "e.g. Humbird \"Pharmakon\"",
+        "trackId": "4gbWcPHqTZHoq5PrS0iBHq"
+      },
+      "elementId": "item3034",
+      "href": "https://everynoise.com/engenremap-midwestamericana.html"
+    }
   ]
 }

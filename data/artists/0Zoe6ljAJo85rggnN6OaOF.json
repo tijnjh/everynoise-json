@@ -15,9 +15,44 @@
   },
   "elementId": "item10",
   "href": "https://everynoise.com/artistprofile.html?id=0Zoe6ljAJo85rggnN6OaOF",
-  "id": "0Zoe6ljAJo85rggnN6OaOF",
+  "spotifyId": "0Zoe6ljAJo85rggnN6OaOF",
+  "itunesId": null,
   "genres": [
-    "chillpop",
-    "koreanindiefolk"
+    {
+      "genreName": "chill pop",
+      "positioning": {
+        "top": 10714,
+        "left": 781
+      },
+      "style": {
+        "color": "#789818",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/624bcf966822a27b65041f21afc14c6cdb8d2e05",
+        "title": "e.g. Zachary Knowles \"slow down my thoughts\"",
+        "trackId": "6NU3w0CtU7g9boAarIAkO4"
+      },
+      "elementId": "item632",
+      "href": "https://everynoise.com/engenremap-chillpop.html"
+    },
+    {
+      "genreName": "korean indie folk",
+      "positioning": {
+        "top": 15183,
+        "left": 746
+      },
+      "style": {
+        "color": "#54a52d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7466f0e1f434900775cd44b337fedc7a45c15fb2",
+        "title": "e.g. Siwa \"곁에 있어도 될까 Gently, By Your Side\"",
+        "trackId": "6JtjsV2sfqASYFgLkdEYK3"
+      },
+      "elementId": "item3211",
+      "href": "https://everynoise.com/engenremap-koreanindiefolk.html"
+    }
   ]
 }

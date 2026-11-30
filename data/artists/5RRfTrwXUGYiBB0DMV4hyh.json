@@ -15,9 +15,44 @@
   },
   "elementId": "item63",
   "href": "https://everynoise.com/artistprofile.html?id=5RRfTrwXUGYiBB0DMV4hyh",
-  "id": "5RRfTrwXUGYiBB0DMV4hyh",
+  "spotifyId": "5RRfTrwXUGYiBB0DMV4hyh",
+  "itunesId": null,
   "genres": [
-    "indiesoul",
-    "indierb"
+    {
+      "genreName": "indie soul",
+      "positioning": {
+        "top": 7210,
+        "left": 949
+      },
+      "style": {
+        "color": "#928d4a",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/632d6c82c76df12239b31e81936f7ca316a3d45b",
+        "title": "e.g. Tom Misch \"It Runs Through Me\"",
+        "trackId": "0vMctOnb4YNIvbqgkbWNDy"
+      },
+      "elementId": "item186",
+      "href": "https://everynoise.com/engenremap-indiesoul.html"
+    },
+    {
+      "genreName": "indie r&b",
+      "positioning": {
+        "top": 9456,
+        "left": 903
+      },
+      "style": {
+        "color": "#809513",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f50a21bf1b423a0b49affbe277d54600526112d3",
+        "title": "e.g. Maeta \"Through The Night (feat. Free Nationals)\"",
+        "trackId": "0lpo9c5J9uOZqMsXEei1gV"
+      },
+      "elementId": "item520",
+      "href": "https://everynoise.com/engenremap-indierb.html"
+    }
   ]
 }

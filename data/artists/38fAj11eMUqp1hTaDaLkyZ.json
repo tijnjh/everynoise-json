@@ -15,9 +15,44 @@
   },
   "elementId": "item145",
   "href": "https://everynoise.com/artistprofile.html?id=38fAj11eMUqp1hTaDaLkyZ",
-  "id": "38fAj11eMUqp1hTaDaLkyZ",
+  "spotifyId": "38fAj11eMUqp1hTaDaLkyZ",
+  "itunesId": null,
   "genres": [
-    "indiefolk",
-    "pastoral"
+    {
+      "genreName": "indie folk",
+      "positioning": {
+        "top": 14512,
+        "left": 593
+      },
+      "style": {
+        "color": "#689921",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3d04dae43ab370eb9042255a155e7a84381a3f8a",
+        "title": "e.g. Gregory Alan Isakov \"Big Black Car\"",
+        "trackId": "3Kj2EWpIBnvETsYq4cq0IH"
+      },
+      "elementId": "item149",
+      "href": "https://everynoise.com/engenremap-indiefolk.html"
+    },
+    {
+      "genreName": "pastoral",
+      "positioning": {
+        "top": 17074,
+        "left": 394
+      },
+      "style": {
+        "color": "#509da1",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f2a6edab6ab20aa50aacc60859e20a5af3a96286",
+        "title": "e.g. North Americans \"Stanley\"",
+        "trackId": "3oEygw3VoOhoqPn6EoCw9n"
+      },
+      "elementId": "item1803",
+      "href": "https://everynoise.com/engenremap-pastoral.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item52",
   "href": "https://everynoise.com/artistprofile.html?id=1GILLEpBPY7HoP4tkOeS6Y",
-  "id": "1GILLEpBPY7HoP4tkOeS6Y",
+  "spotifyId": "1GILLEpBPY7HoP4tkOeS6Y",
+  "itunesId": null,
   "genres": [
-    "israelimediterranean",
-    "israelihiphop"
+    {
+      "genreName": "israeli mediterranean",
+      "positioning": {
+        "top": 8325,
+        "left": 646
+      },
+      "style": {
+        "color": "#a88b07",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c0c4ca4f13304f2e3744190c02e839e8e81b9b9d",
+        "title": "e.g. ליאור נרקיס \"ברוך השם אני נושם\"",
+        "trackId": "2OW747nJv2CLeNgVjotyOx"
+      },
+      "elementId": "item1207",
+      "href": "https://everynoise.com/engenremap-israelimediterranean.html"
+    },
+    {
+      "genreName": "israeli hip hop",
+      "positioning": {
+        "top": 7347,
+        "left": 1000
+      },
+      "style": {
+        "color": "#ac8413",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5189db5becac09179545c0d3e6376443029df23a",
+        "title": "e.g. Ortega \"קורקינט\"",
+        "trackId": "63SKtaYhXwMAX0c4vAA7U5"
+      },
+      "elementId": "item1817",
+      "href": "https://everynoise.com/engenremap-israelihiphop.html"
+    }
   ]
 }

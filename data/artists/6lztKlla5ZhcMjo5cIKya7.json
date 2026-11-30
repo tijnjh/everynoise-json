@@ -15,9 +15,44 @@
   },
   "elementId": "item42",
   "href": "https://everynoise.com/artistprofile.html?id=6lztKlla5ZhcMjo5cIKya7",
-  "id": "6lztKlla5ZhcMjo5cIKya7",
+  "spotifyId": "6lztKlla5ZhcMjo5cIKya7",
+  "itunesId": 1198003952,
   "genres": [
-    "edmontonindie",
-    "deepeastcoasthiphop"
+    {
+      "genreName": "edmonton indie",
+      "positioning": {
+        "top": 9465,
+        "left": 554
+      },
+      "style": {
+        "color": "#97862a",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ed3c14456957606eab7464734c0784d102e7f7e4",
+        "title": "e.g. Scenic Route to Alaska \"Love Keeps\"",
+        "trackId": "23IJVlSoWA8WDFGcpeya6H"
+      },
+      "elementId": "item564",
+      "href": "https://everynoise.com/engenremap-edmontonindie.html"
+    },
+    {
+      "genreName": "deep east coast hip hop",
+      "positioning": {
+        "top": 7398,
+        "left": 1101
+      },
+      "style": {
+        "color": "#ae7315",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a40da0c52754a718bdbb4662e54acba2037e1825",
+        "title": "e.g. Bas Blasta \"Ain't Whatcha Do\"",
+        "trackId": "2MDRM1EbQK8BleLCRJ5a8J"
+      },
+      "elementId": "item4381",
+      "href": "https://everynoise.com/engenremap-deepeastcoasthiphop.html"
+    }
   ]
 }

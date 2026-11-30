@@ -15,11 +15,80 @@
   },
   "elementId": "item37",
   "href": "https://everynoise.com/artistprofile.html?id=5PFAm9rM4jrm1X2jPX95E2",
-  "id": "5PFAm9rM4jrm1X2jPX95E2",
+  "spotifyId": "5PFAm9rM4jrm1X2jPX95E2",
+  "itunesId": null,
   "genres": [
-    "rockgaucho",
-    "brazilianpunk",
-    "brazilianpunkrock",
-    "brazilianhardcore"
+    {
+      "genreName": "rock gaucho",
+      "positioning": {
+        "top": 8662,
+        "left": 561
+      },
+      "style": {
+        "color": "#b37a12",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c3dc619854c7be89f17cd015e7dd18e0df9352f1",
+        "title": "e.g. Acústicos & Valvulados \"Fim de Tarde Com Você\"",
+        "trackId": "64n3vgI6JuqMv7F2H7kYdX"
+      },
+      "elementId": "item1120",
+      "href": "https://everynoise.com/engenremap-rockgaucho.html"
+    },
+    {
+      "genreName": "brazilian punk",
+      "positioning": {
+        "top": 9908,
+        "left": 350
+      },
+      "style": {
+        "color": "#e14f1f",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/90ab3bd97da8bf6a491290ac142b2eee5dafca19",
+        "title": "e.g. Cólera \"Deixe a Terra em Paz!\"",
+        "trackId": "5bATWda5AHxMPZUND4X3BQ"
+      },
+      "elementId": "item1734",
+      "href": "https://everynoise.com/engenremap-brazilianpunk.html"
+    },
+    {
+      "genreName": "brazilian punk rock",
+      "positioning": {
+        "top": 7903,
+        "left": 321
+      },
+      "style": {
+        "color": "#e45519",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d2e7eb077e5066a71730b81908a87061b6dad2d8",
+        "title": "e.g. Blind Pigs \"Conformismo e Resistência\"",
+        "trackId": "5b0PT5CNOUiBJIBWDQXBtV"
+      },
+      "elementId": "item2660",
+      "href": "https://everynoise.com/engenremap-brazilianpunkrock.html"
+    },
+    {
+      "genreName": "brazilian hardcore",
+      "positioning": {
+        "top": 8996,
+        "left": 285
+      },
+      "style": {
+        "color": "#e9491e",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c77c0c612ae901a29919e60a5458c1c188cb3023",
+        "title": "e.g. Plastic Fire \"Respirar\"",
+        "trackId": "3wpqgAnYLq0b2YZp1cx1AU"
+      },
+      "elementId": "item3060",
+      "href": "https://everynoise.com/engenremap-brazilianhardcore.html"
+    }
   ]
 }

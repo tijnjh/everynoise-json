@@ -15,9 +15,44 @@
   },
   "elementId": "item20",
   "href": "https://everynoise.com/artistprofile.html?id=2McsStc6upTOqNbZjqFQEi",
-  "id": "2McsStc6upTOqNbZjqFQEi",
+  "spotifyId": "2McsStc6upTOqNbZjqFQEi",
+  "itunesId": null,
   "genres": [
-    "stompandflutter",
-    "newenglandemo"
+    {
+      "genreName": "stomp and flutter",
+      "positioning": {
+        "top": 14835,
+        "left": 549
+      },
+      "style": {
+        "color": "#599e26",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/65c319099ba47524f1f0fb7cd39d2e0e9f5a17b7",
+        "title": "e.g. Beta Radio \"Our Remains\"",
+        "trackId": "3GLMvFjzOgJ3XGphEEVEPv"
+      },
+      "elementId": "item807",
+      "href": "https://everynoise.com/engenremap-stompandflutter.html"
+    },
+    {
+      "genreName": "new england emo",
+      "positioning": {
+        "top": 8136,
+        "left": 315
+      },
+      "style": {
+        "color": "#b47421",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ecf09556334de5e55fa2e10574cb6992fce19f82",
+        "title": "e.g. Perspective, a Lovely Hand to Hold \"Pepe Silvia\"",
+        "trackId": "0pUehjTgCBMPi0uUTeyAcW"
+      },
+      "elementId": "item2522",
+      "href": "https://everynoise.com/engenremap-newenglandemo.html"
+    }
   ]
 }

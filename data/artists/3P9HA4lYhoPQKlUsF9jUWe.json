@@ -15,10 +15,62 @@
   },
   "elementId": "item38",
   "href": "https://everynoise.com/artistprofile.html?id=3P9HA4lYhoPQKlUsF9jUWe",
-  "id": "3P9HA4lYhoPQKlUsF9jUWe",
+  "spotifyId": "3P9HA4lYhoPQKlUsF9jUWe",
+  "itunesId": 426377811,
   "genres": [
-    "belgianpop",
-    "classicbelgianpop",
-    "kleinkunst"
+    {
+      "genreName": "belgian pop",
+      "positioning": {
+        "top": 6691,
+        "left": 793
+      },
+      "style": {
+        "color": "#988e15",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d0e1dd2428b6e8189a804cc2f4104f90f074d4b1",
+        "title": "e.g. Bazart \"Goud\"",
+        "trackId": "7mrKDTg9hyGJYwNWPczjQT"
+      },
+      "elementId": "item843",
+      "href": "https://everynoise.com/engenremap-belgianpop.html"
+    },
+    {
+      "genreName": "classic belgian pop",
+      "positioning": {
+        "top": 8638,
+        "left": 724
+      },
+      "style": {
+        "color": "#9d8707",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1426ae05f5fec7b7078ed026f7e6211e99b2e016",
+        "title": "e.g. Bart Van Den Bossche \"Ga Met Me Mee (Jij Bent De Zon)\"",
+        "trackId": "2x6dUEbXJQK4juw7mt3Pmi"
+      },
+      "elementId": "item1915",
+      "href": "https://everynoise.com/engenremap-classicbelgianpop.html"
+    },
+    {
+      "genreName": "kleinkunst",
+      "positioning": {
+        "top": 11832,
+        "left": 777
+      },
+      "style": {
+        "color": "#7b930f",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/355b8ddcafa6e47f393472584b60b0ec66828e04",
+        "title": "e.g. Jan De Wilde \"Eerste sneeuw\"",
+        "trackId": "2jPSUeZMMyd9fIY62Lrhlq"
+      },
+      "elementId": "item2399",
+      "href": "https://everynoise.com/engenremap-kleinkunst.html"
+    }
   ]
 }

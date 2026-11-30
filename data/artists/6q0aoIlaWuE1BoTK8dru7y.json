@@ -15,10 +15,62 @@
   },
   "elementId": "item90",
   "href": "https://everynoise.com/artistprofile.html?id=6q0aoIlaWuE1BoTK8dru7y",
-  "id": "6q0aoIlaWuE1BoTK8dru7y",
+  "spotifyId": "6q0aoIlaWuE1BoTK8dru7y",
+  "itunesId": null,
   "genres": [
-    "japaneseinstrumental",
-    "chinesetraditional",
-    "japanesetraditional"
+    {
+      "genreName": "japanese instrumental",
+      "positioning": {
+        "top": 16051,
+        "left": 839
+      },
+      "style": {
+        "color": "#43accb",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3019a9e5582b8a248e5c5351baa1c06b9db05725",
+        "title": "e.g. arachang \"Inspirational Japanese Piano\"",
+        "trackId": "6t4lUxK2AQ0AvycEHbO84m"
+      },
+      "elementId": "item1900",
+      "href": "https://everynoise.com/engenremap-japaneseinstrumental.html"
+    },
+    {
+      "genreName": "chinese traditional",
+      "positioning": {
+        "top": 19345,
+        "left": 181
+      },
+      "style": {
+        "color": "#27a1b7",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fae68aa5880aa717ae489853f8830b1b2a911cbe",
+        "title": "e.g. Xiang Sihua \"The Lofty Mountain And Running Water\"",
+        "trackId": "1igZdImTTMlFTk69hQRrVI"
+      },
+      "elementId": "item3098",
+      "href": "https://everynoise.com/engenremap-chinesetraditional.html"
+    },
+    {
+      "genreName": "japanese traditional",
+      "positioning": {
+        "top": 19182,
+        "left": 354
+      },
+      "style": {
+        "color": "#219ac7",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/67b8699ca44b3e411e49a880a77918a6ae1e8332",
+        "title": "e.g. Aiko Hasegawa \"The Moment of Spring: Part II\"",
+        "trackId": "0vLIj5OEcgdSv6zUxOuX4O"
+      },
+      "elementId": "item4181",
+      "href": "https://everynoise.com/engenremap-japanesetraditional.html"
+    }
   ]
 }

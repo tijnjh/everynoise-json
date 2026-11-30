@@ -15,10 +15,62 @@
   },
   "elementId": "item11",
   "href": "https://everynoise.com/artistprofile.html?id=0A1oy7PC7fdzURgaLaWkL1",
-  "id": "0A1oy7PC7fdzURgaLaWkL1",
+  "spotifyId": "0A1oy7PC7fdzURgaLaWkL1",
+  "itunesId": null,
   "genres": [
-    "mpb",
-    "popnacional",
-    "brazilianrock"
+    {
+      "genreName": "mpb",
+      "positioning": {
+        "top": 14082,
+        "left": 806
+      },
+      "style": {
+        "color": "#848c14",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0ba092ccda5e2e6237cd15a9eadac6936bb0263b",
+        "title": "e.g. Ney Matogrosso \"Poema\"",
+        "trackId": "7qvL8BbYdxvhOinapMiEeF"
+      },
+      "elementId": "item156",
+      "href": "https://everynoise.com/engenremap-mpb.html"
+    },
+    {
+      "genreName": "pop nacional",
+      "positioning": {
+        "top": 6928,
+        "left": 935
+      },
+      "style": {
+        "color": "#ad8d05",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f648095024a94fb0a30c972d3995634a13375b88",
+        "title": "e.g. Manu Gavassi \"Deve ser horrível dormir sem mim\"",
+        "trackId": "6Q9NH5cNBY58nJkp5Jbs9j"
+      },
+      "elementId": "item183",
+      "href": "https://everynoise.com/engenremap-popnacional.html"
+    },
+    {
+      "genreName": "brazilian rock",
+      "positioning": {
+        "top": 7956,
+        "left": 596
+      },
+      "style": {
+        "color": "#b7790b",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/16e478ed3dd84061a7882efd75b79ffa8e1d6b83",
+        "title": "e.g. menores atos \"À Distância\"",
+        "trackId": "67BLxClTNYBMrzdqKe3Rqr"
+      },
+      "elementId": "item255",
+      "href": "https://everynoise.com/engenremap-brazilianrock.html"
+    }
   ]
 }

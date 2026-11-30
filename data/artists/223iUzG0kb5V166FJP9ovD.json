@@ -15,9 +15,44 @@
   },
   "elementId": "item115",
   "href": "https://everynoise.com/artistprofile.html?id=223iUzG0kb5V166FJP9ovD",
-  "id": "223iUzG0kb5V166FJP9ovD",
+  "spotifyId": "223iUzG0kb5V166FJP9ovD",
+  "itunesId": 82124251,
   "genres": [
-    "indietronica",
-    "industrialpop"
+    {
+      "genreName": "indietronica",
+      "positioning": {
+        "top": 5143,
+        "left": 677
+      },
+      "style": {
+        "color": "#a78747",
+        "fontSize": "115%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5f13f4fe96ec9766dfcf0ea5b977190245502a4b",
+        "title": "e.g. Phantogram \"Black Out Days\"",
+        "trackId": "6xWIuPEnPIODp4dCRsAd5I"
+      },
+      "elementId": "item62",
+      "href": "https://everynoise.com/engenremap-indietronica.html"
+    },
+    {
+      "genreName": "industrial pop",
+      "positioning": {
+        "top": 2630,
+        "left": 561
+      },
+      "style": {
+        "color": "#be7b33",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/660af371ad69a40d98af3518834c6899facabe7c",
+        "title": "e.g. KANGA \"Going Red\"",
+        "trackId": "7jzumyCOXTLPX236mpjhP3"
+      },
+      "elementId": "item2880",
+      "href": "https://everynoise.com/engenremap-industrialpop.html"
+    }
   ]
 }

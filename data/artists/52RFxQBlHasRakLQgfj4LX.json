@@ -15,9 +15,44 @@
   },
   "elementId": "item17",
   "href": "https://everynoise.com/artistprofile.html?id=52RFxQBlHasRakLQgfj4LX",
-  "id": "52RFxQBlHasRakLQgfj4LX",
+  "spotifyId": "52RFxQBlHasRakLQgfj4LX",
+  "itunesId": null,
   "genres": [
-    "clevelandmetal",
-    "ohiohardcore"
+    {
+      "genreName": "cleveland metal",
+      "positioning": {
+        "top": 8984,
+        "left": 218
+      },
+      "style": {
+        "color": "#e04f35",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6b8b3c55803df791c081468ba1550cd66d3ae23e",
+        "title": "e.g. Mushroomhead \"Sun Doesn't Rise\"",
+        "trackId": "24CeaRaJHiMKFAVZTCu8Y0"
+      },
+      "elementId": "item3685",
+      "href": "https://everynoise.com/engenremap-clevelandmetal.html"
+    },
+    {
+      "genreName": "ohio hardcore",
+      "positioning": {
+        "top": 11478,
+        "left": 223
+      },
+      "style": {
+        "color": "#e04443",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/da903093f3d55948e5ba435351dabe6660943664",
+        "title": "e.g. S.M.I.L.E. \"SMILE\"",
+        "trackId": "05RV2KcHJl4LsY3008f2pV"
+      },
+      "elementId": "item5423",
+      "href": "https://everynoise.com/engenremap-ohiohardcore.html"
+    }
   ]
 }

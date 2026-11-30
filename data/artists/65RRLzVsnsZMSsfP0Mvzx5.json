@@ -15,10 +15,62 @@
   },
   "elementId": "item160",
   "href": "https://everynoise.com/artistprofile.html?id=65RRLzVsnsZMSsfP0Mvzx5",
-  "id": "65RRLzVsnsZMSsfP0Mvzx5",
+  "spotifyId": "65RRLzVsnsZMSsfP0Mvzx5",
+  "itunesId": null,
   "genres": [
-    "vintagejazz",
-    "modernswing",
-    "vintageswing"
+    {
+      "genreName": "vintage jazz",
+      "positioning": {
+        "top": 20164,
+        "left": 1032
+      },
+      "style": {
+        "color": "#56847a",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/80f8c2ace00bb8b176a78707f0a4690e2d03e65d",
+        "title": "e.g. Aileen Stanley \"My Little Bimbo Down On the Bambo Isle (Recorded August 1920)\"",
+        "trackId": "0pQNrBhxJTO0JEA7JAIJUe"
+      },
+      "elementId": "item2284",
+      "href": "https://everynoise.com/engenremap-vintagejazz.html"
+    },
+    {
+      "genreName": "modern swing",
+      "positioning": {
+        "top": 18293,
+        "left": 1062
+      },
+      "style": {
+        "color": "#5d885a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c927b90bc4b4437291a3499737b6e0532d4f3733",
+        "title": "e.g. Brooks Prumo Orchestra \"Tain't Like That\"",
+        "trackId": "578L6SuOmiIcGmg0GjAcb1"
+      },
+      "elementId": "item3872",
+      "href": "https://everynoise.com/engenremap-modernswing.html"
+    },
+    {
+      "genreName": "vintage swing",
+      "positioning": {
+        "top": 20281,
+        "left": 1205
+      },
+      "style": {
+        "color": "#4a8842",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/12f5882b84b2bfa0280132c800b955b021fd3e65",
+        "title": "e.g. Bea Foote \"Weeds\"",
+        "trackId": "1OhNAuAINpaij1nimavedT"
+      },
+      "elementId": "item5565",
+      "href": "https://everynoise.com/engenremap-vintageswing.html"
+    }
   ]
 }

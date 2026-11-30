@@ -15,9 +15,44 @@
   },
   "elementId": "item50",
   "href": "https://everynoise.com/artistprofile.html?id=4uKphGSJb3SgI2gsAbcCPp",
-  "id": "4uKphGSJb3SgI2gsAbcCPp",
+  "spotifyId": "4uKphGSJb3SgI2gsAbcCPp",
+  "itunesId": 1078270692,
   "genres": [
-    "finnishmetal",
-    "finnishheavymetal"
+    {
+      "genreName": "finnish metal",
+      "positioning": {
+        "top": 5063,
+        "left": 179
+      },
+      "style": {
+        "color": "#d26749",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9dd7b1a37049d6fe7846fe73310978274f08f5e1",
+        "title": "e.g. Kaunis Kuolematon \"Surussa Uinuva\"",
+        "trackId": "0yQuxwILJyBMaMPbnDHUrK"
+      },
+      "elementId": "item1198",
+      "href": "https://everynoise.com/engenremap-finnishmetal.html"
+    },
+    {
+      "genreName": "finnish heavy metal",
+      "positioning": {
+        "top": 4646,
+        "left": 227
+      },
+      "style": {
+        "color": "#d86329",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/82d3aff95d9d699a22a44b4dcd935f7aa1512cee",
+        "title": "e.g. Stam1na \"Vereen piirretty viiva\"",
+        "trackId": "1Gx9WNMMRQaDlfTs44OPmQ"
+      },
+      "elementId": "item1985",
+      "href": "https://everynoise.com/engenremap-finnishheavymetal.html"
+    }
   ]
 }

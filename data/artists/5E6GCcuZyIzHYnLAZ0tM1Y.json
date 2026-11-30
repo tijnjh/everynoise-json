@@ -15,9 +15,44 @@
   },
   "elementId": "item134",
   "href": "https://everynoise.com/artistprofile.html?id=5E6GCcuZyIzHYnLAZ0tM1Y",
-  "id": "5E6GCcuZyIzHYnLAZ0tM1Y",
+  "spotifyId": "5E6GCcuZyIzHYnLAZ0tM1Y",
+  "itunesId": null,
   "genres": [
-    "mainlandchinesepop",
-    "chinesedramaost"
+    {
+      "genreName": "mainland chinese pop",
+      "positioning": {
+        "top": 9574,
+        "left": 588
+      },
+      "style": {
+        "color": "#86971a",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f70466b9d51248b85a731d7dfd8123336f861347",
+        "title": "e.g. Hu Xia \"那些年\"",
+        "trackId": "3v8FOuA8jxAC5SOA2uN6Mg"
+      },
+      "elementId": "item919",
+      "href": "https://everynoise.com/engenremap-mainlandchinesepop.html"
+    },
+    {
+      "genreName": "chinese drama ost",
+      "positioning": {
+        "top": 10919,
+        "left": 540
+      },
+      "style": {
+        "color": "#7c9a2e",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/33bfb89547338e3f95579ad154817792de3793ae",
+        "title": "e.g. 叶炫清 \"归去来兮 - 网剧《双世宠妃2》主题曲\"",
+        "trackId": "1nxq1mZ8No27L4e5BAMrE3"
+      },
+      "elementId": "item2634",
+      "href": "https://everynoise.com/engenremap-chinesedramaost.html"
+    }
   ]
 }

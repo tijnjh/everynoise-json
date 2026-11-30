@@ -15,9 +15,44 @@
   },
   "elementId": "item246",
   "href": "https://everynoise.com/artistprofile.html?id=5BGdRO8ZrDynJPzrr86csd",
-  "id": "5BGdRO8ZrDynJPzrr86csd",
+  "spotifyId": "5BGdRO8ZrDynJPzrr86csd",
+  "itunesId": null,
   "genres": [
-    "slamdeathmetal",
-    "metalcearense"
+    {
+      "genreName": "slam death metal",
+      "positioning": {
+        "top": 9291,
+        "left": 187
+      },
+      "style": {
+        "color": "#e741b5",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c7e28123086215b47180a2becb0f3890ccaa04d0",
+        "title": "e.g. Guttural Corpora Cavernosa \"See You in Disneyland\"",
+        "trackId": "5AzfwGNzOrQhfM1xOntRDY"
+      },
+      "elementId": "item3619",
+      "href": "https://everynoise.com/engenremap-slamdeathmetal.html"
+    },
+    {
+      "genreName": "metal cearense",
+      "positioning": {
+        "top": 9957,
+        "left": 167
+      },
+      "style": {
+        "color": "#e93a45",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f717c088467c60fa1a0782aba746b90805298474",
+        "title": "e.g. Warbiff \"Blessed for What?\"",
+        "trackId": "0LDdtijBhR7SDrIX4ScC1v"
+      },
+      "elementId": "item6078",
+      "href": "https://everynoise.com/engenremap-metalcearense.html"
+    }
   ]
 }

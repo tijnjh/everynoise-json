@@ -15,9 +15,44 @@
   },
   "elementId": "item22",
   "href": "https://everynoise.com/artistprofile.html?id=4x4Ag14j5bxZcoEhE7H6yq",
-  "id": "4x4Ag14j5bxZcoEhE7H6yq",
+  "spotifyId": "4x4Ag14j5bxZcoEhE7H6yq",
+  "itunesId": 199088485,
   "genres": [
-    "mambo",
-    "orquestacubana"
+    {
+      "genreName": "mambo",
+      "positioning": {
+        "top": 16394,
+        "left": 1005
+      },
+      "style": {
+        "color": "#8b8046",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ad9273bb7bfc609946745f227506705989eb61b0",
+        "title": "e.g. Orquesta Aragón \"Quiéreme Sempre\"",
+        "trackId": "2UkKWdjByMLTsxQDiP3XAc"
+      },
+      "elementId": "item1834",
+      "href": "https://everynoise.com/engenremap-mambo.html"
+    },
+    {
+      "genreName": "orquesta cubana",
+      "positioning": {
+        "top": 15863,
+        "left": 941
+      },
+      "style": {
+        "color": "#987a51",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4d7040344487d0a42ac1ba132196bac7176fd7f5",
+        "title": "e.g. Pablo Beltran Ruiz Y Su Orquesta \"Perfidia\"",
+        "trackId": "31mH7bCljOtHTFK1taKZzg"
+      },
+      "elementId": "item5781",
+      "href": "https://everynoise.com/engenremap-orquestacubana.html"
+    }
   ]
 }

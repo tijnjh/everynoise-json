@@ -15,9 +15,44 @@
   },
   "elementId": "item99",
   "href": "https://everynoise.com/artistprofile.html?id=2PoPhMcLNvaNkIo5p3kGFL",
-  "id": "2PoPhMcLNvaNkIo5p3kGFL",
+  "spotifyId": "2PoPhMcLNvaNkIo5p3kGFL",
+  "itunesId": null,
   "genres": [
-    "darkcabaret",
-    "neofolk"
+    {
+      "genreName": "dark cabaret",
+      "positioning": {
+        "top": 12697,
+        "left": 549
+      },
+      "style": {
+        "color": "#8e8425",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/591e376d8314c466986f5f681c9176e094ea5df9",
+        "title": "e.g. Humanwine \"Rivolta Silenziosa\"",
+        "trackId": "6MVpKpsxKiZHtO1bIV6t7H"
+      },
+      "elementId": "item1789",
+      "href": "https://everynoise.com/engenremap-darkcabaret.html"
+    },
+    {
+      "genreName": "neofolk",
+      "positioning": {
+        "top": 11806,
+        "left": 313
+      },
+      "style": {
+        "color": "#808370",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c9d247fcc66b91208899b3c336593321dd9ec664",
+        "title": "e.g. Sonne Hagal \"The Shapes of Things to Come\"",
+        "trackId": "3jCowIhDbYJxtLxlYdZCK9"
+      },
+      "elementId": "item3497",
+      "href": "https://everynoise.com/engenremap-neofolk.html"
+    }
   ]
 }

@@ -15,10 +15,62 @@
   },
   "elementId": "item17",
   "href": "https://everynoise.com/artistprofile.html?id=2LRLeYlpKCSUaywowPDHlC",
-  "id": "2LRLeYlpKCSUaywowPDHlC",
+  "spotifyId": "2LRLeYlpKCSUaywowPDHlC",
+  "itunesId": null,
   "genres": [
-    "huaynoperuano",
-    "cumbiasurena",
-    "huaynopopular"
+    {
+      "genreName": "huayno peruano",
+      "positioning": {
+        "top": 13995,
+        "left": 874
+      },
+      "style": {
+        "color": "#ab890c",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8eb0f24879464cd4777af2cc7d25bc094a8c2652",
+        "title": "e.g. Picaflor De Los Andes \"Yo Soy Huancaíno\"",
+        "trackId": "5bfuT4HfFpPqECZIvlbNYV"
+      },
+      "elementId": "item2492",
+      "href": "https://everynoise.com/engenremap-huaynoperuano.html"
+    },
+    {
+      "genreName": "cumbia surena",
+      "positioning": {
+        "top": 7707,
+        "left": 795
+      },
+      "style": {
+        "color": "#c58c06",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/290f66cf6a897dc87ccd73cb0beb622558574484",
+        "title": "e.g. Grupo Enlace \"Te Sueño\"",
+        "trackId": "4jPHujLCtVvpQtayjrfBKM"
+      },
+      "elementId": "item2495",
+      "href": "https://everynoise.com/engenremap-cumbiasurena.html"
+    },
+    {
+      "genreName": "huayno popular",
+      "positioning": {
+        "top": 13287,
+        "left": 911
+      },
+      "style": {
+        "color": "#bd8d04",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c3ac1d1fa1aa2394b377e5e36bfb27a4b2ac34bc",
+        "title": "e.g. Los Pukas Del Perú \"Agua del Olvido\"",
+        "trackId": "4KgJgPeNyJhEU888Nw9Qtp"
+      },
+      "elementId": "item2856",
+      "href": "https://everynoise.com/engenremap-huaynopopular.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item62",
   "href": "https://everynoise.com/artistprofile.html?id=2X8EQjnWlicNL5bIdLGbxV",
-  "id": "2X8EQjnWlicNL5bIdLGbxV",
+  "spotifyId": "2X8EQjnWlicNL5bIdLGbxV",
+  "itunesId": null,
   "genres": [
-    "swedishpowermetal",
-    "tolkienmetal"
+    {
+      "genreName": "swedish power metal",
+      "positioning": {
+        "top": 4968,
+        "left": 205
+      },
+      "style": {
+        "color": "#d95f18",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/138d9df2b064747f6f93a12357568d4f6d8eef72",
+        "title": "e.g. Crystal Eyes \"Starbourne Traveler\"",
+        "trackId": "6Y61Q4cdcC2tmKyTB6OIPH"
+      },
+      "elementId": "item1146",
+      "href": "https://everynoise.com/engenremap-swedishpowermetal.html"
+    },
+    {
+      "genreName": "tolkien metal",
+      "positioning": {
+        "top": 8074,
+        "left": 142
+      },
+      "style": {
+        "color": "#cf5666",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/21199322e9e7fa6f32d695e925002b4bd0390b83",
+        "title": "e.g. Emyn Muil \"Turin Son of Hurin\"",
+        "trackId": "7L35B0BIyyiMBAUDkifqUX"
+      },
+      "elementId": "item2058",
+      "href": "https://everynoise.com/engenremap-tolkienmetal.html"
+    }
   ]
 }

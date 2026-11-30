@@ -15,9 +15,44 @@
   },
   "elementId": "item71",
   "href": "https://everynoise.com/artistprofile.html?id=5U2TzkbKD84n8gHhZtL3Ui",
-  "id": "5U2TzkbKD84n8gHhZtL3Ui",
+  "spotifyId": "5U2TzkbKD84n8gHhZtL3Ui",
+  "itunesId": null,
   "genres": [
-    "swedishpop",
-    "swedishpoprap"
+    {
+      "genreName": "swedish pop",
+      "positioning": {
+        "top": 6679,
+        "left": 677
+      },
+      "style": {
+        "color": "#a48809",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/36cf13b4e5318f5e11e4fcd3f62db48468379492",
+        "title": "e.g. Miriam Bryant \"Under någon ny\"",
+        "trackId": "2eOLvT5HNiHZQb4BTSiwQl"
+      },
+      "elementId": "item180",
+      "href": "https://everynoise.com/engenremap-swedishpop.html"
+    },
+    {
+      "genreName": "swedish pop rap",
+      "positioning": {
+        "top": 10870,
+        "left": 1000
+      },
+      "style": {
+        "color": "#a78709",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/23f9172714539f1b601279623741a28df43f82f5",
+        "title": "e.g. Lokal \"Ditt rätta jag\"",
+        "trackId": "6Qk8egMUBgCmdaXBFOlcg3"
+      },
+      "elementId": "item1275",
+      "href": "https://everynoise.com/engenremap-swedishpoprap.html"
+    }
   ]
 }

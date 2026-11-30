@@ -15,9 +15,44 @@
   },
   "elementId": "item36",
   "href": "https://everynoise.com/artistprofile.html?id=2VOh9yGko83tLOsBUC2G1y",
-  "id": "2VOh9yGko83tLOsBUC2G1y",
+  "spotifyId": "2VOh9yGko83tLOsBUC2G1y",
+  "itunesId": null,
   "genres": [
-    "bostonrock",
-    "geekrock"
+    {
+      "genreName": "boston rock",
+      "positioning": {
+        "top": 10662,
+        "left": 398
+      },
+      "style": {
+        "color": "#ae7225",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/eca7033266b0585faf8ced3f7ad1c9cd34f637b4",
+        "title": "e.g. The Breeders \"Cannonball\"",
+        "trackId": "1KdwPeY1WRWQGHCmRJTveb"
+      },
+      "elementId": "item910",
+      "href": "https://everynoise.com/engenremap-bostonrock.html"
+    },
+    {
+      "genreName": "geek rock",
+      "positioning": {
+        "top": 8538,
+        "left": 849
+      },
+      "style": {
+        "color": "#9e7c0b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4314dabb709efa8392ad74a399f8d750257e9fbd",
+        "title": "e.g. Worm Quartet \"10 Goto 10\"",
+        "trackId": "0g1ug4dw6OP8zN6bNnGlzY"
+      },
+      "elementId": "item3247",
+      "href": "https://everynoise.com/engenremap-geekrock.html"
+    }
   ]
 }

@@ -15,10 +15,62 @@
   },
   "elementId": "item67",
   "href": "https://everynoise.com/artistprofile.html?id=1gnKXnSL1BgGCTIrV3d4iq",
-  "id": "1gnKXnSL1BgGCTIrV3d4iq",
+  "spotifyId": "1gnKXnSL1BgGCTIrV3d4iq",
+  "itunesId": null,
   "genres": [
-    "dancerock",
-    "newrave",
-    "dancepunk"
+    {
+      "genreName": "dance rock",
+      "positioning": {
+        "top": 2878,
+        "left": 705
+      },
+      "style": {
+        "color": "#c47228",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fa7015e65bf8da36eb49ef1fa02d247dbca2b293",
+        "title": "e.g. Frankie Goes To Hollywood \"Relax\"",
+        "trackId": "2K22nUTdyr48JDwI5t906t"
+      },
+      "elementId": "item162",
+      "href": "https://everynoise.com/engenremap-dancerock.html"
+    },
+    {
+      "genreName": "new rave",
+      "positioning": {
+        "top": 2688,
+        "left": 815
+      },
+      "style": {
+        "color": "#bc7d44",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/632037798d8c706947c37b51757671d363ceb7c7",
+        "title": "e.g. Klaxons \"Golden Skans\"",
+        "trackId": "6BqWhxll86CGGE6WxgdRqG"
+      },
+      "elementId": "item466",
+      "href": "https://everynoise.com/engenremap-newrave.html"
+    },
+    {
+      "genreName": "dance-punk",
+      "positioning": {
+        "top": 3565,
+        "left": 639
+      },
+      "style": {
+        "color": "#c17640",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/704b4ddb7afe9346a76723d741b75d5fb41ae10a",
+        "title": "e.g. The Rapture \"Echoes\"",
+        "trackId": "7wg5h9uqPvRngy5WUQKlAs"
+      },
+      "elementId": "item631",
+      "href": "https://everynoise.com/engenremap-dancepunk.html"
+    }
   ]
 }

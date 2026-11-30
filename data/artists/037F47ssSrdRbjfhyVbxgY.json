@@ -15,9 +15,44 @@
   },
   "elementId": "item128",
   "href": "https://everynoise.com/artistprofile.html?id=037F47ssSrdRbjfhyVbxgY",
-  "id": "037F47ssSrdRbjfhyVbxgY",
+  "spotifyId": "037F47ssSrdRbjfhyVbxgY",
+  "itunesId": 294227028,
   "genres": [
-    "melancholia",
-    "britishpostrock"
+    {
+      "genreName": "melancholia",
+      "positioning": {
+        "top": 13589,
+        "left": 469
+      },
+      "style": {
+        "color": "#729133",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/48a0c49f1b9535c993aa10f214ebff14a3ceaef9",
+        "title": "e.g. Low \"Lullaby\"",
+        "trackId": "1De66xUavye2fNqhCwtgyo"
+      },
+      "elementId": "item211",
+      "href": "https://everynoise.com/engenremap-melancholia.html"
+    },
+    {
+      "genreName": "british post-rock",
+      "positioning": {
+        "top": 11404,
+        "left": 275
+      },
+      "style": {
+        "color": "#7d91b5",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/941a2f1852d4c550697a15bdff97c0cc0c4559e0",
+        "title": "e.g. Maybeshewill \"He Films The Clouds Pt. 2\"",
+        "trackId": "07nYZZQT49i7yAIs3k3tOe"
+      },
+      "elementId": "item3687",
+      "href": "https://everynoise.com/engenremap-britishpostrock.html"
+    }
   ]
 }

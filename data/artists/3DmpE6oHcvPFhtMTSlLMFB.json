@@ -15,10 +15,62 @@
   },
   "elementId": "item93",
   "href": "https://everynoise.com/artistprofile.html?id=3DmpE6oHcvPFhtMTSlLMFB",
-  "id": "3DmpE6oHcvPFhtMTSlLMFB",
+  "spotifyId": "3DmpE6oHcvPFhtMTSlLMFB",
+  "itunesId": null,
   "genres": [
-    "cantautor",
-    "rumba",
-    "copla"
+    {
+      "genreName": "cantautor",
+      "positioning": {
+        "top": 13996,
+        "left": 763
+      },
+      "style": {
+        "color": "#7e900d",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cfdb3c31b1b2cf09906e6e1a6aa7dd9fd61d5ef6",
+        "title": "e.g. Pedro Guerra \"Loco\"",
+        "trackId": "4OCBvT6SZHbNVQF4i2x5HX"
+      },
+      "elementId": "item258",
+      "href": "https://everynoise.com/engenremap-cantautor.html"
+    },
+    {
+      "genreName": "rumba",
+      "positioning": {
+        "top": 12665,
+        "left": 925
+      },
+      "style": {
+        "color": "#a18336",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/eb236873e8cc1263d8a8be68c4a7845a93d788b6",
+        "title": "e.g. Los Chunguitos \"Me Quedo Contigo\"",
+        "trackId": "3ROd8cCRdRJpeh6P2zTAJk"
+      },
+      "elementId": "item627",
+      "href": "https://everynoise.com/engenremap-rumba.html"
+    },
+    {
+      "genreName": "copla",
+      "positioning": {
+        "top": 19930,
+        "left": 786
+      },
+      "style": {
+        "color": "#5a960d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/97b0658f2ed5d35210837d1f928287ce78c5ab89",
+        "title": "e.g. Marujita Diaz \"Banderita\"",
+        "trackId": "7xBi7BzxNNQRTxQ3X3Fsn6"
+      },
+      "elementId": "item2473",
+      "href": "https://everynoise.com/engenremap-copla.html"
+    }
   ]
 }

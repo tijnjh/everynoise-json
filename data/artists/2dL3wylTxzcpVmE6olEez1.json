@@ -15,9 +15,44 @@
   },
   "elementId": "item23",
   "href": "https://everynoise.com/artistprofile.html?id=2dL3wylTxzcpVmE6olEez1",
-  "id": "2dL3wylTxzcpVmE6olEez1",
+  "spotifyId": "2dL3wylTxzcpVmE6olEez1",
+  "itunesId": null,
   "genres": [
-    "experimentalfolk",
-    "ragarock"
+    {
+      "genreName": "experimental folk",
+      "positioning": {
+        "top": 16114,
+        "left": 348
+      },
+      "style": {
+        "color": "#579a74",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6026e44361cf28d7bfb3f823b7392eb4b4a3eefb",
+        "title": "e.g. Weyes Blood \"Andromeda\"",
+        "trackId": "51EMSRpNm9Rg5rGViVCczv"
+      },
+      "elementId": "item2903",
+      "href": "https://everynoise.com/engenremap-experimentalfolk.html"
+    },
+    {
+      "genreName": "raga rock",
+      "positioning": {
+        "top": 13527,
+        "left": 439
+      },
+      "style": {
+        "color": "#808876",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/28c60b385adcb6e4f0b33891ad67997fb5da7129",
+        "title": "e.g. Ananda Shankar \"Jumpin' Jack Flash\"",
+        "trackId": "6BkeuHmO4P69Ln2BSonrXi"
+      },
+      "elementId": "item5636",
+      "href": "https://everynoise.com/engenremap-ragarock.html"
+    }
   ]
 }

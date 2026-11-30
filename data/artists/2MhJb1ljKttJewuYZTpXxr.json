@@ -15,9 +15,44 @@
   },
   "elementId": "item12",
   "href": "https://everynoise.com/artistprofile.html?id=2MhJb1ljKttJewuYZTpXxr",
-  "id": "2MhJb1ljKttJewuYZTpXxr",
+  "spotifyId": "2MhJb1ljKttJewuYZTpXxr",
+  "itunesId": 271035793,
   "genres": [
-    "acappella",
-    "collegeacappella"
+    {
+      "genreName": "a cappella",
+      "positioning": {
+        "top": 13675,
+        "left": 609
+      },
+      "style": {
+        "color": "#769107",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/53ef0ab7280285de101be48bd7a0394bfea17707",
+        "title": "e.g. Tufts Beelzebubs \"Hey Juliet\"",
+        "trackId": "5sCrcqn74sRGARWDwI4llo"
+      },
+      "elementId": "item1027",
+      "href": "https://everynoise.com/engenremap-acappella.html"
+    },
+    {
+      "genreName": "college a cappella",
+      "positioning": {
+        "top": 13959,
+        "left": 528
+      },
+      "style": {
+        "color": "#7b9104",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1f3269639a08136c6428a7484c7ed8631989f50d",
+        "title": "e.g. Tufts Jackson Jills \"Misery Business\"",
+        "trackId": "5UbxvYtAW2UkIi5TZHxN9y"
+      },
+      "elementId": "item3477",
+      "href": "https://everynoise.com/engenremap-collegeacappella.html"
+    }
   ]
 }

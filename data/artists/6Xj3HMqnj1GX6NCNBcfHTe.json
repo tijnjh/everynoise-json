@@ -15,9 +15,44 @@
   },
   "elementId": "item42",
   "href": "https://everynoise.com/artistprofile.html?id=6Xj3HMqnj1GX6NCNBcfHTe",
-  "id": "6Xj3HMqnj1GX6NCNBcfHTe",
+  "spotifyId": "6Xj3HMqnj1GX6NCNBcfHTe",
+  "itunesId": null,
   "genres": [
-    "brazilianemo",
-    "brazilianhardcore"
+    {
+      "genreName": "brazilian emo",
+      "positioning": {
+        "top": 7915,
+        "left": 370
+      },
+      "style": {
+        "color": "#c37021",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d42c71d879ed2302da0980d98eba61ab5d7f22c0",
+        "title": "e.g. Polara \"Como Assim\"",
+        "trackId": "1kjvK8IvtSBpJhrm4ebQDa"
+      },
+      "elementId": "item1936",
+      "href": "https://everynoise.com/engenremap-brazilianemo.html"
+    },
+    {
+      "genreName": "brazilian hardcore",
+      "positioning": {
+        "top": 8996,
+        "left": 285
+      },
+      "style": {
+        "color": "#e9491e",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c77c0c612ae901a29919e60a5458c1c188cb3023",
+        "title": "e.g. Plastic Fire \"Respirar\"",
+        "trackId": "3wpqgAnYLq0b2YZp1cx1AU"
+      },
+      "elementId": "item3060",
+      "href": "https://everynoise.com/engenremap-brazilianhardcore.html"
+    }
   ]
 }

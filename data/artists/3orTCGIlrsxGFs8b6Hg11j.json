@@ -15,9 +15,44 @@
   },
   "elementId": "item119",
   "href": "https://everynoise.com/artistprofile.html?id=3orTCGIlrsxGFs8b6Hg11j",
-  "id": "3orTCGIlrsxGFs8b6Hg11j",
+  "spotifyId": "3orTCGIlrsxGFs8b6Hg11j",
+  "itunesId": 172503981,
   "genres": [
-    "broadway",
-    "electra"
+    {
+      "genreName": "broadway",
+      "positioning": {
+        "top": 18218,
+        "left": 521
+      },
+      "style": {
+        "color": "#50942c",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/63d19d7e59df5f8e35e75f433d4d0f58c451dfd5",
+        "title": "e.g. Christian Borle \"Hard to Be the Bard\"",
+        "trackId": "7MV1c2eclBShziAJRf3Q0Q"
+      },
+      "elementId": "item405",
+      "href": "https://everynoise.com/engenremap-broadway.html"
+    },
+    {
+      "genreName": "electra",
+      "positioning": {
+        "top": 5202,
+        "left": 885
+      },
+      "style": {
+        "color": "#999192",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3094334e7322da567442f5e3e4a42c360a18eb8b",
+        "title": "e.g. Laurel Halo \"Atlas\"",
+        "trackId": "2fRj10zHMEuzwNCGOirFmb"
+      },
+      "elementId": "item628",
+      "href": "https://everynoise.com/engenremap-electra.html"
+    }
   ]
 }

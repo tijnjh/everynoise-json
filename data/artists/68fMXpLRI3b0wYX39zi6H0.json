@@ -15,9 +15,44 @@
   },
   "elementId": "item74",
   "href": "https://everynoise.com/artistprofile.html?id=68fMXpLRI3b0wYX39zi6H0",
-  "id": "68fMXpLRI3b0wYX39zi6H0",
+  "spotifyId": "68fMXpLRI3b0wYX39zi6H0",
+  "itunesId": null,
   "genres": [
-    "danishdeathmetal",
-    "lovecraftianmetal"
+    {
+      "genreName": "danish death metal",
+      "positioning": {
+        "top": 6690,
+        "left": 149
+      },
+      "style": {
+        "color": "#e84781",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/950f66f35ca73e4d712e815dbd7f4c010906839e",
+        "title": "e.g. Illdisposed \"I Believe in Me\"",
+        "trackId": "0MFLaPIIryLx1zNOXGlPwY"
+      },
+      "elementId": "item4693",
+      "href": "https://everynoise.com/engenremap-danishdeathmetal.html"
+    },
+    {
+      "genreName": "lovecraftian metal",
+      "positioning": {
+        "top": 9094,
+        "left": 145
+      },
+      "style": {
+        "color": "#d35287",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/43858114a6dd131a9f65a1c2fc4cdae3aa3e4f29",
+        "title": "e.g. Sulphur Aeon \"Hammer From The Howling Void\"",
+        "trackId": "4UWMzooh5IDW1WzrMjq6dY"
+      },
+      "elementId": "item5094",
+      "href": "https://everynoise.com/engenremap-lovecraftianmetal.html"
+    }
   ]
 }

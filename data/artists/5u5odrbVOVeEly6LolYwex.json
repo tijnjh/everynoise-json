@@ -15,9 +15,44 @@
   },
   "elementId": "item62",
   "href": "https://everynoise.com/artistprofile.html?id=5u5odrbVOVeEly6LolYwex",
-  "id": "5u5odrbVOVeEly6LolYwex",
+  "spotifyId": "5u5odrbVOVeEly6LolYwex",
+  "itunesId": null,
   "genres": [
-    "zenonesque",
-    "psytech"
+    {
+      "genreName": "zenonesque",
+      "positioning": {
+        "top": 979,
+        "left": 1202
+      },
+      "style": {
+        "color": "#b191c1",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7d4a0d15cd1b0bea9ffbfc2e3fb24c00d2d4b543",
+        "title": "e.g. SourOne \"Haptic Drift\"",
+        "trackId": "3NI6qNoGMBe3OdjKXZ1CBy"
+      },
+      "elementId": "item4711",
+      "href": "https://everynoise.com/engenremap-zenonesque.html"
+    },
+    {
+      "genreName": "psytech",
+      "positioning": {
+        "top": 524,
+        "left": 1340
+      },
+      "style": {
+        "color": "#ad94d0",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b1cf0acd2333bd5688e0f94cb658a00b2929aea9",
+        "title": "e.g. Ben Rama \"The 5th World - Trilingo Remix\"",
+        "trackId": "4xSt8djy5zyb4dFzrZv1lR"
+      },
+      "elementId": "item4990",
+      "href": "https://everynoise.com/engenremap-psytech.html"
+    }
   ]
 }

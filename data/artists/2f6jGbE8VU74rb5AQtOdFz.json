@@ -15,11 +15,80 @@
   },
   "elementId": "item105",
   "href": "https://everynoise.com/artistprofile.html?id=2f6jGbE8VU74rb5AQtOdFz",
-  "id": "2f6jGbE8VU74rb5AQtOdFz",
+  "spotifyId": "2f6jGbE8VU74rb5AQtOdFz",
+  "itunesId": null,
   "genres": [
-    "deephouse",
-    "discohouse",
-    "vocalhouse",
-    "tribalhouse"
+    {
+      "genreName": "deep house",
+      "positioning": {
+        "top": 1121,
+        "left": 1226
+      },
+      "style": {
+        "color": "#bb8480",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bb78c73622dde03a395fdf42db71fc61a59fe1cc",
+        "title": "e.g. Kerri Chandler \"You Are In My System - Faster Horses Sport Mix\"",
+        "trackId": "4cxpgHXbVh4sGwb1C7TAG2"
+      },
+      "elementId": "item479",
+      "href": "https://everynoise.com/engenremap-deephouse.html"
+    },
+    {
+      "genreName": "disco house",
+      "positioning": {
+        "top": 1121,
+        "left": 1112
+      },
+      "style": {
+        "color": "#cc795d",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9c99487aeafe63788bdf8a698aa872419e13d56e",
+        "title": "e.g. The Shapeshifters \"Lola's Theme - Radio Edit\"",
+        "trackId": "2SCP5oOX5OSp5RT83h2rs0"
+      },
+      "elementId": "item706",
+      "href": "https://everynoise.com/engenremap-discohouse.html"
+    },
+    {
+      "genreName": "vocal house",
+      "positioning": {
+        "top": 1170,
+        "left": 1101
+      },
+      "style": {
+        "color": "#c77c5d",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/154e5416c913491a1fbb6f5ba1573253da1764ed",
+        "title": "e.g. David Morales \"Needin' U (I Needed U) - Radio Mix\"",
+        "trackId": "7GCdYWykXhqB91Wnnjvqhu"
+      },
+      "elementId": "item915",
+      "href": "https://everynoise.com/engenremap-vocalhouse.html"
+    },
+    {
+      "genreName": "tribal house",
+      "positioning": {
+        "top": 865,
+        "left": 1184
+      },
+      "style": {
+        "color": "#c97c8d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3d687318d44b3de6e1618ba24a392c1c78913fa6",
+        "title": "e.g. Victor Calderone \"Chemical - Intro Mix\"",
+        "trackId": "469L7W3FObqqgkIcnxJpG2"
+      },
+      "elementId": "item1982",
+      "href": "https://everynoise.com/engenremap-tribalhouse.html"
+    }
   ]
 }

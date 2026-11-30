@@ -15,10 +15,62 @@
   },
   "elementId": "item82",
   "href": "https://everynoise.com/artistprofile.html?id=6p9u5nxhdnknLPuuT3PqFq",
-  "id": "6p9u5nxhdnknLPuuT3PqFq",
+  "spotifyId": "6p9u5nxhdnknLPuuT3PqFq",
+  "itunesId": 360701118,
   "genres": [
-    "djent",
-    "symphonicdeathcore",
-    "brutaldeathcore"
+    {
+      "genreName": "djent",
+      "positioning": {
+        "top": 5602,
+        "left": 232
+      },
+      "style": {
+        "color": "#da5c68",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5841015c4b3b3c246af99d1082f8e31c9e525838",
+        "title": "e.g. Uneven Structure \"Delusions of Grandeur\"",
+        "trackId": "1MWkY3WaCq0QppyfBqTEeH"
+      },
+      "elementId": "item1077",
+      "href": "https://everynoise.com/engenremap-djent.html"
+    },
+    {
+      "genreName": "symphonic deathcore",
+      "positioning": {
+        "top": 6015,
+        "left": 143
+      },
+      "style": {
+        "color": "#e54c61",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bf97cfa3e9e0ffedd82a0e30b0c1a40b2f40f6fa",
+        "title": "e.g. The Archaic Epidemic \"Annihilation\"",
+        "trackId": "7qiiu5rVxsJ8in8MsRt6rd"
+      },
+      "elementId": "item1752",
+      "href": "https://everynoise.com/engenremap-symphonicdeathcore.html"
+    },
+    {
+      "genreName": "brutal deathcore",
+      "positioning": {
+        "top": 7408,
+        "left": 176
+      },
+      "style": {
+        "color": "#e64568",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4f7039aecc471a2dc3e12748d02035294f1a438b",
+        "title": "e.g. Aversions Crown \"Erebus\"",
+        "trackId": "0ymSV3rbBr6jfNl44twiOb"
+      },
+      "elementId": "item2641",
+      "href": "https://everynoise.com/engenremap-brutaldeathcore.html"
+    }
   ]
 }

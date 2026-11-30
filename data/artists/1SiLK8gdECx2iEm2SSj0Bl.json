@@ -15,9 +15,44 @@
   },
   "elementId": "item107",
   "href": "https://everynoise.com/artistprofile.html?id=1SiLK8gdECx2iEm2SSj0Bl",
-  "id": "1SiLK8gdECx2iEm2SSj0Bl",
+  "spotifyId": "1SiLK8gdECx2iEm2SSj0Bl",
+  "itunesId": null,
   "genres": [
-    "urbanolatino",
-    "urbanochileno"
+    {
+      "genreName": "urbano latino",
+      "positioning": {
+        "top": 3456,
+        "left": 1170
+      },
+      "style": {
+        "color": "#bd9002",
+        "fontSize": "136%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/486bdd86843f0ac2f401859e84ba9b5472d115cb",
+        "title": "e.g. Darell \"Lollipop\"",
+        "trackId": "3cDyocF0Ibdfs1SFQk5cLZ"
+      },
+      "elementId": "item4",
+      "href": "https://everynoise.com/engenremap-urbanolatino.html"
+    },
+    {
+      "genreName": "urbano chileno",
+      "positioning": {
+        "top": 5387,
+        "left": 1137
+      },
+      "style": {
+        "color": "#a69503",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/be33f16fd42dbecc2a2f984c9bff293d51f32333",
+        "title": "e.g. King Savagge \"2 Hielos\"",
+        "trackId": "5Q9WL6KjOioqfqJdX2W72I"
+      },
+      "elementId": "item272",
+      "href": "https://everynoise.com/engenremap-urbanochileno.html"
+    }
   ]
 }

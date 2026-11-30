@@ -15,9 +15,44 @@
   },
   "elementId": "item31",
   "href": "https://everynoise.com/artistprofile.html?id=3MZyFsSpsyKiEUhh1Xm4R9",
-  "id": "3MZyFsSpsyKiEUhh1Xm4R9",
+  "spotifyId": "3MZyFsSpsyKiEUhh1Xm4R9",
+  "itunesId": null,
   "genres": [
-    "newwaveofosdm",
-    "norwegiandeathmetal"
+    {
+      "genreName": "new wave of osdm",
+      "positioning": {
+        "top": 11076,
+        "left": 78
+      },
+      "style": {
+        "color": "#e23fb0",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/243456ddff307509b85d6955ae18962df1b1b62a",
+        "title": "e.g. Undergang \"Efter obduktionen\"",
+        "trackId": "35lgcjprv8qpvggT6hi9ql"
+      },
+      "elementId": "item4278",
+      "href": "https://everynoise.com/engenremap-newwaveofosdm.html"
+    },
+    {
+      "genreName": "norwegian death metal",
+      "positioning": {
+        "top": 10086,
+        "left": 108
+      },
+      "style": {
+        "color": "#e6367e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cbd2b961f1171aa3fc2a2335b5f60f8c17907b70",
+        "title": "e.g. Darkthrone \"Transilvanian Hunger - Studio\"",
+        "trackId": "2JIRtFAIUkd86PQD12Hm7r"
+      },
+      "elementId": "item4492",
+      "href": "https://everynoise.com/engenremap-norwegiandeathmetal.html"
+    }
   ]
 }

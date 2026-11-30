@@ -15,9 +15,44 @@
   },
   "elementId": "item106",
   "href": "https://everynoise.com/artistprofile.html?id=2aLsVwoR5tiFluiCOETBhg",
-  "id": "2aLsVwoR5tiFluiCOETBhg",
+  "spotifyId": "2aLsVwoR5tiFluiCOETBhg",
+  "itunesId": null,
   "genres": [
-    "blackenedhardcore",
-    "sludgecore"
+    {
+      "genreName": "blackened hardcore",
+      "positioning": {
+        "top": 9843,
+        "left": 88
+      },
+      "style": {
+        "color": "#d74c8b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ac4d4556d0fc355a7aaf6a6994217ce06e47e6c0",
+        "title": "e.g. Svalbard \"Faking It\"",
+        "trackId": "4yRqoKU4KlQIYlVFP4MiuJ"
+      },
+      "elementId": "item4890",
+      "href": "https://everynoise.com/engenremap-blackenedhardcore.html"
+    },
+    {
+      "genreName": "sludgecore",
+      "positioning": {
+        "top": 10831,
+        "left": 95
+      },
+      "style": {
+        "color": "#d24f88",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/51ddd3ba75a2273584d4afe07350e828b0a8c3e3",
+        "title": "e.g. Cult Leader \"to: Achlys\"",
+        "trackId": "4SuMs8JHla5ClmNU8ZIfNV"
+      },
+      "elementId": "item5052",
+      "href": "https://everynoise.com/engenremap-sludgecore.html"
+    }
   ]
 }

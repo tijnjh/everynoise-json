@@ -15,9 +15,44 @@
   },
   "elementId": "item98",
   "href": "https://everynoise.com/artistprofile.html?id=1muL136hj1wBoytN6ssaYG",
-  "id": "1muL136hj1wBoytN6ssaYG",
+  "spotifyId": "1muL136hj1wBoytN6ssaYG",
+  "itunesId": null,
   "genres": [
-    "romantico",
-    "panpipe"
+    {
+      "genreName": "romantico",
+      "positioning": {
+        "top": 15132,
+        "left": 971
+      },
+      "style": {
+        "color": "#44aabd",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3fcdaf78801d51dd7f8f6878d34f53f5c62d6635",
+        "title": "e.g. François Gilbert \"Sigamos Pecando\"",
+        "trackId": "2zPJiZNdo5TqajLpZmpu1A"
+      },
+      "elementId": "item1339",
+      "href": "https://everynoise.com/engenremap-romantico.html"
+    },
+    {
+      "genreName": "panpipe",
+      "positioning": {
+        "top": 13010,
+        "left": 556
+      },
+      "style": {
+        "color": "#67a26f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/aa45a1c31ca588b6449c3bd080e0a38efa7b472a",
+        "title": "e.g. Orchestra Panpipes Gold \"Take My Breath Away\"",
+        "trackId": "1GhlhNeMNAFdUfAFj7NHXQ"
+      },
+      "elementId": "item3918",
+      "href": "https://everynoise.com/engenremap-panpipe.html"
+    }
   ]
 }

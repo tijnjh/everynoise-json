@@ -15,9 +15,44 @@
   },
   "elementId": "item41",
   "href": "https://everynoise.com/artistprofile.html?id=6veTV9sF06FBf2KN0xAdvo",
-  "id": "6veTV9sF06FBf2KN0xAdvo",
+  "spotifyId": "6veTV9sF06FBf2KN0xAdvo",
+  "itunesId": null,
   "genres": [
-    "newrave",
-    "brightonindie"
+    {
+      "genreName": "new rave",
+      "positioning": {
+        "top": 2688,
+        "left": 815
+      },
+      "style": {
+        "color": "#bc7d44",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/632037798d8c706947c37b51757671d363ceb7c7",
+        "title": "e.g. Klaxons \"Golden Skans\"",
+        "trackId": "6BqWhxll86CGGE6WxgdRqG"
+      },
+      "elementId": "item466",
+      "href": "https://everynoise.com/engenremap-newrave.html"
+    },
+    {
+      "genreName": "brighton indie",
+      "positioning": {
+        "top": 8137,
+        "left": 454
+      },
+      "style": {
+        "color": "#aa7d34",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0ba10cdcb1c731e63c21bae107d3e31c0e61169d",
+        "title": "e.g. Tigercub \"Play My Favourite Song\"",
+        "trackId": "4fNlUk5SjD5bltAlOZDCSC"
+      },
+      "elementId": "item937",
+      "href": "https://everynoise.com/engenremap-brightonindie.html"
+    }
   ]
 }

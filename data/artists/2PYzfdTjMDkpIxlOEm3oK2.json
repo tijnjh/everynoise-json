@@ -15,9 +15,44 @@
   },
   "elementId": "item61",
   "href": "https://everynoise.com/artistprofile.html?id=2PYzfdTjMDkpIxlOEm3oK2",
-  "id": "2PYzfdTjMDkpIxlOEm3oK2",
+  "spotifyId": "2PYzfdTjMDkpIxlOEm3oK2",
+  "itunesId": null,
   "genres": [
-    "vaporsoul",
-    "brightonindie"
+    {
+      "genreName": "vapor soul",
+      "positioning": {
+        "top": 6556,
+        "left": 772
+      },
+      "style": {
+        "color": "#94932d",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/51a944a14aee64518a511c8aa5f3fc26eb706dad",
+        "title": "e.g. mAsis \"Make Me Higher\"",
+        "trackId": "3E26vTRQEnQ02cnPEJpOJ1"
+      },
+      "elementId": "item874",
+      "href": "https://everynoise.com/engenremap-vaporsoul.html"
+    },
+    {
+      "genreName": "brighton indie",
+      "positioning": {
+        "top": 8137,
+        "left": 454
+      },
+      "style": {
+        "color": "#aa7d34",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0ba10cdcb1c731e63c21bae107d3e31c0e61169d",
+        "title": "e.g. Tigercub \"Play My Favourite Song\"",
+        "trackId": "4fNlUk5SjD5bltAlOZDCSC"
+      },
+      "elementId": "item937",
+      "href": "https://everynoise.com/engenremap-brightonindie.html"
+    }
   ]
 }

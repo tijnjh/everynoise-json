@@ -15,9 +15,44 @@
   },
   "elementId": "item71",
   "href": "https://everynoise.com/artistprofile.html?id=57LkmRYAzvaq7lt1JI6oZb",
-  "id": "57LkmRYAzvaq7lt1JI6oZb",
+  "spotifyId": "57LkmRYAzvaq7lt1JI6oZb",
+  "itunesId": null,
   "genres": [
-    "ecmstylejazz",
-    "jazzquartet"
+    {
+      "genreName": "ecm-style jazz",
+      "positioning": {
+        "top": 18995,
+        "left": 593
+      },
+      "style": {
+        "color": "#3f9a9d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/825a66bbc4981b589c6a54d72730eb4efb3d3047",
+        "title": "e.g. Ralph Towner \"Father Time\"",
+        "trackId": "4GuzBvxkGq1MHaeYVWO7dL"
+      },
+      "elementId": "item1859",
+      "href": "https://everynoise.com/engenremap-ecmstylejazz.html"
+    },
+    {
+      "genreName": "jazz quartet",
+      "positioning": {
+        "top": 18644,
+        "left": 883
+      },
+      "style": {
+        "color": "#4a9a56",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/803866951c20a5780dfd9fbc43ba3db4702789bc",
+        "title": "e.g. Charlie Parker Quartet \"Laird Baird\"",
+        "trackId": "3vwLF3EZd4LqUqZe8K1C0c"
+      },
+      "elementId": "item1957",
+      "href": "https://everynoise.com/engenremap-jazzquartet.html"
+    }
   ]
 }

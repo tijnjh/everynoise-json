@@ -15,9 +15,44 @@
   },
   "elementId": "item22",
   "href": "https://everynoise.com/artistprofile.html?id=4wLng1JS1GSvps2dPloyzf",
-  "id": "4wLng1JS1GSvps2dPloyzf",
+  "spotifyId": "4wLng1JS1GSvps2dPloyzf",
+  "itunesId": null,
   "genres": [
-    "ambientpop",
-    "darkambient"
+    {
+      "genreName": "ambient pop",
+      "positioning": {
+        "top": 13335,
+        "left": 358
+      },
+      "style": {
+        "color": "#669590",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/abade2f5924c8a98e09defdcada49e20dda6981b",
+        "title": "e.g. Rain Tree Crow \"Blackwater - Remastered 2003\"",
+        "trackId": "7niezp6Y3ArlH4yypQ6sul"
+      },
+      "elementId": "item450",
+      "href": "https://everynoise.com/engenremap-ambientpop.html"
+    },
+    {
+      "genreName": "dark ambient",
+      "positioning": {
+        "top": 13796,
+        "left": 260
+      },
+      "style": {
+        "color": "#677cbb",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/753dc7dac314ebe05afa2aabfe69a3fda3dcccf6",
+        "title": "e.g. Sinke Dûs \"That Which Lies Beyond\"",
+        "trackId": "25Dy49um1MbZVN96c1dS6m"
+      },
+      "elementId": "item4557",
+      "href": "https://everynoise.com/engenremap-darkambient.html"
+    }
   ]
 }

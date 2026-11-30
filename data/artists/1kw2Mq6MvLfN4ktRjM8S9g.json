@@ -15,9 +15,44 @@
   },
   "elementId": "item48",
   "href": "https://everynoise.com/artistprofile.html?id=1kw2Mq6MvLfN4ktRjM8S9g",
-  "id": "1kw2Mq6MvLfN4ktRjM8S9g",
+  "spotifyId": "1kw2Mq6MvLfN4ktRjM8S9g",
+  "itunesId": 300501493,
   "genres": [
-    "pinoytraditional",
-    "gong"
+    {
+      "genreName": "pinoy traditional",
+      "positioning": {
+        "top": 14378,
+        "left": 901
+      },
+      "style": {
+        "color": "#7c8c71",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8ce4de531f7322591a23725d7058dcd1c025ce2b",
+        "title": "e.g. Grace Nono \"Anungan\"",
+        "trackId": "5cB03JToZEFPM6qN5ecWee"
+      },
+      "elementId": "item5651",
+      "href": "https://everynoise.com/engenremap-pinoytraditional.html"
+    },
+    {
+      "genreName": "gong",
+      "positioning": {
+        "top": 18147,
+        "left": 826
+      },
+      "style": {
+        "color": "#75939c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/29ea2fd8c32382ce177c4818e1c4cfdb1b9a0af7",
+        "title": "e.g. Gong Gunung Sari \"Galang Kangin\"",
+        "trackId": "6cstGFtvr32MNiv15foFlF"
+      },
+      "elementId": "item5932",
+      "href": "https://everynoise.com/engenremap-gong.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item194",
   "href": "https://everynoise.com/artistprofile.html?id=7tU8Qiy4mZHZeOLD6aK3jL",
-  "id": "7tU8Qiy4mZHZeOLD6aK3jL",
+  "spotifyId": "7tU8Qiy4mZHZeOLD6aK3jL",
+  "itunesId": null,
   "genres": [
-    "iskelma",
-    "classicfinnishrock"
+    {
+      "genreName": "iskelma",
+      "positioning": {
+        "top": 9611,
+        "left": 674
+      },
+      "style": {
+        "color": "#968a04",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4fb445d3bd8dfceb77b37c93522f70c030bc7eb5",
+        "title": "e.g. Anne Mattila \"Asfalttiviidakko\"",
+        "trackId": "37azAJKE5UT79amuLveJv3"
+      },
+      "elementId": "item1114",
+      "href": "https://everynoise.com/engenremap-iskelma.html"
+    },
+    {
+      "genreName": "classic finnish rock",
+      "positioning": {
+        "top": 12265,
+        "left": 686
+      },
+      "style": {
+        "color": "#988016",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f5584bb62e448fa2d14b6c74754efa2b7787ebed",
+        "title": "e.g. Blues Section \"Hey Hey Hey\"",
+        "trackId": "7tyq970eIOMQvLEyjD98w9"
+      },
+      "elementId": "item2914",
+      "href": "https://everynoise.com/engenremap-classicfinnishrock.html"
+    }
   ]
 }

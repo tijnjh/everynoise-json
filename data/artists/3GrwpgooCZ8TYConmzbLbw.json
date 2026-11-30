@@ -15,9 +15,44 @@
   },
   "elementId": "item51",
   "href": "https://everynoise.com/artistprofile.html?id=3GrwpgooCZ8TYConmzbLbw",
-  "id": "3GrwpgooCZ8TYConmzbLbw",
+  "spotifyId": "3GrwpgooCZ8TYConmzbLbw",
+  "itunesId": null,
   "genres": [
-    "rhodeislandindie",
-    "streetband"
+    {
+      "genreName": "rhode island indie",
+      "positioning": {
+        "top": 10868,
+        "left": 460
+      },
+      "style": {
+        "color": "#ab7443",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/415b2839b42226da3bc91b2ea358d2ba76708cd9",
+        "title": "e.g. Brown Bird \"Fingers To The Bone\"",
+        "trackId": "5g3vDbjW1S08XRb2AZ1rkV"
+      },
+      "elementId": "item3249",
+      "href": "https://everynoise.com/engenremap-rhodeislandindie.html"
+    },
+    {
+      "genreName": "street band",
+      "positioning": {
+        "top": 11218,
+        "left": 851
+      },
+      "style": {
+        "color": "#a8785e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/82a27a64a781d01f43c6c1d49a43c884c2f8da65",
+        "title": "e.g. Youngblood Brass Band \"Brooklyn\"",
+        "trackId": "7aNwURnV4t19bPQM4mvpLY"
+      },
+      "elementId": "item4486",
+      "href": "https://everynoise.com/engenremap-streetband.html"
+    }
   ]
 }

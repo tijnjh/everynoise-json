@@ -15,9 +15,44 @@
   },
   "elementId": "item227",
   "href": "https://everynoise.com/artistprofile.html?id=0I7UnRLIdCD310ZBgeuqh5",
-  "id": "0I7UnRLIdCD310ZBgeuqh5",
+  "spotifyId": "0I7UnRLIdCD310ZBgeuqh5",
+  "itunesId": null,
   "genres": [
-    "singersongwriter",
-    "countryrock"
+    {
+      "genreName": "singer-songwriter",
+      "positioning": {
+        "top": 14451,
+        "left": 670
+      },
+      "style": {
+        "color": "#7b8813",
+        "fontSize": "116%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6a17ed2e1ee8d45a933c4a86dd268ba8f12299a4",
+        "title": "e.g. Paul Simon \"You Can Call Me Al\"",
+        "trackId": "0qxYx4F3vm1AOnfux6dDxP"
+      },
+      "elementId": "item48",
+      "href": "https://everynoise.com/engenremap-singersongwriter.html"
+    },
+    {
+      "genreName": "country rock",
+      "positioning": {
+        "top": 13862,
+        "left": 680
+      },
+      "style": {
+        "color": "#878213",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/13d49e04b9b549cf258c142773f90c2e457dd392",
+        "title": "e.g. Pure Prairie League \"Amie - Remastered January 1992\"",
+        "trackId": "0jxcw9bsXmHbPUSZqscNai"
+      },
+      "elementId": "item142",
+      "href": "https://everynoise.com/engenremap-countryrock.html"
+    }
   ]
 }

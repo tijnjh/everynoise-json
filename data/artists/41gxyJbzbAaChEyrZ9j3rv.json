@@ -15,9 +15,44 @@
   },
   "elementId": "item37",
   "href": "https://everynoise.com/artistprofile.html?id=41gxyJbzbAaChEyrZ9j3rv",
-  "id": "41gxyJbzbAaChEyrZ9j3rv",
+  "spotifyId": "41gxyJbzbAaChEyrZ9j3rv",
+  "itunesId": null,
   "genres": [
-    "electra",
-    "montrealindie"
+    {
+      "genreName": "electra",
+      "positioning": {
+        "top": 5202,
+        "left": 885
+      },
+      "style": {
+        "color": "#999192",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3094334e7322da567442f5e3e4a42c360a18eb8b",
+        "title": "e.g. Laurel Halo \"Atlas\"",
+        "trackId": "2fRj10zHMEuzwNCGOirFmb"
+      },
+      "elementId": "item628",
+      "href": "https://everynoise.com/engenremap-electra.html"
+    },
+    {
+      "genreName": "montreal indie",
+      "positioning": {
+        "top": 9776,
+        "left": 646
+      },
+      "style": {
+        "color": "#8b8d4c",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6f42d02b060c72f3cc7847d73f4d86355fa0a793",
+        "title": "e.g. Laurence-Anne \"Polymorphe\"",
+        "trackId": "2A8mCfjcGkxaAqnSEhCkwJ"
+      },
+      "elementId": "item2200",
+      "href": "https://everynoise.com/engenremap-montrealindie.html"
+    }
   ]
 }

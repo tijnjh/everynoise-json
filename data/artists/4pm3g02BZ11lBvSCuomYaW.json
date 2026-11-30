@@ -15,9 +15,44 @@
   },
   "elementId": "item42",
   "href": "https://everynoise.com/artistprofile.html?id=4pm3g02BZ11lBvSCuomYaW",
-  "id": "4pm3g02BZ11lBvSCuomYaW",
+  "spotifyId": "4pm3g02BZ11lBvSCuomYaW",
+  "itunesId": 20544352,
   "genres": [
-    "brillbuildingpop",
-    "swamppop"
+    {
+      "genreName": "brill building pop",
+      "positioning": {
+        "top": 15759,
+        "left": 521
+      },
+      "style": {
+        "color": "#788409",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/68449cfb19db04a6cac4503192904fe73036e9ed",
+        "title": "e.g. The Chiffons \"One Fine Day\"",
+        "trackId": "6vcG9EgeqJUSmmF65lxUm6"
+      },
+      "elementId": "item784",
+      "href": "https://everynoise.com/engenremap-brillbuildingpop.html"
+    },
+    {
+      "genreName": "swamp pop",
+      "positioning": {
+        "top": 13801,
+        "left": 804
+      },
+      "style": {
+        "color": "#828c20",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3e0141fca63eeb9d744ca255dde2334bb7760b93",
+        "title": "e.g. Warren Storm \"(The Freeze) If You Don't Want Me To\"",
+        "trackId": "42EHTksKWCzRCot9aUrcs8"
+      },
+      "elementId": "item3143",
+      "href": "https://everynoise.com/engenremap-swamppop.html"
+    }
   ]
 }

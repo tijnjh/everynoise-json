@@ -15,12 +15,98 @@
   },
   "elementId": "item261",
   "href": "https://everynoise.com/artistprofile.html?id=3ttzOzBpRWRBzhn6thqhdT",
-  "id": "3ttzOzBpRWRBzhn6thqhdT",
+  "spotifyId": "3ttzOzBpRWRBzhn6thqhdT",
+  "itunesId": null,
   "genres": [
-    "filmi",
-    "punjabipop",
-    "sufi",
-    "classicbhangra",
-    "classicpunjabipop"
+    {
+      "genreName": "filmi",
+      "positioning": {
+        "top": 15070,
+        "left": 772
+      },
+      "style": {
+        "color": "#8b8719",
+        "fontSize": "124%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2fae1d6e0e7a0c6ffdeb22472b8df6ddc9cef296",
+        "title": "e.g. Kavita Krishnamurthy \"Koi Mil Gaya\"",
+        "trackId": "5L9fLNHSj5SuGvJRljdWJb"
+      },
+      "elementId": "item15",
+      "href": "https://everynoise.com/engenremap-filmi.html"
+    },
+    {
+      "genreName": "punjabi pop",
+      "positioning": {
+        "top": 10481,
+        "left": 1005
+      },
+      "style": {
+        "color": "#bd8405",
+        "fontSize": "113%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/93cc3918af0eb3406033007cb17425c11c232df7",
+        "title": "e.g. Jordan Sandhu \"Tareefan\"",
+        "trackId": "4hYKmQvLi2yaFAd7Kx07Vp"
+      },
+      "elementId": "item84",
+      "href": "https://everynoise.com/engenremap-punjabipop.html"
+    },
+    {
+      "genreName": "sufi",
+      "positioning": {
+        "top": 12872,
+        "left": 731
+      },
+      "style": {
+        "color": "#9b8010",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/723158708c1b681c5c7e13df9a6e067d0eb1c5b5",
+        "title": "e.g. Abida Parveen \"Chaap Tilak\"",
+        "trackId": "2mVqfKbKGmxVXlVswhlI5T"
+      },
+      "elementId": "item416",
+      "href": "https://everynoise.com/engenremap-sufi.html"
+    },
+    {
+      "genreName": "classic bhangra",
+      "positioning": {
+        "top": 8728,
+        "left": 980
+      },
+      "style": {
+        "color": "#bf7413",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0af8d6bebaf868eaa0b2e45a2ba6ad4f0fd54114",
+        "title": "e.g. Balwinder Safri \"O Chan Mere Makhna\"",
+        "trackId": "3BwIB1htsJYLioczh5ogwD"
+      },
+      "elementId": "item2220",
+      "href": "https://everynoise.com/engenremap-classicbhangra.html"
+    },
+    {
+      "genreName": "classic punjabi pop",
+      "positioning": {
+        "top": 13059,
+        "left": 988
+      },
+      "style": {
+        "color": "#ba7609",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2ea5ce0f869a9184e680a25ee934e343bc99555b",
+        "title": "e.g. Harbhajan Shera \"Gori Gori Veeni\"",
+        "trackId": "22kmobuOUpMo03rsPa9lll"
+      },
+      "elementId": "item2254",
+      "href": "https://everynoise.com/engenremap-classicpunjabipop.html"
+    }
   ]
 }

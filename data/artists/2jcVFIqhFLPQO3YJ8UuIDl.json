@@ -15,9 +15,44 @@
   },
   "elementId": "item104",
   "href": "https://everynoise.com/artistprofile.html?id=2jcVFIqhFLPQO3YJ8UuIDl",
-  "id": "2jcVFIqhFLPQO3YJ8UuIDl",
+  "spotifyId": "2jcVFIqhFLPQO3YJ8UuIDl",
+  "itunesId": null,
   "genres": [
-    "hardgroove",
-    "japanesetechno"
+    {
+      "genreName": "hardgroove",
+      "positioning": {
+        "top": 801,
+        "left": 1240
+      },
+      "style": {
+        "color": "#d383d9",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b80f2fc56c584117fb0a13cc0d1c75c0930f92a0",
+        "title": "e.g. Nicolas Vogler \"Warehouse Jazz\"",
+        "trackId": "7qp2NFrzqmarNPDK6YvMMI"
+      },
+      "elementId": "item3708",
+      "href": "https://everynoise.com/engenremap-hardgroove.html"
+    },
+    {
+      "genreName": "japanese techno",
+      "positioning": {
+        "top": 1355,
+        "left": 1141
+      },
+      "style": {
+        "color": "#b988c6",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/227c8ee62fd2ccd842b6c7924dafc3982a9a43c9",
+        "title": "e.g. Denki Groove \"MAN HUMAN(DEVILMAN crybaby Ver.)\"",
+        "trackId": "4lYBePQ9GrpuOmNB3QhSmm"
+      },
+      "elementId": "item4811",
+      "href": "https://everynoise.com/engenremap-japanesetechno.html"
+    }
   ]
 }

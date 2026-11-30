@@ -15,9 +15,44 @@
   },
   "elementId": "item57",
   "href": "https://everynoise.com/artistprofile.html?id=5JJiXZZQG5xbV8rWmsOle9",
-  "id": "5JJiXZZQG5xbV8rWmsOle9",
+  "spotifyId": "5JJiXZZQG5xbV8rWmsOle9",
+  "itunesId": null,
   "genres": [
-    "neoclassicalmetal",
-    "shred"
+    {
+      "genreName": "neo classical metal",
+      "positioning": {
+        "top": 7608,
+        "left": 225
+      },
+      "style": {
+        "color": "#cc623c",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/76b89d7a0188361006ed828a3667a3b1976cd2cf",
+        "title": "e.g. Vinnie Moore \"The Maze\"",
+        "trackId": "4scAsdd1L0LONlyYdusyR0"
+      },
+      "elementId": "item1745",
+      "href": "https://everynoise.com/engenremap-neoclassicalmetal.html"
+    },
+    {
+      "genreName": "shred",
+      "positioning": {
+        "top": 7322,
+        "left": 327
+      },
+      "style": {
+        "color": "#be6b91",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2fdb99be4ee2a5a9b9958351f1bc093bc82b4012",
+        "title": "e.g. Michael Lee Firkins \"Rain in the Tunnel\"",
+        "trackId": "6fEKbXoC0Q2cppCEYHbUZ7"
+      },
+      "elementId": "item2059",
+      "href": "https://everynoise.com/engenremap-shred.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item84",
   "href": "https://everynoise.com/artistprofile.html?id=0AIQ2oURQS40MvswxREOCq",
-  "id": "0AIQ2oURQS40MvswxREOCq",
+  "spotifyId": "0AIQ2oURQS40MvswxREOCq",
+  "itunesId": null,
   "genres": [
-    "germanblackmetal",
-    "braziliandeathmetal"
+    {
+      "genreName": "german black metal",
+      "positioning": {
+        "top": 10122,
+        "left": 73
+      },
+      "style": {
+        "color": "#c94a80",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/49dd168dd5f859b2c28e81e139b4c3828d741242",
+        "title": "e.g. Totenwache \"Urteil: Niedergang\"",
+        "trackId": "5qG6pdOeRyYhLwkbL7OWkE"
+      },
+      "elementId": "item3928",
+      "href": "https://everynoise.com/engenremap-germanblackmetal.html"
+    },
+    {
+      "genreName": "brazilian death metal",
+      "positioning": {
+        "top": 10733,
+        "left": 165
+      },
+      "style": {
+        "color": "#e93967",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ed4dbeeb769027b4afb0147df0df57a1e21af257",
+        "title": "e.g. Funeratus \"Accept the Death\"",
+        "trackId": "5hKKI9omQWQoO767XnXN8L"
+      },
+      "elementId": "item4630",
+      "href": "https://everynoise.com/engenremap-braziliandeathmetal.html"
+    }
   ]
 }

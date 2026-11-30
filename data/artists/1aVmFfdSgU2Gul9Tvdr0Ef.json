@@ -15,9 +15,44 @@
   },
   "elementId": "item26",
   "href": "https://everynoise.com/artistprofile.html?id=1aVmFfdSgU2Gul9Tvdr0Ef",
-  "id": "1aVmFfdSgU2Gul9Tvdr0Ef",
+  "spotifyId": "1aVmFfdSgU2Gul9Tvdr0Ef",
+  "itunesId": null,
   "genres": [
-    "classicalguitar",
-    "spanishclassical"
+    {
+      "genreName": "classical guitar",
+      "positioning": {
+        "top": 21946,
+        "left": 866
+      },
+      "style": {
+        "color": "#20acd0",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cf6bf593f1e19427f785571ca08c55dc15b3e5c3",
+        "title": "e.g. Lorenzo Micheli \"Romanza\"",
+        "trackId": "1ezqle0CLSBPjjZcjKhFuh"
+      },
+      "elementId": "item2729",
+      "href": "https://everynoise.com/engenremap-classicalguitar.html"
+    },
+    {
+      "genreName": "spanish classical",
+      "positioning": {
+        "top": 22092,
+        "left": 609
+      },
+      "style": {
+        "color": "#1ea6b1",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a7c73c803c0777c91cc5bb13cf59b9607e40c570",
+        "title": "e.g. Enrique Granados \"Oriental (Arr. for Harp & Guitar)\"",
+        "trackId": "5EpLuF3594qnpqeIfvJ9yH"
+      },
+      "elementId": "item2813",
+      "href": "https://everynoise.com/engenremap-spanishclassical.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item82",
   "href": "https://everynoise.com/artistprofile.html?id=5wa2uCAfwySNkiWLr2xg3a",
-  "id": "5wa2uCAfwySNkiWLr2xg3a",
+  "spotifyId": "5wa2uCAfwySNkiWLr2xg3a",
+  "itunesId": 80089925,
   "genres": [
-    "modernhardrock",
-    "seattleindie"
+    {
+      "genreName": "modern hard rock",
+      "positioning": {
+        "top": 6038,
+        "left": 281
+      },
+      "style": {
+        "color": "#d36511",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ffbe5edee400bebd26371b8b3e7d551fad618c05",
+        "title": "e.g. Wayward Sons \"Until the End\"",
+        "trackId": "1sGZXEaPsQh6haktBQgHzT"
+      },
+      "elementId": "item840",
+      "href": "https://everynoise.com/engenremap-modernhardrock.html"
+    },
+    {
+      "genreName": "seattle indie",
+      "positioning": {
+        "top": 9688,
+        "left": 469
+      },
+      "style": {
+        "color": "#9e8433",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e80d2c5e3e8035ea3532db3d2fdb1413504763f5",
+        "title": "e.g. The Black Tones \"Ghetto Spaceship\"",
+        "trackId": "6mKjP3dieubimPW0tniZK7"
+      },
+      "elementId": "item914",
+      "href": "https://everynoise.com/engenremap-seattleindie.html"
+    }
   ]
 }

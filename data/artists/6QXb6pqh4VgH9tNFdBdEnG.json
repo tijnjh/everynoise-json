@@ -15,9 +15,44 @@
   },
   "elementId": "item203",
   "href": "https://everynoise.com/artistprofile.html?id=6QXb6pqh4VgH9tNFdBdEnG",
-  "id": "6QXb6pqh4VgH9tNFdBdEnG",
+  "spotifyId": "6QXb6pqh4VgH9tNFdBdEnG",
+  "itunesId": null,
   "genres": [
-    "manele",
-    "romanianrap"
+    {
+      "genreName": "manele",
+      "positioning": {
+        "top": 4559,
+        "left": 1137
+      },
+      "style": {
+        "color": "#bf8807",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a5a669332f13995eb593c216a8abb01a57f44793",
+        "title": "e.g. Jean de la Craiova \"Viata De Golan\"",
+        "trackId": "5n6C37GsZ32r72o7FzZTyI"
+      },
+      "elementId": "item1001",
+      "href": "https://everynoise.com/engenremap-manele.html"
+    },
+    {
+      "genreName": "romanian rap",
+      "positioning": {
+        "top": 9619,
+        "left": 1084
+      },
+      "style": {
+        "color": "#a78617",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/210540d6382c2f51c2623348548da971c14b9696",
+        "title": "e.g. Haarp Cord \"Titani\"",
+        "trackId": "6FGXygsY0p7bq67IjoD1nB"
+      },
+      "elementId": "item1779",
+      "href": "https://everynoise.com/engenremap-romanianrap.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item178",
   "href": "https://everynoise.com/artistprofile.html?id=4SoExBEXaG4mFV7FWpVW6n",
-  "id": "4SoExBEXaG4mFV7FWpVW6n",
+  "spotifyId": "4SoExBEXaG4mFV7FWpVW6n",
+  "itunesId": null,
   "genres": [
-    "glammetal",
-    "metalguitar"
+    {
+      "genreName": "glam metal",
+      "positioning": {
+        "top": 8565,
+        "left": 317
+      },
+      "style": {
+        "color": "#ca6117",
+        "fontSize": "111%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f807207569139ef31109694ef0d008e3ff7936e4",
+        "title": "e.g. Faster Pussycat \"House of Pain\"",
+        "trackId": "46Qy1xAr2K7rylRYwdQ6Gw"
+      },
+      "elementId": "item121",
+      "href": "https://everynoise.com/engenremap-glammetal.html"
+    },
+    {
+      "genreName": "metal guitar",
+      "positioning": {
+        "top": 8911,
+        "left": 321
+      },
+      "style": {
+        "color": "#bb6c81",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3fa7ad39a3eb7439e44ea866c735701dbfefebf1",
+        "title": "e.g. Rob Balducci \"Violet Horizon\"",
+        "trackId": "0l6ytbZ49OyP2FLJ22kjct"
+      },
+      "elementId": "item2796",
+      "href": "https://everynoise.com/engenremap-metalguitar.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item10",
   "href": "https://everynoise.com/artistprofile.html?id=5fhBw0J0vB8k6FrezwEDqa",
-  "id": "5fhBw0J0vB8k6FrezwEDqa",
+  "spotifyId": "5fhBw0J0vB8k6FrezwEDqa",
+  "itunesId": null,
   "genres": [
-    "barnmusik",
-    "barnsagor"
+    {
+      "genreName": "barnmusik",
+      "positioning": {
+        "top": 14896,
+        "left": 1073
+      },
+      "style": {
+        "color": "#5b8f23",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2ef33e2d148466583872acd02d3213bddd92d367",
+        "title": "e.g. Truls Söderman Carlberg \"Du käre lille snickerbo\"",
+        "trackId": "2qWK67avb4EndczgysMkxu"
+      },
+      "elementId": "item853",
+      "href": "https://everynoise.com/engenremap-barnmusik.html"
+    },
+    {
+      "genreName": "barnsagor",
+      "positioning": {
+        "top": 16949,
+        "left": 1299
+      },
+      "style": {
+        "color": "#4e7203",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c82c9085e53dcac0deb858f913932bf2165c568c",
+        "title": "e.g. Stefan Ekman \"Lady och Lufsen - Del 1\"",
+        "trackId": "38FO4RR06GYDRkuKeFu4Cx"
+      },
+      "elementId": "item1210",
+      "href": "https://everynoise.com/engenremap-barnsagor.html"
+    }
   ]
 }

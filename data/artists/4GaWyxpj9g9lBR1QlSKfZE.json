@@ -15,9 +15,44 @@
   },
   "elementId": "item31",
   "href": "https://everynoise.com/artistprofile.html?id=4GaWyxpj9g9lBR1QlSKfZE",
-  "id": "4GaWyxpj9g9lBR1QlSKfZE",
+  "spotifyId": "4GaWyxpj9g9lBR1QlSKfZE",
+  "itunesId": null,
   "genres": [
-    "actionrock",
-    "austrianpunk"
+    {
+      "genreName": "action rock",
+      "positioning": {
+        "top": 7669,
+        "left": 181
+      },
+      "style": {
+        "color": "#e25021",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3f06c9519c4d0ccd384081dd2f21f58db41a7034",
+        "title": "e.g. Scumbag Millionaire \"Full Speed Go\"",
+        "trackId": "6AkbB07TdDuPGUkWPm8bpR"
+      },
+      "elementId": "item3590",
+      "href": "https://everynoise.com/engenremap-actionrock.html"
+    },
+    {
+      "genreName": "austrian punk",
+      "positioning": {
+        "top": 5443,
+        "left": 325
+      },
+      "style": {
+        "color": "#de5d18",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bed8d9ea6c8cb1f9239407d2f49f0530100411c7",
+        "title": "e.g. TURBOBIER \"Arbeitslos durch den Tag\"",
+        "trackId": "3oMvVA0abhrBqnzI4jbkWk"
+      },
+      "elementId": "item5377",
+      "href": "https://everynoise.com/engenremap-austrianpunk.html"
+    }
   ]
 }

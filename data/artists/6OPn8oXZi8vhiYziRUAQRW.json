@@ -15,9 +15,44 @@
   },
   "elementId": "item95",
   "href": "https://everynoise.com/artistprofile.html?id=6OPn8oXZi8vhiYziRUAQRW",
-  "id": "6OPn8oXZi8vhiYziRUAQRW",
+  "spotifyId": "6OPn8oXZi8vhiYziRUAQRW",
+  "itunesId": null,
   "genres": [
-    "jazzdrums",
-    "swissjazz"
+    {
+      "genreName": "jazz drums",
+      "positioning": {
+        "top": 17909,
+        "left": 887
+      },
+      "style": {
+        "color": "#6e805f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bf3a45bb82830f8d0b885a32531b247691810d38",
+        "title": "e.g. Roy Haynes \"Reflection\"",
+        "trackId": "0FIv9GZQLChK9vUXxTC9CB"
+      },
+      "elementId": "item3230",
+      "href": "https://everynoise.com/engenremap-jazzdrums.html"
+    },
+    {
+      "genreName": "swiss jazz",
+      "positioning": {
+        "top": 16777,
+        "left": 815
+      },
+      "style": {
+        "color": "#5d8c92",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b26de951e3e2edbf798b62c2636aea48bd481c66",
+        "title": "e.g. Erik Truffaz \"In Heaven\"",
+        "trackId": "3YjDLKrBH1u30LCnT2l1gt"
+      },
+      "elementId": "item4930",
+      "href": "https://everynoise.com/engenremap-swissjazz.html"
+    }
   ]
 }

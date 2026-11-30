@@ -15,9 +15,44 @@
   },
   "elementId": "item30",
   "href": "https://everynoise.com/artistprofile.html?id=4RcuRQ8twBHgFveUbiBQ4z",
-  "id": "4RcuRQ8twBHgFveUbiBQ4z",
+  "spotifyId": "4RcuRQ8twBHgFveUbiBQ4z",
+  "itunesId": 258346527,
   "genres": [
-    "norsklovsang",
-    "norwegiangospel"
+    {
+      "genreName": "norsk lovsang",
+      "positioning": {
+        "top": 11044,
+        "left": 435
+      },
+      "style": {
+        "color": "#7e910d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3141e968168d39354bfee610435942777c69d85a",
+        "title": "e.g. IMI-kirken \"Lov Herren min sjel\"",
+        "trackId": "0VMmrD81TaZsMD5rq4TtER"
+      },
+      "elementId": "item3466",
+      "href": "https://everynoise.com/engenremap-norsklovsang.html"
+    },
+    {
+      "genreName": "norwegian gospel",
+      "positioning": {
+        "top": 14315,
+        "left": 618
+      },
+      "style": {
+        "color": "#659812",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/235524a5d8ff604fa69db08aa135c9d6abdaa1ce",
+        "title": "e.g. Jan Groth \"Shine Your Light\"",
+        "trackId": "3YuY8uRf3ZzaLxhboJKerb"
+      },
+      "elementId": "item4516",
+      "href": "https://everynoise.com/engenremap-norwegiangospel.html"
+    }
   ]
 }

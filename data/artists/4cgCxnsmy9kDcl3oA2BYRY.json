@@ -15,9 +15,44 @@
   },
   "elementId": "item19",
   "href": "https://everynoise.com/artistprofile.html?id=4cgCxnsmy9kDcl3oA2BYRY",
-  "id": "4cgCxnsmy9kDcl3oA2BYRY",
+  "spotifyId": "4cgCxnsmy9kDcl3oA2BYRY",
+  "itunesId": null,
   "genres": [
-    "laiko",
-    "entehno"
+    {
+      "genreName": "laiko",
+      "positioning": {
+        "top": 12400,
+        "left": 772
+      },
+      "style": {
+        "color": "#948c04",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1fd1c8de8c08a8c90fdb4d908e17887a643ed8a5",
+        "title": "e.g. Peggy Zina \"Ime Kala\"",
+        "trackId": "3xXKrYAUTDFvI1wbqXpBAD"
+      },
+      "elementId": "item702",
+      "href": "https://everynoise.com/engenremap-laiko.html"
+    },
+    {
+      "genreName": "entehno",
+      "positioning": {
+        "top": 15095,
+        "left": 607
+      },
+      "style": {
+        "color": "#749614",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0f6d2c82b9be1900f3a4100e0a2a02b910856eec",
+        "title": "e.g. Tania Tsanaklidou \"Ta Paidia Zografizoun\"",
+        "trackId": "6bBlXTIDMnNLOxa1xlB4hB"
+      },
+      "elementId": "item1693",
+      "href": "https://everynoise.com/engenremap-entehno.html"
+    }
   ]
 }

@@ -15,10 +15,62 @@
   },
   "elementId": "item41",
   "href": "https://everynoise.com/artistprofile.html?id=0zQ0483uMsHNEta3WbXb7R",
-  "id": "0zQ0483uMsHNEta3WbXb7R",
+  "spotifyId": "0zQ0483uMsHNEta3WbXb7R",
+  "itunesId": null,
   "genres": [
-    "frenchmetal",
-    "symphonicpowermetal",
-    "neotradmetal"
+    {
+      "genreName": "french metal",
+      "positioning": {
+        "top": 7383,
+        "left": 212
+      },
+      "style": {
+        "color": "#d55957",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/281129bab48411d1fe385fda7617373063077e5f",
+        "title": "e.g. Blut Aus Nord \"Chorea Macchabeorum\"",
+        "trackId": "7m1qTSmWhE90fbB5lfGa0C"
+      },
+      "elementId": "item1943",
+      "href": "https://everynoise.com/engenremap-frenchmetal.html"
+    },
+    {
+      "genreName": "symphonic power metal",
+      "positioning": {
+        "top": 4413,
+        "left": 185
+      },
+      "style": {
+        "color": "#d86219",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a8a6c6c19ced2727ec425a04d3fc1eaeb0c9ee39",
+        "title": "e.g. Thornbridge \"Theatrical Masterpiece\"",
+        "trackId": "6l1Ijsf6clOeSAcmtqrmqn"
+      },
+      "elementId": "item2323",
+      "href": "https://everynoise.com/engenremap-symphonicpowermetal.html"
+    },
+    {
+      "genreName": "neo-trad metal",
+      "positioning": {
+        "top": 5590,
+        "left": 207
+      },
+      "style": {
+        "color": "#e25521",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/603144957bc5f972fdfef3d18b9cb96db90d43bd",
+        "title": "e.g. Jack Starr's Burning Starr \"Sands Of Time\"",
+        "trackId": "7ImFDdwt6EcB6AJUd3vavc"
+      },
+      "elementId": "item4502",
+      "href": "https://everynoise.com/engenremap-neotradmetal.html"
+    }
   ]
 }

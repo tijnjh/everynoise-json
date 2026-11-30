@@ -15,9 +15,44 @@
   },
   "elementId": "item106",
   "href": "https://everynoise.com/artistprofile.html?id=5W8RQgxNhXEyTsYTlOnJu8",
-  "id": "5W8RQgxNhXEyTsYTlOnJu8",
+  "spotifyId": "5W8RQgxNhXEyTsYTlOnJu8",
+  "itunesId": null,
   "genres": [
-    "polishblackmetal",
-    "slavicmetal"
+    {
+      "genreName": "polish black metal",
+      "positioning": {
+        "top": 9328,
+        "left": 88
+      },
+      "style": {
+        "color": "#d64282",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c3ef79def8921e958a019524cea2bcb84734bc48",
+        "title": "e.g. Martwa Aura \"Ślepowidzenie\"",
+        "trackId": "29QGkYU8hC19PuhARX4BxP"
+      },
+      "elementId": "item3348",
+      "href": "https://everynoise.com/engenremap-polishblackmetal.html"
+    },
+    {
+      "genreName": "slavic metal",
+      "positioning": {
+        "top": 7731,
+        "left": 161
+      },
+      "style": {
+        "color": "#cf5c63",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/14e6776d2f00df66ef7598e7f933442f9268f87b",
+        "title": "e.g. SatanaKozel \"Битва\"",
+        "trackId": "5xO2t9YvLFp5Nuty8XkRge"
+      },
+      "elementId": "item3842",
+      "href": "https://everynoise.com/engenremap-slavicmetal.html"
+    }
   ]
 }

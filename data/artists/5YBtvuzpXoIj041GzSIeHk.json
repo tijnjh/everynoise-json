@@ -15,9 +15,44 @@
   },
   "elementId": "item123",
   "href": "https://everynoise.com/artistprofile.html?id=5YBtvuzpXoIj041GzSIeHk",
-  "id": "5YBtvuzpXoIj041GzSIeHk",
+  "spotifyId": "5YBtvuzpXoIj041GzSIeHk",
+  "itunesId": 1206360901,
   "genres": [
-    "ukrainianpop",
-    "russiandancepop"
+    {
+      "genreName": "ukrainian pop",
+      "positioning": {
+        "top": 5987,
+        "left": 786
+      },
+      "style": {
+        "color": "#a88810",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/acf6c9bd5e05d3e956de33ab6eb4c4eca957c09e",
+        "title": "e.g. Ivan NAVI \"На Мить\"",
+        "trackId": "3fOno7S0CRNJufUJU1aCm0"
+      },
+      "elementId": "item860",
+      "href": "https://everynoise.com/engenremap-ukrainianpop.html"
+    },
+    {
+      "genreName": "russian dance pop",
+      "positioning": {
+        "top": 3156,
+        "left": 854
+      },
+      "style": {
+        "color": "#bb8708",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c77178678936eed244e8475c318bff426dea6055",
+        "title": "e.g. Ольга Серябкина \"Одиночка\"",
+        "trackId": "7qIncrXB13XD5i9udMBRkW"
+      },
+      "elementId": "item2375",
+      "href": "https://everynoise.com/engenremap-russiandancepop.html"
+    }
   ]
 }

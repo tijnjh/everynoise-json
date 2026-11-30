@@ -15,10 +15,62 @@
   },
   "elementId": "item85",
   "href": "https://everynoise.com/artistprofile.html?id=1kZTgpirZqES4wBVk08d2o",
-  "id": "1kZTgpirZqES4wBVk08d2o",
+  "spotifyId": "1kZTgpirZqES4wBVk08d2o",
+  "itunesId": null,
   "genres": [
-    "garagerock",
-    "kentindie",
-    "medwaysound"
+    {
+      "genreName": "garage rock",
+      "positioning": {
+        "top": 9106,
+        "left": 396
+      },
+      "style": {
+        "color": "#c6662d",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cc73c19243cd3f3a33b726d2bceec7d49429abc7",
+        "title": "e.g. The Raconteurs \"Steady, As She Goes\"",
+        "trackId": "4xlEKYv7HmC8zXoJIbpZKM"
+      },
+      "elementId": "item148",
+      "href": "https://everynoise.com/engenremap-garagerock.html"
+    },
+    {
+      "genreName": "kent indie",
+      "positioning": {
+        "top": 8558,
+        "left": 604
+      },
+      "style": {
+        "color": "#a97a26",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/57d138c760dc69e612447a71eaf752827252e828",
+        "title": "e.g. SOFT PLAY \"Punk's Dead\"",
+        "trackId": "5RFjklYNzWhHH3wZ6c7ngo"
+      },
+      "elementId": "item3313",
+      "href": "https://everynoise.com/engenremap-kentindie.html"
+    },
+    {
+      "genreName": "medway sound",
+      "positioning": {
+        "top": 12574,
+        "left": 473
+      },
+      "style": {
+        "color": "#bf652a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0427260be8882f856ca39e2b016dafecfd6fbcae",
+        "title": "e.g. The Buff Medways \"Troubled Mind\"",
+        "trackId": "7cgJA4HnjtI2TN3jNKXPW3"
+      },
+      "elementId": "item5189",
+      "href": "https://everynoise.com/engenremap-medwaysound.html"
+    }
   ]
 }

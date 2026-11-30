@@ -15,9 +15,44 @@
   },
   "elementId": "item26",
   "href": "https://everynoise.com/artistprofile.html?id=2Db8WKCmx4DBr0bWHd0tqH",
-  "id": "2Db8WKCmx4DBr0bWHd0tqH",
+  "spotifyId": "2Db8WKCmx4DBr0bWHd0tqH",
+  "itunesId": null,
   "genres": [
-    "sambareggae",
-    "brazilianpercussion"
+    {
+      "genreName": "samba reggae",
+      "positioning": {
+        "top": 8076,
+        "left": 911
+      },
+      "style": {
+        "color": "#bd7406",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5f2c8b3fd75b3265e47c3f6343c3cf466dbab0aa",
+        "title": "e.g. Timbalada \"Beija-Flor\"",
+        "trackId": "2qzvVh6WD7pP0DUkSyANNf"
+      },
+      "elementId": "item1840",
+      "href": "https://everynoise.com/engenremap-sambareggae.html"
+    },
+    {
+      "genreName": "brazilian percussion",
+      "positioning": {
+        "top": 12899,
+        "left": 1040
+      },
+      "style": {
+        "color": "#b07942",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8e5e65e176b48b68e4a74eaab099da2ace080404",
+        "title": "e.g. Quinta Feira \"carnaval\"",
+        "trackId": "3oWWOfUDi58nXstrcn75wY"
+      },
+      "elementId": "item3338",
+      "href": "https://everynoise.com/engenremap-brazilianpercussion.html"
+    }
   ]
 }

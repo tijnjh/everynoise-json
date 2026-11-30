@@ -15,9 +15,44 @@
   },
   "elementId": "item25",
   "href": "https://everynoise.com/artistprofile.html?id=3SF82To29Y7SnNbgoiJUlO",
-  "id": "3SF82To29Y7SnNbgoiJUlO",
+  "spotifyId": "3SF82To29Y7SnNbgoiJUlO",
+  "itunesId": null,
   "genres": [
-    "rockabcpaulista",
-    "rocknacionalfeminino"
+    {
+      "genreName": "rock abc paulista",
+      "positioning": {
+        "top": 8960,
+        "left": 296
+      },
+      "style": {
+        "color": "#d65c30",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5169623a4cd49df58af826a2e729c3c81fff86be",
+        "title": "e.g. Garage Fuzz \"Cortex\"",
+        "trackId": "4KMBpnQnxVfLqRDtUuYSWp"
+      },
+      "elementId": "item5946",
+      "href": "https://everynoise.com/engenremap-rockabcpaulista.html"
+    },
+    {
+      "genreName": "rock nacional feminino",
+      "positioning": {
+        "top": 7224,
+        "left": 262
+      },
+      "style": {
+        "color": "#b17b28",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6ee05d8fed0ce58a23ce98de5a27a10a60013fb8",
+        "title": "e.g. Fenrir's Scar \"All Your Tears\"",
+        "trackId": "3utfS2lgkEltSX3fhu2jBu"
+      },
+      "elementId": "item6094",
+      "href": "https://everynoise.com/engenremap-rocknacionalfeminino.html"
+    }
   ]
 }

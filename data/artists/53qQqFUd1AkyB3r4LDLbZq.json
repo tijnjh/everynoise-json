@@ -15,9 +15,44 @@
   },
   "elementId": "item11",
   "href": "https://everynoise.com/artistprofile.html?id=53qQqFUd1AkyB3r4LDLbZq",
-  "id": "53qQqFUd1AkyB3r4LDLbZq",
+  "spotifyId": "53qQqFUd1AkyB3r4LDLbZq",
+  "itunesId": null,
   "genres": [
-    "norwegianalternativerock",
-    "norwegianprog"
+    {
+      "genreName": "norwegian alternative rock",
+      "positioning": {
+        "top": 9500,
+        "left": 274
+      },
+      "style": {
+        "color": "#b96e4b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b71333b7eee06b0c7d0fd130fcf4f80edefed8a5",
+        "title": "e.g. Seigmen \"Döderlein\"",
+        "trackId": "1Qia5xbRJ7nU8REvpbFo8m"
+      },
+      "elementId": "item3426",
+      "href": "https://everynoise.com/engenremap-norwegianalternativerock.html"
+    },
+    {
+      "genreName": "norwegian prog",
+      "positioning": {
+        "top": 10794,
+        "left": 346
+      },
+      "style": {
+        "color": "#8d864f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/93cb952579a5d3f833e028a0ac62f2a5053169bb",
+        "title": "e.g. Ring Van Mobius \"Anitras Dans\"",
+        "trackId": "4svDWL3L8NLFiYTcSr3quy"
+      },
+      "elementId": "item4535",
+      "href": "https://everynoise.com/engenremap-norwegianprog.html"
+    }
   ]
 }

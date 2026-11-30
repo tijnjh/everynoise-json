@@ -15,9 +15,44 @@
   },
   "elementId": "item121",
   "href": "https://everynoise.com/artistprofile.html?id=6I0v7uiIeLOtNoVjt3xP6B",
-  "id": "6I0v7uiIeLOtNoVjt3xP6B",
+  "spotifyId": "6I0v7uiIeLOtNoVjt3xP6B",
+  "itunesId": 1330998059,
   "genres": [
-    "beatdown",
-    "russianhardcore"
+    {
+      "genreName": "beatdown",
+      "positioning": {
+        "top": 9971,
+        "left": 331
+      },
+      "style": {
+        "color": "#e4532b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f30f7836acfbb4e5621acea2e3ce465d6d1afe7b",
+        "title": "e.g. Circle of Death \"Circle of Death\"",
+        "trackId": "7CABuFaezrc46OzkpUnxPC"
+      },
+      "elementId": "item3421",
+      "href": "https://everynoise.com/engenremap-beatdown.html"
+    },
+    {
+      "genreName": "russian hardcore",
+      "positioning": {
+        "top": 8086,
+        "left": 275
+      },
+      "style": {
+        "color": "#e25332",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/05d9f3c6e4edd8532b85d1326f045b85f89fae13",
+        "title": "e.g. Partybreaker \"Очищение\"",
+        "trackId": "5aRdDRdGxsOTQMe4jgbtXw"
+      },
+      "elementId": "item5233",
+      "href": "https://everynoise.com/engenremap-russianhardcore.html"
+    }
   ]
 }

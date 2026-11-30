@@ -15,9 +15,44 @@
   },
   "elementId": "item18",
   "href": "https://everynoise.com/artistprofile.html?id=2OEZ0KKJrKXsRQ6hU9bbfS",
-  "id": "2OEZ0KKJrKXsRQ6hU9bbfS",
+  "spotifyId": "2OEZ0KKJrKXsRQ6hU9bbfS",
+  "itunesId": null,
   "genres": [
-    "reggaetonchileno",
-    "trapchileno"
+    {
+      "genreName": "reggaeton chileno",
+      "positioning": {
+        "top": 3624,
+        "left": 1112
+      },
+      "style": {
+        "color": "#b58d03",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/95587ffefc904057021578375c4710b58a2de377",
+        "title": "e.g. Carlitos Junior \"SE LA ROA\"",
+        "trackId": "7jRttJ5kxtLZunhg1uKQ8n"
+      },
+      "elementId": "item680",
+      "href": "https://everynoise.com/engenremap-reggaetonchileno.html"
+    },
+    {
+      "genreName": "trap chileno",
+      "positioning": {
+        "top": 6261,
+        "left": 1070
+      },
+      "style": {
+        "color": "#9d9705",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2dbaad30b076db3e7656c9fcbbc2e9017dc98060",
+        "title": "e.g. Poison Kid \"Tu Carita\"",
+        "trackId": "7K2oiaTp3kmKO6hwyR47c4"
+      },
+      "elementId": "item769",
+      "href": "https://everynoise.com/engenremap-trapchileno.html"
+    }
   ]
 }

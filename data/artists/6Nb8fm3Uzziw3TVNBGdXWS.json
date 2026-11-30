@@ -15,9 +15,44 @@
   },
   "elementId": "item131",
   "href": "https://everynoise.com/artistprofile.html?id=6Nb8fm3Uzziw3TVNBGdXWS",
-  "id": "6Nb8fm3Uzziw3TVNBGdXWS",
+  "spotifyId": "6Nb8fm3Uzziw3TVNBGdXWS",
+  "itunesId": null,
   "genres": [
-    "germancloudrap",
-    "deepgermanhiphop"
+    {
+      "genreName": "german cloud rap",
+      "positioning": {
+        "top": 6766,
+        "left": 1036
+      },
+      "style": {
+        "color": "#94960d",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ffdd4cb66110a802482d36f3e4278b2e5e456057",
+        "title": "e.g. Holy Modee \"Lourinhã Freestyle\"",
+        "trackId": "3CYXzM1GbsMXil8rFBEAkG"
+      },
+      "elementId": "item803",
+      "href": "https://everynoise.com/engenremap-germancloudrap.html"
+    },
+    {
+      "genreName": "deep german hip hop",
+      "positioning": {
+        "top": 9139,
+        "left": 980
+      },
+      "style": {
+        "color": "#b1871c",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8b287272944f2ec0036509f0f48701a9120bb560",
+        "title": "e.g. Rapido \"Dornenkranzflavour\"",
+        "trackId": "3lHxh7AgwAQs0m27Q0xjhG"
+      },
+      "elementId": "item1131",
+      "href": "https://everynoise.com/engenremap-deepgermanhiphop.html"
+    }
   ]
 }

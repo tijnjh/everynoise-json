@@ -15,10 +15,62 @@
   },
   "elementId": "item111",
   "href": "https://everynoise.com/artistprofile.html?id=37nE9g0LRDhDSIejDuPKPS",
-  "id": "37nE9g0LRDhDSIejDuPKPS",
+  "spotifyId": "37nE9g0LRDhDSIejDuPKPS",
+  "itunesId": 375091026,
   "genres": [
-    "chillhop",
-    "vaportwitch",
-    "abstractbeats"
+    {
+      "genreName": "chillhop",
+      "positioning": {
+        "top": 10969,
+        "left": 1060
+      },
+      "style": {
+        "color": "#769098",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e45bc3a30a3664f22b8b11c9d9957e216d0284c5",
+        "title": "e.g. FloFilz \"Inside Out\"",
+        "trackId": "6ZwlLE1Z7PKjx80do9HwCP"
+      },
+      "elementId": "item554",
+      "href": "https://everynoise.com/engenremap-chillhop.html"
+    },
+    {
+      "genreName": "vapor twitch",
+      "positioning": {
+        "top": 5855,
+        "left": 828
+      },
+      "style": {
+        "color": "#a28f5c",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b29f103a4adbd0983b509f5a78a1b86e502e4f43",
+        "title": "e.g. Point Point \"Hands - Samaran Remix\"",
+        "trackId": "3wbStGLUrWpzsoiQ3Ojn2H"
+      },
+      "elementId": "item918",
+      "href": "https://everynoise.com/engenremap-vaportwitch.html"
+    },
+    {
+      "genreName": "abstract beats",
+      "positioning": {
+        "top": 7827,
+        "left": 939
+      },
+      "style": {
+        "color": "#96827e",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c0a246297ff62b70ddc7c2ee7d547b7bd4d4a6d0",
+        "title": "e.g. ohbliv \"Dreamcatcher\"",
+        "trackId": "2KyI6CTlW7KyM6ZhubvquK"
+      },
+      "elementId": "item1860",
+      "href": "https://everynoise.com/engenremap-abstractbeats.html"
+    }
   ]
 }

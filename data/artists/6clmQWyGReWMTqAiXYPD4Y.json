@@ -15,9 +15,44 @@
   },
   "elementId": "item168",
   "href": "https://everynoise.com/artistprofile.html?id=6clmQWyGReWMTqAiXYPD4Y",
-  "id": "6clmQWyGReWMTqAiXYPD4Y",
+  "spotifyId": "6clmQWyGReWMTqAiXYPD4Y",
+  "itunesId": null,
   "genres": [
-    "emo",
-    "midwestemo"
+    {
+      "genreName": "emo",
+      "positioning": {
+        "top": 7485,
+        "left": 333
+      },
+      "style": {
+        "color": "#c56b19",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3349afe908060946bd6a01a38267e49a70208b6d",
+        "title": "e.g. The Promise Ring \"Red & Blue Jeans\"",
+        "trackId": "0j3m9AfsZfanscT1uLrVk1"
+      },
+      "elementId": "item253",
+      "href": "https://everynoise.com/engenremap-emo.html"
+    },
+    {
+      "genreName": "midwest emo",
+      "positioning": {
+        "top": 9871,
+        "left": 333
+      },
+      "style": {
+        "color": "#b87430",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4b116b496f898e4b8f03d4e5dc7a2acba70bedc7",
+        "title": "e.g. Brave Bird \"Scared Enough\"",
+        "trackId": "6iw9Lzmdseky8d3BNerzB9"
+      },
+      "elementId": "item1475",
+      "href": "https://everynoise.com/engenremap-midwestemo.html"
+    }
   ]
 }

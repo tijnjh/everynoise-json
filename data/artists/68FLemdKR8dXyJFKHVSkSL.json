@@ -15,9 +15,44 @@
   },
   "elementId": "item64",
   "href": "https://everynoise.com/artistprofile.html?id=68FLemdKR8dXyJFKHVSkSL",
-  "id": "68FLemdKR8dXyJFKHVSkSL",
+  "spotifyId": "68FLemdKR8dXyJFKHVSkSL",
+  "itunesId": null,
   "genres": [
-    "coverchill",
-    "cantautoraargentina"
+    {
+      "genreName": "coverchill",
+      "positioning": {
+        "top": 13957,
+        "left": 893
+      },
+      "style": {
+        "color": "#57a68e",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ed75524087f903db440209f12a6a78a1dd817a38",
+        "title": "e.g. Dalbani \"Sunday Morning - Bossa Nova Mix\"",
+        "trackId": "3FmatP5BfkICUMLK0YSbKY"
+      },
+      "elementId": "item483",
+      "href": "https://everynoise.com/engenremap-coverchill.html"
+    },
+    {
+      "genreName": "cantautora argentina",
+      "positioning": {
+        "top": 13920,
+        "left": 830
+      },
+      "style": {
+        "color": "#709a0d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b1dd3798491313c1e3fb71c109e9f957ff69ff1a",
+        "title": "e.g. Noelia Recalde \"Contacto Directo\"",
+        "trackId": "5dZ4bUdscVr4lr3iNVfvYW"
+      },
+      "elementId": "item2257",
+      "href": "https://everynoise.com/engenremap-cantautoraargentina.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item96",
   "href": "https://everynoise.com/artistprofile.html?id=6RAx8RRxoHeJIqD2d0EjOa",
-  "id": "6RAx8RRxoHeJIqD2d0EjOa",
+  "spotifyId": "6RAx8RRxoHeJIqD2d0EjOa",
+  "itunesId": null,
   "genres": [
-    "electronica",
-    "deepeurohouse"
+    {
+      "genreName": "electronica",
+      "positioning": {
+        "top": 4483,
+        "left": 817
+      },
+      "style": {
+        "color": "#9e8982",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/723823fc69400fdf4dd0ada971633170961b668e",
+        "title": "e.g. Caribou \"Can't Do Without You\"",
+        "trackId": "2f14cB0pXqhgQDeNmQDkXf"
+      },
+      "elementId": "item224",
+      "href": "https://everynoise.com/engenremap-electronica.html"
+    },
+    {
+      "genreName": "deep euro house",
+      "positioning": {
+        "top": 945,
+        "left": 1275
+      },
+      "style": {
+        "color": "#a498a6",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8d4d1722315642e499f08abc1a09a80977a276e0",
+        "title": "e.g. Oliver Schories \"Caprice\"",
+        "trackId": "6UJTyXQvDe3hv8NQXOKOCl"
+      },
+      "elementId": "item584",
+      "href": "https://everynoise.com/engenremap-deepeurohouse.html"
+    }
   ]
 }

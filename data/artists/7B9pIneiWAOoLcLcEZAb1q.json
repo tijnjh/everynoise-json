@@ -15,9 +15,44 @@
   },
   "elementId": "item58",
   "href": "https://everynoise.com/artistprofile.html?id=7B9pIneiWAOoLcLcEZAb1q",
-  "id": "7B9pIneiWAOoLcLcEZAb1q",
+  "spotifyId": "7B9pIneiWAOoLcLcEZAb1q",
+  "itunesId": 652226780,
   "genres": [
-    "operametal",
-    "belgiandeathmetal"
+    {
+      "genreName": "opera metal",
+      "positioning": {
+        "top": 7571,
+        "left": 198
+      },
+      "style": {
+        "color": "#c07034",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/021dffb7133f9a1b9aa13fc1e5c21e18fd64dd7c",
+        "title": "e.g. Diabulus in Musica \"The Misfit's Swing\"",
+        "trackId": "5mSYEalxJDAFW6nWGAWBpH"
+      },
+      "elementId": "item1468",
+      "href": "https://everynoise.com/engenremap-operametal.html"
+    },
+    {
+      "genreName": "belgian death metal",
+      "positioning": {
+        "top": 7964,
+        "left": 160
+      },
+      "style": {
+        "color": "#e34581",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/144f94e0d14caa7552c49972d88eb48abe738cbc",
+        "title": "e.g. Aborted \"Infinite Terror\"",
+        "trackId": "799oyNdfrUgicei5MEi1nC"
+      },
+      "elementId": "item5255",
+      "href": "https://everynoise.com/engenremap-belgiandeathmetal.html"
+    }
   ]
 }

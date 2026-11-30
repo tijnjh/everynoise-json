@@ -15,9 +15,44 @@
   },
   "elementId": "item134",
   "href": "https://everynoise.com/artistprofile.html?id=4RCLiijqt9pYjWzfdoqXwJ",
-  "id": "4RCLiijqt9pYjWzfdoqXwJ",
+  "spotifyId": "4RCLiijqt9pYjWzfdoqXwJ",
+  "itunesId": null,
   "genres": [
-    "swedishmelodicrock",
-    "christianpowermetal"
+    {
+      "genreName": "swedish melodic rock",
+      "positioning": {
+        "top": 4734,
+        "left": 310
+      },
+      "style": {
+        "color": "#cb6c0d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b99d70d77f0655a796a71731391852896d485583",
+        "title": "e.g. Palace \"Way up Here\"",
+        "trackId": "54Sm4dFy8dzLyb0dVa7TAF"
+      },
+      "elementId": "item1889",
+      "href": "https://everynoise.com/engenremap-swedishmelodicrock.html"
+    },
+    {
+      "genreName": "christian power metal",
+      "positioning": {
+        "top": 5541,
+        "left": 210
+      },
+      "style": {
+        "color": "#d6621a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9339cdd40d32e6d0fd7421cd73acbae5d47d961e",
+        "title": "e.g. Millennial Reign \"More Than Scars\"",
+        "trackId": "0EwP7a765ksITEQkSHhyDc"
+      },
+      "elementId": "item3565",
+      "href": "https://everynoise.com/engenremap-christianpowermetal.html"
+    }
   ]
 }

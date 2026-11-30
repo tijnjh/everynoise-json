@@ -15,9 +15,44 @@
   },
   "elementId": "item12",
   "href": "https://everynoise.com/artistprofile.html?id=2GglhrCoEtYgpItZzk6Y72",
-  "id": "2GglhrCoEtYgpItZzk6Y72",
+  "spotifyId": "2GglhrCoEtYgpItZzk6Y72",
+  "itunesId": 1342363967,
   "genres": [
-    "turkishedm",
-    "turkceremix"
+    {
+      "genreName": "turkish edm",
+      "positioning": {
+        "top": 1934,
+        "left": 1110
+      },
+      "style": {
+        "color": "#bf8d59",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8794d51b0f61a742b337138cfe0bd12bd223a0ad",
+        "title": "e.g. Luwian \"In The Morning\"",
+        "trackId": "2zotTyClrRwTbhqC3TVWvz"
+      },
+      "elementId": "item1585",
+      "href": "https://everynoise.com/engenremap-turkishedm.html"
+    },
+    {
+      "genreName": "turkce remix",
+      "positioning": {
+        "top": 2399,
+        "left": 1164
+      },
+      "style": {
+        "color": "#a99654",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bf62e1fe623dffbe1bcc5c58a08dedf0c6c3dcca",
+        "title": "e.g. Furkan Demir \"Sana Yanarım - Remix\"",
+        "trackId": "7bLG2EW6nZYCFIvLTPwxUG"
+      },
+      "elementId": "item2668",
+      "href": "https://everynoise.com/engenremap-turkceremix.html"
+    }
   ]
 }

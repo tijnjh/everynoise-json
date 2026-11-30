@@ -15,9 +15,44 @@
   },
   "elementId": "item42",
   "href": "https://everynoise.com/artistprofile.html?id=0rYExUjdwk3MuBkfoWqxDE",
-  "id": "0rYExUjdwk3MuBkfoWqxDE",
+  "spotifyId": "0rYExUjdwk3MuBkfoWqxDE",
+  "itunesId": 192498549,
   "genres": [
-    "actionrock",
-    "hardstonerrock"
+    {
+      "genreName": "action rock",
+      "positioning": {
+        "top": 7669,
+        "left": 181
+      },
+      "style": {
+        "color": "#e25021",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3f06c9519c4d0ccd384081dd2f21f58db41a7034",
+        "title": "e.g. Scumbag Millionaire \"Full Speed Go\"",
+        "trackId": "6AkbB07TdDuPGUkWPm8bpR"
+      },
+      "elementId": "item3590",
+      "href": "https://everynoise.com/engenremap-actionrock.html"
+    },
+    {
+      "genreName": "hard stoner rock",
+      "positioning": {
+        "top": 10782,
+        "left": 294
+      },
+      "style": {
+        "color": "#c16e46",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d8a095fa43e46232982473b05fede3cd876fb353",
+        "title": "e.g. Countach \"Wrong Way Ride\"",
+        "trackId": "7iTV8MTfFg3zkxuo9l5jNd"
+      },
+      "elementId": "item6114",
+      "href": "https://everynoise.com/engenremap-hardstonerrock.html"
+    }
   ]
 }

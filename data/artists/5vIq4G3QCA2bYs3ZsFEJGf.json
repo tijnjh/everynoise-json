@@ -15,9 +15,44 @@
   },
   "elementId": "item105",
   "href": "https://everynoise.com/artistprofile.html?id=5vIq4G3QCA2bYs3ZsFEJGf",
-  "id": "5vIq4G3QCA2bYs3ZsFEJGf",
+  "spotifyId": "5vIq4G3QCA2bYs3ZsFEJGf",
+  "itunesId": null,
   "genres": [
-    "atmosphericdoom",
-    "slovakmetal"
+    {
+      "genreName": "atmospheric doom",
+      "positioning": {
+        "top": 10941,
+        "left": 138
+      },
+      "style": {
+        "color": "#a2777e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0abf2f5eee36ee100c75098070c12cf84aedd564",
+        "title": "e.g. Trees of Eternity \"My Requiem\"",
+        "trackId": "0HOzDQkixIbysuYXxonLTE"
+      },
+      "elementId": "item4455",
+      "href": "https://everynoise.com/engenremap-atmosphericdoom.html"
+    },
+    {
+      "genreName": "slovak metal",
+      "positioning": {
+        "top": 7026,
+        "left": 218
+      },
+      "style": {
+        "color": "#dc565d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/dd93849d57507cbffaeab11e3ab91a2519d44b92",
+        "title": "e.g. Catastrofy \"Jebem vaše idoly\"",
+        "trackId": "5qCEVpzSMgbQnZc5hJZzlV"
+      },
+      "elementId": "item5834",
+      "href": "https://everynoise.com/engenremap-slovakmetal.html"
+    }
   ]
 }

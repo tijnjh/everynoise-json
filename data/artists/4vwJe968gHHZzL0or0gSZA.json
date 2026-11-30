@@ -15,9 +15,44 @@
   },
   "elementId": "item64",
   "href": "https://everynoise.com/artistprofile.html?id=4vwJe968gHHZzL0or0gSZA",
-  "id": "4vwJe968gHHZzL0or0gSZA",
+  "spotifyId": "4vwJe968gHHZzL0or0gSZA",
+  "itunesId": null,
   "genres": [
-    "vocaloid",
-    "kawaiiedm"
+    {
+      "genreName": "vocaloid",
+      "positioning": {
+        "top": 3127,
+        "left": 510
+      },
+      "style": {
+        "color": "#ce761d",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6a64fa22f4b15d17fea53c0e1e931e43ea3302fe",
+        "title": "e.g. UtataP \"こちら、幸福安心委員会です。\"",
+        "trackId": "3yphjYSP0G3gvCPQnuEDXu"
+      },
+      "elementId": "item541",
+      "href": "https://everynoise.com/engenremap-vocaloid.html"
+    },
+    {
+      "genreName": "kawaii edm",
+      "positioning": {
+        "top": 2528,
+        "left": 667
+      },
+      "style": {
+        "color": "#d37c43",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6c606ba89713b368a621a395a8b0baa86eaf91c2",
+        "title": "e.g. tokiwa \"Fairydust\"",
+        "trackId": "6QnvhMOMmU4ZkWuUbdaOgo"
+      },
+      "elementId": "item2621",
+      "href": "https://everynoise.com/engenremap-kawaiiedm.html"
+    }
   ]
 }

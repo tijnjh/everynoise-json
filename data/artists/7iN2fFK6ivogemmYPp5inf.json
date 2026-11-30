@@ -15,9 +15,44 @@
   },
   "elementId": "item120",
   "href": "https://everynoise.com/artistprofile.html?id=7iN2fFK6ivogemmYPp5inf",
-  "id": "7iN2fFK6ivogemmYPp5inf",
+  "spotifyId": "7iN2fFK6ivogemmYPp5inf",
+  "itunesId": null,
   "genres": [
-    "musicaparaninos",
-    "cristianaparaninos"
+    {
+      "genreName": "musica para ninos",
+      "positioning": {
+        "top": 15985,
+        "left": 659
+      },
+      "style": {
+        "color": "#4a9565",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b0dd4ecc73c6c6f1f9c0f0c58775e847f1dcc458",
+        "title": "e.g. Los Yapasitos \"El Payaso Plin Plin\"",
+        "trackId": "484tBe3i6kvd9FiSEoz6Ly"
+      },
+      "elementId": "item446",
+      "href": "https://everynoise.com/engenremap-musicaparaninos.html"
+    },
+    {
+      "genreName": "cristiana para ninos",
+      "positioning": {
+        "top": 10105,
+        "left": 813
+      },
+      "style": {
+        "color": "#7f931c",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0c12ae008917392d9d5e10b8cffeb88da00f3c52",
+        "title": "e.g. Coro Amor por Cristo \"Mundo\"",
+        "trackId": "2qNs56uE5BNjEnutUf0ggj"
+      },
+      "elementId": "item2846",
+      "href": "https://everynoise.com/engenremap-cristianaparaninos.html"
+    }
   ]
 }

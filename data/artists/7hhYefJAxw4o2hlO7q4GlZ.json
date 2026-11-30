@@ -15,9 +15,44 @@
   },
   "elementId": "item8",
   "href": "https://everynoise.com/artistprofile.html?id=7hhYefJAxw4o2hlO7q4GlZ",
-  "id": "7hhYefJAxw4o2hlO7q4GlZ",
+  "spotifyId": "7hhYefJAxw4o2hlO7q4GlZ",
+  "itunesId": null,
   "genres": [
-    "frenchemo",
-    "russianscreamo"
+    {
+      "genreName": "french emo",
+      "positioning": {
+        "top": 10624,
+        "left": 174
+      },
+      "style": {
+        "color": "#cf5f5e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/771b7497a0f29581e517337840509826a79b118e",
+        "title": "e.g. Sed Non Satiata \"Les hommes sans visage\"",
+        "trackId": "6GeyPP2uOEx2jnqo7YyoSI"
+      },
+      "elementId": "item5087",
+      "href": "https://everynoise.com/engenremap-frenchemo.html"
+    },
+    {
+      "genreName": "russian screamo",
+      "positioning": {
+        "top": 9388,
+        "left": 227
+      },
+      "style": {
+        "color": "#d06641",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a72d6e2787eeaad606745ce63793b5187e30723a",
+        "title": "e.g. Namatjira \"Картина стала совершенно ясной\"",
+        "trackId": "4bwmGA4GHlJugQr9DlZtO1"
+      },
+      "elementId": "item5957",
+      "href": "https://everynoise.com/engenremap-russianscreamo.html"
+    }
   ]
 }

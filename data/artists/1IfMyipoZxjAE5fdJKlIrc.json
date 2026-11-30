@@ -15,9 +15,44 @@
   },
   "elementId": "item33",
   "href": "https://everynoise.com/artistprofile.html?id=1IfMyipoZxjAE5fdJKlIrc",
-  "id": "1IfMyipoZxjAE5fdJKlIrc",
+  "spotifyId": "1IfMyipoZxjAE5fdJKlIrc",
+  "itunesId": null,
   "genres": [
-    "norwegianprog",
-    "melodicprogressivemetal"
+    {
+      "genreName": "norwegian prog",
+      "positioning": {
+        "top": 10794,
+        "left": 346
+      },
+      "style": {
+        "color": "#8d864f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/93cb952579a5d3f833e028a0ac62f2a5053169bb",
+        "title": "e.g. Ring Van Mobius \"Anitras Dans\"",
+        "trackId": "4svDWL3L8NLFiYTcSr3quy"
+      },
+      "elementId": "item4535",
+      "href": "https://everynoise.com/engenremap-norwegianprog.html"
+    },
+    {
+      "genreName": "melodic progressive metal",
+      "positioning": {
+        "top": 5728,
+        "left": 249
+      },
+      "style": {
+        "color": "#d06924",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2445f3d281509644da8993d6fe16e6ec7c9485e7",
+        "title": "e.g. Lost In Thought \"Seek to Find\"",
+        "trackId": "4wirhvUevQJUJEAajXQv1y"
+      },
+      "elementId": "item5119",
+      "href": "https://everynoise.com/engenremap-melodicprogressivemetal.html"
+    }
   ]
 }

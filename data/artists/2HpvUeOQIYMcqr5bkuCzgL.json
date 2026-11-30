@@ -15,9 +15,44 @@
   },
   "elementId": "item16",
   "href": "https://everynoise.com/artistprofile.html?id=2HpvUeOQIYMcqr5bkuCzgL",
-  "id": "2HpvUeOQIYMcqr5bkuCzgL",
+  "spotifyId": "2HpvUeOQIYMcqr5bkuCzgL",
+  "itunesId": null,
   "genres": [
-    "cybergrind",
-    "dubmetal"
+    {
+      "genreName": "cybergrind",
+      "positioning": {
+        "top": 8742,
+        "left": 236
+      },
+      "style": {
+        "color": "#ce4780",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/91492482cecb2895e79033bd39594dd36fa1390d",
+        "title": "e.g. Drumcorps \"The Importance of Stealth\"",
+        "trackId": "2SxsAmAQkxIKPfHEF8IxKZ"
+      },
+      "elementId": "item4434",
+      "href": "https://everynoise.com/engenremap-cybergrind.html"
+    },
+    {
+      "genreName": "dub metal",
+      "positioning": {
+        "top": 8644,
+        "left": 335
+      },
+      "style": {
+        "color": "#a76ca4",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a8e1e30fdae0dc29ecd35f1fb539335c2c12083e",
+        "title": "e.g. Scorn \"Exodus\"",
+        "trackId": "5r6RpYe7eKYBJH1jeVjG88"
+      },
+      "elementId": "item4695",
+      "href": "https://everynoise.com/engenremap-dubmetal.html"
+    }
   ]
 }

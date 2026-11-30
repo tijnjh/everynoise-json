@@ -15,10 +15,62 @@
   },
   "elementId": "item64",
   "href": "https://everynoise.com/artistprofile.html?id=7d1kmnhwauydKmuAvjgQrH",
-  "id": "7d1kmnhwauydKmuAvjgQrH",
+  "spotifyId": "7d1kmnhwauydKmuAvjgQrH",
+  "itunesId": null,
   "genres": [
-    "cumbiapop",
-    "argentinetelepop",
-    "cumbiaparaguaya"
+    {
+      "genreName": "cumbia pop",
+      "positioning": {
+        "top": 6412,
+        "left": 1075
+      },
+      "style": {
+        "color": "#b88802",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3a6a61d5516a571c6ca27617e17ff5fe0528311f",
+        "title": "e.g. Marka Akme \"Linda - Remix\"",
+        "trackId": "7HrgGbnNKZKhBL70aFKpXk"
+      },
+      "elementId": "item335",
+      "href": "https://everynoise.com/engenremap-cumbiapop.html"
+    },
+    {
+      "genreName": "argentine telepop",
+      "positioning": {
+        "top": 6605,
+        "left": 718
+      },
+      "style": {
+        "color": "#a58d06",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ab6432d07ffad31424850c48ddc751ff04fe4085",
+        "title": "e.g. Benjamín Amadeo \"Volaré\"",
+        "trackId": "34mvkVskpYxe7CfkEs3XCY"
+      },
+      "elementId": "item855",
+      "href": "https://everynoise.com/engenremap-argentinetelepop.html"
+    },
+    {
+      "genreName": "cumbia paraguaya",
+      "positioning": {
+        "top": 5506,
+        "left": 1088
+      },
+      "style": {
+        "color": "#bf8602",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e5ac4d0e8d21a7e7f7e7e493002eedde388f534f",
+        "title": "e.g. Martin y su cumbia Free \"Se marcho\"",
+        "trackId": "1SFcFQyaJRNomuYn0D7zqC"
+      },
+      "elementId": "item1476",
+      "href": "https://everynoise.com/engenremap-cumbiaparaguaya.html"
+    }
   ]
 }

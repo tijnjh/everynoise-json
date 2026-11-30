@@ -15,9 +15,44 @@
   },
   "elementId": "item212",
   "href": "https://everynoise.com/artistprofile.html?id=5sehJiCiH15ihXYCKyEALX",
-  "id": "5sehJiCiH15ihXYCKyEALX",
+  "spotifyId": "5sehJiCiH15ihXYCKyEALX",
+  "itunesId": 375408484,
   "genres": [
-    "filmi",
-    "indianpercussion"
+    {
+      "genreName": "filmi",
+      "positioning": {
+        "top": 15070,
+        "left": 772
+      },
+      "style": {
+        "color": "#8b8719",
+        "fontSize": "124%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2fae1d6e0e7a0c6ffdeb22472b8df6ddc9cef296",
+        "title": "e.g. Kavita Krishnamurthy \"Koi Mil Gaya\"",
+        "trackId": "5L9fLNHSj5SuGvJRljdWJb"
+      },
+      "elementId": "item15",
+      "href": "https://everynoise.com/engenremap-filmi.html"
+    },
+    {
+      "genreName": "indian percussion",
+      "positioning": {
+        "top": 13900,
+        "left": 1043
+      },
+      "style": {
+        "color": "#a27673",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f238f1c96b03d0e39216ce9267af8675342fcaf2",
+        "title": "e.g. Bickram Ghosh \"Lost Innocence\"",
+        "trackId": "2v52DIkeA5AHjTmmc3rNKC"
+      },
+      "elementId": "item4004",
+      "href": "https://everynoise.com/engenremap-indianpercussion.html"
+    }
   ]
 }

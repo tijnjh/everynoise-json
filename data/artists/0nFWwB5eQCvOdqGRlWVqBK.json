@@ -15,10 +15,62 @@
   },
   "elementId": "item76",
   "href": "https://everynoise.com/artistprofile.html?id=0nFWwB5eQCvOdqGRlWVqBK",
-  "id": "0nFWwB5eQCvOdqGRlWVqBK",
+  "spotifyId": "0nFWwB5eQCvOdqGRlWVqBK",
+  "itunesId": null,
   "genres": [
-    "desihiphop",
-    "hindihiphop",
-    "gujaratigarba"
+    {
+      "genreName": "desi hip hop",
+      "positioning": {
+        "top": 6488,
+        "left": 1056
+      },
+      "style": {
+        "color": "#ae8b0f",
+        "fontSize": "111%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b9c94b4e10a8e42716652ef0270e25b07a2e95d8",
+        "title": "e.g. Raga \"Rap Ka Mausam\"",
+        "trackId": "6C7cAEtIyaPbQC8IZFBlZp"
+      },
+      "elementId": "item123",
+      "href": "https://everynoise.com/engenremap-desihiphop.html"
+    },
+    {
+      "genreName": "hindi hip hop",
+      "positioning": {
+        "top": 5866,
+        "left": 1108
+      },
+      "style": {
+        "color": "#b0860b",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/405e2c1e1cc5559079c995ca218b283436b3b432",
+        "title": "e.g. Kaam Bhaari \"Mohabbat\"",
+        "trackId": "2cbTH0FqDD2wv9KBXuWjme"
+      },
+      "elementId": "item448",
+      "href": "https://everynoise.com/engenremap-hindihiphop.html"
+    },
+    {
+      "genreName": "gujarati garba",
+      "positioning": {
+        "top": 14527,
+        "left": 731
+      },
+      "style": {
+        "color": "#af7a07",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7a25a4cf94acb5de2c94121849fab5c1cef140b7",
+        "title": "e.g. Aditya Gadhvi \"Khalasi | Coke Studio Bharat\"",
+        "trackId": "5LSAafg2oH9YPgf3EG17iw"
+      },
+      "elementId": "item1317",
+      "href": "https://everynoise.com/engenremap-gujaratigarba.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item20",
   "href": "https://everynoise.com/artistprofile.html?id=2F93AqXTcdnHrfvdaceAEj",
-  "id": "2F93AqXTcdnHrfvdaceAEj",
+  "spotifyId": "2F93AqXTcdnHrfvdaceAEj",
+  "itunesId": null,
   "genres": [
-    "leipzigelectronic",
-    "nuelectro"
+    {
+      "genreName": "leipzig electronic",
+      "positioning": {
+        "top": 1318,
+        "left": 1254
+      },
+      "style": {
+        "color": "#a397be",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/61330ad9ea6f6f48d0a51b95d36661f1fea79dd2",
+        "title": "e.g. Panthera Krause \"Birthday Club\"",
+        "trackId": "0wfZuSr3J9mAaTKCj05ir1"
+      },
+      "elementId": "item2376",
+      "href": "https://everynoise.com/engenremap-leipzigelectronic.html"
+    },
+    {
+      "genreName": "nu electro",
+      "positioning": {
+        "top": 1478,
+        "left": 1219
+      },
+      "style": {
+        "color": "#b48ebb",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a236788d39af98594672839b3b77e3915ed78cfc",
+        "title": "e.g. Raw Mechanics \"Multifunction Assign\"",
+        "trackId": "0tRaTCXy6SZLm6PNqvRWDb"
+      },
+      "elementId": "item4931",
+      "href": "https://everynoise.com/engenremap-nuelectro.html"
+    }
   ]
 }

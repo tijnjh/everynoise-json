@@ -15,9 +15,44 @@
   },
   "elementId": "item86",
   "href": "https://everynoise.com/artistprofile.html?id=5THpiJQuKXyi5lmMYIlzay",
-  "id": "5THpiJQuKXyi5lmMYIlzay",
+  "spotifyId": "5THpiJQuKXyi5lmMYIlzay",
+  "itunesId": null,
   "genres": [
-    "urbanomexicano",
-    "reggaetonmexicano"
+    {
+      "genreName": "urbano mexicano",
+      "positioning": {
+        "top": 5972,
+        "left": 1099
+      },
+      "style": {
+        "color": "#9c940b",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8b79d76e40740dddaa530134f55a4b6064c77688",
+        "title": "e.g. Leon Leiden \"Modo Melancólico\"",
+        "trackId": "4APwd61xpDtKY2rcac8VCI"
+      },
+      "elementId": "item276",
+      "href": "https://everynoise.com/engenremap-urbanomexicano.html"
+    },
+    {
+      "genreName": "reggaeton mexicano",
+      "positioning": {
+        "top": 4033,
+        "left": 1097
+      },
+      "style": {
+        "color": "#ad910a",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/35ba33e365aa8d7e6f4abc4af8920cea7f658da6",
+        "title": "e.g. Ghetto Kids \"Tra Tra Tra Remix - Remix\"",
+        "trackId": "4YqCBC4FwzGXuhixt5cgmm"
+      },
+      "elementId": "item770",
+      "href": "https://everynoise.com/engenremap-reggaetonmexicano.html"
+    }
   ]
 }

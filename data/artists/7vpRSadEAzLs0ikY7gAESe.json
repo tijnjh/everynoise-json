@@ -15,9 +15,44 @@
   },
   "elementId": "item234",
   "href": "https://everynoise.com/artistprofile.html?id=7vpRSadEAzLs0ikY7gAESe",
-  "id": "7vpRSadEAzLs0ikY7gAESe",
+  "spotifyId": "7vpRSadEAzLs0ikY7gAESe",
+  "itunesId": null,
   "genres": [
-    "softrock",
-    "bubblegumpop"
+    {
+      "genreName": "soft rock",
+      "positioning": {
+        "top": 10613,
+        "left": 630
+      },
+      "style": {
+        "color": "#97800f",
+        "fontSize": "121%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0408c4e5f1d51b6b605429205342fde6930d96ea",
+        "title": "e.g. Kenny Loggins \"Footloose\"",
+        "trackId": "4O4Z8VFczL8MxIOmqVWc1b"
+      },
+      "elementId": "item26",
+      "href": "https://everynoise.com/engenremap-softrock.html"
+    },
+    {
+      "genreName": "bubblegum pop",
+      "positioning": {
+        "top": 14352,
+        "left": 659
+      },
+      "style": {
+        "color": "#838409",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0eb5fcb87ea56e0335c4ccec63d2e4a01dd80b8a",
+        "title": "e.g. The Archies \"Sugar Sugar\"",
+        "trackId": "6MTd61g9zq6CB1FnJydjEb"
+      },
+      "elementId": "item598",
+      "href": "https://everynoise.com/engenremap-bubblegumpop.html"
+    }
   ]
 }

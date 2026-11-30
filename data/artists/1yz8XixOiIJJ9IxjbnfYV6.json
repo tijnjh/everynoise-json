@@ -15,9 +15,44 @@
   },
   "elementId": "item21",
   "href": "https://everynoise.com/artistprofile.html?id=1yz8XixOiIJJ9IxjbnfYV6",
-  "id": "1yz8XixOiIJJ9IxjbnfYV6",
+  "spotifyId": "1yz8XixOiIJJ9IxjbnfYV6",
+  "itunesId": 1504144626,
   "genres": [
-    "crankwave",
-    "irishindierock"
+    {
+      "genreName": "crank wave",
+      "positioning": {
+        "top": 7423,
+        "left": 466
+      },
+      "style": {
+        "color": "#ba7449",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ed29cf8b3c43e352168516177322c98fc035c04c",
+        "title": "e.g. Squid \"Swing (In A Dream)\"",
+        "trackId": "3L7aQYaKfELkdsoMUAv8zN"
+      },
+      "elementId": "item1035",
+      "href": "https://everynoise.com/engenremap-crankwave.html"
+    },
+    {
+      "genreName": "irish indie rock",
+      "positioning": {
+        "top": 7448,
+        "left": 370
+      },
+      "style": {
+        "color": "#aa7d31",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c97174a7c48ae2c9e36e7db764030197961f99b1",
+        "title": "e.g. THUMPER \"The Loser\"",
+        "trackId": "0RN8kJDmnAmbf56YtqDpCs"
+      },
+      "elementId": "item2750",
+      "href": "https://everynoise.com/engenremap-irishindierock.html"
+    }
   ]
 }

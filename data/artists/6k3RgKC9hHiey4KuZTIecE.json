@@ -15,9 +15,44 @@
   },
   "elementId": "item20",
   "href": "https://everynoise.com/artistprofile.html?id=6k3RgKC9hHiey4KuZTIecE",
-  "id": "6k3RgKC9hHiey4KuZTIecE",
+  "spotifyId": "6k3RgKC9hHiey4KuZTIecE",
+  "itunesId": 40017059,
   "genres": [
-    "chansonhumoristique",
-    "vintagechanson"
+    {
+      "genreName": "chanson humoristique",
+      "positioning": {
+        "top": 17592,
+        "left": 1068
+      },
+      "style": {
+        "color": "#69840a",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8d9d02fce8aef46156e9bb104d56d200844ab406",
+        "title": "e.g. Les Fatals Picards \"Le retour à la terre\"",
+        "trackId": "715zIQcEj658KTFby8MJYp"
+      },
+      "elementId": "item2727",
+      "href": "https://everynoise.com/engenremap-chansonhumoristique.html"
+    },
+    {
+      "genreName": "vintage chanson",
+      "positioning": {
+        "top": 20614,
+        "left": 821
+      },
+      "style": {
+        "color": "#4c9507",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/56cdcd55645a1eef33d34e51015f1c2db65caeeb",
+        "title": "e.g. Reda Caire \"Si Tu Reviens\"",
+        "trackId": "68nPGyxGba6MsxyPg0pLI2"
+      },
+      "elementId": "item3661",
+      "href": "https://everynoise.com/engenremap-vintagechanson.html"
+    }
   ]
 }

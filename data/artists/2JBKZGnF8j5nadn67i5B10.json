@@ -15,9 +15,44 @@
   },
   "elementId": "item67",
   "href": "https://everynoise.com/artistprofile.html?id=2JBKZGnF8j5nadn67i5B10",
-  "id": "2JBKZGnF8j5nadn67i5B10",
+  "spotifyId": "2JBKZGnF8j5nadn67i5B10",
+  "itunesId": null,
   "genres": [
-    "electricblues",
-    "bluesrockguitar"
+    {
+      "genreName": "electric blues",
+      "positioning": {
+        "top": 15634,
+        "left": 887
+      },
+      "style": {
+        "color": "#847d23",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/91ab849d9751ec0157d1e54dce38042400178e0f",
+        "title": "e.g. Albert Collins \"Cold, Cold Feeling\"",
+        "trackId": "6kucNn22HB0qb2ZPa1BrNl"
+      },
+      "elementId": "item510",
+      "href": "https://everynoise.com/engenremap-electricblues.html"
+    },
+    {
+      "genreName": "blues-rock guitar",
+      "positioning": {
+        "top": 11452,
+        "left": 839
+      },
+      "style": {
+        "color": "#9d821c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bc5f55f322b184be51094a4accf7b34284e2aa00",
+        "title": "e.g. Blues Delight \"Slightly Hung Over\"",
+        "trackId": "6I8EbSSjimK98wiDCMtnBQ"
+      },
+      "elementId": "item4446",
+      "href": "https://everynoise.com/engenremap-bluesrockguitar.html"
+    }
   ]
 }

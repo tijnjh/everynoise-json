@@ -15,9 +15,44 @@
   },
   "elementId": "item15",
   "href": "https://everynoise.com/artistprofile.html?id=2q1NONXOlr4Rfr6BBalb9t",
-  "id": "2q1NONXOlr4Rfr6BBalb9t",
+  "spotifyId": "2q1NONXOlr4Rfr6BBalb9t",
+  "itunesId": null,
   "genres": [
-    "progmetal",
-    "progressiveposthardcore"
+    {
+      "genreName": "prog metal",
+      "positioning": {
+        "top": 7432,
+        "left": 268
+      },
+      "style": {
+        "color": "#b67b23",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2cd2f43c23f6ee7e91bdf8c06d0b4cb94359b2ef",
+        "title": "e.g. Kingcrow \"The Moth\"",
+        "trackId": "6dAKCFOiGSkkaDTQtI2n6F"
+      },
+      "elementId": "item1108",
+      "href": "https://everynoise.com/engenremap-progmetal.html"
+    },
+    {
+      "genreName": "progressive post-hardcore",
+      "positioning": {
+        "top": 6481,
+        "left": 279
+      },
+      "style": {
+        "color": "#c56e20",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b158de2ea2115e70967a6f5c14732c76fa4557ec",
+        "title": "e.g. Sianvar \"1100 Days\"",
+        "trackId": "25fJdCK6uoqpeBh5BDmj19"
+      },
+      "elementId": "item1614",
+      "href": "https://everynoise.com/engenremap-progressiveposthardcore.html"
+    }
   ]
 }

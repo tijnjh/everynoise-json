@@ -15,9 +15,44 @@
   },
   "elementId": "item161",
   "href": "https://everynoise.com/artistprofile.html?id=6ClpaZNCCD9aTXBMqmtAlk",
-  "id": "6ClpaZNCCD9aTXBMqmtAlk",
+  "spotifyId": "6ClpaZNCCD9aTXBMqmtAlk",
+  "itunesId": null,
   "genres": [
-    "belgianindie",
-    "belgianindierock"
+    {
+      "genreName": "belgian indie",
+      "positioning": {
+        "top": 8999,
+        "left": 526
+      },
+      "style": {
+        "color": "#908b32",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/47903639a5cc5a1cd69159a16a6e711712d169a2",
+        "title": "e.g. Admiral Freebee \"Coming Of The Light\"",
+        "trackId": "3JE4JOPxIe5xsOKfqjGHmt"
+      },
+      "elementId": "item1704",
+      "href": "https://everynoise.com/engenremap-belgianindie.html"
+    },
+    {
+      "genreName": "belgian indie rock",
+      "positioning": {
+        "top": 8481,
+        "left": 398
+      },
+      "style": {
+        "color": "#a67b56",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cd120c1b981a89390a46bcf441839d9cf1aeb3a9",
+        "title": "e.g. Evil Superstars \"It's A Sad Sad Planet - New Version\"",
+        "trackId": "4cRzFKu2Rm0ZEw2a3Zvbod"
+      },
+      "elementId": "item3594",
+      "href": "https://everynoise.com/engenremap-belgianindierock.html"
+    }
   ]
 }

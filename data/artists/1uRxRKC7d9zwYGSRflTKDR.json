@@ -15,9 +15,44 @@
   },
   "elementId": "item21",
   "href": "https://everynoise.com/artistprofile.html?id=1uRxRKC7d9zwYGSRflTKDR",
-  "id": "1uRxRKC7d9zwYGSRflTKDR",
+  "spotifyId": "1uRxRKC7d9zwYGSRflTKDR",
+  "itunesId": 771396456,
   "genres": [
-    "indiesoul",
-    "popsoul"
+    {
+      "genreName": "indie soul",
+      "positioning": {
+        "top": 7210,
+        "left": 949
+      },
+      "style": {
+        "color": "#928d4a",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/632d6c82c76df12239b31e81936f7ca316a3d45b",
+        "title": "e.g. Tom Misch \"It Runs Through Me\"",
+        "trackId": "0vMctOnb4YNIvbqgkbWNDy"
+      },
+      "elementId": "item186",
+      "href": "https://everynoise.com/engenremap-indiesoul.html"
+    },
+    {
+      "genreName": "pop soul",
+      "positioning": {
+        "top": 9831,
+        "left": 799
+      },
+      "style": {
+        "color": "#87910c",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3970f8df24bee0f6bbed7357e000d1b14e044628",
+        "title": "e.g. Emily King \"Distance\"",
+        "trackId": "1IlBPaXuM7Fl6tiH9CPQlQ"
+      },
+      "elementId": "item212",
+      "href": "https://everynoise.com/engenremap-popsoul.html"
+    }
   ]
 }

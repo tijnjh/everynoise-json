@@ -15,9 +15,44 @@
   },
   "elementId": "item102",
   "href": "https://everynoise.com/artistprofile.html?id=01Th1Hyl7NbeWWEQeg2Ldx",
-  "id": "01Th1Hyl7NbeWWEQeg2Ldx",
+  "spotifyId": "01Th1Hyl7NbeWWEQeg2Ldx",
+  "itunesId": 804699225,
   "genres": [
-    "vaporsoul",
-    "zurichindie"
+    {
+      "genreName": "vapor soul",
+      "positioning": {
+        "top": 6556,
+        "left": 772
+      },
+      "style": {
+        "color": "#94932d",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/51a944a14aee64518a511c8aa5f3fc26eb706dad",
+        "title": "e.g. mAsis \"Make Me Higher\"",
+        "trackId": "3E26vTRQEnQ02cnPEJpOJ1"
+      },
+      "elementId": "item874",
+      "href": "https://everynoise.com/engenremap-vaporsoul.html"
+    },
+    {
+      "genreName": "zurich indie",
+      "positioning": {
+        "top": 6940,
+        "left": 663
+      },
+      "style": {
+        "color": "#9c8747",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e11f69cfb0f5710f0604c0a4d86acf500facc975",
+        "title": "e.g. Black Sea Dahu \"In Case I Fall for You\"",
+        "trackId": "2qz7KoWTLGuWuIfwqZmk4y"
+      },
+      "elementId": "item4082",
+      "href": "https://everynoise.com/engenremap-zurichindie.html"
+    }
   ]
 }

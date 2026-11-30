@@ -15,9 +15,44 @@
   },
   "elementId": "item15",
   "href": "https://everynoise.com/artistprofile.html?id=47opbYEKDjXnRk9uLscp11",
-  "id": "47opbYEKDjXnRk9uLscp11",
+  "spotifyId": "47opbYEKDjXnRk9uLscp11",
+  "itunesId": null,
   "genres": [
-    "gospel",
-    "gospelrb"
+    {
+      "genreName": "gospel",
+      "positioning": {
+        "top": 14512,
+        "left": 537
+      },
+      "style": {
+        "color": "#828306",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/41fd64b70921bcba131296234e20870d2e5c24bf",
+        "title": "e.g. Kurt Carr & The Kurt Carr Singers \"In the Sanctuary - Live\"",
+        "trackId": "7hZRgQiZEKf1e8KTEVIkQN"
+      },
+      "elementId": "item847",
+      "href": "https://everynoise.com/engenremap-gospel.html"
+    },
+    {
+      "genreName": "gospel r&b",
+      "positioning": {
+        "top": 10056,
+        "left": 694
+      },
+      "style": {
+        "color": "#958607",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/985f1fc115d4671ab2f3f15422bfbed261b62282",
+        "title": "e.g. Alexis Spight \"Imagine Me\"",
+        "trackId": "3YKEAKFs6FBjAAolCIFOsv"
+      },
+      "elementId": "item1515",
+      "href": "https://everynoise.com/engenremap-gospelrb.html"
+    }
   ]
 }

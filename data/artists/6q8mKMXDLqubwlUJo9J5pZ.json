@@ -15,9 +15,44 @@
   },
   "elementId": "item18",
   "href": "https://everynoise.com/artistprofile.html?id=6q8mKMXDLqubwlUJo9J5pZ",
-  "id": "6q8mKMXDLqubwlUJo9J5pZ",
+  "spotifyId": "6q8mKMXDLqubwlUJo9J5pZ",
+  "itunesId": 302950784,
   "genres": [
-    "funkyhouse",
-    "braziliantechhouse"
+    {
+      "genreName": "funky house",
+      "positioning": {
+        "top": 684,
+        "left": 1285
+      },
+      "style": {
+        "color": "#ce7887",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a0db60a77d4986eb9a51587252f126f0df015e74",
+        "title": "e.g. Disko Junkie \"Just The Two Of Us - Radio Mix\"",
+        "trackId": "1svv06bLsgP8wMm7phcaAB"
+      },
+      "elementId": "item2213",
+      "href": "https://everynoise.com/engenremap-funkyhouse.html"
+    },
+    {
+      "genreName": "brazilian tech house",
+      "positioning": {
+        "top": 307,
+        "left": 1407
+      },
+      "style": {
+        "color": "#c880a0",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2916c0cd5db4f812d730c7e0e7ccbb6a91f5e269",
+        "title": "e.g. Bruno Furlan \"Bongoloco\"",
+        "trackId": "3k45oaugo4fin6M1KrtO8f"
+      },
+      "elementId": "item4145",
+      "href": "https://everynoise.com/engenremap-braziliantechhouse.html"
+    }
   ]
 }

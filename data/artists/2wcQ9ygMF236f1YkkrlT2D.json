@@ -15,9 +15,44 @@
   },
   "elementId": "item10",
   "href": "https://everynoise.com/artistprofile.html?id=2wcQ9ygMF236f1YkkrlT2D",
-  "id": "2wcQ9ygMF236f1YkkrlT2D",
+  "spotifyId": "2wcQ9ygMF236f1YkkrlT2D",
+  "itunesId": null,
   "genres": [
-    "bolivianrock",
-    "bolivianmetal"
+    {
+      "genreName": "bolivian rock",
+      "positioning": {
+        "top": 6480,
+        "left": 639
+      },
+      "style": {
+        "color": "#b17f1d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/75d3f3d87c3c3dfa077e3229ce0409d6d2c428bb",
+        "title": "e.g. Krauss \"Quimeras\"",
+        "trackId": "5RccumggHslTaeCJ8fyyYS"
+      },
+      "elementId": "item4503",
+      "href": "https://everynoise.com/engenremap-bolivianrock.html"
+    },
+    {
+      "genreName": "bolivian metal",
+      "positioning": {
+        "top": 7756,
+        "left": 304
+      },
+      "style": {
+        "color": "#cf643b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c21f7ad51707060d36fea6343da63bba6a179aa6",
+        "title": "e.g. Track \"Ave Fenix\"",
+        "trackId": "7AYQD0WxGhSgZpCYm8qI6v"
+      },
+      "elementId": "item5611",
+      "href": "https://everynoise.com/engenremap-bolivianmetal.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item41",
   "href": "https://everynoise.com/artistprofile.html?id=3hWnMRv6U3KIiCb9oEXMzx",
-  "id": "3hWnMRv6U3KIiCb9oEXMzx",
+  "spotifyId": "3hWnMRv6U3KIiCb9oEXMzx",
+  "itunesId": 957416513,
   "genres": [
-    "fantasymetal",
-    "tolkienmetal"
+    {
+      "genreName": "fantasy metal",
+      "positioning": {
+        "top": 5688,
+        "left": 176
+      },
+      "style": {
+        "color": "#d0622d",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9fe25c73a71d2d5cdc46c47992d95ad774aea0bd",
+        "title": "e.g. Marius Danielsen \"Temple of the Ancient God\"",
+        "trackId": "5nLO2S1OyG1hB0rYTlvwVj"
+      },
+      "elementId": "item1211",
+      "href": "https://everynoise.com/engenremap-fantasymetal.html"
+    },
+    {
+      "genreName": "tolkien metal",
+      "positioning": {
+        "top": 8074,
+        "left": 142
+      },
+      "style": {
+        "color": "#cf5666",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/21199322e9e7fa6f32d695e925002b4bd0390b83",
+        "title": "e.g. Emyn Muil \"Turin Son of Hurin\"",
+        "trackId": "7L35B0BIyyiMBAUDkifqUX"
+      },
+      "elementId": "item2058",
+      "href": "https://everynoise.com/engenremap-tolkienmetal.html"
+    }
   ]
 }

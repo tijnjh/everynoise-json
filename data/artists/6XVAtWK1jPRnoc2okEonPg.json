@@ -15,9 +15,44 @@
   },
   "elementId": "item34",
   "href": "https://everynoise.com/artistprofile.html?id=6XVAtWK1jPRnoc2okEonPg",
-  "id": "6XVAtWK1jPRnoc2okEonPg",
+  "spotifyId": "6XVAtWK1jPRnoc2okEonPg",
+  "itunesId": 1402706270,
   "genres": [
-    "umeahardcore",
-    "swedishgrindcore"
+    {
+      "genreName": "umea hardcore",
+      "positioning": {
+        "top": 11015,
+        "left": 266
+      },
+      "style": {
+        "color": "#dd4a34",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9ac9c7c810735221325695a5b651f885f936cc00",
+        "title": "e.g. Final Exit \"17 Scoops\"",
+        "trackId": "5TAvkxqRcSqQ9cNhUDR9wN"
+      },
+      "elementId": "item4511",
+      "href": "https://everynoise.com/engenremap-umeahardcore.html"
+    },
+    {
+      "genreName": "swedish grindcore",
+      "positioning": {
+        "top": 10526,
+        "left": 81
+      },
+      "style": {
+        "color": "#eb237d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b8638db23fb37f4750e779a7f9ecd5863b3520dc",
+        "title": "e.g. Gadget \"Intenso\"",
+        "trackId": "6Ei3KEZdfmU7gAzof4MiOe"
+      },
+      "elementId": "item5513",
+      "href": "https://everynoise.com/engenremap-swedishgrindcore.html"
+    }
   ]
 }

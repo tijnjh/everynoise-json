@@ -15,9 +15,44 @@
   },
   "elementId": "item190",
   "href": "https://everynoise.com/artistprofile.html?id=7eK5LLKsy1u1R6N0koqics",
-  "id": "7eK5LLKsy1u1R6N0koqics",
+  "spotifyId": "7eK5LLKsy1u1R6N0koqics",
+  "itunesId": null,
   "genres": [
-    "tejano",
-    "newtejano"
+    {
+      "genreName": "tejano",
+      "positioning": {
+        "top": 8990,
+        "left": 1007
+      },
+      "style": {
+        "color": "#a38d08",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e1e5a0acd60c9d37112368dbe467c99171054300",
+        "title": "e.g. Shelly Lares \"Ganas De Besarte\"",
+        "trackId": "7yDSq1YW5P3LkvtPbeWuyG"
+      },
+      "elementId": "item354",
+      "href": "https://everynoise.com/engenremap-tejano.html"
+    },
+    {
+      "genreName": "new tejano",
+      "positioning": {
+        "top": 7768,
+        "left": 841
+      },
+      "style": {
+        "color": "#ac8c09",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fb89648756ac55dcbb1b114bbc63b4e5e53585e2",
+        "title": "e.g. Rebecca Valadez \"No Te Voy A Perder\"",
+        "trackId": "2xZGtw6RW6qBUCeHCzaVQW"
+      },
+      "elementId": "item4807",
+      "href": "https://everynoise.com/engenremap-newtejano.html"
+    }
   ]
 }

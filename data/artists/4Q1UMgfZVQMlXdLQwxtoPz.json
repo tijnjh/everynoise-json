@@ -15,9 +15,44 @@
   },
   "elementId": "item6",
   "href": "https://everynoise.com/artistprofile.html?id=4Q1UMgfZVQMlXdLQwxtoPz",
-  "id": "4Q1UMgfZVQMlXdLQwxtoPz",
+  "spotifyId": "4Q1UMgfZVQMlXdLQwxtoPz",
+  "itunesId": null,
   "genres": [
-    "rapinde",
-    "beatboxing"
+    {
+      "genreName": "rap inde",
+      "positioning": {
+        "top": 12611,
+        "left": 1045
+      },
+      "style": {
+        "color": "#ad8117",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ab6fb892b2e68211277be3730a415e4ebefc428b",
+        "title": "e.g. L'Hexaler \"Les yeux fermés - Remix\"",
+        "trackId": "2Lpc3ycduDYwjO1Pg2WWXf"
+      },
+      "elementId": "item2881",
+      "href": "https://everynoise.com/engenremap-rapinde.html"
+    },
+    {
+      "genreName": "beatboxing",
+      "positioning": {
+        "top": 5818,
+        "left": 1051
+      },
+      "style": {
+        "color": "#a88034",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c8bb8dd95354f0f1380a7e567789d725e7d09435",
+        "title": "e.g. Footboxg \"Steps of my journey\"",
+        "trackId": "6SwsbzJb8zhSK1b5M5fY00"
+      },
+      "elementId": "item3413",
+      "href": "https://everynoise.com/engenremap-beatboxing.html"
+    }
   ]
 }

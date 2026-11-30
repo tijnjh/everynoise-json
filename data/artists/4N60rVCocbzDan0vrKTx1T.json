@@ -15,10 +15,62 @@
   },
   "elementId": "item41",
   "href": "https://everynoise.com/artistprofile.html?id=4N60rVCocbzDan0vrKTx1T",
-  "id": "4N60rVCocbzDan0vrKTx1T",
+  "spotifyId": "4N60rVCocbzDan0vrKTx1T",
+  "itunesId": null,
   "genres": [
-    "vintagefrenchelectronic",
-    "librarymusic",
-    "spytrack"
+    {
+      "genreName": "vintage french electronic",
+      "positioning": {
+        "top": 13392,
+        "left": 573
+      },
+      "style": {
+        "color": "#7c8878",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/65d336d44de7dafcb6a17ab8aa5c32fd689a645a",
+        "title": "e.g. François de Roubaix \"Dernier domicile connu - Bande originale du film \"Dernier domicile connu\"\"",
+        "trackId": "1iBF9A9VgSYOxhAhSlxJ5F"
+      },
+      "elementId": "item1801",
+      "href": "https://everynoise.com/engenremap-vintagefrenchelectronic.html"
+    },
+    {
+      "genreName": "library music",
+      "positioning": {
+        "top": 15868,
+        "left": 667
+      },
+      "style": {
+        "color": "#609093",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9545fd0bfa68d16ab60f2a2bdecd624a9a61cb0e",
+        "title": "e.g. Syd Dale \"Solo Theme\"",
+        "trackId": "1SQmnvbrEF8Ff0Arr78YZp"
+      },
+      "elementId": "item3032",
+      "href": "https://everynoise.com/engenremap-librarymusic.html"
+    },
+    {
+      "genreName": "spytrack",
+      "positioning": {
+        "top": 12511,
+        "left": 756
+      },
+      "style": {
+        "color": "#718d9e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/23f8b92a3bc2a2b44533aa08757c14ef35dea15d",
+        "title": "e.g. Brian Bennett \"Solstice\"",
+        "trackId": "6zaXiO68HYdJZY8skqLjSG"
+      },
+      "elementId": "item3543",
+      "href": "https://everynoise.com/engenremap-spytrack.html"
+    }
   ]
 }

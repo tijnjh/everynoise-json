@@ -15,9 +15,44 @@
   },
   "elementId": "item26",
   "href": "https://everynoise.com/artistprofile.html?id=5k5yIvxtsqHqWrRBF3nhSY",
-  "id": "5k5yIvxtsqHqWrRBF3nhSY",
+  "spotifyId": "5k5yIvxtsqHqWrRBF3nhSY",
+  "itunesId": null,
   "genres": [
-    "britishfolk",
-    "canterburyscene"
+    {
+      "genreName": "british folk",
+      "positioning": {
+        "top": 16565,
+        "left": 777
+      },
+      "style": {
+        "color": "#569b1c",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ed51c02cb2e8fc384dfc838869c9ec364d8eac3a",
+        "title": "e.g. Sandy Denny \"It'll Take A Long Time\"",
+        "trackId": "5Hc8WIK7qgBQ2vRSn19gG6"
+      },
+      "elementId": "item1004",
+      "href": "https://everynoise.com/engenremap-britishfolk.html"
+    },
+    {
+      "genreName": "canterbury scene",
+      "positioning": {
+        "top": 13800,
+        "left": 420
+      },
+      "style": {
+        "color": "#8b7d49",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7e4abce82534f849f2c1e14b3466d4898513ccc4",
+        "title": "e.g. Egg \"While Growing My Hair\"",
+        "trackId": "2Z10DheUv1fDPuHoMrh40Q"
+      },
+      "elementId": "item3103",
+      "href": "https://everynoise.com/engenremap-canterburyscene.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item101",
   "href": "https://everynoise.com/artistprofile.html?id=4Rgs2uEA4ZPVrfSGTcFvVm",
-  "id": "4Rgs2uEA4ZPVrfSGTcFvVm",
+  "spotifyId": "4Rgs2uEA4ZPVrfSGTcFvVm",
+  "itunesId": 522303741,
   "genres": [
-    "novampb",
-    "brazilianindie"
+    {
+      "genreName": "nova mpb",
+      "positioning": {
+        "top": 11542,
+        "left": 841
+      },
+      "style": {
+        "color": "#819412",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8b68b691603ba5ea32190aaf11010dec1e6fb9b9",
+        "title": "e.g. Tulipa Ruiz \"Só Sei Dançar Com Você\"",
+        "trackId": "4IiviKTCCIJSYsWzxCpqsD"
+      },
+      "elementId": "item356",
+      "href": "https://everynoise.com/engenremap-novampb.html"
+    },
+    {
+      "genreName": "brazilian indie",
+      "positioning": {
+        "top": 9431,
+        "left": 856
+      },
+      "style": {
+        "color": "#9b8629",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/334872d552302aaf3e054429fd6524acc4c25df2",
+        "title": "e.g. Mombojó \"nem parece\"",
+        "trackId": "49zLmHG7EXfAWD3BehzjHx"
+      },
+      "elementId": "item1934",
+      "href": "https://everynoise.com/engenremap-brazilianindie.html"
+    }
   ]
 }

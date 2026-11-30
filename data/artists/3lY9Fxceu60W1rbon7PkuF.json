@@ -15,10 +15,62 @@
   },
   "elementId": "item9",
   "href": "https://everynoise.com/artistprofile.html?id=3lY9Fxceu60W1rbon7PkuF",
-  "id": "3lY9Fxceu60W1rbon7PkuF",
+  "spotifyId": "3lY9Fxceu60W1rbon7PkuF",
+  "itunesId": null,
   "genres": [
-    "urbanoespanol",
-    "popflamenco",
-    "flamencourbano"
+    {
+      "genreName": "urbano espanol",
+      "positioning": {
+        "top": 10083,
+        "left": 1047
+      },
+      "style": {
+        "color": "#a48f07",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/37c30a46efb9e88375f5b4c38345dd29ae423dd4",
+        "title": "e.g. Soto Asa \"Smartphone\"",
+        "trackId": "7Dhvtb3KnYj2KaRKhdLhMS"
+      },
+      "elementId": "item159",
+      "href": "https://everynoise.com/engenremap-urbanoespanol.html"
+    },
+    {
+      "genreName": "pop flamenco",
+      "positioning": {
+        "top": 9955,
+        "left": 849
+      },
+      "style": {
+        "color": "#ac8408",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d477cfb6ce33eceb5e1c983e54fcab072f8b1eb5",
+        "title": "e.g. Decai \"En Una Calita\"",
+        "trackId": "42WqMWzEVa0BKYezO9IBHD"
+      },
+      "elementId": "item362",
+      "href": "https://everynoise.com/engenremap-popflamenco.html"
+    },
+    {
+      "genreName": "flamenco urbano",
+      "positioning": {
+        "top": 7067,
+        "left": 1045
+      },
+      "style": {
+        "color": "#ba8b02",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/77275d58c2385a0a3c11064bbd60c9c45dcf348a",
+        "title": "e.g. Barroso \"El Barrio de la Alegría\"",
+        "trackId": "4OsW9eWu7jyzCgDYHxCpEw"
+      },
+      "elementId": "item490",
+      "href": "https://everynoise.com/engenremap-flamencourbano.html"
+    }
   ]
 }

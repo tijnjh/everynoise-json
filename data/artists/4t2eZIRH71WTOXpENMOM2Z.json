@@ -15,10 +15,62 @@
   },
   "elementId": "item10",
   "href": "https://everynoise.com/artistprofile.html?id=4t2eZIRH71WTOXpENMOM2Z",
-  "id": "4t2eZIRH71WTOXpENMOM2Z",
+  "spotifyId": "4t2eZIRH71WTOXpENMOM2Z",
+  "itunesId": null,
   "genres": [
-    "progressivesludge",
-    "postdoommetal",
-    "portlandmetal"
+    {
+      "genreName": "progressive sludge",
+      "positioning": {
+        "top": 9908,
+        "left": 158
+      },
+      "style": {
+        "color": "#c26588",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/725813129dfae3a525feba7ded7bbefbb8b08447",
+        "title": "e.g. Kylesa \"Scapegoat - 2022 Remaster\"",
+        "trackId": "1hxxOv1emWViNUdqB5Uxe4"
+      },
+      "elementId": "item2642",
+      "href": "https://everynoise.com/engenremap-progressivesludge.html"
+    },
+    {
+      "genreName": "post-doom metal",
+      "positioning": {
+        "top": 11490,
+        "left": 127
+      },
+      "style": {
+        "color": "#c35993",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3621f441cbb5058373fb3a7d9614632f85d67eae",
+        "title": "e.g. Sumac \"Image of Control (II)\"",
+        "trackId": "309iQkCKxZMYsaHajSuah9"
+      },
+      "elementId": "item2919",
+      "href": "https://everynoise.com/engenremap-postdoommetal.html"
+    },
+    {
+      "genreName": "portland metal",
+      "positioning": {
+        "top": 10721,
+        "left": 127
+      },
+      "style": {
+        "color": "#d64d7e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fee584db137e244d6a4346346966b7118254b0ec",
+        "title": "e.g. Witch Vomit \"Buried Deep in a Bottomless Grave\"",
+        "trackId": "5w5TLZ5Nk8YZsWRWEmfaoa"
+      },
+      "elementId": "item3836",
+      "href": "https://everynoise.com/engenremap-portlandmetal.html"
+    }
   ]
 }

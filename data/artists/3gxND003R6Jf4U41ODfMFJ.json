@@ -15,9 +15,44 @@
   },
   "elementId": "item13",
   "href": "https://everynoise.com/artistprofile.html?id=3gxND003R6Jf4U41ODfMFJ",
-  "id": "3gxND003R6Jf4U41ODfMFJ",
+  "spotifyId": "3gxND003R6Jf4U41ODfMFJ",
+  "itunesId": 75752740,
   "genres": [
-    "latinmetal",
-    "bolivianmetal"
+    {
+      "genreName": "latin metal",
+      "positioning": {
+        "top": 9081,
+        "left": 298
+      },
+      "style": {
+        "color": "#d65b20",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1ccdd1056d95ad460f530a6345dd44e9ea3b6c8f",
+        "title": "e.g. Tren Loco \"Pueblo Motoquero\"",
+        "trackId": "3Qwk2xcvEh6VDp5QiKdmS4"
+      },
+      "elementId": "item1365",
+      "href": "https://everynoise.com/engenremap-latinmetal.html"
+    },
+    {
+      "genreName": "bolivian metal",
+      "positioning": {
+        "top": 7756,
+        "left": 304
+      },
+      "style": {
+        "color": "#cf643b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c21f7ad51707060d36fea6343da63bba6a179aa6",
+        "title": "e.g. Track \"Ave Fenix\"",
+        "trackId": "7AYQD0WxGhSgZpCYm8qI6v"
+      },
+      "elementId": "item5611",
+      "href": "https://everynoise.com/engenremap-bolivianmetal.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item56",
   "href": "https://everynoise.com/artistprofile.html?id=0Cu4z8KkxgdY4WdKgowro5",
-  "id": "0Cu4z8KkxgdY4WdKgowro5",
+  "spotifyId": "0Cu4z8KkxgdY4WdKgowro5",
+  "itunesId": 69902233,
   "genres": [
-    "boogiewoogie",
-    "germanblues"
+    {
+      "genreName": "boogie-woogie",
+      "positioning": {
+        "top": 18352,
+        "left": 1007
+      },
+      "style": {
+        "color": "#6a8b88",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f86c5a8a492a3c7d61016a3b540746fafc7e63f0",
+        "title": "e.g. Albert Ammons \"Boogie Woogie Prayer\"",
+        "trackId": "5DETB3BsCmTaxsdU2xSYEx"
+      },
+      "elementId": "item4112",
+      "href": "https://everynoise.com/engenremap-boogiewoogie.html"
+    },
+    {
+      "genreName": "german blues",
+      "positioning": {
+        "top": 12585,
+        "left": 815
+      },
+      "style": {
+        "color": "#928421",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a1a30152cd2b4dd9c8907d84fd162e97c73ab6de",
+        "title": "e.g. Gregor Hilden \"I Wouldn't Tread a Dog\"",
+        "trackId": "3ksGtFpyM4XLghPC5DFbeP"
+      },
+      "elementId": "item4298",
+      "href": "https://everynoise.com/engenremap-germanblues.html"
+    }
   ]
 }

@@ -15,12 +15,98 @@
   },
   "elementId": "item14",
   "href": "https://everynoise.com/artistprofile.html?id=1YczG6BNjM9XAnw64RqnXi",
-  "id": "1YczG6BNjM9XAnw64RqnXi",
+  "spotifyId": "1YczG6BNjM9XAnw64RqnXi",
+  "itunesId": null,
   "genres": [
-    "celticrock",
-    "canadianpunk",
-    "celticpunk",
-    "canadianceltic",
-    "vancouverpunk"
+    {
+      "genreName": "celtic rock",
+      "positioning": {
+        "top": 10956,
+        "left": 439
+      },
+      "style": {
+        "color": "#a1811d",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ac2998ec85cf529f6ae6af384b756f92c9a4dbdc",
+        "title": "e.g. Young Dubliners \"Foggy Dew\"",
+        "trackId": "3P5xGbdRQxsCOAcrz9B6GN"
+      },
+      "elementId": "item592",
+      "href": "https://everynoise.com/engenremap-celticrock.html"
+    },
+    {
+      "genreName": "canadian punk",
+      "positioning": {
+        "top": 7063,
+        "left": 258
+      },
+      "style": {
+        "color": "#e3501d",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/885da2d988f70504fd9b275a721bb81f6d8fc60c",
+        "title": "e.g. The Flatliners \"Fred's Got Slacks\"",
+        "trackId": "5GPrVZItFl0cxKNeRPDcPp"
+      },
+      "elementId": "item781",
+      "href": "https://everynoise.com/engenremap-canadianpunk.html"
+    },
+    {
+      "genreName": "celtic punk",
+      "positioning": {
+        "top": 7743,
+        "left": 346
+      },
+      "style": {
+        "color": "#d0690f",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/37d085dda329322cf473910b423f5b8be32ec3b7",
+        "title": "e.g. Brick Top Blaggers \"Walk the Plank Again\"",
+        "trackId": "6EiQJaVP4JLBDVhKTG8tZ3"
+      },
+      "elementId": "item1591",
+      "href": "https://everynoise.com/engenremap-celticpunk.html"
+    },
+    {
+      "genreName": "canadian celtic",
+      "positioning": {
+        "top": 13503,
+        "left": 528
+      },
+      "style": {
+        "color": "#928a18",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/412c99303f6a0a4be9d31fa51b913f989ad90edb",
+        "title": "e.g. The Barra MacNeils \"Banks of the Roses\"",
+        "trackId": "5P0n92zed6tkquSqsLdNlw"
+      },
+      "elementId": "item2271",
+      "href": "https://everynoise.com/engenremap-canadianceltic.html"
+    },
+    {
+      "genreName": "vancouver punk",
+      "positioning": {
+        "top": 8395,
+        "left": 292
+      },
+      "style": {
+        "color": "#da5728",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1642194de53a4c145e285feba9fa328e338d75d5",
+        "title": "e.g. AANTHEMS \"White Weapon\"",
+        "trackId": "6PvxWJ0SSZu5eFryOlCLS3"
+      },
+      "elementId": "item2762",
+      "href": "https://everynoise.com/engenremap-vancouverpunk.html"
+    }
   ]
 }

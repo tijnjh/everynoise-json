@@ -15,9 +15,44 @@
   },
   "elementId": "item154",
   "href": "https://everynoise.com/artistprofile.html?id=4dDgoeHthak3a0JS2ziKmE",
-  "id": "4dDgoeHthak3a0JS2ziKmE",
+  "spotifyId": "4dDgoeHthak3a0JS2ziKmE",
+  "itunesId": null,
   "genres": [
-    "modernhardrock",
-    "finnishhardrock"
+    {
+      "genreName": "modern hard rock",
+      "positioning": {
+        "top": 6038,
+        "left": 281
+      },
+      "style": {
+        "color": "#d36511",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ffbe5edee400bebd26371b8b3e7d551fad618c05",
+        "title": "e.g. Wayward Sons \"Until the End\"",
+        "trackId": "1sGZXEaPsQh6haktBQgHzT"
+      },
+      "elementId": "item840",
+      "href": "https://everynoise.com/engenremap-modernhardrock.html"
+    },
+    {
+      "genreName": "finnish hard rock",
+      "positioning": {
+        "top": 4939,
+        "left": 274
+      },
+      "style": {
+        "color": "#d76216",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/67936aaa431e22c980510d0b1f560b9e0452d984",
+        "title": "e.g. Peer Günt \"Backseat\"",
+        "trackId": "5tmeWfDdanrJNEXofs6WEU"
+      },
+      "elementId": "item3000",
+      "href": "https://everynoise.com/engenremap-finnishhardrock.html"
+    }
   ]
 }

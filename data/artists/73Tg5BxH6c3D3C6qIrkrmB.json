@@ -15,10 +15,62 @@
   },
   "elementId": "item68",
   "href": "https://everynoise.com/artistprofile.html?id=73Tg5BxH6c3D3C6qIrkrmB",
-  "id": "73Tg5BxH6c3D3C6qIrkrmB",
+  "spotifyId": "73Tg5BxH6c3D3C6qIrkrmB",
+  "itunesId": null,
   "genres": [
-    "talentshow",
-    "poprb",
-    "slowgame"
+    {
+      "genreName": "talent show",
+      "positioning": {
+        "top": 4617,
+        "left": 683
+      },
+      "style": {
+        "color": "#b18405",
+        "fontSize": "111%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9569ed39233720069f71c9e0503af9b2862c33d6",
+        "title": "e.g. Olly Murs \"Troublemaker (feat. Flo Rida)\"",
+        "trackId": "6s8nHXTJVqFjXE4yVZPDHR"
+      },
+      "elementId": "item112",
+      "href": "https://everynoise.com/engenremap-talentshow.html"
+    },
+    {
+      "genreName": "pop r&b",
+      "positioning": {
+        "top": 8101,
+        "left": 911
+      },
+      "style": {
+        "color": "#8e9602",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/99c21682a87628dbaa7331bc47cc743e174d34eb",
+        "title": "e.g. Justine Skye \"Collide (feat. Tyga)\"",
+        "trackId": "5kY2DRIom6dcVZbQb1SAX8"
+      },
+      "elementId": "item373",
+      "href": "https://everynoise.com/engenremap-poprb.html"
+    },
+    {
+      "genreName": "slow game",
+      "positioning": {
+        "top": 6265,
+        "left": 1000
+      },
+      "style": {
+        "color": "#9a9106",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f996e61dde5ac0a1c87a6cf86887dbd4011cba65",
+        "title": "e.g. Mistah Mez \"Put It on Me (feat. Rebecca Rosher)\"",
+        "trackId": "4LxZwAFCUv8peJzxYbA3LP"
+      },
+      "elementId": "item3005",
+      "href": "https://everynoise.com/engenremap-slowgame.html"
+    }
   ]
 }

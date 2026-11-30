@@ -15,9 +15,44 @@
   },
   "elementId": "item62",
   "href": "https://everynoise.com/artistprofile.html?id=3ZBPoxwCTyHHYqkcrG367H",
-  "id": "3ZBPoxwCTyHHYqkcrG367H",
+  "spotifyId": "3ZBPoxwCTyHHYqkcrG367H",
+  "itunesId": null,
   "genres": [
-    "cumbiadelsureste",
-    "musicatabasquena"
+    {
+      "genreName": "cumbia del sureste",
+      "positioning": {
+        "top": 6879,
+        "left": 1119
+      },
+      "style": {
+        "color": "#ab8c0d",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e6aa46bb2caeb77d0a93c23dc6c43268f57ddb57",
+        "title": "e.g. Los Zemvers \"Ansias de Amarte (Version 2022)\"",
+        "trackId": "1A3G5f0G5kxztno5J0hMyO"
+      },
+      "elementId": "item1201",
+      "href": "https://everynoise.com/engenremap-cumbiadelsureste.html"
+    },
+    {
+      "genreName": "musica tabasquena",
+      "positioning": {
+        "top": 8470,
+        "left": 1175
+      },
+      "style": {
+        "color": "#af850e",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b73981bbcd7e6b1e11c537d6b6025ad426daaecd",
+        "title": "e.g. Karmito Jr.Y Los Supremos \"El Atractivo\"",
+        "trackId": "4mxGz0wMuiGYD496bAesJv"
+      },
+      "elementId": "item3001",
+      "href": "https://everynoise.com/engenremap-musicatabasquena.html"
+    }
   ]
 }

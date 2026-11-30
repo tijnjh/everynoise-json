@@ -15,10 +15,62 @@
   },
   "elementId": "item47",
   "href": "https://everynoise.com/artistprofile.html?id=3FLS6y4AR3126l4D06V0ZD",
-  "id": "3FLS6y4AR3126l4D06V0ZD",
+  "spotifyId": "3FLS6y4AR3126l4D06V0ZD",
+  "itunesId": null,
   "genres": [
-    "frenchpop",
-    "chanson",
-    "frenchrock"
+    {
+      "genreName": "french pop",
+      "positioning": {
+        "top": 9855,
+        "left": 711
+      },
+      "style": {
+        "color": "#9e8708",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c4ea074194e84f4d281e0adebbcc21b660b4259b",
+        "title": "e.g. Amir \"Longtemps\"",
+        "trackId": "73yB2HMz9zu0VcueZ4P1UU"
+      },
+      "elementId": "item194",
+      "href": "https://everynoise.com/engenremap-frenchpop.html"
+    },
+    {
+      "genreName": "chanson",
+      "positioning": {
+        "top": 16202,
+        "left": 756
+      },
+      "style": {
+        "color": "#6b9007",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8de86861b43512362a32d9e5afb72ae98a9a6a14",
+        "title": "e.g. Alain Souchon \"Foule sentimentale\"",
+        "trackId": "2W4ZxAHZAXOf6r65pCskGR"
+      },
+      "elementId": "item259",
+      "href": "https://everynoise.com/engenremap-chanson.html"
+    },
+    {
+      "genreName": "french rock",
+      "positioning": {
+        "top": 11378,
+        "left": 819
+      },
+      "style": {
+        "color": "#8d8612",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/702278b04ee64dd36906cf48a11ee3bf9a8b9f22",
+        "title": "e.g. Les Wampas \"Manu Chao - Single Version\"",
+        "trackId": "3iP2zPzKv47zEB6FsQ5gKW"
+      },
+      "elementId": "item467",
+      "href": "https://everynoise.com/engenremap-frenchrock.html"
+    }
   ]
 }

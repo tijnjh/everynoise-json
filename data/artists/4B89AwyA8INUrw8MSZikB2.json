@@ -15,8 +15,26 @@
   },
   "elementId": "item123",
   "href": "https://everynoise.com/artistprofile.html?id=4B89AwyA8INUrw8MSZikB2",
-  "id": "4B89AwyA8INUrw8MSZikB2",
+  "spotifyId": "4B89AwyA8INUrw8MSZikB2",
+  "itunesId": null,
   "genres": [
-    "hardcoretechno"
+    {
+      "genreName": "hardcore techno",
+      "positioning": {
+        "top": 1839,
+        "left": 703
+      },
+      "style": {
+        "color": "#e26364",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/deea68e94a46de87ca6ee08df8f0ea0e76338d00",
+        "title": "e.g. Urban Hype \"A Trip to Trumpton\"",
+        "trackId": "2XOZtfX5jRhHClanQCQKCB"
+      },
+      "elementId": "item1134",
+      "href": "https://everynoise.com/engenremap-hardcoretechno.html"
+    }
   ]
 }

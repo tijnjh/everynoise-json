@@ -15,9 +15,44 @@
   },
   "elementId": "item40",
   "href": "https://everynoise.com/artistprofile.html?id=3jNze9OEa5Yq8VILTFbaCD",
-  "id": "3jNze9OEa5Yq8VILTFbaCD",
+  "spotifyId": "3jNze9OEa5Yq8VILTFbaCD",
+  "itunesId": null,
   "genres": [
-    "okinawanpop",
-    "jreggae"
+    {
+      "genreName": "okinawan pop",
+      "positioning": {
+        "top": 5845,
+        "left": 576
+      },
+      "style": {
+        "color": "#b67e17",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0c1fbf79c5a0bbaf67f5d678e2318b75b6b4ab2f",
+        "title": "e.g. BEGIN \"島人ぬ宝\"",
+        "trackId": "41nBBliSNmH1Qv9HSjHF9l"
+      },
+      "elementId": "item1375",
+      "href": "https://everynoise.com/engenremap-okinawanpop.html"
+    },
+    {
+      "genreName": "j-reggae",
+      "positioning": {
+        "top": 5212,
+        "left": 996
+      },
+      "style": {
+        "color": "#c0830e",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/24bf9b913b2172a1bf633d28a60f3d1e30692677",
+        "title": "e.g. Boxer Kid \"ネズミの詩\"",
+        "trackId": "3MeWdASN6KmNcq2sWdQLcw"
+      },
+      "elementId": "item2034",
+      "href": "https://everynoise.com/engenremap-jreggae.html"
+    }
   ]
 }

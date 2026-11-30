@@ -15,9 +15,44 @@
   },
   "elementId": "item70",
   "href": "https://everynoise.com/artistprofile.html?id=2trPBzjIxkW4PBCoJ9EMff",
-  "id": "2trPBzjIxkW4PBCoJ9EMff",
+  "spotifyId": "2trPBzjIxkW4PBCoJ9EMff",
+  "itunesId": null,
   "genres": [
-    "irishrock",
-    "celticrock"
+    {
+      "genreName": "irish rock",
+      "positioning": {
+        "top": 10337,
+        "left": 449
+      },
+      "style": {
+        "color": "#9b841a",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c544ab744cbf6ac2d9bde244e45b224072620b8c",
+        "title": "e.g. Bell X1 \"The Great Defector\"",
+        "trackId": "5r1y7XYDcTtDLJHzFgODOu"
+      },
+      "elementId": "item370",
+      "href": "https://everynoise.com/engenremap-irishrock.html"
+    },
+    {
+      "genreName": "celtic rock",
+      "positioning": {
+        "top": 10956,
+        "left": 439
+      },
+      "style": {
+        "color": "#a1811d",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ac2998ec85cf529f6ae6af384b756f92c9a4dbdc",
+        "title": "e.g. Young Dubliners \"Foggy Dew\"",
+        "trackId": "3P5xGbdRQxsCOAcrz9B6GN"
+      },
+      "elementId": "item592",
+      "href": "https://everynoise.com/engenremap-celticrock.html"
+    }
   ]
 }

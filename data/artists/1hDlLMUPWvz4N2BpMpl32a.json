@@ -15,9 +15,44 @@
   },
   "elementId": "item116",
   "href": "https://everynoise.com/artistprofile.html?id=1hDlLMUPWvz4N2BpMpl32a",
-  "id": "1hDlLMUPWvz4N2BpMpl32a",
+  "spotifyId": "1hDlLMUPWvz4N2BpMpl32a",
+  "itunesId": null,
   "genres": [
-    "blackthrash",
-    "blackdeath"
+    {
+      "genreName": "black thrash",
+      "positioning": {
+        "top": 10018,
+        "left": 129
+      },
+      "style": {
+        "color": "#e43773",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2efe88664fd76358e3bc43e051fdd7a103135c56",
+        "title": "e.g. Deathhammer \"Warriors of Evil\"",
+        "trackId": "6jwaOZS3PhZk4SNxII4Uof"
+      },
+      "elementId": "item2650",
+      "href": "https://everynoise.com/engenremap-blackthrash.html"
+    },
+    {
+      "genreName": "black death",
+      "positioning": {
+        "top": 11748,
+        "left": 87
+      },
+      "style": {
+        "color": "#dc3587",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/23f03e8f4f148ee74448770e24335b3b1d21dd45",
+        "title": "e.g. Diocletian \"Wretched Sons\"",
+        "trackId": "1rbPdy3TmvQYHEtqZKDGHZ"
+      },
+      "elementId": "item4651",
+      "href": "https://everynoise.com/engenremap-blackdeath.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item31",
   "href": "https://everynoise.com/artistprofile.html?id=0vL5aeUgB40QfmprJKhpOq",
-  "id": "0vL5aeUgB40QfmprJKhpOq",
+  "spotifyId": "0vL5aeUgB40QfmprJKhpOq",
+  "itunesId": null,
   "genres": [
-    "germanjazz",
-    "austrianjazz"
+    {
+      "genreName": "german jazz",
+      "positioning": {
+        "top": 17692,
+        "left": 724
+      },
+      "style": {
+        "color": "#539798",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1fc84f3f3cf9564d680c1a6a1f76299e9cc705cf",
+        "title": "e.g. Michael Wollny \"Velvet Gloves & Spit\"",
+        "trackId": "5AbvIJTlfp52S6b9WipNBC"
+      },
+      "elementId": "item2730",
+      "href": "https://everynoise.com/engenremap-germanjazz.html"
+    },
+    {
+      "genreName": "austrian jazz",
+      "positioning": {
+        "top": 17183,
+        "left": 828
+      },
+      "style": {
+        "color": "#58997b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2d6009267cd8b52dc4ba75f2757cdb8b6475f492",
+        "title": "e.g. Wolfgang Muthspiel \"Ending Music\"",
+        "trackId": "36EEVk3plesqeyTtZRhFHM"
+      },
+      "elementId": "item5100",
+      "href": "https://everynoise.com/engenremap-austrianjazz.html"
+    }
   ]
 }

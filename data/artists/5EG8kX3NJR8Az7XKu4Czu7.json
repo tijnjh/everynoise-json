@@ -15,10 +15,62 @@
   },
   "elementId": "item42",
   "href": "https://everynoise.com/artistprofile.html?id=5EG8kX3NJR8Az7XKu4Czu7",
-  "id": "5EG8kX3NJR8Az7XKu4Czu7",
+  "spotifyId": "5EG8kX3NJR8Az7XKu4Czu7",
+  "itunesId": null,
   "genres": [
-    "bachatadominicana",
-    "merengue",
-    "merenguetipico"
+    {
+      "genreName": "bachata dominicana",
+      "positioning": {
+        "top": 7521,
+        "left": 1231
+      },
+      "style": {
+        "color": "#a59305",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/86247580fd92e955ba67de48017aac06ee33fc6e",
+        "title": "e.g. Kiko Rodriguez \"Vagabundo, Borracho y Loco\"",
+        "trackId": "7HaK3CjawpQc6kKJXAIrcw"
+      },
+      "elementId": "item496",
+      "href": "https://everynoise.com/engenremap-bachatadominicana.html"
+    },
+    {
+      "genreName": "merengue",
+      "positioning": {
+        "top": 12747,
+        "left": 1060
+      },
+      "style": {
+        "color": "#b87c08",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/91280a8687a1b94d0953f8a2fabbda9991e08655",
+        "title": "e.g. Monchy Capricho \"Siervo de Amor\"",
+        "trackId": "5ylSx7NURdp7559JuEfopl"
+      },
+      "elementId": "item1163",
+      "href": "https://everynoise.com/engenremap-merengue.html"
+    },
+    {
+      "genreName": "merengue tipico",
+      "positioning": {
+        "top": 13249,
+        "left": 1082
+      },
+      "style": {
+        "color": "#c0780a",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2b108edeb73e65ef285946eb049a52e99d41c25e",
+        "title": "e.g. El Prodigio \"Ta' Buena\"",
+        "trackId": "2zHFgOgtiH5X3Up92IltJi"
+      },
+      "elementId": "item2838",
+      "href": "https://everynoise.com/engenremap-merenguetipico.html"
+    }
   ]
 }

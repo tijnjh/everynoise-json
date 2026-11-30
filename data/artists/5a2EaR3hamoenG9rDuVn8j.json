@@ -15,12 +15,98 @@
   },
   "elementId": "item93",
   "href": "https://everynoise.com/artistprofile.html?id=5a2EaR3hamoenG9rDuVn8j",
-  "id": "5a2EaR3hamoenG9rDuVn8j",
+  "spotifyId": "5a2EaR3hamoenG9rDuVn8j",
+  "itunesId": null,
   "genres": [
-    "rock",
-    "funk",
-    "funkrock",
-    "minneapolissound",
-    "synthfunk"
+    {
+      "genreName": "rock",
+      "positioning": {
+        "top": 11552,
+        "left": 563
+      },
+      "style": {
+        "color": "#ac7119",
+        "fontSize": "141%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c5efbed38649f0676181dc6bb6e3c8644925726e",
+        "title": "e.g. Black Sabbath \"Paranoid - 2012 - Remaster\"",
+        "trackId": "1Y373MqadDRtclJNdnUXVc"
+      },
+      "elementId": "item3",
+      "href": "https://everynoise.com/engenremap-rock.html"
+    },
+    {
+      "genreName": "funk",
+      "positioning": {
+        "top": 9793,
+        "left": 919
+      },
+      "style": {
+        "color": "#9d7713",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0828205618d475ae2cb78ec293777236db583054",
+        "title": "e.g. Dazz Band \"Let It Whip\"",
+        "trackId": "2UCgWpa2r4ytWueNItYbWE"
+      },
+      "elementId": "item231",
+      "href": "https://everynoise.com/engenremap-funk.html"
+    },
+    {
+      "genreName": "funk rock",
+      "positioning": {
+        "top": 7236,
+        "left": 774
+      },
+      "style": {
+        "color": "#b96925",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/32eb8ce9e7c32c8a90cc356ef418f4ccc4206d12",
+        "title": "e.g. Primus \"Jerry Was A Race Car Driver\"",
+        "trackId": "19C0LKY3DCcQtuviPJNy5d"
+      },
+      "elementId": "item242",
+      "href": "https://everynoise.com/engenremap-funkrock.html"
+    },
+    {
+      "genreName": "minneapolis sound",
+      "positioning": {
+        "top": 3510,
+        "left": 1028
+      },
+      "style": {
+        "color": "#a47a16",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5575847f260fd42ddd69e7741f7149c20d494a2a",
+        "title": "e.g. Sheila E. \"The Glamorous Life\"",
+        "trackId": "179SfVFJ0ZN41toTxnpgRD"
+      },
+      "elementId": "item1014",
+      "href": "https://everynoise.com/engenremap-minneapolissound.html"
+    },
+    {
+      "genreName": "synth funk",
+      "positioning": {
+        "top": 5063,
+        "left": 1009
+      },
+      "style": {
+        "color": "#a47830",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c21380168f4f9263a3c30505e5d1d9e5b4d99187",
+        "title": "e.g. Psychic Mirrors \"Island Girl\"",
+        "trackId": "2n2C5eahczWXA8mY08TqgR"
+      },
+      "elementId": "item1067",
+      "href": "https://everynoise.com/engenremap-synthfunk.html"
+    }
   ]
 }

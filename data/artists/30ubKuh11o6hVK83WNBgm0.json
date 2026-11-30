@@ -15,9 +15,44 @@
   },
   "elementId": "item105",
   "href": "https://everynoise.com/artistprofile.html?id=30ubKuh11o6hVK83WNBgm0",
-  "id": "30ubKuh11o6hVK83WNBgm0",
+  "spotifyId": "30ubKuh11o6hVK83WNBgm0",
+  "itunesId": null,
   "genres": [
-    "rockabilly",
-    "westernswing"
+    {
+      "genreName": "rockabilly",
+      "positioning": {
+        "top": 15522,
+        "left": 763
+      },
+      "style": {
+        "color": "#877d0e",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ac03d09d91b7e32a83cf73f8230d2f8e52c8c16e",
+        "title": "e.g. Gene Vincent \"Lotta Lovin'\"",
+        "trackId": "6KQvsxXgoQ6kmgabMbRGXI"
+      },
+      "elementId": "item308",
+      "href": "https://everynoise.com/engenremap-rockabilly.html"
+    },
+    {
+      "genreName": "western swing",
+      "positioning": {
+        "top": 17278,
+        "left": 911
+      },
+      "style": {
+        "color": "#5d8f14",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a0122b69f9302121300460ee814cbc6d04878981",
+        "title": "e.g. Bob Wills & His Texas Playboys \"Bubbles In My Beer\"",
+        "trackId": "1F3mSC4XyYA7h7xlo85bjt"
+      },
+      "elementId": "item1939",
+      "href": "https://everynoise.com/engenremap-westernswing.html"
+    }
   ]
 }

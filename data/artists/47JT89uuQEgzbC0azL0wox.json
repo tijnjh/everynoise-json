@@ -15,9 +15,44 @@
   },
   "elementId": "item136",
   "href": "https://everynoise.com/artistprofile.html?id=47JT89uuQEgzbC0azL0wox",
-  "id": "47JT89uuQEgzbC0azL0wox",
+  "spotifyId": "47JT89uuQEgzbC0azL0wox",
+  "itunesId": null,
   "genres": [
-    "childrensmusic",
-    "preschoolchildrensmusic"
+    {
+      "genreName": "children's music",
+      "positioning": {
+        "top": 12524,
+        "left": 1066
+      },
+      "style": {
+        "color": "#78920f",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e164782566f1fc73e8b9bf658ad0ae83b2a4a4ea",
+        "title": "e.g. Grover \"Old MacDonald Had a Farm\"",
+        "trackId": "6w9nu3LpQlk1l55WTW4jRh"
+      },
+      "elementId": "item274",
+      "href": "https://everynoise.com/engenremap-childrensmusic.html"
+    },
+    {
+      "genreName": "preschool children's music",
+      "positioning": {
+        "top": 8976,
+        "left": 1144
+      },
+      "style": {
+        "color": "#749613",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0579a90f91589dcda133c5c793823ebebd4f7bc7",
+        "title": "e.g. Little Treehouse \"Halloween Night\"",
+        "trackId": "5fSlG9kCmFTSjGH6CYRyHE"
+      },
+      "elementId": "item635",
+      "href": "https://everynoise.com/engenremap-preschoolchildrensmusic.html"
+    }
   ]
 }

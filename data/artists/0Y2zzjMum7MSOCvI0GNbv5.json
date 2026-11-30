@@ -15,10 +15,62 @@
   },
   "elementId": "item2",
   "href": "https://everynoise.com/artistprofile.html?id=0Y2zzjMum7MSOCvI0GNbv5",
-  "id": "0Y2zzjMum7MSOCvI0GNbv5",
+  "spotifyId": "0Y2zzjMum7MSOCvI0GNbv5",
+  "itunesId": 1489610622,
   "genres": [
-    "lithuanianpop",
-    "lithuanianhiphop",
-    "lithuaniantrap"
+    {
+      "genreName": "lithuanian pop",
+      "positioning": {
+        "top": 4968,
+        "left": 851
+      },
+      "style": {
+        "color": "#a58816",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8c6202cc8a484001c568f8e3d52f309c0c83c9fd",
+        "title": "e.g. Leon Somov \"Dūšia\"",
+        "trackId": "6EDkypy5ljL7oAmYBALM1T"
+      },
+      "elementId": "item1963",
+      "href": "https://everynoise.com/engenremap-lithuanianpop.html"
+    },
+    {
+      "genreName": "lithuanian hip hop",
+      "positioning": {
+        "top": 5125,
+        "left": 1094
+      },
+      "style": {
+        "color": "#a28919",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/002884724b51152380ad1632dd5d8d44e536a4fc",
+        "title": "e.g. Karpiz \"Kambariokai\"",
+        "trackId": "7KjFrr8CbFW0DlQRQG57bZ"
+      },
+      "elementId": "item3402",
+      "href": "https://everynoise.com/engenremap-lithuanianhiphop.html"
+    },
+    {
+      "genreName": "lithuanian trap",
+      "positioning": {
+        "top": 4149,
+        "left": 1148
+      },
+      "style": {
+        "color": "#81a00c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/27fba067e12a20d6aa219444b0734ce4f6238a74",
+        "title": "e.g. Bienis \"Nebenoriu Grįžt\"",
+        "trackId": "4jLnDOowKIWB6SQfoerIkG"
+      },
+      "elementId": "item3600",
+      "href": "https://everynoise.com/engenremap-lithuaniantrap.html"
+    }
   ]
 }

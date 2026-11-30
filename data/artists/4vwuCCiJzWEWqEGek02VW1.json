@@ -15,9 +15,44 @@
   },
   "elementId": "item32",
   "href": "https://everynoise.com/artistprofile.html?id=4vwuCCiJzWEWqEGek02VW1",
-  "id": "4vwuCCiJzWEWqEGek02VW1",
+  "spotifyId": "4vwuCCiJzWEWqEGek02VW1",
+  "itunesId": null,
   "genres": [
-    "bulgarianfolk",
-    "horo"
+    {
+      "genreName": "bulgarian folk",
+      "positioning": {
+        "top": 18644,
+        "left": 362
+      },
+      "style": {
+        "color": "#699539",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e1eafe260e9641fadf0d3033d80daf9d21b61421",
+        "title": "e.g. Philip Koutev Ensemble \"Polegnala E Tudora - Tudora Has Lied Down\"",
+        "trackId": "7AZUIuctnjZucItLDfYpvo"
+      },
+      "elementId": "item5451",
+      "href": "https://everynoise.com/engenremap-bulgarianfolk.html"
+    },
+    {
+      "genreName": "horo",
+      "positioning": {
+        "top": 17709,
+        "left": 517
+      },
+      "style": {
+        "color": "#988f8b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/21406b9df0d7b41d8d096239fb099b104ea9d78d",
+        "title": "e.g. Petko Radev \"Krivo Sadovsko Horo\"",
+        "trackId": "1eTmYYDtzshDKxIqXEfjVj"
+      },
+      "elementId": "item6192",
+      "href": "https://everynoise.com/engenremap-horo.html"
+    }
   ]
 }

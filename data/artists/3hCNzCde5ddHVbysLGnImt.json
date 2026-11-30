@@ -15,9 +15,44 @@
   },
   "elementId": "item105",
   "href": "https://everynoise.com/artistprofile.html?id=3hCNzCde5ddHVbysLGnImt",
-  "id": "3hCNzCde5ddHVbysLGnImt",
+  "spotifyId": "3hCNzCde5ddHVbysLGnImt",
+  "itunesId": null,
   "genres": [
-    "meditation",
-    "shakuhachi"
+    {
+      "genreName": "meditation",
+      "positioning": {
+        "top": 19521,
+        "left": 87
+      },
+      "style": {
+        "color": "#4270d0",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/32f3164533b69a3dd621f42f5c81b2bf38a09b16",
+        "title": "e.g. Steven Halpern \"Om Zone 2.0 - I\"",
+        "trackId": "0mUambukVp9jZNQtdlnH0s"
+      },
+      "elementId": "item503",
+      "href": "https://everynoise.com/engenremap-meditation.html"
+    },
+    {
+      "genreName": "shakuhachi",
+      "positioning": {
+        "top": 21547,
+        "left": 306
+      },
+      "style": {
+        "color": "#1faf74",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e0419a4fb1bac5880940ce95bf58beeff2d16d49",
+        "title": "e.g. Yoshikazu Iwamoto \"Sna an\"",
+        "trackId": "716r7KCqTICPEKjsk6ZigE"
+      },
+      "elementId": "item5023",
+      "href": "https://everynoise.com/engenremap-shakuhachi.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item130",
   "href": "https://everynoise.com/artistprofile.html?id=61moC9SES4VqIxhU1QuOqX",
-  "id": "61moC9SES4VqIxhU1QuOqX",
+  "spotifyId": "61moC9SES4VqIxhU1QuOqX",
+  "itunesId": null,
   "genres": [
-    "austinmetal",
-    "texaspunk"
+    {
+      "genreName": "austin metal",
+      "positioning": {
+        "top": 8565,
+        "left": 198
+      },
+      "style": {
+        "color": "#d95460",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/283219d6ffcab71b5d25d0e4e41086af981c13d9",
+        "title": "e.g. The High Cost of Playing God \"Judge. Jury. Executioner.\"",
+        "trackId": "0cPXVvXhFwqTnskHFtDMZ4"
+      },
+      "elementId": "item3576",
+      "href": "https://everynoise.com/engenremap-austinmetal.html"
+    },
+    {
+      "genreName": "texas punk",
+      "positioning": {
+        "top": 9995,
+        "left": 335
+      },
+      "style": {
+        "color": "#d8532e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d3b665eeda1b206ab583328ff0fbf84587cab5b8",
+        "title": "e.g. Sniper 66 \"Annihilator\"",
+        "trackId": "6iuyJWITxQK57XgFeDVpbj"
+      },
+      "elementId": "item4116",
+      "href": "https://everynoise.com/engenremap-texaspunk.html"
+    }
   ]
 }

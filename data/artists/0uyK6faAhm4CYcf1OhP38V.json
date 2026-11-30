@@ -15,9 +15,44 @@
   },
   "elementId": "item28",
   "href": "https://everynoise.com/artistprofile.html?id=0uyK6faAhm4CYcf1OhP38V",
-  "id": "0uyK6faAhm4CYcf1OhP38V",
+  "spotifyId": "0uyK6faAhm4CYcf1OhP38V",
+  "itunesId": null,
   "genres": [
-    "instrumentalfunk",
-    "electricbass"
+    {
+      "genreName": "instrumental funk",
+      "positioning": {
+        "top": 13212,
+        "left": 965
+      },
+      "style": {
+        "color": "#9c8386",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/db765389a5b5ea60fd298d06f34a0ab84b6546b8",
+        "title": "e.g. The New Mastersounds \"Freckles\"",
+        "trackId": "1cGpjqxs56wNKE6LOBnUcD"
+      },
+      "elementId": "item1238",
+      "href": "https://everynoise.com/engenremap-instrumentalfunk.html"
+    },
+    {
+      "genreName": "electric bass",
+      "positioning": {
+        "top": 15547,
+        "left": 806
+      },
+      "style": {
+        "color": "#698d7b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1da7c469d3c323fd625118b8123d89adef71dfb7",
+        "title": "e.g. Alain Caron \"P.A.C. Man\"",
+        "trackId": "3zvq4tHlCZCNor1HpUtKnU"
+      },
+      "elementId": "item2357",
+      "href": "https://everynoise.com/engenremap-electricbass.html"
+    }
   ]
 }

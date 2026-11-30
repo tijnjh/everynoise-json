@@ -15,9 +15,44 @@
   },
   "elementId": "item109",
   "href": "https://everynoise.com/artistprofile.html?id=6ETMcnmPCgAsflnXRTvNgS",
-  "id": "6ETMcnmPCgAsflnXRTvNgS",
+  "spotifyId": "6ETMcnmPCgAsflnXRTvNgS",
+  "itunesId": null,
   "genres": [
-    "filthstep",
-    "deathstep"
+    {
+      "genreName": "filthstep",
+      "positioning": {
+        "top": 3185,
+        "left": 736
+      },
+      "style": {
+        "color": "#d27d54",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6662a42a9e4ee4bdf07fd8675138c42e2167bf82",
+        "title": "e.g. Downlink \"Bass War\"",
+        "trackId": "7IBgeY65xRyq4UzKVUACN6"
+      },
+      "elementId": "item1155",
+      "href": "https://everynoise.com/engenremap-filthstep.html"
+    },
+    {
+      "genreName": "deathstep",
+      "positioning": {
+        "top": 4237,
+        "left": 604
+      },
+      "style": {
+        "color": "#db7557",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ea456ea9ac2090b05ce6617ad46c8707c89e1cfe",
+        "title": "e.g. TenGraphs \"Broken Will\"",
+        "trackId": "48qAx0Xekp9VO4lKwYaieh"
+      },
+      "elementId": "item2237",
+      "href": "https://everynoise.com/engenremap-deathstep.html"
+    }
   ]
 }

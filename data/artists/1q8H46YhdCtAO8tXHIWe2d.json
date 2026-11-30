@@ -15,10 +15,62 @@
   },
   "elementId": "item14",
   "href": "https://everynoise.com/artistprofile.html?id=1q8H46YhdCtAO8tXHIWe2d",
-  "id": "1q8H46YhdCtAO8tXHIWe2d",
+  "spotifyId": "1q8H46YhdCtAO8tXHIWe2d",
+  "itunesId": 1023012904,
   "genres": [
-    "germanindie",
-    "munichindie",
-    "germanindiepop"
+    {
+      "genreName": "german indie",
+      "positioning": {
+        "top": 8087,
+        "left": 703
+      },
+      "style": {
+        "color": "#9a8627",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/eae3ed34d540ce647c238fda91453a714c1ad8db",
+        "title": "e.g. Gisbert Zu Knyphausen \"Dreh dich nicht um\"",
+        "trackId": "2c9NNuOGFS3L9QOs0RdB9M"
+      },
+      "elementId": "item955",
+      "href": "https://everynoise.com/engenremap-germanindie.html"
+    },
+    {
+      "genreName": "munich indie",
+      "positioning": {
+        "top": 8030,
+        "left": 670
+      },
+      "style": {
+        "color": "#9b872a",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8430acd46b4a74a3a2bf9605427e187676af0a35",
+        "title": "e.g. KYTES \"Go Out\"",
+        "trackId": "7tYnpPyqNpfth2mPYxdqh3"
+      },
+      "elementId": "item2989",
+      "href": "https://everynoise.com/engenremap-munichindie.html"
+    },
+    {
+      "genreName": "german indie pop",
+      "positioning": {
+        "top": 5579,
+        "left": 756
+      },
+      "style": {
+        "color": "#9e8c2a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6c3c12f4d54e85499adc77aebdeb0a1cbe5999dd",
+        "title": "e.g. Betterov \"Schlaf gut\"",
+        "trackId": "7F1tsrQG6qkTU0J33oJULz"
+      },
+      "elementId": "item3152",
+      "href": "https://everynoise.com/engenremap-germanindiepop.html"
+    }
   ]
 }

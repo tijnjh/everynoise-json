@@ -15,9 +15,44 @@
   },
   "elementId": "item15",
   "href": "https://everynoise.com/artistprofile.html?id=59MLpExNATdutMccpV1unk",
-  "id": "59MLpExNATdutMccpV1unk",
+  "spotifyId": "59MLpExNATdutMccpV1unk",
+  "itunesId": null,
   "genres": [
-    "oktoberfest",
-    "blaskapelle"
+    {
+      "genreName": "oktoberfest",
+      "positioning": {
+        "top": 4442,
+        "left": 763
+      },
+      "style": {
+        "color": "#d06a11",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/91fa4e4b53ba15d3b815f321916f8bccd7bfff68",
+        "title": "e.g. Original Oktoberfest Band \"Liechtensteiner Polka\"",
+        "trackId": "3vkzwjaoaPumPdSoFnSSbx"
+      },
+      "elementId": "item2131",
+      "href": "https://everynoise.com/engenremap-oktoberfest.html"
+    },
+    {
+      "genreName": "blaskapelle",
+      "positioning": {
+        "top": 19696,
+        "left": 777
+      },
+      "style": {
+        "color": "#5b92a8",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3843a640ef0cf7b8a91d25e648a45e9639838d64",
+        "title": "e.g. Robert Payer Und Seine Original Burgenlandkapelle \"In der Weinschenke\"",
+        "trackId": "0dvilfmZdOsWG0wO0tWDxD"
+      },
+      "elementId": "item3070",
+      "href": "https://everynoise.com/engenremap-blaskapelle.html"
+    }
   ]
 }

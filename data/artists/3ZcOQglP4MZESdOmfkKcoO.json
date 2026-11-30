@@ -15,9 +15,44 @@
   },
   "elementId": "item20",
   "href": "https://everynoise.com/artistprofile.html?id=3ZcOQglP4MZESdOmfkKcoO",
-  "id": "3ZcOQglP4MZESdOmfkKcoO",
+  "spotifyId": "3ZcOQglP4MZESdOmfkKcoO",
+  "itunesId": 60663018,
   "genres": [
-    "fotbollslatar",
-    "kalmarindie"
+    {
+      "genreName": "fotbollslatar",
+      "positioning": {
+        "top": 8766,
+        "left": 788
+      },
+      "style": {
+        "color": "#a5800c",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bb94eebd5d99019ad14285d992378dc72949cb67",
+        "title": "e.g. De Vet Du \"SUPA\"",
+        "trackId": "4gORd3Ws62ueWU2tQ2Fe16"
+      },
+      "elementId": "item1657",
+      "href": "https://everynoise.com/engenremap-fotbollslatar.html"
+    },
+    {
+      "genreName": "kalmar indie",
+      "positioning": {
+        "top": 10251,
+        "left": 586
+      },
+      "style": {
+        "color": "#a1880b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e9c0dd56380a582315e9d668890dfd2591578b50",
+        "title": "e.g. 2 Blyga Läppar \"Världens bästa tjej\"",
+        "trackId": "18Y3agCTURI4uyBasv5wnY"
+      },
+      "elementId": "item4534",
+      "href": "https://everynoise.com/engenremap-kalmarindie.html"
+    }
   ]
 }

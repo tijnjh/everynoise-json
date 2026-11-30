@@ -15,9 +15,44 @@
   },
   "elementId": "item94",
   "href": "https://everynoise.com/artistprofile.html?id=3psGx4vHU5wppi9QVYETGb",
-  "id": "3psGx4vHU5wppi9QVYETGb",
+  "spotifyId": "3psGx4vHU5wppi9QVYETGb",
+  "itunesId": null,
   "genres": [
-    "postscreamo",
-    "dcindie"
+    {
+      "genreName": "post-screamo",
+      "positioning": {
+        "top": 3156,
+        "left": 253
+      },
+      "style": {
+        "color": "#dd6414",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/129df4160c80158ed4ff0791519b4e3df4192acc",
+        "title": "e.g. Heartist \"Skeletons\"",
+        "trackId": "0Kxo5gRKRJTsZdoBZW2a5L"
+      },
+      "elementId": "item1800",
+      "href": "https://everynoise.com/engenremap-postscreamo.html"
+    },
+    {
+      "genreName": "dc indie",
+      "positioning": {
+        "top": 9414,
+        "left": 510
+      },
+      "style": {
+        "color": "#a1823b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3578ab431ddc25c4337a19d49a6e26711b8413f8",
+        "title": "e.g. Oh He Dead \"Is It My Love\"",
+        "trackId": "3GEpeE6Y70ttI1nzFpoVFV"
+      },
+      "elementId": "item3662",
+      "href": "https://everynoise.com/engenremap-dcindie.html"
+    }
   ]
 }

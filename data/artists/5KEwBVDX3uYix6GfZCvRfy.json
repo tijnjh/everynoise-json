@@ -15,9 +15,44 @@
   },
   "elementId": "item92",
   "href": "https://everynoise.com/artistprofile.html?id=5KEwBVDX3uYix6GfZCvRfy",
-  "id": "5KEwBVDX3uYix6GfZCvRfy",
+  "spotifyId": "5KEwBVDX3uYix6GfZCvRfy",
+  "itunesId": 97242324,
   "genres": [
-    "chamberchoir",
-    "hungarianchoir"
+    {
+      "genreName": "chamber choir",
+      "positioning": {
+        "top": 22151,
+        "left": 110
+      },
+      "style": {
+        "color": "#219c45",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/24df2c05eef7506802f54787cf3ec8ab06f698f1",
+        "title": "e.g. Tenebrae \"Miserere\"",
+        "trackId": "2ED1VZ53iRImo252U2PEsu"
+      },
+      "elementId": "item5238",
+      "href": "https://everynoise.com/engenremap-chamberchoir.html"
+    },
+    {
+      "genreName": "hungarian choir",
+      "positioning": {
+        "top": 20894,
+        "left": 201
+      },
+      "style": {
+        "color": "#2f962a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b23760cd32e9bec81845c783d5107f711c9800b1",
+        "title": "e.g. Budapest Chorus \"Let the Light Shine on Me\"",
+        "trackId": "423I6tHhYULreftcEFfcvN"
+      },
+      "elementId": "item6275",
+      "href": "https://everynoise.com/engenremap-hungarianchoir.html"
+    }
   ]
 }

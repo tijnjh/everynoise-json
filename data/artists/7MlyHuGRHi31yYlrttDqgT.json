@@ -15,9 +15,44 @@
   },
   "elementId": "item48",
   "href": "https://everynoise.com/artistprofile.html?id=7MlyHuGRHi31yYlrttDqgT",
-  "id": "7MlyHuGRHi31yYlrttDqgT",
+  "spotifyId": "7MlyHuGRHi31yYlrttDqgT",
+  "itunesId": null,
   "genres": [
-    "punk",
-    "skatepunk"
+    {
+      "genreName": "punk",
+      "positioning": {
+        "top": 8873,
+        "left": 350
+      },
+      "style": {
+        "color": "#d75421",
+        "fontSize": "111%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fca55654c7bbd62eaa1455a33b0dfaf8c9503d1c",
+        "title": "e.g. Dead Kennedys \"Holiday in Cambodia - Single Version\"",
+        "trackId": "6ZR7gzHIvcj4qvo5q4kqXN"
+      },
+      "elementId": "item114",
+      "href": "https://everynoise.com/engenremap-punk.html"
+    },
+    {
+      "genreName": "skate punk",
+      "positioning": {
+        "top": 7409,
+        "left": 342
+      },
+      "style": {
+        "color": "#e5530d",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/239ca6e880cb7edd95afd8e5e36c49b51bf26ad5",
+        "title": "e.g. Lagwagon \"May 16\"",
+        "trackId": "2y2E0ix0iJWQWUMmlbTWjg"
+      },
+      "elementId": "item428",
+      "href": "https://everynoise.com/engenremap-skatepunk.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item25",
   "href": "https://everynoise.com/artistprofile.html?id=5XFKOAxf3r9rhqWOnVVVDg",
-  "id": "5XFKOAxf3r9rhqWOnVVVDg",
+  "spotifyId": "5XFKOAxf3r9rhqWOnVVVDg",
+  "itunesId": null,
   "genres": [
-    "boleromexicano",
-    "jazzmexicano"
+    {
+      "genreName": "bolero mexicano",
+      "positioning": {
+        "top": 18381,
+        "left": 864
+      },
+      "style": {
+        "color": "#5a960c",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ab48c386318dd2651fe38a11e040e3f92b4fd885",
+        "title": "e.g. Los Fantasmas \"Pagina Blanca\"",
+        "trackId": "4QDMOJChtxXm5yjNTOgtxO"
+      },
+      "elementId": "item967",
+      "href": "https://everynoise.com/engenremap-boleromexicano.html"
+    },
+    {
+      "genreName": "jazz mexicano",
+      "positioning": {
+        "top": 15110,
+        "left": 788
+      },
+      "style": {
+        "color": "#729164",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4ad214b14ac1df935a254c4bc15f755facc41d60",
+        "title": "e.g. Iraida Noriega \"La Puerta\"",
+        "trackId": "43ZmGAx61ddujbcz63hAVm"
+      },
+      "elementId": "item2981",
+      "href": "https://everynoise.com/engenremap-jazzmexicano.html"
+    }
   ]
 }

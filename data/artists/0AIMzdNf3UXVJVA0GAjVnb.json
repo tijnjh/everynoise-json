@@ -15,9 +15,44 @@
   },
   "elementId": "item32",
   "href": "https://everynoise.com/artistprofile.html?id=0AIMzdNf3UXVJVA0GAjVnb",
-  "id": "0AIMzdNf3UXVJVA0GAjVnb",
+  "spotifyId": "0AIMzdNf3UXVJVA0GAjVnb",
+  "itunesId": null,
   "genres": [
-    "portlandhiphop",
-    "modernfunk"
+    {
+      "genreName": "portland hip hop",
+      "positioning": {
+        "top": 10746,
+        "left": 1009
+      },
+      "style": {
+        "color": "#9d8419",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/38344922a711ddbcb5bf9f013f32c20e9e409771",
+        "title": "e.g. Mic Capes \"RELOADED 2.0\"",
+        "trackId": "3MKWUl4PW57B4UyVyPLKje"
+      },
+      "elementId": "item1621",
+      "href": "https://everynoise.com/engenremap-portlandhiphop.html"
+    },
+    {
+      "genreName": "modern funk",
+      "positioning": {
+        "top": 5855,
+        "left": 955
+      },
+      "style": {
+        "color": "#b27b31",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7d9448b1bce74a4a8802e5cc604e1750a174c235",
+        "title": "e.g. Doctorfunk \"Gotta Get Funky\"",
+        "trackId": "7aFBO4VuZsGqyTrWBAAp7j"
+      },
+      "elementId": "item2923",
+      "href": "https://everynoise.com/engenremap-modernfunk.html"
+    }
   ]
 }

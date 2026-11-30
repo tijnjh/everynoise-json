@@ -15,9 +15,44 @@
   },
   "elementId": "item26",
   "href": "https://everynoise.com/artistprofile.html?id=4JQg5WvUpf1i6C295xLzVn",
-  "id": "4JQg5WvUpf1i6C295xLzVn",
+  "spotifyId": "4JQg5WvUpf1i6C295xLzVn",
+  "itunesId": null,
   "genres": [
-    "brassensemble",
-    "euphonium"
+    {
+      "genreName": "brass ensemble",
+      "positioning": {
+        "top": 20748,
+        "left": 492
+      },
+      "style": {
+        "color": "#3997bf",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/72f95b60ba770eab130960aa1c17aaa4735edd3e",
+        "title": "e.g. The Philip Jones Brass Ensemble \"Entry of the Gladiators (Arr. for Brass Ensemble)\"",
+        "trackId": "2x0iD3KWQJq42iizPCMg3e"
+      },
+      "elementId": "item4817",
+      "href": "https://everynoise.com/engenremap-brassensemble.html"
+    },
+    {
+      "genreName": "euphonium",
+      "positioning": {
+        "top": 21206,
+        "left": 456
+      },
+      "style": {
+        "color": "#1aacdc",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/75fa943fd1e0350d0452161040eec6f7385c1beb",
+        "title": "e.g. Bastien Baumet \"Symphonic Variants: I. Allegro con brio\"",
+        "trackId": "4fO8TmY6Hla6GGWMdvme32"
+      },
+      "elementId": "item6091",
+      "href": "https://everynoise.com/engenremap-euphonium.html"
+    }
   ]
 }

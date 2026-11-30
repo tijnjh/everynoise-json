@@ -15,9 +15,44 @@
   },
   "elementId": "item139",
   "href": "https://everynoise.com/artistprofile.html?id=3GaPCgO5Bpa8hbTuEVCo38",
-  "id": "3GaPCgO5Bpa8hbTuEVCo38",
+  "spotifyId": "3GaPCgO5Bpa8hbTuEVCo38",
+  "itunesId": 24416792,
   "genres": [
-    "melancholia",
-    "lundindie"
+    {
+      "genreName": "melancholia",
+      "positioning": {
+        "top": 13589,
+        "left": 469
+      },
+      "style": {
+        "color": "#729133",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/48a0c49f1b9535c993aa10f214ebff14a3ceaef9",
+        "title": "e.g. Low \"Lullaby\"",
+        "trackId": "1De66xUavye2fNqhCwtgyo"
+      },
+      "elementId": "item211",
+      "href": "https://everynoise.com/engenremap-melancholia.html"
+    },
+    {
+      "genreName": "lund indie",
+      "positioning": {
+        "top": 9921,
+        "left": 364
+      },
+      "style": {
+        "color": "#a7804a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f17edf5c1c5a3ebe40e6a3473458423ebe2be9b5",
+        "title": "e.g. Underjordiska Lyxorkestern \"Genom dörren\"",
+        "trackId": "6xb1SAZd2ZWOoUadcrk52U"
+      },
+      "elementId": "item4209",
+      "href": "https://everynoise.com/engenremap-lundindie.html"
+    }
   ]
 }

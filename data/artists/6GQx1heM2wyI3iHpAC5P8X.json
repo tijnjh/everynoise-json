@@ -15,9 +15,44 @@
   },
   "elementId": "item84",
   "href": "https://everynoise.com/artistprofile.html?id=6GQx1heM2wyI3iHpAC5P8X",
-  "id": "6GQx1heM2wyI3iHpAC5P8X",
+  "spotifyId": "6GQx1heM2wyI3iHpAC5P8X",
+  "itunesId": null,
   "genres": [
-    "electronictrap",
-    "vaportwitch"
+    {
+      "genreName": "electronic trap",
+      "positioning": {
+        "top": 3519,
+        "left": 858
+      },
+      "style": {
+        "color": "#c58240",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/55bed6188a62980f91f4fe05595e4e543ca1d4f8",
+        "title": "e.g. UZ \"Fire\"",
+        "trackId": "1ZHrfrQ9eH6TKxEqdpJumL"
+      },
+      "elementId": "item508",
+      "href": "https://everynoise.com/engenremap-electronictrap.html"
+    },
+    {
+      "genreName": "vapor twitch",
+      "positioning": {
+        "top": 5855,
+        "left": 828
+      },
+      "style": {
+        "color": "#a28f5c",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b29f103a4adbd0983b509f5a78a1b86e502e4f43",
+        "title": "e.g. Point Point \"Hands - Samaran Remix\"",
+        "trackId": "3wbStGLUrWpzsoiQ3Ojn2H"
+      },
+      "elementId": "item918",
+      "href": "https://everynoise.com/engenremap-vaportwitch.html"
+    }
   ]
 }

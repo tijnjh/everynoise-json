@@ -15,9 +15,44 @@
   },
   "elementId": "item92",
   "href": "https://everynoise.com/artistprofile.html?id=6dnpkeAbm7HalFQqqn0L2L",
-  "id": "6dnpkeAbm7HalFQqqn0L2L",
+  "spotifyId": "6dnpkeAbm7HalFQqqn0L2L",
+  "itunesId": null,
   "genres": [
-    "chileanmetal",
-    "chileanblackmetal"
+    {
+      "genreName": "chilean metal",
+      "positioning": {
+        "top": 9896,
+        "left": 251
+      },
+      "style": {
+        "color": "#d35756",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5c64bdb0e969623cc750e94ec8eebf2c07e3680d",
+        "title": "e.g. Undercroft \"Carros De Fuegg\"",
+        "trackId": "2l8dOkZk5Bth3E3keO3ymH"
+      },
+      "elementId": "item4855",
+      "href": "https://everynoise.com/engenremap-chileanmetal.html"
+    },
+    {
+      "genreName": "chilean black metal",
+      "positioning": {
+        "top": 11161,
+        "left": 85
+      },
+      "style": {
+        "color": "#cf437b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b4888cf9c9012467e1eb412cb7daa3580c5eb200",
+        "title": "e.g. Miserycore \"Milicia de Rabia\"",
+        "trackId": "2Q9ioktLG7vwS7TG5qJNuM"
+      },
+      "elementId": "item6166",
+      "href": "https://everynoise.com/engenremap-chileanblackmetal.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item148",
   "href": "https://everynoise.com/artistprofile.html?id=6xaac111QOTmr34KOKswBK",
-  "id": "6xaac111QOTmr34KOKswBK",
+  "spotifyId": "6xaac111QOTmr34KOKswBK",
+  "itunesId": null,
   "genres": [
-    "pagode",
-    "sambamoderno"
+    {
+      "genreName": "pagode",
+      "positioning": {
+        "top": 11529,
+        "left": 830
+      },
+      "style": {
+        "color": "#ad8002",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ae2ea19c6d7f8bb6fd5fb6ec2be8fd9a068a55e1",
+        "title": "e.g. Katinguelê \"Inaraí\"",
+        "trackId": "56bWd9eEu5xsIWETPBIA8k"
+      },
+      "elementId": "item157",
+      "href": "https://everynoise.com/engenremap-pagode.html"
+    },
+    {
+      "genreName": "samba moderno",
+      "positioning": {
+        "top": 12909,
+        "left": 881
+      },
+      "style": {
+        "color": "#a38402",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0df9c5e99f348554977e70ca6a6e11cf32b1fbda",
+        "title": "e.g. Inácio Rios \"Formando Par\"",
+        "trackId": "5ZePeL1ugBJfZgwfhLR9F2"
+      },
+      "elementId": "item1362",
+      "href": "https://everynoise.com/engenremap-sambamoderno.html"
+    }
   ]
 }

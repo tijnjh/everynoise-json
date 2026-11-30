@@ -15,9 +15,44 @@
   },
   "elementId": "item86",
   "href": "https://everynoise.com/artistprofile.html?id=4bKua8ww7A7uJtXCou4evs",
-  "id": "4bKua8ww7A7uJtXCou4evs",
+  "spotifyId": "4bKua8ww7A7uJtXCou4evs",
+  "itunesId": null,
   "genres": [
-    "adelaideindie",
-    "adelaidepunk"
+    {
+      "genreName": "adelaide indie",
+      "positioning": {
+        "top": 7943,
+        "left": 402
+      },
+      "style": {
+        "color": "#a8811c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9ee51078abb2075025f428f25de50b0dbc48665c",
+        "title": "e.g. stripes. \"background music\"",
+        "trackId": "5Czi1ZExM84nZ03eSS60EW"
+      },
+      "elementId": "item4399",
+      "href": "https://everynoise.com/engenremap-adelaideindie.html"
+    },
+    {
+      "genreName": "adelaide punk",
+      "positioning": {
+        "top": 8074,
+        "left": 291
+      },
+      "style": {
+        "color": "#da5c2f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/373283b598e7030fb0913f28d454de37cfb516cd",
+        "title": "e.g. West Thebarton \"You've Got the Love - triple j Like a Version\"",
+        "trackId": "761vlOh9yw7w8ff5Npdgux"
+      },
+      "elementId": "item5037",
+      "href": "https://everynoise.com/engenremap-adelaidepunk.html"
+    }
   ]
 }

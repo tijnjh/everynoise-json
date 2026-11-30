@@ -15,9 +15,44 @@
   },
   "elementId": "item100",
   "href": "https://everynoise.com/artistprofile.html?id=5noEmysOA1Jgdh0A4VZ5fs",
-  "id": "5noEmysOA1Jgdh0A4VZ5fs",
+  "spotifyId": "5noEmysOA1Jgdh0A4VZ5fs",
+  "itunesId": null,
   "genres": [
-    "pianorock",
-    "newjerseyindie"
+    {
+      "genreName": "piano rock",
+      "positioning": {
+        "top": 12549,
+        "left": 588
+      },
+      "style": {
+        "color": "#9a820c",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/12219c6fd17e96b5196e2ec083d825ee8d13b8e3",
+        "title": "e.g. Jack's Mannequin \"Dark Blue - 2015 Remastered\"",
+        "trackId": "3tZwKujD64Ad6vlDVxZOrg"
+      },
+      "elementId": "item139",
+      "href": "https://everynoise.com/engenremap-pianorock.html"
+    },
+    {
+      "genreName": "new jersey indie",
+      "positioning": {
+        "top": 10831,
+        "left": 408
+      },
+      "style": {
+        "color": "#a57c32",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d83ea178c2e7601e5713c51551ff8422f5aa3b41",
+        "title": "e.g. ManDancing \"Coffer\"",
+        "trackId": "65QFjz3LgppgOEzJaXwDsa"
+      },
+      "elementId": "item970",
+      "href": "https://everynoise.com/engenremap-newjerseyindie.html"
+    }
   ]
 }

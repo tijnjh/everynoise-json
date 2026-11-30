@@ -15,9 +15,44 @@
   },
   "elementId": "item80",
   "href": "https://everynoise.com/artistprofile.html?id=69WQ89PcEphKGzJoWZMx5f",
-  "id": "69WQ89PcEphKGzJoWZMx5f",
+  "spotifyId": "69WQ89PcEphKGzJoWZMx5f",
+  "itunesId": null,
   "genres": [
-    "symphonicdeathmetal",
-    "dutchdeathmetal"
+    {
+      "genreName": "symphonic death metal",
+      "positioning": {
+        "top": 6260,
+        "left": 138
+      },
+      "style": {
+        "color": "#d75a65",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2ef2033513fc3393b39412ca3c27b503c8187eca",
+        "title": "e.g. Shade Empire \"Anti-Life Saviour\"",
+        "trackId": "6ZLvGsqHR5C5K230eFXDkb"
+      },
+      "elementId": "item3024",
+      "href": "https://everynoise.com/engenremap-symphonicdeathmetal.html"
+    },
+    {
+      "genreName": "dutch death metal",
+      "positioning": {
+        "top": 10330,
+        "left": 138
+      },
+      "style": {
+        "color": "#e83e78",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fdb417c8c16a33f19f6e2604fed3955443a2b67b",
+        "title": "e.g. Asphyx \"Deathhammer\"",
+        "trackId": "2ksYrC3madk64jdG4XMt10"
+      },
+      "elementId": "item4778",
+      "href": "https://everynoise.com/engenremap-dutchdeathmetal.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item1",
   "href": "https://everynoise.com/artistprofile.html?id=16Tv8Es1dOEzT0hHKA9ChT",
-  "id": "16Tv8Es1dOEzT0hHKA9ChT",
+  "spotifyId": "16Tv8Es1dOEzT0hHKA9ChT",
+  "itunesId": null,
   "genres": [
-    "zarzuela",
-    "historicorchestralperformance"
+    {
+      "genreName": "zarzuela",
+      "positioning": {
+        "top": 21352,
+        "left": 481
+      },
+      "style": {
+        "color": "#439539",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/74339797fe00de740bf8cdf8db83fc109557b190",
+        "title": "e.g. Amadeo Vives \"Doña Francisquita, Act III: Fandango\"",
+        "trackId": "3cmhVxTqjhwkdeYyWgPvJ1"
+      },
+      "elementId": "item5469",
+      "href": "https://everynoise.com/engenremap-zarzuela.html"
+    },
+    {
+      "genreName": "historic orchestral performance",
+      "positioning": {
+        "top": 21951,
+        "left": 275
+      },
+      "style": {
+        "color": "#309391",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0ff673912034896b4db33c0038b934d4df19dc8f",
+        "title": "e.g. Joseph Keilberth \"Dvořák: Cello Concerto in B Minor, Op. 104, B. 191: II. Adagio ma non troppo\"",
+        "trackId": "0nufVSUhqUuu77jU4Oamfe"
+      },
+      "elementId": "item5989",
+      "href": "https://everynoise.com/engenremap-historicorchestralperformance.html"
+    }
   ]
 }

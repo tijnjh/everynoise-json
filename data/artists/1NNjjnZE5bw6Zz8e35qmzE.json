@@ -15,9 +15,44 @@
   },
   "elementId": "item82",
   "href": "https://everynoise.com/artistprofile.html?id=1NNjjnZE5bw6Zz8e35qmzE",
-  "id": "1NNjjnZE5bw6Zz8e35qmzE",
+  "spotifyId": "1NNjjnZE5bw6Zz8e35qmzE",
+  "itunesId": null,
   "genres": [
-    "soundart",
-    "japanesetraditional"
+    {
+      "genreName": "sound art",
+      "positioning": {
+        "top": 16803,
+        "left": 220
+      },
+      "style": {
+        "color": "#5078b5",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/de9033c13238bb254902a6ef5e0f170b65f74c03",
+        "title": "e.g. William Basinski \"Melancholia II\"",
+        "trackId": "243SYVzBHECQf3paZxeHGd"
+      },
+      "elementId": "item3400",
+      "href": "https://everynoise.com/engenremap-soundart.html"
+    },
+    {
+      "genreName": "japanese traditional",
+      "positioning": {
+        "top": 19182,
+        "left": 354
+      },
+      "style": {
+        "color": "#219ac7",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/67b8699ca44b3e411e49a880a77918a6ae1e8332",
+        "title": "e.g. Aiko Hasegawa \"The Moment of Spring: Part II\"",
+        "trackId": "0vLIj5OEcgdSv6zUxOuX4O"
+      },
+      "elementId": "item4181",
+      "href": "https://everynoise.com/engenremap-japanesetraditional.html"
+    }
   ]
 }

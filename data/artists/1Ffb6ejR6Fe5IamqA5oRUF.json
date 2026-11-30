@@ -15,12 +15,98 @@
   },
   "elementId": "item22",
   "href": "https://everynoise.com/artistprofile.html?id=1Ffb6ejR6Fe5IamqA5oRUF",
-  "id": "1Ffb6ejR6Fe5IamqA5oRUF",
+  "spotifyId": "1Ffb6ejR6Fe5IamqA5oRUF",
+  "itunesId": null,
   "genres": [
-    "rock",
-    "modernrock",
-    "metalcore",
-    "melodicmetalcore",
-    "ukmetalcore"
+    {
+      "genreName": "rock",
+      "positioning": {
+        "top": 11552,
+        "left": 563
+      },
+      "style": {
+        "color": "#ac7119",
+        "fontSize": "141%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c5efbed38649f0676181dc6bb6e3c8644925726e",
+        "title": "e.g. Black Sabbath \"Paranoid - 2012 - Remaster\"",
+        "trackId": "1Y373MqadDRtclJNdnUXVc"
+      },
+      "elementId": "item3",
+      "href": "https://everynoise.com/engenremap-rock.html"
+    },
+    {
+      "genreName": "modern rock",
+      "positioning": {
+        "top": 5689,
+        "left": 471
+      },
+      "style": {
+        "color": "#bd7812",
+        "fontSize": "127%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a7a72315d777f4ed078d955238f9db158c915fc1",
+        "title": "e.g. Cage The Elephant \"Cigarette Daydreams\"",
+        "trackId": "2tznHmp70DxMyr2XhWLOW0"
+      },
+      "elementId": "item10",
+      "href": "https://everynoise.com/engenremap-modernrock.html"
+    },
+    {
+      "genreName": "metalcore",
+      "positioning": {
+        "top": 5143,
+        "left": 207
+      },
+      "style": {
+        "color": "#e65121",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8e092b34292c9e65ebb185de3e118d15bfd39093",
+        "title": "e.g. Kingdom Of Giants \"Wasted Space\"",
+        "trackId": "2swqb0ij8Xpksi4A7tqE6i"
+      },
+      "elementId": "item172",
+      "href": "https://everynoise.com/engenremap-metalcore.html"
+    },
+    {
+      "genreName": "melodic metalcore",
+      "positioning": {
+        "top": 5715,
+        "left": 201
+      },
+      "style": {
+        "color": "#e94c2f",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/819ad3103bc07695733e8148d15a569a08041464",
+        "title": "e.g. Unearth \"My Will Be Done\"",
+        "trackId": "76u2aab2a33Ohs7dOKoUOa"
+      },
+      "elementId": "item208",
+      "href": "https://everynoise.com/engenremap-melodicmetalcore.html"
+    },
+    {
+      "genreName": "uk metalcore",
+      "positioning": {
+        "top": 5965,
+        "left": 214
+      },
+      "style": {
+        "color": "#dd591c",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d07d041e6882504c93433806e2adb9e50a919e1c",
+        "title": "e.g. While She Sleeps \"Silence Speaks\"",
+        "trackId": "2hpiAF6SdteB0RbSTSMaXq"
+      },
+      "elementId": "item487",
+      "href": "https://everynoise.com/engenremap-ukmetalcore.html"
+    }
   ]
 }

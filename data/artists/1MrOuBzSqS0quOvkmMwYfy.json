@@ -15,10 +15,62 @@
   },
   "elementId": "item22",
   "href": "https://everynoise.com/artistprofile.html?id=1MrOuBzSqS0quOvkmMwYfy",
-  "id": "1MrOuBzSqS0quOvkmMwYfy",
+  "spotifyId": "1MrOuBzSqS0quOvkmMwYfy",
+  "itunesId": null,
   "genres": [
-    "oldtime",
-    "modernoldtime",
-    "oldtimefiddle"
+    {
+      "genreName": "old-time",
+      "positioning": {
+        "top": 19404,
+        "left": 953
+      },
+      "style": {
+        "color": "#58962d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b51a8e1cee40059d9a0818287701f4afbb3fab00",
+        "title": "e.g. Tommy Jarrell \"As Time Draws Near\"",
+        "trackId": "4XUDVNYVXRxd658PqWj57r"
+      },
+      "elementId": "item2932",
+      "href": "https://everynoise.com/engenremap-oldtime.html"
+    },
+    {
+      "genreName": "modern old-time",
+      "positioning": {
+        "top": 15605,
+        "left": 781
+      },
+      "style": {
+        "color": "#769a35",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0873f4ef97eae9bd6f39c72c7c2fe7f540141d0a",
+        "title": "e.g. Rayna Gellert \"Tupelo Blues\"",
+        "trackId": "528Oe9lGa5o2zG3H2vVECj"
+      },
+      "elementId": "item2993",
+      "href": "https://everynoise.com/engenremap-modernoldtime.html"
+    },
+    {
+      "genreName": "old-time fiddle",
+      "positioning": {
+        "top": 16349,
+        "left": 708
+      },
+      "style": {
+        "color": "#70a15b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/aaefe9826e6af840594136527768f5cbf7cab6ea",
+        "title": "e.g. Rhys Jones, Jeff Miller And Jim Nelson \"Possum On A Rail\"",
+        "trackId": "3d6nIsqIYrUMLvC3UqphIU"
+      },
+      "elementId": "item5004",
+      "href": "https://everynoise.com/engenremap-oldtimefiddle.html"
+    }
   ]
 }

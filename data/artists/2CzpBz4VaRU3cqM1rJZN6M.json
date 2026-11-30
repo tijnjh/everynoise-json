@@ -15,10 +15,62 @@
   },
   "elementId": "item70",
   "href": "https://everynoise.com/artistprofile.html?id=2CzpBz4VaRU3cqM1rJZN6M",
-  "id": "2CzpBz4VaRU3cqM1rJZN6M",
+  "spotifyId": "2CzpBz4VaRU3cqM1rJZN6M",
+  "itunesId": 1458962633,
   "genres": [
-    "norwegianpop",
-    "norwegianindie",
-    "norwegiancontemporaryjazz"
+    {
+      "genreName": "norwegian pop",
+      "positioning": {
+        "top": 8802,
+        "left": 624
+      },
+      "style": {
+        "color": "#8e9112",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e786a574eb5ba9cf3cf84a88b6024d19584b55eb",
+        "title": "e.g. Sondre Justad \"Ikke som de andre\"",
+        "trackId": "3lYlbSVfxrSDE7FwO5fzzI"
+      },
+      "elementId": "item502",
+      "href": "https://everynoise.com/engenremap-norwegianpop.html"
+    },
+    {
+      "genreName": "norwegian indie",
+      "positioning": {
+        "top": 11157,
+        "left": 530
+      },
+      "style": {
+        "color": "#868e25",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b4ceb717d534341f9ac5783803109fefab528cda",
+        "title": "e.g. No. 4 \"Alt feil\"",
+        "trackId": "25CQfz3L7sryoWvBlMmD40"
+      },
+      "elementId": "item678",
+      "href": "https://everynoise.com/engenremap-norwegianindie.html"
+    },
+    {
+      "genreName": "norwegian contemporary jazz",
+      "positioning": {
+        "top": 15998,
+        "left": 636
+      },
+      "style": {
+        "color": "#57958c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5e56ecd980cf168f024232fbf2c68ccea7921a96",
+        "title": "e.g. Ellen Andrea Wang \"Strange Flower\"",
+        "trackId": "5yXxlQuUaPjIrHe3e6QKrb"
+      },
+      "elementId": "item4436",
+      "href": "https://everynoise.com/engenremap-norwegiancontemporaryjazz.html"
+    }
   ]
 }

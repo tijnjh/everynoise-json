@@ -15,9 +15,44 @@
   },
   "elementId": "item4",
   "href": "https://everynoise.com/artistprofile.html?id=2FVxgqlPSC0Y7CopU1JcnG",
-  "id": "2FVxgqlPSC0Y7CopU1JcnG",
+  "spotifyId": "2FVxgqlPSC0Y7CopU1JcnG",
+  "itunesId": null,
   "genres": [
-    "chinesepostrock",
-    "wuhanindie"
+    {
+      "genreName": "chinese post-rock",
+      "positioning": {
+        "top": 11538,
+        "left": 380
+      },
+      "style": {
+        "color": "#7c9492",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ccb894d31414857a8a134e7b67e3ad401d37bc96",
+        "title": "e.g. Wang Wen \"Lonely God\"",
+        "trackId": "3SKkAg69JprN3tuPPTRFVI"
+      },
+      "elementId": "item5283",
+      "href": "https://everynoise.com/engenremap-chinesepostrock.html"
+    },
+    {
+      "genreName": "wuhan indie",
+      "positioning": {
+        "top": 9365,
+        "left": 466
+      },
+      "style": {
+        "color": "#9a883b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5bf8678f45d4fe7893053d43c177bdd4eb3b6e48",
+        "title": "e.g. Da Da Yue Dui \"南方\"",
+        "trackId": "7vn49ZdixEcFx3mFlSwtgF"
+      },
+      "elementId": "item5502",
+      "href": "https://everynoise.com/engenremap-wuhanindie.html"
+    }
   ]
 }

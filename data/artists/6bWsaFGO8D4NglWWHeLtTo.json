@@ -15,9 +15,44 @@
   },
   "elementId": "item78",
   "href": "https://everynoise.com/artistprofile.html?id=6bWsaFGO8D4NglWWHeLtTo",
-  "id": "6bWsaFGO8D4NglWWHeLtTo",
+  "spotifyId": "6bWsaFGO8D4NglWWHeLtTo",
+  "itunesId": null,
   "genres": [
-    "tolkienmetal",
-    "germanblackmetal"
+    {
+      "genreName": "tolkien metal",
+      "positioning": {
+        "top": 8074,
+        "left": 142
+      },
+      "style": {
+        "color": "#cf5666",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/21199322e9e7fa6f32d695e925002b4bd0390b83",
+        "title": "e.g. Emyn Muil \"Turin Son of Hurin\"",
+        "trackId": "7L35B0BIyyiMBAUDkifqUX"
+      },
+      "elementId": "item2058",
+      "href": "https://everynoise.com/engenremap-tolkienmetal.html"
+    },
+    {
+      "genreName": "german black metal",
+      "positioning": {
+        "top": 10122,
+        "left": 73
+      },
+      "style": {
+        "color": "#c94a80",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/49dd168dd5f859b2c28e81e139b4c3828d741242",
+        "title": "e.g. Totenwache \"Urteil: Niedergang\"",
+        "trackId": "5qG6pdOeRyYhLwkbL7OWkE"
+      },
+      "elementId": "item3928",
+      "href": "https://everynoise.com/engenremap-germanblackmetal.html"
+    }
   ]
 }

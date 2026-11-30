@@ -15,9 +15,44 @@
   },
   "elementId": "item42",
   "href": "https://everynoise.com/artistprofile.html?id=3nV9bKTXqVjo897Ph9g7nM",
-  "id": "3nV9bKTXqVjo897Ph9g7nM",
+  "spotifyId": "3nV9bKTXqVjo897Ph9g7nM",
+  "itunesId": 1014911715,
   "genres": [
-    "polishsynthpop",
-    "minimalsynth"
+    {
+      "genreName": "polish synthpop",
+      "positioning": {
+        "top": 5696,
+        "left": 593
+      },
+      "style": {
+        "color": "#a18839",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9a6fa5fce0b0d130631872f05c0ae159fd0fc99f",
+        "title": "e.g. Niemoc \"Wyspy Chłodne\"",
+        "trackId": "1VhyJaKgs5u00awh4gdN0j"
+      },
+      "elementId": "item3670",
+      "href": "https://everynoise.com/engenremap-polishsynthpop.html"
+    },
+    {
+      "genreName": "minimal synth",
+      "positioning": {
+        "top": 4208,
+        "left": 739
+      },
+      "style": {
+        "color": "#9e8aa6",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a2a7d1ed8fc4a9dc64792313a079729e317a424d",
+        "title": "e.g. Ortrotasce \"World Unrelated\"",
+        "trackId": "0MzEfBVrKL4pgTWqnpeBeC"
+      },
+      "elementId": "item5605",
+      "href": "https://everynoise.com/engenremap-minimalsynth.html"
+    }
   ]
 }

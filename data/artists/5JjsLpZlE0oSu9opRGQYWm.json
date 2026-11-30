@@ -15,10 +15,62 @@
   },
   "elementId": "item36",
   "href": "https://everynoise.com/artistprofile.html?id=5JjsLpZlE0oSu9opRGQYWm",
-  "id": "5JjsLpZlE0oSu9opRGQYWm",
+  "spotifyId": "5JjsLpZlE0oSu9opRGQYWm",
+  "itunesId": 23499655,
   "genres": [
-    "artpunk",
-    "experimentalrock",
-    "nowave"
+    {
+      "genreName": "art punk",
+      "positioning": {
+        "top": 10239,
+        "left": 542
+      },
+      "style": {
+        "color": "#b9643b",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/29dd9c281ae1abf5f78f17d7cb9579a78e8c55a2",
+        "title": "e.g. Wire \"Mannequin - 2006 Remastered Version\"",
+        "trackId": "5LEwYNnwG1RSVseSmMZQpo"
+      },
+      "elementId": "item1073",
+      "href": "https://everynoise.com/engenremap-artpunk.html"
+    },
+    {
+      "genreName": "experimental rock",
+      "positioning": {
+        "top": 12599,
+        "left": 449
+      },
+      "style": {
+        "color": "#9b6b63",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cde35a4596e2408ef4580ef7bc15874813b9e786",
+        "title": "e.g. Suicide \"Surrender ('88 Version) (2023 Remaster)\"",
+        "trackId": "784ypNcE0CXkfUxUiu0U9n"
+      },
+      "elementId": "item1485",
+      "href": "https://everynoise.com/engenremap-experimentalrock.html"
+    },
+    {
+      "genreName": "no wave",
+      "positioning": {
+        "top": 10325,
+        "left": 561
+      },
+      "style": {
+        "color": "#a56e5d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/616d7ac49c34ca4ed8b09b38151acdce2fe4f1cc",
+        "title": "e.g. Bush Tetras \"You Can't Be Funky\"",
+        "trackId": "43v9KODObXQjxm0ADkEuU6"
+      },
+      "elementId": "item2176",
+      "href": "https://everynoise.com/engenremap-nowave.html"
+    }
   ]
 }

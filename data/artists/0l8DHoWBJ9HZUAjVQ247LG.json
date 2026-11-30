@@ -15,9 +15,44 @@
   },
   "elementId": "item68",
   "href": "https://everynoise.com/artistprofile.html?id=0l8DHoWBJ9HZUAjVQ247LG",
-  "id": "0l8DHoWBJ9HZUAjVQ247LG",
+  "spotifyId": "0l8DHoWBJ9HZUAjVQ247LG",
+  "itunesId": null,
   "genres": [
-    "drillandbass",
-    "breakcore"
+    {
+      "genreName": "drill and bass",
+      "positioning": {
+        "top": 5289,
+        "left": 810
+      },
+      "style": {
+        "color": "#b177a1",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/85e920fc0e7ebb7cd6b37e07eeca96ebde863c54",
+        "title": "e.g. µ-Ziq \"Brace Yourself Jason\"",
+        "trackId": "4Z8jptUDjJDuxBf0pSOvSi"
+      },
+      "elementId": "item2852",
+      "href": "https://everynoise.com/engenremap-drillandbass.html"
+    },
+    {
+      "genreName": "breakcore",
+      "positioning": {
+        "top": 4237,
+        "left": 783
+      },
+      "style": {
+        "color": "#c96792",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c8cf98befeca6f8584324f5ad74bf9fa2286de9b",
+        "title": "e.g. Ladyscraper \"My Gums Bleed For This Type Of Shit\"",
+        "trackId": "5taH4EtIKoVksnO8zomhrk"
+      },
+      "elementId": "item3209",
+      "href": "https://everynoise.com/engenremap-breakcore.html"
+    }
   ]
 }

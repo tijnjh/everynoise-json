@@ -15,9 +15,44 @@
   },
   "elementId": "item37",
   "href": "https://everynoise.com/artistprofile.html?id=2NiUPMptQVZUavQTdvnJ2W",
-  "id": "2NiUPMptQVZUavQTdvnJ2W",
+  "spotifyId": "2NiUPMptQVZUavQTdvnJ2W",
+  "itunesId": null,
   "genres": [
-    "beatlesque",
-    "peruvianrock"
+    {
+      "genreName": "beatlesque",
+      "positioning": {
+        "top": 10613,
+        "left": 454
+      },
+      "style": {
+        "color": "#a97817",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d7e2ae28bafe7cba2626d7717932773e6dc0d4b8",
+        "title": "e.g. Badfinger \"Baby Blue - Remastered 2010\"",
+        "trackId": "6S3JlDAGk3uu3NtZbPnuhS"
+      },
+      "elementId": "item501",
+      "href": "https://everynoise.com/engenremap-beatlesque.html"
+    },
+    {
+      "genreName": "peruvian rock",
+      "positioning": {
+        "top": 8546,
+        "left": 588
+      },
+      "style": {
+        "color": "#b77a1c",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0823814c5199e90a5c2e7d254cc1a06eb110bddc",
+        "title": "e.g. Cementerio Club \"Inmortales\"",
+        "trackId": "79VP5Ap32a7ilnhZL0nn8v"
+      },
+      "elementId": "item1535",
+      "href": "https://everynoise.com/engenremap-peruvianrock.html"
+    }
   ]
 }

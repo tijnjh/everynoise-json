@@ -15,10 +15,62 @@
   },
   "elementId": "item42",
   "href": "https://everynoise.com/artistprofile.html?id=2lSF63SRPd450Q968OQKWL",
-  "id": "2lSF63SRPd450Q968OQKWL",
+  "spotifyId": "2lSF63SRPd450Q968OQKWL",
+  "itunesId": null,
   "genres": [
-    "basesdefreestyle",
-    "rapchileno",
-    "rapsurenochileno"
+    {
+      "genreName": "bases de freestyle",
+      "positioning": {
+        "top": 8964,
+        "left": 1203
+      },
+      "style": {
+        "color": "#9e894c",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a3c49bab2fa395dba257c0a1e9a611c61d1b32b8",
+        "title": "e.g. Eznar Beats \"Mozzafiato\"",
+        "trackId": "231p3phtA8BG0ejgCfGiEc"
+      },
+      "elementId": "item1013",
+      "href": "https://everynoise.com/engenremap-basesdefreestyle.html"
+    },
+    {
+      "genreName": "rap chileno",
+      "positioning": {
+        "top": 11815,
+        "left": 1090
+      },
+      "style": {
+        "color": "#ac8114",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/923cff1f59d2bbad3f246a39ca177a1bc63cd1a1",
+        "title": "e.g. Bufalo Dit \"Sin Diplomas\"",
+        "trackId": "5OtHwOHXIuIsv9tib1J1ZS"
+      },
+      "elementId": "item1096",
+      "href": "https://everynoise.com/engenremap-rapchileno.html"
+    },
+    {
+      "genreName": "rap sureno chileno",
+      "positioning": {
+        "top": 11041,
+        "left": 1053
+      },
+      "style": {
+        "color": "#ad851e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1021dfc3191e839a9cf28905cc2433f5c69d3149",
+        "title": "e.g. Control Habilis \"Los Niños Son Crueles\"",
+        "trackId": "4Nagat3U1ZT9dSdnEfpKSi"
+      },
+      "elementId": "item4822",
+      "href": "https://everynoise.com/engenremap-rapsurenochileno.html"
+    }
   ]
 }

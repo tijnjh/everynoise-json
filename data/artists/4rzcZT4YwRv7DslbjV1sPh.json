@@ -15,9 +15,44 @@
   },
   "elementId": "item87",
   "href": "https://everynoise.com/artistprofile.html?id=4rzcZT4YwRv7DslbjV1sPh",
-  "id": "4rzcZT4YwRv7DslbjV1sPh",
+  "spotifyId": "4rzcZT4YwRv7DslbjV1sPh",
+  "itunesId": null,
   "genres": [
-    "urbanomexicano",
-    "nucumbia"
+    {
+      "genreName": "urbano mexicano",
+      "positioning": {
+        "top": 5972,
+        "left": 1099
+      },
+      "style": {
+        "color": "#9c940b",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8b79d76e40740dddaa530134f55a4b6064c77688",
+        "title": "e.g. Leon Leiden \"Modo Melancólico\"",
+        "trackId": "4APwd61xpDtKY2rcac8VCI"
+      },
+      "elementId": "item276",
+      "href": "https://everynoise.com/engenremap-urbanomexicano.html"
+    },
+    {
+      "genreName": "nu-cumbia",
+      "positioning": {
+        "top": 4893,
+        "left": 1055
+      },
+      "style": {
+        "color": "#a9903c",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/560b9c5e4e2fb91191068d1e421ca0618ef6aa64",
+        "title": "e.g. El Hijo De La Cumbia \"Para Bailar - Alika Y Nueva Alianza Remix\"",
+        "trackId": "6j35G4WM4iU9yeJaKlL9C2"
+      },
+      "elementId": "item535",
+      "href": "https://everynoise.com/engenremap-nucumbia.html"
+    }
   ]
 }

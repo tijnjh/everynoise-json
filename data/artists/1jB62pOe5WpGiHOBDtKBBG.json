@@ -15,9 +15,44 @@
   },
   "elementId": "item32",
   "href": "https://everynoise.com/artistprofile.html?id=1jB62pOe5WpGiHOBDtKBBG",
-  "id": "1jB62pOe5WpGiHOBDtKBBG",
+  "spotifyId": "1jB62pOe5WpGiHOBDtKBBG",
+  "itunesId": null,
   "genres": [
-    "urbanoespanol",
-    "raplatina"
+    {
+      "genreName": "urbano espanol",
+      "positioning": {
+        "top": 10083,
+        "left": 1047
+      },
+      "style": {
+        "color": "#a48f07",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/37c30a46efb9e88375f5b4c38345dd29ae423dd4",
+        "title": "e.g. Soto Asa \"Smartphone\"",
+        "trackId": "7Dhvtb3KnYj2KaRKhdLhMS"
+      },
+      "elementId": "item159",
+      "href": "https://everynoise.com/engenremap-urbanoespanol.html"
+    },
+    {
+      "genreName": "rap latina",
+      "positioning": {
+        "top": 5401,
+        "left": 1148
+      },
+      "style": {
+        "color": "#ad8f06",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b58e83d7ff00c1f727481d953d9edc5ae0e7ab56",
+        "title": "e.g. Sara Hebe \"Tuve que quemar\"",
+        "trackId": "0FT8y5P1ju2dsFMaM3XtMd"
+      },
+      "elementId": "item336",
+      "href": "https://everynoise.com/engenremap-raplatina.html"
+    }
   ]
 }

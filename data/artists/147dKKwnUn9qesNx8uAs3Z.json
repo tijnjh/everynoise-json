@@ -15,10 +15,62 @@
   },
   "elementId": "item49",
   "href": "https://everynoise.com/artistprofile.html?id=147dKKwnUn9qesNx8uAs3Z",
-  "id": "147dKKwnUn9qesNx8uAs3Z",
+  "spotifyId": "147dKKwnUn9qesNx8uAs3Z",
+  "itunesId": null,
   "genres": [
-    "soundtrack",
-    "orchestralsoundtrack",
-    "britishsoundtrack"
+    {
+      "genreName": "soundtrack",
+      "positioning": {
+        "top": 16511,
+        "left": 210
+      },
+      "style": {
+        "color": "#3a9cc5",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/65272decca1ff641e3491bc32ec076e891d08697",
+        "title": "e.g. Harry Gregson-Williams \"Only The Beginning of The Adventure\"",
+        "trackId": "7zY46aSULMG2pDG2fMlaI7"
+      },
+      "elementId": "item191",
+      "href": "https://everynoise.com/engenremap-soundtrack.html"
+    },
+    {
+      "genreName": "orchestral soundtrack",
+      "positioning": {
+        "top": 17224,
+        "left": 247
+      },
+      "style": {
+        "color": "#3f9bbd",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e8ec3e571c1898f6959896f0e081d8e4e7108dc7",
+        "title": "e.g. John Powell \"Test Drive - From How To Train Your Dragon Music From The Motion Picture\"",
+        "trackId": "2QTDuJIGKUjR7E2Q6KupIh"
+      },
+      "elementId": "item215",
+      "href": "https://everynoise.com/engenremap-orchestralsoundtrack.html"
+    },
+    {
+      "genreName": "british soundtrack",
+      "positioning": {
+        "top": 16598,
+        "left": 266
+      },
+      "style": {
+        "color": "#409ec1",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5a2b99a8876a41c334c35755c45d3267b0ebeb93",
+        "title": "e.g. Ilan Eshkeri \"47 Ronin\"",
+        "trackId": "6IhwFQi9EeKCTlqBRAEftl"
+      },
+      "elementId": "item730",
+      "href": "https://everynoise.com/engenremap-britishsoundtrack.html"
+    }
   ]
 }

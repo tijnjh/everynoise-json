@@ -15,9 +15,44 @@
   },
   "elementId": "item29",
   "href": "https://everynoise.com/artistprofile.html?id=4BfOXv2TSddr4D5FC0VXOM",
-  "id": "4BfOXv2TSddr4D5FC0VXOM",
+  "spotifyId": "4BfOXv2TSddr4D5FC0VXOM",
+  "itunesId": null,
   "genres": [
-    "chinesebgm",
-    "chineseinstrumental"
+    {
+      "genreName": "chinese bgm",
+      "positioning": {
+        "top": 17008,
+        "left": 746
+      },
+      "style": {
+        "color": "#38a1ba",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/dd245efbb2848727f1cf1ef2374964fbea213bdb",
+        "title": "e.g. 轻松音乐 \"玫瑰的少年 -小提琴\"",
+        "trackId": "4sop68H7ocDod4s6TQ73xv"
+      },
+      "elementId": "item1971",
+      "href": "https://everynoise.com/engenremap-chinesebgm.html"
+    },
+    {
+      "genreName": "chinese instrumental",
+      "positioning": {
+        "top": 17212,
+        "left": 308
+      },
+      "style": {
+        "color": "#32b06d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/eec095263cd2849751546b2e7cc26034e423e25c",
+        "title": "e.g. 王森地 \"柳色新\"",
+        "trackId": "51GNY7tMbgK4B9gyLfapQB"
+      },
+      "elementId": "item4417",
+      "href": "https://everynoise.com/engenremap-chineseinstrumental.html"
+    }
   ]
 }

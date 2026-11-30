@@ -15,9 +15,44 @@
   },
   "elementId": "item19",
   "href": "https://everynoise.com/artistprofile.html?id=1RPi7RAbyIFPfmFLETmG5e",
-  "id": "1RPi7RAbyIFPfmFLETmG5e",
+  "spotifyId": "1RPi7RAbyIFPfmFLETmG5e",
+  "itunesId": null,
   "genres": [
-    "welshmetal",
-    "ukstonerrock"
+    {
+      "genreName": "welsh metal",
+      "positioning": {
+        "top": 7310,
+        "left": 240
+      },
+      "style": {
+        "color": "#d95b3a",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cbd4808277ab41fa02f6f90c2b0b9e3b0f15572a",
+        "title": "e.g. Skindred \"Nobody\"",
+        "trackId": "581mukhDjta60CCwpvnjL9"
+      },
+      "elementId": "item1700",
+      "href": "https://everynoise.com/engenremap-welshmetal.html"
+    },
+    {
+      "genreName": "uk stoner rock",
+      "positioning": {
+        "top": 11417,
+        "left": 207
+      },
+      "style": {
+        "color": "#bf6f54",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0bfd1a2117810c9f3aefe8fabc7823ff2b79c2da",
+        "title": "e.g. Elephant Tree \"Echoes\"",
+        "trackId": "1GfHQDtIduaP66nrjb2leG"
+      },
+      "elementId": "item4151",
+      "href": "https://everynoise.com/engenremap-ukstonerrock.html"
+    }
   ]
 }

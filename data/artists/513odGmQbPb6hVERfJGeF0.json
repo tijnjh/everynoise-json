@@ -15,9 +15,44 @@
   },
   "elementId": "item101",
   "href": "https://everynoise.com/artistprofile.html?id=513odGmQbPb6hVERfJGeF0",
-  "id": "513odGmQbPb6hVERfJGeF0",
+  "spotifyId": "513odGmQbPb6hVERfJGeF0",
+  "itunesId": null,
   "genres": [
-    "panamanianpop",
-    "oaklandhiphop"
+    {
+      "genreName": "panamanian pop",
+      "positioning": {
+        "top": 8614,
+        "left": 1081
+      },
+      "style": {
+        "color": "#bc8806",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0f5c903c427bfa8dc42bbe778828e842cfa645f5",
+        "title": "e.g. Robinho \"Si Tu Mamá Te Viera\"",
+        "trackId": "4mn7PX8HNPDbfFVMWDWd87"
+      },
+      "elementId": "item738",
+      "href": "https://everynoise.com/engenremap-panamanianpop.html"
+    },
+    {
+      "genreName": "oakland hip hop",
+      "positioning": {
+        "top": 7913,
+        "left": 1073
+      },
+      "style": {
+        "color": "#ab8203",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/92a07e2ea3dc2143478911bccdb993b4f10162b9",
+        "title": "e.g. Beeda Weeda \"Mack’n & Mobb’n\"",
+        "trackId": "528KAx9Rvc6Oo6cJ0ZPcoG"
+      },
+      "elementId": "item788",
+      "href": "https://everynoise.com/engenremap-oaklandhiphop.html"
+    }
   ]
 }

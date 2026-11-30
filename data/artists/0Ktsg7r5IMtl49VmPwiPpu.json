@@ -15,9 +15,44 @@
   },
   "elementId": "item260",
   "href": "https://everynoise.com/artistprofile.html?id=0Ktsg7r5IMtl49VmPwiPpu",
-  "id": "0Ktsg7r5IMtl49VmPwiPpu",
+  "spotifyId": "0Ktsg7r5IMtl49VmPwiPpu",
+  "itunesId": null,
   "genres": [
-    "turkishpop",
-    "deepturkishpop"
+    {
+      "genreName": "turkish pop",
+      "positioning": {
+        "top": 7681,
+        "left": 744
+      },
+      "style": {
+        "color": "#a2880b",
+        "fontSize": "112%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0402af5596e6ca5b7a9dbedc81b0621e2fbd13d4",
+        "title": "e.g. Burcu Güneş \"Anıları Yak\"",
+        "trackId": "46f5m73YzI227nseI9LquF"
+      },
+      "elementId": "item100",
+      "href": "https://everynoise.com/engenremap-turkishpop.html"
+    },
+    {
+      "genreName": "deep turkish pop",
+      "positioning": {
+        "top": 5009,
+        "left": 862
+      },
+      "style": {
+        "color": "#b8820c",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8a3e540648ac0b817be3de813c796937c25f95a1",
+        "title": "e.g. Yeşim Erçetin \"Banane\"",
+        "trackId": "3qrEVGdufyYa4K9l1fBt5V"
+      },
+      "elementId": "item1524",
+      "href": "https://everynoise.com/engenremap-deepturkishpop.html"
+    }
   ]
 }

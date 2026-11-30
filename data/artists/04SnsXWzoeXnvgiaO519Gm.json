@@ -15,9 +15,44 @@
   },
   "elementId": "item42",
   "href": "https://everynoise.com/artistprofile.html?id=04SnsXWzoeXnvgiaO519Gm",
-  "id": "04SnsXWzoeXnvgiaO519Gm",
+  "spotifyId": "04SnsXWzoeXnvgiaO519Gm",
+  "itunesId": null,
   "genres": [
-    "malaysianmetal",
-    "crypticblackmetal"
+    {
+      "genreName": "malaysian metal",
+      "positioning": {
+        "top": 8000,
+        "left": 277
+      },
+      "style": {
+        "color": "#db5553",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d731ed12677f836f4ff78da9be5f29a16c71f7e9",
+        "title": "e.g. Langsuir \"Ara\"",
+        "trackId": "4z6e69q3AOylWgs556eXwJ"
+      },
+      "elementId": "item4903",
+      "href": "https://everynoise.com/engenremap-malaysianmetal.html"
+    },
+    {
+      "genreName": "cryptic black metal",
+      "positioning": {
+        "top": 10685,
+        "left": 19
+      },
+      "style": {
+        "color": "#d8309b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e5f648a052112b9d425fcfd8fe738cb7301702cf",
+        "title": "e.g. Unhuman Disease \"Darkest Night\"",
+        "trackId": "6ElIL8ShR56JsB1ftgjBKU"
+      },
+      "elementId": "item6009",
+      "href": "https://everynoise.com/engenremap-crypticblackmetal.html"
+    }
   ]
 }

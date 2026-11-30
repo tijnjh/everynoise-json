@@ -15,9 +15,44 @@
   },
   "elementId": "item26",
   "href": "https://everynoise.com/artistprofile.html?id=3rF9KKd6aPZvLa2NbQsiKH",
-  "id": "3rF9KKd6aPZvLa2NbQsiKH",
+  "spotifyId": "3rF9KKd6aPZvLa2NbQsiKH",
+  "itunesId": null,
   "genres": [
-    "zouk",
-    "twoubadou"
+    {
+      "genreName": "zouk",
+      "positioning": {
+        "top": 2862,
+        "left": 1004
+      },
+      "style": {
+        "color": "#bb8e14",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/43707ee46a7a117e1b3370731fcc16d332a8c38c",
+        "title": "e.g. Jocelyne Beroard \"Kolé Séré\"",
+        "trackId": "01CrPv9jX9sUMd4fmSMIWp"
+      },
+      "elementId": "item1988",
+      "href": "https://everynoise.com/engenremap-zouk.html"
+    },
+    {
+      "genreName": "twoubadou",
+      "positioning": {
+        "top": 9804,
+        "left": 957
+      },
+      "style": {
+        "color": "#a08d08",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fe2caaf6744f47aa7b9f3d930efa9aecd702ab9f",
+        "title": "e.g. Eric Charles \"Ayizan\"",
+        "trackId": "3Zkf5KWsLPIWz4sOqzms0I"
+      },
+      "elementId": "item3294",
+      "href": "https://everynoise.com/engenremap-twoubadou.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item23",
   "href": "https://everynoise.com/artistprofile.html?id=3tJL2NbxEnJgYjo3LBdDQ9",
-  "id": "3tJL2NbxEnJgYjo3LBdDQ9",
+  "spotifyId": "3tJL2NbxEnJgYjo3LBdDQ9",
+  "itunesId": null,
   "genres": [
-    "funktronica",
-    "indietico"
+    {
+      "genreName": "funktronica",
+      "positioning": {
+        "top": 2688,
+        "left": 957
+      },
+      "style": {
+        "color": "#b28345",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/88180417f28a9d63ca31a4d8fc8a45b7245dc15c",
+        "title": "e.g. Breakbot \"Baby I'm Yours\"",
+        "trackId": "0tZkVZ9DeAa0MNK2gY5NtV"
+      },
+      "elementId": "item2189",
+      "href": "https://everynoise.com/engenremap-funktronica.html"
+    },
+    {
+      "genreName": "indie tico",
+      "positioning": {
+        "top": 9193,
+        "left": 530
+      },
+      "style": {
+        "color": "#958a3e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/479a0f267c854788008fa28d4cd104c2b31b5440",
+        "title": "e.g. Hijos \"No Te Espero\"",
+        "trackId": "1U5tCXdI3zbqb8fWCacCc9"
+      },
+      "elementId": "item4572",
+      "href": "https://everynoise.com/engenremap-indietico.html"
+    }
   ]
 }

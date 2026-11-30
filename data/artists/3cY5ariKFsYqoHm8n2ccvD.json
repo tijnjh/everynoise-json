@@ -15,10 +15,62 @@
   },
   "elementId": "item248",
   "href": "https://everynoise.com/artistprofile.html?id=3cY5ariKFsYqoHm8n2ccvD",
-  "id": "3cY5ariKFsYqoHm8n2ccvD",
+  "spotifyId": "3cY5ariKFsYqoHm8n2ccvD",
+  "itunesId": null,
   "genres": [
-    "filmi",
-    "sufi",
-    "sandalwood"
+    {
+      "genreName": "filmi",
+      "positioning": {
+        "top": 15070,
+        "left": 772
+      },
+      "style": {
+        "color": "#8b8719",
+        "fontSize": "124%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2fae1d6e0e7a0c6ffdeb22472b8df6ddc9cef296",
+        "title": "e.g. Kavita Krishnamurthy \"Koi Mil Gaya\"",
+        "trackId": "5L9fLNHSj5SuGvJRljdWJb"
+      },
+      "elementId": "item15",
+      "href": "https://everynoise.com/engenremap-filmi.html"
+    },
+    {
+      "genreName": "sufi",
+      "positioning": {
+        "top": 12872,
+        "left": 731
+      },
+      "style": {
+        "color": "#9b8010",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/723158708c1b681c5c7e13df9a6e067d0eb1c5b5",
+        "title": "e.g. Abida Parveen \"Chaap Tilak\"",
+        "trackId": "2mVqfKbKGmxVXlVswhlI5T"
+      },
+      "elementId": "item416",
+      "href": "https://everynoise.com/engenremap-sufi.html"
+    },
+    {
+      "genreName": "sandalwood",
+      "positioning": {
+        "top": 10020,
+        "left": 923
+      },
+      "style": {
+        "color": "#a1820b",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/14db37e78fd4d9e45ef3520260fc6d4239e93630",
+        "title": "e.g. V. Harikrishna \"Pushpavati (From \"Kranti\")\"",
+        "trackId": "4N9kWGZh8QGjsXK2q79EHF"
+      },
+      "elementId": "item1376",
+      "href": "https://everynoise.com/engenremap-sandalwood.html"
+    }
   ]
 }

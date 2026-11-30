@@ -15,9 +15,44 @@
   },
   "elementId": "item111",
   "href": "https://everynoise.com/artistprofile.html?id=0lCntXcirbF4260VzB43jr",
-  "id": "0lCntXcirbF4260VzB43jr",
+  "spotifyId": "0lCntXcirbF4260VzB43jr",
+  "itunesId": null,
   "genres": [
-    "tolkienmetal",
-    "israelimetal"
+    {
+      "genreName": "tolkien metal",
+      "positioning": {
+        "top": 8074,
+        "left": 142
+      },
+      "style": {
+        "color": "#cf5666",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/21199322e9e7fa6f32d695e925002b4bd0390b83",
+        "title": "e.g. Emyn Muil \"Turin Son of Hurin\"",
+        "trackId": "7L35B0BIyyiMBAUDkifqUX"
+      },
+      "elementId": "item2058",
+      "href": "https://everynoise.com/engenremap-tolkienmetal.html"
+    },
+    {
+      "genreName": "israeli metal",
+      "positioning": {
+        "top": 7829,
+        "left": 205
+      },
+      "style": {
+        "color": "#d6554e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ba8aa6b245953eb3e68a739b21661187e8055bd7",
+        "title": "e.g. Sinnery \"The Burning\"",
+        "trackId": "6xgfxtFkRrMR5Dc0tSByR3"
+      },
+      "elementId": "item4945",
+      "href": "https://everynoise.com/engenremap-israelimetal.html"
+    }
   ]
 }

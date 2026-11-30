@@ -15,9 +15,44 @@
   },
   "elementId": "item27",
   "href": "https://everynoise.com/artistprofile.html?id=572aBw8LAuVMk47tfozZZr",
-  "id": "572aBw8LAuVMk47tfozZZr",
+  "spotifyId": "572aBw8LAuVMk47tfozZZr",
+  "itunesId": null,
   "genres": [
-    "chicagoindie",
-    "mathpop"
+    {
+      "genreName": "chicago indie",
+      "positioning": {
+        "top": 11527,
+        "left": 517
+      },
+      "style": {
+        "color": "#9a8135",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/997436e511c40119ff2c16659261d576dfcb6e62",
+        "title": "e.g. Wilco \"Jesus, Etc. - 2022 Remaster\"",
+        "trackId": "5JuYLzlxsSewBjO4v9a04U"
+      },
+      "elementId": "item801",
+      "href": "https://everynoise.com/engenremap-chicagoindie.html"
+    },
+    {
+      "genreName": "math pop",
+      "positioning": {
+        "top": 8656,
+        "left": 477
+      },
+      "style": {
+        "color": "#b57632",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e28579dfa0749b9882b5055e6451a1e9cc1a0a32",
+        "title": "e.g. Tubelord \"Night of Pencils\"",
+        "trackId": "1Fa7BqPhFy1fJVz9Yel2wm"
+      },
+      "elementId": "item3784",
+      "href": "https://everynoise.com/engenremap-mathpop.html"
+    }
   ]
 }

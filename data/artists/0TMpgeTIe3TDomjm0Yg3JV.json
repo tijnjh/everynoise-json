@@ -15,9 +15,44 @@
   },
   "elementId": "item60",
   "href": "https://everynoise.com/artistprofile.html?id=0TMpgeTIe3TDomjm0Yg3JV",
-  "id": "0TMpgeTIe3TDomjm0Yg3JV",
+  "spotifyId": "0TMpgeTIe3TDomjm0Yg3JV",
+  "itunesId": null,
   "genres": [
-    "hardhouse",
-    "harddance"
+    {
+      "genreName": "hard house",
+      "positioning": {
+        "top": 804,
+        "left": 1021
+      },
+      "style": {
+        "color": "#eb64a6",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f0f6011d5150d99dddd8ff0125df5cd81e5fd15a",
+        "title": "e.g. Lisa Pin-Up \"Rock With Me - Mix Cut\"",
+        "trackId": "57Jwn38dSOxZAwEsh9Unov"
+      },
+      "elementId": "item3625",
+      "href": "https://everynoise.com/engenremap-hardhouse.html"
+    },
+    {
+      "genreName": "hard dance",
+      "positioning": {
+        "top": 906,
+        "left": 633
+      },
+      "style": {
+        "color": "#f657b4",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0fd085f1b43d0b044b58d924326a9095190d4334",
+        "title": "e.g. Lights Of Saratoga \"Conduit (The Arrival) - Platinum Edit\"",
+        "trackId": "2A1PLVdwrAE1NOW28Enxwa"
+      },
+      "elementId": "item6105",
+      "href": "https://everynoise.com/engenremap-harddance.html"
+    }
   ]
 }

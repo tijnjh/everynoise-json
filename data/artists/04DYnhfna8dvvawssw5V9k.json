@@ -15,9 +15,44 @@
   },
   "elementId": "item120",
   "href": "https://everynoise.com/artistprofile.html?id=04DYnhfna8dvvawssw5V9k",
-  "id": "04DYnhfna8dvvawssw5V9k",
+  "spotifyId": "04DYnhfna8dvvawssw5V9k",
+  "itunesId": null,
   "genres": [
-    "australianhardcore",
-    "adelaidepunk"
+    {
+      "genreName": "australian hardcore",
+      "positioning": {
+        "top": 10134,
+        "left": 216
+      },
+      "style": {
+        "color": "#e74742",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d1a7dcaeecbbac76d516747dc9b814e0018d3c21",
+        "title": "e.g. Iron Mind \"Assume Your Ultimate Form\"",
+        "trackId": "3AV4Hwma9jsmY6RR2B1cmK"
+      },
+      "elementId": "item4607",
+      "href": "https://everynoise.com/engenremap-australianhardcore.html"
+    },
+    {
+      "genreName": "adelaide punk",
+      "positioning": {
+        "top": 8074,
+        "left": 291
+      },
+      "style": {
+        "color": "#da5c2f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/373283b598e7030fb0913f28d454de37cfb516cd",
+        "title": "e.g. West Thebarton \"You've Got the Love - triple j Like a Version\"",
+        "trackId": "761vlOh9yw7w8ff5Npdgux"
+      },
+      "elementId": "item5037",
+      "href": "https://everynoise.com/engenremap-adelaidepunk.html"
+    }
   ]
 }

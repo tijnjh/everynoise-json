@@ -15,10 +15,62 @@
   },
   "elementId": "item19",
   "href": "https://everynoise.com/artistprofile.html?id=5ZW7HlSuZz8ng2X21cXbdP",
-  "id": "5ZW7HlSuZz8ng2X21cXbdP",
+  "spotifyId": "5ZW7HlSuZz8ng2X21cXbdP",
+  "itunesId": null,
   "genres": [
-    "brooklynindie",
-    "countrygaze",
-    "chillwave"
+    {
+      "genreName": "brooklyn indie",
+      "positioning": {
+        "top": 8546,
+        "left": 447
+      },
+      "style": {
+        "color": "#a5803f",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/19c90988b5e3a3d7a53c27a6dc7434c1d46e17f0",
+        "title": "e.g. DIIV \"Doused\"",
+        "trackId": "30uvCVEYqgktyLfDcI76Hx"
+      },
+      "elementId": "item292",
+      "href": "https://everynoise.com/engenremap-brooklynindie.html"
+    },
+    {
+      "genreName": "countrygaze",
+      "positioning": {
+        "top": 13763,
+        "left": 466
+      },
+      "style": {
+        "color": "#71933c",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e2d939054c9d00c2d5a63619daa6f787c05cef2a",
+        "title": "e.g. Adrianne Lenker \"anything\"",
+        "trackId": "4PwWESSlTwzvw9B7bmtTLS"
+      },
+      "elementId": "item608",
+      "href": "https://everynoise.com/engenremap-countrygaze.html"
+    },
+    {
+      "genreName": "chillwave",
+      "positioning": {
+        "top": 6296,
+        "left": 599
+      },
+      "style": {
+        "color": "#a08b6b",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e142d104ffe00ff322e44e071f0b1b64c29efb01",
+        "title": "e.g. Washed Out \"Feel It All Around\"",
+        "trackId": "4V0x90QcMh4ZxwHzEWOdtK"
+      },
+      "elementId": "item667",
+      "href": "https://everynoise.com/engenremap-chillwave.html"
+    }
   ]
 }

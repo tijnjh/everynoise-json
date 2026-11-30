@@ -15,9 +15,44 @@
   },
   "elementId": "item142",
   "href": "https://everynoise.com/artistprofile.html?id=0rrjy4DhUF9XyLZlm8vHAw",
-  "id": "0rrjy4DhUF9XyLZlm8vHAw",
+  "spotifyId": "0rrjy4DhUF9XyLZlm8vHAw",
+  "itunesId": 1212473960,
   "genres": [
-    "braziliandeathmetal",
-    "lovecraftianmetal"
+    {
+      "genreName": "brazilian death metal",
+      "positioning": {
+        "top": 10733,
+        "left": 165
+      },
+      "style": {
+        "color": "#e93967",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ed4dbeeb769027b4afb0147df0df57a1e21af257",
+        "title": "e.g. Funeratus \"Accept the Death\"",
+        "trackId": "5hKKI9omQWQoO767XnXN8L"
+      },
+      "elementId": "item4630",
+      "href": "https://everynoise.com/engenremap-braziliandeathmetal.html"
+    },
+    {
+      "genreName": "lovecraftian metal",
+      "positioning": {
+        "top": 9094,
+        "left": 145
+      },
+      "style": {
+        "color": "#d35287",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/43858114a6dd131a9f65a1c2fc4cdae3aa3e4f29",
+        "title": "e.g. Sulphur Aeon \"Hammer From The Howling Void\"",
+        "trackId": "4UWMzooh5IDW1WzrMjq6dY"
+      },
+      "elementId": "item5094",
+      "href": "https://everynoise.com/engenremap-lovecraftianmetal.html"
+    }
   ]
 }

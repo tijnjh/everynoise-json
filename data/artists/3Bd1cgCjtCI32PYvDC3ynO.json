@@ -15,9 +15,44 @@
   },
   "elementId": "item17",
   "href": "https://everynoise.com/artistprofile.html?id=3Bd1cgCjtCI32PYvDC3ynO",
-  "id": "3Bd1cgCjtCI32PYvDC3ynO",
+  "spotifyId": "3Bd1cgCjtCI32PYvDC3ynO",
+  "itunesId": 604064576,
   "genres": [
-    "metropopolis",
-    "nottinghamindie"
+    {
+      "genreName": "metropopolis",
+      "positioning": {
+        "top": 5410,
+        "left": 535
+      },
+      "style": {
+        "color": "#a78926",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/60c0795cc706877dc802903376c2d3a2ac370644",
+        "title": "e.g. MS MR \"Hurricane\"",
+        "trackId": "4YLrDf8qrpEfGo8Btndj08"
+      },
+      "elementId": "item147",
+      "href": "https://everynoise.com/engenremap-metropopolis.html"
+    },
+    {
+      "genreName": "nottingham indie",
+      "positioning": {
+        "top": 10724,
+        "left": 458
+      },
+      "style": {
+        "color": "#968739",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/94f932f8508f34d6b7f43f552d84f49a74898a24",
+        "title": "e.g. Do Nothing \"Handshakes\"",
+        "trackId": "25lJGQuHWeFhYt7ffpF2xz"
+      },
+      "elementId": "item1924",
+      "href": "https://everynoise.com/engenremap-nottinghamindie.html"
+    }
   ]
 }

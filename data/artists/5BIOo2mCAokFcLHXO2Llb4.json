@@ -15,10 +15,62 @@
   },
   "elementId": "item2",
   "href": "https://everynoise.com/artistprofile.html?id=5BIOo2mCAokFcLHXO2Llb4",
-  "id": "5BIOo2mCAokFcLHXO2Llb4",
+  "spotifyId": "5BIOo2mCAokFcLHXO2Llb4",
+  "itunesId": 269034593,
   "genres": [
-    "texasmetal",
-    "metallichardcore",
-    "texashardcore"
+    {
+      "genreName": "texas metal",
+      "positioning": {
+        "top": 10153,
+        "left": 249
+      },
+      "style": {
+        "color": "#e04b48",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a1984681cb2e738a03fe63eac69504eaf082fa07",
+        "title": "e.g. Crafting the Conspiracy \"Dimension Door\"",
+        "trackId": "0Z1rRHX1IKgw6SruS10tqx"
+      },
+      "elementId": "item1415",
+      "href": "https://everynoise.com/engenremap-texasmetal.html"
+    },
+    {
+      "genreName": "metallic hardcore",
+      "positioning": {
+        "top": 9562,
+        "left": 262
+      },
+      "style": {
+        "color": "#e54f3f",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/670496e71a64c06c2aa41951b4d49b2e1414ae1e",
+        "title": "e.g. Vamachara \"Reign of Hate\"",
+        "trackId": "6RBV4bWrlEU1pGx26SkjOe"
+      },
+      "elementId": "item1703",
+      "href": "https://everynoise.com/engenremap-metallichardcore.html"
+    },
+    {
+      "genreName": "texas hardcore",
+      "positioning": {
+        "top": 9328,
+        "left": 240
+      },
+      "style": {
+        "color": "#e54b40",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/950cc1b9668cc64020080707a67171415d0d8e52",
+        "title": "e.g. Ballista \"1000 Stitches 2000 Cuts\"",
+        "trackId": "3XAvXYJXtktJl7dPed3C63"
+      },
+      "elementId": "item3404",
+      "href": "https://everynoise.com/engenremap-texashardcore.html"
+    }
   ]
 }

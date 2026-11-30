@@ -15,9 +15,44 @@
   },
   "elementId": "item22",
   "href": "https://everynoise.com/artistprofile.html?id=4IFJVrxgmqzJxczoTy8iDH",
-  "id": "4IFJVrxgmqzJxczoTy8iDH",
+  "spotifyId": "4IFJVrxgmqzJxczoTy8iDH",
+  "itunesId": null,
   "genres": [
-    "bushballad",
-    "traditionalbritishfolk"
+    {
+      "genreName": "bush ballad",
+      "positioning": {
+        "top": 15534,
+        "left": 927
+      },
+      "style": {
+        "color": "#619708",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/891c064fab1efb9369546620b34805390f101d11",
+        "title": "e.g. John Williamson \"True Blue\"",
+        "trackId": "2MGZFL6kqsXxXojlm64BUn"
+      },
+      "elementId": "item3610",
+      "href": "https://everynoise.com/engenremap-bushballad.html"
+    },
+    {
+      "genreName": "traditional british folk",
+      "positioning": {
+        "top": 17488,
+        "left": 777
+      },
+      "style": {
+        "color": "#4ba112",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d72dee794a983dac12fb446a87b6d3107bae1306",
+        "title": "e.g. Jon Boden \"How Long Will I Love You\"",
+        "trackId": "74RjCYWXEq02lyMumMTKDI"
+      },
+      "elementId": "item3949",
+      "href": "https://everynoise.com/engenremap-traditionalbritishfolk.html"
+    }
   ]
 }

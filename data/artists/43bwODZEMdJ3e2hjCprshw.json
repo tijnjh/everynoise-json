@@ -15,9 +15,44 @@
   },
   "elementId": "item25",
   "href": "https://everynoise.com/artistprofile.html?id=43bwODZEMdJ3e2hjCprshw",
-  "id": "43bwODZEMdJ3e2hjCprshw",
+  "spotifyId": "43bwODZEMdJ3e2hjCprshw",
+  "itunesId": null,
   "genres": [
-    "technicalthrash",
-    "mexicandeathmetal"
+    {
+      "genreName": "technical thrash",
+      "positioning": {
+        "top": 9376,
+        "left": 214
+      },
+      "style": {
+        "color": "#e04664",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/edf2baedaa7b70e2657cb74cf0dd0d1ecc9929c8",
+        "title": "e.g. Coroner \"Semtex Revolution\"",
+        "trackId": "6ZpcI3ZJtbbONbJ6LQm1XO"
+      },
+      "elementId": "item3177",
+      "href": "https://everynoise.com/engenremap-technicalthrash.html"
+    },
+    {
+      "genreName": "mexican death metal",
+      "positioning": {
+        "top": 11136,
+        "left": 188
+      },
+      "style": {
+        "color": "#e5416a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cae5505950cf2b173e9fc49897c4d67f459a65d2",
+        "title": "e.g. Transmetal \"Killers\"",
+        "trackId": "2IdZSBTHTSDSkAwZw8q4u7"
+      },
+      "elementId": "item4694",
+      "href": "https://everynoise.com/engenremap-mexicandeathmetal.html"
+    }
   ]
 }

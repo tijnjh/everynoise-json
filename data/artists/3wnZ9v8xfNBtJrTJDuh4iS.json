@@ -15,9 +15,44 @@
   },
   "elementId": "item99",
   "href": "https://everynoise.com/artistprofile.html?id=3wnZ9v8xfNBtJrTJDuh4iS",
-  "id": "3wnZ9v8xfNBtJrTJDuh4iS",
+  "spotifyId": "3wnZ9v8xfNBtJrTJDuh4iS",
+  "itunesId": null,
   "genres": [
-    "brazilianindie",
-    "musicapopularparaense"
+    {
+      "genreName": "brazilian indie",
+      "positioning": {
+        "top": 9431,
+        "left": 856
+      },
+      "style": {
+        "color": "#9b8629",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/334872d552302aaf3e054429fd6524acc4c25df2",
+        "title": "e.g. Mombojó \"nem parece\"",
+        "trackId": "49zLmHG7EXfAWD3BehzjHx"
+      },
+      "elementId": "item1934",
+      "href": "https://everynoise.com/engenremap-brazilianindie.html"
+    },
+    {
+      "genreName": "musica popular paraense",
+      "positioning": {
+        "top": 8828,
+        "left": 885
+      },
+      "style": {
+        "color": "#a58b10",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a76d52dcad71efa813fecb32b9a80495cc0e08bf",
+        "title": "e.g. Verequete \"Chama Verequete - Pot-pourri\"",
+        "trackId": "35z9C26YXjCFNilY5x3drv"
+      },
+      "elementId": "item2443",
+      "href": "https://everynoise.com/engenremap-musicapopularparaense.html"
+    }
   ]
 }

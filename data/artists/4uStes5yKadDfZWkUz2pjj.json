@@ -15,9 +15,44 @@
   },
   "elementId": "item109",
   "href": "https://everynoise.com/artistprofile.html?id=4uStes5yKadDfZWkUz2pjj",
-  "id": "4uStes5yKadDfZWkUz2pjj",
+  "spotifyId": "4uStes5yKadDfZWkUz2pjj",
+  "itunesId": 1254497506,
   "genres": [
-    "swedishsynth",
-    "malmoindie"
+    {
+      "genreName": "swedish synth",
+      "positioning": {
+        "top": 2148,
+        "left": 777
+      },
+      "style": {
+        "color": "#bb865b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0e1db8322584dbfe4c7aada524283d24eb5c24c4",
+        "title": "e.g. Train To Spain \"My Spirit Is Free\"",
+        "trackId": "2tikUlxgcB4v7PYPgqU5aC"
+      },
+      "elementId": "item3050",
+      "href": "https://everynoise.com/engenremap-swedishsynth.html"
+    },
+    {
+      "genreName": "malmo indie",
+      "positioning": {
+        "top": 8595,
+        "left": 382
+      },
+      "style": {
+        "color": "#a97d4b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c61dd46d0288b84c0fbe82ff45d84a7cc9f300f2",
+        "title": "e.g. Bäddat För Trubbel \"Fakta och nostalgi\"",
+        "trackId": "1wvssW7q1pEtBGfXkRRRuV"
+      },
+      "elementId": "item4686",
+      "href": "https://everynoise.com/engenremap-malmoindie.html"
+    }
   ]
 }

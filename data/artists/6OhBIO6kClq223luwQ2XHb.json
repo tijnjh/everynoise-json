@@ -15,9 +15,44 @@
   },
   "elementId": "item40",
   "href": "https://everynoise.com/artistprofile.html?id=6OhBIO6kClq223luwQ2XHb",
-  "id": "6OhBIO6kClq223luwQ2XHb",
+  "spotifyId": "6OhBIO6kClq223luwQ2XHb",
+  "itunesId": null,
   "genres": [
-    "halifaxindie",
-    "canadianshoegaze"
+    {
+      "genreName": "halifax indie",
+      "positioning": {
+        "top": 9340,
+        "left": 521
+      },
+      "style": {
+        "color": "#a78127",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2123c740336992cda8cf308b69ebba7dd46515a2",
+        "title": "e.g. Matt Mays \"Cocaine Cowgirl\"",
+        "trackId": "4MH1kOQnLpJtQghDYYHO81"
+      },
+      "elementId": "item4027",
+      "href": "https://everynoise.com/engenremap-halifaxindie.html"
+    },
+    {
+      "genreName": "canadian shoegaze",
+      "positioning": {
+        "top": 8407,
+        "left": 163
+      },
+      "style": {
+        "color": "#a47d84",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/575468d349d43d767a6d9b5648b41bb71b27053c",
+        "title": "e.g. No Joy \"Hare Tarot Lies\"",
+        "trackId": "5MPwtPihKgW44mnH80rpX1"
+      },
+      "elementId": "item5405",
+      "href": "https://everynoise.com/engenremap-canadianshoegaze.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item8",
   "href": "https://everynoise.com/artistprofile.html?id=2tXSmVWVgzUAot6441wbTS",
-  "id": "2tXSmVWVgzUAot6441wbTS",
+  "spotifyId": "2tXSmVWVgzUAot6441wbTS",
+  "itunesId": null,
   "genres": [
-    "organicambient",
-    "spaceambient"
+    {
+      "genreName": "organic ambient",
+      "positioning": {
+        "top": 19487,
+        "left": 67
+      },
+      "style": {
+        "color": "#319edc",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f7ca89f86d78c72d9df6886daecb9c6607042612",
+        "title": "e.g. Stilhed \"Blis\"",
+        "trackId": "7pVau53NvKbQ02gKoDgxJi"
+      },
+      "elementId": "item2028",
+      "href": "https://everynoise.com/engenremap-organicambient.html"
+    },
+    {
+      "genreName": "space ambient",
+      "positioning": {
+        "top": 11417,
+        "left": 312
+      },
+      "style": {
+        "color": "#6f9ad0",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f73ebdaee2bea1260a47787d62fe9ea7ab4b530a",
+        "title": "e.g. Germind \"Tapio\"",
+        "trackId": "2zTpgep6FhqYrDCNEZixmQ"
+      },
+      "elementId": "item2694",
+      "href": "https://everynoise.com/engenremap-spaceambient.html"
+    }
   ]
 }

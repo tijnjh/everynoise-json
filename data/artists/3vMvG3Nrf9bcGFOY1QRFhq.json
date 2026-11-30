@@ -15,9 +15,44 @@
   },
   "elementId": "item148",
   "href": "https://everynoise.com/artistprofile.html?id=3vMvG3Nrf9bcGFOY1QRFhq",
-  "id": "3vMvG3Nrf9bcGFOY1QRFhq",
+  "spotifyId": "3vMvG3Nrf9bcGFOY1QRFhq",
+  "itunesId": null,
   "genres": [
-    "czechrock",
-    "czechpunk"
+    {
+      "genreName": "czech rock",
+      "positioning": {
+        "top": 9856,
+        "left": 573
+      },
+      "style": {
+        "color": "#aa7a10",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7125724b4d260322a87993956f0f55e3efd25e8c",
+        "title": "e.g. Vitacit \"Dragon\"",
+        "trackId": "4Q9JQC7KZl1UIwIu8msEaf"
+      },
+      "elementId": "item1026",
+      "href": "https://everynoise.com/engenremap-czechrock.html"
+    },
+    {
+      "genreName": "czech punk",
+      "positioning": {
+        "top": 7323,
+        "left": 447
+      },
+      "style": {
+        "color": "#d8620b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8400ddf7d32b6574de97f61a2ef03e6f0d33ba22",
+        "title": "e.g. N.V.Ú. \"Modroočko\"",
+        "trackId": "1dGJysaVfJVNNvd594Lpbl"
+      },
+      "elementId": "item2312",
+      "href": "https://everynoise.com/engenremap-czechpunk.html"
+    }
   ]
 }

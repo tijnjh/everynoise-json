@@ -15,9 +15,44 @@
   },
   "elementId": "item12",
   "href": "https://everynoise.com/artistprofile.html?id=654xWo4ba0Edcquijy1MWs",
-  "id": "654xWo4ba0Edcquijy1MWs",
+  "spotifyId": "654xWo4ba0Edcquijy1MWs",
+  "itunesId": null,
   "genres": [
-    "mappilapaattu",
-    "malayalamcover"
+    {
+      "genreName": "mappila paattu",
+      "positioning": {
+        "top": 8552,
+        "left": 895
+      },
+      "style": {
+        "color": "#9f8e05",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/48c0b1f5fb0c42a8d315af8457975576132e9321",
+        "title": "e.g. Thajudheen Vadakara \"Ajmeer\"",
+        "trackId": "4e3Hc5mgEtoo9eO06sVg9G"
+      },
+      "elementId": "item2912",
+      "href": "https://everynoise.com/engenremap-mappilapaattu.html"
+    },
+    {
+      "genreName": "malayalam cover",
+      "positioning": {
+        "top": 9064,
+        "left": 883
+      },
+      "style": {
+        "color": "#9e8f03",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cfd649a2adb074b0423d49b2995c5ef92826a5f2",
+        "title": "e.g. Rajalakshmy \"Ambaadi Payyukal - Recreated Version\"",
+        "trackId": "23MgJ2k5rFRZI3rnnQnvrW"
+      },
+      "elementId": "item3814",
+      "href": "https://everynoise.com/engenremap-malayalamcover.html"
+    }
   ]
 }

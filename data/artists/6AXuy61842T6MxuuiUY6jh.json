@@ -15,9 +15,44 @@
   },
   "elementId": "item42",
   "href": "https://everynoise.com/artistprofile.html?id=6AXuy61842T6MxuuiUY6jh",
-  "id": "6AXuy61842T6MxuuiUY6jh",
+  "spotifyId": "6AXuy61842T6MxuuiUY6jh",
+  "itunesId": null,
   "genres": [
-    "memphisphonk",
-    "ukrainianphonk"
+    {
+      "genreName": "memphis phonk",
+      "positioning": {
+        "top": 3557,
+        "left": 1005
+      },
+      "style": {
+        "color": "#c38495",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7ceb4045dc44086b28189c6d3873af6d1582de74",
+        "title": "e.g. ME9AM0N \"Underground\"",
+        "trackId": "68zj6rGZ6QWjRhGvZLIj3u"
+      },
+      "elementId": "item1427",
+      "href": "https://everynoise.com/engenremap-memphisphonk.html"
+    },
+    {
+      "genreName": "ukrainian phonk",
+      "positioning": {
+        "top": 2412,
+        "left": 937
+      },
+      "style": {
+        "color": "#bc8e88",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/340033c3da49d56378713737a0a27c81d6f43957",
+        "title": "e.g. SXMURA SXUL \"More Gas\"",
+        "trackId": "06xlRXybzCgRCjV1c5Qx7s"
+      },
+      "elementId": "item1862",
+      "href": "https://everynoise.com/engenremap-ukrainianphonk.html"
+    }
   ]
 }

@@ -15,10 +15,62 @@
   },
   "elementId": "item161",
   "href": "https://everynoise.com/artistprofile.html?id=6rGRL61GJSuN7E2hQ7L1uo",
-  "id": "6rGRL61GJSuN7E2hQ7L1uo",
+  "spotifyId": "6rGRL61GJSuN7E2hQ7L1uo",
+  "itunesId": null,
   "genres": [
-    "slayer",
-    "gaiandoom",
-    "retrometal"
+    {
+      "genreName": "slayer",
+      "positioning": {
+        "top": 4725,
+        "left": 232
+      },
+      "style": {
+        "color": "#d66321",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8e7eac205eb437de3cce28d05f490ac977e6af55",
+        "title": "e.g. Synlakross \"Dark Seed\"",
+        "trackId": "1E3zOBwEqZJrQdJOfgPJrf"
+      },
+      "elementId": "item1426",
+      "href": "https://everynoise.com/engenremap-slayer.html"
+    },
+    {
+      "genreName": "gaian doom",
+      "positioning": {
+        "top": 11612,
+        "left": 163
+      },
+      "style": {
+        "color": "#a47768",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5de22cdecf333d4678e4d3e713d62ba80c0e0514",
+        "title": "e.g. SubRosa \"Borrowed Time, Borrowed Eyes\"",
+        "trackId": "0L0oz4yFk5hMmo52qAUQRF"
+      },
+      "elementId": "item2458",
+      "href": "https://everynoise.com/engenremap-gaiandoom.html"
+    },
+    {
+      "genreName": "retro metal",
+      "positioning": {
+        "top": 11027,
+        "left": 234
+      },
+      "style": {
+        "color": "#c66d4e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5ec723be482a6865fb46b69ac31347f2eb2c1c92",
+        "title": "e.g. Rainbows Are Free \"The Botanist\"",
+        "trackId": "4Oy1tuqfiD7prUyIhqOrU0"
+      },
+      "elementId": "item3190",
+      "href": "https://everynoise.com/engenremap-retrometal.html"
+    }
   ]
 }

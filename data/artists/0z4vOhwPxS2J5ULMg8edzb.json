@@ -15,9 +15,44 @@
   },
   "elementId": "item104",
   "href": "https://everynoise.com/artistprofile.html?id=0z4vOhwPxS2J5ULMg8edzb",
-  "id": "0z4vOhwPxS2J5ULMg8edzb",
+  "spotifyId": "0z4vOhwPxS2J5ULMg8edzb",
+  "itunesId": null,
   "genres": [
-    "moderncountrypop",
-    "northdakotaindie"
+    {
+      "genreName": "modern country pop",
+      "positioning": {
+        "top": 8297,
+        "left": 533
+      },
+      "style": {
+        "color": "#999000",
+        "fontSize": "113%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/edec90019e2f14e4d9725ca680c572780061c930",
+        "title": "e.g. Warren Zeiders \"Pretty Little Poison\"",
+        "trackId": "0MIp9iBm1V41ERxkZnmSUG"
+      },
+      "elementId": "item76",
+      "href": "https://everynoise.com/engenremap-moderncountrypop.html"
+    },
+    {
+      "genreName": "north dakota indie",
+      "positioning": {
+        "top": 13824,
+        "left": 499
+      },
+      "style": {
+        "color": "#808b32",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/33d7811f0da0794cf3dac26923648b097f2a56d8",
+        "title": "e.g. Swing Low \"Back and to the Left\"",
+        "trackId": "7mQ3EgLiAubmRrF4JSeF2Y"
+      },
+      "elementId": "item4280",
+      "href": "https://everynoise.com/engenremap-northdakotaindie.html"
+    }
   ]
 }

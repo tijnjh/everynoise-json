@@ -15,10 +15,62 @@
   },
   "elementId": "item106",
   "href": "https://everynoise.com/artistprofile.html?id=72HNVukiuzWD85BJqIKWHc",
-  "id": "72HNVukiuzWD85BJqIKWHc",
+  "spotifyId": "72HNVukiuzWD85BJqIKWHc",
+  "itunesId": null,
   "genres": [
-    "stonerrock",
-    "stonermetal",
-    "doommetal"
+    {
+      "genreName": "stoner rock",
+      "positioning": {
+        "top": 11234,
+        "left": 247
+      },
+      "style": {
+        "color": "#c56757",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c20f76f2f8f4b4505c092018e7bdb1669df4f205",
+        "title": "e.g. Orange Goblin \"Scorpionica\"",
+        "trackId": "0ff6bZqSzawPPiRMOfQWzu"
+      },
+      "elementId": "item596",
+      "href": "https://everynoise.com/engenremap-stonerrock.html"
+    },
+    {
+      "genreName": "stoner metal",
+      "positioning": {
+        "top": 11173,
+        "left": 234
+      },
+      "style": {
+        "color": "#c36963",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6e603f4447af04fd67c4bd91a72ab39118f8f2fb",
+        "title": "e.g. Goatsnake \"Innocent\"",
+        "trackId": "3fzDxRXvN39hxFyGosiUiT"
+      },
+      "elementId": "item859",
+      "href": "https://everynoise.com/engenremap-stonermetal.html"
+    },
+    {
+      "genreName": "doom metal",
+      "positioning": {
+        "top": 10892,
+        "left": 149
+      },
+      "style": {
+        "color": "#b57160",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7ec66692fc92606d6f29ed6d679022accddc713b",
+        "title": "e.g. Cathedral \"Hopkins (Witchfinder General)\"",
+        "trackId": "77cgeHw3mJPfKjivt1HRk1"
+      },
+      "elementId": "item1883",
+      "href": "https://everynoise.com/engenremap-doommetal.html"
+    }
   ]
 }

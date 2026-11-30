@@ -15,9 +15,44 @@
   },
   "elementId": "item14",
   "href": "https://everynoise.com/artistprofile.html?id=4y51TJhVBxO0Hc3Ya5dylT",
-  "id": "4y51TJhVBxO0Hc3Ya5dylT",
+  "spotifyId": "4y51TJhVBxO0Hc3Ya5dylT",
+  "itunesId": null,
   "genres": [
-    "neocrust",
-    "sludgecore"
+    {
+      "genreName": "neo-crust",
+      "positioning": {
+        "top": 10612,
+        "left": 117
+      },
+      "style": {
+        "color": "#d24b8b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3d98c49b5a513c22c47025bdb440cde666fd0f91",
+        "title": "e.g. Alpinist \"Abgerichtet\"",
+        "trackId": "0OdVVg7hW9CBTwYGJnZY3S"
+      },
+      "elementId": "item4480",
+      "href": "https://everynoise.com/engenremap-neocrust.html"
+    },
+    {
+      "genreName": "sludgecore",
+      "positioning": {
+        "top": 10831,
+        "left": 95
+      },
+      "style": {
+        "color": "#d24f88",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/51ddd3ba75a2273584d4afe07350e828b0a8c3e3",
+        "title": "e.g. Cult Leader \"to: Achlys\"",
+        "trackId": "4SuMs8JHla5ClmNU8ZIfNV"
+      },
+      "elementId": "item5052",
+      "href": "https://everynoise.com/engenremap-sludgecore.html"
+    }
   ]
 }

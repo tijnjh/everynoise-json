@@ -15,9 +15,44 @@
   },
   "elementId": "item18",
   "href": "https://everynoise.com/artistprofile.html?id=2AVE8qFcD6p1DSormRnZR8",
-  "id": "2AVE8qFcD6p1DSormRnZR8",
+  "spotifyId": "2AVE8qFcD6p1DSormRnZR8",
+  "itunesId": null,
   "genres": [
-    "bretonfolk",
-    "balfolk"
+    {
+      "genreName": "breton folk",
+      "positioning": {
+        "top": 14550,
+        "left": 551
+      },
+      "style": {
+        "color": "#7e9440",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/402b9594befebc9bf20ae4ba339e5b21e26638eb",
+        "title": "e.g. Carré Manchot \"Scottish\"",
+        "trackId": "1x47U735f9AemXG24SSiSw"
+      },
+      "elementId": "item3800",
+      "href": "https://everynoise.com/engenremap-bretonfolk.html"
+    },
+    {
+      "genreName": "balfolk",
+      "positioning": {
+        "top": 14562,
+        "left": 547
+      },
+      "style": {
+        "color": "#749b39",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5a91bcaab58b9580a8a207a380caf96df641b09a",
+        "title": "e.g. Kv Express \"Poedelkes bourrée\"",
+        "trackId": "26loVAdGRMlKu7JtyOkreW"
+      },
+      "elementId": "item4550",
+      "href": "https://everynoise.com/engenremap-balfolk.html"
+    }
   ]
 }

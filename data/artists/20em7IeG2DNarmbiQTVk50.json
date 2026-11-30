@@ -15,9 +15,44 @@
   },
   "elementId": "item90",
   "href": "https://everynoise.com/artistprofile.html?id=20em7IeG2DNarmbiQTVk50",
-  "id": "20em7IeG2DNarmbiQTVk50",
+  "spotifyId": "20em7IeG2DNarmbiQTVk50",
+  "itunesId": null,
   "genres": [
-    "electricbass",
-    "deepsmoothjazz"
+    {
+      "genreName": "electric bass",
+      "positioning": {
+        "top": 15547,
+        "left": 806
+      },
+      "style": {
+        "color": "#698d7b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1da7c469d3c323fd625118b8123d89adef71dfb7",
+        "title": "e.g. Alain Caron \"P.A.C. Man\"",
+        "trackId": "3zvq4tHlCZCNor1HpUtKnU"
+      },
+      "elementId": "item2357",
+      "href": "https://everynoise.com/engenremap-electricbass.html"
+    },
+    {
+      "genreName": "deep smooth jazz",
+      "positioning": {
+        "top": 8088,
+        "left": 941
+      },
+      "style": {
+        "color": "#929481",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/af7ad2c55441aef76845a9499613598391b0a2ed",
+        "title": "e.g. Nate Harasim \"Love's Taken Over\"",
+        "trackId": "1rP7abCi6jOI1ZU7CmNKAo"
+      },
+      "elementId": "item2593",
+      "href": "https://everynoise.com/engenremap-deepsmoothjazz.html"
+    }
   ]
 }

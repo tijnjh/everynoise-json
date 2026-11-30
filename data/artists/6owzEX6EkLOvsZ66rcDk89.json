@@ -15,9 +15,44 @@
   },
   "elementId": "item253",
   "href": "https://everynoise.com/artistprofile.html?id=6owzEX6EkLOvsZ66rcDk89",
-  "id": "6owzEX6EkLOvsZ66rcDk89",
+  "spotifyId": "6owzEX6EkLOvsZ66rcDk89",
+  "itunesId": null,
   "genres": [
-    "metalcore",
-    "modernmelodichardcore"
+    {
+      "genreName": "metalcore",
+      "positioning": {
+        "top": 5143,
+        "left": 207
+      },
+      "style": {
+        "color": "#e65121",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8e092b34292c9e65ebb185de3e118d15bfd39093",
+        "title": "e.g. Kingdom Of Giants \"Wasted Space\"",
+        "trackId": "2swqb0ij8Xpksi4A7tqE6i"
+      },
+      "elementId": "item172",
+      "href": "https://everynoise.com/engenremap-metalcore.html"
+    },
+    {
+      "genreName": "modern melodic hardcore",
+      "positioning": {
+        "top": 7804,
+        "left": 227
+      },
+      "style": {
+        "color": "#e7501e",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/29a346d34c32d1799a994d30c1d50e29c4e8aaf2",
+        "title": "e.g. Mil-Spec \"The Days Don't End\"",
+        "trackId": "2UYWP1CkAdBOy6XMgzaUCA"
+      },
+      "elementId": "item2019",
+      "href": "https://everynoise.com/engenremap-modernmelodichardcore.html"
+    }
   ]
 }

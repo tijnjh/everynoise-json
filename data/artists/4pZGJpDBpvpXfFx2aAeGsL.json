@@ -15,9 +15,44 @@
   },
   "elementId": "item85",
   "href": "https://everynoise.com/artistprofile.html?id=4pZGJpDBpvpXfFx2aAeGsL",
-  "id": "4pZGJpDBpvpXfFx2aAeGsL",
+  "spotifyId": "4pZGJpDBpvpXfFx2aAeGsL",
+  "itunesId": null,
   "genres": [
-    "progressivesludge",
-    "atmosphericpostmetal"
+    {
+      "genreName": "progressive sludge",
+      "positioning": {
+        "top": 9908,
+        "left": 158
+      },
+      "style": {
+        "color": "#c26588",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/725813129dfae3a525feba7ded7bbefbb8b08447",
+        "title": "e.g. Kylesa \"Scapegoat - 2022 Remaster\"",
+        "trackId": "1hxxOv1emWViNUdqB5Uxe4"
+      },
+      "elementId": "item2642",
+      "href": "https://everynoise.com/engenremap-progressivesludge.html"
+    },
+    {
+      "genreName": "atmospheric post-metal",
+      "positioning": {
+        "top": 10806,
+        "left": 167
+      },
+      "style": {
+        "color": "#a972a6",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/01ac8d204ebe7a49a2de1316b4befe868f2a92ad",
+        "title": "e.g. ISIS \"So Did We\"",
+        "trackId": "4o4xa9HE2kvHrcLVSKCtn4"
+      },
+      "elementId": "item3611",
+      "href": "https://everynoise.com/engenremap-atmosphericpostmetal.html"
+    }
   ]
 }

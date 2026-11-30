@@ -15,10 +15,62 @@
   },
   "elementId": "item102",
   "href": "https://everynoise.com/artistprofile.html?id=4Zwwpnnmbzu4ikzY0B7jyu",
-  "id": "4Zwwpnnmbzu4ikzY0B7jyu",
+  "spotifyId": "4Zwwpnnmbzu4ikzY0B7jyu",
+  "itunesId": null,
   "genres": [
-    "contemporaryjazz",
-    "canadianmodernjazz",
-    "experimentalbigband"
+    {
+      "genreName": "contemporary jazz",
+      "positioning": {
+        "top": 17315,
+        "left": 642
+      },
+      "style": {
+        "color": "#58969b",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/66b5a0b90a8ca545cd398628caf30b5b72830a56",
+        "title": "e.g. Aaron Parks \"Doors Open\"",
+        "trackId": "5Bbz9Zy8xRLCzd2AjsXU4R"
+      },
+      "elementId": "item1526",
+      "href": "https://everynoise.com/engenremap-contemporaryjazz.html"
+    },
+    {
+      "genreName": "canadian modern jazz",
+      "positioning": {
+        "top": 17329,
+        "left": 729
+      },
+      "style": {
+        "color": "#5e9887",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ee0fb5520ad237f8d4675b8b0a44e9977c040414",
+        "title": "e.g. BADBADNOTGOOD \"Time Moves Slow\"",
+        "trackId": "1IqF5PUDUnaykHLs0RWbDO"
+      },
+      "elementId": "item2994",
+      "href": "https://everynoise.com/engenremap-canadianmodernjazz.html"
+    },
+    {
+      "genreName": "experimental big band",
+      "positioning": {
+        "top": 16306,
+        "left": 542
+      },
+      "style": {
+        "color": "#6e7f64",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3856a5586aa102a540d14b5657f526e367d59f34",
+        "title": "e.g. Fire! Orchestra \"ECHOES: Forest without shadows\"",
+        "trackId": "0EnDCl05LSKGmvgRhXh7Y9"
+      },
+      "elementId": "item5776",
+      "href": "https://everynoise.com/engenremap-experimentalbigband.html"
+    }
   ]
 }

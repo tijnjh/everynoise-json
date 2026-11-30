@@ -15,10 +15,62 @@
   },
   "elementId": "item65",
   "href": "https://everynoise.com/artistprofile.html?id=3G9m3ClSpLacKONiGjFvHA",
-  "id": "3G9m3ClSpLacKONiGjFvHA",
+  "spotifyId": "3G9m3ClSpLacKONiGjFvHA",
+  "itunesId": null,
   "genres": [
-    "hardcorepunk",
-    "punknroll",
-    "powerpoppunk"
+    {
+      "genreName": "hardcore punk",
+      "positioning": {
+        "top": 10687,
+        "left": 287
+      },
+      "style": {
+        "color": "#df452d",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/dabdf303a572a3ed0a43df6061a21d7416a3878a",
+        "title": "e.g. Gang Green \"Alcohol\"",
+        "trackId": "3VLCU9gSkSHgmgXaLQ4I8I"
+      },
+      "elementId": "item796",
+      "href": "https://everynoise.com/engenremap-hardcorepunk.html"
+    },
+    {
+      "genreName": "punk 'n' roll",
+      "positioning": {
+        "top": 8161,
+        "left": 221
+      },
+      "style": {
+        "color": "#e64c1b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/93fdb7e0b13018a5335b9f59ae1ee569257ca3d6",
+        "title": "e.g. The Turbo A.C.'s \"Puff of Smoke\"",
+        "trackId": "14Mvv0Ge6Jewsmws80v2DT"
+      },
+      "elementId": "item2268",
+      "href": "https://everynoise.com/engenremap-punknroll.html"
+    },
+    {
+      "genreName": "power-pop punk",
+      "positioning": {
+        "top": 7212,
+        "left": 304
+      },
+      "style": {
+        "color": "#e1551a",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/83615d33f41b94e8077917504117c45e6a224823",
+        "title": "e.g. Teen Idols \"20 Below\"",
+        "trackId": "6VrrptphVOl9DFHL5vAKN0"
+      },
+      "elementId": "item2639",
+      "href": "https://everynoise.com/engenremap-powerpoppunk.html"
+    }
   ]
 }

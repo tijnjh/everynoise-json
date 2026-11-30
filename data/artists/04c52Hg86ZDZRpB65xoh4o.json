@@ -15,9 +15,44 @@
   },
   "elementId": "item102",
   "href": "https://everynoise.com/artistprofile.html?id=04c52Hg86ZDZRpB65xoh4o",
-  "id": "04c52Hg86ZDZRpB65xoh4o",
+  "spotifyId": "04c52Hg86ZDZRpB65xoh4o",
+  "itunesId": null,
   "genres": [
-    "bossanovacover",
-    "deepbrazilianpop"
+    {
+      "genreName": "bossa nova cover",
+      "positioning": {
+        "top": 12834,
+        "left": 1092
+      },
+      "style": {
+        "color": "#53a98c",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a1854616ed18a967f3b2d2d077db51cd08cd8873",
+        "title": "e.g. Franco Sattamini \"I'll Be There For You - Bossa Version\"",
+        "trackId": "2pk358uq0DksYK9zRxODej"
+      },
+      "elementId": "item721",
+      "href": "https://everynoise.com/engenremap-bossanovacover.html"
+    },
+    {
+      "genreName": "deep brazilian pop",
+      "positioning": {
+        "top": 15988,
+        "left": 847
+      },
+      "style": {
+        "color": "#5f9d14",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/06ef80e38a94630fb30219fee6581702d9cea2df",
+        "title": "e.g. Zé Miguel Wisnik \"Saudade da Saudade\"",
+        "trackId": "70ig40aEN4esNMLSOAQWlR"
+      },
+      "elementId": "item4097",
+      "href": "https://everynoise.com/engenremap-deepbrazilianpop.html"
+    }
   ]
 }

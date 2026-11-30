@@ -15,9 +15,44 @@
   },
   "elementId": "item31",
   "href": "https://everynoise.com/artistprofile.html?id=5dPS5davb2YorFg6L0tUWY",
-  "id": "5dPS5davb2YorFg6L0tUWY",
+  "spotifyId": "5dPS5davb2YorFg6L0tUWY",
+  "itunesId": null,
   "genres": [
-    "harpsichord",
-    "classicalorgan"
+    {
+      "genreName": "harpsichord",
+      "positioning": {
+        "top": 18915,
+        "left": 400
+      },
+      "style": {
+        "color": "#409f7b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d9741c3431bc71e6ffebc89e03a6ae92c8c86859",
+        "title": "e.g. Richard Egarr \"Organ Concertos, Op. 4, Concerto No. 6 in B-Flat Major, HWV 294: I. Andante allegro\"",
+        "trackId": "2hRO0WN2Goxy4NWaQW58XB"
+      },
+      "elementId": "item2664",
+      "href": "https://everynoise.com/engenremap-harpsichord.html"
+    },
+    {
+      "genreName": "classical organ",
+      "positioning": {
+        "top": 19901,
+        "left": 52
+      },
+      "style": {
+        "color": "#1aa0ba",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1f4221b1da72147e5a412993633dd553c053c5a8",
+        "title": "e.g. Olivier Latry \"Fauré: Pelléas et Mélisande, Op. 80: III. Sicilienne (Arr. Robilliard)\"",
+        "trackId": "7saXrRRQh1AZbqDToa2ien"
+      },
+      "elementId": "item5032",
+      "href": "https://everynoise.com/engenremap-classicalorgan.html"
+    }
   ]
 }

@@ -15,10 +15,62 @@
   },
   "elementId": "item157",
   "href": "https://everynoise.com/artistprofile.html?id=5m0p1hLwjTBVYdgUyQaNaQ",
-  "id": "5m0p1hLwjTBVYdgUyQaNaQ",
+  "spotifyId": "5m0p1hLwjTBVYdgUyQaNaQ",
+  "itunesId": null,
   "genres": [
-    "jpop",
-    "jrock",
-    "jpoprock"
+    {
+      "genreName": "j-pop",
+      "positioning": {
+        "top": 5268,
+        "left": 519
+      },
+      "style": {
+        "color": "#bb7b15",
+        "fontSize": "115%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/32272361f0a4765efd6f50ee68873065bd447998",
+        "title": "e.g. Sukima Switch \"奏(かなで)\"",
+        "trackId": "5RbMlPFL4gVyEHW2lEOuzG"
+      },
+      "elementId": "item57",
+      "href": "https://everynoise.com/engenremap-jpop.html"
+    },
+    {
+      "genreName": "j-rock",
+      "positioning": {
+        "top": 6062,
+        "left": 404
+      },
+      "style": {
+        "color": "#c66e17",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5324f9b2323a3b870768c91249d4ef0e195fc9dd",
+        "title": "e.g. Fujifabric \"若者のすべて\"",
+        "trackId": "5dH4asCl80Mvbsoz6zJVyZ"
+      },
+      "elementId": "item163",
+      "href": "https://everynoise.com/engenremap-jrock.html"
+    },
+    {
+      "genreName": "j-poprock",
+      "positioning": {
+        "top": 4413,
+        "left": 420
+      },
+      "style": {
+        "color": "#ca7315",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/96da553587a290f0ecaf2d45af4f1967d29d00c1",
+        "title": "e.g. SPYAIR \"イマジネーション\"",
+        "trackId": "1xc9r9pgQ3CG7iViKPf0cQ"
+      },
+      "elementId": "item650",
+      "href": "https://everynoise.com/engenremap-jpoprock.html"
+    }
   ]
 }

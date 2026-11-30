@@ -15,9 +15,44 @@
   },
   "elementId": "item133",
   "href": "https://everynoise.com/artistprofile.html?id=5ZcP8Iq2HpM8g48CarmDah",
-  "id": "5ZcP8Iq2HpM8g48CarmDah",
+  "spotifyId": "5ZcP8Iq2HpM8g48CarmDah",
+  "itunesId": null,
   "genres": [
-    "russianpunk",
-    "russianhardcore"
+    {
+      "genreName": "russian punk",
+      "positioning": {
+        "top": 6866,
+        "left": 540
+      },
+      "style": {
+        "color": "#c26e14",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d9fe6b3be1d03e363925b331509d52df26b3e45c",
+        "title": "e.g. НАИВ \"Часики\"",
+        "trackId": "1cLvUOtNSkQkXA7Avly67L"
+      },
+      "elementId": "item1433",
+      "href": "https://everynoise.com/engenremap-russianpunk.html"
+    },
+    {
+      "genreName": "russian hardcore",
+      "positioning": {
+        "top": 8086,
+        "left": 275
+      },
+      "style": {
+        "color": "#e25332",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/05d9f3c6e4edd8532b85d1326f045b85f89fae13",
+        "title": "e.g. Partybreaker \"Очищение\"",
+        "trackId": "5aRdDRdGxsOTQMe4jgbtXw"
+      },
+      "elementId": "item5233",
+      "href": "https://everynoise.com/engenremap-russianhardcore.html"
+    }
   ]
 }

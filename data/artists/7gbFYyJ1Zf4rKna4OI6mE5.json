@@ -15,9 +15,44 @@
   },
   "elementId": "item22",
   "href": "https://everynoise.com/artistprofile.html?id=7gbFYyJ1Zf4rKna4OI6mE5",
-  "id": "7gbFYyJ1Zf4rKna4OI6mE5",
+  "spotifyId": "7gbFYyJ1Zf4rKna4OI6mE5",
+  "itunesId": null,
   "genres": [
-    "russianfolk",
-    "balalaika"
+    {
+      "genreName": "russian folk",
+      "positioning": {
+        "top": 19608,
+        "left": 530
+      },
+      "style": {
+        "color": "#638423",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/257380fd6fc53cb6879a056f52b456a7cfab041b",
+        "title": "e.g. Balalaika Ensemble Wolga \"Kalakoltschik (The little bell)\"",
+        "trackId": "6tpbkSiwtcycjByOTDBFL0"
+      },
+      "elementId": "item3189",
+      "href": "https://everynoise.com/engenremap-russianfolk.html"
+    },
+    {
+      "genreName": "balalaika",
+      "positioning": {
+        "top": 18235,
+        "left": 700
+      },
+      "style": {
+        "color": "#649181",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/824480787fd44f374f3934f09083981f970d71fb",
+        "title": "e.g. Stars Of St. Petersburg \"Korobeiniki\"",
+        "trackId": "0Ifw1dsZ0fwI9HjQK58lWb"
+      },
+      "elementId": "item5381",
+      "href": "https://everynoise.com/engenremap-balalaika.html"
+    }
   ]
 }

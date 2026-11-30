@@ -15,9 +15,44 @@
   },
   "elementId": "item22",
   "href": "https://everynoise.com/artistprofile.html?id=70x6QVPo3xBIDNkxzkngdh",
-  "id": "70x6QVPo3xBIDNkxzkngdh",
+  "spotifyId": "70x6QVPo3xBIDNkxzkngdh",
+  "itunesId": null,
   "genres": [
-    "israelimetal",
-    "belgianstonerrock"
+    {
+      "genreName": "israeli metal",
+      "positioning": {
+        "top": 7829,
+        "left": 205
+      },
+      "style": {
+        "color": "#d6554e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ba8aa6b245953eb3e68a739b21661187e8055bd7",
+        "title": "e.g. Sinnery \"The Burning\"",
+        "trackId": "6xgfxtFkRrMR5Dc0tSByR3"
+      },
+      "elementId": "item4945",
+      "href": "https://everynoise.com/engenremap-israelimetal.html"
+    },
+    {
+      "genreName": "belgian stoner rock",
+      "positioning": {
+        "top": 8644,
+        "left": 194
+      },
+      "style": {
+        "color": "#c6675a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4dcb08fcbb4cf492cdf6900475188bb7f859bf9c",
+        "title": "e.g. Fire Down Below \"Airwolf\"",
+        "trackId": "5MyJLEciAhwONHzmTLy0yg"
+      },
+      "elementId": "item5572",
+      "href": "https://everynoise.com/engenremap-belgianstonerrock.html"
+    }
   ]
 }

@@ -15,10 +15,62 @@
   },
   "elementId": "item46",
   "href": "https://everynoise.com/artistprofile.html?id=2WDKXCPO5WJaI5wTsGKs3p",
-  "id": "2WDKXCPO5WJaI5wTsGKs3p",
+  "spotifyId": "2WDKXCPO5WJaI5wTsGKs3p",
+  "itunesId": 388182511,
   "genres": [
-    "nordicpostrock",
-    "atmosphericpostmetal",
-    "atmosphericsludge"
+    {
+      "genreName": "nordic post-rock",
+      "positioning": {
+        "top": 11600,
+        "left": 170
+      },
+      "style": {
+        "color": "#7b93ab",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3deebb81af8158665ddc6960e848ca37c16188a6",
+        "title": "e.g. Baulta \"Nothing Seems To Make You Smile Anymore\"",
+        "trackId": "7hGAeTGEzQKdhEq6x1ujmS"
+      },
+      "elementId": "item3092",
+      "href": "https://everynoise.com/engenremap-nordicpostrock.html"
+    },
+    {
+      "genreName": "atmospheric post-metal",
+      "positioning": {
+        "top": 10806,
+        "left": 167
+      },
+      "style": {
+        "color": "#a972a6",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/01ac8d204ebe7a49a2de1316b4befe868f2a92ad",
+        "title": "e.g. ISIS \"So Did We\"",
+        "trackId": "4o4xa9HE2kvHrcLVSKCtn4"
+      },
+      "elementId": "item3611",
+      "href": "https://everynoise.com/engenremap-atmosphericpostmetal.html"
+    },
+    {
+      "genreName": "atmospheric sludge",
+      "positioning": {
+        "top": 10318,
+        "left": 203
+      },
+      "style": {
+        "color": "#b271a3",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/35a6aabc13649874b4684dd4c3d467b6e773d469",
+        "title": "e.g. Cult Of Luna \"Cold Burn\"",
+        "trackId": "5PicWccABB6u19lRuMgqid"
+      },
+      "elementId": "item4058",
+      "href": "https://everynoise.com/engenremap-atmosphericsludge.html"
+    }
   ]
 }

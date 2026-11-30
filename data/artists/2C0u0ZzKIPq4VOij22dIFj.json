@@ -15,9 +15,44 @@
   },
   "elementId": "item223",
   "href": "https://everynoise.com/artistprofile.html?id=2C0u0ZzKIPq4VOij22dIFj",
-  "id": "2C0u0ZzKIPq4VOij22dIFj",
+  "spotifyId": "2C0u0ZzKIPq4VOij22dIFj",
+  "itunesId": null,
   "genres": [
-    "slamdeathmetal",
-    "metaltico"
+    {
+      "genreName": "slam death metal",
+      "positioning": {
+        "top": 9291,
+        "left": 187
+      },
+      "style": {
+        "color": "#e741b5",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c7e28123086215b47180a2becb0f3890ccaa04d0",
+        "title": "e.g. Guttural Corpora Cavernosa \"See You in Disneyland\"",
+        "trackId": "5AzfwGNzOrQhfM1xOntRDY"
+      },
+      "elementId": "item3619",
+      "href": "https://everynoise.com/engenremap-slamdeathmetal.html"
+    },
+    {
+      "genreName": "metal tico",
+      "positioning": {
+        "top": 8873,
+        "left": 251
+      },
+      "style": {
+        "color": "#d55257",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/77094b4086b7fb89f822d87561bf10af8c44b982",
+        "title": "e.g. Catarsis Incarne \"Des-Integración (Desafío de la Creación)\"",
+        "trackId": "1u8mlMGQqaFV1qgd3XupVU"
+      },
+      "elementId": "item5556",
+      "href": "https://everynoise.com/engenremap-metaltico.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item23",
   "href": "https://everynoise.com/artistprofile.html?id=41dt7Un3zDLbOpYfTasmid",
-  "id": "41dt7Un3zDLbOpYfTasmid",
+  "spotifyId": "41dt7Un3zDLbOpYfTasmid",
+  "itunesId": null,
   "genres": [
-    "japaneseclassicalperformance",
-    "japaneseorchestra"
+    {
+      "genreName": "japanese classical performance",
+      "positioning": {
+        "top": 21036,
+        "left": 382
+      },
+      "style": {
+        "color": "#29a0a4",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/09fb578e8b626c2b7809c2cbcdbb95dd802a7f8f",
+        "title": "e.g. Mariko Senju \"愛の挨拶\"",
+        "trackId": "1OHuOUHY1xJWdko2nnjCik"
+      },
+      "elementId": "item4706",
+      "href": "https://everynoise.com/engenremap-japaneseclassicalperformance.html"
+    },
+    {
+      "genreName": "japanese orchestra",
+      "positioning": {
+        "top": 18381,
+        "left": 216
+      },
+      "style": {
+        "color": "#518d95",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/53c93ac09402dce322b717fda024e0defc58d9b6",
+        "title": "e.g. Tokyo Symphony Orchestra \"ボレロ\"",
+        "trackId": "1PIMKmhi5Lk03HppNoyTt9"
+      },
+      "elementId": "item5272",
+      "href": "https://everynoise.com/engenremap-japaneseorchestra.html"
+    }
   ]
 }

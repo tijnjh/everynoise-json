@@ -15,9 +15,44 @@
   },
   "elementId": "item72",
   "href": "https://everynoise.com/artistprofile.html?id=3MCbvCXUaVeT4C5S4M3KCn",
-  "id": "3MCbvCXUaVeT4C5S4M3KCn",
+  "spotifyId": "3MCbvCXUaVeT4C5S4M3KCn",
+  "itunesId": null,
   "genres": [
-    "latintronica",
-    "electronicachilena"
+    {
+      "genreName": "latintronica",
+      "positioning": {
+        "top": 4413,
+        "left": 1038
+      },
+      "style": {
+        "color": "#9a9168",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a8b742f455e623ecf82300941eee420950a0df15",
+        "title": "e.g. CERO39 \"Hipnótico\"",
+        "trackId": "4jo8s0TQGVHnmZ2gjErAQ2"
+      },
+      "elementId": "item2093",
+      "href": "https://everynoise.com/engenremap-latintronica.html"
+    },
+    {
+      "genreName": "electronica chilena",
+      "positioning": {
+        "top": 2847,
+        "left": 1090
+      },
+      "style": {
+        "color": "#a7899a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/54d2ca5854444bdf836c588b3ca34fe9ba2a82b7",
+        "title": "e.g. Alejandro Paz \"El House\"",
+        "trackId": "0KYk7CjvXEfYlrVUr1vwch"
+      },
+      "elementId": "item4139",
+      "href": "https://everynoise.com/engenremap-electronicachilena.html"
+    }
   ]
 }

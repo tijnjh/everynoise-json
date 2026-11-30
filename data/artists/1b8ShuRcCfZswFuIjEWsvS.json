@@ -15,9 +15,44 @@
   },
   "elementId": "item38",
   "href": "https://everynoise.com/artistprofile.html?id=1b8ShuRcCfZswFuIjEWsvS",
-  "id": "1b8ShuRcCfZswFuIjEWsvS",
+  "spotifyId": "1b8ShuRcCfZswFuIjEWsvS",
+  "itunesId": 1512916490,
   "genres": [
-    "meditation",
-    "backgroundmusic"
+    {
+      "genreName": "meditation",
+      "positioning": {
+        "top": 19521,
+        "left": 87
+      },
+      "style": {
+        "color": "#4270d0",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/32f3164533b69a3dd621f42f5c81b2bf38a09b16",
+        "title": "e.g. Steven Halpern \"Om Zone 2.0 - I\"",
+        "trackId": "0mUambukVp9jZNQtdlnH0s"
+      },
+      "elementId": "item503",
+      "href": "https://everynoise.com/engenremap-meditation.html"
+    },
+    {
+      "genreName": "background music",
+      "positioning": {
+        "top": 18907,
+        "left": 158
+      },
+      "style": {
+        "color": "#2b98ce",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d889afe3171faa7254340bdf8b5b327d4042f322",
+        "title": "e.g. Miranda Moniz \"Vá Devagar\"",
+        "trackId": "34ttyToe7nrqpvxu9XMyr0"
+      },
+      "elementId": "item638",
+      "href": "https://everynoise.com/engenremap-backgroundmusic.html"
+    }
   ]
 }

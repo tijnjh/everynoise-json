@@ -15,9 +15,44 @@
   },
   "elementId": "item112",
   "href": "https://everynoise.com/artistprofile.html?id=6XSPnaMfvgaKFUP3cM9rVP",
-  "id": "6XSPnaMfvgaKFUP3cM9rVP",
+  "spotifyId": "6XSPnaMfvgaKFUP3cM9rVP",
+  "itunesId": null,
   "genres": [
-    "melodichardcore",
-    "straightedge"
+    {
+      "genreName": "melodic hardcore",
+      "positioning": {
+        "top": 8693,
+        "left": 245
+      },
+      "style": {
+        "color": "#e74e15",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a013b987d3c93c8a6073acb358d47d07b0c5b0ce",
+        "title": "e.g. Strike Anywhere \"I'm Your Opposite Number\"",
+        "trackId": "4eFitXM5sj5S708388O7D3"
+      },
+      "elementId": "item2006",
+      "href": "https://everynoise.com/engenremap-melodichardcore.html"
+    },
+    {
+      "genreName": "straight edge",
+      "positioning": {
+        "top": 11088,
+        "left": 277
+      },
+      "style": {
+        "color": "#e44c2a",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4fa89fd96b168b1b4ac97f809b38b3e774fcd75d",
+        "title": "e.g. Ten Yard Fight \"The Only Way\"",
+        "trackId": "5JulWUBhN6WFpF2fyM1Pyq"
+      },
+      "elementId": "item2614",
+      "href": "https://everynoise.com/engenremap-straightedge.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item42",
   "href": "https://everynoise.com/artistprofile.html?id=5mDlsvdoH7bIB6sDv3FYIo",
-  "id": "5mDlsvdoH7bIB6sDv3FYIo",
+  "spotifyId": "5mDlsvdoH7bIB6sDv3FYIo",
+  "itunesId": 1397514288,
   "genres": [
-    "christiansymphonicmetal",
-    "latvianmetal"
+    {
+      "genreName": "christian symphonic metal",
+      "positioning": {
+        "top": 8098,
+        "left": 207
+      },
+      "style": {
+        "color": "#b86c41",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9fdeff84736e490d97f3478e683877a7eec96078",
+        "title": "e.g. Cerimonial Sacred \"The Man of Nazareth\"",
+        "trackId": "0eKA17eaK2XlEh9toV2Ryw"
+      },
+      "elementId": "item5628",
+      "href": "https://everynoise.com/engenremap-christiansymphonicmetal.html"
+    },
+    {
+      "genreName": "latvian metal",
+      "positioning": {
+        "top": 5377,
+        "left": 210
+      },
+      "style": {
+        "color": "#d75a54",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1ea1fdd88548bc423896324ef7b76340662fe81c",
+        "title": "e.g. DARRVA \"Rīts\"",
+        "trackId": "5ZdKbq87C6HZjC5b8moc0d"
+      },
+      "elementId": "item5995",
+      "href": "https://everynoise.com/engenremap-latvianmetal.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item109",
   "href": "https://everynoise.com/artistprofile.html?id=136WJmw5lkgh37HAthTB1p",
-  "id": "136WJmw5lkgh37HAthTB1p",
+  "spotifyId": "136WJmw5lkgh37HAthTB1p",
+  "itunesId": null,
   "genres": [
-    "rain",
-    "water"
+    {
+      "genreName": "rain",
+      "positioning": {
+        "top": 16949,
+        "left": 45
+      },
+      "style": {
+        "color": "#a900c3",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/78526a03bdf71e1293c825f8f65b9bc54560d971",
+        "title": "e.g. The Wet \"Starting to rain\"",
+        "trackId": "7dkQRyEnWGmki1fGtkvGAW"
+      },
+      "elementId": "item197",
+      "href": "https://everynoise.com/engenremap-rain.html"
+    },
+    {
+      "genreName": "water",
+      "positioning": {
+        "top": 17241,
+        "left": 22
+      },
+      "style": {
+        "color": "#b700cb",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2d02bec3ebde9ff3ae4f3932edc407309c306b9c",
+        "title": "e.g. Sea Bright Waves \"Timeless Ocean Serenade\"",
+        "trackId": "7yRChsISQZp3z58fm1HPS4"
+      },
+      "elementId": "item852",
+      "href": "https://everynoise.com/engenremap-water.html"
+    }
   ]
 }

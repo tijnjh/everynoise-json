@@ -15,9 +15,44 @@
   },
   "elementId": "item15",
   "href": "https://everynoise.com/artistprofile.html?id=1PMYDHP6dYfHmjqDknyiO0",
-  "id": "1PMYDHP6dYfHmjqDknyiO0",
+  "spotifyId": "1PMYDHP6dYfHmjqDknyiO0",
+  "itunesId": null,
   "genres": [
-    "rapcanario",
-    "venezuelanhiphop"
+    {
+      "genreName": "rap canario",
+      "positioning": {
+        "top": 7030,
+        "left": 1117
+      },
+      "style": {
+        "color": "#a28d0a",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/de6c5b302fc1c645535d20fc39fc8205b2cf63d8",
+        "title": "e.g. La$$ Suga' \"Sueños\"",
+        "trackId": "63aNfSyaUiiBwyigHZaUOP"
+      },
+      "elementId": "item414",
+      "href": "https://everynoise.com/engenremap-rapcanario.html"
+    },
+    {
+      "genreName": "venezuelan hip hop",
+      "positioning": {
+        "top": 12252,
+        "left": 1092
+      },
+      "style": {
+        "color": "#b38207",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b72982120a5fa8d69f214fd04711ffe63ae342a5",
+        "title": "e.g. Nasty Killah \"Del Fondo - Bonus\"",
+        "trackId": "1zQ7FDvDKdVn4Btp1BF4E1"
+      },
+      "elementId": "item581",
+      "href": "https://everynoise.com/engenremap-venezuelanhiphop.html"
+    }
   ]
 }

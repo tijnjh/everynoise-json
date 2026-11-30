@@ -15,9 +15,44 @@
   },
   "elementId": "item230",
   "href": "https://everynoise.com/artistprofile.html?id=0YP9sio4vk1BLyCWg3DG1r",
-  "id": "0YP9sio4vk1BLyCWg3DG1r",
+  "spotifyId": "0YP9sio4vk1BLyCWg3DG1r",
+  "itunesId": null,
   "genres": [
-    "turkishpop",
-    "turkceremix"
+    {
+      "genreName": "turkish pop",
+      "positioning": {
+        "top": 7681,
+        "left": 744
+      },
+      "style": {
+        "color": "#a2880b",
+        "fontSize": "112%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0402af5596e6ca5b7a9dbedc81b0621e2fbd13d4",
+        "title": "e.g. Burcu Güneş \"Anıları Yak\"",
+        "trackId": "46f5m73YzI227nseI9LquF"
+      },
+      "elementId": "item100",
+      "href": "https://everynoise.com/engenremap-turkishpop.html"
+    },
+    {
+      "genreName": "turkce remix",
+      "positioning": {
+        "top": 2399,
+        "left": 1164
+      },
+      "style": {
+        "color": "#a99654",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bf62e1fe623dffbe1bcc5c58a08dedf0c6c3dcca",
+        "title": "e.g. Furkan Demir \"Sana Yanarım - Remix\"",
+        "trackId": "7bLG2EW6nZYCFIvLTPwxUG"
+      },
+      "elementId": "item2668",
+      "href": "https://everynoise.com/engenremap-turkceremix.html"
+    }
   ]
 }

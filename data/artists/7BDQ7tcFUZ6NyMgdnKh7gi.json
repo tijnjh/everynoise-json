@@ -15,9 +15,44 @@
   },
   "elementId": "item19",
   "href": "https://everynoise.com/artistprofile.html?id=7BDQ7tcFUZ6NyMgdnKh7gi",
-  "id": "7BDQ7tcFUZ6NyMgdnKh7gi",
+  "spotifyId": "7BDQ7tcFUZ6NyMgdnKh7gi",
+  "itunesId": null,
   "genres": [
-    "greekindie",
-    "rebetiko"
+    {
+      "genreName": "greek indie",
+      "positioning": {
+        "top": 8571,
+        "left": 576
+      },
+      "style": {
+        "color": "#928e58",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/99ec3f20eec16fe10702e74a8fa2b2d85d4c405f",
+        "title": "e.g. K. BHTA \"Tyxero Asteri\"",
+        "trackId": "5AvyefDkaRgDajjqbfN8vv"
+      },
+      "elementId": "item2566",
+      "href": "https://everynoise.com/engenremap-greekindie.html"
+    },
+    {
+      "genreName": "rebetiko",
+      "positioning": {
+        "top": 17008,
+        "left": 866
+      },
+      "style": {
+        "color": "#759314",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/554307dd7d70a7190fb3e7dbe571c223871eed77",
+        "title": "e.g. Stellakis Perpiniadis \"Αραπίνες\"",
+        "trackId": "5oRZdVTDHe9mqY9XYpOfR8"
+      },
+      "elementId": "item2704",
+      "href": "https://everynoise.com/engenremap-rebetiko.html"
+    }
   ]
 }

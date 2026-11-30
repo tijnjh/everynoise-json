@@ -15,9 +15,44 @@
   },
   "elementId": "item51",
   "href": "https://everynoise.com/artistprofile.html?id=5FVXnF7zGfuo8WF5qq4XHK",
-  "id": "5FVXnF7zGfuo8WF5qq4XHK",
+  "spotifyId": "5FVXnF7zGfuo8WF5qq4XHK",
+  "itunesId": null,
   "genres": [
-    "newwaveofthrashmetal",
-    "northcarolinametal"
+    {
+      "genreName": "new wave of thrash metal",
+      "positioning": {
+        "top": 7088,
+        "left": 242
+      },
+      "style": {
+        "color": "#f1443a",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6a1478f0ad469b953e1202a22a4072146cf0d4aa",
+        "title": "e.g. Thrashback \"Night of the Sacrifice\"",
+        "trackId": "7tOhVCRwE93AodlnPuyKwA"
+      },
+      "elementId": "item2870",
+      "href": "https://everynoise.com/engenremap-newwaveofthrashmetal.html"
+    },
+    {
+      "genreName": "north carolina metal",
+      "positioning": {
+        "top": 9798,
+        "left": 214
+      },
+      "style": {
+        "color": "#d05953",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3713c622594a7911d85533ebdd45be79ee14e197",
+        "title": "e.g. Corrosion Of Conformity \"Clean My Wounds\"",
+        "trackId": "6g48vpikqU2atsrDXdGzKo"
+      },
+      "elementId": "item3589",
+      "href": "https://everynoise.com/engenremap-northcarolinametal.html"
+    }
   ]
 }

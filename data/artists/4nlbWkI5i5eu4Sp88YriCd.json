@@ -15,9 +15,44 @@
   },
   "elementId": "item41",
   "href": "https://everynoise.com/artistprofile.html?id=4nlbWkI5i5eu4Sp88YriCd",
-  "id": "4nlbWkI5i5eu4Sp88YriCd",
+  "spotifyId": "4nlbWkI5i5eu4Sp88YriCd",
+  "itunesId": null,
   "genres": [
-    "neomanele",
-    "romanianpunk"
+    {
+      "genreName": "neo-manele",
+      "positioning": {
+        "top": 5474,
+        "left": 979
+      },
+      "style": {
+        "color": "#9c8838",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4afdb321086ae85eb36d7c094dbc1487f2756d98",
+        "title": "e.g. Steaua De Mare \"Babadag - Original Mix\"",
+        "trackId": "4rjBhydvN3Mc8wSuawGJus"
+      },
+      "elementId": "item5263",
+      "href": "https://everynoise.com/engenremap-neomanele.html"
+    },
+    {
+      "genreName": "romanian punk",
+      "positioning": {
+        "top": 6112,
+        "left": 512
+      },
+      "style": {
+        "color": "#c56b27",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9a753316f0b3a7743c4bfd82ea5dfbea08238800",
+        "title": "e.g. Fuck You! Dracu \"Bătaie Pe Alee\"",
+        "trackId": "658YScRLsdiI6hxIBouags"
+      },
+      "elementId": "item5363",
+      "href": "https://everynoise.com/engenremap-romanianpunk.html"
+    }
   ]
 }

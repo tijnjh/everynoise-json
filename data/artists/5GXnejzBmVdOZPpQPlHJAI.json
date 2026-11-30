@@ -15,9 +15,44 @@
   },
   "elementId": "item45",
   "href": "https://everynoise.com/artistprofile.html?id=5GXnejzBmVdOZPpQPlHJAI",
-  "id": "5GXnejzBmVdOZPpQPlHJAI",
+  "spotifyId": "5GXnejzBmVdOZPpQPlHJAI",
+  "itunesId": null,
   "genres": [
-    "musicarapanui",
-    "polynesiantraditional"
+    {
+      "genreName": "musica rapa nui",
+      "positioning": {
+        "top": 12426,
+        "left": 799
+      },
+      "style": {
+        "color": "#829535",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/73180afd4d4d2cd38c4d7cbec746b43564a180bb",
+        "title": "e.g. Tomas Tepano Tepano \"Enua e koro\"",
+        "trackId": "1DyBzTZ0YmQZWYYC6tDTwd"
+      },
+      "elementId": "item5563",
+      "href": "https://everynoise.com/engenremap-musicarapanui.html"
+    },
+    {
+      "genreName": "polynesian traditional",
+      "positioning": {
+        "top": 18556,
+        "left": 760
+      },
+      "style": {
+        "color": "#688042",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/92258b128cf85ccf147c130e32ccf03be67eeab3",
+        "title": "e.g. Coco Hotahota \"Faa Ieie\"",
+        "trackId": "12LEdbRBanIY5osjfTNr8p"
+      },
+      "elementId": "item5692",
+      "href": "https://everynoise.com/engenremap-polynesiantraditional.html"
+    }
   ]
 }

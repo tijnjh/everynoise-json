@@ -15,9 +15,44 @@
   },
   "elementId": "item60",
   "href": "https://everynoise.com/artistprofile.html?id=76jtvMMtVPVFzhGZ2iccKS",
-  "id": "76jtvMMtVPVFzhGZ2iccKS",
+  "spotifyId": "76jtvMMtVPVFzhGZ2iccKS",
+  "itunesId": null,
   "genres": [
-    "neometal",
-    "cybermetal"
+    {
+      "genreName": "neo metal",
+      "positioning": {
+        "top": 5322,
+        "left": 362
+      },
+      "style": {
+        "color": "#db5d29",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b7310c53dfd74f385e54e6815a514d9123cb399b",
+        "title": "e.g. Pleymo \"New Wave\"",
+        "trackId": "4AzGCoOKMsFx1ulnXNvtPm"
+      },
+      "elementId": "item3326",
+      "href": "https://everynoise.com/engenremap-neometal.html"
+    },
+    {
+      "genreName": "cyber metal",
+      "positioning": {
+        "top": 2878,
+        "left": 216
+      },
+      "style": {
+        "color": "#e75747",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d7ac1613356dd328bfb551a086b10108ec8b58c1",
+        "title": "e.g. Sybreed \"Doomsday Party\"",
+        "trackId": "6VvmZqYbfJlO9RhKt3KfTF"
+      },
+      "elementId": "item3329",
+      "href": "https://everynoise.com/engenremap-cybermetal.html"
+    }
   ]
 }

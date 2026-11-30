@@ -15,9 +15,44 @@
   },
   "elementId": "item60",
   "href": "https://everynoise.com/artistprofile.html?id=0uMVw5KZgKzjM7EaJlXiBz",
-  "id": "0uMVw5KZgKzjM7EaJlXiBz",
+  "spotifyId": "0uMVw5KZgKzjM7EaJlXiBz",
+  "itunesId": null,
   "genres": [
-    "musicadefondo",
-    "pianissimo"
+    {
+      "genreName": "musica de fondo",
+      "positioning": {
+        "top": 18878,
+        "left": 127
+      },
+      "style": {
+        "color": "#4370d0",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9eceba227fde7cffdb26a8e5eb5d87e22bf610d8",
+        "title": "e.g. Relajación: Por Rosa \"Brisa del Océano\"",
+        "trackId": "0V1e7A9XozoLItqebFm3K9"
+      },
+      "elementId": "item618",
+      "href": "https://everynoise.com/engenremap-musicadefondo.html"
+    },
+    {
+      "genreName": "pianissimo",
+      "positioning": {
+        "top": 19725,
+        "left": 751
+      },
+      "style": {
+        "color": "#13afe6",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bddbbd65a8a088398e830e6c40739d595ef0f6c4",
+        "title": "e.g. Eleonore Baumann \"Watching the Sunset\"",
+        "trackId": "7ukqqilHzOGgONHa0eRjCh"
+      },
+      "elementId": "item1290",
+      "href": "https://everynoise.com/engenremap-pianissimo.html"
+    }
   ]
 }

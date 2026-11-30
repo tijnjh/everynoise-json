@@ -15,9 +15,44 @@
   },
   "elementId": "item133",
   "href": "https://everynoise.com/artistprofile.html?id=6y0khFPyUwQdi1aS2N1Lzc",
-  "id": "6y0khFPyUwQdi1aS2N1Lzc",
+  "spotifyId": "6y0khFPyUwQdi1aS2N1Lzc",
+  "itunesId": null,
   "genres": [
-    "orgcore",
-    "sandiegoindie"
+    {
+      "genreName": "orgcore",
+      "positioning": {
+        "top": 8432,
+        "left": 285
+      },
+      "style": {
+        "color": "#e05319",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/22a1709b599d9f96fe27cc9aaa9696de8cdef7f0",
+        "title": "e.g. American Steel \"Hurtlin'\"",
+        "trackId": "5cI6WyRCDItkzHGn5WOZn8"
+      },
+      "elementId": "item1914",
+      "href": "https://everynoise.com/engenremap-orgcore.html"
+    },
+    {
+      "genreName": "san diego indie",
+      "positioning": {
+        "top": 7522,
+        "left": 404
+      },
+      "style": {
+        "color": "#ad7b32",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/25f0ec7715e7863cbc2251001c0f76c17d296e5d",
+        "title": "e.g. The Frights \"You Are Going to Hate This\"",
+        "trackId": "4upw9RT8Cs96EQhCuoNryV"
+      },
+      "elementId": "item2353",
+      "href": "https://everynoise.com/engenremap-sandiegoindie.html"
+    }
   ]
 }

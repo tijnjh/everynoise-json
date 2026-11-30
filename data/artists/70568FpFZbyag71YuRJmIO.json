@@ -15,9 +15,44 @@
   },
   "elementId": "item17",
   "href": "https://everynoise.com/artistprofile.html?id=70568FpFZbyag71YuRJmIO",
-  "id": "70568FpFZbyag71YuRJmIO",
+  "spotifyId": "70568FpFZbyag71YuRJmIO",
+  "itunesId": null,
   "genres": [
-    "latinsoundtrack",
-    "deepsoundtrack"
+    {
+      "genreName": "latin soundtrack",
+      "positioning": {
+        "top": 16657,
+        "left": 298
+      },
+      "style": {
+        "color": "#449dad",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7d2dbcfed96e04bda66877f73af982dc71277762",
+        "title": "e.g. Roque Baños \"The White Whale Chant\"",
+        "trackId": "74HyNj8O7ytIgrdZBeb7mW"
+      },
+      "elementId": "item2048",
+      "href": "https://everynoise.com/engenremap-latinsoundtrack.html"
+    },
+    {
+      "genreName": "deep soundtrack",
+      "positioning": {
+        "top": 17300,
+        "left": 212
+      },
+      "style": {
+        "color": "#35a2c1",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/48ce2717c6578f70d7c6aa2aae866132615428ed",
+        "title": "e.g. Fabrizio Bondi \"Onde - Tema d'amore\"",
+        "trackId": "1frrsFFZ5JApDaGJmj2mKO"
+      },
+      "elementId": "item3285",
+      "href": "https://everynoise.com/engenremap-deepsoundtrack.html"
+    }
   ]
 }

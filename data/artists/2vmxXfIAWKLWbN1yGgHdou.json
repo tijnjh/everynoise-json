@@ -15,9 +15,44 @@
   },
   "elementId": "item9",
   "href": "https://everynoise.com/artistprofile.html?id=2vmxXfIAWKLWbN1yGgHdou",
-  "id": "2vmxXfIAWKLWbN1yGgHdou",
+  "spotifyId": "2vmxXfIAWKLWbN1yGgHdou",
+  "itunesId": null,
   "genres": [
-    "runefolk",
-    "dungeonsynth"
+    {
+      "genreName": "rune folk",
+      "positioning": {
+        "top": 11392,
+        "left": 315
+      },
+      "style": {
+        "color": "#788f66",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bcd5f73d15edd613ab07518b159b5bd5e24164f8",
+        "title": "e.g. Hagalaz' Runedance \"The Dawning\"",
+        "trackId": "6XmOyhSg0cM62RycKuPJCr"
+      },
+      "elementId": "item1507",
+      "href": "https://everynoise.com/engenremap-runefolk.html"
+    },
+    {
+      "genreName": "dungeon synth",
+      "positioning": {
+        "top": 13267,
+        "left": 145
+      },
+      "style": {
+        "color": "#6e86c2",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d2b61c369dea027de776f2e6856892ee0749912d",
+        "title": "e.g. Draped in Shadows \"Arrival of the Hunted\"",
+        "trackId": "6Xm95TTEJABNspohluk20m"
+      },
+      "elementId": "item2790",
+      "href": "https://everynoise.com/engenremap-dungeonsynth.html"
+    }
   ]
 }

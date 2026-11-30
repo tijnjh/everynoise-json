@@ -15,9 +15,44 @@
   },
   "elementId": "item13",
   "href": "https://everynoise.com/artistprofile.html?id=3Apb2lGmGJaBmr0TTBJvIZ",
-  "id": "3Apb2lGmGJaBmr0TTBJvIZ",
+  "spotifyId": "3Apb2lGmGJaBmr0TTBJvIZ",
+  "itunesId": null,
   "genres": [
-    "trapargentino",
-    "traptriste"
+    {
+      "genreName": "trap argentino",
+      "positioning": {
+        "top": 6336,
+        "left": 1103
+      },
+      "style": {
+        "color": "#9c9707",
+        "fontSize": "113%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f2c1a85ee07437b3f29905e5975608608de617c6",
+        "title": "e.g. Bhavi \"AEROBICO REMIX\"",
+        "trackId": "4I9WKQdCuHMzQSFpP1k6Tu"
+      },
+      "elementId": "item86",
+      "href": "https://everynoise.com/engenremap-trapargentino.html"
+    },
+    {
+      "genreName": "trap triste",
+      "positioning": {
+        "top": 7987,
+        "left": 1005
+      },
+      "style": {
+        "color": "#939b06",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0e73b1f9c765d92072892f72d8845f4460743abf",
+        "title": "e.g. Asan \"Vamonos\"",
+        "trackId": "7mzA5LrxAtgDDedbJH5oYL"
+      },
+      "elementId": "item206",
+      "href": "https://everynoise.com/engenremap-traptriste.html"
+    }
   ]
 }

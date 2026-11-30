@@ -15,9 +15,44 @@
   },
   "elementId": "item19",
   "href": "https://everynoise.com/artistprofile.html?id=6qzi6mPoJU4cBlO76U1Il1",
-  "id": "6qzi6mPoJU4cBlO76U1Il1",
+  "spotifyId": "6qzi6mPoJU4cBlO76U1Il1",
+  "itunesId": null,
   "genres": [
-    "britishsoundtrack",
-    "moderncello"
+    {
+      "genreName": "british soundtrack",
+      "positioning": {
+        "top": 16598,
+        "left": 266
+      },
+      "style": {
+        "color": "#409ec1",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5a2b99a8876a41c334c35755c45d3267b0ebeb93",
+        "title": "e.g. Ilan Eshkeri \"47 Ronin\"",
+        "trackId": "6IhwFQi9EeKCTlqBRAEftl"
+      },
+      "elementId": "item730",
+      "href": "https://everynoise.com/engenremap-britishsoundtrack.html"
+    },
+    {
+      "genreName": "modern cello",
+      "positioning": {
+        "top": 17797,
+        "left": 272
+      },
+      "style": {
+        "color": "#3e9fac",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ec95d97a2707e3851a0ec2adb41ec70b603a65c7",
+        "title": "e.g. Julia Kent \"Sailing\"",
+        "trackId": "7hu77bBh7cXP1EkcwoepGO"
+      },
+      "elementId": "item3160",
+      "href": "https://everynoise.com/engenremap-moderncello.html"
+    }
   ]
 }

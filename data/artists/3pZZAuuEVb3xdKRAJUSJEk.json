@@ -15,9 +15,44 @@
   },
   "elementId": "item99",
   "href": "https://everynoise.com/artistprofile.html?id=3pZZAuuEVb3xdKRAJUSJEk",
-  "id": "3pZZAuuEVb3xdKRAJUSJEk",
+  "spotifyId": "3pZZAuuEVb3xdKRAJUSJEk",
+  "itunesId": null,
   "genres": [
-    "progressivedoom",
-    "norwegiandoommetal"
+    {
+      "genreName": "progressive doom",
+      "positioning": {
+        "top": 9525,
+        "left": 158
+      },
+      "style": {
+        "color": "#b27558",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ffa3e027e2278b725671296393dd189be8acb511",
+        "title": "e.g. Anathema \"One Last Goodbye - Remastered\"",
+        "trackId": "0jQxDAN0CBuIdAqbR4OnzV"
+      },
+      "elementId": "item3401",
+      "href": "https://everynoise.com/engenremap-progressivedoom.html"
+    },
+    {
+      "genreName": "norwegian doom metal",
+      "positioning": {
+        "top": 10269,
+        "left": 192
+      },
+      "style": {
+        "color": "#b2745b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/492691eaccc7d44f4c737c279c4a321e8c4f69a3",
+        "title": "e.g. Dunbarrow \"The Wanderer\"",
+        "trackId": "3WcICqDYH1yrsOg8lMJAc7"
+      },
+      "elementId": "item4802",
+      "href": "https://everynoise.com/engenremap-norwegiandoommetal.html"
+    }
   ]
 }

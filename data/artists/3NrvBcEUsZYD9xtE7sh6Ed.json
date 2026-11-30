@@ -15,9 +15,44 @@
   },
   "elementId": "item121",
   "href": "https://everynoise.com/artistprofile.html?id=3NrvBcEUsZYD9xtE7sh6Ed",
-  "id": "3NrvBcEUsZYD9xtE7sh6Ed",
+  "spotifyId": "3NrvBcEUsZYD9xtE7sh6Ed",
+  "itunesId": null,
   "genres": [
-    "soulfulhouse",
-    "southafricansoulfuldeephouse"
+    {
+      "genreName": "soulful house",
+      "positioning": {
+        "top": 994,
+        "left": 1258
+      },
+      "style": {
+        "color": "#b68678",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3fa4f959782b2873d3b559520f88293c467e0792",
+        "title": "e.g. Reelsoul \"It Seems To Hang On - Groove N' Soul Classic Radio Mix\"",
+        "trackId": "2tW3WYEKQ9RHeNmX2f6P6H"
+      },
+      "elementId": "item2820",
+      "href": "https://everynoise.com/engenremap-soulfulhouse.html"
+    },
+    {
+      "genreName": "south african soulful deep house",
+      "positioning": {
+        "top": 1282,
+        "left": 1285
+      },
+      "style": {
+        "color": "#9b9793",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a34dddddfec9f789851e4ff3b800387d7b661b7b",
+        "title": "e.g. Tee Maestro \"Silence\"",
+        "trackId": "21v9BnAdCxPjyodeGMFt7S"
+      },
+      "elementId": "item3930",
+      "href": "https://everynoise.com/engenremap-southafricansoulfuldeephouse.html"
+    }
   ]
 }

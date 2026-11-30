@@ -15,9 +15,44 @@
   },
   "elementId": "item50",
   "href": "https://everynoise.com/artistprofile.html?id=4HMvbQeo2WjF6to8QhWTIt",
-  "id": "4HMvbQeo2WjF6to8QhWTIt",
+  "spotifyId": "4HMvbQeo2WjF6to8QhWTIt",
+  "itunesId": 82110184,
   "genres": [
-    "outsider",
-    "beatpoetry"
+    {
+      "genreName": "outsider",
+      "positioning": {
+        "top": 15442,
+        "left": 583
+      },
+      "style": {
+        "color": "#6c7e4d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e26c3352c1c75112ecedf3cef495e628bdb5b561",
+        "title": "e.g. Daniel Johnston \"Walking the Cow\"",
+        "trackId": "7GnsF8ycXY7Xh89DuQX7R6"
+      },
+      "elementId": "item3019",
+      "href": "https://everynoise.com/engenremap-outsider.html"
+    },
+    {
+      "genreName": "beat poetry",
+      "positioning": {
+        "top": 18966,
+        "left": 1004
+      },
+      "style": {
+        "color": "#487b17",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2c98c2d26a98a6c339cddcba35a519f46d54b820",
+        "title": "e.g. Allen Ginsberg \"Howl - Live / 1/29/1959\"",
+        "trackId": "2sSHtceOBuK9y63ruNK9r0"
+      },
+      "elementId": "item5848",
+      "href": "https://everynoise.com/engenremap-beatpoetry.html"
+    }
   ]
 }

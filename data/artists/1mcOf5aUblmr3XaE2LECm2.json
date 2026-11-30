@@ -15,9 +15,44 @@
   },
   "elementId": "item113",
   "href": "https://everynoise.com/artistprofile.html?id=1mcOf5aUblmr3XaE2LECm2",
-  "id": "1mcOf5aUblmr3XaE2LECm2",
+  "spotifyId": "1mcOf5aUblmr3XaE2LECm2",
+  "itunesId": null,
   "genres": [
-    "etherpop",
-    "monterreyindie"
+    {
+      "genreName": "etherpop",
+      "positioning": {
+        "top": 10398,
+        "left": 512
+      },
+      "style": {
+        "color": "#829239",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0dc5e0eb19be75c6015e5f1fb3db15a6fd115fc5",
+        "title": "e.g. Bat For Lashes \"Daniel\"",
+        "trackId": "5VvsZvy1mwx4teyvI7O9rs"
+      },
+      "elementId": "item610",
+      "href": "https://everynoise.com/engenremap-etherpop.html"
+    },
+    {
+      "genreName": "monterrey indie",
+      "positioning": {
+        "top": 5494,
+        "left": 556
+      },
+      "style": {
+        "color": "#a88329",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/47fd0e1ca1bc09d5423aae5bb8e77f3f31ca16c2",
+        "title": "e.g. Pequeño Fénix \"Madrugada\"",
+        "trackId": "2i3aQgxbhJ4LqKVx0YgHOg"
+      },
+      "elementId": "item1327",
+      "href": "https://everynoise.com/engenremap-monterreyindie.html"
+    }
   ]
 }

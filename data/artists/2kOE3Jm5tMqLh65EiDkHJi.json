@@ -15,9 +15,44 @@
   },
   "elementId": "item12",
   "href": "https://everynoise.com/artistprofile.html?id=2kOE3Jm5tMqLh65EiDkHJi",
-  "id": "2kOE3Jm5tMqLh65EiDkHJi",
+  "spotifyId": "2kOE3Jm5tMqLh65EiDkHJi",
+  "itunesId": null,
   "genres": [
-    "israelimediterranean",
-    "mizrahi"
+    {
+      "genreName": "israeli mediterranean",
+      "positioning": {
+        "top": 8325,
+        "left": 646
+      },
+      "style": {
+        "color": "#a88b07",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c0c4ca4f13304f2e3744190c02e839e8e81b9b9d",
+        "title": "e.g. ליאור נרקיס \"ברוך השם אני נושם\"",
+        "trackId": "2OW747nJv2CLeNgVjotyOx"
+      },
+      "elementId": "item1207",
+      "href": "https://everynoise.com/engenremap-israelimediterranean.html"
+    },
+    {
+      "genreName": "mizrahi",
+      "positioning": {
+        "top": 8383,
+        "left": 612
+      },
+      "style": {
+        "color": "#a78704",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ddb334eacbbe97182257d9bdf62d7943d17fc52d",
+        "title": "e.g. Ron Shoval \"לפעמים\"",
+        "trackId": "3Oyo1ka336xz4JwMUKUISe"
+      },
+      "elementId": "item1691",
+      "href": "https://everynoise.com/engenremap-mizrahi.html"
+    }
   ]
 }

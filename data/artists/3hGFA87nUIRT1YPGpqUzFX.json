@@ -15,9 +15,44 @@
   },
   "elementId": "item34",
   "href": "https://everynoise.com/artistprofile.html?id=3hGFA87nUIRT1YPGpqUzFX",
-  "id": "3hGFA87nUIRT1YPGpqUzFX",
+  "spotifyId": "3hGFA87nUIRT1YPGpqUzFX",
+  "itunesId": 490458285,
   "genres": [
-    "xenharmonic",
-    "modernperformance"
+    {
+      "genreName": "xenharmonic",
+      "positioning": {
+        "top": 20748,
+        "left": 396
+      },
+      "style": {
+        "color": "#259c89",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/32015f1be5d154b258e7d981d6640cba5e5bee3f",
+        "title": "e.g. Harry Partch \"Eleven Intrusions I: Study on Olympos' Pentatonic\"",
+        "trackId": "76GsjRyhDKVkw98G3y56I4"
+      },
+      "elementId": "item5550",
+      "href": "https://everynoise.com/engenremap-xenharmonic.html"
+    },
+    {
+      "genreName": "modern performance",
+      "positioning": {
+        "top": 20076,
+        "left": 348
+      },
+      "style": {
+        "color": "#2e9479",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7533b606f9154cb78bcd65171b94b6ec7b4ea130",
+        "title": "e.g. Ensemble Recherche \"Something Wild in the City: Mary Ann's Theme (1960) for horn, celesta, and string Quartet\"",
+        "trackId": "1p7PMNcrcRC8AZ5aQRHB8u"
+      },
+      "elementId": "item5902",
+      "href": "https://everynoise.com/engenremap-modernperformance.html"
+    }
   ]
 }

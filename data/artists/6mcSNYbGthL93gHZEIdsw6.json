@@ -15,9 +15,44 @@
   },
   "elementId": "item5",
   "href": "https://everynoise.com/artistprofile.html?id=6mcSNYbGthL93gHZEIdsw6",
-  "id": "6mcSNYbGthL93gHZEIdsw6",
+  "spotifyId": "6mcSNYbGthL93gHZEIdsw6",
+  "itunesId": null,
   "genres": [
-    "ukrainianmetal",
-    "ukrainianmetalcore"
+    {
+      "genreName": "ukrainian metal",
+      "positioning": {
+        "top": 6407,
+        "left": 190
+      },
+      "style": {
+        "color": "#d35e63",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d501a45bdee6e17f824c3a04c38b0a508fa44e3f",
+        "title": "e.g. Khors \"My Cossack Way\"",
+        "trackId": "5reDt7BnskO7ni7ERCPbfr"
+      },
+      "elementId": "item4536",
+      "href": "https://everynoise.com/engenremap-ukrainianmetal.html"
+    },
+    {
+      "genreName": "ukrainian metalcore",
+      "positioning": {
+        "top": 3419,
+        "left": 240
+      },
+      "style": {
+        "color": "#df601b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8a18a4fe21d3ec337044e0e12c9bdfa4e9662a49",
+        "title": "e.g. Sick Solution \"Ацетоновий Хрест\"",
+        "trackId": "5Hw1KSFr29OMSqhQhtituT"
+      },
+      "elementId": "item5193",
+      "href": "https://everynoise.com/engenremap-ukrainianmetalcore.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item31",
   "href": "https://everynoise.com/artistprofile.html?id=3qf2YoifC68WTsMv1YIGmh",
-  "id": "3qf2YoifC68WTsMv1YIGmh",
+  "spotifyId": "3qf2YoifC68WTsMv1YIGmh",
+  "itunesId": null,
   "genres": [
-    "outlawcountry",
-    "cowpunk"
+    {
+      "genreName": "outlaw country",
+      "positioning": {
+        "top": 14946,
+        "left": 893
+      },
+      "style": {
+        "color": "#72890a",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/444145a43f331b42343b9c4b4e6d300eb3c178b5",
+        "title": "e.g. Billy Joe Shaver \"Live Forever\"",
+        "trackId": "4zlps5cY5r7WK6PoqITOcz"
+      },
+      "elementId": "item214",
+      "href": "https://everynoise.com/engenremap-outlawcountry.html"
+    },
+    {
+      "genreName": "cowpunk",
+      "positioning": {
+        "top": 10232,
+        "left": 433
+      },
+      "style": {
+        "color": "#c0671f",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3b12c99b6cae1daf649761644b719a10010af47e",
+        "title": "e.g. Joe Buck Yourself \"Dig My Grave\"",
+        "trackId": "6xyfsr9PWcV0csIthRocFk"
+      },
+      "elementId": "item2723",
+      "href": "https://everynoise.com/engenremap-cowpunk.html"
+    }
   ]
 }

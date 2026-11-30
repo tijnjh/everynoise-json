@@ -15,9 +15,44 @@
   },
   "elementId": "item81",
   "href": "https://everynoise.com/artistprofile.html?id=3q8bo1K12TtwbvsPiwJWDi",
-  "id": "3q8bo1K12TtwbvsPiwJWDi",
+  "spotifyId": "3q8bo1K12TtwbvsPiwJWDi",
+  "itunesId": null,
   "genres": [
-    "footwork",
-    "breaks"
+    {
+      "genreName": "footwork",
+      "positioning": {
+        "top": 2599,
+        "left": 1119
+      },
+      "style": {
+        "color": "#ad8a87",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fe7a790fa1dae747ce15991d189c181b920e4592",
+        "title": "e.g. DJ Spinn \"Bounce N Break Yo Back\"",
+        "trackId": "2mI20kUdIyOaAhtgeonE4g"
+      },
+      "elementId": "item3451",
+      "href": "https://everynoise.com/engenremap-footwork.html"
+    },
+    {
+      "genreName": "breaks",
+      "positioning": {
+        "top": 2002,
+        "left": 1064
+      },
+      "style": {
+        "color": "#cb82b2",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/72a30a1e868c7e28011f7829b1b7fbe68d23ba27",
+        "title": "e.g. LMajor \"Raving Cru\"",
+        "trackId": "3cLxuwW3EZVgpn0jiqMwGX"
+      },
+      "elementId": "item4681",
+      "href": "https://everynoise.com/engenremap-breaks.html"
+    }
   ]
 }

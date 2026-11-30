@@ -15,9 +15,44 @@
   },
   "elementId": "item17",
   "href": "https://everynoise.com/artistprofile.html?id=5PgfADiJty3IuidZvOoFYM",
-  "id": "5PgfADiJty3IuidZvOoFYM",
+  "spotifyId": "5PgfADiJty3IuidZvOoFYM",
+  "itunesId": 968604109,
   "genres": [
-    "persianelectronic",
-    "psytech"
+    {
+      "genreName": "persian electronic",
+      "positioning": {
+        "top": 3473,
+        "left": 1049
+      },
+      "style": {
+        "color": "#979694",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e7a34e717a1e26c07e88251ba1d94ba9329ed3b5",
+        "title": "e.g. Taraamoon \"Pilār\"",
+        "trackId": "0XLzS7pSg8on1KQOihZu7C"
+      },
+      "elementId": "item2812",
+      "href": "https://everynoise.com/engenremap-persianelectronic.html"
+    },
+    {
+      "genreName": "psytech",
+      "positioning": {
+        "top": 524,
+        "left": 1340
+      },
+      "style": {
+        "color": "#ad94d0",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b1cf0acd2333bd5688e0f94cb658a00b2929aea9",
+        "title": "e.g. Ben Rama \"The 5th World - Trilingo Remix\"",
+        "trackId": "4xSt8djy5zyb4dFzrZv1lR"
+      },
+      "elementId": "item4990",
+      "href": "https://everynoise.com/engenremap-psytech.html"
+    }
   ]
 }

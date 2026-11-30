@@ -15,10 +15,62 @@
   },
   "elementId": "item114",
   "href": "https://everynoise.com/artistprofile.html?id=6dqCmsPlj0uxqKNUHuO5TG",
-  "id": "6dqCmsPlj0uxqKNUHuO5TG",
+  "spotifyId": "6dqCmsPlj0uxqKNUHuO5TG",
+  "itunesId": null,
   "genres": [
-    "tolkienmetal",
-    "australianmetal",
-    "australianblackmetal"
+    {
+      "genreName": "tolkien metal",
+      "positioning": {
+        "top": 8074,
+        "left": 142
+      },
+      "style": {
+        "color": "#cf5666",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/21199322e9e7fa6f32d695e925002b4bd0390b83",
+        "title": "e.g. Emyn Muil \"Turin Son of Hurin\"",
+        "trackId": "7L35B0BIyyiMBAUDkifqUX"
+      },
+      "elementId": "item2058",
+      "href": "https://everynoise.com/engenremap-tolkienmetal.html"
+    },
+    {
+      "genreName": "australian metal",
+      "positioning": {
+        "top": 8037,
+        "left": 176
+      },
+      "style": {
+        "color": "#d7505c",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b704a28539e46b7e321802ee3e0f8ccae676f0dd",
+        "title": "e.g. Psycroptic \"Ob(Servant)\"",
+        "trackId": "5kiTQa4zZbzWpinynTou1X"
+      },
+      "elementId": "item2951",
+      "href": "https://everynoise.com/engenremap-australianmetal.html"
+    },
+    {
+      "genreName": "australian black metal",
+      "positioning": {
+        "top": 10636,
+        "left": 73
+      },
+      "style": {
+        "color": "#be48a4",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/879648ab839a70d7cec2ff88bb312236d4133747",
+        "title": "e.g. Gospel of the Horns \"Powers of Darkness\"",
+        "trackId": "3RxuG3fidZJFvxskg5ixgu"
+      },
+      "elementId": "item5133",
+      "href": "https://everynoise.com/engenremap-australianblackmetal.html"
+    }
   ]
 }

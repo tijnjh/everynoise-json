@@ -15,9 +15,44 @@
   },
   "elementId": "item32",
   "href": "https://everynoise.com/artistprofile.html?id=65utAJOLxTC9zAkHdKLjxn",
-  "id": "65utAJOLxTC9zAkHdKLjxn",
+  "spotifyId": "65utAJOLxTC9zAkHdKLjxn",
+  "itunesId": 379395549,
   "genres": [
-    "gothenburgmetal",
-    "gaiandoom"
+    {
+      "genreName": "gothenburg metal",
+      "positioning": {
+        "top": 6432,
+        "left": 194
+      },
+      "style": {
+        "color": "#dd5457",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f4f4e646e4c0d2d5e284730b8eb703b2cfdc8e07",
+        "title": "e.g. In Flames \"Only for the Weak\"",
+        "trackId": "0JBQnLKfLXmlkquabLtAgd"
+      },
+      "elementId": "item1573",
+      "href": "https://everynoise.com/engenremap-gothenburgmetal.html"
+    },
+    {
+      "genreName": "gaian doom",
+      "positioning": {
+        "top": 11612,
+        "left": 163
+      },
+      "style": {
+        "color": "#a47768",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5de22cdecf333d4678e4d3e713d62ba80c0e0514",
+        "title": "e.g. SubRosa \"Borrowed Time, Borrowed Eyes\"",
+        "trackId": "0L0oz4yFk5hMmo52qAUQRF"
+      },
+      "elementId": "item2458",
+      "href": "https://everynoise.com/engenremap-gaiandoom.html"
+    }
   ]
 }

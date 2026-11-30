@@ -15,9 +15,44 @@
   },
   "elementId": "item199",
   "href": "https://everynoise.com/artistprofile.html?id=0KNzvJOFUEtF5VvpEXoGMZ",
-  "id": "0KNzvJOFUEtF5VvpEXoGMZ",
+  "spotifyId": "0KNzvJOFUEtF5VvpEXoGMZ",
+  "itunesId": null,
   "genres": [
-    "symphonicmetal",
-    "greekmetal"
+    {
+      "genreName": "symphonic metal",
+      "positioning": {
+        "top": 6100,
+        "left": 192
+      },
+      "style": {
+        "color": "#ce662b",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/775dd0346e770ded19dc7228efd9c2e3552e5e08",
+        "title": "e.g. Edenbridge \"Higher\"",
+        "trackId": "5nc1VsBQKLMX7ozuTlwaj5"
+      },
+      "elementId": "item504",
+      "href": "https://everynoise.com/engenremap-symphonicmetal.html"
+    },
+    {
+      "genreName": "greek metal",
+      "positioning": {
+        "top": 6493,
+        "left": 212
+      },
+      "style": {
+        "color": "#d65d50",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b499387bad86b43f71326a4c4d4df2b690e295b2",
+        "title": "e.g. Varathron \"Flowers of My Youth\"",
+        "trackId": "3kwyBGSCfJuE5MNbPZqbph"
+      },
+      "elementId": "item2908",
+      "href": "https://everynoise.com/engenremap-greekmetal.html"
+    }
   ]
 }

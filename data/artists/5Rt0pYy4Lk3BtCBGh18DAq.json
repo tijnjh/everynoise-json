@@ -15,9 +15,44 @@
   },
   "elementId": "item12",
   "href": "https://everynoise.com/artistprofile.html?id=5Rt0pYy4Lk3BtCBGh18DAq",
-  "id": "5Rt0pYy4Lk3BtCBGh18DAq",
+  "spotifyId": "5Rt0pYy4Lk3BtCBGh18DAq",
+  "itunesId": null,
   "genres": [
-    "accordion",
-    "polka"
+    {
+      "genreName": "accordion",
+      "positioning": {
+        "top": 15576,
+        "left": 817
+      },
+      "style": {
+        "color": "#7d894d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/06a6ac802a697d62b9c668759424087b0b27f2cf",
+        "title": "e.g. Richard Galliano \"Shostakovich: Jazz Suite No. 2 - Arr. for Accordion R. Galliano - Waltz No. 2\"",
+        "trackId": "1scMU67ywT0Z6HC007hqhh"
+      },
+      "elementId": "item2857",
+      "href": "https://everynoise.com/engenremap-accordion.html"
+    },
+    {
+      "genreName": "polka",
+      "positioning": {
+        "top": 14107,
+        "left": 813
+      },
+      "style": {
+        "color": "#82844f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e803f43185332024f2084beb7fc5c5f2ec651c0c",
+        "title": "e.g. Jimmy Sturr \"Alice - Polka Version\"",
+        "trackId": "1nFSwLC22A49i6jU05yfaH"
+      },
+      "elementId": "item4982",
+      "href": "https://everynoise.com/engenremap-polka.html"
+    }
   ]
 }

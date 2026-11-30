@@ -15,11 +15,80 @@
   },
   "elementId": "item4",
   "href": "https://everynoise.com/artistprofile.html?id=2oQJQUIpJFFnfKvHJA0xBu",
-  "id": "2oQJQUIpJFFnfKvHJA0xBu",
+  "spotifyId": "2oQJQUIpJFFnfKvHJA0xBu",
+  "itunesId": null,
   "genres": [
-    "scorecore",
-    "theme",
-    "orchestra",
-    "symfonickyorchestr"
+    {
+      "genreName": "scorecore",
+      "positioning": {
+        "top": 12560,
+        "left": 325
+      },
+      "style": {
+        "color": "#6496b6",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d07ad17740cf69119e7b45e42820e6f141f94df9",
+        "title": "e.g. Brian Tyler \"Formula 1 Theme\"",
+        "trackId": "5r7egnfTIQjaKSGREhIky9"
+      },
+      "elementId": "item724",
+      "href": "https://everynoise.com/engenremap-scorecore.html"
+    },
+    {
+      "genreName": "theme",
+      "positioning": {
+        "top": 14019,
+        "left": 422
+      },
+      "style": {
+        "color": "#678c83",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/90b4dfb012aaaebaa1a08804a5eca952f6a5670e",
+        "title": "e.g. Peter Howell \"Doctor Who - Opening Theme (The Five Doctors Special Edition)\"",
+        "trackId": "6kHIAel3DadbEVFna82BW2"
+      },
+      "elementId": "item1649",
+      "href": "https://everynoise.com/engenremap-theme.html"
+    },
+    {
+      "genreName": "orchestra",
+      "positioning": {
+        "top": 19871,
+        "left": 227
+      },
+      "style": {
+        "color": "#38989f",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a6c28591834f8bc48d9dfb84e07ba3e383a892d5",
+        "title": "e.g. Staatskapelle Dresden \"Tristan und Isolde, WWV 90: Prelude\"",
+        "trackId": "6OY34zgO90pHfk4g54zIHr"
+      },
+      "elementId": "item2177",
+      "href": "https://everynoise.com/engenremap-orchestra.html"
+    },
+    {
+      "genreName": "symfonicky orchestr",
+      "positioning": {
+        "top": 18966,
+        "left": 187
+      },
+      "style": {
+        "color": "#429aa4",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/81efa2e0a5a862c8eaa7da44b748df0e4905650f",
+        "title": "e.g. Slovak Philharmonic \"Lohengrin: Prelude\"",
+        "trackId": "5NQ41wfi4Pykv4eDTlAoIs"
+      },
+      "elementId": "item3056",
+      "href": "https://everynoise.com/engenremap-symfonickyorchestr.html"
+    }
   ]
 }

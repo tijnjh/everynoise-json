@@ -15,9 +15,44 @@
   },
   "elementId": "item54",
   "href": "https://everynoise.com/artistprofile.html?id=1bLy7ijLaJ9G3WLE1ax4pZ",
-  "id": "1bLy7ijLaJ9G3WLE1ax4pZ",
+  "spotifyId": "1bLy7ijLaJ9G3WLE1ax4pZ",
+  "itunesId": null,
   "genres": [
-    "progressivemetalcore",
-    "blackeneddeathcore"
+    {
+      "genreName": "progressive metalcore",
+      "positioning": {
+        "top": 4124,
+        "left": 190
+      },
+      "style": {
+        "color": "#e5583e",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f76d9b4dd545927af3dd26dd9397966bc9532738",
+        "title": "e.g. Above, Below \"Scorpion\"",
+        "trackId": "1es5sIZAW1pfQEjkOSTDxj"
+      },
+      "elementId": "item1303",
+      "href": "https://everynoise.com/engenremap-progressivemetalcore.html"
+    },
+    {
+      "genreName": "blackened deathcore",
+      "positioning": {
+        "top": 6964,
+        "left": 127
+      },
+      "style": {
+        "color": "#e14573",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d68d7af4a2c34983e4cf7b53d60368bf9dc0dd31",
+        "title": "e.g. Sold Soul \"For Whom the Banshee Cries\"",
+        "trackId": "2wwbK9hDUHFaZO13XG5N5n"
+      },
+      "elementId": "item1947",
+      "href": "https://everynoise.com/engenremap-blackeneddeathcore.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item148",
   "href": "https://everynoise.com/artistprofile.html?id=5AbDKyPvzPAVO7Nvxfpz1z",
-  "id": "5AbDKyPvzPAVO7Nvxfpz1z",
+  "spotifyId": "5AbDKyPvzPAVO7Nvxfpz1z",
+  "itunesId": null,
   "genres": [
-    "contemporaryclassical",
-    "americancontemporaryclassical"
+    {
+      "genreName": "contemporary classical",
+      "positioning": {
+        "top": 21803,
+        "left": 329
+      },
+      "style": {
+        "color": "#1d9e96",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bffd59b41d8743374db2f2e44ca756d0ef02ce74",
+        "title": "e.g. Sofia Gubaidulina \"String Quartet No. 2\"",
+        "trackId": "0SmH4R3Crc2MjeKXZRWszq"
+      },
+      "elementId": "item1655",
+      "href": "https://everynoise.com/engenremap-contemporaryclassical.html"
+    },
+    {
+      "genreName": "american contemporary classical",
+      "positioning": {
+        "top": 21316,
+        "left": 384
+      },
+      "style": {
+        "color": "#1ea1a1",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a2aeaffc67625ec826307b8215ad569d085e35a6",
+        "title": "e.g. John Cage \"In a Landscape\"",
+        "trackId": "1qbrS9PKOzsack0g7LiBhh"
+      },
+      "elementId": "item2314",
+      "href": "https://everynoise.com/engenremap-americancontemporaryclassical.html"
+    }
   ]
 }

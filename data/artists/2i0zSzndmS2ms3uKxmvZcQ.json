@@ -15,9 +15,44 @@
   },
   "elementId": "item303",
   "href": "https://everynoise.com/artistprofile.html?id=2i0zSzndmS2ms3uKxmvZcQ",
-  "id": "2i0zSzndmS2ms3uKxmvZcQ",
+  "spotifyId": "2i0zSzndmS2ms3uKxmvZcQ",
+  "itunesId": null,
   "genres": [
-    "movietunes",
-    "vocalharmonygroup"
+    {
+      "genreName": "movie tunes",
+      "positioning": {
+        "top": 16335,
+        "left": 705
+      },
+      "style": {
+        "color": "#5d8e2b",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3994419c9a602c540f11b33ede826192599f5b42",
+        "title": "e.g. Robby Benson \"Something There\"",
+        "trackId": "7qQDSdhFkh0MMAE1LO5c3K"
+      },
+      "elementId": "item264",
+      "href": "https://everynoise.com/engenremap-movietunes.html"
+    },
+    {
+      "genreName": "vocal harmony group",
+      "positioning": {
+        "top": 19500,
+        "left": 901
+      },
+      "style": {
+        "color": "#468f0e",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/715762aa5aa3586249c37400ef6e83002b9861a5",
+        "title": "e.g. The McGuire Sisters \"Sincerely\"",
+        "trackId": "50AhgOXYVm9ASB6PlKdKk0"
+      },
+      "elementId": "item2111",
+      "href": "https://everynoise.com/engenremap-vocalharmonygroup.html"
+    }
   ]
 }

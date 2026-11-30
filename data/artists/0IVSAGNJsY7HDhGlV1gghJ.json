@@ -15,9 +15,44 @@
   },
   "elementId": "item190",
   "href": "https://everynoise.com/artistprofile.html?id=0IVSAGNJsY7HDhGlV1gghJ",
-  "id": "0IVSAGNJsY7HDhGlV1gghJ",
+  "spotifyId": "0IVSAGNJsY7HDhGlV1gghJ",
+  "itunesId": null,
   "genres": [
-    "frenchrock",
-    "nouvellechansonfrancaise"
+    {
+      "genreName": "french rock",
+      "positioning": {
+        "top": 11378,
+        "left": 819
+      },
+      "style": {
+        "color": "#8d8612",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/702278b04ee64dd36906cf48a11ee3bf9a8b9f22",
+        "title": "e.g. Les Wampas \"Manu Chao - Single Version\"",
+        "trackId": "3iP2zPzKv47zEB6FsQ5gKW"
+      },
+      "elementId": "item467",
+      "href": "https://everynoise.com/engenremap-frenchrock.html"
+    },
+    {
+      "genreName": "nouvelle chanson francaise",
+      "positioning": {
+        "top": 11280,
+        "left": 758
+      },
+      "style": {
+        "color": "#80931e",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8798183e12852f74771390bd9c3a9c505311ab68",
+        "title": "e.g. Jeanne Cherhal \"Brandt Rhapsodie (Bonus)\"",
+        "trackId": "7qu5ioF2pG4H4PRUVXGvSy"
+      },
+      "elementId": "item587",
+      "href": "https://everynoise.com/engenremap-nouvellechansonfrancaise.html"
+    }
   ]
 }

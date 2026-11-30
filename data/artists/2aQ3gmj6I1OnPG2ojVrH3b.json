@@ -15,9 +15,44 @@
   },
   "elementId": "item55",
   "href": "https://everynoise.com/artistprofile.html?id=2aQ3gmj6I1OnPG2ojVrH3b",
-  "id": "2aQ3gmj6I1OnPG2ojVrH3b",
+  "spotifyId": "2aQ3gmj6I1OnPG2ojVrH3b",
+  "itunesId": null,
   "genres": [
-    "nordicpostrock",
-    "atmosphericpostrock"
+    {
+      "genreName": "nordic post-rock",
+      "positioning": {
+        "top": 11600,
+        "left": 170
+      },
+      "style": {
+        "color": "#7b93ab",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3deebb81af8158665ddc6960e848ca37c16188a6",
+        "title": "e.g. Baulta \"Nothing Seems To Make You Smile Anymore\"",
+        "trackId": "7hGAeTGEzQKdhEq6x1ujmS"
+      },
+      "elementId": "item3092",
+      "href": "https://everynoise.com/engenremap-nordicpostrock.html"
+    },
+    {
+      "genreName": "atmospheric post-rock",
+      "positioning": {
+        "top": 11100,
+        "left": 247
+      },
+      "style": {
+        "color": "#8494c3",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e524b938fa31fb93bf05f6b05cfc881c5c2ced07",
+        "title": "e.g. WakeThisDay \"Transmitting Light\"",
+        "trackId": "1WvIgzDBDrQDsHc1f6iwTz"
+      },
+      "elementId": "item5053",
+      "href": "https://everynoise.com/engenremap-atmosphericpostrock.html"
+    }
   ]
 }

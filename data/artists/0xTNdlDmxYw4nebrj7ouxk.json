@@ -15,9 +15,44 @@
   },
   "elementId": "item13",
   "href": "https://everynoise.com/artistprofile.html?id=0xTNdlDmxYw4nebrj7ouxk",
-  "id": "0xTNdlDmxYw4nebrj7ouxk",
+  "spotifyId": "0xTNdlDmxYw4nebrj7ouxk",
+  "itunesId": null,
   "genres": [
-    "stomppop",
-    "welshindie"
+    {
+      "genreName": "stomp pop",
+      "positioning": {
+        "top": 7618,
+        "left": 447
+      },
+      "style": {
+        "color": "#ac7d21",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f14574baf46e2fb574059f16f9d4e94774bd00b3",
+        "title": "e.g. AWOLNATION \"Sail\"",
+        "trackId": "7ueP5u2qkdZbIPN2YA6LR0"
+      },
+      "elementId": "item1138",
+      "href": "https://everynoise.com/engenremap-stomppop.html"
+    },
+    {
+      "genreName": "welsh indie",
+      "positioning": {
+        "top": 9811,
+        "left": 441
+      },
+      "style": {
+        "color": "#9c842d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5506e28d257a655295ac2fcc33eea4f48ee04c92",
+        "title": "e.g. HMS Morris \"Balls\"",
+        "trackId": "4zk9Bdqhfkz4WeNryzmKdh"
+      },
+      "elementId": "item2701",
+      "href": "https://everynoise.com/engenremap-welshindie.html"
+    }
   ]
 }

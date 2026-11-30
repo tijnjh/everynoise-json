@@ -15,9 +15,44 @@
   },
   "elementId": "item118",
   "href": "https://everynoise.com/artistprofile.html?id=7bhMBjjQhgPX0q9S4Ajncn",
-  "id": "7bhMBjjQhgPX0q9S4Ajncn",
+  "spotifyId": "7bhMBjjQhgPX0q9S4Ajncn",
+  "itunesId": 1113822,
   "genres": [
-    "poprock",
-    "dallasindie"
+    {
+      "genreName": "pop rock",
+      "positioning": {
+        "top": 6766,
+        "left": 469
+      },
+      "style": {
+        "color": "#b18007",
+        "fontSize": "113%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/30e2a899a94a089d5c341b782b00aa802fd87610",
+        "title": "e.g. The Goo Goo Dolls \"Iris\"",
+        "trackId": "6Qyc6fS4DsZjB2mRW9DsQs"
+      },
+      "elementId": "item82",
+      "href": "https://everynoise.com/engenremap-poprock.html"
+    },
+    {
+      "genreName": "dallas indie",
+      "positioning": {
+        "top": 9169,
+        "left": 469
+      },
+      "style": {
+        "color": "#9e8222",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a60588d77805c12e28a4065e5f8440f0f1f6f28a",
+        "title": "e.g. Old 97's \"Question\"",
+        "trackId": "2m5ItG3IIMsaGYJjZOvUoE"
+      },
+      "elementId": "item3503",
+      "href": "https://everynoise.com/engenremap-dallasindie.html"
+    }
   ]
 }

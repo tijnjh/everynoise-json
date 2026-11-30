@@ -15,9 +15,44 @@
   },
   "elementId": "item215",
   "href": "https://everynoise.com/artistprofile.html?id=6w9ED7WnjSscMaY2RCVOHh",
-  "id": "6w9ED7WnjSscMaY2RCVOHh",
+  "spotifyId": "6w9ED7WnjSscMaY2RCVOHh",
+  "itunesId": null,
   "genres": [
-    "indietronica",
-    "newrave"
+    {
+      "genreName": "indietronica",
+      "positioning": {
+        "top": 5143,
+        "left": 677
+      },
+      "style": {
+        "color": "#a78747",
+        "fontSize": "115%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5f13f4fe96ec9766dfcf0ea5b977190245502a4b",
+        "title": "e.g. Phantogram \"Black Out Days\"",
+        "trackId": "6xWIuPEnPIODp4dCRsAd5I"
+      },
+      "elementId": "item62",
+      "href": "https://everynoise.com/engenremap-indietronica.html"
+    },
+    {
+      "genreName": "new rave",
+      "positioning": {
+        "top": 2688,
+        "left": 815
+      },
+      "style": {
+        "color": "#bc7d44",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/632037798d8c706947c37b51757671d363ceb7c7",
+        "title": "e.g. Klaxons \"Golden Skans\"",
+        "trackId": "6BqWhxll86CGGE6WxgdRqG"
+      },
+      "elementId": "item466",
+      "href": "https://everynoise.com/engenremap-newrave.html"
+    }
   ]
 }

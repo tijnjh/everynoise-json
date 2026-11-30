@@ -15,9 +15,44 @@
   },
   "elementId": "item83",
   "href": "https://everynoise.com/artistprofile.html?id=77WF2Z7lgWaMOQSI8p8Fu7",
-  "id": "77WF2Z7lgWaMOQSI8p8Fu7",
+  "spotifyId": "77WF2Z7lgWaMOQSI8p8Fu7",
+  "itunesId": null,
   "genres": [
-    "finnishmetal",
-    "deathnroll"
+    {
+      "genreName": "finnish metal",
+      "positioning": {
+        "top": 5063,
+        "left": 179
+      },
+      "style": {
+        "color": "#d26749",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9dd7b1a37049d6fe7846fe73310978274f08f5e1",
+        "title": "e.g. Kaunis Kuolematon \"Surussa Uinuva\"",
+        "trackId": "0yQuxwILJyBMaMPbnDHUrK"
+      },
+      "elementId": "item1198",
+      "href": "https://everynoise.com/engenremap-finnishmetal.html"
+    },
+    {
+      "genreName": "death 'n' roll",
+      "positioning": {
+        "top": 10073,
+        "left": 176
+      },
+      "style": {
+        "color": "#e6476d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a36f77a328283e31661517f2a2784bb10ed76ac2",
+        "title": "e.g. Entombed \"Wolverine Blues\"",
+        "trackId": "6WBdwdLLif4kuG3s6ot8uB"
+      },
+      "elementId": "item3672",
+      "href": "https://everynoise.com/engenremap-deathnroll.html"
+    }
   ]
 }

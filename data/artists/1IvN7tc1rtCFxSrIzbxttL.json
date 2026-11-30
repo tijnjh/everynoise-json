@@ -15,9 +15,44 @@
   },
   "elementId": "item15",
   "href": "https://everynoise.com/artistprofile.html?id=1IvN7tc1rtCFxSrIzbxttL",
-  "id": "1IvN7tc1rtCFxSrIzbxttL",
+  "spotifyId": "1IvN7tc1rtCFxSrIzbxttL",
+  "itunesId": null,
   "genres": [
-    "musicanicaraguense",
-    "indienica"
+    {
+      "genreName": "musica nicaraguense",
+      "positioning": {
+        "top": 12178,
+        "left": 907
+      },
+      "style": {
+        "color": "#948f08",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4c817769ab0f1fcc231ef3d35be64c4257391ca6",
+        "title": "e.g. Luis Enrique Mejia Godoy \"Pobre la María\"",
+        "trackId": "5g7BNcoaZGE7JVdouzWfJ6"
+      },
+      "elementId": "item2737",
+      "href": "https://everynoise.com/engenremap-musicanicaraguense.html"
+    },
+    {
+      "genreName": "indie nica",
+      "positioning": {
+        "top": 7445,
+        "left": 806
+      },
+      "style": {
+        "color": "#8f8f3e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/aab5bd8cfdec16cc9802fa2eecb9c88cc2c06b2e",
+        "title": "e.g. Garcín \"Caparazón\"",
+        "trackId": "2igVuu68Cc5hiZ42DgqmlW"
+      },
+      "elementId": "item5866",
+      "href": "https://everynoise.com/engenremap-indienica.html"
+    }
   ]
 }

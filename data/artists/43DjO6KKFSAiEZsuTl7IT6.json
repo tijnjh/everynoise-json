@@ -15,9 +15,44 @@
   },
   "elementId": "item88",
   "href": "https://everynoise.com/artistprofile.html?id=43DjO6KKFSAiEZsuTl7IT6",
-  "id": "43DjO6KKFSAiEZsuTl7IT6",
+  "spotifyId": "43DjO6KKFSAiEZsuTl7IT6",
+  "itunesId": null,
   "genres": [
-    "turkishjazz",
-    "worldfusion"
+    {
+      "genreName": "turkish jazz",
+      "positioning": {
+        "top": 15208,
+        "left": 650
+      },
+      "style": {
+        "color": "#659650",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c2a93d9790458a32a9b28cbe100a1e7583f9cba0",
+        "title": "e.g. Birsen Tezer \"Sanki Rüya\"",
+        "trackId": "694a4ZvjAz7B1RKGEZFMrU"
+      },
+      "elementId": "item1287",
+      "href": "https://everynoise.com/engenremap-turkishjazz.html"
+    },
+    {
+      "genreName": "world fusion",
+      "positioning": {
+        "top": 6581,
+        "left": 772
+      },
+      "style": {
+        "color": "#938f79",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/905a7af67bc5238c4595609231586519445278cc",
+        "title": "e.g. Cheb i Sabbah \"Qalanderi\"",
+        "trackId": "5yXMdFKXTuTfkMUOOLPgVa"
+      },
+      "elementId": "item2150",
+      "href": "https://everynoise.com/engenremap-worldfusion.html"
+    }
   ]
 }

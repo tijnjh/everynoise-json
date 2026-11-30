@@ -15,9 +15,44 @@
   },
   "elementId": "item10",
   "href": "https://everynoise.com/artistprofile.html?id=7uvtOxN9rtpkwRZ7YSfH9R",
-  "id": "7uvtOxN9rtpkwRZ7YSfH9R",
+  "spotifyId": "7uvtOxN9rtpkwRZ7YSfH9R",
+  "itunesId": null,
   "genres": [
-    "childrenschoir",
-    "germanchoir"
+    {
+      "genreName": "children's choir",
+      "positioning": {
+        "top": 16115,
+        "left": 547
+      },
+      "style": {
+        "color": "#51992b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3f2107152ef3fc2a84ba75c56eb46f2ad9b6633e",
+        "title": "e.g. Vienna Boys' Choir \"Kaiserwalzer, Op. 437 (Arr. Wirth) - Live\"",
+        "trackId": "7Mjox8YbydVoEDkmHNA55B"
+      },
+      "elementId": "item2531",
+      "href": "https://everynoise.com/engenremap-childrenschoir.html"
+    },
+    {
+      "genreName": "german choir",
+      "positioning": {
+        "top": 21571,
+        "left": 268
+      },
+      "style": {
+        "color": "#2e981f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/355c4e55fc74527e810fa237de9cf053a70fbe15",
+        "title": "e.g. RIAS Kammerchor \"St. Matthew Passion, BWV 244, Part I: No. 1, \"Kommt, ihr Töchter, helft mir klagen\" (Chorus I & II)\"",
+        "trackId": "7nVJBlD3jmbaq3w6iv6Ygm"
+      },
+      "elementId": "item5672",
+      "href": "https://everynoise.com/engenremap-germanchoir.html"
+    }
   ]
 }

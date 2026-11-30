@@ -15,9 +15,44 @@
   },
   "elementId": "item47",
   "href": "https://everynoise.com/artistprofile.html?id=2nvKpWcP8etYTq4JrRiUiy",
-  "id": "2nvKpWcP8etYTq4JrRiUiy",
+  "spotifyId": "2nvKpWcP8etYTq4JrRiUiy",
+  "itunesId": null,
   "genres": [
-    "adultstandards",
-    "rockandroll"
+    {
+      "genreName": "adult standards",
+      "positioning": {
+        "top": 18832,
+        "left": 700
+      },
+      "style": {
+        "color": "#508f1b",
+        "fontSize": "112%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5d608551226ae776c0f90d719b0efc6486368b7b",
+        "title": "e.g. Perry Como \"Papa Loves Mambo\"",
+        "trackId": "62eAoNfrrS84177LOzJMQx"
+      },
+      "elementId": "item106",
+      "href": "https://everynoise.com/engenremap-adultstandards.html"
+    },
+    {
+      "genreName": "rock-and-roll",
+      "positioning": {
+        "top": 15435,
+        "left": 739
+      },
+      "style": {
+        "color": "#84800e",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9ec42ccff69fddc168527bbb16e7aebf2d4e3476",
+        "title": "e.g. The Big Bopper \"Chantilly Lace\"",
+        "trackId": "07GtDOCxmye5KDWsTSACPk"
+      },
+      "elementId": "item230",
+      "href": "https://everynoise.com/engenremap-rockandroll.html"
+    }
   ]
 }

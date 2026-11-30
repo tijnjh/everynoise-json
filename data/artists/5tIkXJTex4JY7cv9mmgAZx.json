@@ -15,9 +15,44 @@
   },
   "elementId": "item22",
   "href": "https://everynoise.com/artistprofile.html?id=5tIkXJTex4JY7cv9mmgAZx",
-  "id": "5tIkXJTex4JY7cv9mmgAZx",
+  "spotifyId": "5tIkXJTex4JY7cv9mmgAZx",
+  "itunesId": null,
   "genres": [
-    "metropopolis",
-    "bossbeat"
+    {
+      "genreName": "metropopolis",
+      "positioning": {
+        "top": 5410,
+        "left": 535
+      },
+      "style": {
+        "color": "#a78926",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/60c0795cc706877dc802903376c2d3a2ac370644",
+        "title": "e.g. MS MR \"Hurricane\"",
+        "trackId": "4YLrDf8qrpEfGo8Btndj08"
+      },
+      "elementId": "item147",
+      "href": "https://everynoise.com/engenremap-metropopolis.html"
+    },
+    {
+      "genreName": "bossbeat",
+      "positioning": {
+        "top": 4367,
+        "left": 781
+      },
+      "style": {
+        "color": "#a68958",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9ddfa494c6e3a24a0ac2d82909432d13a13d2365",
+        "title": "e.g. Skinny Beats \"This Feeling\"",
+        "trackId": "6YevhEdqWRoU0UilJShzJA"
+      },
+      "elementId": "item808",
+      "href": "https://everynoise.com/engenremap-bossbeat.html"
+    }
   ]
 }

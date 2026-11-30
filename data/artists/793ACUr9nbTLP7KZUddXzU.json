@@ -15,10 +15,62 @@
   },
   "elementId": "item55",
   "href": "https://everynoise.com/artistprofile.html?id=793ACUr9nbTLP7KZUddXzU",
-  "id": "793ACUr9nbTLP7KZUddXzU",
+  "spotifyId": "793ACUr9nbTLP7KZUddXzU",
+  "itunesId": 153915086,
   "genres": [
-    "folkloreargentino",
-    "folcloretucumano",
-    "zamba"
+    {
+      "genreName": "folklore argentino",
+      "positioning": {
+        "top": 16465,
+        "left": 933
+      },
+      "style": {
+        "color": "#6f9318",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2e2545e44d68612a1ceeafde889349a8ef7a69bb",
+        "title": "e.g. Peteco Carabajal \"Bajo la Sombra de un Árbol\"",
+        "trackId": "3qJoxHKIggEiseJWAALdbU"
+      },
+      "elementId": "item879",
+      "href": "https://everynoise.com/engenremap-folkloreargentino.html"
+    },
+    {
+      "genreName": "folclore tucumano",
+      "positioning": {
+        "top": 17680,
+        "left": 907
+      },
+      "style": {
+        "color": "#5c9c0c",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a6a6e31ed2af3b97ed39c4ca6308e3ca8096126e",
+        "title": "e.g. La Yunta \"Tucumán Adentro\"",
+        "trackId": "0fGHkWRqBjnVj1JhQmJe3o"
+      },
+      "elementId": "item2915",
+      "href": "https://everynoise.com/engenremap-folcloretucumano.html"
+    },
+    {
+      "genreName": "zamba",
+      "positioning": {
+        "top": 18936,
+        "left": 1058
+      },
+      "style": {
+        "color": "#549823",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/287c1de042231e4d89e08a2be87342c08924540f",
+        "title": "e.g. Los Fronterizos \"Zamba Del Negro Alegre\"",
+        "trackId": "7surOH29RMSvRAdInzGhLU"
+      },
+      "elementId": "item2942",
+      "href": "https://everynoise.com/engenremap-zamba.html"
+    }
   ]
 }

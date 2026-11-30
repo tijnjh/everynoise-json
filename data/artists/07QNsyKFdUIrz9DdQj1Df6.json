@@ -15,9 +15,44 @@
   },
   "elementId": "item80",
   "href": "https://everynoise.com/artistprofile.html?id=07QNsyKFdUIrz9DdQj1Df6",
-  "id": "07QNsyKFdUIrz9DdQj1Df6",
+  "spotifyId": "07QNsyKFdUIrz9DdQj1Df6",
+  "itunesId": null,
   "genres": [
-    "mexicanpoppunk",
-    "latincore"
+    {
+      "genreName": "mexican pop punk",
+      "positioning": {
+        "top": 5492,
+        "left": 342
+      },
+      "style": {
+        "color": "#cf6b0f",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/15fff8c87d37df07030d80a166987652858e9e1a",
+        "title": "e.g. Diez Veces Yo \"Distancias\"",
+        "trackId": "7ERijR9hA3srvop0osPQCA"
+      },
+      "elementId": "item1474",
+      "href": "https://everynoise.com/engenremap-mexicanpoppunk.html"
+    },
+    {
+      "genreName": "latincore",
+      "positioning": {
+        "top": 5156,
+        "left": 289
+      },
+      "style": {
+        "color": "#da6412",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/232d9d1c3f9795fa36282befd1d1601642c3c9e3",
+        "title": "e.g. Uniones \"Perdido\"",
+        "trackId": "05O0bLNxtlZ9XeoywBskXj"
+      },
+      "elementId": "item2523",
+      "href": "https://everynoise.com/engenremap-latincore.html"
+    }
   ]
 }

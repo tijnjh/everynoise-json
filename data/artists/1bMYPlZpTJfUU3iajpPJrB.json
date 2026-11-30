@@ -15,9 +15,44 @@
   },
   "elementId": "item42",
   "href": "https://everynoise.com/artistprofile.html?id=1bMYPlZpTJfUU3iajpPJrB",
-  "id": "1bMYPlZpTJfUU3iajpPJrB",
+  "spotifyId": "1bMYPlZpTJfUU3iajpPJrB",
+  "itunesId": null,
   "genres": [
-    "okindie",
-    "normanokindie"
+    {
+      "genreName": "ok indie",
+      "positioning": {
+        "top": 11673,
+        "left": 530
+      },
+      "style": {
+        "color": "#948527",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/45e34bc2e82b957e377f4ee17794f2ef0929c4ec",
+        "title": "e.g. Parker Millsap \"Hades Pleads\"",
+        "trackId": "2Yf3wwS48rkAoBRXNJ34kz"
+      },
+      "elementId": "item3573",
+      "href": "https://everynoise.com/engenremap-okindie.html"
+    },
+    {
+      "genreName": "norman ok indie",
+      "positioning": {
+        "top": 11588,
+        "left": 429
+      },
+      "style": {
+        "color": "#99823d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9610e33d7ebb6e4014ee2c5e3396912a460a6e08",
+        "title": "e.g. BRONCHO \"Sandman\"",
+        "trackId": "28I0KNqOmkvzzz7SghMhfu"
+      },
+      "elementId": "item4814",
+      "href": "https://everynoise.com/engenremap-normanokindie.html"
+    }
   ]
 }

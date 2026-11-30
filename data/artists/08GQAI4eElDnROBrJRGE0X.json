@@ -15,12 +15,98 @@
   },
   "elementId": "item8",
   "href": "https://everynoise.com/artistprofile.html?id=08GQAI4eElDnROBrJRGE0X",
-  "id": "08GQAI4eElDnROBrJRGE0X",
+  "spotifyId": "08GQAI4eElDnROBrJRGE0X",
+  "itunesId": 158038,
   "genres": [
-    "rock",
-    "classicrock",
-    "albumrock",
-    "softrock",
-    "yachtrock"
+    {
+      "genreName": "rock",
+      "positioning": {
+        "top": 11552,
+        "left": 563
+      },
+      "style": {
+        "color": "#ac7119",
+        "fontSize": "141%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c5efbed38649f0676181dc6bb6e3c8644925726e",
+        "title": "e.g. Black Sabbath \"Paranoid - 2012 - Remaster\"",
+        "trackId": "1Y373MqadDRtclJNdnUXVc"
+      },
+      "elementId": "item3",
+      "href": "https://everynoise.com/engenremap-rock.html"
+    },
+    {
+      "genreName": "classic rock",
+      "positioning": {
+        "top": 13282,
+        "left": 646
+      },
+      "style": {
+        "color": "#9a7917",
+        "fontSize": "125%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6c1f5377ae30c65577835dce021c23bcf198591f",
+        "title": "e.g. Steppenwolf \"Born To Be Wild\"",
+        "trackId": "63OFKbMaZSDZ4wtesuuq6f"
+      },
+      "elementId": "item14",
+      "href": "https://everynoise.com/engenremap-classicrock.html"
+    },
+    {
+      "genreName": "album rock",
+      "positioning": {
+        "top": 10880,
+        "left": 490
+      },
+      "style": {
+        "color": "#ae7119",
+        "fontSize": "121%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4e8704349932ecb754e3c03cdf3b1563309627a0",
+        "title": "e.g. Boston \"More Than a Feeling\"",
+        "trackId": "1QEEqeFIZktqIpPI4jSVSF"
+      },
+      "elementId": "item25",
+      "href": "https://everynoise.com/engenremap-albumrock.html"
+    },
+    {
+      "genreName": "soft rock",
+      "positioning": {
+        "top": 10613,
+        "left": 630
+      },
+      "style": {
+        "color": "#97800f",
+        "fontSize": "121%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0408c4e5f1d51b6b605429205342fde6930d96ea",
+        "title": "e.g. Kenny Loggins \"Footloose\"",
+        "trackId": "4O4Z8VFczL8MxIOmqVWc1b"
+      },
+      "elementId": "item26",
+      "href": "https://everynoise.com/engenremap-softrock.html"
+    },
+    {
+      "genreName": "yacht rock",
+      "positioning": {
+        "top": 10904,
+        "left": 746
+      },
+      "style": {
+        "color": "#8d8418",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/881049d7c8b8c47468326b0b1a4c57e70ff28944",
+        "title": "e.g. Ambrosia \"Biggest Part of Me\"",
+        "trackId": "6JHXiRD1QjMK1N6AQEnL04"
+      },
+      "elementId": "item155",
+      "href": "https://everynoise.com/engenremap-yachtrock.html"
+    }
   ]
 }

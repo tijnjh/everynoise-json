@@ -15,9 +15,44 @@
   },
   "elementId": "item111",
   "href": "https://everynoise.com/artistprofile.html?id=5q8xUdBzfOB3fdjhA7Gu1e",
-  "id": "5q8xUdBzfOB3fdjhA7Gu1e",
+  "spotifyId": "5q8xUdBzfOB3fdjhA7Gu1e",
+  "itunesId": 1547513585,
   "genres": [
-    "spanishpunk",
-    "argentinepunk"
+    {
+      "genreName": "spanish punk",
+      "positioning": {
+        "top": 6852,
+        "left": 416
+      },
+      "style": {
+        "color": "#df5a10",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/88392f747558a8a7efd4fe12bf054e0482636d9a",
+        "title": "e.g. Segismundo Toxicómano \"Por Ti\"",
+        "trackId": "02DFLIT4ctTWHJeGstT7ON"
+      },
+      "elementId": "item1122",
+      "href": "https://everynoise.com/engenremap-spanishpunk.html"
+    },
+    {
+      "genreName": "argentine punk",
+      "positioning": {
+        "top": 8506,
+        "left": 342
+      },
+      "style": {
+        "color": "#d66017",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2c195a8cc1b92671bf6eec3835f4c434c3b06206",
+        "title": "e.g. Doble Fuerza \"Encontrarte\"",
+        "trackId": "3NVXtItabhsCFm6CyHdyjJ"
+      },
+      "elementId": "item1839",
+      "href": "https://everynoise.com/engenremap-argentinepunk.html"
+    }
   ]
 }

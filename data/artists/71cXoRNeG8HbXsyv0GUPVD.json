@@ -15,9 +15,44 @@
   },
   "elementId": "item42",
   "href": "https://everynoise.com/artistprofile.html?id=71cXoRNeG8HbXsyv0GUPVD",
-  "id": "71cXoRNeG8HbXsyv0GUPVD",
+  "spotifyId": "71cXoRNeG8HbXsyv0GUPVD",
+  "itunesId": null,
   "genres": [
-    "sheffieldindie",
-    "popgaze"
+    {
+      "genreName": "sheffield indie",
+      "positioning": {
+        "top": 10269,
+        "left": 394
+      },
+      "style": {
+        "color": "#a47e20",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4fd6aa7ae2bdb730d1cec5983966345da7550cb3",
+        "title": "e.g. Milburn \"Send in the Boys\"",
+        "trackId": "6X3DR7wRJaAtGBwg2NKTPA"
+      },
+      "elementId": "item277",
+      "href": "https://everynoise.com/engenremap-sheffieldindie.html"
+    },
+    {
+      "genreName": "popgaze",
+      "positioning": {
+        "top": 10599,
+        "left": 312
+      },
+      "style": {
+        "color": "#b07274",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/894b90715c594dbfff4cce776dcaf01f0b48c846",
+        "title": "e.g. Women \"Eyesore\"",
+        "trackId": "6JmtlBoKg30YLpospy78Bu"
+      },
+      "elementId": "item2745",
+      "href": "https://everynoise.com/engenremap-popgaze.html"
+    }
   ]
 }

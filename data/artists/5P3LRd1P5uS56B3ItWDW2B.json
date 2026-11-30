@@ -15,9 +15,44 @@
   },
   "elementId": "item12",
   "href": "https://everynoise.com/artistprofile.html?id=5P3LRd1P5uS56B3ItWDW2B",
-  "id": "5P3LRd1P5uS56B3ItWDW2B",
+  "spotifyId": "5P3LRd1P5uS56B3ItWDW2B",
+  "itunesId": 1309688155,
   "genres": [
-    "rockpernambucano",
-    "braziliangrindcore"
+    {
+      "genreName": "rock pernambucano",
+      "positioning": {
+        "top": 9069,
+        "left": 429
+      },
+      "style": {
+        "color": "#bf6f21",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c5d8d04b03c93e42a1c944775aa5da1f615bbd05",
+        "title": "e.g. Ave Sangria \"Dois Navegantes\"",
+        "trackId": "3Ykp8Ruxy16BH4ALEFzxNU"
+      },
+      "elementId": "item5812",
+      "href": "https://everynoise.com/engenremap-rockpernambucano.html"
+    },
+    {
+      "genreName": "brazilian grindcore",
+      "positioning": {
+        "top": 11124,
+        "left": 147
+      },
+      "style": {
+        "color": "#e92a6d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4ed242e13b86757b1918a92c1ac27b74df5b7342",
+        "title": "e.g. OBITTO \"Fome\"",
+        "trackId": "1fRuheAaywTRuwROqcPNbM"
+      },
+      "elementId": "item5941",
+      "href": "https://everynoise.com/engenremap-braziliangrindcore.html"
+    }
   ]
 }

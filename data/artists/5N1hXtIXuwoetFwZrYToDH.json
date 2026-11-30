@@ -15,9 +15,44 @@
   },
   "elementId": "item31",
   "href": "https://everynoise.com/artistprofile.html?id=5N1hXtIXuwoetFwZrYToDH",
-  "id": "5N1hXtIXuwoetFwZrYToDH",
+  "spotifyId": "5N1hXtIXuwoetFwZrYToDH",
+  "itunesId": null,
   "genres": [
-    "kentuckymountainfolk",
-    "vintageoldtime"
+    {
+      "genreName": "kentucky mountain folk",
+      "positioning": {
+        "top": 20134,
+        "left": 901
+      },
+      "style": {
+        "color": "#4f9a36",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b5727c266aa22858c74228f3d94c22fb727acc77",
+        "title": "e.g. Roscoe Holcomb \"Mississippi Heavy Water Blues\"",
+        "trackId": "6vqmpTineKzSlk75E7nrHf"
+      },
+      "elementId": "item5726",
+      "href": "https://everynoise.com/engenremap-kentuckymountainfolk.html"
+    },
+    {
+      "genreName": "vintage old-time",
+      "positioning": {
+        "top": 20422,
+        "left": 949
+      },
+      "style": {
+        "color": "#569538",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fbe5f79515ff13b26b7148136f40d07e60cd21f9",
+        "title": "e.g. Bradley Kincaid \"Barbara Allen\"",
+        "trackId": "7IKviaNxgzeaTe5L4xABaS"
+      },
+      "elementId": "item5966",
+      "href": "https://everynoise.com/engenremap-vintageoldtime.html"
+    }
   ]
 }

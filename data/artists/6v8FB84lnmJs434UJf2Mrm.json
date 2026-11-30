@@ -15,16 +15,170 @@
   },
   "elementId": "item203",
   "href": "https://everynoise.com/artistprofile.html?id=6v8FB84lnmJs434UJf2Mrm",
-  "id": "6v8FB84lnmJs434UJf2Mrm",
+  "spotifyId": "6v8FB84lnmJs434UJf2Mrm",
+  "itunesId": null,
   "genres": [
-    "rock",
-    "classicrock",
-    "permanentwave",
-    "mellowgold",
-    "singersongwriter",
-    "folkrock",
-    "rootsrock",
-    "canadiansingersongwriter",
-    "classiccanadianrock"
+    {
+      "genreName": "rock",
+      "positioning": {
+        "top": 11552,
+        "left": 563
+      },
+      "style": {
+        "color": "#ac7119",
+        "fontSize": "141%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c5efbed38649f0676181dc6bb6e3c8644925726e",
+        "title": "e.g. Black Sabbath \"Paranoid - 2012 - Remaster\"",
+        "trackId": "1Y373MqadDRtclJNdnUXVc"
+      },
+      "elementId": "item3",
+      "href": "https://everynoise.com/engenremap-rock.html"
+    },
+    {
+      "genreName": "classic rock",
+      "positioning": {
+        "top": 13282,
+        "left": 646
+      },
+      "style": {
+        "color": "#9a7917",
+        "fontSize": "125%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6c1f5377ae30c65577835dce021c23bcf198591f",
+        "title": "e.g. Steppenwolf \"Born To Be Wild\"",
+        "trackId": "63OFKbMaZSDZ4wtesuuq6f"
+      },
+      "elementId": "item14",
+      "href": "https://everynoise.com/engenremap-classicrock.html"
+    },
+    {
+      "genreName": "permanent wave",
+      "positioning": {
+        "top": 8984,
+        "left": 488
+      },
+      "style": {
+        "color": "#ab791f",
+        "fontSize": "124%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/03da0b85c9fa2fb5e621e97d4fb145a17aaf7ef1",
+        "title": "e.g. Pixies \"Where Is My Mind? - Remastered\"",
+        "trackId": "7wCmS9TTVUcIhRalDYFgPy"
+      },
+      "elementId": "item16",
+      "href": "https://everynoise.com/engenremap-permanentwave.html"
+    },
+    {
+      "genreName": "mellow gold",
+      "positioning": {
+        "top": 12672,
+        "left": 621
+      },
+      "style": {
+        "color": "#8e820e",
+        "fontSize": "119%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/64de489763e2f6f83f1ea86152f322656fc494b6",
+        "title": "e.g. Carly Simon \"You're So Vain\"",
+        "trackId": "2DnJjbjNTV9Nd5NOa1KGba"
+      },
+      "elementId": "item32",
+      "href": "https://everynoise.com/engenremap-mellowgold.html"
+    },
+    {
+      "genreName": "singer-songwriter",
+      "positioning": {
+        "top": 14451,
+        "left": 670
+      },
+      "style": {
+        "color": "#7b8813",
+        "fontSize": "116%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6a17ed2e1ee8d45a933c4a86dd268ba8f12299a4",
+        "title": "e.g. Paul Simon \"You Can Call Me Al\"",
+        "trackId": "0qxYx4F3vm1AOnfux6dDxP"
+      },
+      "elementId": "item48",
+      "href": "https://everynoise.com/engenremap-singersongwriter.html"
+    },
+    {
+      "genreName": "folk rock",
+      "positioning": {
+        "top": 14550,
+        "left": 650
+      },
+      "style": {
+        "color": "#7f860e",
+        "fontSize": "112%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/53ab746c37c717c20f793598064b7f720877b646",
+        "title": "e.g. Buffalo Springfield \"For What It's Worth\"",
+        "trackId": "1qRA5BS78u3gME0loMl9AA"
+      },
+      "elementId": "item98",
+      "href": "https://everynoise.com/engenremap-folkrock.html"
+    },
+    {
+      "genreName": "roots rock",
+      "positioning": {
+        "top": 14045,
+        "left": 683
+      },
+      "style": {
+        "color": "#828618",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3358b2e58d10a0e6356fc3aa8a3d20547eaa627e",
+        "title": "e.g. Son Volt \"Windfall - 2015 Remaster\"",
+        "trackId": "52iyhfd6jgU2wYB8QIYs6t"
+      },
+      "elementId": "item406",
+      "href": "https://everynoise.com/engenremap-rootsrock.html"
+    },
+    {
+      "genreName": "canadian singer-songwriter",
+      "positioning": {
+        "top": 13750,
+        "left": 599
+      },
+      "style": {
+        "color": "#7a910f",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bd186b39fb5d9d15960c09962e6e00b20afd53f5",
+        "title": "e.g. Sarah Harmer \"Basement Apt.\"",
+        "trackId": "4l2ZwGfd6ugIZViw7dtV8K"
+      },
+      "elementId": "item473",
+      "href": "https://everynoise.com/engenremap-canadiansingersongwriter.html"
+    },
+    {
+      "genreName": "classic canadian rock",
+      "positioning": {
+        "top": 10514,
+        "left": 517
+      },
+      "style": {
+        "color": "#a47b11",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d52ce440040e1a18adcdd48342cf9e99095e3599",
+        "title": "e.g. The Payolas \"Eyes Of A Stranger\"",
+        "trackId": "7D241eUcI43whoQZxLIY2I"
+      },
+      "elementId": "item530",
+      "href": "https://everynoise.com/engenremap-classiccanadianrock.html"
+    }
   ]
 }

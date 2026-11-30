@@ -15,9 +15,44 @@
   },
   "elementId": "item132",
   "href": "https://everynoise.com/artistprofile.html?id=323dlyTqfL8uqxnpYjXCXF",
-  "id": "323dlyTqfL8uqxnpYjXCXF",
+  "spotifyId": "323dlyTqfL8uqxnpYjXCXF",
+  "itunesId": null,
   "genres": [
-    "ukexperimentalelectronic",
-    "modernelectroacoustic"
+    {
+      "genreName": "uk experimental electronic",
+      "positioning": {
+        "top": 8840,
+        "left": 627
+      },
+      "style": {
+        "color": "#9283ac",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f9f1b2bfa5251b435acba4b98556991cb7f68bdb",
+        "title": "e.g. Lee Gamble \"Blurring\"",
+        "trackId": "0Zy9FyTQc5cBpYqKe6FwPQ"
+      },
+      "elementId": "item1698",
+      "href": "https://everynoise.com/engenremap-ukexperimentalelectronic.html"
+    },
+    {
+      "genreName": "modern electroacoustic",
+      "positioning": {
+        "top": 16231,
+        "left": 247
+      },
+      "style": {
+        "color": "#5b88a8",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bad4375e67d646a62d68099f02d0f4a81686070d",
+        "title": "e.g. Oren Ambarchi \"Live Hubris Part 2\"",
+        "trackId": "5lWbhfJcggkOu2apCxwvUv"
+      },
+      "elementId": "item5524",
+      "href": "https://everynoise.com/engenremap-modernelectroacoustic.html"
+    }
   ]
 }

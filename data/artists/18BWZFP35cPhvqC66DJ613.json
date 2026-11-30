@@ -15,9 +15,44 @@
   },
   "elementId": "item14",
   "href": "https://everynoise.com/artistprofile.html?id=18BWZFP35cPhvqC66DJ613",
-  "id": "18BWZFP35cPhvqC66DJ613",
+  "spotifyId": "18BWZFP35cPhvqC66DJ613",
+  "itunesId": 1508712992,
   "genres": [
-    "hardgroove",
-    "mexicanexperimental"
+    {
+      "genreName": "hardgroove",
+      "positioning": {
+        "top": 801,
+        "left": 1240
+      },
+      "style": {
+        "color": "#d383d9",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b80f2fc56c584117fb0a13cc0d1c75c0930f92a0",
+        "title": "e.g. Nicolas Vogler \"Warehouse Jazz\"",
+        "trackId": "7qp2NFrzqmarNPDK6YvMMI"
+      },
+      "elementId": "item3708",
+      "href": "https://everynoise.com/engenremap-hardgroove.html"
+    },
+    {
+      "genreName": "mexican experimental",
+      "positioning": {
+        "top": 12512,
+        "left": 528
+      },
+      "style": {
+        "color": "#7c87af",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4901bccfacf3df72e23a3066ff8430f83e14ae4e",
+        "title": "e.g. Murcof \"Avril 14th (Aphex Twin) - Vanessa Wagner Version\"",
+        "trackId": "5KIOfWtUEKrxDNi4OnIpg2"
+      },
+      "elementId": "item4757",
+      "href": "https://everynoise.com/engenremap-mexicanexperimental.html"
+    }
   ]
 }

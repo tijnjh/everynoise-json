@@ -15,10 +15,62 @@
   },
   "elementId": "item79",
   "href": "https://everynoise.com/artistprofile.html?id=28JMu6oKVDEHHvRKcH6IWC",
-  "id": "28JMu6oKVDEHHvRKcH6IWC",
+  "spotifyId": "28JMu6oKVDEHHvRKcH6IWC",
+  "itunesId": null,
   "genres": [
-    "raplatina",
-    "raptico",
-    "musicacostarricense"
+    {
+      "genreName": "rap latina",
+      "positioning": {
+        "top": 5401,
+        "left": 1148
+      },
+      "style": {
+        "color": "#ad8f06",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b58e83d7ff00c1f727481d953d9edc5ae0e7ab56",
+        "title": "e.g. Sara Hebe \"Tuve que quemar\"",
+        "trackId": "0FT8y5P1ju2dsFMaM3XtMd"
+      },
+      "elementId": "item336",
+      "href": "https://everynoise.com/engenremap-raplatina.html"
+    },
+    {
+      "genreName": "rap tico",
+      "positioning": {
+        "top": 9213,
+        "left": 1103
+      },
+      "style": {
+        "color": "#af881e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/39ff8941cbeb77963bb725a71277ef917e901bd6",
+        "title": "e.g. Mariano SL \"Nido De Ratas\"",
+        "trackId": "2ynvhwBMF5b8gx2DZseWBS"
+      },
+      "elementId": "item3737",
+      "href": "https://everynoise.com/engenremap-raptico.html"
+    },
+    {
+      "genreName": "musica costarricense",
+      "positioning": {
+        "top": 13010,
+        "left": 824
+      },
+      "style": {
+        "color": "#84911d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/78d61d776cd00f656243639fb398b8b376a81bd2",
+        "title": "e.g. Max Goldenberg \"Ausencia\"",
+        "trackId": "6oMWMgDdmwZQvC46B1N0B8"
+      },
+      "elementId": "item4113",
+      "href": "https://everynoise.com/engenremap-musicacostarricense.html"
+    }
   ]
 }

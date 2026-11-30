@@ -15,9 +15,44 @@
   },
   "elementId": "item38",
   "href": "https://everynoise.com/artistprofile.html?id=00mAeI8A8HdVgpueXo40wh",
-  "id": "00mAeI8A8HdVgpueXo40wh",
+  "spotifyId": "00mAeI8A8HdVgpueXo40wh",
+  "itunesId": null,
   "genres": [
-    "classicalpercussion",
-    "experimentalpercussion"
+    {
+      "genreName": "classical percussion",
+      "positioning": {
+        "top": 19170,
+        "left": 677
+      },
+      "style": {
+        "color": "#34a0aa",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f45d44a6e29e53fadd6cda467a689d24c9f21439",
+        "title": "e.g. Chin Cheng Lin \"Cappuccino Lovely: No. 2. Milk\"",
+        "trackId": "0c0JQue8R16oT72mDIPmFk"
+      },
+      "elementId": "item5649",
+      "href": "https://everynoise.com/engenremap-classicalpercussion.html"
+    },
+    {
+      "genreName": "experimental percussion",
+      "positioning": {
+        "top": 15249,
+        "left": 561
+      },
+      "style": {
+        "color": "#6e7b92",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/73a316253e21dab7125d882ac3c562f6e4a44de6",
+        "title": "e.g. Valentina Magaletti \"Rumours of Bread\"",
+        "trackId": "3gfHadzT6UhT1CxBBCDOuH"
+      },
+      "elementId": "item5743",
+      "href": "https://everynoise.com/engenremap-experimentalpercussion.html"
+    }
   ]
 }

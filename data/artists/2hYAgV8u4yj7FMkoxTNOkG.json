@@ -15,9 +15,44 @@
   },
   "elementId": "item35",
   "href": "https://everynoise.com/artistprofile.html?id=2hYAgV8u4yj7FMkoxTNOkG",
-  "id": "2hYAgV8u4yj7FMkoxTNOkG",
+  "spotifyId": "2hYAgV8u4yj7FMkoxTNOkG",
+  "itunesId": null,
   "genres": [
-    "canadianlatin",
-    "canadianfolk"
+    {
+      "genreName": "canadian latin",
+      "positioning": {
+        "top": 4305,
+        "left": 990
+      },
+      "style": {
+        "color": "#b5810d",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/eea85766bf660bae4eab51468cc78bb2540e7edf",
+        "title": "e.g. Boogát \"Wow\"",
+        "trackId": "0z6ZIn5eEZWEzahWrVsK0k"
+      },
+      "elementId": "item1012",
+      "href": "https://everynoise.com/engenremap-canadianlatin.html"
+    },
+    {
+      "genreName": "canadian folk",
+      "positioning": {
+        "top": 13812,
+        "left": 663
+      },
+      "style": {
+        "color": "#719713",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4ee816ab7b94f6423a0fc2c2eb1e31b3aa8d545c",
+        "title": "e.g. Catherine MacLellan \"Water In The Ground\"",
+        "trackId": "7JLmcM4ALgw1HazqFfsLDt"
+      },
+      "elementId": "item1669",
+      "href": "https://everynoise.com/engenremap-canadianfolk.html"
+    }
   ]
 }

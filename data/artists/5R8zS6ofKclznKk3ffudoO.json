@@ -15,9 +15,44 @@
   },
   "elementId": "item76",
   "href": "https://everynoise.com/artistprofile.html?id=5R8zS6ofKclznKk3ffudoO",
-  "id": "5R8zS6ofKclznKk3ffudoO",
+  "spotifyId": "5R8zS6ofKclznKk3ffudoO",
+  "itunesId": 1199031202,
   "genres": [
-    "germanpop",
-    "partyschlager"
+    {
+      "genreName": "german pop",
+      "positioning": {
+        "top": 6804,
+        "left": 795
+      },
+      "style": {
+        "color": "#a4850b",
+        "fontSize": "111%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6b4c397203176cc18b0b8939996c37bfc55c75a1",
+        "title": "e.g. Juli \"Perfekte Welle\"",
+        "trackId": "2LV5joNDrsyuXEh4FBARVK"
+      },
+      "elementId": "item128",
+      "href": "https://everynoise.com/engenremap-germanpop.html"
+    },
+    {
+      "genreName": "partyschlager",
+      "positioning": {
+        "top": 1899,
+        "left": 799
+      },
+      "style": {
+        "color": "#ef5f01",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7d5c11f7517afbc04fa7b8b14afc4dba1bfdfe1d",
+        "title": "e.g. Sabbotage \"Wir versaufen unser Geld\"",
+        "trackId": "5l1ReQ4S8mfTQp1nCUO5vT"
+      },
+      "elementId": "item880",
+      "href": "https://everynoise.com/engenremap-partyschlager.html"
+    }
   ]
 }

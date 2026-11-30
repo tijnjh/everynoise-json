@@ -15,9 +15,44 @@
   },
   "elementId": "item134",
   "href": "https://everynoise.com/artistprofile.html?id=1faOWLWR9Vc2QnqSXGtyWq",
-  "id": "1faOWLWR9Vc2QnqSXGtyWq",
+  "spotifyId": "1faOWLWR9Vc2QnqSXGtyWq",
+  "itunesId": null,
   "genres": [
-    "jazzguitar",
-    "belgianjazz"
+    {
+      "genreName": "jazz guitar",
+      "positioning": {
+        "top": 18644,
+        "left": 1009
+      },
+      "style": {
+        "color": "#52978b",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f5d819b6688ed2884408aec2b5e53ff37b75b3f4",
+        "title": "e.g. George Van Eps \"Cheek To Cheek\"",
+        "trackId": "2LVOU6LzhwTwEnwsGWEy7B"
+      },
+      "elementId": "item1105",
+      "href": "https://everynoise.com/engenremap-jazzguitar.html"
+    },
+    {
+      "genreName": "belgian jazz",
+      "positioning": {
+        "top": 18732,
+        "left": 808
+      },
+      "style": {
+        "color": "#519d74",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/621f3d571b76821629ccf38ed244cf07e196c9d1",
+        "title": "e.g. Philip Catherine \"Je me suis dait tout petit\"",
+        "trackId": "7rpzJI8s1mCu86z9bevugc"
+      },
+      "elementId": "item4227",
+      "href": "https://everynoise.com/engenremap-belgianjazz.html"
+    }
   ]
 }

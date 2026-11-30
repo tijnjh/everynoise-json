@@ -15,10 +15,62 @@
   },
   "elementId": "item24",
   "href": "https://everynoise.com/artistprofile.html?id=4BO9lOcFn9T1sRQlssrd0h",
-  "id": "4BO9lOcFn9T1sRQlssrd0h",
+  "spotifyId": "4BO9lOcFn9T1sRQlssrd0h",
+  "itunesId": null,
   "genres": [
-    "newyorkdeathmetal",
-    "nycmetal",
-    "deathdoom"
+    {
+      "genreName": "new york death metal",
+      "positioning": {
+        "top": 11588,
+        "left": 131
+      },
+      "style": {
+        "color": "#e539a0",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0bb04d929c1d910b150e7b6a40245681ce2846c0",
+        "title": "e.g. Internal Bleeding \"Anointed in Servitude\"",
+        "trackId": "3rFbAAjM5kM37LyEH6yJrY"
+      },
+      "elementId": "item3741",
+      "href": "https://everynoise.com/engenremap-newyorkdeathmetal.html"
+    },
+    {
+      "genreName": "nyc metal",
+      "positioning": {
+        "top": 10055,
+        "left": 122
+      },
+      "style": {
+        "color": "#cd5390",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f180c836ef7be24d3e1d1188437ea8cce1479c8e",
+        "title": "e.g. Krallice \"IIIIIII\"",
+        "trackId": "50x1mJ6S8hShxdl7MdKwmY"
+      },
+      "elementId": "item4674",
+      "href": "https://everynoise.com/engenremap-nycmetal.html"
+    },
+    {
+      "genreName": "death doom",
+      "positioning": {
+        "top": 10551,
+        "left": 74
+      },
+      "style": {
+        "color": "#c15ea3",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/522f14d6c674470bd6b9d6370cd2778f384bd3e4",
+        "title": "e.g. Mortiferum \"Eternal Procession\"",
+        "trackId": "6sWQO7NNedv8IHKUNZo6TO"
+      },
+      "elementId": "item4776",
+      "href": "https://everynoise.com/engenremap-deathdoom.html"
+    }
   ]
 }

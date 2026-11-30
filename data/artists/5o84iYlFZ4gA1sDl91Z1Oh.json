@@ -15,9 +15,44 @@
   },
   "elementId": "item139",
   "href": "https://everynoise.com/artistprofile.html?id=5o84iYlFZ4gA1sDl91Z1Oh",
-  "id": "5o84iYlFZ4gA1sDl91Z1Oh",
+  "spotifyId": "5o84iYlFZ4gA1sDl91Z1Oh",
+  "itunesId": null,
   "genres": [
-    "gregorianchant",
-    "orthodoxchant"
+    {
+      "genreName": "gregorian chant",
+      "positioning": {
+        "top": 20355,
+        "left": 408
+      },
+      "style": {
+        "color": "#2fa15d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0caa5652c6fa3479ed89aac5e746b7fb724b8a4d",
+        "title": "e.g. Cappella Musicale del Duomo di Milano \"Cantus Officiorum: Responsorium: Tenebrae factae sunt\"",
+        "trackId": "6KYnWycJiAg3w4cdNoXx3X"
+      },
+      "elementId": "item1833",
+      "href": "https://everynoise.com/engenremap-gregorianchant.html"
+    },
+    {
+      "genreName": "orthodox chant",
+      "positioning": {
+        "top": 21194,
+        "left": 306
+      },
+      "style": {
+        "color": "#24a34f",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c50e47036b8cf5594b09aa969f13a4f2f3519a1e",
+        "title": "e.g. St. Tikhon's Mission Choir \"Evlogitaria of the Departed\"",
+        "trackId": "6qXsOVEMUHpCAx0lgcW6Zr"
+      },
+      "elementId": "item2535",
+      "href": "https://everynoise.com/engenremap-orthodoxchant.html"
+    }
   ]
 }

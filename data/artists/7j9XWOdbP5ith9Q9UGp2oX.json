@@ -15,9 +15,44 @@
   },
   "elementId": "item100",
   "href": "https://everynoise.com/artistprofile.html?id=7j9XWOdbP5ith9Q9UGp2oX",
-  "id": "7j9XWOdbP5ith9Q9UGp2oX",
+  "spotifyId": "7j9XWOdbP5ith9Q9UGp2oX",
+  "itunesId": null,
   "genres": [
-    "pixie",
-    "postscreamo"
+    {
+      "genreName": "pixie",
+      "positioning": {
+        "top": 4062,
+        "left": 370
+      },
+      "style": {
+        "color": "#c67409",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9fc458670f0269e07dfa659e1fb0362b9b7a734a",
+        "title": "e.g. Tonight Alive \"Little Lion Man\"",
+        "trackId": "6oyJip5XQHRqcsy6hOTqw3"
+      },
+      "elementId": "item384",
+      "href": "https://everynoise.com/engenremap-pixie.html"
+    },
+    {
+      "genreName": "post-screamo",
+      "positioning": {
+        "top": 3156,
+        "left": 253
+      },
+      "style": {
+        "color": "#dd6414",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/129df4160c80158ed4ff0791519b4e3df4192acc",
+        "title": "e.g. Heartist \"Skeletons\"",
+        "trackId": "0Kxo5gRKRJTsZdoBZW2a5L"
+      },
+      "elementId": "item1800",
+      "href": "https://everynoise.com/engenremap-postscreamo.html"
+    }
   ]
 }

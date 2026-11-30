@@ -15,9 +15,44 @@
   },
   "elementId": "item13",
   "href": "https://everynoise.com/artistprofile.html?id=7rQKvsWUOJgXmInx2JuaXj",
-  "id": "7rQKvsWUOJgXmInx2JuaXj",
+  "spotifyId": "7rQKvsWUOJgXmInx2JuaXj",
+  "itunesId": null,
   "genres": [
-    "lofihouse",
-    "jazzhouse"
+    {
+      "genreName": "lo-fi house",
+      "positioning": {
+        "top": 2703,
+        "left": 1139
+      },
+      "style": {
+        "color": "#ad89b2",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e43cfca7ec58ad359bb1e8d4caa8a9e4a522a784",
+        "title": "e.g. Route 8 \"Relaxed\"",
+        "trackId": "3WeBHZ8z5YVdyDojUAARjs"
+      },
+      "elementId": "item1552",
+      "href": "https://everynoise.com/engenremap-lofihouse.html"
+    },
+    {
+      "genreName": "jazz house",
+      "positioning": {
+        "top": 1440,
+        "left": 1265
+      },
+      "style": {
+        "color": "#ae88af",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5f331286613eba71100da41c91986e470c1d050a",
+        "title": "e.g. Tour-Maubourg \"Floating on Silence\"",
+        "trackId": "0x29CeLQLR31LY4OtWkcPp"
+      },
+      "elementId": "item2289",
+      "href": "https://everynoise.com/engenremap-jazzhouse.html"
+    }
   ]
 }

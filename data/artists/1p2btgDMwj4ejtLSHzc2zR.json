@@ -15,9 +15,44 @@
   },
   "elementId": "item16",
   "href": "https://everynoise.com/artistprofile.html?id=1p2btgDMwj4ejtLSHzc2zR",
-  "id": "1p2btgDMwj4ejtLSHzc2zR",
+  "spotifyId": "1p2btgDMwj4ejtLSHzc2zR",
+  "itunesId": 1006464719,
   "genres": [
-    "blueslatinoamericano",
-    "bluesmexicano"
+    {
+      "genreName": "blues latinoamericano",
+      "positioning": {
+        "top": 11218,
+        "left": 633
+      },
+      "style": {
+        "color": "#a97d1a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6a1d9363264c507beb44d5ac85a1fbb64d63a425",
+        "title": "e.g. Pappo's Blues \"Ruta 66\"",
+        "trackId": "2X9gEPPboRpGLLRv0Blc6Y"
+      },
+      "elementId": "item3676",
+      "href": "https://everynoise.com/engenremap-blueslatinoamericano.html"
+    },
+    {
+      "genreName": "blues mexicano",
+      "positioning": {
+        "top": 13108,
+        "left": 642
+      },
+      "style": {
+        "color": "#8c862c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/333e7211e209f9c5cef4857b25d0da80a9580676",
+        "title": "e.g. Real De Catorce \"Azul\"",
+        "trackId": "30xXBxQv813EaQKokpntR6"
+      },
+      "elementId": "item4548",
+      "href": "https://everynoise.com/engenremap-bluesmexicano.html"
+    }
   ]
 }

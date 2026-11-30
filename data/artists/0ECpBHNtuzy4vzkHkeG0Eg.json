@@ -15,9 +15,44 @@
   },
   "elementId": "item89",
   "href": "https://everynoise.com/artistprofile.html?id=0ECpBHNtuzy4vzkHkeG0Eg",
-  "id": "0ECpBHNtuzy4vzkHkeG0Eg",
+  "spotifyId": "0ECpBHNtuzy4vzkHkeG0Eg",
+  "itunesId": null,
   "genres": [
-    "novamusicapernambucana",
-    "carimbo"
+    {
+      "genreName": "nova musica pernambucana",
+      "positioning": {
+        "top": 10448,
+        "left": 793
+      },
+      "style": {
+        "color": "#968b22",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7cf9b59d9bc89ce42e014d457eada2654d283457",
+        "title": "e.g. Siba \"Coruja Muda\"",
+        "trackId": "6p8icuHHSKO4U0QhIb89wU"
+      },
+      "elementId": "item1809",
+      "href": "https://everynoise.com/engenremap-novamusicapernambucana.html"
+    },
+    {
+      "genreName": "carimbo",
+      "positioning": {
+        "top": 7780,
+        "left": 858
+      },
+      "style": {
+        "color": "#ba840c",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/efe3fcb99f8d317795583dc9d0143bd9b7050780",
+        "title": "e.g. Pinduca \"Carimbó do Macaco\"",
+        "trackId": "0pU9KMEInr06KgVLTcsRRv"
+      },
+      "elementId": "item2738",
+      "href": "https://everynoise.com/engenremap-carimbo.html"
+    }
   ]
 }

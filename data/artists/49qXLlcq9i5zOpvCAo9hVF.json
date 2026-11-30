@@ -15,10 +15,62 @@
   },
   "elementId": "item97",
   "href": "https://everynoise.com/artistprofile.html?id=49qXLlcq9i5zOpvCAo9hVF",
-  "id": "49qXLlcq9i5zOpvCAo9hVF",
+  "spotifyId": "49qXLlcq9i5zOpvCAo9hVF",
+  "itunesId": null,
   "genres": [
-    "epicore",
-    "nordicsoundtrack",
-    "icelandicclassical"
+    {
+      "genreName": "epicore",
+      "positioning": {
+        "top": 8595,
+        "left": 319
+      },
+      "style": {
+        "color": "#8684c0",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b3b94d4c0ebfaa0b97b119d90eab979c878a0b17",
+        "title": "e.g. PostHaste Music \"Aurora\"",
+        "trackId": "5ZGjDiKbSGSdaFt3TPT15i"
+      },
+      "elementId": "item740",
+      "href": "https://everynoise.com/engenremap-epicore.html"
+    },
+    {
+      "genreName": "nordic soundtrack",
+      "positioning": {
+        "top": 15576,
+        "left": 266
+      },
+      "style": {
+        "color": "#419cc0",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cf03dafafb50d8b517543bfd469ca545783ca23d",
+        "title": "e.g. Atli Örvarsson \"The Ninth Legion\"",
+        "trackId": "5poLwsymUwfDCk1rue8i76"
+      },
+      "elementId": "item1200",
+      "href": "https://everynoise.com/engenremap-nordicsoundtrack.html"
+    },
+    {
+      "genreName": "icelandic classical",
+      "positioning": {
+        "top": 20088,
+        "left": 346
+      },
+      "style": {
+        "color": "#23a3ae",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/43bc57c08fb08e8797c407bba62a5e4b6f8d0613",
+        "title": "e.g. Ólafur Arnalds \"Reminiscence\"",
+        "trackId": "7tJi6GDPUK9PgIA44dLWtn"
+      },
+      "elementId": "item1518",
+      "href": "https://everynoise.com/engenremap-icelandicclassical.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item82",
   "href": "https://everynoise.com/artistprofile.html?id=7qMN3WfMvs8okImrJSzjBf",
-  "id": "7qMN3WfMvs8okImrJSzjBf",
+  "spotifyId": "7qMN3WfMvs8okImrJSzjBf",
+  "itunesId": null,
   "genres": [
-    "russianaltpop",
-    "russianemo"
+    {
+      "genreName": "russian alt pop",
+      "positioning": {
+        "top": 6843,
+        "left": 799
+      },
+      "style": {
+        "color": "#9b8d1c",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/417eeb0d6abbd1b2b8c6c4e8f86a2fd6cdfc4b9f",
+        "title": "e.g. Siuzanna \"На границе\"",
+        "trackId": "6yTVRw87aaNHc88rPKQyoo"
+      },
+      "elementId": "item799",
+      "href": "https://everynoise.com/engenremap-russianaltpop.html"
+    },
+    {
+      "genreName": "russian emo",
+      "positioning": {
+        "top": 6260,
+        "left": 348
+      },
+      "style": {
+        "color": "#c57631",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ebc4d169c65b689d7e46308533a1536fb1731ff9",
+        "title": "e.g. Те Дни Прошли \"Московские прятки\"",
+        "trackId": "6da40XpCo56akT3rV3yyyV"
+      },
+      "elementId": "item4597",
+      "href": "https://everynoise.com/engenremap-russianemo.html"
+    }
   ]
 }

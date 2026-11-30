@@ -15,9 +15,44 @@
   },
   "elementId": "item101",
   "href": "https://everynoise.com/artistprofile.html?id=7bFb3qT35kK9wSeZZ7pwCj",
-  "id": "7bFb3qT35kK9wSeZZ7pwCj",
+  "spotifyId": "7bFb3qT35kK9wSeZZ7pwCj",
+  "itunesId": null,
   "genres": [
-    "australianpop",
-    "australiansingersongwriter"
+    {
+      "genreName": "australian pop",
+      "positioning": {
+        "top": 6505,
+        "left": 694
+      },
+      "style": {
+        "color": "#a28910",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/803e0b2d3757f214588df21721da58a8425193b1",
+        "title": "e.g. Vanessa Amorosi \"Absolutely Everybody\"",
+        "trackId": "0DaOFUhUEc416QdUaW9paE"
+      },
+      "elementId": "item173",
+      "href": "https://everynoise.com/engenremap-australianpop.html"
+    },
+    {
+      "genreName": "australian singer-songwriter",
+      "positioning": {
+        "top": 13983,
+        "left": 556
+      },
+      "style": {
+        "color": "#70981b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/dfc0fc3affd5bc64cc452b0913a9a76aab89f7ce",
+        "title": "e.g. Dan Sultan \"Fortress\"",
+        "trackId": "2lXyP2vOisbaLBVKbwTP19"
+      },
+      "elementId": "item1945",
+      "href": "https://everynoise.com/engenremap-australiansingersongwriter.html"
+    }
   ]
 }

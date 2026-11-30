@@ -15,9 +15,44 @@
   },
   "elementId": "item4",
   "href": "https://everynoise.com/artistprofile.html?id=4lxfqrEsLX6N1N4OCSkILp",
-  "id": "4lxfqrEsLX6N1N4OCSkILp",
+  "spotifyId": "4lxfqrEsLX6N1N4OCSkILp",
+  "itunesId": 153718,
   "genres": [
-    "softrock",
-    "rockdrums"
+    {
+      "genreName": "soft rock",
+      "positioning": {
+        "top": 10613,
+        "left": 630
+      },
+      "style": {
+        "color": "#97800f",
+        "fontSize": "121%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0408c4e5f1d51b6b605429205342fde6930d96ea",
+        "title": "e.g. Kenny Loggins \"Footloose\"",
+        "trackId": "4O4Z8VFczL8MxIOmqVWc1b"
+      },
+      "elementId": "item26",
+      "href": "https://everynoise.com/engenremap-softrock.html"
+    },
+    {
+      "genreName": "rock drums",
+      "positioning": {
+        "top": 9231,
+        "left": 663
+      },
+      "style": {
+        "color": "#a47743",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c9fb1873b13684eddd0538783354025a0a413724",
+        "title": "e.g. Vinnie Colaiuta \"I'm Tweeked / Attack Of The 20lb Pizza\"",
+        "trackId": "2OYuTa9FD8rIIxvxD3nKgt"
+      },
+      "elementId": "item960",
+      "href": "https://everynoise.com/engenremap-rockdrums.html"
+    }
   ]
 }

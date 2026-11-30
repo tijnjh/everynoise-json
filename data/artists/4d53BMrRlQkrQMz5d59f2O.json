@@ -15,9 +15,44 @@
   },
   "elementId": "item15",
   "href": "https://everynoise.com/artistprofile.html?id=4d53BMrRlQkrQMz5d59f2O",
-  "id": "4d53BMrRlQkrQMz5d59f2O",
+  "spotifyId": "4d53BMrRlQkrQMz5d59f2O",
+  "itunesId": 285178711,
   "genres": [
-    "popsoul",
-    "funk"
+    {
+      "genreName": "pop soul",
+      "positioning": {
+        "top": 9831,
+        "left": 799
+      },
+      "style": {
+        "color": "#87910c",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3970f8df24bee0f6bbed7357e000d1b14e044628",
+        "title": "e.g. Emily King \"Distance\"",
+        "trackId": "1IlBPaXuM7Fl6tiH9CPQlQ"
+      },
+      "elementId": "item212",
+      "href": "https://everynoise.com/engenremap-popsoul.html"
+    },
+    {
+      "genreName": "funk",
+      "positioning": {
+        "top": 9793,
+        "left": 919
+      },
+      "style": {
+        "color": "#9d7713",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0828205618d475ae2cb78ec293777236db583054",
+        "title": "e.g. Dazz Band \"Let It Whip\"",
+        "trackId": "2UCgWpa2r4ytWueNItYbWE"
+      },
+      "elementId": "item231",
+      "href": "https://everynoise.com/engenremap-funk.html"
+    }
   ]
 }

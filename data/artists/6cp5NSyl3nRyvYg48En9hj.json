@@ -15,9 +15,44 @@
   },
   "elementId": "item129",
   "href": "https://everynoise.com/artistprofile.html?id=6cp5NSyl3nRyvYg48En9hj",
-  "id": "6cp5NSyl3nRyvYg48En9hj",
+  "spotifyId": "6cp5NSyl3nRyvYg48En9hj",
+  "itunesId": null,
   "genres": [
-    "musicaperbambini",
-    "canadianchildrensmusic"
+    {
+      "genreName": "musica per bambini",
+      "positioning": {
+        "top": 8248,
+        "left": 931
+      },
+      "style": {
+        "color": "#8f8d26",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c00b5aa7f4658726e14e40de7aeadead60ffcbfb",
+        "title": "e.g. Babies Singers \"Bia la sfida della magia\"",
+        "trackId": "1bzeVbbT35OrTs4RkN5987"
+      },
+      "elementId": "item1820",
+      "href": "https://everynoise.com/engenremap-musicaperbambini.html"
+    },
+    {
+      "genreName": "canadian children's music",
+      "positioning": {
+        "top": 14107,
+        "left": 1062
+      },
+      "style": {
+        "color": "#6a8e06",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/989982b1fc482cdd1b18a323cd618831bbcc315b",
+        "title": "e.g. Raffi \"Baby Beluga\"",
+        "trackId": "7zQFM7bHcyMh4QQFdBkjrE"
+      },
+      "elementId": "item1956",
+      "href": "https://everynoise.com/engenremap-canadianchildrensmusic.html"
+    }
   ]
 }

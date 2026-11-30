@@ -15,9 +15,44 @@
   },
   "elementId": "item36",
   "href": "https://everynoise.com/artistprofile.html?id=0TuxD3IK2QvHwgvacDPk9Q",
-  "id": "0TuxD3IK2QvHwgvacDPk9Q",
+  "spotifyId": "0TuxD3IK2QvHwgvacDPk9Q",
+  "itunesId": null,
   "genres": [
-    "lofihouse",
-    "ambienthouse"
+    {
+      "genreName": "lo-fi house",
+      "positioning": {
+        "top": 2703,
+        "left": 1139
+      },
+      "style": {
+        "color": "#ad89b2",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e43cfca7ec58ad359bb1e8d4caa8a9e4a522a784",
+        "title": "e.g. Route 8 \"Relaxed\"",
+        "trackId": "3WeBHZ8z5YVdyDojUAARjs"
+      },
+      "elementId": "item1552",
+      "href": "https://everynoise.com/engenremap-lofihouse.html"
+    },
+    {
+      "genreName": "ambient house",
+      "positioning": {
+        "top": 6409,
+        "left": 744
+      },
+      "style": {
+        "color": "#8a8fb8",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d3896a118586c5d07e0ccc4d7dd13ef4574ca3c7",
+        "title": "e.g. Khotin \"Shopping List\"",
+        "trackId": "5au7mQ99uiktcyvEYTaCsc"
+      },
+      "elementId": "item2149",
+      "href": "https://everynoise.com/engenremap-ambienthouse.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item79",
   "href": "https://everynoise.com/artistprofile.html?id=0lC1qH5lM8UepN49QF38jM",
-  "id": "0lC1qH5lM8UepN49QF38jM",
+  "spotifyId": "0lC1qH5lM8UepN49QF38jM",
+  "itunesId": null,
   "genres": [
-    "popelectronico",
-    "electronicachilena"
+    {
+      "genreName": "pop electronico",
+      "positioning": {
+        "top": 3507,
+        "left": 815
+      },
+      "style": {
+        "color": "#ad8b2d",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3b748463145287a813814b32fb769dfdccd2a6eb",
+        "title": "e.g. Ibiza Pareo \"Hay que venir al Sur\"",
+        "trackId": "2rHam5fmV5AFgHJNk80hHi"
+      },
+      "elementId": "item835",
+      "href": "https://everynoise.com/engenremap-popelectronico.html"
+    },
+    {
+      "genreName": "electronica chilena",
+      "positioning": {
+        "top": 2847,
+        "left": 1090
+      },
+      "style": {
+        "color": "#a7899a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/54d2ca5854444bdf836c588b3ca34fe9ba2a82b7",
+        "title": "e.g. Alejandro Paz \"El House\"",
+        "trackId": "0KYk7CjvXEfYlrVUr1vwch"
+      },
+      "elementId": "item4139",
+      "href": "https://everynoise.com/engenremap-electronicachilena.html"
+    }
   ]
 }

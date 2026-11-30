@@ -15,9 +15,44 @@
   },
   "elementId": "item20",
   "href": "https://everynoise.com/artistprofile.html?id=70q6Iwr5D7CFXBUktCl9ea",
-  "id": "70q6Iwr5D7CFXBUktCl9ea",
+  "spotifyId": "70q6Iwr5D7CFXBUktCl9ea",
+  "itunesId": 1231814560,
   "genres": [
-    "sdaacappella",
-    "southafricanchoral"
+    {
+      "genreName": "sda a cappella",
+      "positioning": {
+        "top": 15784,
+        "left": 441
+      },
+      "style": {
+        "color": "#5f9602",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/48e9ff4ec3d23c85e097dd9fd7ae18dc1f23b6da",
+        "title": "e.g. Appeal Music \"At the Cross\"",
+        "trackId": "0v4jiGYObpqHu6cWuAmtLA"
+      },
+      "elementId": "item1420",
+      "href": "https://everynoise.com/engenremap-sdaacappella.html"
+    },
+    {
+      "genreName": "south african choral",
+      "positioning": {
+        "top": 16978,
+        "left": 670
+      },
+      "style": {
+        "color": "#688704",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/876f63f523785d9613fc6be7d235140e9162eaab",
+        "title": "e.g. Soweto Gospel Choir \"Shosholoza\"",
+        "trackId": "3adLkKm3qlM85mzQMdOoyB"
+      },
+      "elementId": "item3218",
+      "href": "https://everynoise.com/engenremap-southafricanchoral.html"
+    }
   ]
 }

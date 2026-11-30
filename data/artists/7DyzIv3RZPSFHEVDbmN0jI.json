@@ -15,9 +15,44 @@
   },
   "elementId": "item32",
   "href": "https://everynoise.com/artistprofile.html?id=7DyzIv3RZPSFHEVDbmN0jI",
-  "id": "7DyzIv3RZPSFHEVDbmN0jI",
+  "spotifyId": "7DyzIv3RZPSFHEVDbmN0jI",
+  "itunesId": null,
   "genres": [
-    "neocrust",
-    "blackenedhardcore"
+    {
+      "genreName": "neo-crust",
+      "positioning": {
+        "top": 10612,
+        "left": 117
+      },
+      "style": {
+        "color": "#d24b8b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3d98c49b5a513c22c47025bdb440cde666fd0f91",
+        "title": "e.g. Alpinist \"Abgerichtet\"",
+        "trackId": "0OdVVg7hW9CBTwYGJnZY3S"
+      },
+      "elementId": "item4480",
+      "href": "https://everynoise.com/engenremap-neocrust.html"
+    },
+    {
+      "genreName": "blackened hardcore",
+      "positioning": {
+        "top": 9843,
+        "left": 88
+      },
+      "style": {
+        "color": "#d74c8b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ac4d4556d0fc355a7aaf6a6994217ce06e47e6c0",
+        "title": "e.g. Svalbard \"Faking It\"",
+        "trackId": "4yRqoKU4KlQIYlVFP4MiuJ"
+      },
+      "elementId": "item4890",
+      "href": "https://everynoise.com/engenremap-blackenedhardcore.html"
+    }
   ]
 }

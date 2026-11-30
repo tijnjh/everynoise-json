@@ -15,9 +15,44 @@
   },
   "elementId": "item43",
   "href": "https://everynoise.com/artistprofile.html?id=5bQxLohAAiOat0EMYuHjzJ",
-  "id": "5bQxLohAAiOat0EMYuHjzJ",
+  "spotifyId": "5bQxLohAAiOat0EMYuHjzJ",
+  "itunesId": null,
   "genres": [
-    "countrypop",
-    "canadiancontemporarycountry"
+    {
+      "genreName": "country pop",
+      "positioning": {
+        "top": 6394,
+        "left": 537
+      },
+      "style": {
+        "color": "#a78902",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7f89d9a7d71a197df028f78f82fea448eea66730",
+        "title": "e.g. Brandon Ray \"Hold On (feat. Lauren Weintraub)\"",
+        "trackId": "1SaOxracjoBQ9I49nHP4a6"
+      },
+      "elementId": "item430",
+      "href": "https://everynoise.com/engenremap-countrypop.html"
+    },
+    {
+      "genreName": "canadian contemporary country",
+      "positioning": {
+        "top": 5918,
+        "left": 510
+      },
+      "style": {
+        "color": "#ae8604",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8bcf775a2227ad498914cfcc1a53e93fec6d6237",
+        "title": "e.g. Chad Brownlee \"Forever's Gotta Start Somewhere\"",
+        "trackId": "1ENQaYqv4WXjcgo85veI8y"
+      },
+      "elementId": "item904",
+      "href": "https://everynoise.com/engenremap-canadiancontemporarycountry.html"
+    }
   ]
 }

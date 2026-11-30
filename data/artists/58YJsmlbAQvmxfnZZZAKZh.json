@@ -15,9 +15,44 @@
   },
   "elementId": "item197",
   "href": "https://everynoise.com/artistprofile.html?id=58YJsmlbAQvmxfnZZZAKZh",
-  "id": "58YJsmlbAQvmxfnZZZAKZh",
+  "spotifyId": "58YJsmlbAQvmxfnZZZAKZh",
+  "itunesId": null,
   "genres": [
-    "psychedelictrance",
-    "trancebrasileiro"
+    {
+      "genreName": "psychedelic trance",
+      "positioning": {
+        "top": 789,
+        "left": 1064
+      },
+      "style": {
+        "color": "#dc82bf",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a76e058849ca9139e03d6aa21e43d5bb061ec271",
+        "title": "e.g. Laughing Buddha \"Shiva Sunrise - Djantrix Remix\"",
+        "trackId": "3JDRXGtNrbUxSvK3yXrdjc"
+      },
+      "elementId": "item1443",
+      "href": "https://everynoise.com/engenremap-psychedelictrance.html"
+    },
+    {
+      "genreName": "trance brasileiro",
+      "positioning": {
+        "top": 1515,
+        "left": 1150
+      },
+      "style": {
+        "color": "#cd839e",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3b79f0fbb8d4dc8f2ba7b4a0d62d759038986571",
+        "title": "e.g. Basscannon \"MoonWorld\"",
+        "trackId": "27klMTFL36Noec4ITXWQ0g"
+      },
+      "elementId": "item2013",
+      "href": "https://everynoise.com/engenremap-trancebrasileiro.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item61",
   "href": "https://everynoise.com/artistprofile.html?id=6Bj7zj3Gj3t6jEtYPKBwo5",
-  "id": "6Bj7zj3Gj3t6jEtYPKBwo5",
+  "spotifyId": "6Bj7zj3Gj3t6jEtYPKBwo5",
+  "itunesId": null,
   "genres": [
-    "classicalhorn",
-    "baroquebrass"
+    {
+      "genreName": "classical horn",
+      "positioning": {
+        "top": 21486,
+        "left": 374
+      },
+      "style": {
+        "color": "#1ca8c0",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7e574309082b0c2e477200f2fa91f141b291d587",
+        "title": "e.g. Barry Tuckwell \"Mozart: Horn Concerto No. 4 in E-Flat Major, K. 495: III. Rondo. Allegro vivace\"",
+        "trackId": "4S1r90QS0C72hHbFGaKJA4"
+      },
+      "elementId": "item6178",
+      "href": "https://everynoise.com/engenremap-classicalhorn.html"
+    },
+    {
+      "genreName": "baroque brass",
+      "positioning": {
+        "top": 21169,
+        "left": 464
+      },
+      "style": {
+        "color": "#27a4c8",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/486da717ad72439dfd3bc80580ece35a642e574c",
+        "title": "e.g. Niklas Eklund \"Trumpet Concerto in D Major, G. 28: I. Allegro\"",
+        "trackId": "5T5k4XS2s6xeKZz1eIv8sD"
+      },
+      "elementId": "item6282",
+      "href": "https://everynoise.com/engenremap-baroquebrass.html"
+    }
   ]
 }

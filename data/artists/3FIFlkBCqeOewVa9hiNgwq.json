@@ -15,9 +15,44 @@
   },
   "elementId": "item10",
   "href": "https://everynoise.com/artistprofile.html?id=3FIFlkBCqeOewVa9hiNgwq",
-  "id": "3FIFlkBCqeOewVa9hiNgwq",
+  "spotifyId": "3FIFlkBCqeOewVa9hiNgwq",
+  "itunesId": 2729413,
   "genres": [
-    "electrojazz",
-    "indiefolkargentino"
+    {
+      "genreName": "electro jazz",
+      "positioning": {
+        "top": 4670,
+        "left": 971
+      },
+      "style": {
+        "color": "#9c8d78",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d517c7a72e3ba070bc74af01b7df30305f0ca3b3",
+        "title": "e.g. Michael Robinson \"The Bonny Light Horseman\"",
+        "trackId": "42RwmNjC12ZIadqRQJHQcG"
+      },
+      "elementId": "item1776",
+      "href": "https://everynoise.com/engenremap-electrojazz.html"
+    },
+    {
+      "genreName": "indie folk argentino",
+      "positioning": {
+        "top": 13376,
+        "left": 826
+      },
+      "style": {
+        "color": "#659d17",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/247cad51ebd2df329a14d690dde18e564bac2f54",
+        "title": "e.g. Adrián Berra \"Un Beso en la Nariz\"",
+        "trackId": "3oaRTAxjOMrN1SwKUUbQVa"
+      },
+      "elementId": "item3597",
+      "href": "https://everynoise.com/engenremap-indiefolkargentino.html"
+    }
   ]
 }

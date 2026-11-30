@@ -15,9 +15,44 @@
   },
   "elementId": "item34",
   "href": "https://everynoise.com/artistprofile.html?id=5xe7HDWTqgaLdbbu2Csos2",
-  "id": "5xe7HDWTqgaLdbbu2Csos2",
+  "spotifyId": "5xe7HDWTqgaLdbbu2Csos2",
+  "itunesId": null,
   "genres": [
-    "austropop",
-    "neuedeutschewelle"
+    {
+      "genreName": "austropop",
+      "positioning": {
+        "top": 11329,
+        "left": 832
+      },
+      "style": {
+        "color": "#91820b",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f69633c5fd69140d8d6a7b6407e25b30390a69f9",
+        "title": "e.g. Ostbahn-Kurti & Die Chefpartie \"Feuer\"",
+        "trackId": "0N6s9EmhiZv7mCOqyIUp4s"
+      },
+      "elementId": "item1053",
+      "href": "https://everynoise.com/engenremap-austropop.html"
+    },
+    {
+      "genreName": "neue deutsche welle",
+      "positioning": {
+        "top": 7002,
+        "left": 841
+      },
+      "style": {
+        "color": "#ad7523",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/84a9dcaf11a31b02a329b42542377706302c9538",
+        "title": "e.g. Fehlfarben \"Ein Jahr (Es geht voran)\"",
+        "trackId": "6mMUoEgOl1yuGMJ6dfHzh6"
+      },
+      "elementId": "item1631",
+      "href": "https://everynoise.com/engenremap-neuedeutschewelle.html"
+    }
   ]
 }

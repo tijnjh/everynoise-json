@@ -15,9 +15,44 @@
   },
   "elementId": "item140",
   "href": "https://everynoise.com/artistprofile.html?id=3WVSFTN2rUvFrYMzLxpITU",
-  "id": "3WVSFTN2rUvFrYMzLxpITU",
+  "spotifyId": "3WVSFTN2rUvFrYMzLxpITU",
+  "itunesId": null,
   "genres": [
-    "5thwaveemo",
-    "newenglandemo"
+    {
+      "genreName": "5th wave emo",
+      "positioning": {
+        "top": 9045,
+        "left": 331
+      },
+      "style": {
+        "color": "#af7629",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/41b97774764a12b99de1bac4fda2fd8098cb97fd",
+        "title": "e.g. Oolong \"Roxies and Cigarettes\"",
+        "trackId": "2G1P7fzblRleUALoFmtJyD"
+      },
+      "elementId": "item1997",
+      "href": "https://everynoise.com/engenremap-5thwaveemo.html"
+    },
+    {
+      "genreName": "new england emo",
+      "positioning": {
+        "top": 8136,
+        "left": 315
+      },
+      "style": {
+        "color": "#b47421",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ecf09556334de5e55fa2e10574cb6992fce19f82",
+        "title": "e.g. Perspective, a Lovely Hand to Hold \"Pepe Silvia\"",
+        "trackId": "0pUehjTgCBMPi0uUTeyAcW"
+      },
+      "elementId": "item2522",
+      "href": "https://everynoise.com/engenremap-newenglandemo.html"
+    }
   ]
 }

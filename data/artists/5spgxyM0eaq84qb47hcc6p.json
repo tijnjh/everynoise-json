@@ -15,9 +15,44 @@
   },
   "elementId": "item44",
   "href": "https://everynoise.com/artistprofile.html?id=5spgxyM0eaq84qb47hcc6p",
-  "id": "5spgxyM0eaq84qb47hcc6p",
+  "spotifyId": "5spgxyM0eaq84qb47hcc6p",
+  "itunesId": null,
   "genres": [
-    "nordicsoundtrack",
-    "danishcontemporaryclassical"
+    {
+      "genreName": "nordic soundtrack",
+      "positioning": {
+        "top": 15576,
+        "left": 266
+      },
+      "style": {
+        "color": "#419cc0",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cf03dafafb50d8b517543bfd469ca545783ca23d",
+        "title": "e.g. Atli Örvarsson \"The Ninth Legion\"",
+        "trackId": "5poLwsymUwfDCk1rue8i76"
+      },
+      "elementId": "item1200",
+      "href": "https://everynoise.com/engenremap-nordicsoundtrack.html"
+    },
+    {
+      "genreName": "danish contemporary classical",
+      "positioning": {
+        "top": 21413,
+        "left": 331
+      },
+      "style": {
+        "color": "#1ca086",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/768645d8a5fc9c830644c3523d342d40df2ac625",
+        "title": "e.g. Per Nørgård \"3 Magdalena Songs: No. 2, Drømmestemmer\"",
+        "trackId": "1RXVwDFBIAAKSi5WzSiZv5"
+      },
+      "elementId": "item5974",
+      "href": "https://everynoise.com/engenremap-danishcontemporaryclassical.html"
+    }
   ]
 }

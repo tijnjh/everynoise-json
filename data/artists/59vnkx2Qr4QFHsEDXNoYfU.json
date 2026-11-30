@@ -15,9 +15,44 @@
   },
   "elementId": "item60",
   "href": "https://everynoise.com/artistprofile.html?id=59vnkx2Qr4QFHsEDXNoYfU",
-  "id": "59vnkx2Qr4QFHsEDXNoYfU",
+  "spotifyId": "59vnkx2Qr4QFHsEDXNoYfU",
+  "itunesId": null,
   "genres": [
-    "norwegianindie",
-    "norwegianpoprap"
+    {
+      "genreName": "norwegian indie",
+      "positioning": {
+        "top": 11157,
+        "left": 530
+      },
+      "style": {
+        "color": "#868e25",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b4ceb717d534341f9ac5783803109fefab528cda",
+        "title": "e.g. No. 4 \"Alt feil\"",
+        "trackId": "25CQfz3L7sryoWvBlMmD40"
+      },
+      "elementId": "item678",
+      "href": "https://everynoise.com/engenremap-norwegianindie.html"
+    },
+    {
+      "genreName": "norwegian pop rap",
+      "positioning": {
+        "top": 7166,
+        "left": 1009
+      },
+      "style": {
+        "color": "#989308",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a64da54089ecb612ec87c92672e50263b55e6fd8",
+        "title": "e.g. Angelo Reira \"Sandviken Hotell\"",
+        "trackId": "2gtN7fIgHqQyEkpNgeBLs0"
+      },
+      "elementId": "item1417",
+      "href": "https://everynoise.com/engenremap-norwegianpoprap.html"
+    }
   ]
 }

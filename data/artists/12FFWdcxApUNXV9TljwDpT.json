@@ -15,9 +15,44 @@
   },
   "elementId": "item1",
   "href": "https://everynoise.com/artistprofile.html?id=12FFWdcxApUNXV9TljwDpT",
-  "id": "12FFWdcxApUNXV9TljwDpT",
+  "spotifyId": "12FFWdcxApUNXV9TljwDpT",
+  "itunesId": 344945,
   "genres": [
-    "panpipe",
-    "romanianfolk"
+    {
+      "genreName": "panpipe",
+      "positioning": {
+        "top": 13010,
+        "left": 556
+      },
+      "style": {
+        "color": "#67a26f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/aa45a1c31ca588b6449c3bd080e0a38efa7b472a",
+        "title": "e.g. Orchestra Panpipes Gold \"Take My Breath Away\"",
+        "trackId": "1GhlhNeMNAFdUfAFj7NHXQ"
+      },
+      "elementId": "item3918",
+      "href": "https://everynoise.com/engenremap-panpipe.html"
+    },
+    {
+      "genreName": "romanian folk",
+      "positioning": {
+        "top": 17797,
+        "left": 627
+      },
+      "style": {
+        "color": "#6f9a22",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e60bd5d82a286e14155c2d2a45f2368d50eebceb",
+        "title": "e.g. Ileana Sărăroiu \"Unde E Târgoviștea?\"",
+        "trackId": "2XRqZ5D4gqmFgpblB5W2AB"
+      },
+      "elementId": "item4074",
+      "href": "https://everynoise.com/engenremap-romanianfolk.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item63",
   "href": "https://everynoise.com/artistprofile.html?id=6lPJV4RlngIEnb6OzcwMDL",
-  "id": "6lPJV4RlngIEnb6OzcwMDL",
+  "spotifyId": "6lPJV4RlngIEnb6OzcwMDL",
+  "itunesId": null,
   "genres": [
-    "europop",
-    "russianpop"
+    {
+      "genreName": "europop",
+      "positioning": {
+        "top": 2922,
+        "left": 786
+      },
+      "style": {
+        "color": "#be7f11",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/eef43d18f73d83ff358852d874dd564f55e86932",
+        "title": "e.g. Ace of Base \"All That She Wants\"",
+        "trackId": "6kWJvPfC4DgUpRsXKNa9z9"
+      },
+      "elementId": "item152",
+      "href": "https://everynoise.com/engenremap-europop.html"
+    },
+    {
+      "genreName": "russian pop",
+      "positioning": {
+        "top": 3632,
+        "left": 847
+      },
+      "style": {
+        "color": "#ba8308",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e9e94096a21faab92eab886e8b06dda16aed694e",
+        "title": "e.g. Elena Temnikova \"Импульсы города\"",
+        "trackId": "62nHtpBeYC0LVKLGkq1UyK"
+      },
+      "elementId": "item433",
+      "href": "https://everynoise.com/engenremap-russianpop.html"
+    }
   ]
 }

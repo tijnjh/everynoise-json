@@ -15,9 +15,44 @@
   },
   "elementId": "item17",
   "href": "https://everynoise.com/artistprofile.html?id=1Y8tHna11FT1o480mkgAiX",
-  "id": "1Y8tHna11FT1o480mkgAiX",
+  "spotifyId": "1Y8tHna11FT1o480mkgAiX",
+  "itunesId": null,
   "genres": [
-    "fijianpop",
-    "pacificislandsgospel"
+    {
+      "genreName": "fijian pop",
+      "positioning": {
+        "top": 6500,
+        "left": 977
+      },
+      "style": {
+        "color": "#919011",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/88d0b8c777ff5f7d5ec01c4a91adb003c8de605e",
+        "title": "e.g. Jale Mareau \"Vanua Vatu\"",
+        "trackId": "4fCUoG1w04IbIy99OJ6RmT"
+      },
+      "elementId": "item3739",
+      "href": "https://everynoise.com/engenremap-fijianpop.html"
+    },
+    {
+      "genreName": "pacific islands gospel",
+      "positioning": {
+        "top": 8149,
+        "left": 697
+      },
+      "style": {
+        "color": "#869009",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/958204f5944f0a64388371f020afac568c13ac9d",
+        "title": "e.g. Ruth Sekilevuka Turagabeci \"Jisu Au Gadrevi Kemuni\"",
+        "trackId": "4UfKr7CauNsBhJFCr6XQK2"
+      },
+      "elementId": "item4210",
+      "href": "https://everynoise.com/engenremap-pacificislandsgospel.html"
+    }
   ]
 }

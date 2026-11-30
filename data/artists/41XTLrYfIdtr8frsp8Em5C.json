@@ -15,9 +15,44 @@
   },
   "elementId": "item11",
   "href": "https://everynoise.com/artistprofile.html?id=41XTLrYfIdtr8frsp8Em5C",
-  "id": "41XTLrYfIdtr8frsp8Em5C",
+  "spotifyId": "41XTLrYfIdtr8frsp8Em5C",
+  "itunesId": null,
   "genres": [
-    "gospelantigas",
-    "mpbgospel"
+    {
+      "genreName": "gospel antigas",
+      "positioning": {
+        "top": 12129,
+        "left": 563
+      },
+      "style": {
+        "color": "#859418",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a803ed39be65d93b6b0bde07493491b303640c20",
+        "title": "e.g. Vitorino Silva \"Há Um Porquê\"",
+        "trackId": "7Cy7MtG0BohC6E1965kL0p"
+      },
+      "elementId": "item1590",
+      "href": "https://everynoise.com/engenremap-gospelantigas.html"
+    },
+    {
+      "genreName": "mpb gospel",
+      "positioning": {
+        "top": 14118,
+        "left": 593
+      },
+      "style": {
+        "color": "#719a0a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a5438290fcbb4ff0b024f26f0575a1bed56620d4",
+        "title": "e.g. Gladir Cabral \"Rei do Universo\"",
+        "trackId": "1B6nHVhKBlbMmDRuwjhcTY"
+      },
+      "elementId": "item3823",
+      "href": "https://everynoise.com/engenremap-mpbgospel.html"
+    }
   ]
 }

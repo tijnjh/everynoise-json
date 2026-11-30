@@ -15,10 +15,62 @@
   },
   "elementId": "item40",
   "href": "https://everynoise.com/artistprofile.html?id=6c8oTSo1UQrL2k5LqxNIFF",
-  "id": "6c8oTSo1UQrL2k5LqxNIFF",
+  "spotifyId": "6c8oTSo1UQrL2k5LqxNIFF",
+  "itunesId": 73426067,
   "genres": [
-    "nordicfolk",
-    "classicfinnishrock",
-    "finnishprogressiverock"
+    {
+      "genreName": "nordic folk",
+      "positioning": {
+        "top": 15196,
+        "left": 469
+      },
+      "style": {
+        "color": "#629c40",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e9271e9f2b81bba62d234fece60114f9aba5c8e8",
+        "title": "e.g. Hedningarna \"Räven\"",
+        "trackId": "1tzL0ZN9RGFPROrFikLVZk"
+      },
+      "elementId": "item2754",
+      "href": "https://everynoise.com/engenremap-nordicfolk.html"
+    },
+    {
+      "genreName": "classic finnish rock",
+      "positioning": {
+        "top": 12265,
+        "left": 686
+      },
+      "style": {
+        "color": "#988016",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f5584bb62e448fa2d14b6c74754efa2b7787ebed",
+        "title": "e.g. Blues Section \"Hey Hey Hey\"",
+        "trackId": "7tyq970eIOMQvLEyjD98w9"
+      },
+      "elementId": "item2914",
+      "href": "https://everynoise.com/engenremap-classicfinnishrock.html"
+    },
+    {
+      "genreName": "finnish progressive rock",
+      "positioning": {
+        "top": 12105,
+        "left": 384
+      },
+      "style": {
+        "color": "#9e8157",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/751599387e241cd59fd9105dda589f4fa8127a7c",
+        "title": "e.g. Kingston Wall \"Shine On Me\"",
+        "trackId": "1Za42zP82buuWhIgBqQGC8"
+      },
+      "elementId": "item4430",
+      "href": "https://everynoise.com/engenremap-finnishprogressiverock.html"
+    }
   ]
 }

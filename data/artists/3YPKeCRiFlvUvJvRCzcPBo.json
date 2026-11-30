@@ -15,9 +15,44 @@
   },
   "elementId": "item130",
   "href": "https://everynoise.com/artistprofile.html?id=3YPKeCRiFlvUvJvRCzcPBo",
-  "id": "3YPKeCRiFlvUvJvRCzcPBo",
+  "spotifyId": "3YPKeCRiFlvUvJvRCzcPBo",
+  "itunesId": null,
   "genres": [
-    "australianrock",
-    "kiwirock"
+    {
+      "genreName": "australian rock",
+      "positioning": {
+        "top": 9352,
+        "left": 542
+      },
+      "style": {
+        "color": "#ad7a12",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fa455b5b7cbb1d8346f3225579ec23b43e98301c",
+        "title": "e.g. Mental As Anything \"Live It Up - Remastered\"",
+        "trackId": "4El5PLBdC4klnDiyL0Sf8v"
+      },
+      "elementId": "item289",
+      "href": "https://everynoise.com/engenremap-australianrock.html"
+    },
+    {
+      "genreName": "kiwi rock",
+      "positioning": {
+        "top": 7371,
+        "left": 437
+      },
+      "style": {
+        "color": "#b17728",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7e3536de4973c516cf421dd0db46a4f1e903c7ac",
+        "title": "e.g. Shihad \"Home Again\"",
+        "trackId": "3jYltnWyiZPeIrfl6iwQOQ"
+      },
+      "elementId": "item1605",
+      "href": "https://everynoise.com/engenremap-kiwirock.html"
+    }
   ]
 }

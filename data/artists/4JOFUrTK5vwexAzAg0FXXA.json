@@ -15,9 +15,44 @@
   },
   "elementId": "item102",
   "href": "https://everynoise.com/artistprofile.html?id=4JOFUrTK5vwexAzAg0FXXA",
-  "id": "4JOFUrTK5vwexAzAg0FXXA",
+  "spotifyId": "4JOFUrTK5vwexAzAg0FXXA",
+  "itunesId": null,
   "genres": [
-    "mexicanmetal",
-    "progressivethrash"
+    {
+      "genreName": "mexican metal",
+      "positioning": {
+        "top": 8613,
+        "left": 251
+      },
+      "style": {
+        "color": "#dc5342",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/deb3c86c1f72f85a20f5b96b2308183492fcdaea",
+        "title": "e.g. Lethal Creation \"Oídos Sordos\"",
+        "trackId": "2O5p5Q5wxrzTD1MUePdeGL"
+      },
+      "elementId": "item2783",
+      "href": "https://everynoise.com/engenremap-mexicanmetal.html"
+    },
+    {
+      "genreName": "progressive thrash",
+      "positioning": {
+        "top": 7694,
+        "left": 231
+      },
+      "style": {
+        "color": "#d95c52",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d289cea201dbb379fac5588c721501c368e48fab",
+        "title": "e.g. Vektor \"Tetrastructural Minds\"",
+        "trackId": "7vuI7MKPrRX3vPbsft78qz"
+      },
+      "elementId": "item4505",
+      "href": "https://everynoise.com/engenremap-progressivethrash.html"
+    }
   ]
 }

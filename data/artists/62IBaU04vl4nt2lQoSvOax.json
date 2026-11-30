@@ -15,9 +15,44 @@
   },
   "elementId": "item80",
   "href": "https://everynoise.com/artistprofile.html?id=62IBaU04vl4nt2lQoSvOax",
-  "id": "62IBaU04vl4nt2lQoSvOax",
+  "spotifyId": "62IBaU04vl4nt2lQoSvOax",
+  "itunesId": null,
   "genres": [
-    "italianpunk",
-    "italianhardcore"
+    {
+      "genreName": "italian punk",
+      "positioning": {
+        "top": 8037,
+        "left": 368
+      },
+      "style": {
+        "color": "#df551a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b8ddc3932bab7df9f4bcfdd5c482df0d8f46b99b",
+        "title": "e.g. Skruigners \"Vecchio\"",
+        "trackId": "4GoGK0JbLcOpapWNbxBD8D"
+      },
+      "elementId": "item3782",
+      "href": "https://everynoise.com/engenremap-italianpunk.html"
+    },
+    {
+      "genreName": "italian hardcore",
+      "positioning": {
+        "top": 10440,
+        "left": 229
+      },
+      "style": {
+        "color": "#e74047",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c6c27efef139b2fcfa158ad3d35e6140a6b7eae1",
+        "title": "e.g. Nerorgasmo \"Passione nera\"",
+        "trackId": "07JtXS0zDSTXKuAX0IAv9Z"
+      },
+      "elementId": "item5367",
+      "href": "https://everynoise.com/engenremap-italianhardcore.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item54",
   "href": "https://everynoise.com/artistprofile.html?id=0om8I1iqMajtRbDTTbgDQx",
-  "id": "0om8I1iqMajtRbDTTbgDQx",
+  "spotifyId": "0om8I1iqMajtRbDTTbgDQx",
+  "itunesId": null,
   "genres": [
-    "xenharmonic",
-    "germancontemporaryclassical"
+    {
+      "genreName": "xenharmonic",
+      "positioning": {
+        "top": 20748,
+        "left": 396
+      },
+      "style": {
+        "color": "#259c89",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/32015f1be5d154b258e7d981d6640cba5e5bee3f",
+        "title": "e.g. Harry Partch \"Eleven Intrusions I: Study on Olympos' Pentatonic\"",
+        "trackId": "76GsjRyhDKVkw98G3y56I4"
+      },
+      "elementId": "item5550",
+      "href": "https://everynoise.com/engenremap-xenharmonic.html"
+    },
+    {
+      "genreName": "german contemporary classical",
+      "positioning": {
+        "top": 21097,
+        "left": 358
+      },
+      "style": {
+        "color": "#1e9166",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6fcb73302392d354224d8e5d200c8027c12debd6",
+        "title": "e.g. Helmut Lachenmann \"Lachenmann: Wiegenmusik\"",
+        "trackId": "4cKk4ZQSOcZU6A5yz8oAVd"
+      },
+      "elementId": "item5845",
+      "href": "https://everynoise.com/engenremap-germancontemporaryclassical.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item12",
   "href": "https://everynoise.com/artistprofile.html?id=3GrpEKnBurYtKgc6zfqGI2",
-  "id": "3GrpEKnBurYtKgc6zfqGI2",
+  "spotifyId": "3GrpEKnBurYtKgc6zfqGI2",
+  "itunesId": null,
   "genres": [
-    "belgianblackmetal",
-    "chaoticblackmetal"
+    {
+      "genreName": "belgian black metal",
+      "positioning": {
+        "top": 10660,
+        "left": 55
+      },
+      "style": {
+        "color": "#c8479b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7cab1a2f2051a5e3039213648ea454a2e0299c1b",
+        "title": "e.g. Antzaat \"Disciples of the Concrete Temple\"",
+        "trackId": "3iqolLtzUi6vD31Dm7rVSi"
+      },
+      "elementId": "item5115",
+      "href": "https://everynoise.com/engenremap-belgianblackmetal.html"
+    },
+    {
+      "genreName": "chaotic black metal",
+      "positioning": {
+        "top": 11502,
+        "left": 103
+      },
+      "style": {
+        "color": "#ba5092",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0d9434476963cb86c4ce97e26ad5a9771837a23c",
+        "title": "e.g. Jute Gyte \"Only Castles Burning\"",
+        "trackId": "60qCSGgJiBwQ2BkmFrN2V1"
+      },
+      "elementId": "item5961",
+      "href": "https://everynoise.com/engenremap-chaoticblackmetal.html"
+    }
   ]
 }

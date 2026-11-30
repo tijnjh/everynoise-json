@@ -15,9 +15,44 @@
   },
   "elementId": "item94",
   "href": "https://everynoise.com/artistprofile.html?id=3TIB32R3LqgdNxMyvtZvYI",
-  "id": "3TIB32R3LqgdNxMyvtZvYI",
+  "spotifyId": "3TIB32R3LqgdNxMyvtZvYI",
+  "itunesId": null,
   "genres": [
-    "austindie",
-    "austinrock"
+    {
+      "genreName": "austindie",
+      "positioning": {
+        "top": 9500,
+        "left": 495
+      },
+      "style": {
+        "color": "#a28135",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f9630de79a5edc59b26238f75726ae184e169627",
+        "title": "e.g. Spoon \"The Underdog\"",
+        "trackId": "3G3EvGRQUgyhn5icKOiiFP"
+      },
+      "elementId": "item1310",
+      "href": "https://everynoise.com/engenremap-austindie.html"
+    },
+    {
+      "genreName": "austin rock",
+      "positioning": {
+        "top": 8552,
+        "left": 341
+      },
+      "style": {
+        "color": "#bd7037",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/28f2e19c9e03bf50ef9e9effd1f56adb705876b2",
+        "title": "e.g. Annabelle Chairlegs \"Candy Apple Red\"",
+        "trackId": "1d6hbjN5MIr37UCuIFeoMr"
+      },
+      "elementId": "item3631",
+      "href": "https://everynoise.com/engenremap-austinrock.html"
+    }
   ]
 }

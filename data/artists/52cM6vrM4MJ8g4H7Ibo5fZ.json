@@ -15,9 +15,44 @@
   },
   "elementId": "item59",
   "href": "https://everynoise.com/artistprofile.html?id=52cM6vrM4MJ8g4H7Ibo5fZ",
-  "id": "52cM6vrM4MJ8g4H7Ibo5fZ",
+  "spotifyId": "52cM6vrM4MJ8g4H7Ibo5fZ",
+  "itunesId": null,
   "genres": [
-    "jazzsaxophone",
-    "hardbop"
+    {
+      "genreName": "jazz saxophone",
+      "positioning": {
+        "top": 18790,
+        "left": 868
+      },
+      "style": {
+        "color": "#588f5e",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0b8bbc608840e1ba6853a854d6f7c3c62cb0c608",
+        "title": "e.g. Sonny Stitt \"Alone Together\"",
+        "trackId": "7lApnj6eswDJvT8mqGrut6"
+      },
+      "elementId": "item927",
+      "href": "https://everynoise.com/engenremap-jazzsaxophone.html"
+    },
+    {
+      "genreName": "hard bop",
+      "positioning": {
+        "top": 18773,
+        "left": 854
+      },
+      "style": {
+        "color": "#5c9154",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7f4c4fb5810d2bf0e5d7a58fb9b8bf0bb5ceb27e",
+        "title": "e.g. Johnny Griffin \"Lover Man - Remastered 2006/Rudy Van Gelder Edition\"",
+        "trackId": "5PfcpDnzz8VdUoziFWnhrU"
+      },
+      "elementId": "item1090",
+      "href": "https://everynoise.com/engenremap-hardbop.html"
+    }
   ]
 }

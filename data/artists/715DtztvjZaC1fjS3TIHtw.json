@@ -15,9 +15,44 @@
   },
   "elementId": "item125",
   "href": "https://everynoise.com/artistprofile.html?id=715DtztvjZaC1fjS3TIHtw",
-  "id": "715DtztvjZaC1fjS3TIHtw",
+  "spotifyId": "715DtztvjZaC1fjS3TIHtw",
+  "itunesId": null,
   "genres": [
-    "traditionalfolk",
-    "kentuckymountainfolk"
+    {
+      "genreName": "traditional folk",
+      "positioning": {
+        "top": 19930,
+        "left": 994
+      },
+      "style": {
+        "color": "#4c9821",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/897b8435b5ab05c4d93e07292f9e67c6ccc33476",
+        "title": "e.g. Hobart Smith \"Railroad Bill - Remastered\"",
+        "trackId": "1sDQzMh0QhLtyMyIWYkdyM"
+      },
+      "elementId": "item3101",
+      "href": "https://everynoise.com/engenremap-traditionalfolk.html"
+    },
+    {
+      "genreName": "kentucky mountain folk",
+      "positioning": {
+        "top": 20134,
+        "left": 901
+      },
+      "style": {
+        "color": "#4f9a36",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b5727c266aa22858c74228f3d94c22fb727acc77",
+        "title": "e.g. Roscoe Holcomb \"Mississippi Heavy Water Blues\"",
+        "trackId": "6vqmpTineKzSlk75E7nrHf"
+      },
+      "elementId": "item5726",
+      "href": "https://everynoise.com/engenremap-kentuckymountainfolk.html"
+    }
   ]
 }

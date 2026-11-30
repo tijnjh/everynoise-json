@@ -15,9 +15,44 @@
   },
   "elementId": "item139",
   "href": "https://everynoise.com/artistprofile.html?id=2VqncvDu8kVc7y3wGSIf95",
-  "id": "2VqncvDu8kVc7y3wGSIf95",
+  "spotifyId": "2VqncvDu8kVc7y3wGSIf95",
+  "itunesId": null,
   "genres": [
-    "rosary",
-    "classicfemaleblues"
+    {
+      "genreName": "rosary",
+      "positioning": {
+        "top": 17154,
+        "left": 360
+      },
+      "style": {
+        "color": "#48a429",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3d4f25b0ca079e5cd255e0baa260214f76d7c444",
+        "title": "e.g. Michael Joncas \"Take and Eat\"",
+        "trackId": "2mOqngA1suSp5CHIHVlMLK"
+      },
+      "elementId": "item2867",
+      "href": "https://everynoise.com/engenremap-rosary.html"
+    },
+    {
+      "genreName": "classic female blues",
+      "positioning": {
+        "top": 21070,
+        "left": 1032
+      },
+      "style": {
+        "color": "#3e931f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7154d93cee9eac243adb8d3d88ff691e77d5694f",
+        "title": "e.g. Eva Taylor \"Baby Won't You Please Come Home?\"",
+        "trackId": "72eLmAkk1xoJPYnvId5NtN"
+      },
+      "elementId": "item5613",
+      "href": "https://everynoise.com/engenremap-classicfemaleblues.html"
+    }
   ]
 }

@@ -15,10 +15,62 @@
   },
   "elementId": "item16",
   "href": "https://everynoise.com/artistprofile.html?id=4QcckAsRkgRCIu1X0ZvOFJ",
-  "id": "4QcckAsRkgRCIu1X0ZvOFJ",
+  "spotifyId": "4QcckAsRkgRCIu1X0ZvOFJ",
+  "itunesId": 219688807,
   "genres": [
-    "puirtabeul",
-    "irishneotraditional",
-    "irishgaelicfolk"
+    {
+      "genreName": "puirt-a-beul",
+      "positioning": {
+        "top": 19813,
+        "left": 454
+      },
+      "style": {
+        "color": "#359f5b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/42a516399566108ad171ad976d79276664dcc089",
+        "title": "e.g. Julie Fowlis \"Puirt-À-Beul Set: Ribinnean Riomhach\"",
+        "trackId": "1VVuBjxH9MlkFxCla6qAua"
+      },
+      "elementId": "item2117",
+      "href": "https://everynoise.com/engenremap-puirtabeul.html"
+    },
+    {
+      "genreName": "irish neo-traditional",
+      "positioning": {
+        "top": 15605,
+        "left": 515
+      },
+      "style": {
+        "color": "#6fa133",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8ad55243f9e4abf6ef40d7574338aa7b8e42c86a",
+        "title": "e.g. Téada \"Ríl Liatroma / The Green Cockade / The Mourne Mountains\"",
+        "trackId": "30vvDys9XzFytCWmQw2kO1"
+      },
+      "elementId": "item3538",
+      "href": "https://everynoise.com/engenremap-irishneotraditional.html"
+    },
+    {
+      "genreName": "irish gaelic folk",
+      "positioning": {
+        "top": 20076,
+        "left": 596
+      },
+      "style": {
+        "color": "#30aa14",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d74feb31613d349a2d999872c3d72093f25f0d3e",
+        "title": "e.g. Lasairfhíona \"Casadh an tSugáin\"",
+        "trackId": "0HUZZ85rABWgjYTz3XxDwG"
+      },
+      "elementId": "item5577",
+      "href": "https://everynoise.com/engenremap-irishgaelicfolk.html"
+    }
   ]
 }

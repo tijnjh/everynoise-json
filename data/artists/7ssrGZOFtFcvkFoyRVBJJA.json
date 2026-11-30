@@ -15,9 +15,44 @@
   },
   "elementId": "item100",
   "href": "https://everynoise.com/artistprofile.html?id=7ssrGZOFtFcvkFoyRVBJJA",
-  "id": "7ssrGZOFtFcvkFoyRVBJJA",
+  "spotifyId": "7ssrGZOFtFcvkFoyRVBJJA",
+  "itunesId": null,
   "genres": [
-    "australiandance",
-    "nuskoolbreaks"
+    {
+      "genreName": "australian dance",
+      "positioning": {
+        "top": 2762,
+        "left": 839
+      },
+      "style": {
+        "color": "#bf803a",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0a867948616af8b4ac128bcf2010f03a3bdbdaba",
+        "title": "e.g. The Presets \"My People\"",
+        "trackId": "6EibHPCIskXUCnGwVB9zNC"
+      },
+      "elementId": "item251",
+      "href": "https://everynoise.com/engenremap-australiandance.html"
+    },
+    {
+      "genreName": "nu skool breaks",
+      "positioning": {
+        "top": 1552,
+        "left": 1025
+      },
+      "style": {
+        "color": "#c87d89",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/49f2b61c782d6d3113e924ae6f39d2856cca6af9",
+        "title": "e.g. Freq Nasty \"Fresh\"",
+        "trackId": "2v2hQ1JsdevrwCPjwTpNEf"
+      },
+      "elementId": "item2725",
+      "href": "https://everynoise.com/engenremap-nuskoolbreaks.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item90",
   "href": "https://everynoise.com/artistprofile.html?id=3CGLLDfrPjF2FJ8HDCKMMv",
-  "id": "3CGLLDfrPjF2FJ8HDCKMMv",
+  "spotifyId": "3CGLLDfrPjF2FJ8HDCKMMv",
+  "itunesId": null,
   "genres": [
-    "sertanejo",
-    "sertanejopop"
+    {
+      "genreName": "sertanejo",
+      "positioning": {
+        "top": 9856,
+        "left": 808
+      },
+      "style": {
+        "color": "#b38800",
+        "fontSize": "117%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d7a71a211a5adbb009cb3d11c22c26d7b35e692c",
+        "title": "e.g. Rionegro & Solimões \"Chorando e Dançando\"",
+        "trackId": "1mxb4yfN6fSwWFYhkMHTMg"
+      },
+      "elementId": "item46",
+      "href": "https://everynoise.com/engenremap-sertanejo.html"
+    },
+    {
+      "genreName": "sertanejo pop",
+      "positioning": {
+        "top": 8728,
+        "left": 834
+      },
+      "style": {
+        "color": "#c28501",
+        "fontSize": "111%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4cfaf79de15d0de9728980520e3fc1e80f486d5c",
+        "title": "e.g. Gustavo Moura & Rafael \"Digitando\"",
+        "trackId": "3MfyQPVkRPwfdPwSgYAtKz"
+      },
+      "elementId": "item131",
+      "href": "https://everynoise.com/engenremap-sertanejopop.html"
+    }
   ]
 }

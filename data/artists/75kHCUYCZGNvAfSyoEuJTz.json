@@ -15,9 +15,44 @@
   },
   "elementId": "item104",
   "href": "https://everynoise.com/artistprofile.html?id=75kHCUYCZGNvAfSyoEuJTz",
-  "id": "75kHCUYCZGNvAfSyoEuJTz",
+  "spotifyId": "75kHCUYCZGNvAfSyoEuJTz",
+  "itunesId": null,
   "genres": [
-    "adultstandards",
-    "lounge"
+    {
+      "genreName": "adult standards",
+      "positioning": {
+        "top": 18832,
+        "left": 700
+      },
+      "style": {
+        "color": "#508f1b",
+        "fontSize": "112%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5d608551226ae776c0f90d719b0efc6486368b7b",
+        "title": "e.g. Perry Como \"Papa Loves Mambo\"",
+        "trackId": "62eAoNfrrS84177LOzJMQx"
+      },
+      "elementId": "item106",
+      "href": "https://everynoise.com/engenremap-adultstandards.html"
+    },
+    {
+      "genreName": "lounge",
+      "positioning": {
+        "top": 19345,
+        "left": 630
+      },
+      "style": {
+        "color": "#489122",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6f8162900d7dada097b6bbff356b85640655488c",
+        "title": "e.g. Arthur Lyman \"Yellow Bird\"",
+        "trackId": "5MsuoXYls2KeWfqo2JVvV6"
+      },
+      "elementId": "item221",
+      "href": "https://everynoise.com/engenremap-lounge.html"
+    }
   ]
 }

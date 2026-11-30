@@ -15,9 +15,44 @@
   },
   "elementId": "item81",
   "href": "https://everynoise.com/artistprofile.html?id=3NC9z86LKq4XWgrkpGcgJy",
-  "id": "3NC9z86LKq4XWgrkpGcgJy",
+  "spotifyId": "3NC9z86LKq4XWgrkpGcgJy",
+  "itunesId": null,
   "genres": [
-    "modernindiefolk",
-    "dcindie"
+    {
+      "genreName": "modern indie folk",
+      "positioning": {
+        "top": 14230,
+        "left": 524
+      },
+      "style": {
+        "color": "#629e21",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/de247d6a288e409fff316cee6decbaf365e59d8d",
+        "title": "e.g. Freyr \"I'm Here\"",
+        "trackId": "24K00f6YA2ZI4CH3iVc41o"
+      },
+      "elementId": "item491",
+      "href": "https://everynoise.com/engenremap-modernindiefolk.html"
+    },
+    {
+      "genreName": "dc indie",
+      "positioning": {
+        "top": 9414,
+        "left": 510
+      },
+      "style": {
+        "color": "#a1823b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3578ab431ddc25c4337a19d49a6e26711b8413f8",
+        "title": "e.g. Oh He Dead \"Is It My Love\"",
+        "trackId": "3GEpeE6Y70ttI1nzFpoVFV"
+      },
+      "elementId": "item3662",
+      "href": "https://everynoise.com/engenremap-dcindie.html"
+    }
   ]
 }

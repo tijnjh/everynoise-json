@@ -15,9 +15,44 @@
   },
   "elementId": "item32",
   "href": "https://everynoise.com/artistprofile.html?id=4NlVFd1K2l7eDURUGjXxde",
-  "id": "4NlVFd1K2l7eDURUGjXxde",
+  "spotifyId": "4NlVFd1K2l7eDURUGjXxde",
+  "itunesId": null,
   "genres": [
-    "irishrock",
-    "irishcountry"
+    {
+      "genreName": "irish rock",
+      "positioning": {
+        "top": 10337,
+        "left": 449
+      },
+      "style": {
+        "color": "#9b841a",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c544ab744cbf6ac2d9bde244e45b224072620b8c",
+        "title": "e.g. Bell X1 \"The Great Defector\"",
+        "trackId": "5r1y7XYDcTtDLJHzFgODOu"
+      },
+      "elementId": "item370",
+      "href": "https://everynoise.com/engenremap-irishrock.html"
+    },
+    {
+      "genreName": "irish country",
+      "positioning": {
+        "top": 14008,
+        "left": 544
+      },
+      "style": {
+        "color": "#719607",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/14aeaa05b0945e28c00e5f2ab69b7105b12aee82",
+        "title": "e.g. Larry Cunningham \"Lovely Leitrim\"",
+        "trackId": "2lxb1d7m3AnaJWlTKtPaPM"
+      },
+      "elementId": "item1931",
+      "href": "https://everynoise.com/engenremap-irishcountry.html"
+    }
   ]
 }

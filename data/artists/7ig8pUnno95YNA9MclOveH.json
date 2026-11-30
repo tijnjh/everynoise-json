@@ -15,9 +15,44 @@
   },
   "elementId": "item22",
   "href": "https://everynoise.com/artistprofile.html?id=7ig8pUnno95YNA9MclOveH",
-  "id": "7ig8pUnno95YNA9MclOveH",
+  "spotifyId": "7ig8pUnno95YNA9MclOveH",
+  "itunesId": null,
   "genres": [
-    "stonermetal",
-    "swedishalternativerock"
+    {
+      "genreName": "stoner metal",
+      "positioning": {
+        "top": 11173,
+        "left": 234
+      },
+      "style": {
+        "color": "#c36963",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6e603f4447af04fd67c4bd91a72ab39118f8f2fb",
+        "title": "e.g. Goatsnake \"Innocent\"",
+        "trackId": "3fzDxRXvN39hxFyGosiUiT"
+      },
+      "elementId": "item859",
+      "href": "https://everynoise.com/engenremap-stonermetal.html"
+    },
+    {
+      "genreName": "swedish alternative rock",
+      "positioning": {
+        "top": 4296,
+        "left": 350
+      },
+      "style": {
+        "color": "#ce6c1f",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9d470db3b0782d8eda2db032b2a25996d0c1b4e7",
+        "title": "e.g. Takida \"Master\"",
+        "trackId": "53MixI5NFdw2HyRpgwsoGB"
+      },
+      "elementId": "item945",
+      "href": "https://everynoise.com/engenremap-swedishalternativerock.html"
+    }
   ]
 }

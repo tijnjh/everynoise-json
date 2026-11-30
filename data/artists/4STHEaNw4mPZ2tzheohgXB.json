@@ -15,10 +15,62 @@
   },
   "elementId": "item80",
   "href": "https://everynoise.com/artistprofile.html?id=4STHEaNw4mPZ2tzheohgXB",
-  "id": "4STHEaNw4mPZ2tzheohgXB",
+  "spotifyId": "4STHEaNw4mPZ2tzheohgXB",
+  "itunesId": null,
   "genres": [
-    "rock",
-    "classicrock",
-    "mellowgold"
+    {
+      "genreName": "rock",
+      "positioning": {
+        "top": 11552,
+        "left": 563
+      },
+      "style": {
+        "color": "#ac7119",
+        "fontSize": "141%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c5efbed38649f0676181dc6bb6e3c8644925726e",
+        "title": "e.g. Black Sabbath \"Paranoid - 2012 - Remaster\"",
+        "trackId": "1Y373MqadDRtclJNdnUXVc"
+      },
+      "elementId": "item3",
+      "href": "https://everynoise.com/engenremap-rock.html"
+    },
+    {
+      "genreName": "classic rock",
+      "positioning": {
+        "top": 13282,
+        "left": 646
+      },
+      "style": {
+        "color": "#9a7917",
+        "fontSize": "125%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6c1f5377ae30c65577835dce021c23bcf198591f",
+        "title": "e.g. Steppenwolf \"Born To Be Wild\"",
+        "trackId": "63OFKbMaZSDZ4wtesuuq6f"
+      },
+      "elementId": "item14",
+      "href": "https://everynoise.com/engenremap-classicrock.html"
+    },
+    {
+      "genreName": "mellow gold",
+      "positioning": {
+        "top": 12672,
+        "left": 621
+      },
+      "style": {
+        "color": "#8e820e",
+        "fontSize": "119%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/64de489763e2f6f83f1ea86152f322656fc494b6",
+        "title": "e.g. Carly Simon \"You're So Vain\"",
+        "trackId": "2DnJjbjNTV9Nd5NOa1KGba"
+      },
+      "elementId": "item32",
+      "href": "https://everynoise.com/engenremap-mellowgold.html"
+    }
   ]
 }

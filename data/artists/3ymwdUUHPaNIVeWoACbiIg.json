@@ -15,9 +15,44 @@
   },
   "elementId": "item35",
   "href": "https://everynoise.com/artistprofile.html?id=3ymwdUUHPaNIVeWoACbiIg",
-  "id": "3ymwdUUHPaNIVeWoACbiIg",
+  "spotifyId": "3ymwdUUHPaNIVeWoACbiIg",
+  "itunesId": null,
   "genres": [
-    "cyberpunk",
-    "darksynth"
+    {
+      "genreName": "cyberpunk",
+      "positioning": {
+        "top": 3828,
+        "left": 447
+      },
+      "style": {
+        "color": "#b87788",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c580b6ee1692073de238ff753c2cb81fe23b2ea6",
+        "title": "e.g. Street Cleaner \"Nightlife\"",
+        "trackId": "3eOnpUxxM5FjSETY4fWXhd"
+      },
+      "elementId": "item1125",
+      "href": "https://everynoise.com/engenremap-cyberpunk.html"
+    },
+    {
+      "genreName": "darksynth",
+      "positioning": {
+        "top": 2542,
+        "left": 452
+      },
+      "style": {
+        "color": "#c487ad",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/236742fcdd7d3cb6c7c837e59961a1af7863579c",
+        "title": "e.g. Shredder 1984 \"Resistance\"",
+        "trackId": "686Fx44fjUILYqlWtS7hkx"
+      },
+      "elementId": "item1831",
+      "href": "https://everynoise.com/engenremap-darksynth.html"
+    }
   ]
 }

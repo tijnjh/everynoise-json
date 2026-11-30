@@ -15,9 +15,44 @@
   },
   "elementId": "item80",
   "href": "https://everynoise.com/artistprofile.html?id=3ilCotvfDdmNlFswgfamMq",
-  "id": "3ilCotvfDdmNlFswgfamMq",
+  "spotifyId": "3ilCotvfDdmNlFswgfamMq",
+  "itunesId": null,
   "genres": [
-    "praise",
-    "contemporarygospel"
+    {
+      "genreName": "praise",
+      "positioning": {
+        "top": 12166,
+        "left": 583
+      },
+      "style": {
+        "color": "#9e7706",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ae8788fe65bc04caca143ed80ee65d7f1ad188e1",
+        "title": "e.g. Judith Christie McAllister \"Like The Dew\"",
+        "trackId": "1cR5wh3u2mfqubVya2sjnr"
+      },
+      "elementId": "item2101",
+      "href": "https://everynoise.com/engenremap-praise.html"
+    },
+    {
+      "genreName": "contemporary gospel",
+      "positioning": {
+        "top": 11722,
+        "left": 670
+      },
+      "style": {
+        "color": "#9f7b04",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0d6c8b175b99096ee6ce3033f3fa2323d80dde53",
+        "title": "e.g. Maurice Yancey and One Accord \"It’s in the House\"",
+        "trackId": "1KBs0dXMhEz0CVQASyZbmG"
+      },
+      "elementId": "item2662",
+      "href": "https://everynoise.com/engenremap-contemporarygospel.html"
+    }
   ]
 }

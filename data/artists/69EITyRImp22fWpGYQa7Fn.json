@@ -15,9 +15,44 @@
   },
   "elementId": "item16",
   "href": "https://everynoise.com/artistprofile.html?id=69EITyRImp22fWpGYQa7Fn",
-  "id": "69EITyRImp22fWpGYQa7Fn",
+  "spotifyId": "69EITyRImp22fWpGYQa7Fn",
+  "itunesId": null,
   "genres": [
-    "britpoprevival",
-    "leedsindie"
+    {
+      "genreName": "britpop revival",
+      "positioning": {
+        "top": 4997,
+        "left": 268
+      },
+      "style": {
+        "color": "#c3770d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/81e541db1645ca53878db677ea38c879e5b5ec0d",
+        "title": "e.g. Columbia \"This Life\"",
+        "trackId": "0QCL2h2EK22VHJDzE7O1Qk"
+      },
+      "elementId": "item2221",
+      "href": "https://everynoise.com/engenremap-britpoprevival.html"
+    },
+    {
+      "genreName": "leeds indie",
+      "positioning": {
+        "top": 7473,
+        "left": 384
+      },
+      "style": {
+        "color": "#b47729",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0103882f91e6c262afc9390a89ab818c8ad80665",
+        "title": "e.g. Green Gardens \"Bellyful\"",
+        "trackId": "0mxHdHfDDqxqKisOaAtR1v"
+      },
+      "elementId": "item3290",
+      "href": "https://everynoise.com/engenremap-leedsindie.html"
+    }
   ]
 }

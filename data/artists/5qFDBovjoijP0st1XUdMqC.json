@@ -15,10 +15,62 @@
   },
   "elementId": "item125",
   "href": "https://everynoise.com/artistprofile.html?id=5qFDBovjoijP0st1XUdMqC",
-  "id": "5qFDBovjoijP0st1XUdMqC",
+  "spotifyId": "5qFDBovjoijP0st1XUdMqC",
+  "itunesId": 265778374,
   "genres": [
-    "instrumentalrock",
-    "progressivejazzfusion",
-    "jazzmetal"
+    {
+      "genreName": "instrumental rock",
+      "positioning": {
+        "top": 11343,
+        "left": 404
+      },
+      "style": {
+        "color": "#ae7085",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/76e8776be2f4c4f3352fa7bb091b25271746aa04",
+        "title": "e.g. Tony MacAlpine \"Chrome Castles\"",
+        "trackId": "38DzeSvpFtWlBVleELTTKp"
+      },
+      "elementId": "item1002",
+      "href": "https://everynoise.com/engenremap-instrumentalrock.html"
+    },
+    {
+      "genreName": "progressive jazz fusion",
+      "positioning": {
+        "top": 11771,
+        "left": 510
+      },
+      "style": {
+        "color": "#a08293",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/29fb3d8c3ee92eb0550b8d14101c6375ee96cf80",
+        "title": "e.g. Mestís \"Gentle Giant\"",
+        "trackId": "3KUzngWbwJ5a38toqxM1HY"
+      },
+      "elementId": "item1996",
+      "href": "https://everynoise.com/engenremap-progressivejazzfusion.html"
+    },
+    {
+      "genreName": "jazz metal",
+      "positioning": {
+        "top": 10428,
+        "left": 308
+      },
+      "style": {
+        "color": "#b46a78",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/17523d7babdd6a3defa13c8dac2408d2a35fbe09",
+        "title": "e.g. Exivious \"Entrust\"",
+        "trackId": "4bieJtAzd1p1GaDgYTjNUJ"
+      },
+      "elementId": "item3171",
+      "href": "https://everynoise.com/engenremap-jazzmetal.html"
+    }
   ]
 }

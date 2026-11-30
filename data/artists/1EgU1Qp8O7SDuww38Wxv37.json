@@ -15,9 +15,44 @@
   },
   "elementId": "item63",
   "href": "https://everynoise.com/artistprofile.html?id=1EgU1Qp8O7SDuww38Wxv37",
-  "id": "1EgU1Qp8O7SDuww38Wxv37",
+  "spotifyId": "1EgU1Qp8O7SDuww38Wxv37",
+  "itunesId": null,
   "genres": [
-    "tennesseemetal",
-    "christiandeathmetal"
+    {
+      "genreName": "tennessee metal",
+      "positioning": {
+        "top": 9267,
+        "left": 196
+      },
+      "style": {
+        "color": "#d55366",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/377266d426c3911b03f7767b73cb7b8c1a387429",
+        "title": "e.g. Whitechapel \"The Saw Is the Law\"",
+        "trackId": "6rLEeo9rNT87t2xHry8xUl"
+      },
+      "elementId": "item3474",
+      "href": "https://everynoise.com/engenremap-tennesseemetal.html"
+    },
+    {
+      "genreName": "christian death metal",
+      "positioning": {
+        "top": 6778,
+        "left": 194
+      },
+      "style": {
+        "color": "#e04e6e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ca2db464ebebd2d73bcb24e18330e7c5d7ef4053",
+        "title": "e.g. Consuming Fire \"Eradicate the Enemy\"",
+        "trackId": "5HYaDNbk8qi0RB72p94SEd"
+      },
+      "elementId": "item5429",
+      "href": "https://everynoise.com/engenremap-christiandeathmetal.html"
+    }
   ]
 }

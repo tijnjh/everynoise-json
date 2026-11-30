@@ -15,9 +15,44 @@
   },
   "elementId": "item12",
   "href": "https://everynoise.com/artistprofile.html?id=5Um9iF4JwwEyx5K5TW4uE8",
-  "id": "5Um9iF4JwwEyx5K5TW4uE8",
+  "spotifyId": "5Um9iF4JwwEyx5K5TW4uE8",
+  "itunesId": 963483867,
   "genres": [
-    "russianelectronic",
-    "ambienthouse"
+    {
+      "genreName": "russian electronic",
+      "positioning": {
+        "top": 3669,
+        "left": 925
+      },
+      "style": {
+        "color": "#a28fa0",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b7fc7032677a6676ac9a1b973bc2fd2a13269521",
+        "title": "e.g. Mujuice \"Юность\"",
+        "trackId": "2Aa9HGLRhBjgIywnAkiPaE"
+      },
+      "elementId": "item1505",
+      "href": "https://everynoise.com/engenremap-russianelectronic.html"
+    },
+    {
+      "genreName": "ambient house",
+      "positioning": {
+        "top": 6409,
+        "left": 744
+      },
+      "style": {
+        "color": "#8a8fb8",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d3896a118586c5d07e0ccc4d7dd13ef4574ca3c7",
+        "title": "e.g. Khotin \"Shopping List\"",
+        "trackId": "5au7mQ99uiktcyvEYTaCsc"
+      },
+      "elementId": "item2149",
+      "href": "https://everynoise.com/engenremap-ambienthouse.html"
+    }
   ]
 }

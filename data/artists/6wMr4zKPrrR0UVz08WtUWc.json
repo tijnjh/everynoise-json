@@ -15,10 +15,62 @@
   },
   "elementId": "item1",
   "href": "https://everynoise.com/artistprofile.html?id=6wMr4zKPrrR0UVz08WtUWc",
-  "id": "6wMr4zKPrrR0UVz08WtUWc",
+  "spotifyId": "6wMr4zKPrrR0UVz08WtUWc",
+  "itunesId": null,
   "genres": [
-    "southafricanpop",
-    "southafricanhouse",
-    "southafricanpopdance"
+    {
+      "genreName": "south african pop",
+      "positioning": {
+        "top": 5039,
+        "left": 885
+      },
+      "style": {
+        "color": "#a78919",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/884131fad4e1d50eb18cff395a00fec3dfea9c94",
+        "title": "e.g. Shekhinah \"Suited\"",
+        "trackId": "1ANr6ZNtwd8klYxYdXLR7t"
+      },
+      "elementId": "item979",
+      "href": "https://everynoise.com/engenremap-southafricanpop.html"
+    },
+    {
+      "genreName": "south african house",
+      "positioning": {
+        "top": 1416,
+        "left": 1242
+      },
+      "style": {
+        "color": "#a39474",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e121527bcf05ca7c6cb60f8c8cff8ec20d4d211f",
+        "title": "e.g. House Victimz \"Amen for 8 years prayer\"",
+        "trackId": "0ftA73FDoU70sss4OWaK5c"
+      },
+      "elementId": "item1517",
+      "href": "https://everynoise.com/engenremap-southafricanhouse.html"
+    },
+    {
+      "genreName": "south african pop dance",
+      "positioning": {
+        "top": 3037,
+        "left": 998
+      },
+      "style": {
+        "color": "#aa8d2f",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b738fdbb2bae3d0820f4c62ce4eaf6db91e2ec24",
+        "title": "e.g. Euphonik \"Don't Wanna Be (Your Friend)\"",
+        "trackId": "1VN42HeOD624v0M92a4XvI"
+      },
+      "elementId": "item2022",
+      "href": "https://everynoise.com/engenremap-southafricanpopdance.html"
+    }
   ]
 }

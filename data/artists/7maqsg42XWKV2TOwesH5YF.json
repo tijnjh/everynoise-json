@@ -15,10 +15,62 @@
   },
   "elementId": "item52",
   "href": "https://everynoise.com/artistprofile.html?id=7maqsg42XWKV2TOwesH5YF",
-  "id": "7maqsg42XWKV2TOwesH5YF",
+  "spotifyId": "7maqsg42XWKV2TOwesH5YF",
+  "itunesId": null,
   "genres": [
-    "orchestralsoundtrack",
-    "videogamemusic",
-    "indiegamesoundtrack"
+    {
+      "genreName": "orchestral soundtrack",
+      "positioning": {
+        "top": 17224,
+        "left": 247
+      },
+      "style": {
+        "color": "#3f9bbd",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e8ec3e571c1898f6959896f0e081d8e4e7108dc7",
+        "title": "e.g. John Powell \"Test Drive - From How To Train Your Dragon Music From The Motion Picture\"",
+        "trackId": "2QTDuJIGKUjR7E2Q6KupIh"
+      },
+      "elementId": "item215",
+      "href": "https://everynoise.com/engenremap-orchestralsoundtrack.html"
+    },
+    {
+      "genreName": "video game music",
+      "positioning": {
+        "top": 12423,
+        "left": 272
+      },
+      "style": {
+        "color": "#5f91c7",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2ee4bde1aba818882e17f66eab4f158b463faaff",
+        "title": "e.g. Inon Zur \"Fallout 4 Main Theme\"",
+        "trackId": "11wKe8bZjcb3npZX6aAcXi"
+      },
+      "elementId": "item410",
+      "href": "https://everynoise.com/engenremap-videogamemusic.html"
+    },
+    {
+      "genreName": "indie game soundtrack",
+      "positioning": {
+        "top": 11944,
+        "left": 501
+      },
+      "style": {
+        "color": "#7494b8",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7701d44676c6db61592724db261d3be3cdb5b4c9",
+        "title": "e.g. Ben Prunty \"Open a Breach\"",
+        "trackId": "1QygXYhg0VVbSSCIJUTWvU"
+      },
+      "elementId": "item805",
+      "href": "https://everynoise.com/engenremap-indiegamesoundtrack.html"
+    }
   ]
 }

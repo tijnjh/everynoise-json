@@ -15,10 +15,62 @@
   },
   "elementId": "item5",
   "href": "https://everynoise.com/artistprofile.html?id=3cR4rhS2hBWqI7rJEBacvN",
-  "id": "3cR4rhS2hBWqI7rJEBacvN",
+  "spotifyId": "3cR4rhS2hBWqI7rJEBacvN",
+  "itunesId": null,
   "genres": [
-    "vocaljazz",
-    "broadway",
-    "showtunes"
+    {
+      "genreName": "vocal jazz",
+      "positioning": {
+        "top": 19562,
+        "left": 795
+      },
+      "style": {
+        "color": "#4b912d",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7a59310caa3447875d61882e5d5eda6ce150018c",
+        "title": "e.g. Dinah Washington \"What A Diff'rence A Day Made\"",
+        "trackId": "66iKqUazBbTlAEjcZrpDkD"
+      },
+      "elementId": "item150",
+      "href": "https://everynoise.com/engenremap-vocaljazz.html"
+    },
+    {
+      "genreName": "broadway",
+      "positioning": {
+        "top": 18218,
+        "left": 521
+      },
+      "style": {
+        "color": "#50942c",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/63d19d7e59df5f8e35e75f433d4d0f58c451dfd5",
+        "title": "e.g. Christian Borle \"Hard to Be the Bard\"",
+        "trackId": "7MV1c2eclBShziAJRf3Q0Q"
+      },
+      "elementId": "item405",
+      "href": "https://everynoise.com/engenremap-broadway.html"
+    },
+    {
+      "genreName": "show tunes",
+      "positioning": {
+        "top": 16435,
+        "left": 615
+      },
+      "style": {
+        "color": "#64920a",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3f07e5f8f3cf26552ae0fd452ace3ebf63697c31",
+        "title": "e.g. Jonathan Groff \"You'll Be Back\"",
+        "trackId": "6OG1S805gIrH5nAQbEOPY3"
+      },
+      "elementId": "item413",
+      "href": "https://everynoise.com/engenremap-showtunes.html"
+    }
   ]
 }

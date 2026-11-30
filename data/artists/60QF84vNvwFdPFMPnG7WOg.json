@@ -15,9 +15,44 @@
   },
   "elementId": "item57",
   "href": "https://everynoise.com/artistprofile.html?id=60QF84vNvwFdPFMPnG7WOg",
-  "id": "60QF84vNvwFdPFMPnG7WOg",
+  "spotifyId": "60QF84vNvwFdPFMPnG7WOg",
+  "itunesId": null,
   "genres": [
-    "arabicjazz",
-    "experimentalbigband"
+    {
+      "genreName": "arabic jazz",
+      "positioning": {
+        "top": 15705,
+        "left": 726
+      },
+      "style": {
+        "color": "#659889",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f26de524a21fdbb7fb75ad7f86f3194268bc10ea",
+        "title": "e.g. Le Trio Joubran \"Masâr\"",
+        "trackId": "5FU96SFEwMyiKnLsPhoNuh"
+      },
+      "elementId": "item2699",
+      "href": "https://everynoise.com/engenremap-arabicjazz.html"
+    },
+    {
+      "genreName": "experimental big band",
+      "positioning": {
+        "top": 16306,
+        "left": 542
+      },
+      "style": {
+        "color": "#6e7f64",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3856a5586aa102a540d14b5657f526e367d59f34",
+        "title": "e.g. Fire! Orchestra \"ECHOES: Forest without shadows\"",
+        "trackId": "0EnDCl05LSKGmvgRhXh7Y9"
+      },
+      "elementId": "item5776",
+      "href": "https://everynoise.com/engenremap-experimentalbigband.html"
+    }
   ]
 }

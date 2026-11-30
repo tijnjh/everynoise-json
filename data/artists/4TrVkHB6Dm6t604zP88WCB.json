@@ -15,9 +15,44 @@
   },
   "elementId": "item7",
   "href": "https://everynoise.com/artistprofile.html?id=4TrVkHB6Dm6t604zP88WCB",
-  "id": "4TrVkHB6Dm6t604zP88WCB",
+  "spotifyId": "4TrVkHB6Dm6t604zP88WCB",
+  "itunesId": null,
   "genres": [
-    "rusynfolk",
-    "polishfolk"
+    {
+      "genreName": "rusyn folk",
+      "positioning": {
+        "top": 14093,
+        "left": 604
+      },
+      "style": {
+        "color": "#799423",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/741fa06f73597754e7e064ae7a418b1553f7cbe2",
+        "title": "e.g. FS Hornád \"Mila moja, jaka śi - Jag ja išla - Tedi śi me mila (Parchovany)\"",
+        "trackId": "1o9A2r1GMJG4GbWW9eNhCa"
+      },
+      "elementId": "item3983",
+      "href": "https://everynoise.com/engenremap-rusynfolk.html"
+    },
+    {
+      "genreName": "polish folk",
+      "positioning": {
+        "top": 14636,
+        "left": 596
+      },
+      "style": {
+        "color": "#74961f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2e7e6958864f58b80f68c5599056b5ad2d04e99d",
+        "title": "e.g. Kapela Maliszów \"Zielona Lipka\"",
+        "trackId": "1P1ZLkgmzrIeXEnHsKHRVG"
+      },
+      "elementId": "item4442",
+      "href": "https://everynoise.com/engenremap-polishfolk.html"
+    }
   ]
 }

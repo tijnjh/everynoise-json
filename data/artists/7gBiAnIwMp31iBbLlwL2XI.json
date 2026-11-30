@@ -15,9 +15,44 @@
   },
   "elementId": "item179",
   "href": "https://everynoise.com/artistprofile.html?id=7gBiAnIwMp31iBbLlwL2XI",
-  "id": "7gBiAnIwMp31iBbLlwL2XI",
+  "spotifyId": "7gBiAnIwMp31iBbLlwL2XI",
+  "itunesId": null,
   "genres": [
-    "musicainfantil",
-    "musicaparacriancas"
+    {
+      "genreName": "musica infantil",
+      "positioning": {
+        "top": 13628,
+        "left": 986
+      },
+      "style": {
+        "color": "#6b983c",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/34c790c311d996597600794613d39148c8e7d90c",
+        "title": "e.g. Grandes Pequeninos \"Xixi, Cocô e Pum\"",
+        "trackId": "082aX9jXVG10mkWfpWIGtz"
+      },
+      "elementId": "item664",
+      "href": "https://everynoise.com/engenremap-musicainfantil.html"
+    },
+    {
+      "genreName": "musica para criancas",
+      "positioning": {
+        "top": 13969,
+        "left": 984
+      },
+      "style": {
+        "color": "#70930b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c80e270345014f40cc935dc443449cdbe1aa7122",
+        "title": "e.g. Emcantar \"Boneca de Lata\"",
+        "trackId": "3bRMy21Ins6yEY77cRtdBd"
+      },
+      "elementId": "item3021",
+      "href": "https://everynoise.com/engenremap-musicaparacriancas.html"
+    }
   ]
 }

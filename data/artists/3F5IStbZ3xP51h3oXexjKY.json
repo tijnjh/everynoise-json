@@ -15,9 +15,44 @@
   },
   "elementId": "item113",
   "href": "https://everynoise.com/artistprofile.html?id=3F5IStbZ3xP51h3oXexjKY",
-  "id": "3F5IStbZ3xP51h3oXexjKY",
+  "spotifyId": "3F5IStbZ3xP51h3oXexjKY",
+  "itunesId": null,
   "genres": [
-    "floathouse",
-    "romanianelectronic"
+    {
+      "genreName": "float house",
+      "positioning": {
+        "top": 1768,
+        "left": 1148
+      },
+      "style": {
+        "color": "#ab8ebd",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/aee38fd9392fa212568de86985c235b28dc6e4e0",
+        "title": "e.g. Lauer \"Make It Stay (Gerd Janson Remix)\"",
+        "trackId": "3CDcPx2e1fWeZpLMmkMCdf"
+      },
+      "elementId": "item957",
+      "href": "https://everynoise.com/engenremap-floathouse.html"
+    },
+    {
+      "genreName": "romanian electronic",
+      "positioning": {
+        "top": 877,
+        "left": 1349
+      },
+      "style": {
+        "color": "#b38ca9",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/421c9742fc8538159a7e7c699fc522c507d3994b",
+        "title": "e.g. NTFO \"Roots\"",
+        "trackId": "7CxHS2bFQSbcFpypJrNTTQ"
+      },
+      "elementId": "item3614",
+      "href": "https://everynoise.com/engenremap-romanianelectronic.html"
+    }
   ]
 }

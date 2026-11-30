@@ -15,10 +15,62 @@
   },
   "elementId": "item18",
   "href": "https://everynoise.com/artistprofile.html?id=5zGgFXgKAhkegHoFUgNca4",
-  "id": "5zGgFXgKAhkegHoFUgNca4",
+  "spotifyId": "5zGgFXgKAhkegHoFUgNca4",
+  "itunesId": null,
   "genres": [
-    "tunisianpop",
-    "libyanpop",
-    "mezwed"
+    {
+      "genreName": "tunisian pop",
+      "positioning": {
+        "top": 8037,
+        "left": 793
+      },
+      "style": {
+        "color": "#af7e08",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fc6cf3af052c60a113f4ca3cad1e0cf1cde1d239",
+        "title": "e.g. Cheb Bachir \"Sabeba - الصبابة\"",
+        "trackId": "39BsyJeLe68OfBaNHtJBWT"
+      },
+      "elementId": "item3012",
+      "href": "https://everynoise.com/engenremap-tunisianpop.html"
+    },
+    {
+      "genreName": "libyan pop",
+      "positioning": {
+        "top": 9883,
+        "left": 765
+      },
+      "style": {
+        "color": "#ba700e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6d2f8f02769a2e80523656490765b4dc351260d6",
+        "title": "e.g. وليد التلاوي \"اه من جرح الغلاء\"",
+        "trackId": "6TkKNpFrJQeKXNtt9h0ofD"
+      },
+      "elementId": "item4054",
+      "href": "https://everynoise.com/engenremap-libyanpop.html"
+    },
+    {
+      "genreName": "mezwed",
+      "positioning": {
+        "top": 11279,
+        "left": 708
+      },
+      "style": {
+        "color": "#b97102",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/be6af339268ab490bda9b98bd875058cba122b2e",
+        "title": "e.g. Hedi Donia \"Sidi Ali Azzouz\"",
+        "trackId": "0mkN0LjIxhXqooH4NPbAvI"
+      },
+      "elementId": "item4908",
+      "href": "https://everynoise.com/engenremap-mezwed.html"
+    }
   ]
 }

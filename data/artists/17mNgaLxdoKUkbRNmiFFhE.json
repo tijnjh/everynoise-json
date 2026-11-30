@@ -15,9 +15,44 @@
   },
   "elementId": "item2",
   "href": "https://everynoise.com/artistprofile.html?id=17mNgaLxdoKUkbRNmiFFhE",
-  "id": "17mNgaLxdoKUkbRNmiFFhE",
+  "spotifyId": "17mNgaLxdoKUkbRNmiFFhE",
+  "itunesId": null,
   "genres": [
-    "russianshoegaze",
-    "russianemo"
+    {
+      "genreName": "russian shoegaze",
+      "positioning": {
+        "top": 8110,
+        "left": 258
+      },
+      "style": {
+        "color": "#ac7c88",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d4c710dc10714253924ef30c66d989ef235de93a",
+        "title": "e.g. Автоспорт \"Песня о привязанности\"",
+        "trackId": "3hezVtcUqncXSpBbV4dTCQ"
+      },
+      "elementId": "item4255",
+      "href": "https://everynoise.com/engenremap-russianshoegaze.html"
+    },
+    {
+      "genreName": "russian emo",
+      "positioning": {
+        "top": 6260,
+        "left": 348
+      },
+      "style": {
+        "color": "#c57631",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ebc4d169c65b689d7e46308533a1536fb1731ff9",
+        "title": "e.g. Те Дни Прошли \"Московские прятки\"",
+        "trackId": "6da40XpCo56akT3rV3yyyV"
+      },
+      "elementId": "item4597",
+      "href": "https://everynoise.com/engenremap-russianemo.html"
+    }
   ]
 }

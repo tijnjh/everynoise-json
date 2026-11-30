@@ -15,9 +15,44 @@
   },
   "elementId": "item65",
   "href": "https://everynoise.com/artistprofile.html?id=3C58GRgq5hHpYE1EeY0ime",
-  "id": "3C58GRgq5hHpYE1EeY0ime",
+  "spotifyId": "3C58GRgq5hHpYE1EeY0ime",
+  "itunesId": null,
   "genres": [
-    "norwegianrock",
-    "norwegianmetal"
+    {
+      "genreName": "norwegian rock",
+      "positioning": {
+        "top": 9786,
+        "left": 374
+      },
+      "style": {
+        "color": "#b57121",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4259b9ca04625bb3b8dcfb8703b61e13af10a30a",
+        "title": "e.g. Raga Rockers \"Noen å hate\"",
+        "trackId": "7BF9qnpZtRuQ0jxhEL327e"
+      },
+      "elementId": "item1857",
+      "href": "https://everynoise.com/engenremap-norwegianrock.html"
+    },
+    {
+      "genreName": "norwegian metal",
+      "positioning": {
+        "top": 9206,
+        "left": 108
+      },
+      "style": {
+        "color": "#d24e68",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/50bc43cf873d384592b6cfb40ba7b367611d4355",
+        "title": "e.g. Kampfar \"Urkraft\"",
+        "trackId": "43RLF0GrpxKwXwGTg3u5ad"
+      },
+      "elementId": "item1994",
+      "href": "https://everynoise.com/engenremap-norwegianmetal.html"
+    }
   ]
 }

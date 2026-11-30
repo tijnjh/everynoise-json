@@ -15,12 +15,98 @@
   },
   "elementId": "item60",
   "href": "https://everynoise.com/artistprofile.html?id=1WWZAYN8d4n4iwjYALmmKB",
-  "id": "1WWZAYN8d4n4iwjYALmmKB",
+  "spotifyId": "1WWZAYN8d4n4iwjYALmmKB",
+  "itunesId": null,
   "genres": [
-    "orchestra",
-    "classicalperformance",
-    "britishorchestra",
-    "baroqueensemble",
-    "historicallyinformedperformance"
+    {
+      "genreName": "orchestra",
+      "positioning": {
+        "top": 19871,
+        "left": 227
+      },
+      "style": {
+        "color": "#38989f",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a6c28591834f8bc48d9dfb84e07ba3e383a892d5",
+        "title": "e.g. Staatskapelle Dresden \"Tristan und Isolde, WWV 90: Prelude\"",
+        "trackId": "6OY34zgO90pHfk4g54zIHr"
+      },
+      "elementId": "item2177",
+      "href": "https://everynoise.com/engenremap-orchestra.html"
+    },
+    {
+      "genreName": "classical performance",
+      "positioning": {
+        "top": 21596,
+        "left": 362
+      },
+      "style": {
+        "color": "#279a7d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e64ae1b6e789c754036bfd2db6630fe93250b688",
+        "title": "e.g. René Jacobs \"Le Nozze di Figaro, K. 492: Sinfonia\"",
+        "trackId": "4rjnWmrSRqXVkFWdKMG3pV"
+      },
+      "elementId": "item2340",
+      "href": "https://everynoise.com/engenremap-classicalperformance.html"
+    },
+    {
+      "genreName": "british orchestra",
+      "positioning": {
+        "top": 19258,
+        "left": 251
+      },
+      "style": {
+        "color": "#359aa9",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a9328ebab3b3a8e505c7f8c597ce3652fd84d6ac",
+        "title": "e.g. Royal Liverpool Philharmonic Orchestra \"Cavalleria rusticana: Intermezzo\"",
+        "trackId": "6wKkWFhgOPKgiE360T6NNs"
+      },
+      "elementId": "item2877",
+      "href": "https://everynoise.com/engenremap-britishorchestra.html"
+    },
+    {
+      "genreName": "baroque ensemble",
+      "positioning": {
+        "top": 20468,
+        "left": 298
+      },
+      "style": {
+        "color": "#22a65e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/216cf72952910abff24563eb9b30297c4fc88af0",
+        "title": "e.g. Ensemble Zefiro \"Ouverture \"Wassermusik\" in C Major, TWV 55:C3: I. Ouverture\"",
+        "trackId": "1Na10M1YfOgXulc8bVZc3P"
+      },
+      "elementId": "item5298",
+      "href": "https://everynoise.com/engenremap-baroqueensemble.html"
+    },
+    {
+      "genreName": "historically informed performance",
+      "positioning": {
+        "top": 20342,
+        "left": 422
+      },
+      "style": {
+        "color": "#26a157",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bc7e8d7b89a853fcad13e675057855d23a030f49",
+        "title": "e.g. Akademie für Alte Musik Berlin \"Overture (Suite) No. 2 in B Minor, BWV 1067: V. Polonaise - Double\"",
+        "trackId": "0ojI1ZWoFx4F3yCHL1wMW6"
+      },
+      "elementId": "item5546",
+      "href": "https://everynoise.com/engenremap-historicallyinformedperformance.html"
+    }
   ]
 }

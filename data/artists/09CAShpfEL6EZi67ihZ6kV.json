@@ -15,9 +15,44 @@
   },
   "elementId": "item43",
   "href": "https://everynoise.com/artistprofile.html?id=09CAShpfEL6EZi67ihZ6kV",
-  "id": "09CAShpfEL6EZi67ihZ6kV",
+  "spotifyId": "09CAShpfEL6EZi67ihZ6kV",
+  "itunesId": null,
   "genres": [
-    "instrumentalsoul",
-    "traditionalsoul"
+    {
+      "genreName": "instrumental soul",
+      "positioning": {
+        "top": 13875,
+        "left": 988
+      },
+      "style": {
+        "color": "#868790",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0f4a2725eded40c506b85a156addc09dc54a4eef",
+        "title": "e.g. The Meters \"Cissy Strut\"",
+        "trackId": "0WSlOSMLJWoWUpWci9nnRb"
+      },
+      "elementId": "item2163",
+      "href": "https://everynoise.com/engenremap-instrumentalsoul.html"
+    },
+    {
+      "genreName": "traditional soul",
+      "positioning": {
+        "top": 12609,
+        "left": 810
+      },
+      "style": {
+        "color": "#977f19",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b6e7370ef3b795de9580ccadd8a1573ca1a92879",
+        "title": "e.g. Kool Blues \"Can We Try Love Again\"",
+        "trackId": "7lz29t0U7BwhFxiKKTSDwG"
+      },
+      "elementId": "item2950",
+      "href": "https://everynoise.com/engenremap-traditionalsoul.html"
+    }
   ]
 }

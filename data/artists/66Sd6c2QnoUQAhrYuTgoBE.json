@@ -15,9 +15,44 @@
   },
   "elementId": "item56",
   "href": "https://everynoise.com/artistprofile.html?id=66Sd6c2QnoUQAhrYuTgoBE",
-  "id": "66Sd6c2QnoUQAhrYuTgoBE",
+  "spotifyId": "66Sd6c2QnoUQAhrYuTgoBE",
+  "itunesId": null,
   "genres": [
-    "hungarianmetal",
-    "slavicmetal"
+    {
+      "genreName": "hungarian metal",
+      "positioning": {
+        "top": 5418,
+        "left": 298
+      },
+      "style": {
+        "color": "#db5c2e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/838318fff9c8a4480a7acd82f8e2423e0f6e0c1f",
+        "title": "e.g. Akela \"Rockernek Születtem\"",
+        "trackId": "6YmxtlVhu1rP0UZpokq8Bx"
+      },
+      "elementId": "item3500",
+      "href": "https://everynoise.com/engenremap-hungarianmetal.html"
+    },
+    {
+      "genreName": "slavic metal",
+      "positioning": {
+        "top": 7731,
+        "left": 161
+      },
+      "style": {
+        "color": "#cf5c63",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/14e6776d2f00df66ef7598e7f933442f9268f87b",
+        "title": "e.g. SatanaKozel \"Битва\"",
+        "trackId": "5xO2t9YvLFp5Nuty8XkRge"
+      },
+      "elementId": "item3842",
+      "href": "https://everynoise.com/engenremap-slavicmetal.html"
+    }
   ]
 }

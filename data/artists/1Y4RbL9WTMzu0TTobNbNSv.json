@@ -15,9 +15,44 @@
   },
   "elementId": "item177",
   "href": "https://everynoise.com/artistprofile.html?id=1Y4RbL9WTMzu0TTobNbNSv",
-  "id": "1Y4RbL9WTMzu0TTobNbNSv",
+  "spotifyId": "1Y4RbL9WTMzu0TTobNbNSv",
+  "itunesId": null,
   "genres": [
-    "musicamexicana",
-    "tierracaliente"
+    {
+      "genreName": "musica mexicana",
+      "positioning": {
+        "top": 13121,
+        "left": 986
+      },
+      "style": {
+        "color": "#988f04",
+        "fontSize": "126%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/77d607329b195dceb8adc4fac811e2456c5ef410",
+        "title": "e.g. Voz De Mando \"Levantando Polvadera\"",
+        "trackId": "4rQyZTWAh23M9fndTO0TWG"
+      },
+      "elementId": "item12",
+      "href": "https://everynoise.com/engenremap-musicamexicana.html"
+    },
+    {
+      "genreName": "tierra caliente",
+      "positioning": {
+        "top": 13084,
+        "left": 1004
+      },
+      "style": {
+        "color": "#9f8b01",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/acad82fbdc33a8b95632d522619aa4765d7c7e8a",
+        "title": "e.g. Principez De Tuzantla \"La Ultima Copa\"",
+        "trackId": "1ayYCul1JRvWG1AhUzFFGU"
+      },
+      "elementId": "item989",
+      "href": "https://everynoise.com/engenremap-tierracaliente.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item76",
   "href": "https://everynoise.com/artistprofile.html?id=1gxXzfykdtDuod56hPkYyr",
-  "id": "1gxXzfykdtDuod56hPkYyr",
+  "spotifyId": "1gxXzfykdtDuod56hPkYyr",
+  "itunesId": null,
   "genres": [
-    "dancepunk",
-    "britishindierock"
+    {
+      "genreName": "dance-punk",
+      "positioning": {
+        "top": 3565,
+        "left": 639
+      },
+      "style": {
+        "color": "#c17640",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/704b4ddb7afe9346a76723d741b75d5fb41ae10a",
+        "title": "e.g. The Rapture \"Echoes\"",
+        "trackId": "7wg5h9uqPvRngy5WUQKlAs"
+      },
+      "elementId": "item631",
+      "href": "https://everynoise.com/engenremap-dancepunk.html"
+    },
+    {
+      "genreName": "british indie rock",
+      "positioning": {
+        "top": 6407,
+        "left": 400
+      },
+      "style": {
+        "color": "#be7614",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8535ebeaad36ca58303d220561f1d7e9a32afa86",
+        "title": "e.g. The Maccabees \"Toothpaste Kisses\"",
+        "trackId": "4BAWCedKFfdwxPFmFv4DMG"
+      },
+      "elementId": "item1018",
+      "href": "https://everynoise.com/engenremap-britishindierock.html"
+    }
   ]
 }

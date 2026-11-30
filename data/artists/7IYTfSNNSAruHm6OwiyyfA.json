@@ -15,9 +15,44 @@
   },
   "elementId": "item10",
   "href": "https://everynoise.com/artistprofile.html?id=7IYTfSNNSAruHm6OwiyyfA",
-  "id": "7IYTfSNNSAruHm6OwiyyfA",
+  "spotifyId": "7IYTfSNNSAruHm6OwiyyfA",
+  "itunesId": null,
   "genres": [
-    "polishprog",
-    "deepprogressiverock"
+    {
+      "genreName": "polish prog",
+      "positioning": {
+        "top": 9700,
+        "left": 368
+      },
+      "style": {
+        "color": "#948b4a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f46cf35ace1027223d1357592073fd3b57dfdf82",
+        "title": "e.g. tRKproject \"Twelve Spaceships\"",
+        "trackId": "1EZVOxFhn6u88OBgs0HCgM"
+      },
+      "elementId": "item3663",
+      "href": "https://everynoise.com/engenremap-polishprog.html"
+    },
+    {
+      "genreName": "deep progressive rock",
+      "positioning": {
+        "top": 9574,
+        "left": 296
+      },
+      "style": {
+        "color": "#988835",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ae6fae5343a821459d04dc2d099210c9a6dcff4d",
+        "title": "e.g. Nine Skies \"The Explorer\"",
+        "trackId": "6xkR0h8lmHOiGxbWgwcu7h"
+      },
+      "elementId": "item3882",
+      "href": "https://everynoise.com/engenremap-deepprogressiverock.html"
+    }
   ]
 }

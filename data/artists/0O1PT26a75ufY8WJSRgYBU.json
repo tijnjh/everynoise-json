@@ -15,9 +15,44 @@
   },
   "elementId": "item21",
   "href": "https://everynoise.com/artistprofile.html?id=0O1PT26a75ufY8WJSRgYBU",
-  "id": "0O1PT26a75ufY8WJSRgYBU",
+  "spotifyId": "0O1PT26a75ufY8WJSRgYBU",
+  "itunesId": null,
   "genres": [
-    "thairock",
-    "thaifolkrock"
+    {
+      "genreName": "thai rock",
+      "positioning": {
+        "top": 5652,
+        "left": 591
+      },
+      "style": {
+        "color": "#a5860e",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fc30365fd591bc89f3d5b8f37bc457a9e3f2b10e",
+        "title": "e.g. I-Zax \"ดอกไม้กับหัวใจ\"",
+        "trackId": "0R9UxSKqvmt73ApXuDb3fr"
+      },
+      "elementId": "item1161",
+      "href": "https://everynoise.com/engenremap-thairock.html"
+    },
+    {
+      "genreName": "thai folk rock",
+      "positioning": {
+        "top": 7411,
+        "left": 686
+      },
+      "style": {
+        "color": "#9c8c06",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5a4dcce21e9e026f04751d59c62447a53803206f",
+        "title": "e.g. San Nakar \"ไม่มีอะไรจะคุยกับเธอ\"",
+        "trackId": "2YCiuFQumytPfSkdT38cSq"
+      },
+      "elementId": "item1754",
+      "href": "https://everynoise.com/engenremap-thaifolkrock.html"
+    }
   ]
 }

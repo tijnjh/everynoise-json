@@ -15,9 +15,44 @@
   },
   "elementId": "item81",
   "href": "https://everynoise.com/artistprofile.html?id=0YknRjcsjkgJS26Rzgvd2t",
-  "id": "0YknRjcsjkgJS26Rzgvd2t",
+  "spotifyId": "0YknRjcsjkgJS26Rzgvd2t",
+  "itunesId": null,
   "genres": [
-    "comic",
-    "vintageradioshow"
+    {
+      "genreName": "comic",
+      "positioning": {
+        "top": 14502,
+        "left": 961
+      },
+      "style": {
+        "color": "#84790c",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/357692e8a1f439a69e3ed2ed87b451ba8cf39a15",
+        "title": "e.g. \"Weird Al\" Yankovic \"Amish Paradise (Parody of \"Gangsta's Paradise\" by Coolio)\"",
+        "trackId": "5r96TaQquRrlo3Ym3ZlSL2"
+      },
+      "elementId": "item624",
+      "href": "https://everynoise.com/engenremap-comic.html"
+    },
+    {
+      "genreName": "vintage radio show",
+      "positioning": {
+        "top": 16803,
+        "left": 1367
+      },
+      "style": {
+        "color": "#437006",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fe897e099ad8682b16763dc343e37e7f2f1d9ae1",
+        "title": "e.g. Sydney Greenstreet & Don Stanley \"1951-03-30 - Episode 23 - The Tell Tale Ribbon\"",
+        "trackId": "6V37QqZk8fChniQUFeIIKQ"
+      },
+      "elementId": "item5772",
+      "href": "https://everynoise.com/engenremap-vintageradioshow.html"
+    }
   ]
 }

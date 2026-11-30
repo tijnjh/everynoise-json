@@ -15,9 +15,44 @@
   },
   "elementId": "item27",
   "href": "https://everynoise.com/artistprofile.html?id=65kOUo79VAnY3KLSlkA620",
-  "id": "65kOUo79VAnY3KLSlkA620",
+  "spotifyId": "65kOUo79VAnY3KLSlkA620",
+  "itunesId": null,
   "genres": [
-    "ethiojazz",
-    "ethiopiantraditional"
+    {
+      "genreName": "ethio-jazz",
+      "positioning": {
+        "top": 13776,
+        "left": 756
+      },
+      "style": {
+        "color": "#928878",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/511333faa212de09003b9d1f667e61346838131d",
+        "title": "e.g. Alemayehu Eshete \"Telantena zare\"",
+        "trackId": "1Rs3d222xwyNcB4PrrAtYa"
+      },
+      "elementId": "item2889",
+      "href": "https://everynoise.com/engenremap-ethiojazz.html"
+    },
+    {
+      "genreName": "ethiopian traditional",
+      "positioning": {
+        "top": 19475,
+        "left": 864
+      },
+      "style": {
+        "color": "#4a9530",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/61130a40cff05e4ca565a5af3d0666b42e32362b",
+        "title": "e.g. Asnaqètch Wèrqu \"Mengedegnaw lebe\"",
+        "trackId": "2ZaCx8fD2nTVmyhUVYnCYN"
+      },
+      "elementId": "item6053",
+      "href": "https://everynoise.com/engenremap-ethiopiantraditional.html"
+    }
   ]
 }

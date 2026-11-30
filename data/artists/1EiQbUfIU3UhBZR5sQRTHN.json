@@ -15,9 +15,44 @@
   },
   "elementId": "item140",
   "href": "https://everynoise.com/artistprofile.html?id=1EiQbUfIU3UhBZR5sQRTHN",
-  "id": "1EiQbUfIU3UhBZR5sQRTHN",
+  "spotifyId": "1EiQbUfIU3UhBZR5sQRTHN",
+  "itunesId": null,
   "genres": [
-    "voidgaze",
-    "venezuelanmetal"
+    {
+      "genreName": "voidgaze",
+      "positioning": {
+        "top": 10575,
+        "left": 34
+      },
+      "style": {
+        "color": "#bf50b3",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/dd3b9bc0d7e430b6ddcbdf8516328e24a578f8dd",
+        "title": "e.g. Akhlys \"Somniloquy\"",
+        "trackId": "2VcUCQOHipFsstRNAublQD"
+      },
+      "elementId": "item2901",
+      "href": "https://everynoise.com/engenremap-voidgaze.html"
+    },
+    {
+      "genreName": "venezuelan metal",
+      "positioning": {
+        "top": 6904,
+        "left": 264
+      },
+      "style": {
+        "color": "#de5453",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d57afebdcfceb4e549c747bf84cda86e67ee9cca",
+        "title": "e.g. Cultura Tres \"The World And Its Lies\"",
+        "trackId": "7JyxrGEj2iNfbvnIsoSFcC"
+      },
+      "elementId": "item6115",
+      "href": "https://everynoise.com/engenremap-venezuelanmetal.html"
+    }
   ]
 }

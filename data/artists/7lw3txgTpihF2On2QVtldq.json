@@ -15,10 +15,62 @@
   },
   "elementId": "item8",
   "href": "https://everynoise.com/artistprofile.html?id=7lw3txgTpihF2On2QVtldq",
-  "id": "7lw3txgTpihF2On2QVtldq",
+  "spotifyId": "7lw3txgTpihF2On2QVtldq",
+  "itunesId": null,
   "genres": [
-    "denpakei",
-    "touhou",
-    "doujin"
+    {
+      "genreName": "denpa-kei",
+      "positioning": {
+        "top": 2776,
+        "left": 526
+      },
+      "style": {
+        "color": "#dc6b36",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/96d4bed0bd8ed5d4f6d3950cdb800a8d397b2a78",
+        "title": "e.g. Nanahira \"Can I friend you on Bassbook? lol\"",
+        "trackId": "5wEy787VwmAnA7GGhEzjHR"
+      },
+      "elementId": "item2232",
+      "href": "https://everynoise.com/engenremap-denpakei.html"
+    },
+    {
+      "genreName": "touhou",
+      "positioning": {
+        "top": 3887,
+        "left": 495
+      },
+      "style": {
+        "color": "#c17b65",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/eda11ca4e0304a64adfdce9fef29fd6e12a03e13",
+        "title": "e.g. digital wing \"Paranoia(Original MIX)(feat.花たん)\"",
+        "trackId": "7bBDOcMYATFsL4CkHbvVpP"
+      },
+      "elementId": "item2354",
+      "href": "https://everynoise.com/engenremap-touhou.html"
+    },
+    {
+      "genreName": "doujin",
+      "positioning": {
+        "top": 4325,
+        "left": 544
+      },
+      "style": {
+        "color": "#c0794b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/485e66580e0c0a870760803e1e705ee4664b730c",
+        "title": "e.g. EastNewSound \"緋色月下、狂咲ノ絶 -1st Anniversary Remix-\"",
+        "trackId": "54BCBHVE768LRKC8W9b8tb"
+      },
+      "elementId": "item2571",
+      "href": "https://everynoise.com/engenremap-doujin.html"
+    }
   ]
 }

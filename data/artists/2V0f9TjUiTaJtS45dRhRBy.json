@@ -15,10 +15,62 @@
   },
   "elementId": "item213",
   "href": "https://everynoise.com/artistprofile.html?id=2V0f9TjUiTaJtS45dRhRBy",
-  "id": "2V0f9TjUiTaJtS45dRhRBy",
+  "spotifyId": "2V0f9TjUiTaJtS45dRhRBy",
+  "itunesId": null,
   "genres": [
-    "modernbluesrock",
-    "alternativerootsrock",
-    "austinrock"
+    {
+      "genreName": "modern blues rock",
+      "positioning": {
+        "top": 11442,
+        "left": 484
+      },
+      "style": {
+        "color": "#b67324",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6da5342d447bb2bbf372cf64d8f321d6e8e0c72d",
+        "title": "e.g. The Stone Foxes \"I'm A King Bee\"",
+        "trackId": "01RPOnIW38TuFv0CvHdVmz"
+      },
+      "elementId": "item330",
+      "href": "https://everynoise.com/engenremap-modernbluesrock.html"
+    },
+    {
+      "genreName": "alternative roots rock",
+      "positioning": {
+        "top": 11514,
+        "left": 458
+      },
+      "style": {
+        "color": "#a57d19",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b88b4dfde88a68342f26d18dee53918eb7772574",
+        "title": "e.g. Battleme \"Hey Hey, My My - From \"Sons of Anarchy\"\"",
+        "trackId": "4zsHQVzoHRAkUaRdMro1tB"
+      },
+      "elementId": "item1807",
+      "href": "https://everynoise.com/engenremap-alternativerootsrock.html"
+    },
+    {
+      "genreName": "austin rock",
+      "positioning": {
+        "top": 8552,
+        "left": 341
+      },
+      "style": {
+        "color": "#bd7037",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/28f2e19c9e03bf50ef9e9effd1f56adb705876b2",
+        "title": "e.g. Annabelle Chairlegs \"Candy Apple Red\"",
+        "trackId": "1d6hbjN5MIr37UCuIFeoMr"
+      },
+      "elementId": "item3631",
+      "href": "https://everynoise.com/engenremap-austinrock.html"
+    }
   ]
 }

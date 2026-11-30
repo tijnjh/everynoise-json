@@ -15,10 +15,62 @@
   },
   "elementId": "item42",
   "href": "https://everynoise.com/artistprofile.html?id=7xERCiJiUTzPj6X4hRRGh4",
-  "id": "7xERCiJiUTzPj6X4hRRGh4",
+  "spotifyId": "7xERCiJiUTzPj6X4hRRGh4",
+  "itunesId": 432029631,
   "genres": [
-    "kiwirock",
-    "nzmetal",
-    "blacksludge"
+    {
+      "genreName": "kiwi rock",
+      "positioning": {
+        "top": 7371,
+        "left": 437
+      },
+      "style": {
+        "color": "#b17728",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7e3536de4973c516cf421dd0db46a4f1e903c7ac",
+        "title": "e.g. Shihad \"Home Again\"",
+        "trackId": "3jYltnWyiZPeIrfl6iwQOQ"
+      },
+      "elementId": "item1605",
+      "href": "https://everynoise.com/engenremap-kiwirock.html"
+    },
+    {
+      "genreName": "nz metal",
+      "positioning": {
+        "top": 7322,
+        "left": 192
+      },
+      "style": {
+        "color": "#dc5061",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8f38112b639be13a09912a5d151c313a1771c934",
+        "title": "e.g. 8 Foot Sativa \"8 Foot Sativa, Pt. 2\"",
+        "trackId": "0V77kzM8oObHXHSaYt4jAP"
+      },
+      "elementId": "item4418",
+      "href": "https://everynoise.com/engenremap-nzmetal.html"
+    },
+    {
+      "genreName": "black sludge",
+      "positioning": {
+        "top": 11213,
+        "left": 147
+      },
+      "style": {
+        "color": "#c36290",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e551a98f385832abb2567526195ec6f5a03d90eb",
+        "title": "e.g. Inter Arma \"Purple Rain\"",
+        "trackId": "0tzfH5AOmKZElt7Q6me7Gb"
+      },
+      "elementId": "item5218",
+      "href": "https://everynoise.com/engenremap-blacksludge.html"
+    }
   ]
 }

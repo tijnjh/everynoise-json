@@ -15,9 +15,44 @@
   },
   "elementId": "item12",
   "href": "https://everynoise.com/artistprofile.html?id=6P5ccCJCe8A4s9tDSTNFzF",
-  "id": "6P5ccCJCe8A4s9tDSTNFzF",
+  "spotifyId": "6P5ccCJCe8A4s9tDSTNFzF",
+  "itunesId": null,
   "genres": [
-    "dreamo",
-    "grungegaze"
+    {
+      "genreName": "dreamo",
+      "positioning": {
+        "top": 6530,
+        "left": 274
+      },
+      "style": {
+        "color": "#b97644",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/14ccb6a38efd019f807b96f19d86b90277e4b072",
+        "title": "e.g. Gleemer \"Come Down\"",
+        "trackId": "6aoslVx9b2J5tbYvbp3TbD"
+      },
+      "elementId": "item458",
+      "href": "https://everynoise.com/engenremap-dreamo.html"
+    },
+    {
+      "genreName": "grungegaze",
+      "positioning": {
+        "top": 6530,
+        "left": 143
+      },
+      "style": {
+        "color": "#b9737b",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/28584f73b398e4af72bacc1fada4f3cfcf489cec",
+        "title": "e.g. Downward \"Your Way\"",
+        "trackId": "35vNfLChAWby8ybNdhARNK"
+      },
+      "elementId": "item1352",
+      "href": "https://everynoise.com/engenremap-grungegaze.html"
+    }
   ]
 }

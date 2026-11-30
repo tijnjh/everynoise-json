@@ -15,9 +15,44 @@
   },
   "elementId": "item102",
   "href": "https://everynoise.com/artistprofile.html?id=4ThK7qdI7QibViBo1V4Dt9",
-  "id": "4ThK7qdI7QibViBo1V4Dt9",
+  "spotifyId": "4ThK7qdI7QibViBo1V4Dt9",
+  "itunesId": 341025620,
   "genres": [
-    "meditation",
-    "guidedmeditation"
+    {
+      "genreName": "meditation",
+      "positioning": {
+        "top": 19521,
+        "left": 87
+      },
+      "style": {
+        "color": "#4270d0",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/32f3164533b69a3dd621f42f5c81b2bf38a09b16",
+        "title": "e.g. Steven Halpern \"Om Zone 2.0 - I\"",
+        "trackId": "0mUambukVp9jZNQtdlnH0s"
+      },
+      "elementId": "item503",
+      "href": "https://everynoise.com/engenremap-meditation.html"
+    },
+    {
+      "genreName": "guided meditation",
+      "positioning": {
+        "top": 19475,
+        "left": 156
+      },
+      "style": {
+        "color": "#307db0",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bc4eca1aa4f36e27b6f4e59242048d92b9aa0dce",
+        "title": "e.g. Susan Kern \"Sacred Forest for Stress Release and Quiet Contemplation\"",
+        "trackId": "6zTierwEOdxrsL4t6NnuqP"
+      },
+      "elementId": "item3429",
+      "href": "https://everynoise.com/engenremap-guidedmeditation.html"
+    }
   ]
 }

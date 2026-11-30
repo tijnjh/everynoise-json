@@ -15,9 +15,44 @@
   },
   "elementId": "item27",
   "href": "https://everynoise.com/artistprofile.html?id=5cjNBnP5euJ4kBqPuzgpDc",
-  "id": "5cjNBnP5euJ4kBqPuzgpDc",
+  "spotifyId": "5cjNBnP5euJ4kBqPuzgpDc",
+  "itunesId": null,
   "genres": [
-    "musicamenorquina",
-    "metalbalear"
+    {
+      "genreName": "musica menorquina",
+      "positioning": {
+        "top": 14651,
+        "left": 739
+      },
+      "style": {
+        "color": "#7c8f1d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/017f9ff8a72ff2e08b6cf6b23660af8b07955350",
+        "title": "e.g. Pèl De Gall \"Paradís\"",
+        "trackId": "5RZNOfCnhURjTFqacuAijj"
+      },
+      "elementId": "item5527",
+      "href": "https://everynoise.com/engenremap-musicamenorquina.html"
+    },
+    {
+      "genreName": "metal balear",
+      "positioning": {
+        "top": 5903,
+        "left": 249
+      },
+      "style": {
+        "color": "#dc5838",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0d2d2ac1c3701c1f748f040cfd84677d96a55eb1",
+        "title": "e.g. Aeolian \"The Miracle\"",
+        "trackId": "3VMSWakh4dlZJ9DbG3Grdc"
+      },
+      "elementId": "item6056",
+      "href": "https://everynoise.com/engenremap-metalbalear.html"
+    }
   ]
 }

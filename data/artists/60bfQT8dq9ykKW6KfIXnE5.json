@@ -15,10 +15,62 @@
   },
   "elementId": "item65",
   "href": "https://everynoise.com/artistprofile.html?id=60bfQT8dq9ykKW6KfIXnE5",
-  "id": "60bfQT8dq9ykKW6KfIXnE5",
+  "spotifyId": "60bfQT8dq9ykKW6KfIXnE5",
+  "itunesId": 621575344,
   "genres": [
-    "chileanrock",
-    "chileanhardcore",
-    "punkchileno"
+    {
+      "genreName": "chilean rock",
+      "positioning": {
+        "top": 9468,
+        "left": 741
+      },
+      "style": {
+        "color": "#9f8214",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/10b9fe41861ae4e48d1473422041d2754ecb95c0",
+        "title": "e.g. Javiera & Los Imposibles \"Compromiso\"",
+        "trackId": "2gzyjld8IfmojwVxyRWOib"
+      },
+      "elementId": "item614",
+      "href": "https://everynoise.com/engenremap-chileanrock.html"
+    },
+    {
+      "genreName": "chilean hardcore",
+      "positioning": {
+        "top": 5361,
+        "left": 571
+      },
+      "style": {
+        "color": "#ce6818",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ad47d21b22db792eef4fac7a8c2d3dc15076daec",
+        "title": "e.g. Valium CL \"Mezcla Perfecta\"",
+        "trackId": "2yd6bl9Px6ix6Wg8mnHb7q"
+      },
+      "elementId": "item2076",
+      "href": "https://everynoise.com/engenremap-chileanhardcore.html"
+    },
+    {
+      "genreName": "punk chileno",
+      "positioning": {
+        "top": 9267,
+        "left": 344
+      },
+      "style": {
+        "color": "#dd5c1c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0555288a82c996138d2d9a053f2159dd5ef52993",
+        "title": "e.g. Machuca \"Corazon Desilusionado\"",
+        "trackId": "7tuACuijPSvfCR78bRY5Lh"
+      },
+      "elementId": "item3310",
+      "href": "https://everynoise.com/engenremap-punkchileno.html"
+    }
   ]
 }

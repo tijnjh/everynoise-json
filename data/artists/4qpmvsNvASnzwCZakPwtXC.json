@@ -15,9 +15,44 @@
   },
   "elementId": "item127",
   "href": "https://everynoise.com/artistprofile.html?id=4qpmvsNvASnzwCZakPwtXC",
-  "id": "4qpmvsNvASnzwCZakPwtXC",
+  "spotifyId": "4qpmvsNvASnzwCZakPwtXC",
+  "itunesId": null,
   "genres": [
-    "gothenburgindie",
-    "swedishsynth"
+    {
+      "genreName": "gothenburg indie",
+      "positioning": {
+        "top": 10674,
+        "left": 486
+      },
+      "style": {
+        "color": "#928b39",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a7a4690494897b6eb142fe4563a683cd6b7502fe",
+        "title": "e.g. Håkan Hellström \"Det kommer aldrig va över för mig\"",
+        "trackId": "3SjXx3rbNGk8nCho8YEoz5"
+      },
+      "elementId": "item1438",
+      "href": "https://everynoise.com/engenremap-gothenburgindie.html"
+    },
+    {
+      "genreName": "swedish synth",
+      "positioning": {
+        "top": 2148,
+        "left": 777
+      },
+      "style": {
+        "color": "#bb865b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0e1db8322584dbfe4c7aada524283d24eb5c24c4",
+        "title": "e.g. Train To Spain \"My Spirit Is Free\"",
+        "trackId": "2tikUlxgcB4v7PYPgqU5aC"
+      },
+      "elementId": "item3050",
+      "href": "https://everynoise.com/engenremap-swedishsynth.html"
+    }
   ]
 }

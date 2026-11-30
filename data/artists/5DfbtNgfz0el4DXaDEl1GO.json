@@ -15,9 +15,44 @@
   },
   "elementId": "item94",
   "href": "https://everynoise.com/artistprofile.html?id=5DfbtNgfz0el4DXaDEl1GO",
-  "id": "5DfbtNgfz0el4DXaDEl1GO",
+  "spotifyId": "5DfbtNgfz0el4DXaDEl1GO",
+  "itunesId": null,
   "genres": [
-    "sufi",
-    "pashtopop"
+    {
+      "genreName": "sufi",
+      "positioning": {
+        "top": 12872,
+        "left": 731
+      },
+      "style": {
+        "color": "#9b8010",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/723158708c1b681c5c7e13df9a6e067d0eb1c5b5",
+        "title": "e.g. Abida Parveen \"Chaap Tilak\"",
+        "trackId": "2mVqfKbKGmxVXlVswhlI5T"
+      },
+      "elementId": "item416",
+      "href": "https://everynoise.com/engenremap-sufi.html"
+    },
+    {
+      "genreName": "pashto pop",
+      "positioning": {
+        "top": 14897,
+        "left": 767
+      },
+      "style": {
+        "color": "#bd7720",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/dc75c0c5d73c28cca32f93970ec4fea215d568cf",
+        "title": "e.g. Khalid Malik \"Shah Laila Zarka\"",
+        "trackId": "3lxSfMX8DpznvoRbsfDd7U"
+      },
+      "elementId": "item4039",
+      "href": "https://everynoise.com/engenremap-pashtopop.html"
+    }
   ]
 }

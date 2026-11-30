@@ -15,9 +15,44 @@
   },
   "elementId": "item95",
   "href": "https://everynoise.com/artistprofile.html?id=40yWGwDtiHtuaXpknFvw4T",
-  "id": "40yWGwDtiHtuaXpknFvw4T",
+  "spotifyId": "40yWGwDtiHtuaXpknFvw4T",
+  "itunesId": 214898810,
   "genres": [
-    "chansonquebecois",
-    "canadianpsychedelic"
+    {
+      "genreName": "chanson quebecois",
+      "positioning": {
+        "top": 14414,
+        "left": 633
+      },
+      "style": {
+        "color": "#808f08",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/64def099aa81479e09efbf17732f028110eb3905",
+        "title": "e.g. Dany Aubé \"Ma casquette\"",
+        "trackId": "0pij2Rz3Funn33ZCvtzfkD"
+      },
+      "elementId": "item2556",
+      "href": "https://everynoise.com/engenremap-chansonquebecois.html"
+    },
+    {
+      "genreName": "canadian psychedelic",
+      "positioning": {
+        "top": 13195,
+        "left": 571
+      },
+      "style": {
+        "color": "#8f8337",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f013e4854d8f387baf4ab35a5f4a1ec57d139644",
+        "title": "e.g. J.K. & Co. \"Fly\"",
+        "trackId": "0u6b3zuBiuEoXTZmd1KJCz"
+      },
+      "elementId": "item4317",
+      "href": "https://everynoise.com/engenremap-canadianpsychedelic.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item93",
   "href": "https://everynoise.com/artistprofile.html?id=4D9z4fup1x9lkmrPTOWw8A",
-  "id": "4D9z4fup1x9lkmrPTOWw8A",
+  "spotifyId": "4D9z4fup1x9lkmrPTOWw8A",
+  "itunesId": null,
   "genres": [
-    "industrialmetal",
-    "industrialrock"
+    {
+      "genreName": "industrial metal",
+      "positioning": {
+        "top": 2657,
+        "left": 447
+      },
+      "style": {
+        "color": "#d6624d",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/38a15a5372657e385d7481dcfd28a37f7ca666c7",
+        "title": "e.g. Orgy \"Blue Monday\"",
+        "trackId": "5267gVdYWrLoz6ClOhlqmE"
+      },
+      "elementId": "item290",
+      "href": "https://everynoise.com/engenremap-industrialmetal.html"
+    },
+    {
+      "genreName": "industrial rock",
+      "positioning": {
+        "top": 3390,
+        "left": 508
+      },
+      "style": {
+        "color": "#c16660",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e775a13fabb5c7172b542fe7b7aabd2005c166db",
+        "title": "e.g. KMFDM \"Megalomaniac\"",
+        "trackId": "1d3iQh4fTm5D6iRtgrZPZ9"
+      },
+      "elementId": "item380",
+      "href": "https://everynoise.com/engenremap-industrialrock.html"
+    }
   ]
 }

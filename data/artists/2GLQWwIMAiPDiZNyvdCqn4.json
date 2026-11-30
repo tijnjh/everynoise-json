@@ -15,12 +15,98 @@
   },
   "elementId": "item98",
   "href": "https://everynoise.com/artistprofile.html?id=2GLQWwIMAiPDiZNyvdCqn4",
-  "id": "2GLQWwIMAiPDiZNyvdCqn4",
+  "spotifyId": "2GLQWwIMAiPDiZNyvdCqn4",
+  "itunesId": null,
   "genres": [
-    "vikingmetal",
-    "folkmetal",
-    "folkblackmetal",
-    "deepfolkmetal",
-    "belgianblackmetal"
+    {
+      "genreName": "viking metal",
+      "positioning": {
+        "top": 6345,
+        "left": 160
+      },
+      "style": {
+        "color": "#dc5853",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f3441c219c3a5bba38565f917c5edb8a62b6b927",
+        "title": "e.g. Thyrfing \"Mjölner\"",
+        "trackId": "7mDMMw3CU4XyZGjfwRizVu"
+      },
+      "elementId": "item1383",
+      "href": "https://everynoise.com/engenremap-vikingmetal.html"
+    },
+    {
+      "genreName": "folk metal",
+      "positioning": {
+        "top": 6002,
+        "left": 194
+      },
+      "style": {
+        "color": "#d66043",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4e34c5bcc22e404f9d98c07a95ac9a7273eb0734",
+        "title": "e.g. Månegarm \"Odin owns ye all\"",
+        "trackId": "3kOY83j1KyMMcErq78RRYb"
+      },
+      "elementId": "item1502",
+      "href": "https://everynoise.com/engenremap-folkmetal.html"
+    },
+    {
+      "genreName": "folk black metal",
+      "positioning": {
+        "top": 8515,
+        "left": 115
+      },
+      "style": {
+        "color": "#cb5c70",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f4f8199c4ab56d539c28dea7e80f8493da50de74",
+        "title": "e.g. Myrkgrav \"De To Spellemenn\"",
+        "trackId": "54gvgvMHPrKuIICtBmIT9v"
+      },
+      "elementId": "item4013",
+      "href": "https://everynoise.com/engenremap-folkblackmetal.html"
+    },
+    {
+      "genreName": "deep folk metal",
+      "positioning": {
+        "top": 7212,
+        "left": 192
+      },
+      "style": {
+        "color": "#d05e4f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/78f0164bf4ec0dbe8bab1d0d315908c3662b75ad",
+        "title": "e.g. Vanir \"Raise Your Horns\"",
+        "trackId": "0sny9Sbdgd0gFxMZuND4QA"
+      },
+      "elementId": "item4546",
+      "href": "https://everynoise.com/engenremap-deepfolkmetal.html"
+    },
+    {
+      "genreName": "belgian black metal",
+      "positioning": {
+        "top": 10660,
+        "left": 55
+      },
+      "style": {
+        "color": "#c8479b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7cab1a2f2051a5e3039213648ea454a2e0299c1b",
+        "title": "e.g. Antzaat \"Disciples of the Concrete Temple\"",
+        "trackId": "3iqolLtzUi6vD31Dm7rVSi"
+      },
+      "elementId": "item5115",
+      "href": "https://everynoise.com/engenremap-belgianblackmetal.html"
+    }
   ]
 }

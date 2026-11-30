@@ -15,9 +15,44 @@
   },
   "elementId": "item32",
   "href": "https://everynoise.com/artistprofile.html?id=3ZEjsMQKEg60CSIMpR6VRj",
-  "id": "3ZEjsMQKEg60CSIMpR6VRj",
+  "spotifyId": "3ZEjsMQKEg60CSIMpR6VRj",
+  "itunesId": null,
   "genres": [
-    "celticmetal",
-    "frenchblackmetal"
+    {
+      "genreName": "celtic metal",
+      "positioning": {
+        "top": 7445,
+        "left": 203
+      },
+      "style": {
+        "color": "#ca692d",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/93a24cafadad8f15c254a70189e96ec392a9850a",
+        "title": "e.g. Cruachan \"The Marching Song of Fiach Mac Hugh\"",
+        "trackId": "7tQA4As6Oqq1DxHBa8Mh0K"
+      },
+      "elementId": "item1403",
+      "href": "https://everynoise.com/engenremap-celticmetal.html"
+    },
+    {
+      "genreName": "french black metal",
+      "positioning": {
+        "top": 10477,
+        "left": 43
+      },
+      "style": {
+        "color": "#cd4491",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/20a43920a85529e5ead1949c1edd2d7d6bb9bfcd",
+        "title": "e.g. Aorlhac \"Au travers de nos cris\"",
+        "trackId": "1LtlkepWPnQFXdf31wKdmY"
+      },
+      "elementId": "item3907",
+      "href": "https://everynoise.com/engenremap-frenchblackmetal.html"
+    }
   ]
 }

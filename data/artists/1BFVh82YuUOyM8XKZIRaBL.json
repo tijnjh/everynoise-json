@@ -15,10 +15,62 @@
   },
   "elementId": "item22",
   "href": "https://everynoise.com/artistprofile.html?id=1BFVh82YuUOyM8XKZIRaBL",
-  "id": "1BFVh82YuUOyM8XKZIRaBL",
+  "spotifyId": "1BFVh82YuUOyM8XKZIRaBL",
+  "itunesId": null,
   "genres": [
-    "chicagoindie",
-    "indiepunk",
-    "chicagopoppunk"
+    {
+      "genreName": "chicago indie",
+      "positioning": {
+        "top": 11527,
+        "left": 517
+      },
+      "style": {
+        "color": "#9a8135",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/997436e511c40119ff2c16659261d576dfcb6e62",
+        "title": "e.g. Wilco \"Jesus, Etc. - 2022 Remaster\"",
+        "trackId": "5JuYLzlxsSewBjO4v9a04U"
+      },
+      "elementId": "item801",
+      "href": "https://everynoise.com/engenremap-chicagoindie.html"
+    },
+    {
+      "genreName": "indie punk",
+      "positioning": {
+        "top": 9315,
+        "left": 281
+      },
+      "style": {
+        "color": "#c36739",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7dd73cf655791f14da87e5ef35c6c3b1bb61603b",
+        "title": "e.g. Swearin' \"Grow into a Ghost\"",
+        "trackId": "6N9fpsLzS5isZUBzgwEQyQ"
+      },
+      "elementId": "item1189",
+      "href": "https://everynoise.com/engenremap-indiepunk.html"
+    },
+    {
+      "genreName": "chicago pop punk",
+      "positioning": {
+        "top": 5553,
+        "left": 292
+      },
+      "style": {
+        "color": "#d76017",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/436546d5325afa2972530a9c9d7c08f94386d041",
+        "title": "e.g. Knuckle Puck \"No Good\"",
+        "trackId": "2FfBvhOpRwbKPmb9MOVSIj"
+      },
+      "elementId": "item2842",
+      "href": "https://everynoise.com/engenremap-chicagopoppunk.html"
+    }
   ]
 }

@@ -15,10 +15,62 @@
   },
   "elementId": "item24",
   "href": "https://everynoise.com/artistprofile.html?id=1Sbn533a3TmseHmdYtGElm",
-  "id": "1Sbn533a3TmseHmdYtGElm",
+  "spotifyId": "1Sbn533a3TmseHmdYtGElm",
+  "itunesId": 1325012996,
   "genres": [
-    "folkloreargentino",
-    "folcloresantiagueno",
-    "folklorenuevoargentino"
+    {
+      "genreName": "folklore argentino",
+      "positioning": {
+        "top": 16465,
+        "left": 933
+      },
+      "style": {
+        "color": "#6f9318",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2e2545e44d68612a1ceeafde889349a8ef7a69bb",
+        "title": "e.g. Peteco Carabajal \"Bajo la Sombra de un Árbol\"",
+        "trackId": "3qJoxHKIggEiseJWAALdbU"
+      },
+      "elementId": "item879",
+      "href": "https://everynoise.com/engenremap-folkloreargentino.html"
+    },
+    {
+      "genreName": "folclore santiagueno",
+      "positioning": {
+        "top": 14699,
+        "left": 963
+      },
+      "style": {
+        "color": "#858d07",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/45fabb6ec9bf9d3c93e909a95685c51d8c0d2534",
+        "title": "e.g. Demi Carabajal \"La Simple\"",
+        "trackId": "3pzlxIp9KTyRikh8TMpuGH"
+      },
+      "elementId": "item2412",
+      "href": "https://everynoise.com/engenremap-folcloresantiagueno.html"
+    },
+    {
+      "genreName": "folklore nuevo argentino",
+      "positioning": {
+        "top": 14601,
+        "left": 897
+      },
+      "style": {
+        "color": "#7f9314",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5e2381f1f44609880b7071a068484f866e76fd5d",
+        "title": "e.g. Los Chaza \"La Morocha\"",
+        "trackId": "63XApGGmSQzaZmyixfpxaU"
+      },
+      "elementId": "item2909",
+      "href": "https://everynoise.com/engenremap-folklorenuevoargentino.html"
+    }
   ]
 }

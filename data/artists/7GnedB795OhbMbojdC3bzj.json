@@ -15,9 +15,44 @@
   },
   "elementId": "item6",
   "href": "https://everynoise.com/artistprofile.html?id=7GnedB795OhbMbojdC3bzj",
-  "id": "7GnedB795OhbMbojdC3bzj",
+  "spotifyId": "7GnedB795OhbMbojdC3bzj",
+  "itunesId": 74457348,
   "genres": [
-    "nasheed",
-    "azeritraditional"
+    {
+      "genreName": "nasheed",
+      "positioning": {
+        "top": 15809,
+        "left": 686
+      },
+      "style": {
+        "color": "#6f9409",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c31001da908ea49efc11fc625b6dd74267fd4029",
+        "title": "e.g. Nazeel Azami \"Ya Ummi\"",
+        "trackId": "151v4JOYgaXbszMMMb1yCh"
+      },
+      "elementId": "item1029",
+      "href": "https://everynoise.com/engenremap-nasheed.html"
+    },
+    {
+      "genreName": "azeri traditional",
+      "positioning": {
+        "top": 16260,
+        "left": 639
+      },
+      "style": {
+        "color": "#719448",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7fa1e89b78399932c15f17090ffe8f5cd032b1be",
+        "title": "e.g. Ramiz Guliyev \"Lepeler - Remastered\"",
+        "trackId": "1hOL4Jj01G9XDfhefqnvkK"
+      },
+      "elementId": "item2576",
+      "href": "https://everynoise.com/engenremap-azeritraditional.html"
+    }
   ]
 }

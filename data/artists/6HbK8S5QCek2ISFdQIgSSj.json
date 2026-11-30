@@ -15,9 +15,44 @@
   },
   "elementId": "item27",
   "href": "https://everynoise.com/artistprofile.html?id=6HbK8S5QCek2ISFdQIgSSj",
-  "id": "6HbK8S5QCek2ISFdQIgSSj",
+  "spotifyId": "6HbK8S5QCek2ISFdQIgSSj",
+  "itunesId": null,
   "genres": [
-    "frenchdeathmetal",
-    "atmosphericdoom"
+    {
+      "genreName": "french death metal",
+      "positioning": {
+        "top": 8491,
+        "left": 167
+      },
+      "style": {
+        "color": "#e04c74",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7c153b1c254c73fe348016ce9b56c5f18a1b8f19",
+        "title": "e.g. Gojira \"Stranded\"",
+        "trackId": "60fUDmIWuKhngaeBIVhqIV"
+      },
+      "elementId": "item2234",
+      "href": "https://everynoise.com/engenremap-frenchdeathmetal.html"
+    },
+    {
+      "genreName": "atmospheric doom",
+      "positioning": {
+        "top": 10941,
+        "left": 138
+      },
+      "style": {
+        "color": "#a2777e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0abf2f5eee36ee100c75098070c12cf84aedd564",
+        "title": "e.g. Trees of Eternity \"My Requiem\"",
+        "trackId": "0HOzDQkixIbysuYXxonLTE"
+      },
+      "elementId": "item4455",
+      "href": "https://everynoise.com/engenremap-atmosphericdoom.html"
+    }
   ]
 }

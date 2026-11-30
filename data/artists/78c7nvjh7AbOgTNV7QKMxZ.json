@@ -15,9 +15,44 @@
   },
   "elementId": "item85",
   "href": "https://everynoise.com/artistprofile.html?id=78c7nvjh7AbOgTNV7QKMxZ",
-  "id": "78c7nvjh7AbOgTNV7QKMxZ",
+  "spotifyId": "78c7nvjh7AbOgTNV7QKMxZ",
+  "itunesId": 321068702,
   "genres": [
-    "ukpop",
-    "channelpop"
+    {
+      "genreName": "uk pop",
+      "positioning": {
+        "top": 8311,
+        "left": 760
+      },
+      "style": {
+        "color": "#989104",
+        "fontSize": "119%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/28f56f19466d4fd09f4e791e0f40bd694c5c6cf9",
+        "title": "e.g. Griff \"Vertigo\"",
+        "trackId": "7KQejvX8GC4qMjB8vWSp2p"
+      },
+      "elementId": "item33",
+      "href": "https://everynoise.com/engenremap-ukpop.html"
+    },
+    {
+      "genreName": "channel pop",
+      "positioning": {
+        "top": 14120,
+        "left": 748
+      },
+      "style": {
+        "color": "#689f07",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c334ca0c48dcf8506cc1619ce18feef6a1219278",
+        "title": "e.g. Landon Austin \"Send My Love / Sit Still, Look Pretty (Acoustic Mashup)\"",
+        "trackId": "55qNvU28lXUg71TKMqiXmM"
+      },
+      "elementId": "item1413",
+      "href": "https://everynoise.com/engenremap-channelpop.html"
+    }
   ]
 }

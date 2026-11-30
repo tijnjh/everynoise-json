@@ -15,10 +15,62 @@
   },
   "elementId": "item150",
   "href": "https://everynoise.com/artistprofile.html?id=10vtHOCA3qPLmrGylgO2F1",
-  "id": "10vtHOCA3qPLmrGylgO2F1",
+  "spotifyId": "10vtHOCA3qPLmrGylgO2F1",
+  "itunesId": null,
   "genres": [
-    "argentinerock",
-    "rocknacional",
-    "blueslatinoamericano"
+    {
+      "genreName": "argentine rock",
+      "positioning": {
+        "top": 9011,
+        "left": 615
+      },
+      "style": {
+        "color": "#aa7d15",
+        "fontSize": "111%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8643135dd3bed8ccc58e7702530d16c5f2e782e5",
+        "title": "e.g. Pappo \"Juntos a la Par\"",
+        "trackId": "1Ig4pCPanhzXl7C86MmBUc"
+      },
+      "elementId": "item130",
+      "href": "https://everynoise.com/engenremap-argentinerock.html"
+    },
+    {
+      "genreName": "rock nacional",
+      "positioning": {
+        "top": 15196,
+        "left": 718
+      },
+      "style": {
+        "color": "#768d2e",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b6d38fbaa3bc9cf9fd33d936e182edc955cb29ef",
+        "title": "e.g. Manal \"Jugo de Tomate\"",
+        "trackId": "0agzpJR3jRbfLKhG5nWxx3"
+      },
+      "elementId": "item1118",
+      "href": "https://everynoise.com/engenremap-rocknacional.html"
+    },
+    {
+      "genreName": "blues latinoamericano",
+      "positioning": {
+        "top": 11218,
+        "left": 633
+      },
+      "style": {
+        "color": "#a97d1a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6a1d9363264c507beb44d5ac85a1fbb64d63a425",
+        "title": "e.g. Pappo's Blues \"Ruta 66\"",
+        "trackId": "2X9gEPPboRpGLLRv0Blc6Y"
+      },
+      "elementId": "item3676",
+      "href": "https://everynoise.com/engenremap-blueslatinoamericano.html"
+    }
   ]
 }

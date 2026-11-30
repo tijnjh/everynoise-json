@@ -15,9 +15,44 @@
   },
   "elementId": "item25",
   "href": "https://everynoise.com/artistprofile.html?id=6tPliZXONLp6mDj0GCHXdO",
-  "id": "6tPliZXONLp6mDj0GCHXdO",
+  "spotifyId": "6tPliZXONLp6mDj0GCHXdO",
+  "itunesId": null,
   "genres": [
-    "doomgaze",
-    "swissmetal"
+    {
+      "genreName": "doomgaze",
+      "positioning": {
+        "top": 10042,
+        "left": 88
+      },
+      "style": {
+        "color": "#8b80ab",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7ad9cc8c7c2c76569e0ea2c09d117cbbe27bae8e",
+        "title": "e.g. Holy Fawn \"Dark Stone\"",
+        "trackId": "4WVb36fxYnEHVKDKiMRZHw"
+      },
+      "elementId": "item2649",
+      "href": "https://everynoise.com/engenremap-doomgaze.html"
+    },
+    {
+      "genreName": "swiss metal",
+      "positioning": {
+        "top": 6185,
+        "left": 203
+      },
+      "style": {
+        "color": "#d9554b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/479059fd22756ef4aa4994fa0ebccd1ae92dec91",
+        "title": "e.g. Comaniac \"Desolation Manifest\"",
+        "trackId": "4nr3X7JLDZ0LXw5xFQZ0Ub"
+      },
+      "elementId": "item2696",
+      "href": "https://everynoise.com/engenremap-swissmetal.html"
+    }
   ]
 }

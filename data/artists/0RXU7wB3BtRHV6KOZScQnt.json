@@ -15,9 +15,44 @@
   },
   "elementId": "item23",
   "href": "https://everynoise.com/artistprofile.html?id=0RXU7wB3BtRHV6KOZScQnt",
-  "id": "0RXU7wB3BtRHV6KOZScQnt",
+  "spotifyId": "0RXU7wB3BtRHV6KOZScQnt",
+  "itunesId": 42577051,
   "genres": [
-    "ldsinstrumental",
-    "anglicanliturgy"
+    {
+      "genreName": "lds instrumental",
+      "positioning": {
+        "top": 20760,
+        "left": 327
+      },
+      "style": {
+        "color": "#27a981",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3468cd8702eb178bd57cc17f2806564906e596d5",
+        "title": "e.g. Michael Hardey \"How Great Thou Art (Piano Solo)\"",
+        "trackId": "5g9HCoXxPH10XnSwbMW9fU"
+      },
+      "elementId": "item2916",
+      "href": "https://everynoise.com/engenremap-ldsinstrumental.html"
+    },
+    {
+      "genreName": "anglican liturgy",
+      "positioning": {
+        "top": 21767,
+        "left": 136
+      },
+      "style": {
+        "color": "#1da16d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bb965c9b62e021a9544c830a287d504b05cf64fe",
+        "title": "e.g. Edward Bairstow \"Let all mortal flesh keep silence\"",
+        "trackId": "4v5wcScHBySf8cxmlfuxjC"
+      },
+      "elementId": "item3517",
+      "href": "https://everynoise.com/engenremap-anglicanliturgy.html"
+    }
   ]
 }

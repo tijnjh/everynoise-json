@@ -15,9 +15,44 @@
   },
   "elementId": "item9",
   "href": "https://everynoise.com/artistprofile.html?id=6vN6bIVUA9rT1gCreTIcAM",
-  "id": "6vN6bIVUA9rT1gCreTIcAM",
+  "spotifyId": "6vN6bIVUA9rT1gCreTIcAM",
+  "itunesId": null,
   "genres": [
-    "indianjazz",
-    "tabla"
+    {
+      "genreName": "indian jazz",
+      "positioning": {
+        "top": 15423,
+        "left": 810
+      },
+      "style": {
+        "color": "#838789",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/55aadd0f2025092a3996e535cf0bd6077a9eb6a9",
+        "title": "e.g. Shakti \"Mohanam\"",
+        "trackId": "2rsG2lTkvVoAq9lhzaL94j"
+      },
+      "elementId": "item5059",
+      "href": "https://everynoise.com/engenremap-indianjazz.html"
+    },
+    {
+      "genreName": "tabla",
+      "positioning": {
+        "top": 14896,
+        "left": 996
+      },
+      "style": {
+        "color": "#917b87",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/63ee4192cd1c741adf461eb667863ae8f08a8224",
+        "title": "e.g. Zakir Hussain \"Making Music\"",
+        "trackId": "6qqF3A8jjiS9k0Vpi8zcSa"
+      },
+      "elementId": "item5501",
+      "href": "https://everynoise.com/engenremap-tabla.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item129",
   "href": "https://everynoise.com/artistprofile.html?id=5N7UeskN33MFFsoLfWWdUE",
-  "id": "5N7UeskN33MFFsoLfWWdUE",
+  "spotifyId": "5N7UeskN33MFFsoLfWWdUE",
+  "itunesId": 732489380,
   "genres": [
-    "musicadefondo",
-    "worldmeditation"
+    {
+      "genreName": "musica de fondo",
+      "positioning": {
+        "top": 18878,
+        "left": 127
+      },
+      "style": {
+        "color": "#4370d0",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9eceba227fde7cffdb26a8e5eb5d87e22bf610d8",
+        "title": "e.g. Relajación: Por Rosa \"Brisa del Océano\"",
+        "trackId": "0V1e7A9XozoLItqebFm3K9"
+      },
+      "elementId": "item618",
+      "href": "https://everynoise.com/engenremap-musicadefondo.html"
+    },
+    {
+      "genreName": "world meditation",
+      "positioning": {
+        "top": 18118,
+        "left": 192
+      },
+      "style": {
+        "color": "#3396d5",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8d3e377e98724aa35f72682315a81c8e9774f1ff",
+        "title": "e.g. Antonio Jesús Asiáin Sanz \"Sahasrara\"",
+        "trackId": "4J3thqtdcMUAjF2jCeaVfu"
+      },
+      "elementId": "item3435",
+      "href": "https://everynoise.com/engenremap-worldmeditation.html"
+    }
   ]
 }

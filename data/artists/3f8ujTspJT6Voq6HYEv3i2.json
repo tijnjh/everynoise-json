@@ -15,10 +15,62 @@
   },
   "elementId": "item69",
   "href": "https://everynoise.com/artistprofile.html?id=3f8ujTspJT6Voq6HYEv3i2",
-  "id": "3f8ujTspJT6Voq6HYEv3i2",
+  "spotifyId": "3f8ujTspJT6Voq6HYEv3i2",
+  "itunesId": 270832406,
   "genres": [
-    "norwegianpop",
-    "norwegianpoprap",
-    "norwegianhiphop"
+    {
+      "genreName": "norwegian pop",
+      "positioning": {
+        "top": 8802,
+        "left": 624
+      },
+      "style": {
+        "color": "#8e9112",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e786a574eb5ba9cf3cf84a88b6024d19584b55eb",
+        "title": "e.g. Sondre Justad \"Ikke som de andre\"",
+        "trackId": "3lYlbSVfxrSDE7FwO5fzzI"
+      },
+      "elementId": "item502",
+      "href": "https://everynoise.com/engenremap-norwegianpop.html"
+    },
+    {
+      "genreName": "norwegian pop rap",
+      "positioning": {
+        "top": 7166,
+        "left": 1009
+      },
+      "style": {
+        "color": "#989308",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a64da54089ecb612ec87c92672e50263b55e6fd8",
+        "title": "e.g. Angelo Reira \"Sandviken Hotell\"",
+        "trackId": "2gtN7fIgHqQyEkpNgeBLs0"
+      },
+      "elementId": "item1417",
+      "href": "https://everynoise.com/engenremap-norwegianpoprap.html"
+    },
+    {
+      "genreName": "norwegian hip hop",
+      "positioning": {
+        "top": 7692,
+        "left": 1023
+      },
+      "style": {
+        "color": "#ab840f",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5088586868cc6d80e8568c40b11c878e894d6a22",
+        "title": "e.g. Jaa9 & Onklp \"Glir Forbi\"",
+        "trackId": "6g16FlVCFZsRpkCEPWwOzL"
+      },
+      "elementId": "item1513",
+      "href": "https://everynoise.com/engenremap-norwegianhiphop.html"
+    }
   ]
 }

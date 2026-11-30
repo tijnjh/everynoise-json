@@ -15,9 +15,44 @@
   },
   "elementId": "item69",
   "href": "https://everynoise.com/artistprofile.html?id=6vwr6V7RwcWMDqVNerpNlZ",
-  "id": "6vwr6V7RwcWMDqVNerpNlZ",
+  "spotifyId": "6vwr6V7RwcWMDqVNerpNlZ",
+  "itunesId": null,
   "genres": [
-    "colombianpop",
-    "rapundergroundcolombiano"
+    {
+      "genreName": "colombian pop",
+      "positioning": {
+        "top": 4479,
+        "left": 1009
+      },
+      "style": {
+        "color": "#b48d01",
+        "fontSize": "115%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/421b190bc8aceef3ab60ae23839d3fb0d3d58366",
+        "title": "e.g. Fonseca \"Te Mando Flores\"",
+        "trackId": "2in1gSZtv2lRbcZUmN9aAl"
+      },
+      "elementId": "item52",
+      "href": "https://everynoise.com/engenremap-colombianpop.html"
+    },
+    {
+      "genreName": "rap underground colombiano",
+      "positioning": {
+        "top": 8627,
+        "left": 1103
+      },
+      "style": {
+        "color": "#9c842a",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a706a30626b5bb2b51780a9236981c89e88fa2fc",
+        "title": "e.g. Error 999 \"Retrato & Son\"",
+        "trackId": "4XQhhsiPQsnxLFHAWOXbZY"
+      },
+      "elementId": "item2629",
+      "href": "https://everynoise.com/engenremap-rapundergroundcolombiano.html"
+    }
   ]
 }

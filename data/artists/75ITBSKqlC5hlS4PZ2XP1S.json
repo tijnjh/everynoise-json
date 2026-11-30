@@ -15,10 +15,62 @@
   },
   "elementId": "item22",
   "href": "https://everynoise.com/artistprofile.html?id=75ITBSKqlC5hlS4PZ2XP1S",
-  "id": "75ITBSKqlC5hlS4PZ2XP1S",
+  "spotifyId": "75ITBSKqlC5hlS4PZ2XP1S",
+  "itunesId": 168202871,
   "genres": [
-    "latinafrobeat",
-    "bboy",
-    "instrumentalfunk"
+    {
+      "genreName": "latin afrobeat",
+      "positioning": {
+        "top": 6641,
+        "left": 979
+      },
+      "style": {
+        "color": "#b58048",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/436b7f81a5c8776944738e1bfc5bb25a618d58ad",
+        "title": "e.g. Abayomy Afrobeat Orquestra \"Malunguinho\"",
+        "trackId": "6s15msjreg2553uO47iWz2"
+      },
+      "elementId": "item1112",
+      "href": "https://everynoise.com/engenremap-latinafrobeat.html"
+    },
+    {
+      "genreName": "bboy",
+      "positioning": {
+        "top": 3244,
+        "left": 1094
+      },
+      "style": {
+        "color": "#b97d5c",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e614baf91c61bb512aeef3b2a9c2c5ad165d4bc9",
+        "title": "e.g. Mr. Confuse \"Time to Move (feat. Alicia Cibola)\"",
+        "trackId": "2ho3qg0CbNupfUTsnJ3YpB"
+      },
+      "elementId": "item1230",
+      "href": "https://everynoise.com/engenremap-bboy.html"
+    },
+    {
+      "genreName": "instrumental funk",
+      "positioning": {
+        "top": 13212,
+        "left": 965
+      },
+      "style": {
+        "color": "#9c8386",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/db765389a5b5ea60fd298d06f34a0ab84b6546b8",
+        "title": "e.g. The New Mastersounds \"Freckles\"",
+        "trackId": "1cGpjqxs56wNKE6LOBnUcD"
+      },
+      "elementId": "item1238",
+      "href": "https://everynoise.com/engenremap-instrumentalfunk.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item152",
   "href": "https://everynoise.com/artistprofile.html?id=5xYs3nRDPg3VZukPlhjAlW",
-  "id": "5xYs3nRDPg3VZukPlhjAlW",
+  "spotifyId": "5xYs3nRDPg3VZukPlhjAlW",
+  "itunesId": null,
   "genres": [
-    "hungarianpop",
-    "classichungarianpop"
+    {
+      "genreName": "hungarian pop",
+      "positioning": {
+        "top": 5906,
+        "left": 858
+      },
+      "style": {
+        "color": "#b47f0c",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3f0d89c56f1a6d4359e11ed9b0b1356c05978375",
+        "title": "e.g. Dér Heni \"Ég Veled\"",
+        "trackId": "0LFvSXQYM0Z2anlD3iqJ8x"
+      },
+      "elementId": "item798",
+      "href": "https://everynoise.com/engenremap-hungarianpop.html"
+    },
+    {
+      "genreName": "classic hungarian pop",
+      "positioning": {
+        "top": 9155,
+        "left": 748
+      },
+      "style": {
+        "color": "#9c8309",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f96e7524598fa4859f0c1e22696a3198917d0e78",
+        "title": "e.g. Marta Zaray \"Homokora\"",
+        "trackId": "346sbskaY9boTa1pqwMpAG"
+      },
+      "elementId": "item3321",
+      "href": "https://everynoise.com/engenremap-classichungarianpop.html"
+    }
   ]
 }

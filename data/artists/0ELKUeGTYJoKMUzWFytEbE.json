@@ -15,9 +15,44 @@
   },
   "elementId": "item55",
   "href": "https://everynoise.com/artistprofile.html?id=0ELKUeGTYJoKMUzWFytEbE",
-  "id": "0ELKUeGTYJoKMUzWFytEbE",
+  "spotifyId": "0ELKUeGTYJoKMUzWFytEbE",
+  "itunesId": null,
   "genres": [
-    "ambientidm",
-    "dubmetal"
+    {
+      "genreName": "ambient idm",
+      "positioning": {
+        "top": 8162,
+        "left": 633
+      },
+      "style": {
+        "color": "#8792ba",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/81b01e92c421a365b3e8f9c9c44155814dd4b770",
+        "title": "e.g. Melorman \"Hands of Time\"",
+        "trackId": "0sqYMUn9OwDgBmvpCxIj8c"
+      },
+      "elementId": "item2600",
+      "href": "https://everynoise.com/engenremap-ambientidm.html"
+    },
+    {
+      "genreName": "dub metal",
+      "positioning": {
+        "top": 8644,
+        "left": 335
+      },
+      "style": {
+        "color": "#a76ca4",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a8e1e30fdae0dc29ecd35f1fb539335c2c12083e",
+        "title": "e.g. Scorn \"Exodus\"",
+        "trackId": "5r6RpYe7eKYBJH1jeVjG88"
+      },
+      "elementId": "item4695",
+      "href": "https://everynoise.com/engenremap-dubmetal.html"
+    }
   ]
 }

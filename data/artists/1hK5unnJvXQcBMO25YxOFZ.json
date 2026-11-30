@@ -15,9 +15,44 @@
   },
   "elementId": "item46",
   "href": "https://everynoise.com/artistprofile.html?id=1hK5unnJvXQcBMO25YxOFZ",
-  "id": "1hK5unnJvXQcBMO25YxOFZ",
+  "spotifyId": "1hK5unnJvXQcBMO25YxOFZ",
+  "itunesId": 53011971,
   "genres": [
-    "hiphouse",
-    "italodance"
+    {
+      "genreName": "hip house",
+      "positioning": {
+        "top": 1257,
+        "left": 1058
+      },
+      "style": {
+        "color": "#cd7742",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/82a1c5bc4cbf4aa75fe052a88c800f1096c0bf7b",
+        "title": "e.g. Technotronic \"Pump Up The Jam\"",
+        "trackId": "21qnJAMtzC6S5SESuqQLEK"
+      },
+      "elementId": "item620",
+      "href": "https://everynoise.com/engenremap-hiphouse.html"
+    },
+    {
+      "genreName": "italo dance",
+      "positioning": {
+        "top": 1393,
+        "left": 1028
+      },
+      "style": {
+        "color": "#d27b3a",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/05a631435afbcf73d5a8717563e47cfead85a2fc",
+        "title": "e.g. Danijay \"Il gioco dell'amore - Radio Smat Mix\"",
+        "trackId": "6Zl996mBlhDYjLK0RihHQH"
+      },
+      "elementId": "item777",
+      "href": "https://everynoise.com/engenremap-italodance.html"
+    }
   ]
 }

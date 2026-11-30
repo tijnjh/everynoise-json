@@ -15,9 +15,44 @@
   },
   "elementId": "item10",
   "href": "https://everynoise.com/artistprofile.html?id=1qzlNr9X6KoB5Dsxh1iMfs",
-  "id": "1qzlNr9X6KoB5Dsxh1iMfs",
+  "spotifyId": "1qzlNr9X6KoB5Dsxh1iMfs",
+  "itunesId": 46085301,
   "genres": [
-    "ghentindie",
-    "belgiannewwave"
+    {
+      "genreName": "ghent indie",
+      "positioning": {
+        "top": 9676,
+        "left": 618
+      },
+      "style": {
+        "color": "#898d44",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6e7445c0b7d09778294d67433ca94c3c0875a4f6",
+        "title": "e.g. Balthazar \"Losers\"",
+        "trackId": "6otUjBoNrp27EubqsoYGQx"
+      },
+      "elementId": "item3501",
+      "href": "https://everynoise.com/engenremap-ghentindie.html"
+    },
+    {
+      "genreName": "belgian new wave",
+      "positioning": {
+        "top": 3666,
+        "left": 777
+      },
+      "style": {
+        "color": "#ae794c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/eb3b616191473ff10eb0cdc0f1496521ba216da0",
+        "title": "e.g. TC Matic \"O La La La\"",
+        "trackId": "09uuSsYh4Gti5Ek6kUh17G"
+      },
+      "elementId": "item4193",
+      "href": "https://everynoise.com/engenremap-belgiannewwave.html"
+    }
   ]
 }

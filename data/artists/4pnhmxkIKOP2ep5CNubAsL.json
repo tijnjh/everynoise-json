@@ -15,9 +15,44 @@
   },
   "elementId": "item85",
   "href": "https://everynoise.com/artistprofile.html?id=4pnhmxkIKOP2ep5CNubAsL",
-  "id": "4pnhmxkIKOP2ep5CNubAsL",
+  "spotifyId": "4pnhmxkIKOP2ep5CNubAsL",
+  "itunesId": null,
   "genres": [
-    "bostonrock",
-    "janglepop"
+    {
+      "genreName": "boston rock",
+      "positioning": {
+        "top": 10662,
+        "left": 398
+      },
+      "style": {
+        "color": "#ae7225",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/eca7033266b0585faf8ced3f7ad1c9cd34f637b4",
+        "title": "e.g. The Breeders \"Cannonball\"",
+        "trackId": "1KdwPeY1WRWQGHCmRJTveb"
+      },
+      "elementId": "item910",
+      "href": "https://everynoise.com/engenremap-bostonrock.html"
+    },
+    {
+      "genreName": "jangle pop",
+      "positioning": {
+        "top": 10361,
+        "left": 443
+      },
+      "style": {
+        "color": "#aa791a",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/964bfcd9d3c2aad6f32539e91ffcb366c43ce2fa",
+        "title": "e.g. Let's Active \"Every Word Means No\"",
+        "trackId": "1HipoaSYHoDxgMxwTmGxQ7"
+      },
+      "elementId": "item1579",
+      "href": "https://everynoise.com/engenremap-janglepop.html"
+    }
   ]
 }

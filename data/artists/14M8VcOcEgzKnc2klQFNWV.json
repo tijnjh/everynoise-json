@@ -15,9 +15,44 @@
   },
   "elementId": "item8",
   "href": "https://everynoise.com/artistprofile.html?id=14M8VcOcEgzKnc2klQFNWV",
-  "id": "14M8VcOcEgzKnc2klQFNWV",
+  "spotifyId": "14M8VcOcEgzKnc2klQFNWV",
+  "itunesId": null,
   "genres": [
-    "norwegianclassical",
-    "hengellisetlaulut"
+    {
+      "genreName": "norwegian classical",
+      "positioning": {
+        "top": 22036,
+        "left": 329
+      },
+      "style": {
+        "color": "#18a4aa",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2a4edead58762b4c5fd38621a3ff91fc72e1c799",
+        "title": "e.g. Johan Svendsen \"2 Swedish Folk-Melodies, Op. 27: No. 1 Allt under himmelens faste: Adagio\"",
+        "trackId": "66m55ZqXx2Xlapb0eAyxr5"
+      },
+      "elementId": "item2342",
+      "href": "https://everynoise.com/engenremap-norwegianclassical.html"
+    },
+    {
+      "genreName": "hengelliset laulut",
+      "positioning": {
+        "top": 21559,
+        "left": 187
+      },
+      "style": {
+        "color": "#26a562",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e14564b62471257164bbaa1c8111871f8b1b07e5",
+        "title": "e.g. Anna-Mari Linna \"Siionin laulu 244: Niin monta kysymystä\"",
+        "trackId": "6l3FkTnnG1CXxC6YpG2Dye"
+      },
+      "elementId": "item4288",
+      "href": "https://everynoise.com/engenremap-hengellisetlaulut.html"
+    }
   ]
 }

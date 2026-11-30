@@ -15,9 +15,44 @@
   },
   "elementId": "item115",
   "href": "https://everynoise.com/artistprofile.html?id=3l1c6FUkdw4EsXBlW7K68q",
-  "id": "3l1c6FUkdw4EsXBlW7K68q",
+  "spotifyId": "3l1c6FUkdw4EsXBlW7K68q",
+  "itunesId": null,
   "genres": [
-    "shoegaze",
-    "japaneseshoegaze"
+    {
+      "genreName": "shoegaze",
+      "positioning": {
+        "top": 9401,
+        "left": 255
+      },
+      "style": {
+        "color": "#a97473",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c47ffeed1dfaaf95a2a3e0ef1c750126dec83493",
+        "title": "e.g. Chapterhouse \"Pearl\"",
+        "trackId": "19QGKOXTqmk1ezHQpiUIwA"
+      },
+      "elementId": "item286",
+      "href": "https://everynoise.com/engenremap-shoegaze.html"
+    },
+    {
+      "genreName": "japanese shoegaze",
+      "positioning": {
+        "top": 6604,
+        "left": 244
+      },
+      "style": {
+        "color": "#b17967",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f1434e77514f81ff1af70d8ae132fed4954a9d41",
+        "title": "e.g. Seventeen Years Old And Berlin Wall \"A Flower Of The Ground\"",
+        "trackId": "28eja7bcyzVjGqdce69Yj2"
+      },
+      "elementId": "item2056",
+      "href": "https://everynoise.com/engenremap-japaneseshoegaze.html"
+    }
   ]
 }

@@ -15,11 +15,80 @@
   },
   "elementId": "item4",
   "href": "https://everynoise.com/artistprofile.html?id=40MSz9KU6J8HDdfATbQzO2",
-  "id": "40MSz9KU6J8HDdfATbQzO2",
+  "spotifyId": "40MSz9KU6J8HDdfATbQzO2",
+  "itunesId": null,
   "genres": [
-    "deathgrass",
-    "psychobilly",
-    "gothabilly",
-    "varmlandrock"
+    {
+      "genreName": "deathgrass",
+      "positioning": {
+        "top": 12500,
+        "left": 549
+      },
+      "style": {
+        "color": "#b66d1c",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8c4b434a3cd991a4513cb449cb2c1320d81472a1",
+        "title": "e.g. Filthy Still \"Everyone's Sinnin' but Me\"",
+        "trackId": "6avorRD8J6bRhI13xfQ4br"
+      },
+      "elementId": "item1847",
+      "href": "https://everynoise.com/engenremap-deathgrass.html"
+    },
+    {
+      "genreName": "psychobilly",
+      "positioning": {
+        "top": 9206,
+        "left": 429
+      },
+      "style": {
+        "color": "#db5324",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c39f248d83d9615d5fdddf783efbe95d38618c48",
+        "title": "e.g. The Quakes \"Paint it black\"",
+        "trackId": "331SBcTVAaP8zeQ7zX1wBw"
+      },
+      "elementId": "item2064",
+      "href": "https://everynoise.com/engenremap-psychobilly.html"
+    },
+    {
+      "genreName": "gothabilly",
+      "positioning": {
+        "top": 7854,
+        "left": 344
+      },
+      "style": {
+        "color": "#c96035",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a291636987c822c48fbe8e45dfda3609f036c72d",
+        "title": "e.g. The Coffinshakers \"Last Night Down by the Grave\"",
+        "trackId": "06ZVHXmJC2PYUBdxVuyhxR"
+      },
+      "elementId": "item2844",
+      "href": "https://everynoise.com/engenremap-gothabilly.html"
+    },
+    {
+      "genreName": "varmland rock",
+      "positioning": {
+        "top": 7285,
+        "left": 396
+      },
+      "style": {
+        "color": "#bd7217",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9f581a6fa1eef5059b65b72dd72a2401437fc044",
+        "title": "e.g. Sven-Ingvars \"Två mörka ögon\"",
+        "trackId": "2hbEANVMzwrOparPvTy8iW"
+      },
+      "elementId": "item3604",
+      "href": "https://everynoise.com/engenremap-varmlandrock.html"
+    }
   ]
 }

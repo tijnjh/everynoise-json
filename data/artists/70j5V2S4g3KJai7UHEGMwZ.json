@@ -15,9 +15,44 @@
   },
   "elementId": "item39",
   "href": "https://everynoise.com/artistprofile.html?id=70j5V2S4g3KJai7UHEGMwZ",
-  "id": "70j5V2S4g3KJai7UHEGMwZ",
+  "spotifyId": "70j5V2S4g3KJai7UHEGMwZ",
+  "itunesId": null,
   "genres": [
-    "mandepop",
-    "westafricanjazz"
+    {
+      "genreName": "mande pop",
+      "positioning": {
+        "top": 12413,
+        "left": 955
+      },
+      "style": {
+        "color": "#998d24",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/99987cc5e859841a69ed3802e45619328176718b",
+        "title": "e.g. Kandia Kouyate \"Doninké\"",
+        "trackId": "7K238myNLYjRm86JZ14xhl"
+      },
+      "elementId": "item2090",
+      "href": "https://everynoise.com/engenremap-mandepop.html"
+    },
+    {
+      "genreName": "west african jazz",
+      "positioning": {
+        "top": 14045,
+        "left": 947
+      },
+      "style": {
+        "color": "#9e8b24",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f1b7dad37fd2be9c124ff7ee8c4114267221bd5f",
+        "title": "e.g. Horoya Band \"WèRè WèRè\"",
+        "trackId": "7ggJos2ObwOMqN7NbhCpLs"
+      },
+      "elementId": "item3877",
+      "href": "https://everynoise.com/engenremap-westafricanjazz.html"
+    }
   ]
 }

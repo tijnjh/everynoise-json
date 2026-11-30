@@ -15,9 +15,44 @@
   },
   "elementId": "item110",
   "href": "https://everynoise.com/artistprofile.html?id=5Cqy5kUi1EY01scjbz87eJ",
-  "id": "5Cqy5kUi1EY01scjbz87eJ",
+  "spotifyId": "5Cqy5kUi1EY01scjbz87eJ",
+  "itunesId": null,
   "genres": [
-    "latinrock",
-    "spanishstonerrock"
+    {
+      "genreName": "latin rock",
+      "positioning": {
+        "top": 5289,
+        "left": 711
+      },
+      "style": {
+        "color": "#b28212",
+        "fontSize": "113%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a5c1c6d54c02805228618fb5cf7496b6475086c9",
+        "title": "e.g. Los Fabulosos Cadillacs \"Vasos Vacíos - Remasterizado 2008\"",
+        "trackId": "198qSChSMQFuSimdeeY9gK"
+      },
+      "elementId": "item83",
+      "href": "https://everynoise.com/engenremap-latinrock.html"
+    },
+    {
+      "genreName": "spanish stoner rock",
+      "positioning": {
+        "top": 7952,
+        "left": 262
+      },
+      "style": {
+        "color": "#bd7652",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2c6c9a219337f8d94338f35777b289cc0ef0a088",
+        "title": "e.g. Bala \"Agitar\"",
+        "trackId": "1k66Gk6jE4QirGe9TzAxyB"
+      },
+      "elementId": "item5886",
+      "href": "https://everynoise.com/engenremap-spanishstonerrock.html"
+    }
   ]
 }

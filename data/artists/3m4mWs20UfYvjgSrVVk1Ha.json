@@ -15,10 +15,62 @@
   },
   "elementId": "item93",
   "href": "https://everynoise.com/artistprofile.html?id=3m4mWs20UfYvjgSrVVk1Ha",
-  "id": "3m4mWs20UfYvjgSrVVk1Ha",
+  "spotifyId": "3m4mWs20UfYvjgSrVVk1Ha",
+  "itunesId": null,
   "genres": [
-    "australianpsych",
-    "psychedelicdoom",
-    "australianmetal"
+    {
+      "genreName": "australian psych",
+      "positioning": {
+        "top": 9512,
+        "left": 275
+      },
+      "style": {
+        "color": "#c46e45",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3c94979af4fb63b224eaf55e0a0d23ec8e7cca8b",
+        "title": "e.g. Jack Harlon & the Dead Crows \"The Magnetic Ridge\"",
+        "trackId": "4rtHxFp5Zj5Zvsp3E02htc"
+      },
+      "elementId": "item544",
+      "href": "https://everynoise.com/engenremap-australianpsych.html"
+    },
+    {
+      "genreName": "psychedelic doom",
+      "positioning": {
+        "top": 10990,
+        "left": 214
+      },
+      "style": {
+        "color": "#bd7366",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/536caaba0c8fa5cd530a2a82a8c7c112b4042ae4",
+        "title": "e.g. Mothership \"High Strangeness\"",
+        "trackId": "7BwH9joPpvHIVyFnghQ5h1"
+      },
+      "elementId": "item2496",
+      "href": "https://everynoise.com/engenremap-psychedelicdoom.html"
+    },
+    {
+      "genreName": "australian metal",
+      "positioning": {
+        "top": 8037,
+        "left": 176
+      },
+      "style": {
+        "color": "#d7505c",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b704a28539e46b7e321802ee3e0f8ccae676f0dd",
+        "title": "e.g. Psycroptic \"Ob(Servant)\"",
+        "trackId": "5kiTQa4zZbzWpinynTou1X"
+      },
+      "elementId": "item2951",
+      "href": "https://everynoise.com/engenremap-australianmetal.html"
+    }
   ]
 }

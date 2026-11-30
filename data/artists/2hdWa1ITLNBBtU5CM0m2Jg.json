@@ -15,9 +15,44 @@
   },
   "elementId": "item48",
   "href": "https://everynoise.com/artistprofile.html?id=2hdWa1ITLNBBtU5CM0m2Jg",
-  "id": "2hdWa1ITLNBBtU5CM0m2Jg",
+  "spotifyId": "2hdWa1ITLNBBtU5CM0m2Jg",
+  "itunesId": null,
   "genres": [
-    "instrumentalbluegrass",
-    "bluegrassfiddle"
+    {
+      "genreName": "instrumental bluegrass",
+      "positioning": {
+        "top": 15009,
+        "left": 793
+      },
+      "style": {
+        "color": "#759a6f",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/89d9205616e27e4bdb9ddad9b395819ae7a4d71d",
+        "title": "e.g. Adam Steffey \"Durang's Hornpipe\"",
+        "trackId": "3641YZnq3rVsdJB4DPXDpt"
+      },
+      "elementId": "item2499",
+      "href": "https://everynoise.com/engenremap-instrumentalbluegrass.html"
+    },
+    {
+      "genreName": "bluegrass fiddle",
+      "positioning": {
+        "top": 15374,
+        "left": 609
+      },
+      "style": {
+        "color": "#75986f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b0d08f82f08707854891cf7f19aed158a2b37647",
+        "title": "e.g. Aubrey Haynie \"Eternal Blues\"",
+        "trackId": "4HitPhJOcrzOSmk7FyqkE6"
+      },
+      "elementId": "item5114",
+      "href": "https://everynoise.com/engenremap-bluegrassfiddle.html"
+    }
   ]
 }

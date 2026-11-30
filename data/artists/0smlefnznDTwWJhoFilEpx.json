@@ -15,9 +15,44 @@
   },
   "elementId": "item172",
   "href": "https://everynoise.com/artistprofile.html?id=0smlefnznDTwWJhoFilEpx",
-  "id": "0smlefnznDTwWJhoFilEpx",
+  "spotifyId": "0smlefnznDTwWJhoFilEpx",
+  "itunesId": null,
   "genres": [
-    "manele",
-    "classicromanianpop"
+    {
+      "genreName": "manele",
+      "positioning": {
+        "top": 4559,
+        "left": 1137
+      },
+      "style": {
+        "color": "#bf8807",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a5a669332f13995eb593c216a8abb01a57f44793",
+        "title": "e.g. Jean de la Craiova \"Viata De Golan\"",
+        "trackId": "5n6C37GsZ32r72o7FzZTyI"
+      },
+      "elementId": "item1001",
+      "href": "https://everynoise.com/engenremap-manele.html"
+    },
+    {
+      "genreName": "classic romanian pop",
+      "positioning": {
+        "top": 2805,
+        "left": 984
+      },
+      "style": {
+        "color": "#bd8119",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/dd565ad9d5bdd3629c69d8cf346d8e63db99a84d",
+        "title": "e.g. Hi-Q \"Gasca Mea / My Gang\"",
+        "trackId": "5xYKGAoVUgwK7XII4Kjttc"
+      },
+      "elementId": "item3361",
+      "href": "https://everynoise.com/engenremap-classicromanianpop.html"
+    }
   ]
 }

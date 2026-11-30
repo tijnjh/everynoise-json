@@ -15,9 +15,44 @@
   },
   "elementId": "item91",
   "href": "https://everynoise.com/artistprofile.html?id=5qN4ls3kU2aBB4skdIcewE",
-  "id": "5qN4ls3kU2aBB4skdIcewE",
+  "spotifyId": "5qN4ls3kU2aBB4skdIcewE",
+  "itunesId": null,
   "genres": [
-    "swedishsynthpop",
-    "uppsalaindie"
+    {
+      "genreName": "swedish synthpop",
+      "positioning": {
+        "top": 2820,
+        "left": 731
+      },
+      "style": {
+        "color": "#b08943",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f98bc590b4eaf9070462946798197fbadcf6fea3",
+        "title": "e.g. Mr Jones Machine \"Augustiljus\"",
+        "trackId": "0NDiKC84Qzonfo9QWo6zDj"
+      },
+      "elementId": "item907",
+      "href": "https://everynoise.com/engenremap-swedishsynthpop.html"
+    },
+    {
+      "genreName": "uppsala indie",
+      "positioning": {
+        "top": 7311,
+        "left": 477
+      },
+      "style": {
+        "color": "#ab7f27",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1a7dcb34737c1cba3a94606f9aa3a541aa993696",
+        "title": "e.g. Doktor Kosmos \"Hålla Din Hand\"",
+        "trackId": "1KisLC5k47O4hc7zzJmiF6"
+      },
+      "elementId": "item3902",
+      "href": "https://everynoise.com/engenremap-uppsalaindie.html"
+    }
   ]
 }

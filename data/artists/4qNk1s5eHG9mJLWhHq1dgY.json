@@ -15,9 +15,44 @@
   },
   "elementId": "item42",
   "href": "https://everynoise.com/artistprofile.html?id=4qNk1s5eHG9mJLWhHq1dgY",
-  "id": "4qNk1s5eHG9mJLWhHq1dgY",
+  "spotifyId": "4qNk1s5eHG9mJLWhHq1dgY",
+  "itunesId": null,
   "genres": [
-    "lithuanianindie",
-    "lithuanianjazz"
+    {
+      "genreName": "lithuanian indie",
+      "positioning": {
+        "top": 8739,
+        "left": 615
+      },
+      "style": {
+        "color": "#8c8d46",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d25d4553034755b85af9223babd9128b8fd8513d",
+        "title": "e.g. Pilnatys \"Kaip greit bėga laikas\"",
+        "trackId": "6V6eae8nTzSW6yq48OGMXL"
+      },
+      "elementId": "item4323",
+      "href": "https://everynoise.com/engenremap-lithuanianindie.html"
+    },
+    {
+      "genreName": "lithuanian jazz",
+      "positioning": {
+        "top": 16740,
+        "left": 758
+      },
+      "style": {
+        "color": "#5b9162",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b7f076a72a4ace4b9b29d322cbefbb9b98414cca",
+        "title": "e.g. Kedrostubùras \"Praplaukiantys\"",
+        "trackId": "3cvnHDEaNrbEeN6CnXEa0o"
+      },
+      "elementId": "item5955",
+      "href": "https://everynoise.com/engenremap-lithuanianjazz.html"
+    }
   ]
 }

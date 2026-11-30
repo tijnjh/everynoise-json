@@ -15,9 +15,44 @@
   },
   "elementId": "item44",
   "href": "https://everynoise.com/artistprofile.html?id=2G65kVNgyrZ8Q2rFE9ntNJ",
-  "id": "2G65kVNgyrZ8Q2rFE9ntNJ",
+  "spotifyId": "2G65kVNgyrZ8Q2rFE9ntNJ",
+  "itunesId": null,
   "genres": [
-    "swissmetal",
-    "newwaveofthrashmetal"
+    {
+      "genreName": "swiss metal",
+      "positioning": {
+        "top": 6185,
+        "left": 203
+      },
+      "style": {
+        "color": "#d9554b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/479059fd22756ef4aa4994fa0ebccd1ae92dec91",
+        "title": "e.g. Comaniac \"Desolation Manifest\"",
+        "trackId": "4nr3X7JLDZ0LXw5xFQZ0Ub"
+      },
+      "elementId": "item2696",
+      "href": "https://everynoise.com/engenremap-swissmetal.html"
+    },
+    {
+      "genreName": "new wave of thrash metal",
+      "positioning": {
+        "top": 7088,
+        "left": 242
+      },
+      "style": {
+        "color": "#f1443a",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6a1478f0ad469b953e1202a22a4072146cf0d4aa",
+        "title": "e.g. Thrashback \"Night of the Sacrifice\"",
+        "trackId": "7tOhVCRwE93AodlnPuyKwA"
+      },
+      "elementId": "item2870",
+      "href": "https://everynoise.com/engenremap-newwaveofthrashmetal.html"
+    }
   ]
 }

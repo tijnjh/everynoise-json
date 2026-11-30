@@ -15,9 +15,44 @@
   },
   "elementId": "item14",
   "href": "https://everynoise.com/artistprofile.html?id=2jdEmqdhRDQMr5yc9C9LrW",
-  "id": "2jdEmqdhRDQMr5yc9C9LrW",
+  "spotifyId": "2jdEmqdhRDQMr5yc9C9LrW",
+  "itunesId": null,
   "genres": [
-    "germansoundtrack",
-    "deepsoundtrack"
+    {
+      "genreName": "german soundtrack",
+      "positioning": {
+        "top": 15108,
+        "left": 255
+      },
+      "style": {
+        "color": "#429dc7",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/11895c194f1f90aa3a398a5df5669ad5a75818b5",
+        "title": "e.g. Hans Zimmer \"Cornfield Chase\"",
+        "trackId": "6pWgRkpqVfxnj3WuIcJ7WP"
+      },
+      "elementId": "item705",
+      "href": "https://everynoise.com/engenremap-germansoundtrack.html"
+    },
+    {
+      "genreName": "deep soundtrack",
+      "positioning": {
+        "top": 17300,
+        "left": 212
+      },
+      "style": {
+        "color": "#35a2c1",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/48ce2717c6578f70d7c6aa2aae866132615428ed",
+        "title": "e.g. Fabrizio Bondi \"Onde - Tema d'amore\"",
+        "trackId": "1frrsFFZ5JApDaGJmj2mKO"
+      },
+      "elementId": "item3285",
+      "href": "https://everynoise.com/engenremap-deepsoundtrack.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item51",
   "href": "https://everynoise.com/artistprofile.html?id=3gHghQBIkY1bax2uz4XdOo",
-  "id": "3gHghQBIkY1bax2uz4XdOo",
+  "spotifyId": "3gHghQBIkY1bax2uz4XdOo",
+  "itunesId": null,
   "genres": [
-    "mambochileno",
-    "reggaetonchileno"
+    {
+      "genreName": "mambo chileno",
+      "positioning": {
+        "top": 4016,
+        "left": 1168
+      },
+      "style": {
+        "color": "#b09105",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d99a03523cfeb0429e1acbfdd9e1b730ea3a3914",
+        "title": "e.g. Luxian \"Amor de Colegio\"",
+        "trackId": "1mVr9nlGK8jcvEpDroZKlw"
+      },
+      "elementId": "item560",
+      "href": "https://everynoise.com/engenremap-mambochileno.html"
+    },
+    {
+      "genreName": "reggaeton chileno",
+      "positioning": {
+        "top": 3624,
+        "left": 1112
+      },
+      "style": {
+        "color": "#b58d03",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/95587ffefc904057021578375c4710b58a2de377",
+        "title": "e.g. Carlitos Junior \"SE LA ROA\"",
+        "trackId": "7jRttJ5kxtLZunhg1uKQ8n"
+      },
+      "elementId": "item680",
+      "href": "https://everynoise.com/engenremap-reggaetonchileno.html"
+    }
   ]
 }

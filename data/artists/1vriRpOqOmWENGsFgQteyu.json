@@ -15,9 +15,44 @@
   },
   "elementId": "item19",
   "href": "https://everynoise.com/artistprofile.html?id=1vriRpOqOmWENGsFgQteyu",
-  "id": "1vriRpOqOmWENGsFgQteyu",
+  "spotifyId": "1vriRpOqOmWENGsFgQteyu",
+  "itunesId": 74343315,
   "genres": [
-    "jazzorchestra",
-    "modernbigband"
+    {
+      "genreName": "jazz orchestra",
+      "positioning": {
+        "top": 17651,
+        "left": 563
+      },
+      "style": {
+        "color": "#648367",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/908be4ba764330e365a39346fb04020319c2c80c",
+        "title": "e.g. Gordon Goodwin's Big Phat Band \"Sing Sang Sung\"",
+        "trackId": "4gb74G69RVuBBn8I9RViqh"
+      },
+      "elementId": "item4510",
+      "href": "https://everynoise.com/engenremap-jazzorchestra.html"
+    },
+    {
+      "genreName": "modern big band",
+      "positioning": {
+        "top": 15572,
+        "left": 700
+      },
+      "style": {
+        "color": "#51945d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d5d710780fb8befc712d68c96b332234df427502",
+        "title": "e.g. Alan Baylock Jazz Orchestra \"Torque\"",
+        "trackId": "1gfi4nhZ4SFmh0U9mFrmsi"
+      },
+      "elementId": "item4626",
+      "href": "https://everynoise.com/engenremap-modernbigband.html"
+    }
   ]
 }

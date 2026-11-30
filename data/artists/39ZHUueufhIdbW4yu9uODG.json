@@ -15,9 +15,44 @@
   },
   "elementId": "item86",
   "href": "https://everynoise.com/artistprofile.html?id=39ZHUueufhIdbW4yu9uODG",
-  "id": "39ZHUueufhIdbW4yu9uODG",
+  "spotifyId": "39ZHUueufhIdbW4yu9uODG",
+  "itunesId": null,
   "genres": [
-    "metropopolis",
-    "britishsoul"
+    {
+      "genreName": "metropopolis",
+      "positioning": {
+        "top": 5410,
+        "left": 535
+      },
+      "style": {
+        "color": "#a78926",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/60c0795cc706877dc802903376c2d3a2ac370644",
+        "title": "e.g. MS MR \"Hurricane\"",
+        "trackId": "4YLrDf8qrpEfGo8Btndj08"
+      },
+      "elementId": "item147",
+      "href": "https://everynoise.com/engenremap-metropopolis.html"
+    },
+    {
+      "genreName": "british soul",
+      "positioning": {
+        "top": 6791,
+        "left": 847
+      },
+      "style": {
+        "color": "#998a0f",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7c85f376ca9618554d26d16c4768431da5ce20af",
+        "title": "e.g. GABRIELLE \"Out Of Reach\"",
+        "trackId": "0HKD13PLq2WicViBBhSrOl"
+      },
+      "elementId": "item171",
+      "href": "https://everynoise.com/engenremap-britishsoul.html"
+    }
   ]
 }

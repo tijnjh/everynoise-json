@@ -15,9 +15,44 @@
   },
   "elementId": "item31",
   "href": "https://everynoise.com/artistprofile.html?id=2QhDTuCHMlTTezJBZXMGzQ",
-  "id": "2QhDTuCHMlTTezJBZXMGzQ",
+  "spotifyId": "2QhDTuCHMlTTezJBZXMGzQ",
+  "itunesId": null,
   "genres": [
-    "darksynthpop",
-    "darkpostpunk"
+    {
+      "genreName": "dark synthpop",
+      "positioning": {
+        "top": 2162,
+        "left": 556
+      },
+      "style": {
+        "color": "#bd836c",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/850d6a5f713e2b275c6e0715946f733558a47c55",
+        "title": "e.g. WINGTIPS \"The Eye That Follows Suit\"",
+        "trackId": "1P0bvab7gSj5q0PciHviPC"
+      },
+      "elementId": "item1223",
+      "href": "https://everynoise.com/engenremap-darksynthpop.html"
+    },
+    {
+      "genreName": "dark post-punk",
+      "positioning": {
+        "top": 2440,
+        "left": 408
+      },
+      "style": {
+        "color": "#c27d8a",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7ea74a9b0c5ea930936c5751114fd823af70b3fd",
+        "title": "e.g. Undertheskin \"Drown\"",
+        "trackId": "3AFKSIXELjQGDLOeNeBoDi"
+      },
+      "elementId": "item1881",
+      "href": "https://everynoise.com/engenremap-darkpostpunk.html"
+    }
   ]
 }

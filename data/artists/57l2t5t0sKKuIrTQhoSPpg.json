@@ -15,9 +15,44 @@
   },
   "elementId": "item17",
   "href": "https://everynoise.com/artistprofile.html?id=57l2t5t0sKKuIrTQhoSPpg",
-  "id": "57l2t5t0sKKuIrTQhoSPpg",
+  "spotifyId": "57l2t5t0sKKuIrTQhoSPpg",
+  "itunesId": null,
   "genres": [
-    "cologneindie",
-    "germanindiepop"
+    {
+      "genreName": "cologne indie",
+      "positioning": {
+        "top": 6803,
+        "left": 586
+      },
+      "style": {
+        "color": "#a98231",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b88f5c5fd8c57612e8fe9d3f4e939edabd258e1a",
+        "title": "e.g. AnnenMayKantereit \"Tom's Diner\"",
+        "trackId": "0oA9wBGDY4uyILLg4GymWP"
+      },
+      "elementId": "item1683",
+      "href": "https://everynoise.com/engenremap-cologneindie.html"
+    },
+    {
+      "genreName": "german indie pop",
+      "positioning": {
+        "top": 5579,
+        "left": 756
+      },
+      "style": {
+        "color": "#9e8c2a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6c3c12f4d54e85499adc77aebdeb0a1cbe5999dd",
+        "title": "e.g. Betterov \"Schlaf gut\"",
+        "trackId": "7F1tsrQG6qkTU0J33oJULz"
+      },
+      "elementId": "item3152",
+      "href": "https://everynoise.com/engenremap-germanindiepop.html"
+    }
   ]
 }

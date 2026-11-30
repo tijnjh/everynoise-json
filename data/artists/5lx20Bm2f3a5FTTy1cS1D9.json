@@ -15,10 +15,62 @@
   },
   "elementId": "item150",
   "href": "https://everynoise.com/artistprofile.html?id=5lx20Bm2f3a5FTTy1cS1D9",
-  "id": "5lx20Bm2f3a5FTTy1cS1D9",
+  "spotifyId": "5lx20Bm2f3a5FTTy1cS1D9",
+  "itunesId": 569877398,
   "genres": [
-    "voidgaze",
-    "icelandicmetal",
-    "icelandicblackmetal"
+    {
+      "genreName": "voidgaze",
+      "positioning": {
+        "top": 10575,
+        "left": 34
+      },
+      "style": {
+        "color": "#bf50b3",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/dd3b9bc0d7e430b6ddcbdf8516328e24a578f8dd",
+        "title": "e.g. Akhlys \"Somniloquy\"",
+        "trackId": "2VcUCQOHipFsstRNAublQD"
+      },
+      "elementId": "item2901",
+      "href": "https://everynoise.com/engenremap-voidgaze.html"
+    },
+    {
+      "genreName": "icelandic metal",
+      "positioning": {
+        "top": 9439,
+        "left": 178
+      },
+      "style": {
+        "color": "#ca5c61",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4bc40f4c493297bd6dbda71f9040d0dd4325a2c1",
+        "title": "e.g. Misþyrming \"Hælið\"",
+        "trackId": "7h9Vtbws7PZsCKAYBkxSwL"
+      },
+      "elementId": "item4880",
+      "href": "https://everynoise.com/engenremap-icelandicmetal.html"
+    },
+    {
+      "genreName": "icelandic black metal",
+      "positioning": {
+        "top": 9154,
+        "left": 52
+      },
+      "style": {
+        "color": "#c4579a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/28ff369c9914eae73633def9db6566de5cdf279d",
+        "title": "e.g. Sinmara \"Apparitions\"",
+        "trackId": "4b5bGF3tZzMjAntjFx451y"
+      },
+      "elementId": "item5030",
+      "href": "https://everynoise.com/engenremap-icelandicblackmetal.html"
+    }
   ]
 }

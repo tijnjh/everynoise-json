@@ -15,10 +15,62 @@
   },
   "elementId": "item79",
   "href": "https://everynoise.com/artistprofile.html?id=2qBYZfzQsb5U9OwqNayuT1",
-  "id": "2qBYZfzQsb5U9OwqNayuT1",
+  "spotifyId": "2qBYZfzQsb5U9OwqNayuT1",
+  "itunesId": null,
   "genres": [
-    "breakcore",
-    "doomcore",
-    "powernoise"
+    {
+      "genreName": "breakcore",
+      "positioning": {
+        "top": 4237,
+        "left": 783
+      },
+      "style": {
+        "color": "#c96792",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c8cf98befeca6f8584324f5ad74bf9fa2286de9b",
+        "title": "e.g. Ladyscraper \"My Gums Bleed For This Type Of Shit\"",
+        "trackId": "5taH4EtIKoVksnO8zomhrk"
+      },
+      "elementId": "item3209",
+      "href": "https://everynoise.com/engenremap-breakcore.html"
+    },
+    {
+      "genreName": "doomcore",
+      "positioning": {
+        "top": 2463,
+        "left": 561
+      },
+      "style": {
+        "color": "#e15493",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/154218dd6a0f1422636e5038149391df981339a7",
+        "title": "e.g. Embrionyc \"What This Music Used to Be\"",
+        "trackId": "3lArQPe5hvjEyT5Zc5LivW"
+      },
+      "elementId": "item4783",
+      "href": "https://everynoise.com/engenremap-doomcore.html"
+    },
+    {
+      "genreName": "power noise",
+      "positioning": {
+        "top": 2572,
+        "left": 601
+      },
+      "style": {
+        "color": "#ca6797",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6509fb87813a8ba52ee828cab9204dff17d05e7c",
+        "title": "e.g. Synapscape \"Rhythm\"",
+        "trackId": "55t32gXdXuc17ll2eSMztW"
+      },
+      "elementId": "item4800",
+      "href": "https://everynoise.com/engenremap-powernoise.html"
+    }
   ]
 }

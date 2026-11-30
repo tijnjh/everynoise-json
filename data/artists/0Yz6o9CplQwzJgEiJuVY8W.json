@@ -15,9 +15,44 @@
   },
   "elementId": "item284",
   "href": "https://everynoise.com/artistprofile.html?id=0Yz6o9CplQwzJgEiJuVY8W",
-  "id": "0Yz6o9CplQwzJgEiJuVY8W",
+  "spotifyId": "0Yz6o9CplQwzJgEiJuVY8W",
+  "itunesId": null,
   "genres": [
-    "musicamexicana",
-    "sierreno"
+    {
+      "genreName": "musica mexicana",
+      "positioning": {
+        "top": 13121,
+        "left": 986
+      },
+      "style": {
+        "color": "#988f04",
+        "fontSize": "126%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/77d607329b195dceb8adc4fac811e2456c5ef410",
+        "title": "e.g. Voz De Mando \"Levantando Polvadera\"",
+        "trackId": "4rQyZTWAh23M9fndTO0TWG"
+      },
+      "elementId": "item12",
+      "href": "https://everynoise.com/engenremap-musicamexicana.html"
+    },
+    {
+      "genreName": "sierreno",
+      "positioning": {
+        "top": 13402,
+        "left": 1032
+      },
+      "style": {
+        "color": "#9f8d01",
+        "fontSize": "121%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3c714f7761f69f05e01a9ef084e6f31d2f4a643d",
+        "title": "e.g. Hijos De Barron \"Y Si Se Quiere Ir\"",
+        "trackId": "2qWX4mvuOfCvGgHAV1sWQO"
+      },
+      "elementId": "item24",
+      "href": "https://everynoise.com/engenremap-sierreno.html"
+    }
   ]
 }

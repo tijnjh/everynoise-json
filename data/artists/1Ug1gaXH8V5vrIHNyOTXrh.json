@@ -15,9 +15,44 @@
   },
   "elementId": "item28",
   "href": "https://everynoise.com/artistprofile.html?id=1Ug1gaXH8V5vrIHNyOTXrh",
-  "id": "1Ug1gaXH8V5vrIHNyOTXrh",
+  "spotifyId": "1Ug1gaXH8V5vrIHNyOTXrh",
+  "itunesId": null,
   "genres": [
-    "britishdanceband",
-    "musichall"
+    {
+      "genreName": "british dance band",
+      "positioning": {
+        "top": 20602,
+        "left": 817
+      },
+      "style": {
+        "color": "#438f53",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2b29852938826ff5966b00b454502e92e72f6edc",
+        "title": "e.g. Henry Hall & The BBC Dance Orchestra \"I'm Putting All My Eggs In One Basket\"",
+        "trackId": "2NSmUtEOelMUTO2GLH7AS4"
+      },
+      "elementId": "item3280",
+      "href": "https://everynoise.com/engenremap-britishdanceband.html"
+    },
+    {
+      "genreName": "music hall",
+      "positioning": {
+        "top": 19808,
+        "left": 862
+      },
+      "style": {
+        "color": "#4f8c15",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/509cace929b5a62d370359eaf67abfcb0b95c5cd",
+        "title": "e.g. Tommy Handley \"Forty Seven Ginger Headed Sailors\"",
+        "trackId": "2j8jxS1zopQ1EyeHRUjEpi"
+      },
+      "elementId": "item3721",
+      "href": "https://everynoise.com/engenremap-musichall.html"
+    }
   ]
 }

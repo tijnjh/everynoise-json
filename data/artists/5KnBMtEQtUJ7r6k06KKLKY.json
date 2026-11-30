@@ -15,9 +15,44 @@
   },
   "elementId": "item52",
   "href": "https://everynoise.com/artistprofile.html?id=5KnBMtEQtUJ7r6k06KKLKY",
-  "id": "5KnBMtEQtUJ7r6k06KKLKY",
+  "spotifyId": "5KnBMtEQtUJ7r6k06KKLKY",
+  "itunesId": null,
   "genres": [
-    "vocalensemble",
-    "germanchoir"
+    {
+      "genreName": "vocal ensemble",
+      "positioning": {
+        "top": 21791,
+        "left": 231
+      },
+      "style": {
+        "color": "#21a61a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3920768b3fc2ef880953d22e325709d2683aad47",
+        "title": "e.g. A Sei Voci \"Missa l'homme armé super voces musicales: V. Agnus Dei\"",
+        "trackId": "0Z0JD8rj0ZgQ9zuHawbUdg"
+      },
+      "elementId": "item5150",
+      "href": "https://everynoise.com/engenremap-vocalensemble.html"
+    },
+    {
+      "genreName": "german choir",
+      "positioning": {
+        "top": 21571,
+        "left": 268
+      },
+      "style": {
+        "color": "#2e981f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/355c4e55fc74527e810fa237de9cf053a70fbe15",
+        "title": "e.g. RIAS Kammerchor \"St. Matthew Passion, BWV 244, Part I: No. 1, \"Kommt, ihr Töchter, helft mir klagen\" (Chorus I & II)\"",
+        "trackId": "7nVJBlD3jmbaq3w6iv6Ygm"
+      },
+      "elementId": "item5672",
+      "href": "https://everynoise.com/engenremap-germanchoir.html"
+    }
   ]
 }

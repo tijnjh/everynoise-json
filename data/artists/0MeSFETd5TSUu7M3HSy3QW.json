@@ -15,9 +15,44 @@
   },
   "elementId": "item76",
   "href": "https://everynoise.com/artistprofile.html?id=0MeSFETd5TSUu7M3HSy3QW",
-  "id": "0MeSFETd5TSUu7M3HSy3QW",
+  "spotifyId": "0MeSFETd5TSUu7M3HSy3QW",
+  "itunesId": null,
   "genres": [
-    "postminimalism",
-    "contemporaryclassical"
+    {
+      "genreName": "post-minimalism",
+      "positioning": {
+        "top": 20293,
+        "left": 418
+      },
+      "style": {
+        "color": "#31a6ba",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4d09cb0ff1f2d0982290b64883df3fb4de15b8bf",
+        "title": "e.g. John Adams \"Adams: Hallelujah Junction: 1st Movement\"",
+        "trackId": "4A1VmZQ2rdCS07En1TLDNb"
+      },
+      "elementId": "item1570",
+      "href": "https://everynoise.com/engenremap-postminimalism.html"
+    },
+    {
+      "genreName": "contemporary classical",
+      "positioning": {
+        "top": 21803,
+        "left": 329
+      },
+      "style": {
+        "color": "#1d9e96",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bffd59b41d8743374db2f2e44ca756d0ef02ce74",
+        "title": "e.g. Sofia Gubaidulina \"String Quartet No. 2\"",
+        "trackId": "0SmH4R3Crc2MjeKXZRWszq"
+      },
+      "elementId": "item1655",
+      "href": "https://everynoise.com/engenremap-contemporaryclassical.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item54",
   "href": "https://everynoise.com/artistprofile.html?id=4hldhojKXEIkSoWBZah7Ww",
-  "id": "4hldhojKXEIkSoWBZah7Ww",
+  "spotifyId": "4hldhojKXEIkSoWBZah7Ww",
+  "itunesId": null,
   "genres": [
-    "emotionalblackmetal",
-    "nzmetal"
+    {
+      "genreName": "emotional black metal",
+      "positioning": {
+        "top": 9981,
+        "left": 45
+      },
+      "style": {
+        "color": "#ac64bc",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7d9d4e4b40bf08219c70b1540a5fdc2243ed5ef7",
+        "title": "e.g. Lantlôs \"Lake Fantasy\"",
+        "trackId": "6ripTgTnhs9hnD4qaE3Sci"
+      },
+      "elementId": "item3748",
+      "href": "https://everynoise.com/engenremap-emotionalblackmetal.html"
+    },
+    {
+      "genreName": "nz metal",
+      "positioning": {
+        "top": 7322,
+        "left": 192
+      },
+      "style": {
+        "color": "#dc5061",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8f38112b639be13a09912a5d151c313a1771c934",
+        "title": "e.g. 8 Foot Sativa \"8 Foot Sativa, Pt. 2\"",
+        "trackId": "0V77kzM8oObHXHSaYt4jAP"
+      },
+      "elementId": "item4418",
+      "href": "https://everynoise.com/engenremap-nzmetal.html"
+    }
   ]
 }

@@ -15,10 +15,62 @@
   },
   "elementId": "item262",
   "href": "https://everynoise.com/artistprofile.html?id=2FA4IaR4n2v6bQosKj9tkm",
-  "id": "2FA4IaR4n2v6bQosKj9tkm",
+  "spotifyId": "2FA4IaR4n2v6bQosKj9tkm",
+  "itunesId": null,
   "genres": [
-    "classiciskelma",
-    "vintagefinnishjazz",
-    "harmonikka"
+    {
+      "genreName": "classic iskelma",
+      "positioning": {
+        "top": 14132,
+        "left": 711
+      },
+      "style": {
+        "color": "#7c8f07",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ec3fdd6d19eb98e1093ded5be17d89f6f9784f9c",
+        "title": "e.g. Marita Taavitsainen \"André\"",
+        "trackId": "7u8VaxyRzg4ZTcUIrCfxDt"
+      },
+      "elementId": "item1731",
+      "href": "https://everynoise.com/engenremap-classiciskelma.html"
+    },
+    {
+      "genreName": "vintage finnish jazz",
+      "positioning": {
+        "top": 19316,
+        "left": 670
+      },
+      "style": {
+        "color": "#4b970d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9511b4d98abdca809bf67d04cb764ae78a7f02da",
+        "title": "e.g. Eugen Malmstén \"Sillanpään marssilaulu\"",
+        "trackId": "6tvgGhw1Q7qtcCmCvpFkMB"
+      },
+      "elementId": "item5712",
+      "href": "https://everynoise.com/engenremap-vintagefinnishjazz.html"
+    },
+    {
+      "genreName": "harmonikka",
+      "positioning": {
+        "top": 16131,
+        "left": 736
+      },
+      "style": {
+        "color": "#569d5a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a327be80b191d8e01762981472b89cc6c818e04b",
+        "title": "e.g. Taito Vainio \"Ilta Välimerellä\"",
+        "trackId": "2BhgH1rkbH8ooQTUoRwkBq"
+      },
+      "elementId": "item6107",
+      "href": "https://everynoise.com/engenremap-harmonikka.html"
+    }
   ]
 }

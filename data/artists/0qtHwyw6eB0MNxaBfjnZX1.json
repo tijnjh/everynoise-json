@@ -15,9 +15,44 @@
   },
   "elementId": "item120",
   "href": "https://everynoise.com/artistprofile.html?id=0qtHwyw6eB0MNxaBfjnZX1",
-  "id": "0qtHwyw6eB0MNxaBfjnZX1",
+  "spotifyId": "0qtHwyw6eB0MNxaBfjnZX1",
+  "itunesId": null,
   "genres": [
-    "armenianpop",
-    "armenianhiphop"
+    {
+      "genreName": "armenian pop",
+      "positioning": {
+        "top": 7793,
+        "left": 795
+      },
+      "style": {
+        "color": "#ae820b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/29d69446790a89c1a5205a49eb4df3e69596906d",
+        "title": "e.g. Arman Hovhannisyan \"Im Arev\"",
+        "trackId": "5VFLavNWVeelUgtCDuXKgi"
+      },
+      "elementId": "item3205",
+      "href": "https://everynoise.com/engenremap-armenianpop.html"
+    },
+    {
+      "genreName": "armenian hip hop",
+      "positioning": {
+        "top": 8915,
+        "left": 1040
+      },
+      "style": {
+        "color": "#a48909",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e595933eaf3b6cbdf700dac9e15918514af4b31f",
+        "title": "e.g. Narek Mets Hayq \"Ara Vay\"",
+        "trackId": "3mk3DLjmpzelXXE1rSZiW3"
+      },
+      "elementId": "item3629",
+      "href": "https://everynoise.com/engenremap-armenianhiphop.html"
+    }
   ]
 }

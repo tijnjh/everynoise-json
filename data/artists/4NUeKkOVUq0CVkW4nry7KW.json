@@ -15,9 +15,44 @@
   },
   "elementId": "item37",
   "href": "https://everynoise.com/artistprofile.html?id=4NUeKkOVUq0CVkW4nry7KW",
-  "id": "4NUeKkOVUq0CVkW4nry7KW",
+  "spotifyId": "4NUeKkOVUq0CVkW4nry7KW",
+  "itunesId": null,
   "genres": [
-    "jazzrock",
-    "synthprog"
+    {
+      "genreName": "jazz rock",
+      "positioning": {
+        "top": 14488,
+        "left": 537
+      },
+      "style": {
+        "color": "#967243",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/093c792105c2f8ee6fab05c1f66c52d8ef42e567",
+        "title": "e.g. Hatfield & The North \"Didn't Matter Anyway\"",
+        "trackId": "6BohshBOIjQpbwEyuBBYQA"
+      },
+      "elementId": "item2432",
+      "href": "https://everynoise.com/engenremap-jazzrock.html"
+    },
+    {
+      "genreName": "synth prog",
+      "positioning": {
+        "top": 12734,
+        "left": 429
+      },
+      "style": {
+        "color": "#898467",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5f45f241f0b9671a37570002cb65aae7f2e9e69b",
+        "title": "e.g. Neuschwanstein \"Loafer Jack\"",
+        "trackId": "4XLBJiWoGg6BZhQsVAVHRp"
+      },
+      "elementId": "item3486",
+      "href": "https://everynoise.com/engenremap-synthprog.html"
+    }
   ]
 }

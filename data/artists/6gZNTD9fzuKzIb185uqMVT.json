@@ -15,9 +15,44 @@
   },
   "elementId": "item70",
   "href": "https://everynoise.com/artistprofile.html?id=6gZNTD9fzuKzIb185uqMVT",
-  "id": "6gZNTD9fzuKzIb185uqMVT",
+  "spotifyId": "6gZNTD9fzuKzIb185uqMVT",
+  "itunesId": null,
   "genres": [
-    "progressivealternative",
-    "australianpostrock"
+    {
+      "genreName": "progressive alternative",
+      "positioning": {
+        "top": 7707,
+        "left": 344
+      },
+      "style": {
+        "color": "#b37b30",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d2dd84eb14d504ea8d87845f2de8dbbd277f6d4e",
+        "title": "e.g. boil \"Sleepwalker\"",
+        "trackId": "5uh5i7QHU90oZOevYv5Fi8"
+      },
+      "elementId": "item3472",
+      "href": "https://everynoise.com/engenremap-progressivealternative.html"
+    },
+    {
+      "genreName": "australian post-rock",
+      "positioning": {
+        "top": 11441,
+        "left": 292
+      },
+      "style": {
+        "color": "#848eba",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3a9371e0b8cd5eb28f2594629ae4bdec60498574",
+        "title": "e.g. sleepmakeswaves \"It's Dark, It's Cold, It's Winter\"",
+        "trackId": "64MimfdzjqHsBpxr8pUuCR"
+      },
+      "elementId": "item4785",
+      "href": "https://everynoise.com/engenremap-australianpostrock.html"
+    }
   ]
 }

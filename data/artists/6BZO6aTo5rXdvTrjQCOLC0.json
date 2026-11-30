@@ -15,9 +15,44 @@
   },
   "elementId": "item78",
   "href": "https://everynoise.com/artistprofile.html?id=6BZO6aTo5rXdvTrjQCOLC0",
-  "id": "6BZO6aTo5rXdvTrjQCOLC0",
+  "spotifyId": "6BZO6aTo5rXdvTrjQCOLC0",
+  "itunesId": null,
   "genres": [
-    "newjerseyhardcore",
-    "orgcore"
+    {
+      "genreName": "new jersey hardcore",
+      "positioning": {
+        "top": 10868,
+        "left": 304
+      },
+      "style": {
+        "color": "#d85523",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e6c230f8c0fd63bae02b456958fac037a2b4376e",
+        "title": "e.g. Floorpunch \"Intro / Changes\"",
+        "trackId": "27GXSDl8uDYZWaOoAqucPy"
+      },
+      "elementId": "item1506",
+      "href": "https://everynoise.com/engenremap-newjerseyhardcore.html"
+    },
+    {
+      "genreName": "orgcore",
+      "positioning": {
+        "top": 8432,
+        "left": 285
+      },
+      "style": {
+        "color": "#e05319",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/22a1709b599d9f96fe27cc9aaa9696de8cdef7f0",
+        "title": "e.g. American Steel \"Hurtlin'\"",
+        "trackId": "5cI6WyRCDItkzHGn5WOZn8"
+      },
+      "elementId": "item1914",
+      "href": "https://everynoise.com/engenremap-orgcore.html"
+    }
   ]
 }

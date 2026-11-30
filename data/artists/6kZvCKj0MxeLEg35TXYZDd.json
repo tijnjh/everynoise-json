@@ -15,9 +15,44 @@
   },
   "elementId": "item46",
   "href": "https://everynoise.com/artistprofile.html?id=6kZvCKj0MxeLEg35TXYZDd",
-  "id": "6kZvCKj0MxeLEg35TXYZDd",
+  "spotifyId": "6kZvCKj0MxeLEg35TXYZDd",
+  "itunesId": null,
   "genres": [
-    "turkishfolk",
-    "kurdishpop"
+    {
+      "genreName": "turkish folk",
+      "positioning": {
+        "top": 15746,
+        "left": 609
+      },
+      "style": {
+        "color": "#779212",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8a34e5df38d6d6d255373f2dd026f536982cb5b8",
+        "title": "e.g. Hüseyin Turan \"Edremit'in Gelini\"",
+        "trackId": "4u6nd30NTdh5sjE815I6N3"
+      },
+      "elementId": "item571",
+      "href": "https://everynoise.com/engenremap-turkishfolk.html"
+    },
+    {
+      "genreName": "kurdish pop",
+      "positioning": {
+        "top": 10019,
+        "left": 763
+      },
+      "style": {
+        "color": "#ae7b09",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/98e4d474de300976d5cd475805c8354a4b8f664b",
+        "title": "e.g. Erol Berxwedan \"Yare Tu Zani\"",
+        "trackId": "1IpbwshIhQtoiMwbbCv1qo"
+      },
+      "elementId": "item1540",
+      "href": "https://everynoise.com/engenremap-kurdishpop.html"
+    }
   ]
 }

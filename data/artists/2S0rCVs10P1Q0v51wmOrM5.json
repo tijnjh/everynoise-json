@@ -15,10 +15,62 @@
   },
   "elementId": "item5",
   "href": "https://everynoise.com/artistprofile.html?id=2S0rCVs10P1Q0v51wmOrM5",
-  "id": "2S0rCVs10P1Q0v51wmOrM5",
+  "spotifyId": "2S0rCVs10P1Q0v51wmOrM5",
+  "itunesId": 2135649,
   "genres": [
-    "neworleansjazz",
-    "dixieland",
-    "brassband"
+    {
+      "genreName": "new orleans jazz",
+      "positioning": {
+        "top": 19433,
+        "left": 1002
+      },
+      "style": {
+        "color": "#5a8472",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/09c87fc7d722f72143f38c6e9cb85bd4d8c678b2",
+        "title": "e.g. Kid Ory \"The Bucket's Got a Hole in It\"",
+        "trackId": "6ZRsVuvtvim8tY5H3gWBxG"
+      },
+      "elementId": "item1329",
+      "href": "https://everynoise.com/engenremap-neworleansjazz.html"
+    },
+    {
+      "genreName": "dixieland",
+      "positioning": {
+        "top": 19521,
+        "left": 1028
+      },
+      "style": {
+        "color": "#5d8077",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/86e25b67bdabc01583ad4fd2f5797c07c2a4a615",
+        "title": "e.g. King Oliver \"Speakeasy Blues\"",
+        "trackId": "1mWA7EZ5MEVD7GJg57wPpB"
+      },
+      "elementId": "item1331",
+      "href": "https://everynoise.com/engenremap-dixieland.html"
+    },
+    {
+      "genreName": "brass band",
+      "positioning": {
+        "top": 14638,
+        "left": 758
+      },
+      "style": {
+        "color": "#818480",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/80e5bd5b7252905f16816803c16a322affa5294b",
+        "title": "e.g. Rebirth Brass Band \"Do Whatcha Wanna\"",
+        "trackId": "5UqzRN9qi2oxmKWff9oIRC"
+      },
+      "elementId": "item2595",
+      "href": "https://everynoise.com/engenremap-brassband.html"
+    }
   ]
 }

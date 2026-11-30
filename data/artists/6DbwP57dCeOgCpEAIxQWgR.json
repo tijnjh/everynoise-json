@@ -15,9 +15,44 @@
   },
   "elementId": "item91",
   "href": "https://everynoise.com/artistprofile.html?id=6DbwP57dCeOgCpEAIxQWgR",
-  "id": "6DbwP57dCeOgCpEAIxQWgR",
+  "spotifyId": "6DbwP57dCeOgCpEAIxQWgR",
+  "itunesId": null,
   "genres": [
-    "adelaideindie",
-    "australianshoegaze"
+    {
+      "genreName": "adelaide indie",
+      "positioning": {
+        "top": 7943,
+        "left": 402
+      },
+      "style": {
+        "color": "#a8811c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9ee51078abb2075025f428f25de50b0dbc48665c",
+        "title": "e.g. stripes. \"background music\"",
+        "trackId": "5Czi1ZExM84nZ03eSS60EW"
+      },
+      "elementId": "item4399",
+      "href": "https://everynoise.com/engenremap-adelaideindie.html"
+    },
+    {
+      "genreName": "australian shoegaze",
+      "positioning": {
+        "top": 8668,
+        "left": 156
+      },
+      "style": {
+        "color": "#ab7d94",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e5b39e5927ec551a1ac726e05341bdd51ede26f5",
+        "title": "e.g. Flyying Colours \"Long Holiday\"",
+        "trackId": "3Lp99XSPw1pywTDOL3MaUm"
+      },
+      "elementId": "item5432",
+      "href": "https://everynoise.com/engenremap-australianshoegaze.html"
+    }
   ]
 }

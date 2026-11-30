@@ -15,10 +15,62 @@
   },
   "elementId": "item60",
   "href": "https://everynoise.com/artistprofile.html?id=7LunbFWIm3RPQpywjOSSd8",
-  "id": "7LunbFWIm3RPQpywjOSSd8",
+  "spotifyId": "7LunbFWIm3RPQpywjOSSd8",
+  "itunesId": null,
   "genres": [
-    "mpb",
-    "brazilianrock",
-    "musicamaranhense"
+    {
+      "genreName": "mpb",
+      "positioning": {
+        "top": 14082,
+        "left": 806
+      },
+      "style": {
+        "color": "#848c14",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0ba092ccda5e2e6237cd15a9eadac6936bb0263b",
+        "title": "e.g. Ney Matogrosso \"Poema\"",
+        "trackId": "7qvL8BbYdxvhOinapMiEeF"
+      },
+      "elementId": "item156",
+      "href": "https://everynoise.com/engenremap-mpb.html"
+    },
+    {
+      "genreName": "brazilian rock",
+      "positioning": {
+        "top": 7956,
+        "left": 596
+      },
+      "style": {
+        "color": "#b7790b",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/16e478ed3dd84061a7882efd75b79ffa8e1d6b83",
+        "title": "e.g. menores atos \"À Distância\"",
+        "trackId": "67BLxClTNYBMrzdqKe3Rqr"
+      },
+      "elementId": "item255",
+      "href": "https://everynoise.com/engenremap-brazilianrock.html"
+    },
+    {
+      "genreName": "musica maranhense",
+      "positioning": {
+        "top": 11754,
+        "left": 881
+      },
+      "style": {
+        "color": "#9a8704",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/19c63795d18bc5da75eac542f1eb9d2f04020e7c",
+        "title": "e.g. Bumba Boi de Maracanã \"Tempo geral (Guarnecê)\"",
+        "trackId": "7stAk9BOwOBz2hnjTWfWq7"
+      },
+      "elementId": "item2476",
+      "href": "https://everynoise.com/engenremap-musicamaranhense.html"
+    }
   ]
 }

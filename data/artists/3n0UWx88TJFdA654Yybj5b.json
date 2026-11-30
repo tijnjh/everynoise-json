@@ -15,9 +15,44 @@
   },
   "elementId": "item33",
   "href": "https://everynoise.com/artistprofile.html?id=3n0UWx88TJFdA654Yybj5b",
-  "id": "3n0UWx88TJFdA654Yybj5b",
+  "spotifyId": "3n0UWx88TJFdA654Yybj5b",
+  "itunesId": null,
   "genres": [
-    "indieboliviano",
-    "reggaeboliviano"
+    {
+      "genreName": "indie boliviano",
+      "positioning": {
+        "top": 7545,
+        "left": 739
+      },
+      "style": {
+        "color": "#948e3c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/900ab0061d8de8d961165379e324e2a26e0e7227",
+        "title": "e.g. Electroshock \"Esperame\"",
+        "trackId": "7KZWkHMMCwVnMFjqnq5UlI"
+      },
+      "elementId": "item5375",
+      "href": "https://everynoise.com/engenremap-indieboliviano.html"
+    },
+    {
+      "genreName": "reggae boliviano",
+      "positioning": {
+        "top": 5051,
+        "left": 897
+      },
+      "style": {
+        "color": "#b18529",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ebf494b30e6aff36720ad61fb1eaabdf11e94f81",
+        "title": "e.g. Suyana \"Positiva Actitud\"",
+        "trackId": "6F9xxcIdosTJoUd6kRaKVp"
+      },
+      "elementId": "item5403",
+      "href": "https://everynoise.com/engenremap-reggaeboliviano.html"
+    }
   ]
 }

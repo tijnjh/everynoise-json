@@ -15,12 +15,98 @@
   },
   "elementId": "item65",
   "href": "https://everynoise.com/artistprofile.html?id=7Kfrmups2Z3ncDQmNS5jRc",
-  "id": "7Kfrmups2Z3ncDQmNS5jRc",
+  "spotifyId": "7Kfrmups2Z3ncDQmNS5jRc",
+  "itunesId": null,
   "genres": [
-    "smoothjazz",
-    "jazzfunk",
-    "souljazz",
-    "jazzpiano",
-    "instrumentalsoul"
+    {
+      "genreName": "smooth jazz",
+      "positioning": {
+        "top": 9768,
+        "left": 931
+      },
+      "style": {
+        "color": "#889075",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0209574123491f729bff409733eafa90a1bcf5e5",
+        "title": "e.g. Joyce Cooling \"Third Wish\"",
+        "trackId": "6nrafhMBvaXH9srTIk5Y6U"
+      },
+      "elementId": "item649",
+      "href": "https://everynoise.com/engenremap-smoothjazz.html"
+    },
+    {
+      "genreName": "jazz funk",
+      "positioning": {
+        "top": 14649,
+        "left": 909
+      },
+      "style": {
+        "color": "#7e875f",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c0c9c74aca5a35f802d3967519cb20b247ad0657",
+        "title": "e.g. Lonnie Liston Smith \"Expansions\"",
+        "trackId": "1DoWUjcc5sqpRioFPioogU"
+      },
+      "elementId": "item690",
+      "href": "https://everynoise.com/engenremap-jazzfunk.html"
+    },
+    {
+      "genreName": "soul jazz",
+      "positioning": {
+        "top": 17809,
+        "left": 843
+      },
+      "style": {
+        "color": "#628f4e",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/51fd0dd0c17e352d7f8a6f6c4da689525b5ad415",
+        "title": "e.g. Big John Patton \"Let 'Em Roll\"",
+        "trackId": "1f2hIPiAT870zgTAr7o1Jp"
+      },
+      "elementId": "item912",
+      "href": "https://everynoise.com/engenremap-souljazz.html"
+    },
+    {
+      "genreName": "jazz piano",
+      "positioning": {
+        "top": 19737,
+        "left": 973
+      },
+      "style": {
+        "color": "#4d918d",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fd91e3f81c61a3f1710fa441d62036bde5d6a8b1",
+        "title": "e.g. Cedar Walton \"Blues For Myself\"",
+        "trackId": "5adplcKfzKt11qY8KvL4Dd"
+      },
+      "elementId": "item985",
+      "href": "https://everynoise.com/engenremap-jazzpiano.html"
+    },
+    {
+      "genreName": "instrumental soul",
+      "positioning": {
+        "top": 13875,
+        "left": 988
+      },
+      "style": {
+        "color": "#868790",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0f4a2725eded40c506b85a156addc09dc54a4eef",
+        "title": "e.g. The Meters \"Cissy Strut\"",
+        "trackId": "0WSlOSMLJWoWUpWci9nnRb"
+      },
+      "elementId": "item2163",
+      "href": "https://everynoise.com/engenremap-instrumentalsoul.html"
+    }
   ]
 }

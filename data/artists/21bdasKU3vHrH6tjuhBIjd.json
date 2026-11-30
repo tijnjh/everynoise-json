@@ -15,9 +15,44 @@
   },
   "elementId": "item37",
   "href": "https://everynoise.com/artistprofile.html?id=21bdasKU3vHrH6tjuhBIjd",
-  "id": "21bdasKU3vHrH6tjuhBIjd",
+  "spotifyId": "21bdasKU3vHrH6tjuhBIjd",
+  "itunesId": null,
   "genres": [
-    "rockalternatiffrancais",
-    "frenchgaragerock"
+    {
+      "genreName": "rock alternatif francais",
+      "positioning": {
+        "top": 7829,
+        "left": 339
+      },
+      "style": {
+        "color": "#bd703e",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/04309c3480e34a20bf9996ed43f446df5f04a4ef",
+        "title": "e.g. Johnny Mafia \"I'm Sentimental\"",
+        "trackId": "7eaOWJOTFwff0m6nW2eTwl"
+      },
+      "elementId": "item3040",
+      "href": "https://everynoise.com/engenremap-rockalternatiffrancais.html"
+    },
+    {
+      "genreName": "french garage rock",
+      "positioning": {
+        "top": 7842,
+        "left": 323
+      },
+      "style": {
+        "color": "#cb654e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/79b5ab2309cc93d6b9493ff6f190482e7c99df33",
+        "title": "e.g. Th Da Freak \"Serie A\"",
+        "trackId": "79XDTCqnEDBEeDWXzUKC6f"
+      },
+      "elementId": "item3833",
+      "href": "https://everynoise.com/engenremap-frenchgaragerock.html"
+    }
   ]
 }

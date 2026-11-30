@@ -15,9 +15,44 @@
   },
   "elementId": "item11",
   "href": "https://everynoise.com/artistprofile.html?id=0WJc0VDtzsLIk33XRB20Dy",
-  "id": "0WJc0VDtzsLIk33XRB20Dy",
+  "spotifyId": "0WJc0VDtzsLIk33XRB20Dy",
+  "itunesId": null,
   "genres": [
-    "irishsingersongwriter",
-    "irishpop"
+    {
+      "genreName": "irish singer-songwriter",
+      "positioning": {
+        "top": 14377,
+        "left": 549
+      },
+      "style": {
+        "color": "#689813",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e73fdfee386c9d09d47a58155d83fd235ab6cb89",
+        "title": "e.g. Declan O'Rourke \"Galileo\"",
+        "trackId": "25zuRjCrTJXn28pmOKVpkE"
+      },
+      "elementId": "item422",
+      "href": "https://everynoise.com/engenremap-irishsingersongwriter.html"
+    },
+    {
+      "genreName": "irish pop",
+      "positioning": {
+        "top": 10539,
+        "left": 624
+      },
+      "style": {
+        "color": "#869413",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3862746d97a0e7344d0a5206e61dd2289ae27afb",
+        "title": "e.g. Le Boom \"Friday Night - Radio Edit\"",
+        "trackId": "4uQsXtL7L3o8hUn41Ehz5I"
+      },
+      "elementId": "item603",
+      "href": "https://everynoise.com/engenremap-irishpop.html"
+    }
   ]
 }

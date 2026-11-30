@@ -15,9 +15,44 @@
   },
   "elementId": "item55",
   "href": "https://everynoise.com/artistprofile.html?id=5fuAzUqqDr2R6jvmTUw83g",
-  "id": "5fuAzUqqDr2R6jvmTUw83g",
+  "spotifyId": "5fuAzUqqDr2R6jvmTUw83g",
+  "itunesId": 1177783520,
   "genres": [
-    "eggpunk",
-    "melbournepunk"
+    {
+      "genreName": "egg punk",
+      "positioning": {
+        "top": 8026,
+        "left": 464
+      },
+      "style": {
+        "color": "#c1655d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5d3f2e1795ca526ace3b7e8fbe7f05bda37e3e64",
+        "title": "e.g. Erik Nervous \"Violent Dreams\"",
+        "trackId": "1fPb3w4VlXOEuqMvDmL4Dj"
+      },
+      "elementId": "item2742",
+      "href": "https://everynoise.com/engenremap-eggpunk.html"
+    },
+    {
+      "genreName": "melbourne punk",
+      "positioning": {
+        "top": 9144,
+        "left": 335
+      },
+      "style": {
+        "color": "#ce5f39",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/15ce93cc3fa56fc87004d9fc5eb9a00d2ca27e77",
+        "title": "e.g. Dr Sure's Unusual Practice \"Outside Looking In\"",
+        "trackId": "4mycO9gJUqe67Lxd1lnaDx"
+      },
+      "elementId": "item3652",
+      "href": "https://everynoise.com/engenremap-melbournepunk.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item78",
   "href": "https://everynoise.com/artistprofile.html?id=34SwvNRArpQFhBMIMWiugN",
-  "id": "34SwvNRArpQFhBMIMWiugN",
+  "spotifyId": "34SwvNRArpQFhBMIMWiugN",
+  "itunesId": null,
   "genres": [
-    "turkishjazz",
-    "turkishclassical"
+    {
+      "genreName": "turkish jazz",
+      "positioning": {
+        "top": 15208,
+        "left": 650
+      },
+      "style": {
+        "color": "#659650",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c2a93d9790458a32a9b28cbe100a1e7583f9cba0",
+        "title": "e.g. Birsen Tezer \"Sanki Rüya\"",
+        "trackId": "694a4ZvjAz7B1RKGEZFMrU"
+      },
+      "elementId": "item1287",
+      "href": "https://everynoise.com/engenremap-turkishjazz.html"
+    },
+    {
+      "genreName": "turkish classical",
+      "positioning": {
+        "top": 19901,
+        "left": 447
+      },
+      "style": {
+        "color": "#49a472",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1a6e0ee8a75497b5b94358f71f4fec59dfc40ef1",
+        "title": "e.g. Ihsan Özgen \"Hicazkar Peşrevi\"",
+        "trackId": "4wMMqnw9FAJRIgWSIK1iYP"
+      },
+      "elementId": "item4723",
+      "href": "https://everynoise.com/engenremap-turkishclassical.html"
+    }
   ]
 }

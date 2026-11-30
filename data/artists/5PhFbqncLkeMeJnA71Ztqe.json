@@ -15,9 +15,44 @@
   },
   "elementId": "item36",
   "href": "https://everynoise.com/artistprofile.html?id=5PhFbqncLkeMeJnA71Ztqe",
-  "id": "5PhFbqncLkeMeJnA71Ztqe",
+  "spotifyId": "5PhFbqncLkeMeJnA71Ztqe",
+  "itunesId": null,
   "genres": [
-    "kavkaz",
-    "lezginka"
+    {
+      "genreName": "kavkaz",
+      "positioning": {
+        "top": 4160,
+        "left": 905
+      },
+      "style": {
+        "color": "#c48009",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b174a6ce5bab7cabc95da303903b433f322612a3",
+        "title": "e.g. Азамат Пхешхов \"Роза\"",
+        "trackId": "4Go2WIMeY06Ri6NcB9Xkyt"
+      },
+      "elementId": "item1679",
+      "href": "https://everynoise.com/engenremap-kavkaz.html"
+    },
+    {
+      "genreName": "lezginka",
+      "positioning": {
+        "top": 4220,
+        "left": 788
+      },
+      "style": {
+        "color": "#d27907",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fe512ed4b0f020d682035000f2c81cbbc55c7a3c",
+        "title": "e.g. Шамхан Далдаев \"Кавказ\"",
+        "trackId": "2aAGRKyWbbkmJSpXHrFFUm"
+      },
+      "elementId": "item4204",
+      "href": "https://everynoise.com/engenremap-lezginka.html"
+    }
   ]
 }

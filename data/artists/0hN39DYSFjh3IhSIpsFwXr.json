@@ -15,9 +15,44 @@
   },
   "elementId": "item71",
   "href": "https://everynoise.com/artistprofile.html?id=0hN39DYSFjh3IhSIpsFwXr",
-  "id": "0hN39DYSFjh3IhSIpsFwXr",
+  "spotifyId": "0hN39DYSFjh3IhSIpsFwXr",
+  "itunesId": null,
   "genres": [
-    "jazzguitar",
-    "japanesejazz"
+    {
+      "genreName": "jazz guitar",
+      "positioning": {
+        "top": 18644,
+        "left": 1009
+      },
+      "style": {
+        "color": "#52978b",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f5d819b6688ed2884408aec2b5e53ff37b75b3f4",
+        "title": "e.g. George Van Eps \"Cheek To Cheek\"",
+        "trackId": "2LVOU6LzhwTwEnwsGWEy7B"
+      },
+      "elementId": "item1105",
+      "href": "https://everynoise.com/engenremap-jazzguitar.html"
+    },
+    {
+      "genreName": "japanese jazz",
+      "positioning": {
+        "top": 14552,
+        "left": 779
+      },
+      "style": {
+        "color": "#7a8d97",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a1ba59e6e4bb0465d51a9053457e852f75ad6695",
+        "title": "e.g. Chihiro Yamanaka \"To S.\"",
+        "trackId": "1fxupOuHbut5ml1Dsu4q2c"
+      },
+      "elementId": "item2564",
+      "href": "https://everynoise.com/engenremap-japanesejazz.html"
+    }
   ]
 }

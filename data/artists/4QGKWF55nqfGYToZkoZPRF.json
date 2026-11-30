@@ -15,10 +15,62 @@
   },
   "elementId": "item25",
   "href": "https://everynoise.com/artistprofile.html?id=4QGKWF55nqfGYToZkoZPRF",
-  "id": "4QGKWF55nqfGYToZkoZPRF",
+  "spotifyId": "4QGKWF55nqfGYToZkoZPRF",
+  "itunesId": 311812145,
   "genres": [
-    "trancecore",
-    "finnishmetal",
-    "finnishmetalcore"
+    {
+      "genreName": "trancecore",
+      "positioning": {
+        "top": 4062,
+        "left": 249
+      },
+      "style": {
+        "color": "#e25e18",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4eba9cc542f57ec76d8d4f99044e9c17e343f154",
+        "title": "e.g. Make Me Famous \"Blind Date 101\"",
+        "trackId": "2cpRTsj37RAR0hNXk5ZRan"
+      },
+      "elementId": "item829",
+      "href": "https://everynoise.com/engenremap-trancecore.html"
+    },
+    {
+      "genreName": "finnish metal",
+      "positioning": {
+        "top": 5063,
+        "left": 179
+      },
+      "style": {
+        "color": "#d26749",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9dd7b1a37049d6fe7846fe73310978274f08f5e1",
+        "title": "e.g. Kaunis Kuolematon \"Surussa Uinuva\"",
+        "trackId": "0yQuxwILJyBMaMPbnDHUrK"
+      },
+      "elementId": "item1198",
+      "href": "https://everynoise.com/engenremap-finnishmetal.html"
+    },
+    {
+      "genreName": "finnish metalcore",
+      "positioning": {
+        "top": 2951,
+        "left": 179
+      },
+      "style": {
+        "color": "#e95732",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bb42a7ec4a93408e202b74e16052b694ca6a8b06",
+        "title": "e.g. Horizon Ignited \"Equal In Death\"",
+        "trackId": "0ZOnc8pcsky8MZtduXjDvy"
+      },
+      "elementId": "item4662",
+      "href": "https://everynoise.com/engenremap-finnishmetalcore.html"
+    }
   ]
 }

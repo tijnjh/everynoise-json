@@ -15,11 +15,80 @@
   },
   "elementId": "item86",
   "href": "https://everynoise.com/artistprofile.html?id=3dG8agWw8q1yaBis5HRT5K",
-  "id": "3dG8agWw8q1yaBis5HRT5K",
+  "spotifyId": "3dG8agWw8q1yaBis5HRT5K",
+  "itunesId": 346982450,
   "genres": [
-    "southafricanpop",
-    "southafricanhiphop",
-    "southafricanpopdance",
-    "capetownindie"
+    {
+      "genreName": "south african pop",
+      "positioning": {
+        "top": 5039,
+        "left": 885
+      },
+      "style": {
+        "color": "#a78919",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/884131fad4e1d50eb18cff395a00fec3dfea9c94",
+        "title": "e.g. Shekhinah \"Suited\"",
+        "trackId": "1ANr6ZNtwd8klYxYdXLR7t"
+      },
+      "elementId": "item979",
+      "href": "https://everynoise.com/engenremap-southafricanpop.html"
+    },
+    {
+      "genreName": "south african hip hop",
+      "positioning": {
+        "top": 9644,
+        "left": 1041
+      },
+      "style": {
+        "color": "#a48908",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/847680f2b37834ac3355decf9cd345b4ed6216d7",
+        "title": "e.g. Okmalumkoolkat \"Amalobolo (Slow Jam Sase Mlazi)\"",
+        "trackId": "7EfCRUZ7MYQKtZVBpuT5Q3"
+      },
+      "elementId": "item1399",
+      "href": "https://everynoise.com/engenremap-southafricanhiphop.html"
+    },
+    {
+      "genreName": "south african pop dance",
+      "positioning": {
+        "top": 3037,
+        "left": 998
+      },
+      "style": {
+        "color": "#aa8d2f",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b738fdbb2bae3d0820f4c62ce4eaf6db91e2ec24",
+        "title": "e.g. Euphonik \"Don't Wanna Be (Your Friend)\"",
+        "trackId": "1VN42HeOD624v0M92a4XvI"
+      },
+      "elementId": "item2022",
+      "href": "https://everynoise.com/engenremap-southafricanpopdance.html"
+    },
+    {
+      "genreName": "cape town indie",
+      "positioning": {
+        "top": 4496,
+        "left": 804
+      },
+      "style": {
+        "color": "#a98630",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/03d5d9c3cd3c24911ee59b59cc7dbeb4f3aee5a1",
+        "title": "e.g. aKING \"Safe As House\"",
+        "trackId": "5zy8dzGWyT64Fp8A2QSGMc"
+      },
+      "elementId": "item2640",
+      "href": "https://everynoise.com/engenremap-capetownindie.html"
+    }
   ]
 }

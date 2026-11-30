@@ -15,9 +15,44 @@
   },
   "elementId": "item68",
   "href": "https://everynoise.com/artistprofile.html?id=4y5WTDmtyg32WkBTkx1jT8",
-  "id": "4y5WTDmtyg32WkBTkx1jT8",
+  "spotifyId": "4y5WTDmtyg32WkBTkx1jT8",
+  "itunesId": null,
   "genres": [
-    "electrodub",
-    "dubreggae"
+    {
+      "genreName": "electro dub",
+      "positioning": {
+        "top": 2701,
+        "left": 1023
+      },
+      "style": {
+        "color": "#a49171",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cb9bc6fefd1013305941e111510b230124078b8d",
+        "title": "e.g. Brainless Sound System \"The Brainless Experience\"",
+        "trackId": "6lnjuVgjXobCFCS9kkiVxh"
+      },
+      "elementId": "item2515",
+      "href": "https://everynoise.com/engenremap-electrodub.html"
+    },
+    {
+      "genreName": "dub reggae",
+      "positioning": {
+        "top": 1593,
+        "left": 1219
+      },
+      "style": {
+        "color": "#9d9869",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d257c0f5c1447b0b6561ecb60965da6b94c72c57",
+        "title": "e.g. Iron Dubz \"Tuff Like Iron\"",
+        "trackId": "4ZXIwsAUKggAWBk32Mm4G7"
+      },
+      "elementId": "item3356",
+      "href": "https://everynoise.com/engenremap-dubreggae.html"
+    }
   ]
 }

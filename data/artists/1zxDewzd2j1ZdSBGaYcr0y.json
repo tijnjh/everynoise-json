@@ -15,9 +15,44 @@
   },
   "elementId": "item53",
   "href": "https://everynoise.com/artistprofile.html?id=1zxDewzd2j1ZdSBGaYcr0y",
-  "id": "1zxDewzd2j1ZdSBGaYcr0y",
+  "spotifyId": "1zxDewzd2j1ZdSBGaYcr0y",
+  "itunesId": null,
   "genres": [
-    "albumrock",
-    "powerpop"
+    {
+      "genreName": "album rock",
+      "positioning": {
+        "top": 10880,
+        "left": 490
+      },
+      "style": {
+        "color": "#ae7119",
+        "fontSize": "121%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4e8704349932ecb754e3c03cdf3b1563309627a0",
+        "title": "e.g. Boston \"More Than a Feeling\"",
+        "trackId": "1QEEqeFIZktqIpPI4jSVSF"
+      },
+      "elementId": "item25",
+      "href": "https://everynoise.com/engenremap-albumrock.html"
+    },
+    {
+      "genreName": "power pop",
+      "positioning": {
+        "top": 9439,
+        "left": 462
+      },
+      "style": {
+        "color": "#b37217",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/38b15169b018a91f5001c152333ca5d280b6c7be",
+        "title": "e.g. The Posies \"Dream All Day\"",
+        "trackId": "6NQ9hBc6yra6j9fMbnMTS7"
+      },
+      "elementId": "item552",
+      "href": "https://everynoise.com/engenremap-powerpop.html"
+    }
   ]
 }

@@ -15,16 +15,170 @@
   },
   "elementId": "item28",
   "href": "https://everynoise.com/artistprofile.html?id=56ZTgzPBDge0OvCGgMO3OY",
-  "id": "56ZTgzPBDge0OvCGgMO3OY",
+  "spotifyId": "56ZTgzPBDge0OvCGgMO3OY",
+  "itunesId": 200823564,
   "genres": [
-    "povindie",
-    "artpop",
-    "indietronica",
-    "indiepop",
-    "indierock",
-    "dreampop",
-    "dreamo",
-    "moderndreampop",
-    "baltimoreindie"
+    {
+      "genreName": "pov: indie",
+      "positioning": {
+        "top": 7866,
+        "left": 615
+      },
+      "style": {
+        "color": "#9c8717",
+        "fontSize": "126%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/53c0dac3cd40e29fb0b9b6a22f03879a744f7105",
+        "title": "e.g. Cavetown \"Devil Town\"",
+        "trackId": "0vf2eBw2inhl8y61cYQMv2"
+      },
+      "elementId": "item11",
+      "href": "https://everynoise.com/engenremap-povindie.html"
+    },
+    {
+      "genreName": "art pop",
+      "positioning": {
+        "top": 9611,
+        "left": 599
+      },
+      "style": {
+        "color": "#8c8b3b",
+        "fontSize": "117%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/559376c76e6833bf834b2cd49190be0c1531a456",
+        "title": "e.g. Julia Holter \"Sun Girl\"",
+        "trackId": "0sMgwHapnEjJ7ixPHuvE8m"
+      },
+      "elementId": "item43",
+      "href": "https://everynoise.com/engenremap-artpop.html"
+    },
+    {
+      "genreName": "indietronica",
+      "positioning": {
+        "top": 5143,
+        "left": 677
+      },
+      "style": {
+        "color": "#a78747",
+        "fontSize": "115%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5f13f4fe96ec9766dfcf0ea5b977190245502a4b",
+        "title": "e.g. Phantogram \"Black Out Days\"",
+        "trackId": "6xWIuPEnPIODp4dCRsAd5I"
+      },
+      "elementId": "item62",
+      "href": "https://everynoise.com/engenremap-indietronica.html"
+    },
+    {
+      "genreName": "indie pop",
+      "positioning": {
+        "top": 11292,
+        "left": 573
+      },
+      "style": {
+        "color": "#81931e",
+        "fontSize": "112%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/24014ce72466a645baf03cee71fb065bfffef740",
+        "title": "e.g. Phoebe Bridgers \"Motion Sickness\"",
+        "trackId": "5xo8RrjJ9CVNrtRg2S3B1R"
+      },
+      "elementId": "item92",
+      "href": "https://everynoise.com/engenremap-indiepop.html"
+    },
+    {
+      "genreName": "indie rock",
+      "positioning": {
+        "top": 9921,
+        "left": 469
+      },
+      "style": {
+        "color": "#a1823a",
+        "fontSize": "112%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/85280509156c3f6ba4f72d9c25f455f72e9f8240",
+        "title": "e.g. Grizzly Bear \"Two Weeks\"",
+        "trackId": "04uR2cdkgiaLIzebPcs25m"
+      },
+      "elementId": "item93",
+      "href": "https://everynoise.com/engenremap-indierock.html"
+    },
+    {
+      "genreName": "dream pop",
+      "positioning": {
+        "top": 10178,
+        "left": 337
+      },
+      "style": {
+        "color": "#968067",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1bdf9462299ead9b3ac560a82ed871195550e115",
+        "title": "e.g. Pale Saints \"Kinky Love\"",
+        "trackId": "5hUCTgttGB1eS4GJdPEQEM"
+      },
+      "elementId": "item239",
+      "href": "https://everynoise.com/engenremap-dreampop.html"
+    },
+    {
+      "genreName": "dreamo",
+      "positioning": {
+        "top": 6530,
+        "left": 274
+      },
+      "style": {
+        "color": "#b97644",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/14ccb6a38efd019f807b96f19d86b90277e4b072",
+        "title": "e.g. Gleemer \"Come Down\"",
+        "trackId": "6aoslVx9b2J5tbYvbp3TbD"
+      },
+      "elementId": "item458",
+      "href": "https://everynoise.com/engenremap-dreamo.html"
+    },
+    {
+      "genreName": "modern dream pop",
+      "positioning": {
+        "top": 6444,
+        "left": 352
+      },
+      "style": {
+        "color": "#a08968",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/afad7c000435a5c70ddd6516dced7f4106414a20",
+        "title": "e.g. Launder \"Annie Blue\"",
+        "trackId": "2CL9DIH08V6ZrpsmDMcZxM"
+      },
+      "elementId": "item693",
+      "href": "https://everynoise.com/engenremap-moderndreampop.html"
+    },
+    {
+      "genreName": "baltimore indie",
+      "positioning": {
+        "top": 10146,
+        "left": 454
+      },
+      "style": {
+        "color": "#988751",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/464967789039ec12000347b211e37cad56a56eed",
+        "title": "e.g. Wye Oak \"Civilian\"",
+        "trackId": "3wqMCDKWWYHnPLldMskKHe"
+      },
+      "elementId": "item1020",
+      "href": "https://everynoise.com/engenremap-baltimoreindie.html"
+    }
   ]
 }

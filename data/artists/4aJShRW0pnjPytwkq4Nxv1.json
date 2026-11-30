@@ -15,9 +15,44 @@
   },
   "elementId": "item32",
   "href": "https://everynoise.com/artistprofile.html?id=4aJShRW0pnjPytwkq4Nxv1",
-  "id": "4aJShRW0pnjPytwkq4Nxv1",
+  "spotifyId": "4aJShRW0pnjPytwkq4Nxv1",
+  "itunesId": null,
   "genres": [
-    "taiwanpunk",
-    "chinesemetalcore"
+    {
+      "genreName": "taiwan punk",
+      "positioning": {
+        "top": 4500,
+        "left": 321
+      },
+      "style": {
+        "color": "#cf6a14",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/20ee4ded0efe907316922318eb9afbb1afd30262",
+        "title": "e.g. EmptyORio \"雨\"",
+        "trackId": "0Ou6DX7cbRYrofS4gLe88v"
+      },
+      "elementId": "item2740",
+      "href": "https://everynoise.com/engenremap-taiwanpunk.html"
+    },
+    {
+      "genreName": "chinese metalcore",
+      "positioning": {
+        "top": 3565,
+        "left": 247
+      },
+      "style": {
+        "color": "#e05829",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fcaa61223406ef32e4cfc830913f058149fe245d",
+        "title": "e.g. Instinct of Sight \"定格\"",
+        "trackId": "6h3dKpvznGDDhmr0WiO2AY"
+      },
+      "elementId": "item4971",
+      "href": "https://everynoise.com/engenremap-chinesemetalcore.html"
+    }
   ]
 }

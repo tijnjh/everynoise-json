@@ -15,11 +15,80 @@
   },
   "elementId": "item60",
   "href": "https://everynoise.com/artistprofile.html?id=2dY3koBKXO7P8fpbYBpSiF",
-  "id": "2dY3koBKXO7P8fpbYBpSiF",
+  "spotifyId": "2dY3koBKXO7P8fpbYBpSiF",
+  "itunesId": null,
   "genres": [
-    "russiandance",
-    "kazakhpop",
-    "kazakhhiphop",
-    "kazakhindie"
+    {
+      "genreName": "russian dance",
+      "positioning": {
+        "top": 4383,
+        "left": 957
+      },
+      "style": {
+        "color": "#b08f0a",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2569abbc40c0b708b774fde8df0ae3a63950a575",
+        "title": "e.g. Dzhozzi \"В жизни так бывает (feat. MACAN)\"",
+        "trackId": "4TdpW6DwVfOy6yRqTGLKcN"
+      },
+      "elementId": "item763",
+      "href": "https://everynoise.com/engenremap-russiandance.html"
+    },
+    {
+      "genreName": "kazakh pop",
+      "positioning": {
+        "top": 5076,
+        "left": 907
+      },
+      "style": {
+        "color": "#a78f15",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d029765e477a6369ff449547094f30519b5194b6",
+        "title": "e.g. Marhaba Sabi \"Unaidy Magan\"",
+        "trackId": "0Jay9BduJRL8l4jZ6I8vkN"
+      },
+      "elementId": "item1387",
+      "href": "https://everynoise.com/engenremap-kazakhpop.html"
+    },
+    {
+      "genreName": "kazakh hip hop",
+      "positioning": {
+        "top": 6133,
+        "left": 1075
+      },
+      "style": {
+        "color": "#969209",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/34c6d38ecc3c22247e2b568ab3dbf20edf51adf7",
+        "title": "e.g. abdr. \"Из-за тебя\"",
+        "trackId": "32OE5KJSVajgzj5JFqo6cd"
+      },
+      "elementId": "item1450",
+      "href": "https://everynoise.com/engenremap-kazakhhiphop.html"
+    },
+    {
+      "genreName": "kazakh indie",
+      "positioning": {
+        "top": 7186,
+        "left": 891
+      },
+      "style": {
+        "color": "#919029",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a933ba3d62ceba68a18b6be8912c35e3d6715eb2",
+        "title": "e.g. dudeontheguitar \"Boiy Bolgan\"",
+        "trackId": "1lI0q4P2HJefJJ9I7G7CJU"
+      },
+      "elementId": "item3408",
+      "href": "https://everynoise.com/engenremap-kazakhindie.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item248",
   "href": "https://everynoise.com/artistprofile.html?id=3YxtKi25raVllIsIVIVIVm",
-  "id": "3YxtKi25raVllIsIVIVIVm",
+  "spotifyId": "3YxtKi25raVllIsIVIVIVm",
+  "itunesId": null,
   "genres": [
-    "czechrock",
-    "pragueindie"
+    {
+      "genreName": "czech rock",
+      "positioning": {
+        "top": 9856,
+        "left": 573
+      },
+      "style": {
+        "color": "#aa7a10",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7125724b4d260322a87993956f0f55e3efd25e8c",
+        "title": "e.g. Vitacit \"Dragon\"",
+        "trackId": "4Q9JQC7KZl1UIwIu8msEaf"
+      },
+      "elementId": "item1026",
+      "href": "https://everynoise.com/engenremap-czechrock.html"
+    },
+    {
+      "genreName": "prague indie",
+      "positioning": {
+        "top": 8947,
+        "left": 526
+      },
+      "style": {
+        "color": "#958630",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2d526286987a8451d0739205b45d4202811151b5",
+        "title": "e.g. Metastavy \"Národní\"",
+        "trackId": "6Xa06ysYizyhOrW2aa79rS"
+      },
+      "elementId": "item5494",
+      "href": "https://everynoise.com/engenremap-pragueindie.html"
+    }
   ]
 }

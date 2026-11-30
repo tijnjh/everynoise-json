@@ -15,9 +15,44 @@
   },
   "elementId": "item16",
   "href": "https://everynoise.com/artistprofile.html?id=55fyHy0UyCTbImVaACFopK",
-  "id": "55fyHy0UyCTbImVaACFopK",
+  "spotifyId": "55fyHy0UyCTbImVaACFopK",
+  "itunesId": null,
   "genres": [
-    "indiecuritibano",
-    "rockcuritibano"
+    {
+      "genreName": "indie curitibano",
+      "positioning": {
+        "top": 9688,
+        "left": 741
+      },
+      "style": {
+        "color": "#8f8f18",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f55fefc5c0031c1fa03002ccbee662dcf56f258e",
+        "title": "e.g. Jovem Dionisio \"Pontos de Exclamação\"",
+        "trackId": "2mlsK27VNUj8y08BvtIbXu"
+      },
+      "elementId": "item2770",
+      "href": "https://everynoise.com/engenremap-indiecuritibano.html"
+    },
+    {
+      "genreName": "rock curitibano",
+      "positioning": {
+        "top": 7532,
+        "left": 528
+      },
+      "style": {
+        "color": "#c17115",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8135f3883371d89da82c540cc40de81c5530667d",
+        "title": "e.g. Relespública \"Garoa e Solidão (Remaster)\"",
+        "trackId": "149IAVpZQemtNh9CjbbkOy"
+      },
+      "elementId": "item3827",
+      "href": "https://everynoise.com/engenremap-rockcuritibano.html"
+    }
   ]
 }

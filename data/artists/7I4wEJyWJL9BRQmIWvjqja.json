@@ -15,9 +15,44 @@
   },
   "elementId": "item152",
   "href": "https://everynoise.com/artistprofile.html?id=7I4wEJyWJL9BRQmIWvjqja",
-  "id": "7I4wEJyWJL9BRQmIWvjqja",
+  "spotifyId": "7I4wEJyWJL9BRQmIWvjqja",
+  "itunesId": 312351091,
   "genres": [
-    "earlymusicensemble",
-    "medieval"
+    {
+      "genreName": "early music ensemble",
+      "positioning": {
+        "top": 21230,
+        "left": 327
+      },
+      "style": {
+        "color": "#21a658",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c0024769625b11ea0fbf8d6684ec8863ecca2646",
+        "title": "e.g. The Rose Consort Of Viols \"Pavan\"",
+        "trackId": "2jaVkgkBqhb6OLH3qi4Qjr"
+      },
+      "elementId": "item2482",
+      "href": "https://everynoise.com/engenremap-earlymusicensemble.html"
+    },
+    {
+      "genreName": "medieval",
+      "positioning": {
+        "top": 21316,
+        "left": 306
+      },
+      "style": {
+        "color": "#21a64f",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/387189fbcffa8104beff8e5f3f47c0543285be41",
+        "title": "e.g. Guillaume de Machaut \"Douce dame jolie\"",
+        "trackId": "16EFosNh2wJGWP6KotAsK8"
+      },
+      "elementId": "item2900",
+      "href": "https://everynoise.com/engenremap-medieval.html"
+    }
   ]
 }

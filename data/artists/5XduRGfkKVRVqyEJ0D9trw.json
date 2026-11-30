@@ -15,9 +15,44 @@
   },
   "elementId": "item150",
   "href": "https://everynoise.com/artistprofile.html?id=5XduRGfkKVRVqyEJ0D9trw",
-  "id": "5XduRGfkKVRVqyEJ0D9trw",
+  "spotifyId": "5XduRGfkKVRVqyEJ0D9trw",
+  "itunesId": null,
   "genres": [
-    "classicsoul",
-    "gospelsoul"
+    {
+      "genreName": "classic soul",
+      "positioning": {
+        "top": 14736,
+        "left": 802
+      },
+      "style": {
+        "color": "#7f820f",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/aaa5ade3fb7152515dc70e4814d98ccff6d91be9",
+        "title": "e.g. The Persuaders \"Thin Line Between Love and Hate\"",
+        "trackId": "6uDRZi9MOTtkuNUHMfREib"
+      },
+      "elementId": "item204",
+      "href": "https://everynoise.com/engenremap-classicsoul.html"
+    },
+    {
+      "genreName": "gospel soul",
+      "positioning": {
+        "top": 15110,
+        "left": 667
+      },
+      "style": {
+        "color": "#827c0b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a4d045daed55de5739d8a2e1d400a781bbbfd316",
+        "title": "e.g. Pastor T.L. Barrett and the Youth for Christ Choir \"Nobody Knows\"",
+        "trackId": "2TM24qZOOgsmA94g6Ovy48"
+      },
+      "elementId": "item4628",
+      "href": "https://everynoise.com/engenremap-gospelsoul.html"
+    }
   ]
 }

@@ -15,10 +15,62 @@
   },
   "elementId": "item6",
   "href": "https://everynoise.com/artistprofile.html?id=3qnGvpP8Yth1AqSBMqON5x",
-  "id": "3qnGvpP8Yth1AqSBMqON5x",
+  "spotifyId": "3qnGvpP8Yth1AqSBMqON5x",
+  "itunesId": null,
   "genres": [
-    "soul",
-    "neosoul",
-    "modernblues"
+    {
+      "genreName": "soul",
+      "positioning": {
+        "top": 16511,
+        "left": 832
+      },
+      "style": {
+        "color": "#698716",
+        "fontSize": "114%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b7d1edc8d69475f33a6025d4746bb02b04df4adc",
+        "title": "e.g. Curtis Mayfield \"Move On Up\"",
+        "trackId": "2cK7SJ2O3CqDRHeixvFKgh"
+      },
+      "elementId": "item68",
+      "href": "https://everynoise.com/engenremap-soul.html"
+    },
+    {
+      "genreName": "neo soul",
+      "positioning": {
+        "top": 13763,
+        "left": 772
+      },
+      "style": {
+        "color": "#7c8a0d",
+        "fontSize": "111%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/426cd317745626f2b0f3acd09f32bc986363084e",
+        "title": "e.g. Angie Stone \"Wish I Didn't Miss You\"",
+        "trackId": "3tZm76otWH20xzJC7icHCk"
+      },
+      "elementId": "item108",
+      "href": "https://everynoise.com/engenremap-neosoul.html"
+    },
+    {
+      "genreName": "modern blues",
+      "positioning": {
+        "top": 12338,
+        "left": 703
+      },
+      "style": {
+        "color": "#9f7d21",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/61c77b7511b425011035164f239e10a1f3393daa",
+        "title": "e.g. Ana Popovic \"Slow Dance\"",
+        "trackId": "1GwzJMfSqoNDptZA5GHKqp"
+      },
+      "elementId": "item785",
+      "href": "https://everynoise.com/engenremap-modernblues.html"
+    }
   ]
 }

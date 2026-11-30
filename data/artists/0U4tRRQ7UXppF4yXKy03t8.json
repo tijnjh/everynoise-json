@@ -15,10 +15,62 @@
   },
   "elementId": "item51",
   "href": "https://everynoise.com/artistprofile.html?id=0U4tRRQ7UXppF4yXKy03t8",
-  "id": "0U4tRRQ7UXppF4yXKy03t8",
+  "spotifyId": "0U4tRRQ7UXppF4yXKy03t8",
+  "itunesId": null,
   "genres": [
-    "scottishrock",
-    "stompandwhittle",
-    "scottishindiefolk"
+    {
+      "genreName": "scottish rock",
+      "positioning": {
+        "top": 7878,
+        "left": 406
+      },
+      "style": {
+        "color": "#ae7a25",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4c4e9445462a39692536aa21df72daef1d0a71d4",
+        "title": "e.g. Frightened Rabbit \"The Woodpile\"",
+        "trackId": "5Zt5q2j5OEdcR3HtwxivZQ"
+      },
+      "elementId": "item711",
+      "href": "https://everynoise.com/engenremap-scottishrock.html"
+    },
+    {
+      "genreName": "stomp and whittle",
+      "positioning": {
+        "top": 10699,
+        "left": 524
+      },
+      "style": {
+        "color": "#968a1a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7c3ad0ea9b1b834936a310ac65f789988613e940",
+        "title": "e.g. Kishi Bashi \"I Am the Antichrist to You\"",
+        "trackId": "3tnfHy341CDlAtcSmUtuOG"
+      },
+      "elementId": "item3991",
+      "href": "https://everynoise.com/engenremap-stompandwhittle.html"
+    },
+    {
+      "genreName": "scottish indie folk",
+      "positioning": {
+        "top": 14525,
+        "left": 427
+      },
+      "style": {
+        "color": "#609d26",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c195eeea35459ef1b3eb0e3b73ebe7bab28794f8",
+        "title": "e.g. Kris Drever \"The Call and the Answer - Remastered\"",
+        "trackId": "3vvF32yh0fW8pikrbzTL9P"
+      },
+      "elementId": "item4858",
+      "href": "https://everynoise.com/engenremap-scottishindiefolk.html"
+    }
   ]
 }

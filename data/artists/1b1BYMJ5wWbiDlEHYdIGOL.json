@@ -15,9 +15,44 @@
   },
   "elementId": "item112",
   "href": "https://everynoise.com/artistprofile.html?id=1b1BYMJ5wWbiDlEHYdIGOL",
-  "id": "1b1BYMJ5wWbiDlEHYdIGOL",
+  "spotifyId": "1b1BYMJ5wWbiDlEHYdIGOL",
+  "itunesId": 290404923,
   "genres": [
-    "dronemetal",
-    "norwegianchoir"
+    {
+      "genreName": "drone metal",
+      "positioning": {
+        "top": 11661,
+        "left": 120
+      },
+      "style": {
+        "color": "#a66bad",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a0e2a665b11c5fe106842c9e784a4f018d0e0dc4",
+        "title": "e.g. Earth \"Omens And Portents 1: The Driver\"",
+        "trackId": "6XGLiFTNkatlSjGimT0tGU"
+      },
+      "elementId": "item2292",
+      "href": "https://everynoise.com/engenremap-dronemetal.html"
+    },
+    {
+      "genreName": "norwegian choir",
+      "positioning": {
+        "top": 21023,
+        "left": 163
+      },
+      "style": {
+        "color": "#2c9f45",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/799a17081639d96fb0870bc7ab9936160354dc7d",
+        "title": "e.g. Den Norske Studentersangforening \"Folkefrelsar (Arr. for Choir by Kim Andre Arnesen)\"",
+        "trackId": "3DiFxOI3qtorV042lFpz25"
+      },
+      "elementId": "item5779",
+      "href": "https://everynoise.com/engenremap-norwegianchoir.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item86",
   "href": "https://everynoise.com/artistprofile.html?id=1RWStYAwqFl0prdXc89TCl",
-  "id": "1RWStYAwqFl0prdXc89TCl",
+  "spotifyId": "1RWStYAwqFl0prdXc89TCl",
+  "itunesId": null,
   "genres": [
-    "chiptune",
-    "demoscene"
+    {
+      "genreName": "chiptune",
+      "positioning": {
+        "top": 4939,
+        "left": 591
+      },
+      "style": {
+        "color": "#a187a9",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a62e5d837fa8c3e3e97d79db47ad8820bfc9e36b",
+        "title": "e.g. Dubmood \"The Scene Is Dead (MASTER BOOT RECORD Remix)\"",
+        "trackId": "4WxmlI6IjRJJYcfRHU25BB"
+      },
+      "elementId": "item1568",
+      "href": "https://everynoise.com/engenremap-chiptune.html"
+    },
+    {
+      "genreName": "demoscene",
+      "positioning": {
+        "top": 4454,
+        "left": 765
+      },
+      "style": {
+        "color": "#9f88b8",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/39e50b74585e576371c5d640a6941692d567778f",
+        "title": "e.g. Jogeir Liljedahl \"Guitar Slinger\"",
+        "trackId": "5p7UTIm8NrZ6YqRyiQBo1X"
+      },
+      "elementId": "item5227",
+      "href": "https://everynoise.com/engenremap-demoscene.html"
+    }
   ]
 }

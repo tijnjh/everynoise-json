@@ -15,9 +15,44 @@
   },
   "elementId": "item19",
   "href": "https://everynoise.com/artistprofile.html?id=3p0aq3vKGFP6N7rDc0UhJC",
-  "id": "3p0aq3vKGFP6N7rDc0UhJC",
+  "spotifyId": "3p0aq3vKGFP6N7rDc0UhJC",
+  "itunesId": null,
   "genres": [
-    "modernjungle",
-    "experimentalclub"
+    {
+      "genreName": "modern jungle",
+      "positioning": {
+        "top": 2190,
+        "left": 1013
+      },
+      "style": {
+        "color": "#cd82ab",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e9b03109391d8c02258bf160504ee8468507b1fa",
+        "title": "e.g. Dwarde \"Inside of Me\"",
+        "trackId": "52iz3v37Uz561wnniAh6Pz"
+      },
+      "elementId": "item3020",
+      "href": "https://everynoise.com/engenremap-modernjungle.html"
+    },
+    {
+      "genreName": "experimental club",
+      "positioning": {
+        "top": 4751,
+        "left": 907
+      },
+      "style": {
+        "color": "#b47d90",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/86876efff8bc109a7db6a2e7514fa1f1d58bd298",
+        "title": "e.g. TSVI \"Darabukka\"",
+        "trackId": "1aLHP1msobCiEZu3gW9Adm"
+      },
+      "elementId": "item4243",
+      "href": "https://everynoise.com/engenremap-experimentalclub.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item33",
   "href": "https://everynoise.com/artistprofile.html?id=6BBbbFIpWCo7hHXfK3jyOS",
-  "id": "6BBbbFIpWCo7hHXfK3jyOS",
+  "spotifyId": "6BBbbFIpWCo7hHXfK3jyOS",
+  "itunesId": null,
   "genres": [
-    "canadianpsychedelic",
-    "psychedelicspacerock"
+    {
+      "genreName": "canadian psychedelic",
+      "positioning": {
+        "top": 13195,
+        "left": 571
+      },
+      "style": {
+        "color": "#8f8337",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f013e4854d8f387baf4ab35a5f4a1ec57d139644",
+        "title": "e.g. J.K. & Co. \"Fly\"",
+        "trackId": "0u6b3zuBiuEoXTZmd1KJCz"
+      },
+      "elementId": "item4317",
+      "href": "https://everynoise.com/engenremap-canadianpsychedelic.html"
+    },
+    {
+      "genreName": "psychedelic space rock",
+      "positioning": {
+        "top": 11894,
+        "left": 133
+      },
+      "style": {
+        "color": "#a975af",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/be87e75f9958d5e49e4dbeca2ace2523ce177734",
+        "title": "e.g. Øresund Space Collective \"I Teleported to Acapulco\"",
+        "trackId": "2gPmigk1VterUKBDeapHxG"
+      },
+      "elementId": "item4642",
+      "href": "https://everynoise.com/engenremap-psychedelicspacerock.html"
+    }
   ]
 }

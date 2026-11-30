@@ -15,9 +15,44 @@
   },
   "elementId": "item58",
   "href": "https://everynoise.com/artistprofile.html?id=0Fr3CBGj44O088cT2tAhaD",
-  "id": "0Fr3CBGj44O088cT2tAhaD",
+  "spotifyId": "0Fr3CBGj44O088cT2tAhaD",
+  "itunesId": null,
   "genres": [
-    "drillfrancais",
-    "rapcalme"
+    {
+      "genreName": "drill francais",
+      "positioning": {
+        "top": 6564,
+        "left": 1152
+      },
+      "style": {
+        "color": "#979303",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b07cbb4d8ea2ccb2cf9fe062b32a51aa5d747f0e",
+        "title": "e.g. Norsacce Berlusconi \"Phoenix\"",
+        "trackId": "0QcikzXVrNV8rSt0zqmiYY"
+      },
+      "elementId": "item471",
+      "href": "https://everynoise.com/engenremap-drillfrancais.html"
+    },
+    {
+      "genreName": "rap calme",
+      "positioning": {
+        "top": 11680,
+        "left": 1032
+      },
+      "style": {
+        "color": "#889805",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/42b9c0be7fcba9c84c6d75da55927e29bc8b7629",
+        "title": "e.g. Leith \"Entre mes mains\"",
+        "trackId": "38ePayk6FbrzzF8bHBZP6g"
+      },
+      "elementId": "item793",
+      "href": "https://everynoise.com/engenremap-rapcalme.html"
+    }
   ]
 }

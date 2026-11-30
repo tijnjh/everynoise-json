@@ -15,9 +15,44 @@
   },
   "elementId": "item103",
   "href": "https://everynoise.com/artistprofile.html?id=1II5VzOsuFCBL4jsRTZR77",
-  "id": "1II5VzOsuFCBL4jsRTZR77",
+  "spotifyId": "1II5VzOsuFCBL4jsRTZR77",
+  "itunesId": 722016658,
   "genres": [
-    "pinoyrock",
-    "pinoyalternativerock"
+    {
+      "genreName": "pinoy rock",
+      "positioning": {
+        "top": 8371,
+        "left": 561
+      },
+      "style": {
+        "color": "#a87e22",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ac2fdfba6e69a72e0cbcc9025d19b3d47d92f546",
+        "title": "e.g. Typecast \"Will You Ever Learn\"",
+        "trackId": "34MNaUHeSuFZ0gVAxg3uXb"
+      },
+      "elementId": "item1051",
+      "href": "https://everynoise.com/engenremap-pinoyrock.html"
+    },
+    {
+      "genreName": "pinoy alternative rock",
+      "positioning": {
+        "top": 10748,
+        "left": 554
+      },
+      "style": {
+        "color": "#a97822",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/34c61afd7c394dd372c9d3f5c0f236a7c29636a3",
+        "title": "e.g. Philippine Violators \"Lahat Sa Tropa\"",
+        "trackId": "7tCYuTZpDEbTdjclIl7Q6z"
+      },
+      "elementId": "item3140",
+      "href": "https://everynoise.com/engenremap-pinoyalternativerock.html"
+    }
   ]
 }

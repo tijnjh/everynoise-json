@@ -15,9 +15,44 @@
   },
   "elementId": "item186",
   "href": "https://everynoise.com/artistprofile.html?id=0bUGPFnghZ5qwZDbyA49kI",
-  "id": "0bUGPFnghZ5qwZDbyA49kI",
+  "spotifyId": "0bUGPFnghZ5qwZDbyA49kI",
+  "itunesId": null,
   "genres": [
-    "cantopop",
-    "hongkongtvdrama"
+    {
+      "genreName": "cantopop",
+      "positioning": {
+        "top": 10425,
+        "left": 615
+      },
+      "style": {
+        "color": "#898e05",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1c9c0d009717ab8de9cf97e92ff0b62cc9e0254c",
+        "title": "e.g. Vincy Chan \"感應\"",
+        "trackId": "5JHcpKOc9zpZTWlpdaZKvo"
+      },
+      "elementId": "item495",
+      "href": "https://everynoise.com/engenremap-cantopop.html"
+    },
+    {
+      "genreName": "hong kong tv drama",
+      "positioning": {
+        "top": 8460,
+        "left": 694
+      },
+      "style": {
+        "color": "#8c8f07",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7b05441e9b12785d106780f17f96a42a373e2b1f",
+        "title": "e.g. 郭晉安 \"十萬個為什麼 - (劇集「阿旺新傳」主題曲)\"",
+        "trackId": "3WQuAEuSanWnFCCJSrAL1x"
+      },
+      "elementId": "item5406",
+      "href": "https://everynoise.com/engenremap-hongkongtvdrama.html"
+    }
   ]
 }

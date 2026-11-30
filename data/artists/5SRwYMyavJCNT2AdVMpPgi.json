@@ -15,10 +15,62 @@
   },
   "elementId": "item90",
   "href": "https://everynoise.com/artistprofile.html?id=5SRwYMyavJCNT2AdVMpPgi",
-  "id": "5SRwYMyavJCNT2AdVMpPgi",
+  "spotifyId": "5SRwYMyavJCNT2AdVMpPgi",
+  "itunesId": null,
   "genres": [
-    "salsa",
-    "musicapopularcolombiana",
-    "cumbia"
+    {
+      "genreName": "salsa",
+      "positioning": {
+        "top": 13887,
+        "left": 1049
+      },
+      "style": {
+        "color": "#a68616",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ccc6a1cc99620938ba32a8432b93c2bdd2e8d1d9",
+        "title": "e.g. Lalo Rodriguez \"Ven Devórame Otra Vez\"",
+        "trackId": "2HbmLkHkkI15eES8kpWRuI"
+      },
+      "elementId": "item196",
+      "href": "https://everynoise.com/engenremap-salsa.html"
+    },
+    {
+      "genreName": "musica popular colombiana",
+      "positioning": {
+        "top": 12611,
+        "left": 1157
+      },
+      "style": {
+        "color": "#8a9704",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e958edfe10e94c8fa7c679adacc7429198bbd7d1",
+        "title": "e.g. Luisito Muñoz \"Si Supieras\"",
+        "trackId": "61mR662HCf0H7igoIoN07Q"
+      },
+      "elementId": "item559",
+      "href": "https://everynoise.com/engenremap-musicapopularcolombiana.html"
+    },
+    {
+      "genreName": "cumbia",
+      "positioning": {
+        "top": 11440,
+        "left": 1141
+      },
+      "style": {
+        "color": "#a18c10",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ea4a02dd4edf39ca3e65af84a7bc4c630f367842",
+        "title": "e.g. Gabriel Romero \"La Subienda\"",
+        "trackId": "17drX2eiXycTkC7Fjj44wf"
+      },
+      "elementId": "item675",
+      "href": "https://everynoise.com/engenremap-cumbia.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item43",
   "href": "https://everynoise.com/artistprofile.html?id=2kobUsQpUoViHFQI2Se4TQ",
-  "id": "2kobUsQpUoViHFQI2Se4TQ",
+  "spotifyId": "2kobUsQpUoViHFQI2Se4TQ",
+  "itunesId": 1462373432,
   "genres": [
-    "musicapopularuruguaya",
-    "uruguayanindie"
+    {
+      "genreName": "musica popular uruguaya",
+      "positioning": {
+        "top": 14229,
+        "left": 862
+      },
+      "style": {
+        "color": "#8b880b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/21d920594a4e0a5398a32d477622d47fd43cb4e5",
+        "title": "e.g. Edu Lombardo \"Descolgando el Cielo\"",
+        "trackId": "31FFyG0uD0xVIcnD9yaaaV"
+      },
+      "elementId": "item3318",
+      "href": "https://everynoise.com/engenremap-musicapopularuruguaya.html"
+    },
+    {
+      "genreName": "uruguayan indie",
+      "positioning": {
+        "top": 9637,
+        "left": 659
+      },
+      "style": {
+        "color": "#8c8e35",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/88a07b6ae01e014008cd1a28589f24188be6f0fd",
+        "title": "e.g. Eté & Los Problems \"Jordan\"",
+        "trackId": "1bpveopWYjxTP97NEgbBhr"
+      },
+      "elementId": "item4187",
+      "href": "https://everynoise.com/engenremap-uruguayanindie.html"
+    }
   ]
 }

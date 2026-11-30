@@ -15,9 +15,44 @@
   },
   "elementId": "item47",
   "href": "https://everynoise.com/artistprofile.html?id=7d96RW5Vix23AiCHr3mf3D",
-  "id": "7d96RW5Vix23AiCHr3mf3D",
+  "spotifyId": "7d96RW5Vix23AiCHr3mf3D",
+  "itunesId": null,
   "genres": [
-    "electra",
-    "nudisco"
+    {
+      "genreName": "electra",
+      "positioning": {
+        "top": 5202,
+        "left": 885
+      },
+      "style": {
+        "color": "#999192",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3094334e7322da567442f5e3e4a42c360a18eb8b",
+        "title": "e.g. Laurel Halo \"Atlas\"",
+        "trackId": "2fRj10zHMEuzwNCGOirFmb"
+      },
+      "elementId": "item628",
+      "href": "https://everynoise.com/engenremap-electra.html"
+    },
+    {
+      "genreName": "nu disco",
+      "positioning": {
+        "top": 1515,
+        "left": 1084
+      },
+      "style": {
+        "color": "#b7896d",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/64f0a04a8c88b9962a3361eb3b8659f71195f063",
+        "title": "e.g. Classixx \"1 More Sng - Lazywax Remix\"",
+        "trackId": "2MybfULnK3iJ4mfkFpyxj9"
+      },
+      "elementId": "item821",
+      "href": "https://everynoise.com/engenremap-nudisco.html"
+    }
   ]
 }

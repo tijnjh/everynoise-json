@@ -15,9 +15,44 @@
   },
   "elementId": "item28",
   "href": "https://everynoise.com/artistprofile.html?id=4GoD5FJCgC0lbzde7ly44M",
-  "id": "4GoD5FJCgC0lbzde7ly44M",
+  "spotifyId": "4GoD5FJCgC0lbzde7ly44M",
+  "itunesId": null,
   "genres": [
-    "indiesoul",
-    "modernalternativepop"
+    {
+      "genreName": "indie soul",
+      "positioning": {
+        "top": 7210,
+        "left": 949
+      },
+      "style": {
+        "color": "#928d4a",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/632d6c82c76df12239b31e81936f7ca316a3d45b",
+        "title": "e.g. Tom Misch \"It Runs Through Me\"",
+        "trackId": "0vMctOnb4YNIvbqgkbWNDy"
+      },
+      "elementId": "item186",
+      "href": "https://everynoise.com/engenremap-indiesoul.html"
+    },
+    {
+      "genreName": "modern alternative pop",
+      "positioning": {
+        "top": 6916,
+        "left": 783
+      },
+      "style": {
+        "color": "#908f09",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7113aafe0475df7705ef19e7d8575e203499eb93",
+        "title": "e.g. Remi Wolf \"Photo ID (with Dominic Fike)\"",
+        "trackId": "1F35Dmog9pekyCVnH1eQpl"
+      },
+      "elementId": "item714",
+      "href": "https://everynoise.com/engenremap-modernalternativepop.html"
+    }
   ]
 }

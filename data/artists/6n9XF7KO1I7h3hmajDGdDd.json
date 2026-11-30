@@ -15,9 +15,44 @@
   },
   "elementId": "item55",
   "href": "https://everynoise.com/artistprofile.html?id=6n9XF7KO1I7h3hmajDGdDd",
-  "id": "6n9XF7KO1I7h3hmajDGdDd",
+  "spotifyId": "6n9XF7KO1I7h3hmajDGdDd",
+  "itunesId": null,
   "genres": [
-    "neoclassicism",
-    "mexicanclassical"
+    {
+      "genreName": "neoclassicism",
+      "positioning": {
+        "top": 21852,
+        "left": 372
+      },
+      "style": {
+        "color": "#219a9f",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f5d3ee7dc3fa2be2076aab342ba503f0cc197f40",
+        "title": "e.g. Paul Hindemith \"In einer Nacht, Op. 15: No. 2, Sehr langsam\"",
+        "trackId": "0b0NXgRU5fX5U6dfjYsgKe"
+      },
+      "elementId": "item1747",
+      "href": "https://everynoise.com/engenremap-neoclassicism.html"
+    },
+    {
+      "genreName": "mexican classical",
+      "positioning": {
+        "top": 21816,
+        "left": 568
+      },
+      "style": {
+        "color": "#22a6a4",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b41bf51e627d0ae3c5cb45aa3e9975b7cd1d57b2",
+        "title": "e.g. José Pablo Moncayo \"Huapango (1941)\"",
+        "trackId": "2eCnXbag0z8mKcWjc4GmVs"
+      },
+      "elementId": "item4865",
+      "href": "https://everynoise.com/engenremap-mexicanclassical.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item87",
   "href": "https://everynoise.com/artistprofile.html?id=1Lu1gSJMufcvliiIxxDB9q",
-  "id": "1Lu1gSJMufcvliiIxxDB9q",
+  "spotifyId": "1Lu1gSJMufcvliiIxxDB9q",
+  "itunesId": null,
   "genres": [
-    "oxfordindie",
-    "ukdoommetal"
+    {
+      "genreName": "oxford indie",
+      "positioning": {
+        "top": 8124,
+        "left": 437
+      },
+      "style": {
+        "color": "#a5823b",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/38827a35cd181ecc43dcaf2696de1f947a472c87",
+        "title": "e.g. Foals \"My Number\"",
+        "trackId": "04caEZhAsQKnWqKsMwk9ud"
+      },
+      "elementId": "item465",
+      "href": "https://everynoise.com/engenremap-oxfordindie.html"
+    },
+    {
+      "genreName": "uk doom metal",
+      "positioning": {
+        "top": 11563,
+        "left": 172
+      },
+      "style": {
+        "color": "#b26d65",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7e6c349684540bd20f9b9812a32542f7218ea904",
+        "title": "e.g. Slomatics \"Seven Echoes\"",
+        "trackId": "3wgxqqklJjngKStA5K3nls"
+      },
+      "elementId": "item1089",
+      "href": "https://everynoise.com/engenremap-ukdoommetal.html"
+    }
   ]
 }

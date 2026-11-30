@@ -15,9 +15,44 @@
   },
   "elementId": "item166",
   "href": "https://everynoise.com/artistprofile.html?id=3W5lR64lBe9RI0CEtjSqiy",
-  "id": "3W5lR64lBe9RI0CEtjSqiy",
+  "spotifyId": "3W5lR64lBe9RI0CEtjSqiy",
+  "itunesId": null,
   "genres": [
-    "mexicanhiphop",
-    "rapundergroundmexicano"
+    {
+      "genreName": "mexican hip hop",
+      "positioning": {
+        "top": 6803,
+        "left": 1112
+      },
+      "style": {
+        "color": "#a98404",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/02245b0342a74112139e08d5a6bd80d349b305bd",
+        "title": "e.g. Eptos Uno \"Un Momento\"",
+        "trackId": "1nVDfIjgVWJqVyUoKhw39u"
+      },
+      "elementId": "item144",
+      "href": "https://everynoise.com/engenremap-mexicanhiphop.html"
+    },
+    {
+      "genreName": "rap underground mexicano",
+      "positioning": {
+        "top": 7496,
+        "left": 1106
+      },
+      "style": {
+        "color": "#ae7e0a",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a634ba0fce8b7af66ed38f39f05c511f240dc402",
+        "title": "e.g. Tankeone \"Sueño Eterno\"",
+        "trackId": "2qz7kDmufSCuAhfaye9ZMd"
+      },
+      "elementId": "item1651",
+      "href": "https://everynoise.com/engenremap-rapundergroundmexicano.html"
+    }
   ]
 }

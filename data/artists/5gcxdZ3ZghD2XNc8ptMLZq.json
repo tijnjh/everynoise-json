@@ -15,9 +15,44 @@
   },
   "elementId": "item19",
   "href": "https://everynoise.com/artistprofile.html?id=5gcxdZ3ZghD2XNc8ptMLZq",
-  "id": "5gcxdZ3ZghD2XNc8ptMLZq",
+  "spotifyId": "5gcxdZ3ZghD2XNc8ptMLZq",
+  "itunesId": null,
   "genres": [
-    "japanesemetalcore",
-    "animegrind"
+    {
+      "genreName": "japanese metalcore",
+      "positioning": {
+        "top": 4771,
+        "left": 214
+      },
+      "style": {
+        "color": "#e84f26",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/361330df2cbe44057dc8ec787060bedc5a2d7fc3",
+        "title": "e.g. Foad \"Wheel of Life\"",
+        "trackId": "4RBjPhD7p6XHgyR9WyhFDj"
+      },
+      "elementId": "item1827",
+      "href": "https://everynoise.com/engenremap-japanesemetalcore.html"
+    },
+    {
+      "genreName": "animegrind",
+      "positioning": {
+        "top": 7743,
+        "left": 183
+      },
+      "style": {
+        "color": "#e03987",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e5ac5f9ee4cc7c8f3425c267308576d1f202f55b",
+        "title": "e.g. Discharge of the Bloodyentrails \"Daemoniac Yandere\"",
+        "trackId": "71OWvLYh57lj5EZSLUiX7J"
+      },
+      "elementId": "item5518",
+      "href": "https://everynoise.com/engenremap-animegrind.html"
+    }
   ]
 }

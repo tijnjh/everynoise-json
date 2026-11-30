@@ -15,9 +15,44 @@
   },
   "elementId": "item92",
   "href": "https://everynoise.com/artistprofile.html?id=0ZcwFNId7ySqDJyhXfKIav",
-  "id": "0ZcwFNId7ySqDJyhXfKIav",
+  "spotifyId": "0ZcwFNId7ySqDJyhXfKIav",
+  "itunesId": 1355136221,
   "genres": [
-    "norteno",
-    "huapango"
+    {
+      "genreName": "norteno",
+      "positioning": {
+        "top": 12859,
+        "left": 1021
+      },
+      "style": {
+        "color": "#988e03",
+        "fontSize": "122%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5de4dbcb2385cecb5cb6f73d8f85438f956ff897",
+        "title": "e.g. Los Huracanes del Norte \"El Gato De Chihuahua\"",
+        "trackId": "1PKoT3dROitNnZQch89TgT"
+      },
+      "elementId": "item23",
+      "href": "https://everynoise.com/engenremap-norteno.html"
+    },
+    {
+      "genreName": "huapango",
+      "positioning": {
+        "top": 10894,
+        "left": 1112
+      },
+      "style": {
+        "color": "#af8925",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1f619e2096edf7c033e94358b66dcb9882eda7f7",
+        "title": "e.g. Conjunto Linares \"Los Tecolotes\"",
+        "trackId": "0eatJoJ4OYQes97Dpym5Tk"
+      },
+      "elementId": "item2422",
+      "href": "https://everynoise.com/engenremap-huapango.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item103",
   "href": "https://everynoise.com/artistprofile.html?id=56tPV0R1ZBfesgI9cGFrx7",
-  "id": "56tPV0R1ZBfesgI9cGFrx7",
+  "spotifyId": "56tPV0R1ZBfesgI9cGFrx7",
+  "itunesId": null,
   "genres": [
-    "powerbluesrock",
-    "canadianblues"
+    {
+      "genreName": "power blues-rock",
+      "positioning": {
+        "top": 10945,
+        "left": 573
+      },
+      "style": {
+        "color": "#af7a22",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4c2d6e01b3db9b0d9b8456821790bbc406d4cb99",
+        "title": "e.g. The Beat Daddys \"These Chains\"",
+        "trackId": "5BsKgUDVlWBIoHvqdn7v6D"
+      },
+      "elementId": "item3507",
+      "href": "https://everynoise.com/engenremap-powerbluesrock.html"
+    },
+    {
+      "genreName": "canadian blues",
+      "positioning": {
+        "top": 12737,
+        "left": 724
+      },
+      "style": {
+        "color": "#977f0e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0198805eb216d53199db6bc4c921bfcfb5f45be2",
+        "title": "e.g. Colin James \"Five Long Years\"",
+        "trackId": "1sNOVFmkLNcvBNILbgXQK3"
+      },
+      "elementId": "item3509",
+      "href": "https://everynoise.com/engenremap-canadianblues.html"
+    }
   ]
 }

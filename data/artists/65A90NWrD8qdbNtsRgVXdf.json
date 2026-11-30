@@ -15,9 +15,44 @@
   },
   "elementId": "item80",
   "href": "https://everynoise.com/artistprofile.html?id=65A90NWrD8qdbNtsRgVXdf",
-  "id": "65A90NWrD8qdbNtsRgVXdf",
+  "spotifyId": "65A90NWrD8qdbNtsRgVXdf",
+  "itunesId": null,
   "genres": [
-    "futuregarage",
-    "ukhouse"
+    {
+      "genreName": "future garage",
+      "positioning": {
+        "top": 3098,
+        "left": 982
+      },
+      "style": {
+        "color": "#aa8d9d",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bd46a2992dec0ee2c045279408e24a38bc9535be",
+        "title": "e.g. Joy Orbison \"better\"",
+        "trackId": "7oNOKWpTqTnTJeyLwkwWqN"
+      },
+      "elementId": "item885",
+      "href": "https://everynoise.com/engenremap-futuregarage.html"
+    },
+    {
+      "genreName": "uk house",
+      "positioning": {
+        "top": 1490,
+        "left": 1196
+      },
+      "style": {
+        "color": "#c6818c",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7c8b4ef99a875abe96a9bb48e7260eee449a62e7",
+        "title": "e.g. WEISS \"Feel My Needs\"",
+        "trackId": "7nionv2ijjqUlg9m5iWPTc"
+      },
+      "elementId": "item1442",
+      "href": "https://everynoise.com/engenremap-ukhouse.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item54",
   "href": "https://everynoise.com/artistprofile.html?id=6WMKYsHNohUhz4Slk7EvUH",
-  "id": "6WMKYsHNohUhz4Slk7EvUH",
+  "spotifyId": "6WMKYsHNohUhz4Slk7EvUH",
+  "itunesId": null,
   "genres": [
-    "retrometal",
-    "swedishstonerrock"
+    {
+      "genreName": "retro metal",
+      "positioning": {
+        "top": 11027,
+        "left": 234
+      },
+      "style": {
+        "color": "#c66d4e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5ec723be482a6865fb46b69ac31347f2eb2c1c92",
+        "title": "e.g. Rainbows Are Free \"The Botanist\"",
+        "trackId": "4Oy1tuqfiD7prUyIhqOrU0"
+      },
+      "elementId": "item3190",
+      "href": "https://everynoise.com/engenremap-retrometal.html"
+    },
+    {
+      "genreName": "swedish stoner rock",
+      "positioning": {
+        "top": 11332,
+        "left": 258
+      },
+      "style": {
+        "color": "#bd723f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/84393a9ca25d077a7e55ae9080c25704318a7107",
+        "title": "e.g. Horisont \"Electrical\"",
+        "trackId": "3CTIQzmsSsPqI22uwQGq7f"
+      },
+      "elementId": "item3417",
+      "href": "https://everynoise.com/engenremap-swedishstonerrock.html"
+    }
   ]
 }

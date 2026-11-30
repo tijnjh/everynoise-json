@@ -15,9 +15,44 @@
   },
   "elementId": "item100",
   "href": "https://everynoise.com/artistprofile.html?id=6njV7I6fuyo8sEjNLfviUh",
-  "id": "6njV7I6fuyo8sEjNLfviUh",
+  "spotifyId": "6njV7I6fuyo8sEjNLfviUh",
+  "itunesId": 393188945,
   "genres": [
-    "danspunk",
-    "menschoir"
+    {
+      "genreName": "danspunk",
+      "positioning": {
+        "top": 7968,
+        "left": 765
+      },
+      "style": {
+        "color": "#b47406",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bcb062593c8d3c2b73b3de1d1912334a92f1606a",
+        "title": "e.g. Rövballebandet \"Raggen Går Mellan Pattar Och Lår\"",
+        "trackId": "1ou0N3fNBdYgVdPXLsax0z"
+      },
+      "elementId": "item1428",
+      "href": "https://everynoise.com/engenremap-danspunk.html"
+    },
+    {
+      "genreName": "men's choir",
+      "positioning": {
+        "top": 21683,
+        "left": 176
+      },
+      "style": {
+        "color": "#38842c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/69a0b6b8ee55d6e9decd9db1ce2c050de79a76f1",
+        "title": "e.g. Fron Male Voice Choir \"Imagine\"",
+        "trackId": "6Sysl8Qz8Sw8p4yM6LWIhk"
+      },
+      "elementId": "item5632",
+      "href": "https://everynoise.com/engenremap-menschoir.html"
+    }
   ]
 }

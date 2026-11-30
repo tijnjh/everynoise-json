@@ -15,9 +15,44 @@
   },
   "elementId": "item24",
   "href": "https://everynoise.com/artistprofile.html?id=0H39MdGGX6dbnnQPt6NQkZ",
-  "id": "0H39MdGGX6dbnnQPt6NQkZ",
+  "spotifyId": "0H39MdGGX6dbnnQPt6NQkZ",
+  "itunesId": null,
   "genres": [
-    "melodicrap",
-    "slaphouse"
+    {
+      "genreName": "melodic rap",
+      "positioning": {
+        "top": 4726,
+        "left": 1060
+      },
+      "style": {
+        "color": "#979c02",
+        "fontSize": "119%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5375749526c97f47a4dd645ca575a107c3423c13",
+        "title": "e.g. Rich The Kid \"Plug Walk\"",
+        "trackId": "1ZAyjvIk9YiD76yYy0TEG6"
+      },
+      "elementId": "item34",
+      "href": "https://everynoise.com/engenremap-melodicrap.html"
+    },
+    {
+      "genreName": "slap house",
+      "positioning": {
+        "top": 2352,
+        "left": 868
+      },
+      "style": {
+        "color": "#cc8232",
+        "fontSize": "113%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2c4b983548830cd246d4a10a451a1c1f2fb25efa",
+        "title": "e.g. VINAI \"Rise Up (feat. Vamero)\"",
+        "trackId": "46lyJh9GYmWsHez3EsvmAx"
+      },
+      "elementId": "item90",
+      "href": "https://everynoise.com/engenremap-slaphouse.html"
+    }
   ]
 }

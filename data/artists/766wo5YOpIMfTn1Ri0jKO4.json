@@ -15,9 +15,44 @@
   },
   "elementId": "item18",
   "href": "https://everynoise.com/artistprofile.html?id=766wo5YOpIMfTn1Ri0jKO4",
-  "id": "766wo5YOpIMfTn1Ri0jKO4",
+  "spotifyId": "766wo5YOpIMfTn1Ri0jKO4",
+  "itunesId": null,
   "genres": [
-    "belgianjazz",
-    "palestiniantraditional"
+    {
+      "genreName": "belgian jazz",
+      "positioning": {
+        "top": 18732,
+        "left": 808
+      },
+      "style": {
+        "color": "#519d74",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/621f3d571b76821629ccf38ed244cf07e196c9d1",
+        "title": "e.g. Philip Catherine \"Je me suis dait tout petit\"",
+        "trackId": "7rpzJI8s1mCu86z9bevugc"
+      },
+      "elementId": "item4227",
+      "href": "https://everynoise.com/engenremap-belgianjazz.html"
+    },
+    {
+      "genreName": "palestinian traditional",
+      "positioning": {
+        "top": 15734,
+        "left": 683
+      },
+      "style": {
+        "color": "#67955f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bf1ad7d01bc9b890a2261818fcc9b2eb04af395e",
+        "title": "e.g. El-Funoun Palestinian Popular Dance Troupe \"Don't Leave!\"",
+        "trackId": "6c3l1o7nNXzSWcNpdzTMNk"
+      },
+      "elementId": "item4468",
+      "href": "https://everynoise.com/engenremap-palestiniantraditional.html"
+    }
   ]
 }

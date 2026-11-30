@@ -15,9 +15,44 @@
   },
   "elementId": "item129",
   "href": "https://everynoise.com/artistprofile.html?id=3d4s7eLnN9yIBc9W96WwvB",
-  "id": "3d4s7eLnN9yIBc9W96WwvB",
+  "spotifyId": "3d4s7eLnN9yIBc9W96WwvB",
+  "itunesId": 290924565,
   "genres": [
-    "synthpop",
-    "newbeat"
+    {
+      "genreName": "synthpop",
+      "positioning": {
+        "top": 3168,
+        "left": 741
+      },
+      "style": {
+        "color": "#b57929",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a3a5b270a25d4af63e81d324be86adeb536f5659",
+        "title": "e.g. Kajagoogoo \"Too Shy\"",
+        "trackId": "6WEBIVqiEsevfgJefTyuQQ"
+      },
+      "elementId": "item146",
+      "href": "https://everynoise.com/engenremap-synthpop.html"
+    },
+    {
+      "genreName": "new beat",
+      "positioning": {
+        "top": 2194,
+        "left": 883
+      },
+      "style": {
+        "color": "#c2746d",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/30e05d5adcbfd1ce27cc8c7ca5d27d572a79b5d5",
+        "title": "e.g. A Split Second \"Flesh\"",
+        "trackId": "2s0lndhJ7f1Sg1oChArGmD"
+      },
+      "elementId": "item1462",
+      "href": "https://everynoise.com/engenremap-newbeat.html"
+    }
   ]
 }

@@ -15,10 +15,62 @@
   },
   "elementId": "item74",
   "href": "https://everynoise.com/artistprofile.html?id=00bJkDOSYA3OSGQlmjGCel",
-  "id": "00bJkDOSYA3OSGQlmjGCel",
+  "spotifyId": "00bJkDOSYA3OSGQlmjGCel",
+  "itunesId": null,
   "genres": [
-    "earlymusic",
-    "renaissance",
-    "spanishrenaissance"
+    {
+      "genreName": "early music",
+      "positioning": {
+        "top": 20660,
+        "left": 388
+      },
+      "style": {
+        "color": "#2ba47a",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f05d0ddeea2bbc7851327f842d186db8e02ef682",
+        "title": "e.g. Johannes Ockeghem \"Intemerata Dei mater\"",
+        "trackId": "13dTXGC6c4t9XPMaAzumtU"
+      },
+      "elementId": "item493",
+      "href": "https://everynoise.com/engenremap-earlymusic.html"
+    },
+    {
+      "genreName": "renaissance",
+      "positioning": {
+        "top": 21852,
+        "left": 244
+      },
+      "style": {
+        "color": "#20a65b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/54c100ee480cfbf28970502441b02c4042ffbb1c",
+        "title": "e.g. Jacob Obrecht \"Salve Regina\"",
+        "trackId": "0bDp3oq2bu2DM696YPAAdE"
+      },
+      "elementId": "item2682",
+      "href": "https://everynoise.com/engenremap-renaissance.html"
+    },
+    {
+      "genreName": "spanish renaissance",
+      "positioning": {
+        "top": 21999,
+        "left": 346
+      },
+      "style": {
+        "color": "#1faa7c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e31bb8c2dadd946f87e897865ec4daf4a88575ea",
+        "title": "e.g. Juan del Encina \"Todos los bienes del mundo\"",
+        "trackId": "1JjZ3pD2CzUDrqHA7ODPJe"
+      },
+      "elementId": "item4927",
+      "href": "https://everynoise.com/engenremap-spanishrenaissance.html"
+    }
   ]
 }

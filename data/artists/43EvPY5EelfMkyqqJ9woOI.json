@@ -15,9 +15,44 @@
   },
   "elementId": "item15",
   "href": "https://everynoise.com/artistprofile.html?id=43EvPY5EelfMkyqqJ9woOI",
-  "id": "43EvPY5EelfMkyqqJ9woOI",
+  "spotifyId": "43EvPY5EelfMkyqqJ9woOI",
+  "itunesId": null,
   "genres": [
-    "norwegianindie",
-    "norwegianrock"
+    {
+      "genreName": "norwegian indie",
+      "positioning": {
+        "top": 11157,
+        "left": 530
+      },
+      "style": {
+        "color": "#868e25",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b4ceb717d534341f9ac5783803109fefab528cda",
+        "title": "e.g. No. 4 \"Alt feil\"",
+        "trackId": "25CQfz3L7sryoWvBlMmD40"
+      },
+      "elementId": "item678",
+      "href": "https://everynoise.com/engenremap-norwegianindie.html"
+    },
+    {
+      "genreName": "norwegian rock",
+      "positioning": {
+        "top": 9786,
+        "left": 374
+      },
+      "style": {
+        "color": "#b57121",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4259b9ca04625bb3b8dcfb8703b61e13af10a30a",
+        "title": "e.g. Raga Rockers \"Noen å hate\"",
+        "trackId": "7BF9qnpZtRuQ0jxhEL327e"
+      },
+      "elementId": "item1857",
+      "href": "https://everynoise.com/engenremap-norwegianrock.html"
+    }
   ]
 }

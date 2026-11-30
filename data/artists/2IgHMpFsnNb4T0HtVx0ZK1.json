@@ -15,9 +15,44 @@
   },
   "elementId": "item53",
   "href": "https://everynoise.com/artistprofile.html?id=2IgHMpFsnNb4T0HtVx0ZK1",
-  "id": "2IgHMpFsnNb4T0HtVx0ZK1",
+  "spotifyId": "2IgHMpFsnNb4T0HtVx0ZK1",
+  "itunesId": null,
   "genres": [
-    "austrianpop",
-    "salzburgindie"
+    {
+      "genreName": "austrian pop",
+      "positioning": {
+        "top": 5974,
+        "left": 765
+      },
+      "style": {
+        "color": "#999021",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c19e89cef08bba048588aa9884c1f78dea835698",
+        "title": "e.g. Bilderbuch \"Maschin\"",
+        "trackId": "2Lg1njXKvhgv72U9QkrwXi"
+      },
+      "elementId": "item1401",
+      "href": "https://everynoise.com/engenremap-austrianpop.html"
+    },
+    {
+      "genreName": "salzburg indie",
+      "positioning": {
+        "top": 5698,
+        "left": 781
+      },
+      "style": {
+        "color": "#a18b3a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1cca0cb6629ee2c1aa5d78e335197605cf3c8d7a",
+        "title": "e.g. Steaming Satellites \"Honey\"",
+        "trackId": "2tcqAJlTUilaWSGfXhyuXK"
+      },
+      "elementId": "item5209",
+      "href": "https://everynoise.com/engenremap-salzburgindie.html"
+    }
   ]
 }

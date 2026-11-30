@@ -15,9 +15,44 @@
   },
   "elementId": "item6",
   "href": "https://everynoise.com/artistprofile.html?id=1WgXqy2Dd70QQOU7Ay074N",
-  "id": "1WgXqy2Dd70QQOU7Ay074N",
+  "spotifyId": "1WgXqy2Dd70QQOU7Ay074N",
+  "itunesId": null,
   "genres": [
-    "artpop",
-    "norwegianpop"
+    {
+      "genreName": "art pop",
+      "positioning": {
+        "top": 9611,
+        "left": 599
+      },
+      "style": {
+        "color": "#8c8b3b",
+        "fontSize": "117%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/559376c76e6833bf834b2cd49190be0c1531a456",
+        "title": "e.g. Julia Holter \"Sun Girl\"",
+        "trackId": "0sMgwHapnEjJ7ixPHuvE8m"
+      },
+      "elementId": "item43",
+      "href": "https://everynoise.com/engenremap-artpop.html"
+    },
+    {
+      "genreName": "norwegian pop",
+      "positioning": {
+        "top": 8802,
+        "left": 624
+      },
+      "style": {
+        "color": "#8e9112",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e786a574eb5ba9cf3cf84a88b6024d19584b55eb",
+        "title": "e.g. Sondre Justad \"Ikke som de andre\"",
+        "trackId": "3lYlbSVfxrSDE7FwO5fzzI"
+      },
+      "elementId": "item502",
+      "href": "https://everynoise.com/engenremap-norwegianpop.html"
+    }
   ]
 }

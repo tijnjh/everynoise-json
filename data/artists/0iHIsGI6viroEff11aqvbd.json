@@ -15,9 +15,44 @@
   },
   "elementId": "item40",
   "href": "https://everynoise.com/artistprofile.html?id=0iHIsGI6viroEff11aqvbd",
-  "id": "0iHIsGI6viroEff11aqvbd",
+  "spotifyId": "0iHIsGI6viroEff11aqvbd",
+  "itunesId": null,
   "genres": [
-    "ecuadorianpop",
-    "folkloreecuatoriano"
+    {
+      "genreName": "ecuadorian pop",
+      "positioning": {
+        "top": 8372,
+        "left": 975
+      },
+      "style": {
+        "color": "#a38c06",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ffa2409884a641befd6f29c4c5d03de971cefbfa",
+        "title": "e.g. Jorge Luis Del Hierro \"Prisionero\"",
+        "trackId": "0qo8ZKyyBPHoro6iTMjJL5"
+      },
+      "elementId": "item1797",
+      "href": "https://everynoise.com/engenremap-ecuadorianpop.html"
+    },
+    {
+      "genreName": "folklore ecuatoriano",
+      "positioning": {
+        "top": 15517,
+        "left": 1126
+      },
+      "style": {
+        "color": "#6e9a1d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4b5190773075aaa9a2dc6b8aa819a789637ce1d0",
+        "title": "e.g. Melida Jaramillo \"Alma Lojana\"",
+        "trackId": "2i4KOnnbjjKt2u2r7PdKoo"
+      },
+      "elementId": "item2296",
+      "href": "https://everynoise.com/engenremap-folkloreecuatoriano.html"
+    }
   ]
 }

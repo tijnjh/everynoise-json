@@ -15,9 +15,44 @@
   },
   "elementId": "item163",
   "href": "https://everynoise.com/artistprofile.html?id=279R7zEl7kwZxoMw18Pr9R",
-  "id": "279R7zEl7kwZxoMw18Pr9R",
+  "spotifyId": "279R7zEl7kwZxoMw18Pr9R",
+  "itunesId": null,
   "genres": [
-    "jpop",
-    "okinawanpop"
+    {
+      "genreName": "j-pop",
+      "positioning": {
+        "top": 5268,
+        "left": 519
+      },
+      "style": {
+        "color": "#bb7b15",
+        "fontSize": "115%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/32272361f0a4765efd6f50ee68873065bd447998",
+        "title": "e.g. Sukima Switch \"奏(かなで)\"",
+        "trackId": "5RbMlPFL4gVyEHW2lEOuzG"
+      },
+      "elementId": "item57",
+      "href": "https://everynoise.com/engenremap-jpop.html"
+    },
+    {
+      "genreName": "okinawan pop",
+      "positioning": {
+        "top": 5845,
+        "left": 576
+      },
+      "style": {
+        "color": "#b67e17",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0c1fbf79c5a0bbaf67f5d678e2318b75b6b4ab2f",
+        "title": "e.g. BEGIN \"島人ぬ宝\"",
+        "trackId": "41nBBliSNmH1Qv9HSjHF9l"
+      },
+      "elementId": "item1375",
+      "href": "https://everynoise.com/engenremap-okinawanpop.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item84",
   "href": "https://everynoise.com/artistprofile.html?id=7BYGAu9vTEWZZgIP7IITWZ",
-  "id": "7BYGAu9vTEWZZgIP7IITWZ",
+  "spotifyId": "7BYGAu9vTEWZZgIP7IITWZ",
+  "itunesId": null,
   "genres": [
-    "postdoommetal",
-    "sludgecore"
+    {
+      "genreName": "post-doom metal",
+      "positioning": {
+        "top": 11490,
+        "left": 127
+      },
+      "style": {
+        "color": "#c35993",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3621f441cbb5058373fb3a7d9614632f85d67eae",
+        "title": "e.g. Sumac \"Image of Control (II)\"",
+        "trackId": "309iQkCKxZMYsaHajSuah9"
+      },
+      "elementId": "item2919",
+      "href": "https://everynoise.com/engenremap-postdoommetal.html"
+    },
+    {
+      "genreName": "sludgecore",
+      "positioning": {
+        "top": 10831,
+        "left": 95
+      },
+      "style": {
+        "color": "#d24f88",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/51ddd3ba75a2273584d4afe07350e828b0a8c3e3",
+        "title": "e.g. Cult Leader \"to: Achlys\"",
+        "trackId": "4SuMs8JHla5ClmNU8ZIfNV"
+      },
+      "elementId": "item5052",
+      "href": "https://everynoise.com/engenremap-sludgecore.html"
+    }
   ]
 }

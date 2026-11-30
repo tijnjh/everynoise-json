@@ -15,9 +15,44 @@
   },
   "elementId": "item50",
   "href": "https://everynoise.com/artistprofile.html?id=6rbpEsZNXcbhgMFAMjLGqN",
-  "id": "6rbpEsZNXcbhgMFAMjLGqN",
+  "spotifyId": "6rbpEsZNXcbhgMFAMjLGqN",
+  "itunesId": 264309020,
   "genres": [
-    "parody",
-    "comedyrock"
+    {
+      "genreName": "parody",
+      "positioning": {
+        "top": 12055,
+        "left": 945
+      },
+      "style": {
+        "color": "#917707",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0b516801ec0a770edee38f4436ae26cbbc3c0e5f",
+        "title": "e.g. Tenacious D \"Tribute\"",
+        "trackId": "6crBy2sODw2HS53xquM6us"
+      },
+      "elementId": "item1725",
+      "href": "https://everynoise.com/engenremap-parody.html"
+    },
+    {
+      "genreName": "comedy rock",
+      "positioning": {
+        "top": 15546,
+        "left": 1171
+      },
+      "style": {
+        "color": "#589404",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/81798230c38131654a6a110cac530b08336d1247",
+        "title": "e.g. The Very Nice Interesting Singer Man \"The Butt Cheeks Song\"",
+        "trackId": "5WCXuVTL4FtaVQTiJHyaDw"
+      },
+      "elementId": "item1812",
+      "href": "https://everynoise.com/engenremap-comedyrock.html"
+    }
   ]
 }

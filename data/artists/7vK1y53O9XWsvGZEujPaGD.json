@@ -15,9 +15,44 @@
   },
   "elementId": "item13",
   "href": "https://everynoise.com/artistprofile.html?id=7vK1y53O9XWsvGZEujPaGD",
-  "id": "7vK1y53O9XWsvGZEujPaGD",
+  "spotifyId": "7vK1y53O9XWsvGZEujPaGD",
+  "itunesId": 268845544,
   "genres": [
-    "reggaeenespanol",
-    "reggaecatala"
+    {
+      "genreName": "reggae en espanol",
+      "positioning": {
+        "top": 5285,
+        "left": 1119
+      },
+      "style": {
+        "color": "#a98d08",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f825ba7c9e2b267a10b0be7c447822ff96166981",
+        "title": "e.g. La Muza \"Una Vez Mas\"",
+        "trackId": "4FfNa7HIrMUzHm3veqXr2i"
+      },
+      "elementId": "item1255",
+      "href": "https://everynoise.com/engenremap-reggaeenespanol.html"
+    },
+    {
+      "genreName": "reggae catala",
+      "positioning": {
+        "top": 5575,
+        "left": 913
+      },
+      "style": {
+        "color": "#b88407",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8ca824a4be79eb1e929a4a386898ffe1bf262e3d",
+        "title": "e.g. Pirat's Sound Sistema \"Poemes i cançons\"",
+        "trackId": "38IXc9QBBOGliyvCXvlqnx"
+      },
+      "elementId": "item2666",
+      "href": "https://everynoise.com/engenremap-reggaecatala.html"
+    }
   ]
 }

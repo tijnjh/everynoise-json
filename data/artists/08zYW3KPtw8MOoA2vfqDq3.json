@@ -15,9 +15,44 @@
   },
   "elementId": "item40",
   "href": "https://everynoise.com/artistprofile.html?id=08zYW3KPtw8MOoA2vfqDq3",
-  "id": "08zYW3KPtw8MOoA2vfqDq3",
+  "spotifyId": "08zYW3KPtw8MOoA2vfqDq3",
+  "itunesId": null,
   "genres": [
-    "classicbelgianpop",
-    "vlaamsecabaret"
+    {
+      "genreName": "classic belgian pop",
+      "positioning": {
+        "top": 8638,
+        "left": 724
+      },
+      "style": {
+        "color": "#9d8707",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1426ae05f5fec7b7078ed026f7e6211e99b2e016",
+        "title": "e.g. Bart Van Den Bossche \"Ga Met Me Mee (Jij Bent De Zon)\"",
+        "trackId": "2x6dUEbXJQK4juw7mt3Pmi"
+      },
+      "elementId": "item1915",
+      "href": "https://everynoise.com/engenremap-classicbelgianpop.html"
+    },
+    {
+      "genreName": "vlaamse cabaret",
+      "positioning": {
+        "top": 15496,
+        "left": 998
+      },
+      "style": {
+        "color": "#857207",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9b3d8e5139f4164b492d4152136ba3368479d51f",
+        "title": "e.g. Gunter Lamoot \"Imitaties\"",
+        "trackId": "2FhjXXIPbD1d8UwryI5sCx"
+      },
+      "elementId": "item4325",
+      "href": "https://everynoise.com/engenremap-vlaamsecabaret.html"
+    }
   ]
 }

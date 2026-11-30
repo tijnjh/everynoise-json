@@ -15,9 +15,44 @@
   },
   "elementId": "item23",
   "href": "https://everynoise.com/artistprofile.html?id=5GLpYMkUSUNq5kLLeBovSi",
-  "id": "5GLpYMkUSUNq5kLLeBovSi",
+  "spotifyId": "5GLpYMkUSUNq5kLLeBovSi",
+  "itunesId": 855054196,
   "genres": [
-    "lofiindie",
-    "acousticrock"
+    {
+      "genreName": "lo-fi indie",
+      "positioning": {
+        "top": 13701,
+        "left": 501
+      },
+      "style": {
+        "color": "#768e76",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/dd8f04fca96a2c2d748776f5c96eb48e09a5ff2f",
+        "title": "e.g. The Loners With Parentheses \"#2\"",
+        "trackId": "7zHDZ31DUFnCO6FdfWxkbf"
+      },
+      "elementId": "item387",
+      "href": "https://everynoise.com/engenremap-lofiindie.html"
+    },
+    {
+      "genreName": "acoustic rock",
+      "positioning": {
+        "top": 13700,
+        "left": 624
+      },
+      "style": {
+        "color": "#8b8b41",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fd7b36550ae408d09076675fb4e0096d51254706",
+        "title": "e.g. Scorpios \"Lifer\"",
+        "trackId": "0ubdyjIX6nWhNl8IEBGkA0"
+      },
+      "elementId": "item1804",
+      "href": "https://everynoise.com/engenremap-acousticrock.html"
+    }
   ]
 }

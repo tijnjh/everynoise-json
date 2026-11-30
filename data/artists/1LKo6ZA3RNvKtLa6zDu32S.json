@@ -15,9 +15,44 @@
   },
   "elementId": "item20",
   "href": "https://everynoise.com/artistprofile.html?id=1LKo6ZA3RNvKtLa6zDu32S",
-  "id": "1LKo6ZA3RNvKtLa6zDu32S",
+  "spotifyId": "1LKo6ZA3RNvKtLa6zDu32S",
+  "itunesId": null,
   "genres": [
-    "dancehall",
-    "basshall"
+    {
+      "genreName": "dancehall",
+      "positioning": {
+        "top": 9767,
+        "left": 1114
+      },
+      "style": {
+        "color": "#b48902",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/638c3ebeb323434e0149984657a9af6277493253",
+        "title": "e.g. Govana \"1Matik\"",
+        "trackId": "1PZplUw7AKK4p6ch8aoK1d"
+      },
+      "elementId": "item269",
+      "href": "https://everynoise.com/engenremap-dancehall.html"
+    },
+    {
+      "genreName": "basshall",
+      "positioning": {
+        "top": 4248,
+        "left": 1121
+      },
+      "style": {
+        "color": "#bb8d16",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2f25a4f5971ffd7c5ccdef5d199d818926b4433b",
+        "title": "e.g. Merdan D \"Catalina (feat. Paloma Pradal) - Merdan D & Fabrie & Paolo Remix\"",
+        "trackId": "6onGFj3h3ALQsNHZpU0fiZ"
+      },
+      "elementId": "item1025",
+      "href": "https://everynoise.com/engenremap-basshall.html"
+    }
   ]
 }

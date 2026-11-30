@@ -15,9 +15,44 @@
   },
   "elementId": "item164",
   "href": "https://everynoise.com/artistprofile.html?id=1EOVaSk9Mvn1sagWWOM01l",
-  "id": "1EOVaSk9Mvn1sagWWOM01l",
+  "spotifyId": "1EOVaSk9Mvn1sagWWOM01l",
+  "itunesId": 1019617874,
   "genres": [
-    "pinoyrock",
-    "pinoypoppunk"
+    {
+      "genreName": "pinoy rock",
+      "positioning": {
+        "top": 8371,
+        "left": 561
+      },
+      "style": {
+        "color": "#a87e22",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ac2fdfba6e69a72e0cbcc9025d19b3d47d92f546",
+        "title": "e.g. Typecast \"Will You Ever Learn\"",
+        "trackId": "34MNaUHeSuFZ0gVAxg3uXb"
+      },
+      "elementId": "item1051",
+      "href": "https://everynoise.com/engenremap-pinoyrock.html"
+    },
+    {
+      "genreName": "pinoy pop punk",
+      "positioning": {
+        "top": 6753,
+        "left": 341
+      },
+      "style": {
+        "color": "#cd6b0c",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/722bd4472404c9064137e3ed49d4c0f9eb8e178f",
+        "title": "e.g. RedLightGo! \"Nakaw Tingin\"",
+        "trackId": "0jSIIPULt8hkKmvc99iY8U"
+      },
+      "elementId": "item1771",
+      "href": "https://everynoise.com/engenremap-pinoypoppunk.html"
+    }
   ]
 }

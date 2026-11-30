@@ -15,9 +15,44 @@
   },
   "elementId": "item52",
   "href": "https://everynoise.com/artistprofile.html?id=5GZOZpWXKPAMPZQrcrnyzx",
-  "id": "5GZOZpWXKPAMPZQrcrnyzx",
+  "spotifyId": "5GZOZpWXKPAMPZQrcrnyzx",
+  "itunesId": null,
   "genres": [
-    "jamaicandancehall",
-    "modernreggae"
+    {
+      "genreName": "jamaican dancehall",
+      "positioning": {
+        "top": 10648,
+        "left": 1110
+      },
+      "style": {
+        "color": "#b88b03",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fd81ba5eb5ee9cfa18835cd24a5b5c822ff6a328",
+        "title": "e.g. IWaata \"Whisper\"",
+        "trackId": "3LPtvK8fOrKGH1XZetRe5I"
+      },
+      "elementId": "item936",
+      "href": "https://everynoise.com/engenremap-jamaicandancehall.html"
+    },
+    {
+      "genreName": "modern reggae",
+      "positioning": {
+        "top": 9262,
+        "left": 1099
+      },
+      "style": {
+        "color": "#a58e05",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a6a14cae50c8a79e20224b2c2b5a7f2ae221ae89",
+        "title": "e.g. Jesse Royal \"Modern Day Judas\"",
+        "trackId": "2JxuxsEZiSZQkvAEb1bf1A"
+      },
+      "elementId": "item1266",
+      "href": "https://everynoise.com/engenremap-modernreggae.html"
+    }
   ]
 }

@@ -15,10 +15,62 @@
   },
   "elementId": "item15",
   "href": "https://everynoise.com/artistprofile.html?id=3CjANrHEK3lSf6TkuVuqSf",
-  "id": "3CjANrHEK3lSf6TkuVuqSf",
+  "spotifyId": "3CjANrHEK3lSf6TkuVuqSf",
+  "itunesId": null,
   "genres": [
-    "segamauricien",
-    "sega",
-    "dancehallmauricien"
+    {
+      "genreName": "sega mauricien",
+      "positioning": {
+        "top": 6830,
+        "left": 1021
+      },
+      "style": {
+        "color": "#b48411",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1614a77da11877f8c7154885927b788a48d5cbd2",
+        "title": "e.g. Sylvain Kaleecharan \"Fam la zeness\"",
+        "trackId": "3Z6IdAAiJQWNEgxtYuMSfe"
+      },
+      "elementId": "item3825",
+      "href": "https://everynoise.com/engenremap-segamauricien.html"
+    },
+    {
+      "genreName": "sega",
+      "positioning": {
+        "top": 9100,
+        "left": 1015
+      },
+      "style": {
+        "color": "#a6850f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8748cba39370698c7514c0cdae93736461c4b6a3",
+        "title": "e.g. Racine des Iles \"Moin lé la mem - Séga\"",
+        "trackId": "0qcQhsvAS7zyXI4YpjrmSj"
+      },
+      "elementId": "item4077",
+      "href": "https://everynoise.com/engenremap-sega.html"
+    },
+    {
+      "genreName": "dancehall mauricien",
+      "positioning": {
+        "top": 4505,
+        "left": 1242
+      },
+      "style": {
+        "color": "#a49309",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6a781df80e05a1c6d5aa1f8fc79184723940c99e",
+        "title": "e.g. Platinum Event \"Billionaire cartel\"",
+        "trackId": "1rnHI2UVj1k1bAS7aMgfQZ"
+      },
+      "elementId": "item4206",
+      "href": "https://everynoise.com/engenremap-dancehallmauricien.html"
+    }
   ]
 }

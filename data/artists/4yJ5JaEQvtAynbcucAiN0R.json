@@ -15,10 +15,62 @@
   },
   "elementId": "item12",
   "href": "https://everynoise.com/artistprofile.html?id=4yJ5JaEQvtAynbcucAiN0R",
-  "id": "4yJ5JaEQvtAynbcucAiN0R",
+  "spotifyId": "4yJ5JaEQvtAynbcucAiN0R",
+  "itunesId": null,
   "genres": [
-    "britfunk",
-    "acidjazz",
-    "medwaysound"
+    {
+      "genreName": "brit funk",
+      "positioning": {
+        "top": 4793,
+        "left": 947
+      },
+      "style": {
+        "color": "#b47836",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/76e904103a8e55d207465f7b1467bb091ed16127",
+        "title": "e.g. David Joseph \"You Can't Hide (Your Love From Me) - Original 12\" Mix\"",
+        "trackId": "68njN7d9bohawoJcUjJdjT"
+      },
+      "elementId": "item1937",
+      "href": "https://everynoise.com/engenremap-britfunk.html"
+    },
+    {
+      "genreName": "acid jazz",
+      "positioning": {
+        "top": 4822,
+        "left": 1002
+      },
+      "style": {
+        "color": "#ac7f53",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/26a2d9cf68be7bc70fd29746418a31e317f0dd34",
+        "title": "e.g. Galliano \"Prince Of Peace\"",
+        "trackId": "0bzncFV24esz0QZOo4r1ss"
+      },
+      "elementId": "item2636",
+      "href": "https://everynoise.com/engenremap-acidjazz.html"
+    },
+    {
+      "genreName": "medway sound",
+      "positioning": {
+        "top": 12574,
+        "left": 473
+      },
+      "style": {
+        "color": "#bf652a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0427260be8882f856ca39e2b016dafecfd6fbcae",
+        "title": "e.g. The Buff Medways \"Troubled Mind\"",
+        "trackId": "7cgJA4HnjtI2TN3jNKXPW3"
+      },
+      "elementId": "item5189",
+      "href": "https://everynoise.com/engenremap-medwaysound.html"
+    }
   ]
 }

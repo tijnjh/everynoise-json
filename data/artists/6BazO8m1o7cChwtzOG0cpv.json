@@ -15,9 +15,44 @@
   },
   "elementId": "item215",
   "href": "https://everynoise.com/artistprofile.html?id=6BazO8m1o7cChwtzOG0cpv",
-  "id": "6BazO8m1o7cChwtzOG0cpv",
+  "spotifyId": "6BazO8m1o7cChwtzOG0cpv",
+  "itunesId": null,
   "genres": [
-    "carnaval",
-    "nederlandsehardstyle"
+    {
+      "genreName": "carnaval",
+      "positioning": {
+        "top": 3127,
+        "left": 828
+      },
+      "style": {
+        "color": "#d37505",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/66fc213b5cf443765041b32676259a9054543083",
+        "title": "e.g. Duo Knotsgek \"Liters Bier Op `n Doktersrecept\"",
+        "trackId": "5U8Zt10d0MI9Twol9MLa51"
+      },
+      "elementId": "item1241",
+      "href": "https://everynoise.com/engenremap-carnaval.html"
+    },
+    {
+      "genreName": "nederlandse hardstyle",
+      "positioning": {
+        "top": 2143,
+        "left": 883
+      },
+      "style": {
+        "color": "#dd7620",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e682031eab645b8ede040bfcf1b36687fd308da4",
+        "title": "e.g. Barry Fest \"Ferry de Roze Flamingo\"",
+        "trackId": "3xdu52znY2LsOaZIAHBCiw"
+      },
+      "elementId": "item1572",
+      "href": "https://everynoise.com/engenremap-nederlandsehardstyle.html"
+    }
   ]
 }

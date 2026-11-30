@@ -15,11 +15,80 @@
   },
   "elementId": "item87",
   "href": "https://everynoise.com/artistprofile.html?id=0Gxz996oqVXdiI7GGdR15B",
-  "id": "0Gxz996oqVXdiI7GGdR15B",
+  "spotifyId": "0Gxz996oqVXdiI7GGdR15B",
+  "itunesId": null,
   "genres": [
-    "baroque",
-    "earlymusic",
-    "englishbaroque",
-    "renaissance"
+    {
+      "genreName": "baroque",
+      "positioning": {
+        "top": 20573,
+        "left": 394
+      },
+      "style": {
+        "color": "#2ba479",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1fdcd5a816088700d4180db1f57c68cdcbdb2a3b",
+        "title": "e.g. Giovanni Legrenzi \"Lumi, potete piangere\"",
+        "trackId": "6b68ZFSmSx94TfV3K6kDie"
+      },
+      "elementId": "item488",
+      "href": "https://everynoise.com/engenremap-baroque.html"
+    },
+    {
+      "genreName": "early music",
+      "positioning": {
+        "top": 20660,
+        "left": 388
+      },
+      "style": {
+        "color": "#2ba47a",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f05d0ddeea2bbc7851327f842d186db8e02ef682",
+        "title": "e.g. Johannes Ockeghem \"Intemerata Dei mater\"",
+        "trackId": "13dTXGC6c4t9XPMaAzumtU"
+      },
+      "elementId": "item493",
+      "href": "https://everynoise.com/engenremap-earlymusic.html"
+    },
+    {
+      "genreName": "english baroque",
+      "positioning": {
+        "top": 20727,
+        "left": 402
+      },
+      "style": {
+        "color": "#29a15d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d4e9d7b0ea401dba6e0c9a5d908ebb8a63d75dd0",
+        "title": "e.g. Matthew Locke \"Fantasy For 2 Trebles And Bass (From \"The Broken Consort\")\"",
+        "trackId": "2RoSHqaRXA1wIhaB6JiNCw"
+      },
+      "elementId": "item1874",
+      "href": "https://everynoise.com/engenremap-englishbaroque.html"
+    },
+    {
+      "genreName": "renaissance",
+      "positioning": {
+        "top": 21852,
+        "left": 244
+      },
+      "style": {
+        "color": "#20a65b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/54c100ee480cfbf28970502441b02c4042ffbb1c",
+        "title": "e.g. Jacob Obrecht \"Salve Regina\"",
+        "trackId": "0bDp3oq2bu2DM696YPAAdE"
+      },
+      "elementId": "item2682",
+      "href": "https://everynoise.com/engenremap-renaissance.html"
+    }
   ]
 }

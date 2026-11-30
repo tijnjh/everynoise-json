@@ -15,10 +15,62 @@
   },
   "elementId": "item78",
   "href": "https://everynoise.com/artistprofile.html?id=4DX2G1URzfEiRg2wBfv4ub",
-  "id": "4DX2G1URzfEiRg2wBfv4ub",
+  "spotifyId": "4DX2G1URzfEiRg2wBfv4ub",
+  "itunesId": null,
   "genres": [
-    "folkpop",
-    "indieanthemfolk",
-    "irishrock"
+    {
+      "genreName": "folk-pop",
+      "positioning": {
+        "top": 11056,
+        "left": 583
+      },
+      "style": {
+        "color": "#88910a",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/91913c54e76ab68663419c0710d9fba7e2e9c82e",
+        "title": "e.g. The Head And The Heart \"Rivers and Roads\"",
+        "trackId": "3z7kvwJVRfA4HCOfm9ngog"
+      },
+      "elementId": "item188",
+      "href": "https://everynoise.com/engenremap-folkpop.html"
+    },
+    {
+      "genreName": "indie anthem-folk",
+      "positioning": {
+        "top": 13626,
+        "left": 542
+      },
+      "style": {
+        "color": "#6d9b12",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e8fa13df443d5d8dcbcef790ad22aa4be99c54fe",
+        "title": "e.g. Harrison Storm \"Be Slow\"",
+        "trackId": "3j2SaDGyzZhiifh5g5tmNw"
+      },
+      "elementId": "item348",
+      "href": "https://everynoise.com/engenremap-indieanthemfolk.html"
+    },
+    {
+      "genreName": "irish rock",
+      "positioning": {
+        "top": 10337,
+        "left": 449
+      },
+      "style": {
+        "color": "#9b841a",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c544ab744cbf6ac2d9bde244e45b224072620b8c",
+        "title": "e.g. Bell X1 \"The Great Defector\"",
+        "trackId": "5r1y7XYDcTtDLJHzFgODOu"
+      },
+      "elementId": "item370",
+      "href": "https://everynoise.com/engenremap-irishrock.html"
+    }
   ]
 }

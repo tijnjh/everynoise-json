@@ -15,9 +15,44 @@
   },
   "elementId": "item102",
   "href": "https://everynoise.com/artistprofile.html?id=52invZvWxtm9BljKks1lmh",
-  "id": "52invZvWxtm9BljKks1lmh",
+  "spotifyId": "52invZvWxtm9BljKks1lmh",
+  "itunesId": null,
   "genres": [
-    "powerviolence",
-    "americangrindcore"
+    {
+      "genreName": "powerviolence",
+      "positioning": {
+        "top": 11051,
+        "left": 178
+      },
+      "style": {
+        "color": "#db357e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6bc48a8f203e908a1a350cc29003fba71038c823",
+        "title": "e.g. Lack Of Interest \"Wasted Effort\"",
+        "trackId": "0QaUv2IMX5VqxurqjQ2TOa"
+      },
+      "elementId": "item3387",
+      "href": "https://everynoise.com/engenremap-powerviolence.html"
+    },
+    {
+      "genreName": "american grindcore",
+      "positioning": {
+        "top": 11404,
+        "left": 140
+      },
+      "style": {
+        "color": "#e2218f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b691d669ea889a38497805370ec8cb84ce130031",
+        "title": "e.g. Magrudergrind \"Bridge Burner\"",
+        "trackId": "5YTrr1MPoqafEhM0hz12GV"
+      },
+      "elementId": "item3479",
+      "href": "https://everynoise.com/engenremap-americangrindcore.html"
+    }
   ]
 }

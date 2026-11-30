@@ -15,9 +15,44 @@
   },
   "elementId": "item35",
   "href": "https://everynoise.com/artistprofile.html?id=6vbLhurkEG4ViWiokqbiL5",
-  "id": "6vbLhurkEG4ViWiokqbiL5",
+  "spotifyId": "6vbLhurkEG4ViWiokqbiL5",
+  "itunesId": null,
   "genres": [
-    "bostonpunk",
-    "skinheadoi"
+    {
+      "genreName": "boston punk",
+      "positioning": {
+        "top": 10020,
+        "left": 277
+      },
+      "style": {
+        "color": "#e55115",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4b43f61b337dc6e1ae6ba11071ff96784e16d56d",
+        "title": "e.g. The Ducky Boys \"Stand By Me\"",
+        "trackId": "122GbZkfIkFiL0VRZJd2xb"
+      },
+      "elementId": "item2288",
+      "href": "https://everynoise.com/engenremap-bostonpunk.html"
+    },
+    {
+      "genreName": "skinhead oi",
+      "positioning": {
+        "top": 10008,
+        "left": 317
+      },
+      "style": {
+        "color": "#e34d17",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9c7bdd500922a17ae17d0f6f947b4d52085beb96",
+        "title": "e.g. Crucial Change \"Land of Our Fathers\"",
+        "trackId": "6TJl3RBNuIwoP8y3XrYqOg"
+      },
+      "elementId": "item4915",
+      "href": "https://everynoise.com/engenremap-skinheadoi.html"
+    }
   ]
 }

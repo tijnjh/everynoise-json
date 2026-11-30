@@ -15,9 +15,44 @@
   },
   "elementId": "item47",
   "href": "https://everynoise.com/artistprofile.html?id=283pGG07Xu8gUEZ9TOzacL",
-  "id": "283pGG07Xu8gUEZ9TOzacL",
+  "spotifyId": "283pGG07Xu8gUEZ9TOzacL",
+  "itunesId": null,
   "genres": [
-    "molam",
-    "laotraditional"
+    {
+      "genreName": "molam",
+      "positioning": {
+        "top": 11808,
+        "left": 858
+      },
+      "style": {
+        "color": "#958b31",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/287d1457abb4a2cace36dbc178f192bf1e3638e6",
+        "title": "e.g. ทองมี มาลัย \"ชมรมแท็กซี่\"",
+        "trackId": "4sp78zMXGQznRKfNIXfLnC"
+      },
+      "elementId": "item5610",
+      "href": "https://everynoise.com/engenremap-molam.html"
+    },
+    {
+      "genreName": "lao traditional",
+      "positioning": {
+        "top": 19959,
+        "left": 834
+      },
+      "style": {
+        "color": "#499a5e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f8b0da1e0be415fc1779d79977d14ffcc75b0b62",
+        "title": "e.g. Molam Lao \"Kao Nok\"",
+        "trackId": "5aRFe1C0tw61wdPMdTPGmr"
+      },
+      "elementId": "item6254",
+      "href": "https://everynoise.com/engenremap-laotraditional.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item54",
   "href": "https://everynoise.com/artistprofile.html?id=2FMVHbUsxMXDcucz9v8ARi",
-  "id": "2FMVHbUsxMXDcucz9v8ARi",
+  "spotifyId": "2FMVHbUsxMXDcucz9v8ARi",
+  "itunesId": null,
   "genres": [
-    "jazztrio",
-    "japanesejazz"
+    {
+      "genreName": "jazz trio",
+      "positioning": {
+        "top": 19328,
+        "left": 951
+      },
+      "style": {
+        "color": "#4b9b98",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9f724d8169f3b7d40bfe70255694f757c126acd4",
+        "title": "e.g. Bobo Stenson Trio \"Canción Contra La Indecisión\"",
+        "trackId": "6fTs9vrso7u7spinTkiauE"
+      },
+      "elementId": "item1294",
+      "href": "https://everynoise.com/engenremap-jazztrio.html"
+    },
+    {
+      "genreName": "japanese jazz",
+      "positioning": {
+        "top": 14552,
+        "left": 779
+      },
+      "style": {
+        "color": "#7a8d97",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a1ba59e6e4bb0465d51a9053457e852f75ad6695",
+        "title": "e.g. Chihiro Yamanaka \"To S.\"",
+        "trackId": "1fxupOuHbut5ml1Dsu4q2c"
+      },
+      "elementId": "item2564",
+      "href": "https://everynoise.com/engenremap-japanesejazz.html"
+    }
   ]
 }

@@ -15,11 +15,80 @@
   },
   "elementId": "item126",
   "href": "https://everynoise.com/artistprofile.html?id=2o346NHhUAlVxl5uXBVxK7",
-  "id": "2o346NHhUAlVxl5uXBVxK7",
+  "spotifyId": "2o346NHhUAlVxl5uXBVxK7",
+  "itunesId": null,
   "genres": [
-    "jazz",
-    "bebop",
-    "jazzsaxophone",
-    "hardbop"
+    {
+      "genreName": "jazz",
+      "positioning": {
+        "top": 19462,
+        "left": 901
+      },
+      "style": {
+        "color": "#50905d",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6b1c4ca1799a20dbf9cdc226e22899c5664701dd",
+        "title": "e.g. Wayne Shorter \"Footprints - Remastered\"",
+        "trackId": "2JITVZu8o6ls9k8SoMRy7w"
+      },
+      "elementId": "item379",
+      "href": "https://everynoise.com/engenremap-jazz.html"
+    },
+    {
+      "genreName": "bebop",
+      "positioning": {
+        "top": 19354,
+        "left": 913
+      },
+      "style": {
+        "color": "#56916e",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/95fe62bfdccd3758f4ec3bb790d55c25bd3db9e9",
+        "title": "e.g. Clifford Brown \"Joy Spring\"",
+        "trackId": "2oMaXY0yiWhAEWD7SutXh2"
+      },
+      "elementId": "item612",
+      "href": "https://everynoise.com/engenremap-bebop.html"
+    },
+    {
+      "genreName": "jazz saxophone",
+      "positioning": {
+        "top": 18790,
+        "left": 868
+      },
+      "style": {
+        "color": "#588f5e",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0b8bbc608840e1ba6853a854d6f7c3c62cb0c608",
+        "title": "e.g. Sonny Stitt \"Alone Together\"",
+        "trackId": "7lApnj6eswDJvT8mqGrut6"
+      },
+      "elementId": "item927",
+      "href": "https://everynoise.com/engenremap-jazzsaxophone.html"
+    },
+    {
+      "genreName": "hard bop",
+      "positioning": {
+        "top": 18773,
+        "left": 854
+      },
+      "style": {
+        "color": "#5c9154",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7f4c4fb5810d2bf0e5d7a58fb9b8bf0bb5ceb27e",
+        "title": "e.g. Johnny Griffin \"Lover Man - Remastered 2006/Rudy Van Gelder Edition\"",
+        "trackId": "5PfcpDnzz8VdUoziFWnhrU"
+      },
+      "elementId": "item1090",
+      "href": "https://everynoise.com/engenremap-hardbop.html"
+    }
   ]
 }

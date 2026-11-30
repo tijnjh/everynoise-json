@@ -15,9 +15,44 @@
   },
   "elementId": "item97",
   "href": "https://everynoise.com/artistprofile.html?id=7Ao0gEDrNUy19bRnSDzr4x",
-  "id": "7Ao0gEDrNUy19bRnSDzr4x",
+  "spotifyId": "7Ao0gEDrNUy19bRnSDzr4x",
+  "itunesId": null,
   "genres": [
-    "familygospel",
-    "traditionalbluegrass"
+    {
+      "genreName": "family gospel",
+      "positioning": {
+        "top": 13515,
+        "left": 537
+      },
+      "style": {
+        "color": "#759409",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/877a92acd7ecc1fc1e8f17394d41f80dd432f60a",
+        "title": "e.g. The Whisnants \"Is Anything Too Hard For God?\"",
+        "trackId": "5pH7ZbZYrU4o7JC0KbyLq4"
+      },
+      "elementId": "item2887",
+      "href": "https://everynoise.com/engenremap-familygospel.html"
+    },
+    {
+      "genreName": "traditional bluegrass",
+      "positioning": {
+        "top": 14033,
+        "left": 770
+      },
+      "style": {
+        "color": "#88903e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4410a685f781e71c6376c6fc30a2d692227e56c0",
+        "title": "e.g. The Bluegrass Cardinals \"Just A Little Talk With Jesus\"",
+        "trackId": "60BqTcNIvFFMNeql8WQ6mH"
+      },
+      "elementId": "item5040",
+      "href": "https://everynoise.com/engenremap-traditionalbluegrass.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item55",
   "href": "https://everynoise.com/artistprofile.html?id=52UDKEZQj6BSoOFKgorTZQ",
-  "id": "52UDKEZQj6BSoOFKgorTZQ",
+  "spotifyId": "52UDKEZQj6BSoOFKgorTZQ",
+  "itunesId": null,
   "genres": [
-    "popargentino",
-    "popboliviano"
+    {
+      "genreName": "pop argentino",
+      "positioning": {
+        "top": 5742,
+        "left": 845
+      },
+      "style": {
+        "color": "#ab8b04",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/53bc9a1d933c4ff4bba5201e06b6e2bb443340d6",
+        "title": "e.g. Natalie Perez \"Algo Tiene\"",
+        "trackId": "40n1j3nwbuF44QZOiKDsQ3"
+      },
+      "elementId": "item293",
+      "href": "https://everynoise.com/engenremap-popargentino.html"
+    },
+    {
+      "genreName": "pop boliviano",
+      "positioning": {
+        "top": 7014,
+        "left": 977
+      },
+      "style": {
+        "color": "#9c9031",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/37a5f0ea9066aad69a55712725949b499d2c212e",
+        "title": "e.g. Lu de la Tower \"me da igual\"",
+        "trackId": "5hxMliX1rMgy631KpgRni7"
+      },
+      "elementId": "item4149",
+      "href": "https://everynoise.com/engenremap-popboliviano.html"
+    }
   ]
 }

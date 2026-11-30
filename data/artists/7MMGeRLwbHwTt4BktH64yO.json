@@ -15,9 +15,44 @@
   },
   "elementId": "item133",
   "href": "https://everynoise.com/artistprofile.html?id=7MMGeRLwbHwTt4BktH64yO",
-  "id": "7MMGeRLwbHwTt4BktH64yO",
+  "spotifyId": "7MMGeRLwbHwTt4BktH64yO",
+  "itunesId": null,
   "genres": [
-    "vancouverpunk",
-    "noisepunk"
+    {
+      "genreName": "vancouver punk",
+      "positioning": {
+        "top": 8395,
+        "left": 292
+      },
+      "style": {
+        "color": "#da5728",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1642194de53a4c145e285feba9fa328e338d75d5",
+        "title": "e.g. AANTHEMS \"White Weapon\"",
+        "trackId": "6PvxWJ0SSZu5eFryOlCLS3"
+      },
+      "elementId": "item2762",
+      "href": "https://everynoise.com/engenremap-vancouverpunk.html"
+    },
+    {
+      "genreName": "noise punk",
+      "positioning": {
+        "top": 11247,
+        "left": 272
+      },
+      "style": {
+        "color": "#ce467d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c3a7dcacf8406cd644e80c03252a863c598e16b8",
+        "title": "e.g. Brainbombs \"Kill Them All\"",
+        "trackId": "2tyDca9SAw2HpmUkWhi9LD"
+      },
+      "elementId": "item4493",
+      "href": "https://everynoise.com/engenremap-noisepunk.html"
+    }
   ]
 }

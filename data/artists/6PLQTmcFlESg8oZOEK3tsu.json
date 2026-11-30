@@ -15,9 +15,44 @@
   },
   "elementId": "item118",
   "href": "https://everynoise.com/artistprofile.html?id=6PLQTmcFlESg8oZOEK3tsu",
-  "id": "6PLQTmcFlESg8oZOEK3tsu",
+  "spotifyId": "6PLQTmcFlESg8oZOEK3tsu",
+  "itunesId": null,
   "genres": [
-    "cyberpunk",
-    "deconstructedclub"
+    {
+      "genreName": "cyberpunk",
+      "positioning": {
+        "top": 3828,
+        "left": 447
+      },
+      "style": {
+        "color": "#b87788",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c580b6ee1692073de238ff753c2cb81fe23b2ea6",
+        "title": "e.g. Street Cleaner \"Nightlife\"",
+        "trackId": "3eOnpUxxM5FjSETY4fWXhd"
+      },
+      "elementId": "item1125",
+      "href": "https://everynoise.com/engenremap-cyberpunk.html"
+    },
+    {
+      "genreName": "deconstructed club",
+      "positioning": {
+        "top": 8702,
+        "left": 596
+      },
+      "style": {
+        "color": "#9d8285",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/698ca2a78d701c6cf4bd598d417e5ec844f2dcab",
+        "title": "e.g. Toxe \"Be By The Sea\"",
+        "trackId": "0WcayInNTtGrt4DWIb45KF"
+      },
+      "elementId": "item2055",
+      "href": "https://everynoise.com/engenremap-deconstructedclub.html"
+    }
   ]
 }

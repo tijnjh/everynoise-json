@@ -15,9 +15,44 @@
   },
   "elementId": "item87",
   "href": "https://everynoise.com/artistprofile.html?id=2jOvK1TyxIca3pb50lHX9V",
-  "id": "2jOvK1TyxIca3pb50lHX9V",
+  "spotifyId": "2jOvK1TyxIca3pb50lHX9V",
+  "itunesId": null,
   "genres": [
-    "earlymusicensemble",
-    "musicaantigua"
+    {
+      "genreName": "early music ensemble",
+      "positioning": {
+        "top": 21230,
+        "left": 327
+      },
+      "style": {
+        "color": "#21a658",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c0024769625b11ea0fbf8d6684ec8863ecca2646",
+        "title": "e.g. The Rose Consort Of Viols \"Pavan\"",
+        "trackId": "2jaVkgkBqhb6OLH3qi4Qjr"
+      },
+      "elementId": "item2482",
+      "href": "https://everynoise.com/engenremap-earlymusicensemble.html"
+    },
+    {
+      "genreName": "musica antigua",
+      "positioning": {
+        "top": 20439,
+        "left": 515
+      },
+      "style": {
+        "color": "#2aa460",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8895875cfdb887fbe3573e3976daeca8fe099f02",
+        "title": "e.g. Jordi Savall \"Mozart : Requiem K. 626 - Lacrimosa\"",
+        "trackId": "3hj6jHDmZfoQdukMi6bWF6"
+      },
+      "elementId": "item4590",
+      "href": "https://everynoise.com/engenremap-musicaantigua.html"
+    }
   ]
 }

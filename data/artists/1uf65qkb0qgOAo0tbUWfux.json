@@ -15,9 +15,44 @@
   },
   "elementId": "item132",
   "href": "https://everynoise.com/artistprofile.html?id=1uf65qkb0qgOAo0tbUWfux",
-  "id": "1uf65qkb0qgOAo0tbUWfux",
+  "spotifyId": "1uf65qkb0qgOAo0tbUWfux",
+  "itunesId": null,
   "genres": [
-    "contemporarypostbop",
-    "japanesejazz"
+    {
+      "genreName": "contemporary post-bop",
+      "positioning": {
+        "top": 19170,
+        "left": 883
+      },
+      "style": {
+        "color": "#559172",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e044a1076c836354ca8d6880d0f510222d8aee65",
+        "title": "e.g. Joe Lovano \"Stella By Starlight\"",
+        "trackId": "3hY3MPL9hAITPgVfiVlL5K"
+      },
+      "elementId": "item844",
+      "href": "https://everynoise.com/engenremap-contemporarypostbop.html"
+    },
+    {
+      "genreName": "japanese jazz",
+      "positioning": {
+        "top": 14552,
+        "left": 779
+      },
+      "style": {
+        "color": "#7a8d97",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a1ba59e6e4bb0465d51a9053457e852f75ad6695",
+        "title": "e.g. Chihiro Yamanaka \"To S.\"",
+        "trackId": "1fxupOuHbut5ml1Dsu4q2c"
+      },
+      "elementId": "item2564",
+      "href": "https://everynoise.com/engenremap-japanesejazz.html"
+    }
   ]
 }

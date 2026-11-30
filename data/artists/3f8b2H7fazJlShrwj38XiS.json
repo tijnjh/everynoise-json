@@ -15,9 +15,44 @@
   },
   "elementId": "item84",
   "href": "https://everynoise.com/artistprofile.html?id=3f8b2H7fazJlShrwj38XiS",
-  "id": "3f8b2H7fazJlShrwj38XiS",
+  "spotifyId": "3f8b2H7fazJlShrwj38XiS",
+  "itunesId": null,
   "genres": [
-    "electropop",
-    "gauzepop"
+    {
+      "genreName": "electropop",
+      "positioning": {
+        "top": 5199,
+        "left": 781
+      },
+      "style": {
+        "color": "#a38c17",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1842c05cf1ff91f264b06f7ef3f24ac9f9d0235d",
+        "title": "e.g. La Roux \"Bulletproof\"",
+        "trackId": "0SyxZC4wlqAwf20cHE6Xon"
+      },
+      "elementId": "item177",
+      "href": "https://everynoise.com/engenremap-electropop.html"
+    },
+    {
+      "genreName": "gauze pop",
+      "positioning": {
+        "top": 6099,
+        "left": 748
+      },
+      "style": {
+        "color": "#999135",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cec522e1133e0a6c080cbb471bdda88a5daeb2d1",
+        "title": "e.g. Låpsley \"Operator - DJ Koze's Disco Edit\"",
+        "trackId": "37ZDfygEHF7SMoYGDqM1uv"
+      },
+      "elementId": "item666",
+      "href": "https://everynoise.com/engenremap-gauzepop.html"
+    }
   ]
 }

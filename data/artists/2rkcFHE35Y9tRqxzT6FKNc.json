@@ -15,9 +15,44 @@
   },
   "elementId": "item9",
   "href": "https://everynoise.com/artistprofile.html?id=2rkcFHE35Y9tRqxzT6FKNc",
-  "id": "2rkcFHE35Y9tRqxzT6FKNc",
+  "spotifyId": "2rkcFHE35Y9tRqxzT6FKNc",
+  "itunesId": null,
   "genres": [
-    "canadianhardcore",
-    "chainpunk"
+    {
+      "genreName": "canadian hardcore",
+      "positioning": {
+        "top": 9181,
+        "left": 199
+      },
+      "style": {
+        "color": "#ea4137",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8d914bb5d05adcb83d6fc3b9ad4f160a1881f593",
+        "title": "e.g. Gavel \"Hold Me Down\"",
+        "trackId": "3u2I7K2bl5ZdUqgqWwZ1c5"
+      },
+      "elementId": "item3172",
+      "href": "https://everynoise.com/engenremap-canadianhardcore.html"
+    },
+    {
+      "genreName": "chain punk",
+      "positioning": {
+        "top": 10416,
+        "left": 129
+      },
+      "style": {
+        "color": "#e62e88",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2bc4c7a84966849bd0fe6843bd132c78861a89fa",
+        "title": "e.g. Gas Rag \"Body Bags\"",
+        "trackId": "0qiV9v2KW8Xdm4BzTQjtwH"
+      },
+      "elementId": "item3957",
+      "href": "https://everynoise.com/engenremap-chainpunk.html"
+    }
   ]
 }

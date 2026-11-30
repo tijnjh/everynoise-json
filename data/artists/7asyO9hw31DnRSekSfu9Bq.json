@@ -15,10 +15,62 @@
   },
   "elementId": "item22",
   "href": "https://everynoise.com/artistprofile.html?id=7asyO9hw31DnRSekSfu9Bq",
-  "id": "7asyO9hw31DnRSekSfu9Bq",
+  "spotifyId": "7asyO9hw31DnRSekSfu9Bq",
+  "itunesId": null,
   "genres": [
-    "reggaeenespanol",
-    "guadalajaraindie",
-    "reggaemexicano"
+    {
+      "genreName": "reggae en espanol",
+      "positioning": {
+        "top": 5285,
+        "left": 1119
+      },
+      "style": {
+        "color": "#a98d08",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f825ba7c9e2b267a10b0be7c447822ff96166981",
+        "title": "e.g. La Muza \"Una Vez Mas\"",
+        "trackId": "4FfNa7HIrMUzHm3veqXr2i"
+      },
+      "elementId": "item1255",
+      "href": "https://everynoise.com/engenremap-reggaeenespanol.html"
+    },
+    {
+      "genreName": "guadalajara indie",
+      "positioning": {
+        "top": 6543,
+        "left": 756
+      },
+      "style": {
+        "color": "#a0882c",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0837feb0094dafebfcf43a78ee5a62f0df96e7f4",
+        "title": "e.g. Porter \"Espiral\"",
+        "trackId": "3LLMudAmQlHRqmD5BG3CQS"
+      },
+      "elementId": "item1451",
+      "href": "https://everynoise.com/engenremap-guadalajaraindie.html"
+    },
+    {
+      "genreName": "reggae mexicano",
+      "positioning": {
+        "top": 5162,
+        "left": 1062
+      },
+      "style": {
+        "color": "#a78c1e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c18b8b7ebf2faceba6d0fe345100e88edf00a41f",
+        "title": "e.g. Rastrillos \"La Musica\"",
+        "trackId": "1UWRoVKwatWvKCMFfn6Z6P"
+      },
+      "elementId": "item4141",
+      "href": "https://everynoise.com/engenremap-reggaemexicano.html"
+    }
   ]
 }

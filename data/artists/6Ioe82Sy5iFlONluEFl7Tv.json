@@ -15,9 +15,44 @@
   },
   "elementId": "item87",
   "href": "https://everynoise.com/artistprofile.html?id=6Ioe82Sy5iFlONluEFl7Tv",
-  "id": "6Ioe82Sy5iFlONluEFl7Tv",
+  "spotifyId": "6Ioe82Sy5iFlONluEFl7Tv",
+  "itunesId": null,
   "genres": [
-    "chineseindie",
-    "shanghaiindie"
+    {
+      "genreName": "chinese indie",
+      "positioning": {
+        "top": 10907,
+        "left": 530
+      },
+      "style": {
+        "color": "#84901a",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/351018fa875b16cc7a377726c753c60fb53b73fa",
+        "title": "e.g. 黃小楨 \"just like you\"",
+        "trackId": "41Rk18JqD8CbBcWM8VH0kk"
+      },
+      "elementId": "item1608",
+      "href": "https://everynoise.com/engenremap-chineseindie.html"
+    },
+    {
+      "genreName": "shanghai indie",
+      "positioning": {
+        "top": 12056,
+        "left": 469
+      },
+      "style": {
+        "color": "#977d4f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/205bd594fe800c854b65b324ab7eb64891d703c5",
+        "title": "e.g. 脏手指 \"我也喜欢你的女朋友\"",
+        "trackId": "4Domt9nWrxJ19xmg6hhpH4"
+      },
+      "elementId": "item5079",
+      "href": "https://everynoise.com/engenremap-shanghaiindie.html"
+    }
   ]
 }

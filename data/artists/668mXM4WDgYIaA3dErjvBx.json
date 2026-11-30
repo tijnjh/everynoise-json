@@ -15,9 +15,44 @@
   },
   "elementId": "item11",
   "href": "https://everynoise.com/artistprofile.html?id=668mXM4WDgYIaA3dErjvBx",
-  "id": "668mXM4WDgYIaA3dErjvBx",
+  "spotifyId": "668mXM4WDgYIaA3dErjvBx",
+  "itunesId": null,
   "genres": [
-    "israeliclassicalpiano",
-    "canadianclassicalpiano"
+    {
+      "genreName": "israeli classical piano",
+      "positioning": {
+        "top": 22122,
+        "left": 501
+      },
+      "style": {
+        "color": "#1ca6dc",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4ab1c15237630e4731617f9f682387401300f03e",
+        "title": "e.g. Daniel Barenboim \"Nocturne No. 2 in E-Flat Major, Op. 9 No. 2\"",
+        "trackId": "1VNvsvEsUpuUCbHpVop1vo"
+      },
+      "elementId": "item3780",
+      "href": "https://everynoise.com/engenremap-israeliclassicalpiano.html"
+    },
+    {
+      "genreName": "canadian classical piano",
+      "positioning": {
+        "top": 21946,
+        "left": 576
+      },
+      "style": {
+        "color": "#29a6d5",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fadbeb4f372bd288505f0d9c2d4462d83fffb510",
+        "title": "e.g. Glenn Gould \"Goldberg Variations, BWV 988: Aria\"",
+        "trackId": "37MNcJhL9KOaXnt0NQrokr"
+      },
+      "elementId": "item5320",
+      "href": "https://everynoise.com/engenremap-canadianclassicalpiano.html"
+    }
   ]
 }

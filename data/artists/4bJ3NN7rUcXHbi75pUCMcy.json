@@ -15,9 +15,44 @@
   },
   "elementId": "item100",
   "href": "https://everynoise.com/artistprofile.html?id=4bJ3NN7rUcXHbi75pUCMcy",
-  "id": "4bJ3NN7rUcXHbi75pUCMcy",
+  "spotifyId": "4bJ3NN7rUcXHbi75pUCMcy",
+  "itunesId": null,
   "genres": [
-    "vikingmetal",
-    "tennesseemetal"
+    {
+      "genreName": "viking metal",
+      "positioning": {
+        "top": 6345,
+        "left": 160
+      },
+      "style": {
+        "color": "#dc5853",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f3441c219c3a5bba38565f917c5edb8a62b6b927",
+        "title": "e.g. Thyrfing \"Mjölner\"",
+        "trackId": "7mDMMw3CU4XyZGjfwRizVu"
+      },
+      "elementId": "item1383",
+      "href": "https://everynoise.com/engenremap-vikingmetal.html"
+    },
+    {
+      "genreName": "tennessee metal",
+      "positioning": {
+        "top": 9267,
+        "left": 196
+      },
+      "style": {
+        "color": "#d55366",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/377266d426c3911b03f7767b73cb7b8c1a387429",
+        "title": "e.g. Whitechapel \"The Saw Is the Law\"",
+        "trackId": "6rLEeo9rNT87t2xHry8xUl"
+      },
+      "elementId": "item3474",
+      "href": "https://everynoise.com/engenremap-tennesseemetal.html"
+    }
   ]
 }

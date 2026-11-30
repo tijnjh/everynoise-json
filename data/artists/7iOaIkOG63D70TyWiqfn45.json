@@ -15,9 +15,44 @@
   },
   "elementId": "item111",
   "href": "https://everynoise.com/artistprofile.html?id=7iOaIkOG63D70TyWiqfn45",
-  "id": "7iOaIkOG63D70TyWiqfn45",
+  "spotifyId": "7iOaIkOG63D70TyWiqfn45",
+  "itunesId": 64624199,
   "genres": [
-    "speedmetal",
-    "neotradmetal"
+    {
+      "genreName": "speed metal",
+      "positioning": {
+        "top": 8222,
+        "left": 203
+      },
+      "style": {
+        "color": "#e24a31",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fef6939070f877d0d6670492eeb2b8ae253ecc1a",
+        "title": "e.g. Metal Church \"Metal Church\"",
+        "trackId": "34LXW73avo8xz0NLiVuiow"
+      },
+      "elementId": "item435",
+      "href": "https://everynoise.com/engenremap-speedmetal.html"
+    },
+    {
+      "genreName": "neo-trad metal",
+      "positioning": {
+        "top": 5590,
+        "left": 207
+      },
+      "style": {
+        "color": "#e25521",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/603144957bc5f972fdfef3d18b9cb96db90d43bd",
+        "title": "e.g. Jack Starr's Burning Starr \"Sands Of Time\"",
+        "trackId": "7ImFDdwt6EcB6AJUd3vavc"
+      },
+      "elementId": "item4502",
+      "href": "https://everynoise.com/engenremap-neotradmetal.html"
+    }
   ]
 }

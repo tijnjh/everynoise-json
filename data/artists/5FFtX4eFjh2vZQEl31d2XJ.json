@@ -15,10 +15,62 @@
   },
   "elementId": "item25",
   "href": "https://everynoise.com/artistprofile.html?id=5FFtX4eFjh2vZQEl31d2XJ",
-  "id": "5FFtX4eFjh2vZQEl31d2XJ",
+  "spotifyId": "5FFtX4eFjh2vZQEl31d2XJ",
+  "itunesId": null,
   "genres": [
-    "smoothjazz",
-    "postdisco",
-    "britfunk"
+    {
+      "genreName": "smooth jazz",
+      "positioning": {
+        "top": 9768,
+        "left": 931
+      },
+      "style": {
+        "color": "#889075",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0209574123491f729bff409733eafa90a1bcf5e5",
+        "title": "e.g. Joyce Cooling \"Third Wish\"",
+        "trackId": "6nrafhMBvaXH9srTIk5Y6U"
+      },
+      "elementId": "item649",
+      "href": "https://everynoise.com/engenremap-smoothjazz.html"
+    },
+    {
+      "genreName": "post-disco",
+      "positioning": {
+        "top": 5326,
+        "left": 1023
+      },
+      "style": {
+        "color": "#aa7619",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f7d82f9af425649813b2eb83882539839559ba85",
+        "title": "e.g. D-Train \"You're the One for Me\"",
+        "trackId": "66i1lieIMso7ef4P7KdWcE"
+      },
+      "elementId": "item766",
+      "href": "https://everynoise.com/engenremap-postdisco.html"
+    },
+    {
+      "genreName": "brit funk",
+      "positioning": {
+        "top": 4793,
+        "left": 947
+      },
+      "style": {
+        "color": "#b47836",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/76e904103a8e55d207465f7b1467bb091ed16127",
+        "title": "e.g. David Joseph \"You Can't Hide (Your Love From Me) - Original 12\" Mix\"",
+        "trackId": "68njN7d9bohawoJcUjJdjT"
+      },
+      "elementId": "item1937",
+      "href": "https://everynoise.com/engenremap-britfunk.html"
+    }
   ]
 }

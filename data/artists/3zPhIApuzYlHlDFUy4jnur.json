@@ -15,9 +15,44 @@
   },
   "elementId": "item136",
   "href": "https://everynoise.com/artistprofile.html?id=3zPhIApuzYlHlDFUy4jnur",
-  "id": "3zPhIApuzYlHlDFUy4jnur",
+  "spotifyId": "3zPhIApuzYlHlDFUy4jnur",
+  "itunesId": null,
   "genres": [
-    "minimalwave",
-    "coldwave"
+    {
+      "genreName": "minimal wave",
+      "positioning": {
+        "top": 3064,
+        "left": 781
+      },
+      "style": {
+        "color": "#b0807a",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/af27f0b7c1dd071094e0042a1c85de11513c132c",
+        "title": "e.g. Linear Movement \"Night in June\"",
+        "trackId": "4YtEA63UG4trqJ6MZoBZsc"
+      },
+      "elementId": "item2586",
+      "href": "https://everynoise.com/engenremap-minimalwave.html"
+    },
+    {
+      "genreName": "coldwave",
+      "positioning": {
+        "top": 4734,
+        "left": 566
+      },
+      "style": {
+        "color": "#a98468",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f65380acdba93cd5030d0a186c116219c258bc78",
+        "title": "e.g. Trisomie 21 \"The Last Song\"",
+        "trackId": "6MVcYeP1MHqJPjMmHFSejf"
+      },
+      "elementId": "item5311",
+      "href": "https://everynoise.com/engenremap-coldwave.html"
+    }
   ]
 }

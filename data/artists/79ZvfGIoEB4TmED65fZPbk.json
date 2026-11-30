@@ -15,9 +15,44 @@
   },
   "elementId": "item56",
   "href": "https://everynoise.com/artistprofile.html?id=79ZvfGIoEB4TmED65fZPbk",
-  "id": "79ZvfGIoEB4TmED65fZPbk",
+  "spotifyId": "79ZvfGIoEB4TmED65fZPbk",
+  "itunesId": null,
   "genres": [
-    "socalpoppunk",
-    "anthememo"
+    {
+      "genreName": "socal pop punk",
+      "positioning": {
+        "top": 5665,
+        "left": 406
+      },
+      "style": {
+        "color": "#d9620f",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/57fdde57e91580d4acf94f690ae7b2239fdcc9fb",
+        "title": "e.g. Goldfinger \"Superman\"",
+        "trackId": "4X3qGigyU6ARi3HP4lWD95"
+      },
+      "elementId": "item305",
+      "href": "https://everynoise.com/engenremap-socalpoppunk.html"
+    },
+    {
+      "genreName": "anthem emo",
+      "positioning": {
+        "top": 4713,
+        "left": 279
+      },
+      "style": {
+        "color": "#d0680b",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/77b3b2be8104d6fae4fdb0767a8a2a127841b8c1",
+        "title": "e.g. Homesafe \"Permanent Resolution\"",
+        "trackId": "0s5m3QC7n1nOfthZkdm4fU"
+      },
+      "elementId": "item1162",
+      "href": "https://everynoise.com/engenremap-anthememo.html"
+    }
   ]
 }

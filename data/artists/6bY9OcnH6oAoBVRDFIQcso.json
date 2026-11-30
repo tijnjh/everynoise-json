@@ -15,9 +15,44 @@
   },
   "elementId": "item84",
   "href": "https://everynoise.com/artistprofile.html?id=6bY9OcnH6oAoBVRDFIQcso",
-  "id": "6bY9OcnH6oAoBVRDFIQcso",
+  "spotifyId": "6bY9OcnH6oAoBVRDFIQcso",
+  "itunesId": null,
   "genres": [
-    "hkpop",
-    "hongkongrock"
+    {
+      "genreName": "hk-pop",
+      "positioning": {
+        "top": 10313,
+        "left": 689
+      },
+      "style": {
+        "color": "#889306",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a700773bbb9a0f13115feefd92a834926d702d5d",
+        "title": "e.g. ONE PROMISE \"明年見 - Duet Version\"",
+        "trackId": "6lWAt25ixwwHs9SnLSQ6zD"
+      },
+      "elementId": "item1148",
+      "href": "https://everynoise.com/engenremap-hkpop.html"
+    },
+    {
+      "genreName": "hong kong rock",
+      "positioning": {
+        "top": 7682,
+        "left": 495
+      },
+      "style": {
+        "color": "#a57d17",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/287e49c441d96be89262f6b09d467127c0aca244",
+        "title": "e.g. Maniac \"仍有心跳脈搏\"",
+        "trackId": "2P2RU46sJ0P6IkUN86t8Ta"
+      },
+      "elementId": "item2537",
+      "href": "https://everynoise.com/engenremap-hongkongrock.html"
+    }
   ]
 }

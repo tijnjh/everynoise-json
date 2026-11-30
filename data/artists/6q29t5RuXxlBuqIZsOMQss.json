@@ -15,9 +15,44 @@
   },
   "elementId": "item111",
   "href": "https://everynoise.com/artistprofile.html?id=6q29t5RuXxlBuqIZsOMQss",
-  "id": "6q29t5RuXxlBuqIZsOMQss",
+  "spotifyId": "6q29t5RuXxlBuqIZsOMQss",
+  "itunesId": 682387812,
   "genres": [
-    "modernbollywood",
-    "gujaratipop"
+    {
+      "genreName": "modern bollywood",
+      "positioning": {
+        "top": 8901,
+        "left": 783
+      },
+      "style": {
+        "color": "#a68308",
+        "fontSize": "119%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/330e51578b83cabf38fdffb11d7308bc86bad29a",
+        "title": "e.g. Amaal Mallik \"Soch Na Sake\"",
+        "trackId": "6mTvwBzWTGDOVeCNQEqtOE"
+      },
+      "elementId": "item35",
+      "href": "https://everynoise.com/engenremap-modernbollywood.html"
+    },
+    {
+      "genreName": "gujarati pop",
+      "positioning": {
+        "top": 12351,
+        "left": 697
+      },
+      "style": {
+        "color": "#c17503",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/dd397f357b3516b0b10b7523c64b6102c87ed4c3",
+        "title": "e.g. Kirtidan Gadhvi \"Rasiyo Rupalo Rang Reliyo\"",
+        "trackId": "440zbBrNJMaTJS43hWpwzO"
+      },
+      "elementId": "item557",
+      "href": "https://everynoise.com/engenremap-gujaratipop.html"
+    }
   ]
 }

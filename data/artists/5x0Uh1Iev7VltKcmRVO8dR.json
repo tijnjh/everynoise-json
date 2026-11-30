@@ -15,9 +15,44 @@
   },
   "elementId": "item65",
   "href": "https://everynoise.com/artistprofile.html?id=5x0Uh1Iev7VltKcmRVO8dR",
-  "id": "5x0Uh1Iev7VltKcmRVO8dR",
+  "spotifyId": "5x0Uh1Iev7VltKcmRVO8dR",
+  "itunesId": null,
   "genres": [
-    "thairock",
-    "classicthaipop"
+    {
+      "genreName": "thai rock",
+      "positioning": {
+        "top": 5652,
+        "left": 591
+      },
+      "style": {
+        "color": "#a5860e",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fc30365fd591bc89f3d5b8f37bc457a9e3f2b10e",
+        "title": "e.g. I-Zax \"ดอกไม้กับหัวใจ\"",
+        "trackId": "0R9UxSKqvmt73ApXuDb3fr"
+      },
+      "elementId": "item1161",
+      "href": "https://everynoise.com/engenremap-thairock.html"
+    },
+    {
+      "genreName": "classic thai pop",
+      "positioning": {
+        "top": 8399,
+        "left": 744
+      },
+      "style": {
+        "color": "#84940a",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1d8f5f93c7dd0cd335320df424f240c0b9da0546",
+        "title": "e.g. Wan Thitima \"เรามีเรา\"",
+        "trackId": "7Ka8s2TXM1duYln3pblNpA"
+      },
+      "elementId": "item1838",
+      "href": "https://everynoise.com/engenremap-classicthaipop.html"
+    }
   ]
 }

@@ -15,10 +15,62 @@
   },
   "elementId": "item162",
   "href": "https://everynoise.com/artistprofile.html?id=6aZyMrc4doVtZyKNilOmwu",
-  "id": "6aZyMrc4doVtZyKNilOmwu",
+  "spotifyId": "6aZyMrc4doVtZyKNilOmwu",
+  "itunesId": null,
   "genres": [
-    "pop",
-    "dancepop",
-    "neomellow"
+    {
+      "genreName": "pop",
+      "positioning": {
+        "top": 4997,
+        "left": 783
+      },
+      "style": {
+        "color": "#ad8907",
+        "fontSize": "160%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/17fa164b977074dd1b1869bfb10b08cfd513e53b",
+        "title": "e.g. Demi Lovato \"Heart Attack\"",
+        "trackId": "1V6gIisPpYqgFeWbMLI0bA"
+      },
+      "elementId": "item1",
+      "href": "https://everynoise.com/engenremap-pop.html"
+    },
+    {
+      "genreName": "dance pop",
+      "positioning": {
+        "top": 3478,
+        "left": 862
+      },
+      "style": {
+        "color": "#b7840b",
+        "fontSize": "131%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6de2791f84c1d637a0e24734b6df3997cc742da4",
+        "title": "e.g. Britney Spears \"Toxic\"",
+        "trackId": "6I9VzXrHxO9rA9A5euc8Ak"
+      },
+      "elementId": "item8",
+      "href": "https://everynoise.com/engenremap-dancepop.html"
+    },
+    {
+      "genreName": "neo mellow",
+      "positioning": {
+        "top": 10411,
+        "left": 568
+      },
+      "style": {
+        "color": "#908e06",
+        "fontSize": "113%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c1b502bb0df9f6392a788ef786bf7cb14b9bf070",
+        "title": "e.g. Matt Nathanson \"Come On Get Higher\"",
+        "trackId": "38YgZVHPWOWsKrsCXz6JyP"
+      },
+      "elementId": "item81",
+      "href": "https://everynoise.com/engenremap-neomellow.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item4",
   "href": "https://everynoise.com/artistprofile.html?id=4bpzygoBaq9IUDs3XAxqpR",
-  "id": "4bpzygoBaq9IUDs3XAxqpR",
+  "spotifyId": "4bpzygoBaq9IUDs3XAxqpR",
+  "itunesId": null,
   "genres": [
-    "hardtechno",
-    "norwegiantechno"
+    {
+      "genreName": "hard techno",
+      "positioning": {
+        "top": 468,
+        "left": 1119
+      },
+      "style": {
+        "color": "#d27ed4",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fcad5c9ba714b030b4f3f52c420b6332de74b8b1",
+        "title": "e.g. Brecc \"Rave Attack\"",
+        "trackId": "5rDRmhgtcOkeiTmLMlQotP"
+      },
+      "elementId": "item2913",
+      "href": "https://everynoise.com/engenremap-hardtechno.html"
+    },
+    {
+      "genreName": "norwegian techno",
+      "positioning": {
+        "top": 1922,
+        "left": 1094
+      },
+      "style": {
+        "color": "#aa8fc7",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/46b7f21652f2f4dd4953b82e140c4d8d36bdba24",
+        "title": "e.g. Ost & Kjex \"Kaputt - Karmon Remix\"",
+        "trackId": "0wa364vXdyxAypudCNgHuZ"
+      },
+      "elementId": "item5134",
+      "href": "https://everynoise.com/engenremap-norwegiantechno.html"
+    }
   ]
 }

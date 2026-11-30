@@ -15,9 +15,44 @@
   },
   "elementId": "item82",
   "href": "https://everynoise.com/artistprofile.html?id=25dHEsItWWnmG4sc0ZlHVT",
-  "id": "25dHEsItWWnmG4sc0ZlHVT",
+  "spotifyId": "25dHEsItWWnmG4sc0ZlHVT",
+  "itunesId": null,
   "genres": [
-    "canadianpop",
-    "operaticpop"
+    {
+      "genreName": "canadian pop",
+      "positioning": {
+        "top": 9390,
+        "left": 646
+      },
+      "style": {
+        "color": "#988a05",
+        "fontSize": "122%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/be044054206fc8cfabbcf3689f5cbbba32aabf76",
+        "title": "e.g. Shawn Desman \"Electric\"",
+        "trackId": "1O7h8bA4FHqZEi2y9xCDtK"
+      },
+      "elementId": "item22",
+      "href": "https://everynoise.com/engenremap-canadianpop.html"
+    },
+    {
+      "genreName": "operatic pop",
+      "positioning": {
+        "top": 18235,
+        "left": 268
+      },
+      "style": {
+        "color": "#5a9c1e",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bac92b9719e71fd643134f5b4b2d960d81215230",
+        "title": "e.g. Amici forever \"So Far Away\"",
+        "trackId": "3SGrE5fV1ys8ZyAAHcTL9B"
+      },
+      "elementId": "item590",
+      "href": "https://everynoise.com/engenremap-operaticpop.html"
+    }
   ]
 }

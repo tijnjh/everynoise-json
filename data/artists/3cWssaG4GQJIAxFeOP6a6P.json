@@ -15,9 +15,44 @@
   },
   "elementId": "item17",
   "href": "https://everynoise.com/artistprofile.html?id=3cWssaG4GQJIAxFeOP6a6P",
-  "id": "3cWssaG4GQJIAxFeOP6a6P",
+  "spotifyId": "3cWssaG4GQJIAxFeOP6a6P",
+  "itunesId": null,
   "genres": [
-    "metalgotico",
-    "rockgotico"
+    {
+      "genreName": "metal gotico",
+      "positioning": {
+        "top": 7682,
+        "left": 270
+      },
+      "style": {
+        "color": "#bf742b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/54b505d097fadd430527d4b78723ae274a8f8edc",
+        "title": "e.g. Nuits Eternelles \"Arsénico y Encaje\"",
+        "trackId": "3WE6YoIcUhkNLFgKCcn143"
+      },
+      "elementId": "item4099",
+      "href": "https://everynoise.com/engenremap-metalgotico.html"
+    },
+    {
+      "genreName": "rock gotico",
+      "positioning": {
+        "top": 4705,
+        "left": 402
+      },
+      "style": {
+        "color": "#ba7759",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2f1c704414d712120d404b3cc82658d4fc20c3a7",
+        "title": "e.g. Los Carniceros Del Norte \"Nekromanticos\"",
+        "trackId": "48v1kQF55KmH9Mo22KNSjq"
+      },
+      "elementId": "item4545",
+      "href": "https://everynoise.com/engenremap-rockgotico.html"
+    }
   ]
 }

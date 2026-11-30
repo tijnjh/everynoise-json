@@ -15,9 +15,44 @@
   },
   "elementId": "item52",
   "href": "https://everynoise.com/artistprofile.html?id=74yvhBPUU5nloVsshHE95q",
-  "id": "74yvhBPUU5nloVsshHE95q",
+  "spotifyId": "74yvhBPUU5nloVsshHE95q",
+  "itunesId": null,
   "genres": [
-    "lofistudy",
-    "lofisleep"
+    {
+      "genreName": "lo-fi study",
+      "positioning": {
+        "top": 11717,
+        "left": 921
+      },
+      "style": {
+        "color": "#56a6cb",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5aa666ed1ef2e775957c6c2c4d2d5fca13d20968",
+        "title": "e.g. Claudia Lessing \"El Tiempo Corre\"",
+        "trackId": "1L2QXvcjvrnXeEW6Lx15Yp"
+      },
+      "elementId": "item376",
+      "href": "https://everynoise.com/engenremap-lofistudy.html"
+    },
+    {
+      "genreName": "lo-fi sleep",
+      "positioning": {
+        "top": 14333,
+        "left": 832
+      },
+      "style": {
+        "color": "#3ca8ce",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/dafca1cd37e43986df9034acde77edda9224e701",
+        "title": "e.g. Eamon Lee \"I'm a mess\"",
+        "trackId": "7fPXTTjuwm171IHGEPIzH8"
+      },
+      "elementId": "item802",
+      "href": "https://everynoise.com/engenremap-lofisleep.html"
+    }
   ]
 }

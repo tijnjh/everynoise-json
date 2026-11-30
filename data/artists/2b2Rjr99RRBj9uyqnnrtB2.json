@@ -15,9 +15,44 @@
   },
   "elementId": "item42",
   "href": "https://everynoise.com/artistprofile.html?id=2b2Rjr99RRBj9uyqnnrtB2",
-  "id": "2b2Rjr99RRBj9uyqnnrtB2",
+  "spotifyId": "2b2Rjr99RRBj9uyqnnrtB2",
+  "itunesId": null,
   "genres": [
-    "bhojpuripop",
-    "khorthapop"
+    {
+      "genreName": "bhojpuri pop",
+      "positioning": {
+        "top": 7186,
+        "left": 790
+      },
+      "style": {
+        "color": "#e15f01",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/978bc1f08542412581d800934d65e2501cc430e5",
+        "title": "e.g. Rakesh Mishra \"Ye Raja Jai Na Bahriya\"",
+        "trackId": "3ma2gdmjTPg5NNYHRzSUWj"
+      },
+      "elementId": "item527",
+      "href": "https://everynoise.com/engenremap-bhojpuripop.html"
+    },
+    {
+      "genreName": "khortha pop",
+      "positioning": {
+        "top": 5302,
+        "left": 810
+      },
+      "style": {
+        "color": "#e45e01",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/951c2b836272ee9447591b0e235b934dc345063d",
+        "title": "e.g. Deepak Raj Yadav \"Hamar Piyaba Chalave Diesel Gadiya\"",
+        "trackId": "5u4UasO6VjFv2PNXdnmz2u"
+      },
+      "elementId": "item3835",
+      "href": "https://everynoise.com/engenremap-khorthapop.html"
+    }
   ]
 }

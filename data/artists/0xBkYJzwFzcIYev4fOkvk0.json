@@ -15,10 +15,62 @@
   },
   "elementId": "item85",
   "href": "https://everynoise.com/artistprofile.html?id=0xBkYJzwFzcIYev4fOkvk0",
-  "id": "0xBkYJzwFzcIYev4fOkvk0",
+  "spotifyId": "0xBkYJzwFzcIYev4fOkvk0",
+  "itunesId": null,
   "genres": [
-    "intelligentdancemusic",
-    "glitch",
-    "queercore"
+    {
+      "genreName": "intelligent dance music",
+      "positioning": {
+        "top": 6136,
+        "left": 772
+      },
+      "style": {
+        "color": "#9885b0",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b938d7e5addec0a27260b7002b94fce4fe53f152",
+        "title": "e.g. Autechre \"Bike\"",
+        "trackId": "65aOpbmM4eUogQaVEx8fCp"
+      },
+      "elementId": "item887",
+      "href": "https://everynoise.com/engenremap-intelligentdancemusic.html"
+    },
+    {
+      "genreName": "glitch",
+      "positioning": {
+        "top": 10664,
+        "left": 646
+      },
+      "style": {
+        "color": "#7f829d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/dce521b6eeb19252ae7c0127956cefc83184d7fa",
+        "title": "e.g. Frank Bretschneider \"A soft throbbing of time\"",
+        "trackId": "1IRR93lVJMvpGYSeGSyIAl"
+      },
+      "elementId": "item1987",
+      "href": "https://everynoise.com/engenremap-glitch.html"
+    },
+    {
+      "genreName": "queercore",
+      "positioning": {
+        "top": 8407,
+        "left": 495
+      },
+      "style": {
+        "color": "#bb6933",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/999da61bbc84f8533db91aa3fbce6036ac2fe261",
+        "title": "e.g. Tribe 8 \"Wrong Bathroom\"",
+        "trackId": "2rxPRLVeFZOuBhaNnwHKDS"
+      },
+      "elementId": "item2607",
+      "href": "https://everynoise.com/engenremap-queercore.html"
+    }
   ]
 }

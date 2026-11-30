@@ -15,9 +15,44 @@
   },
   "elementId": "item78",
   "href": "https://everynoise.com/artistprofile.html?id=3TUDmBTZbBivFOzBhVGrV7",
-  "id": "3TUDmBTZbBivFOzBhVGrV7",
+  "spotifyId": "3TUDmBTZbBivFOzBhVGrV7",
+  "itunesId": null,
   "genres": [
-    "seattleindie",
-    "americanshoegaze"
+    {
+      "genreName": "seattle indie",
+      "positioning": {
+        "top": 9688,
+        "left": 469
+      },
+      "style": {
+        "color": "#9e8433",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e80d2c5e3e8035ea3532db3d2fdb1413504763f5",
+        "title": "e.g. The Black Tones \"Ghetto Spaceship\"",
+        "trackId": "6mKjP3dieubimPW0tniZK7"
+      },
+      "elementId": "item914",
+      "href": "https://everynoise.com/engenremap-seattleindie.html"
+    },
+    {
+      "genreName": "american shoegaze",
+      "positioning": {
+        "top": 8394,
+        "left": 147
+      },
+      "style": {
+        "color": "#ad749c",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5daf1c2476d9a1efac233cfcd8b4bf0734272ca7",
+        "title": "e.g. trauma ray \"Relay\"",
+        "trackId": "3vuG06ETVyqQlxW2wbBVjg"
+      },
+      "elementId": "item1364",
+      "href": "https://everynoise.com/engenremap-americanshoegaze.html"
+    }
   ]
 }

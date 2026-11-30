@@ -15,10 +15,62 @@
   },
   "elementId": "item44",
   "href": "https://everynoise.com/artistprofile.html?id=25Bs7qvaW8a2beXWDwiulB",
-  "id": "25Bs7qvaW8a2beXWDwiulB",
+  "spotifyId": "25Bs7qvaW8a2beXWDwiulB",
+  "itunesId": null,
   "genres": [
-    "slovakpop",
-    "slovakrock",
-    "czskreggae"
+    {
+      "genreName": "slovak pop",
+      "positioning": {
+        "top": 10288,
+        "left": 633
+      },
+      "style": {
+        "color": "#9c8610",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ae02bb412e8485619925f4b8cce00111d9394d32",
+        "title": "e.g. Jana Kirschner \"Modra\"",
+        "trackId": "6WfhZNzOioBmDUq4xb5kvz"
+      },
+      "elementId": "item2017",
+      "href": "https://everynoise.com/engenremap-slovakpop.html"
+    },
+    {
+      "genreName": "slovak rock",
+      "positioning": {
+        "top": 6411,
+        "left": 646
+      },
+      "style": {
+        "color": "#b5791d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bbb452db3e47387389c00d8dd9e838e700f8ff46",
+        "title": "e.g. Gladiator \"Ked sa laska podari\"",
+        "trackId": "0yFZK1xLhirPCbfIEkAYmy"
+      },
+      "elementId": "item2171",
+      "href": "https://everynoise.com/engenremap-slovakrock.html"
+    },
+    {
+      "genreName": "czsk reggae",
+      "positioning": {
+        "top": 6023,
+        "left": 1007
+      },
+      "style": {
+        "color": "#bd8009",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/dc1c91eea64a37fc3987329c04229bfca0d304e6",
+        "title": "e.g. Coco Jammin \"Zahradnická Píseň\"",
+        "trackId": "43D5OEGzpU7lauNcamVV6Y"
+      },
+      "elementId": "item3931",
+      "href": "https://everynoise.com/engenremap-czskreggae.html"
+    }
   ]
 }

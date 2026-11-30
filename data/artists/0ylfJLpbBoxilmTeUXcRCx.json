@@ -15,9 +15,44 @@
   },
   "elementId": "item102",
   "href": "https://everynoise.com/artistprofile.html?id=0ylfJLpbBoxilmTeUXcRCx",
-  "id": "0ylfJLpbBoxilmTeUXcRCx",
+  "spotifyId": "0ylfJLpbBoxilmTeUXcRCx",
+  "itunesId": null,
   "genres": [
-    "dub",
-    "techno"
+    {
+      "genreName": "dub",
+      "positioning": {
+        "top": 6300,
+        "left": 1258
+      },
+      "style": {
+        "color": "#88913f",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f3f959d60df31da925160d570cd945c9649806a3",
+        "title": "e.g. Prince Jammy \"Rude Boy\"",
+        "trackId": "4f1GpbYe1TAYTS6NJkhr4Y"
+      },
+      "elementId": "item1490",
+      "href": "https://everynoise.com/engenremap-dub.html"
+    },
+    {
+      "genreName": "techno",
+      "positioning": {
+        "top": 1048,
+        "left": 1180
+      },
+      "style": {
+        "color": "#ba89c8",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/48059bf908579426b4cc9ccc03ccd6c66782dc06",
+        "title": "e.g. Robert Hood \"Onslaught - FJAAK Remix\"",
+        "trackId": "0s2Zkseo3fQldECdroC5wt"
+      },
+      "elementId": "item2215",
+      "href": "https://everynoise.com/engenremap-techno.html"
+    }
   ]
 }

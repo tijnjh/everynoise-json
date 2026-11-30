@@ -15,9 +15,44 @@
   },
   "elementId": "item28",
   "href": "https://everynoise.com/artistprofile.html?id=5Oaesk5r1hSUYieWZgPgjk",
-  "id": "5Oaesk5r1hSUYieWZgPgjk",
+  "spotifyId": "5Oaesk5r1hSUYieWZgPgjk",
+  "itunesId": 32859593,
   "genres": [
-    "librarymusic",
-    "lightmusic"
+    {
+      "genreName": "library music",
+      "positioning": {
+        "top": 15868,
+        "left": 667
+      },
+      "style": {
+        "color": "#609093",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9545fd0bfa68d16ab60f2a2bdecd624a9a61cb0e",
+        "title": "e.g. Syd Dale \"Solo Theme\"",
+        "trackId": "1SQmnvbrEF8Ff0Arr78YZp"
+      },
+      "elementId": "item3032",
+      "href": "https://everynoise.com/engenremap-librarymusic.html"
+    },
+    {
+      "genreName": "light music",
+      "positioning": {
+        "top": 19813,
+        "left": 321
+      },
+      "style": {
+        "color": "#3f97a8",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f34b1ccde0d220653e21bcc960504614ee43505f",
+        "title": "e.g. Ernest Tomlinson \"Little Serenade\"",
+        "trackId": "0gVUeUB3G8BemW1AYxexGM"
+      },
+      "elementId": "item4023",
+      "href": "https://everynoise.com/engenremap-lightmusic.html"
+    }
   ]
 }

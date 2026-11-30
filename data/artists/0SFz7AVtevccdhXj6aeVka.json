@@ -15,9 +15,44 @@
   },
   "elementId": "item1",
   "href": "https://everynoise.com/artistprofile.html?id=0SFz7AVtevccdhXj6aeVka",
-  "id": "0SFz7AVtevccdhXj6aeVka",
+  "spotifyId": "0SFz7AVtevccdhXj6aeVka",
+  "itunesId": 350825326,
   "genres": [
-    "newtribe",
-    "contrabass"
+    {
+      "genreName": "new tribe",
+      "positioning": {
+        "top": 14021,
+        "left": 758
+      },
+      "style": {
+        "color": "#619ea9",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b6fa29a8b21bc707b637fbfd8c05b94bb030796c",
+        "title": "e.g. Dante Bucci \"Swing\"",
+        "trackId": "4z2i0TktkIk8WNNC8YuDAC"
+      },
+      "elementId": "item2519",
+      "href": "https://everynoise.com/engenremap-newtribe.html"
+    },
+    {
+      "genreName": "contrabass",
+      "positioning": {
+        "top": 21230,
+        "left": 488
+      },
+      "style": {
+        "color": "#249fa2",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c113661fa8d2ebb4970aa4bc0c42c8e00903284f",
+        "title": "e.g. Wies de Boevé \"Bottesini: Double Bass Concerto in B Minor: I. Allegro moderato\"",
+        "trackId": "5St6fgJTIbxXmTVJCbtAzS"
+      },
+      "elementId": "item4009",
+      "href": "https://everynoise.com/engenremap-contrabass.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item22",
   "href": "https://everynoise.com/artistprofile.html?id=4A7BN8TjRcM3tWr8ngFQLV",
-  "id": "4A7BN8TjRcM3tWr8ngFQLV",
+  "spotifyId": "4A7BN8TjRcM3tWr8ngFQLV",
+  "itunesId": null,
   "genres": [
-    "jawharp",
-    "centralasianfolk"
+    {
+      "genreName": "jaw harp",
+      "positioning": {
+        "top": 17183,
+        "left": 765
+      },
+      "style": {
+        "color": "#6a7e80",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/267409ad957f8ec98a25cfb8f0b82ab62be23c0e",
+        "title": "e.g. UUTAi \"Horse Races\"",
+        "trackId": "5oXa8IISqI6DuGq0PsqJDC"
+      },
+      "elementId": "item6132",
+      "href": "https://everynoise.com/engenremap-jawharp.html"
+    },
+    {
+      "genreName": "central asian folk",
+      "positioning": {
+        "top": 18335,
+        "left": 731
+      },
+      "style": {
+        "color": "#4d9d51",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/83e354d1a3dc50fd8500bdbf4bec37336e3021a0",
+        "title": "e.g. Ensemble Tengir-Too \"Attila Khan\"",
+        "trackId": "1NEjEihf23tA2H5EGzkjl0"
+      },
+      "elementId": "item6179",
+      "href": "https://everynoise.com/engenremap-centralasianfolk.html"
+    }
   ]
 }

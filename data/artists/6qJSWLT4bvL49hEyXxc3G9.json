@@ -15,9 +15,44 @@
   },
   "elementId": "item24",
   "href": "https://everynoise.com/artistprofile.html?id=6qJSWLT4bvL49hEyXxc3G9",
-  "id": "6qJSWLT4bvL49hEyXxc3G9",
+  "spotifyId": "6qJSWLT4bvL49hEyXxc3G9",
+  "itunesId": null,
   "genres": [
-    "torontoindie",
-    "queercore"
+    {
+      "genreName": "toronto indie",
+      "positioning": {
+        "top": 9798,
+        "left": 443
+      },
+      "style": {
+        "color": "#998430",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d46b76a3887bc80ea67b6eeeb51c532405ba9f18",
+        "title": "e.g. The Beaches \"Blame Brett\"",
+        "trackId": "6twjuBZfRJIZnoHrghzWLk"
+      },
+      "elementId": "item987",
+      "href": "https://everynoise.com/engenremap-torontoindie.html"
+    },
+    {
+      "genreName": "queercore",
+      "positioning": {
+        "top": 8407,
+        "left": 495
+      },
+      "style": {
+        "color": "#bb6933",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/999da61bbc84f8533db91aa3fbce6036ac2fe261",
+        "title": "e.g. Tribe 8 \"Wrong Bathroom\"",
+        "trackId": "2rxPRLVeFZOuBhaNnwHKDS"
+      },
+      "elementId": "item2607",
+      "href": "https://everynoise.com/engenremap-queercore.html"
+    }
   ]
 }

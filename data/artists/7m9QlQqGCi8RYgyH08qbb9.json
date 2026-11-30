@@ -15,9 +15,44 @@
   },
   "elementId": "item39",
   "href": "https://everynoise.com/artistprofile.html?id=7m9QlQqGCi8RYgyH08qbb9",
-  "id": "7m9QlQqGCi8RYgyH08qbb9",
+  "spotifyId": "7m9QlQqGCi8RYgyH08qbb9",
+  "itunesId": null,
   "genres": [
-    "tunisianpop",
-    "tunisianalternative"
+    {
+      "genreName": "tunisian pop",
+      "positioning": {
+        "top": 8037,
+        "left": 793
+      },
+      "style": {
+        "color": "#af7e08",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fc6cf3af052c60a113f4ca3cad1e0cf1cde1d239",
+        "title": "e.g. Cheb Bachir \"Sabeba - الصبابة\"",
+        "trackId": "39BsyJeLe68OfBaNHtJBWT"
+      },
+      "elementId": "item3012",
+      "href": "https://everynoise.com/engenremap-tunisianpop.html"
+    },
+    {
+      "genreName": "tunisian alternative",
+      "positioning": {
+        "top": 7719,
+        "left": 495
+      },
+      "style": {
+        "color": "#a87e25",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/600595b47e10b00b487bedc0de93e3151e070a2a",
+        "title": "e.g. Gultrah Sound System \"Win - Piano Version\"",
+        "trackId": "6OQJgQP7tK0efpbGtr17i6"
+      },
+      "elementId": "item4308",
+      "href": "https://everynoise.com/engenremap-tunisianalternative.html"
+    }
   ]
 }

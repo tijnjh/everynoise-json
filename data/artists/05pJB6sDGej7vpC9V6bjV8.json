@@ -15,9 +15,44 @@
   },
   "elementId": "item36",
   "href": "https://everynoise.com/artistprofile.html?id=05pJB6sDGej7vpC9V6bjV8",
-  "id": "05pJB6sDGej7vpC9V6bjV8",
+  "spotifyId": "05pJB6sDGej7vpC9V6bjV8",
+  "itunesId": 756527,
   "genres": [
-    "opera",
-    "italianorchestra"
+    {
+      "genreName": "opera",
+      "positioning": {
+        "top": 22268,
+        "left": 315
+      },
+      "style": {
+        "color": "#329824",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9c719490a3fc20ea39b937ccb995b2f2be12d38d",
+        "title": "e.g. Joyce DiDonato \"Handel: Rinaldo, HWV 7, Act 2: \"Lascia ch'io pianga\" (Almirena)\"",
+        "trackId": "2Sbb5o2R6zci4L0xEQhsvK"
+      },
+      "elementId": "item2615",
+      "href": "https://everynoise.com/engenremap-opera.html"
+    },
+    {
+      "genreName": "italian orchestra",
+      "positioning": {
+        "top": 21644,
+        "left": 366
+      },
+      "style": {
+        "color": "#369544",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/992c1dc97d782efba1bcb632616f2938b3260aeb",
+        "title": "e.g. Orchestra Del Teatro Alla Scala, Milano \"Aida, Act II: Grand March\"",
+        "trackId": "08JONvsvhWj4fKIjWnZiGu"
+      },
+      "elementId": "item6062",
+      "href": "https://everynoise.com/engenremap-italianorchestra.html"
+    }
   ]
 }

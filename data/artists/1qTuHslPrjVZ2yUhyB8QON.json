@@ -15,10 +15,62 @@
   },
   "elementId": "item42",
   "href": "https://everynoise.com/artistprofile.html?id=1qTuHslPrjVZ2yUhyB8QON",
-  "id": "1qTuHslPrjVZ2yUhyB8QON",
+  "spotifyId": "1qTuHslPrjVZ2yUhyB8QON",
+  "itunesId": 1053407490,
   "genres": [
-    "germanrock",
-    "germanoi",
-    "deutschrock"
+    {
+      "genreName": "german rock",
+      "positioning": {
+        "top": 8236,
+        "left": 621
+      },
+      "style": {
+        "color": "#ad730b",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/02aa55629a354795469a22482175e388449acb92",
+        "title": "e.g. BAP \"Verdamp lang her\"",
+        "trackId": "12Gf7Ffl7pxj7mQF1ehRBy"
+      },
+      "elementId": "item431",
+      "href": "https://everynoise.com/engenremap-germanrock.html"
+    },
+    {
+      "genreName": "german oi",
+      "positioning": {
+        "top": 7633,
+        "left": 358
+      },
+      "style": {
+        "color": "#e0580c",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/33f5b6c71be08c6e3a00e669025606a071607216",
+        "title": "e.g. Roimungstrupp \"Lebenszeit\"",
+        "trackId": "2oaumP0vt4anpTaMoIK2OA"
+      },
+      "elementId": "item1828",
+      "href": "https://everynoise.com/engenremap-germanoi.html"
+    },
+    {
+      "genreName": "deutschrock",
+      "positioning": {
+        "top": 5678,
+        "left": 356
+      },
+      "style": {
+        "color": "#de5e0a",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/83c51a867a6f934a3372b611f3b01ecbb3dd1682",
+        "title": "e.g. Leidbild \"Vollgas\"",
+        "trackId": "43ligrl9EQvv5TPG2wJXJT"
+      },
+      "elementId": "item1908",
+      "href": "https://everynoise.com/engenremap-deutschrock.html"
+    }
   ]
 }

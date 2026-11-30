@@ -15,9 +15,44 @@
   },
   "elementId": "item14",
   "href": "https://everynoise.com/artistprofile.html?id=1rDcNidVqmbYisZ7oUDRu0",
-  "id": "1rDcNidVqmbYisZ7oUDRu0",
+  "spotifyId": "1rDcNidVqmbYisZ7oUDRu0",
+  "itunesId": null,
   "genres": [
-    "plunderphonics",
-    "newenglandexperimental"
+    {
+      "genreName": "plunderphonics",
+      "positioning": {
+        "top": 10135,
+        "left": 753
+      },
+      "style": {
+        "color": "#9e6e5d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ee97dd03722b16a56f03c742c8d8daca762c17fb",
+        "title": "e.g. Negativland \"Nesbitt's Lime Soda Song\"",
+        "trackId": "32oNRjdzWOUnqzNbHcdJS8"
+      },
+      "elementId": "item3162",
+      "href": "https://everynoise.com/engenremap-plunderphonics.html"
+    },
+    {
+      "genreName": "new england experimental",
+      "positioning": {
+        "top": 14500,
+        "left": 376
+      },
+      "style": {
+        "color": "#737cac",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6f9e04614bfe95c6b852f11ff1ab7587685984fa",
+        "title": "e.g. Keith Fullerton Whitman \"Track3a (2waynice)\"",
+        "trackId": "0jV5pkyZByn7pV12Rzbtuu"
+      },
+      "elementId": "item5934",
+      "href": "https://everynoise.com/engenremap-newenglandexperimental.html"
+    }
   ]
 }

@@ -15,12 +15,98 @@
   },
   "elementId": "item37",
   "href": "https://everynoise.com/artistprofile.html?id=5E2rtn57BM2WPjwak4kGd5",
-  "id": "5E2rtn57BM2WPjwak4kGd5",
+  "spotifyId": "5E2rtn57BM2WPjwak4kGd5",
+  "itunesId": null,
   "genres": [
-    "garagerock",
-    "emo",
-    "elpasoindie",
-    "dancepunk",
-    "posthardcore"
+    {
+      "genreName": "garage rock",
+      "positioning": {
+        "top": 9106,
+        "left": 396
+      },
+      "style": {
+        "color": "#c6662d",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cc73c19243cd3f3a33b726d2bceec7d49429abc7",
+        "title": "e.g. The Raconteurs \"Steady, As She Goes\"",
+        "trackId": "4xlEKYv7HmC8zXoJIbpZKM"
+      },
+      "elementId": "item148",
+      "href": "https://everynoise.com/engenremap-garagerock.html"
+    },
+    {
+      "genreName": "emo",
+      "positioning": {
+        "top": 7485,
+        "left": 333
+      },
+      "style": {
+        "color": "#c56b19",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3349afe908060946bd6a01a38267e49a70208b6d",
+        "title": "e.g. The Promise Ring \"Red & Blue Jeans\"",
+        "trackId": "0j3m9AfsZfanscT1uLrVk1"
+      },
+      "elementId": "item253",
+      "href": "https://everynoise.com/engenremap-emo.html"
+    },
+    {
+      "genreName": "el paso indie",
+      "positioning": {
+        "top": 9157,
+        "left": 360
+      },
+      "style": {
+        "color": "#b67746",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/42dd00723c56b34764a80cf3db3c4a5499155e35",
+        "title": "e.g. Sparta \"Cut Your Ribbon\"",
+        "trackId": "1DYud4lcStjYxJ8JBBva6g"
+      },
+      "elementId": "item489",
+      "href": "https://everynoise.com/engenremap-elpasoindie.html"
+    },
+    {
+      "genreName": "dance-punk",
+      "positioning": {
+        "top": 3565,
+        "left": 639
+      },
+      "style": {
+        "color": "#c17640",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/704b4ddb7afe9346a76723d741b75d5fb41ae10a",
+        "title": "e.g. The Rapture \"Echoes\"",
+        "trackId": "7wg5h9uqPvRngy5WUQKlAs"
+      },
+      "elementId": "item631",
+      "href": "https://everynoise.com/engenremap-dancepunk.html"
+    },
+    {
+      "genreName": "post-hardcore",
+      "positioning": {
+        "top": 9660,
+        "left": 281
+      },
+      "style": {
+        "color": "#cc5e36",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/06bbdf3653d4656e6014cc5cc39b367d04deb104",
+        "title": "e.g. Drive Like Jehu \"Here Come The Rome Plows\"",
+        "trackId": "2CWA9x0ahUkluLg7hfeSdD"
+      },
+      "elementId": "item718",
+      "href": "https://everynoise.com/engenremap-posthardcore.html"
+    }
   ]
 }

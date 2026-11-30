@@ -15,10 +15,62 @@
   },
   "elementId": "item74",
   "href": "https://everynoise.com/artistprofile.html?id=5ZVgiDtUsBkgcWLZ2Vr8pW",
-  "id": "5ZVgiDtUsBkgcWLZ2Vr8pW",
+  "spotifyId": "5ZVgiDtUsBkgcWLZ2Vr8pW",
+  "itunesId": null,
   "genres": [
-    "italianbaroque",
-    "italianopera",
-    "galanteera"
+    {
+      "genreName": "italian baroque",
+      "positioning": {
+        "top": 20251,
+        "left": 400
+      },
+      "style": {
+        "color": "#29a65e",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/dc4786132d38af1c50df671ccce3ce440927f764",
+        "title": "e.g. Dario Castello \"Castello : Sonata IV\"",
+        "trackId": "5hZwlXh2bsIJHMGjdFGM7V"
+      },
+      "elementId": "item1094",
+      "href": "https://everynoise.com/engenremap-italianbaroque.html"
+    },
+    {
+      "genreName": "italian opera",
+      "positioning": {
+        "top": 22122,
+        "left": 333
+      },
+      "style": {
+        "color": "#2e972e",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e3ba7a8f01561375c2f5b440bfbac71b27397ae5",
+        "title": "e.g. Gaetano Donizetti \"L'elisir d'amore / Act II: \"Una furtiva lagrima\"\"",
+        "trackId": "7DKv6FjD4xxeT4ZmEdec9W"
+      },
+      "elementId": "item1589",
+      "href": "https://everynoise.com/engenremap-italianopera.html"
+    },
+    {
+      "genreName": "galante era",
+      "positioning": {
+        "top": 21084,
+        "left": 408
+      },
+      "style": {
+        "color": "#25a364",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d4cf0c1fc5ece4b81f1b364d9adb72a8be88c5be",
+        "title": "e.g. Baldassare Galuppi \"I. Allegro moderato\"",
+        "trackId": "3R3d9GdiGr5hYHTIwKaVjw"
+      },
+      "elementId": "item2378",
+      "href": "https://everynoise.com/engenremap-galanteera.html"
+    }
   ]
 }

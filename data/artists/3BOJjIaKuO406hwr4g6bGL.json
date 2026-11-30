@@ -15,10 +15,62 @@
   },
   "elementId": "item15",
   "href": "https://everynoise.com/artistprofile.html?id=3BOJjIaKuO406hwr4g6bGL",
-  "id": "3BOJjIaKuO406hwr4g6bGL",
+  "spotifyId": "3BOJjIaKuO406hwr4g6bGL",
+  "itunesId": null,
   "genres": [
-    "spanishclassical",
-    "operetta",
-    "zarzuela"
+    {
+      "genreName": "spanish classical",
+      "positioning": {
+        "top": 22092,
+        "left": 609
+      },
+      "style": {
+        "color": "#1ea6b1",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a7c73c803c0777c91cc5bb13cf59b9607e40c570",
+        "title": "e.g. Enrique Granados \"Oriental (Arr. for Harp & Guitar)\"",
+        "trackId": "5EpLuF3594qnpqeIfvJ9yH"
+      },
+      "elementId": "item2813",
+      "href": "https://everynoise.com/engenremap-spanishclassical.html"
+    },
+    {
+      "genreName": "operetta",
+      "positioning": {
+        "top": 21486,
+        "left": 524
+      },
+      "style": {
+        "color": "#369154",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/52693bcf22847d1ef1f1044891316550f7e40feb",
+        "title": "e.g. Paul Lincke \"Berliner Luft\"",
+        "trackId": "4YbiqmFbX4myggbLZ8qK5q"
+      },
+      "elementId": "item2956",
+      "href": "https://everynoise.com/engenremap-operetta.html"
+    },
+    {
+      "genreName": "zarzuela",
+      "positioning": {
+        "top": 21352,
+        "left": 481
+      },
+      "style": {
+        "color": "#439539",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/74339797fe00de740bf8cdf8db83fc109557b190",
+        "title": "e.g. Amadeo Vives \"Doña Francisquita, Act III: Fandango\"",
+        "trackId": "3cmhVxTqjhwkdeYyWgPvJ1"
+      },
+      "elementId": "item5469",
+      "href": "https://everynoise.com/engenremap-zarzuela.html"
+    }
   ]
 }

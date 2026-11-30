@@ -15,9 +15,44 @@
   },
   "elementId": "item84",
   "href": "https://everynoise.com/artistprofile.html?id=03RZCO1tARNXkn3SY99SF3",
-  "id": "03RZCO1tARNXkn3SY99SF3",
+  "spotifyId": "03RZCO1tARNXkn3SY99SF3",
+  "itunesId": null,
   "genres": [
-    "modernmelodichardcore",
-    "californiahardcore"
+    {
+      "genreName": "modern melodic hardcore",
+      "positioning": {
+        "top": 7804,
+        "left": 227
+      },
+      "style": {
+        "color": "#e7501e",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/29a346d34c32d1799a994d30c1d50e29c4e8aaf2",
+        "title": "e.g. Mil-Spec \"The Days Don't End\"",
+        "trackId": "2UYWP1CkAdBOy6XMgzaUCA"
+      },
+      "elementId": "item2019",
+      "href": "https://everynoise.com/engenremap-modernmelodichardcore.html"
+    },
+    {
+      "genreName": "california hardcore",
+      "positioning": {
+        "top": 11355,
+        "left": 272
+      },
+      "style": {
+        "color": "#e04738",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/62cc36729f60957cc9a8044e791a8ab116b7ac70",
+        "title": "e.g. DARE \"Hard to Cope\"",
+        "trackId": "7nR7eREyJlh4aQZWg1PoQm"
+      },
+      "elementId": "item2178",
+      "href": "https://everynoise.com/engenremap-californiahardcore.html"
+    }
   ]
 }

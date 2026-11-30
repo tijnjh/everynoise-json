@@ -15,9 +15,44 @@
   },
   "elementId": "item90",
   "href": "https://everynoise.com/artistprofile.html?id=0tJcuZICpDyI777uuVPD7p",
-  "id": "0tJcuZICpDyI777uuVPD7p",
+  "spotifyId": "0tJcuZICpDyI777uuVPD7p",
+  "itunesId": null,
   "genres": [
-    "classicdiscopolo",
-    "slaskiepiosenki"
+    {
+      "genreName": "classic disco polo",
+      "positioning": {
+        "top": 1946,
+        "left": 1009
+      },
+      "style": {
+        "color": "#c78014",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/83367d7817cc19b4f48e88803df5c4c86b284471",
+        "title": "e.g. Mejk \"Tańczę z Nim do Rana\"",
+        "trackId": "4XnfcVaEFJc7mAJJbs1PNk"
+      },
+      "elementId": "item1341",
+      "href": "https://everynoise.com/engenremap-classicdiscopolo.html"
+    },
+    {
+      "genreName": "slaskie piosenki",
+      "positioning": {
+        "top": 4939,
+        "left": 748
+      },
+      "style": {
+        "color": "#af8811",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/661f8cdbe44570d2a3b4d0f90be5944da433631d",
+        "title": "e.g. Nas Troje \"Zawsze kochaj mnie\"",
+        "trackId": "6XWL2sVzu57YIcCixApEzR"
+      },
+      "elementId": "item4976",
+      "href": "https://everynoise.com/engenremap-slaskiepiosenki.html"
+    }
   ]
 }

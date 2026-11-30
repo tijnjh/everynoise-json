@@ -15,9 +15,44 @@
   },
   "elementId": "item49",
   "href": "https://everynoise.com/artistprofile.html?id=3yyyf5AqMR00XBVzVfSt5r",
-  "id": "3yyyf5AqMR00XBVzVfSt5r",
+  "spotifyId": "3yyyf5AqMR00XBVzVfSt5r",
+  "itunesId": null,
   "genres": [
-    "bostonindie",
-    "indierockism"
+    {
+      "genreName": "boston indie",
+      "positioning": {
+        "top": 10907,
+        "left": 435
+      },
+      "style": {
+        "color": "#9b822f",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/766faf3442b882b6b3280068ff9faa1bb55f8fda",
+        "title": "e.g. Palehound \"Eye On The Bat\"",
+        "trackId": "7HRBGUCJQSjsPoYeB96OlM"
+      },
+      "elementId": "item1440",
+      "href": "https://everynoise.com/engenremap-bostonindie.html"
+    },
+    {
+      "genreName": "indie rockism",
+      "positioning": {
+        "top": 3945,
+        "left": 433
+      },
+      "style": {
+        "color": "#bc7e09",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/62a429d1755126f7084dc2e74e938f6f57d8d24b",
+        "title": "e.g. Olen \"DOA\"",
+        "trackId": "4sy86utWrvEKd2w7zfnzL3"
+      },
+      "elementId": "item2144",
+      "href": "https://everynoise.com/engenremap-indierockism.html"
+    }
   ]
 }

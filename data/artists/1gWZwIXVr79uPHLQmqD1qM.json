@@ -15,9 +15,44 @@
   },
   "elementId": "item76",
   "href": "https://everynoise.com/artistprofile.html?id=1gWZwIXVr79uPHLQmqD1qM",
-  "id": "1gWZwIXVr79uPHLQmqD1qM",
+  "spotifyId": "1gWZwIXVr79uPHLQmqD1qM",
+  "itunesId": null,
   "genres": [
-    "norwegiancountry",
-    "norwegianfolkrock"
+    {
+      "genreName": "norwegian country",
+      "positioning": {
+        "top": 9118,
+        "left": 639
+      },
+      "style": {
+        "color": "#a18806",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cf61183f0edf79f508b41119d1229452515201eb",
+        "title": "e.g. Rød Mix \"Skulle hatt ein TDI\"",
+        "trackId": "4FsWahG6dqChsBbPai18Zh"
+      },
+      "elementId": "item2038",
+      "href": "https://everynoise.com/engenremap-norwegiancountry.html"
+    },
+    {
+      "genreName": "norwegian folk rock",
+      "positioning": {
+        "top": 11685,
+        "left": 488
+      },
+      "style": {
+        "color": "#928c0b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/abae578e49a670a18b27a9dc6eb4a45c6ef7f74f",
+        "title": "e.g. Hellbillies \"Den finast eg veit\"",
+        "trackId": "3NQDZSM47zCMao3GFkcqaV"
+      },
+      "elementId": "item2931",
+      "href": "https://everynoise.com/engenremap-norwegianfolkrock.html"
+    }
   ]
 }

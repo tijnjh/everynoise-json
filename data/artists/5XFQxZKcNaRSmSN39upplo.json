@@ -15,9 +15,44 @@
   },
   "elementId": "item48",
   "href": "https://everynoise.com/artistprofile.html?id=5XFQxZKcNaRSmSN39upplo",
-  "id": "5XFQxZKcNaRSmSN39upplo",
+  "spotifyId": "5XFQxZKcNaRSmSN39upplo",
+  "itunesId": null,
   "genres": [
-    "folkmusik",
-    "swedishfiddle"
+    {
+      "genreName": "folkmusik",
+      "positioning": {
+        "top": 17358,
+        "left": 561
+      },
+      "style": {
+        "color": "#579f33",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8ef825c47435f77515e20b62719825a436ec195c",
+        "title": "e.g. Per Gudmundson \"Hökpers Vals\"",
+        "trackId": "211ajaDf6My6nRhPTFmlwy"
+      },
+      "elementId": "item3014",
+      "href": "https://everynoise.com/engenremap-folkmusik.html"
+    },
+    {
+      "genreName": "swedish fiddle",
+      "positioning": {
+        "top": 19930,
+        "left": 392
+      },
+      "style": {
+        "color": "#47af58",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a8225a0665ccac6099e378ae160ee17f67684b69",
+        "title": "e.g. Björn Ståbi \"Leksands skänklåt\"",
+        "trackId": "7vwYcweI55caw2hSENpcCp"
+      },
+      "elementId": "item5303",
+      "href": "https://everynoise.com/engenremap-swedishfiddle.html"
+    }
   ]
 }

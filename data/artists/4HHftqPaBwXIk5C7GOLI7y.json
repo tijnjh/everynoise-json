@@ -15,9 +15,44 @@
   },
   "elementId": "item208",
   "href": "https://everynoise.com/artistprofile.html?id=4HHftqPaBwXIk5C7GOLI7y",
-  "id": "4HHftqPaBwXIk5C7GOLI7y",
+  "spotifyId": "4HHftqPaBwXIk5C7GOLI7y",
+  "itunesId": null,
   "genres": [
-    "indietronica",
-    "germanindie"
+    {
+      "genreName": "indietronica",
+      "positioning": {
+        "top": 5143,
+        "left": 677
+      },
+      "style": {
+        "color": "#a78747",
+        "fontSize": "115%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5f13f4fe96ec9766dfcf0ea5b977190245502a4b",
+        "title": "e.g. Phantogram \"Black Out Days\"",
+        "trackId": "6xWIuPEnPIODp4dCRsAd5I"
+      },
+      "elementId": "item62",
+      "href": "https://everynoise.com/engenremap-indietronica.html"
+    },
+    {
+      "genreName": "german indie",
+      "positioning": {
+        "top": 8087,
+        "left": 703
+      },
+      "style": {
+        "color": "#9a8627",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/eae3ed34d540ce647c238fda91453a714c1ad8db",
+        "title": "e.g. Gisbert Zu Knyphausen \"Dreh dich nicht um\"",
+        "trackId": "2c9NNuOGFS3L9QOs0RdB9M"
+      },
+      "elementId": "item955",
+      "href": "https://everynoise.com/engenremap-germanindie.html"
+    }
   ]
 }

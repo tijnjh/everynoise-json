@@ -15,9 +15,44 @@
   },
   "elementId": "item65",
   "href": "https://everynoise.com/artistprofile.html?id=2LwwTAjeVNZ8DAtyaBrsE8",
-  "id": "2LwwTAjeVNZ8DAtyaBrsE8",
+  "spotifyId": "2LwwTAjeVNZ8DAtyaBrsE8",
+  "itunesId": null,
   "genres": [
-    "neoclassical",
-    "backgroundpiano"
+    {
+      "genreName": "neo-classical",
+      "positioning": {
+        "top": 20923,
+        "left": 512
+      },
+      "style": {
+        "color": "#27abda",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/619f2e72c100b8f8fbc45c0ed96cd0f457054132",
+        "title": "e.g. Jesse Brown \"Under A Tree\"",
+        "trackId": "4NdYGPJgcPBMYhHea8oCVg"
+      },
+      "elementId": "item411",
+      "href": "https://everynoise.com/engenremap-neoclassical.html"
+    },
+    {
+      "genreName": "background piano",
+      "positioning": {
+        "top": 21730,
+        "left": 499
+      },
+      "style": {
+        "color": "#13a9e7",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9783181e73bf5669de7bae78381a7cd9ce255184",
+        "title": "e.g. Domi Nova \"Night Clouds\"",
+        "trackId": "0OpqhQTV2qBimQyFhQAuDF"
+      },
+      "elementId": "item454",
+      "href": "https://everynoise.com/engenremap-backgroundpiano.html"
+    }
   ]
 }

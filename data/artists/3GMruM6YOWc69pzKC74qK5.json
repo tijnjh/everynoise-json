@@ -15,9 +15,44 @@
   },
   "elementId": "item45",
   "href": "https://everynoise.com/artistprofile.html?id=3GMruM6YOWc69pzKC74qK5",
-  "id": "3GMruM6YOWc69pzKC74qK5",
+  "spotifyId": "3GMruM6YOWc69pzKC74qK5",
+  "itunesId": null,
   "genres": [
-    "instrumentalfunk",
-    "hammondorgan"
+    {
+      "genreName": "instrumental funk",
+      "positioning": {
+        "top": 13212,
+        "left": 965
+      },
+      "style": {
+        "color": "#9c8386",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/db765389a5b5ea60fd298d06f34a0ab84b6546b8",
+        "title": "e.g. The New Mastersounds \"Freckles\"",
+        "trackId": "1cGpjqxs56wNKE6LOBnUcD"
+      },
+      "elementId": "item1238",
+      "href": "https://everynoise.com/engenremap-instrumentalfunk.html"
+    },
+    {
+      "genreName": "hammond organ",
+      "positioning": {
+        "top": 14662,
+        "left": 893
+      },
+      "style": {
+        "color": "#82877a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/99f2f8044d9d2391d598619e6f2a7b83ed995805",
+        "title": "e.g. Jimmy Smith \"Midnight Special - Remastered 2007/Rudy Van Gelder Edition\"",
+        "trackId": "6oWhUfePc5h9r5pfw7wvPN"
+      },
+      "elementId": "item3125",
+      "href": "https://everynoise.com/engenremap-hammondorgan.html"
+    }
   ]
 }

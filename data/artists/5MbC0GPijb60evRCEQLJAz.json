@@ -15,9 +15,44 @@
   },
   "elementId": "item28",
   "href": "https://everynoise.com/artistprofile.html?id=5MbC0GPijb60evRCEQLJAz",
-  "id": "5MbC0GPijb60evRCEQLJAz",
+  "spotifyId": "5MbC0GPijb60evRCEQLJAz",
+  "itunesId": null,
   "genres": [
-    "chileanindie",
-    "deeplatinalternative"
+    {
+      "genreName": "chilean indie",
+      "positioning": {
+        "top": 8613,
+        "left": 650
+      },
+      "style": {
+        "color": "#998b2f",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8338e5ac34ad64bff3f03decc13c6aa7f18695e3",
+        "title": "e.g. Chini and The Technicians \"Arriba\"",
+        "trackId": "7o3kKOdoMX38izCcM4PdRQ"
+      },
+      "elementId": "item1625",
+      "href": "https://everynoise.com/engenremap-chileanindie.html"
+    },
+    {
+      "genreName": "deep latin alternative",
+      "positioning": {
+        "top": 8298,
+        "left": 718
+      },
+      "style": {
+        "color": "#9d873b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2e04f7614ea68805b556030dc4c9f36045151bbb",
+        "title": "e.g. Prietto Viaja al Cosmos con Mariano \"Av Corrientes\"",
+        "trackId": "1aSDvMDslZNEC6GjZI14ge"
+      },
+      "elementId": "item3146",
+      "href": "https://everynoise.com/engenremap-deeplatinalternative.html"
+    }
   ]
 }

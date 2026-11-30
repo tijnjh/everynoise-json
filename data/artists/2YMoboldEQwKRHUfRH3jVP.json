@@ -15,9 +15,44 @@
   },
   "elementId": "item78",
   "href": "https://everynoise.com/artistprofile.html?id=2YMoboldEQwKRHUfRH3jVP",
-  "id": "2YMoboldEQwKRHUfRH3jVP",
+  "spotifyId": "2YMoboldEQwKRHUfRH3jVP",
+  "itunesId": null,
   "genres": [
-    "minimalism",
-    "britishcontemporaryclassical"
+    {
+      "genreName": "minimalism",
+      "positioning": {
+        "top": 20923,
+        "left": 354
+      },
+      "style": {
+        "color": "#23a7af",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2ebf816cc705544460cc05dab25b874e149f624f",
+        "title": "e.g. Terry Riley \"A Rainbow in the Curved Air - Instrumental\"",
+        "trackId": "0aGvcIUEdMq9PelZIGJOBU"
+      },
+      "elementId": "item1716",
+      "href": "https://everynoise.com/engenremap-minimalism.html"
+    },
+    {
+      "genreName": "british contemporary classical",
+      "positioning": {
+        "top": 21425,
+        "left": 306
+      },
+      "style": {
+        "color": "#209e7d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/26e278189bdbc93a2472245102699efb546ac462",
+        "title": "e.g. James MacMillan \"O Radiant Dawn\"",
+        "trackId": "4c4QTolF01FqXRBY2ZmPga"
+      },
+      "elementId": "item3042",
+      "href": "https://everynoise.com/engenremap-britishcontemporaryclassical.html"
+    }
   ]
 }

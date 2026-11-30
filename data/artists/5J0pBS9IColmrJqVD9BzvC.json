@@ -15,10 +15,62 @@
   },
   "elementId": "item99",
   "href": "https://everynoise.com/artistprofile.html?id=5J0pBS9IColmrJqVD9BzvC",
-  "id": "5J0pBS9IColmrJqVD9BzvC",
+  "spotifyId": "5J0pBS9IColmrJqVD9BzvC",
+  "itunesId": null,
   "genres": [
-    "modernreggae",
-    "eastcoastreggae",
-    "westcoastreggae"
+    {
+      "genreName": "modern reggae",
+      "positioning": {
+        "top": 9262,
+        "left": 1099
+      },
+      "style": {
+        "color": "#a58e05",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a6a14cae50c8a79e20224b2c2b5a7f2ae221ae89",
+        "title": "e.g. Jesse Royal \"Modern Day Judas\"",
+        "trackId": "2JxuxsEZiSZQkvAEb1bf1A"
+      },
+      "elementId": "item1266",
+      "href": "https://everynoise.com/engenremap-modernreggae.html"
+    },
+    {
+      "genreName": "east coast reggae",
+      "positioning": {
+        "top": 7950,
+        "left": 1004
+      },
+      "style": {
+        "color": "#a38d13",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4d025318a311816a77776454b37d6b7fee1117fd",
+        "title": "e.g. Sun-Dried Vibes \"Rewind This\"",
+        "trackId": "16tAHBJochJnjZsNSvBpTo"
+      },
+      "elementId": "item1759",
+      "href": "https://everynoise.com/engenremap-eastcoastreggae.html"
+    },
+    {
+      "genreName": "west coast reggae",
+      "positioning": {
+        "top": 7372,
+        "left": 937
+      },
+      "style": {
+        "color": "#a08c0d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/367d7fda617d889abb59ac40a08834ce3cc0410d",
+        "title": "e.g. Synrgy \"Smoke it Like it's Legal\"",
+        "trackId": "0byQEPstAbwO234mCtwpp8"
+      },
+      "elementId": "item1953",
+      "href": "https://everynoise.com/engenremap-westcoastreggae.html"
+    }
   ]
 }

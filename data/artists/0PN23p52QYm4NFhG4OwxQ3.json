@@ -15,9 +15,44 @@
   },
   "elementId": "item62",
   "href": "https://everynoise.com/artistprofile.html?id=0PN23p52QYm4NFhG4OwxQ3",
-  "id": "0PN23p52QYm4NFhG4OwxQ3",
+  "spotifyId": "0PN23p52QYm4NFhG4OwxQ3",
+  "itunesId": null,
   "genres": [
-    "tallava",
-    "macedonianpop"
+    {
+      "genreName": "tallava",
+      "positioning": {
+        "top": 7817,
+        "left": 828
+      },
+      "style": {
+        "color": "#b67d03",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/39a8233fd7fb3a50424b427689d8f05dbb0972f1",
+        "title": "e.g. Sefe Duraj \"Kafe E Dynja\"",
+        "trackId": "7xNiEIhnvLb9PcKq4iAzyT"
+      },
+      "elementId": "item2467",
+      "href": "https://everynoise.com/engenremap-tallava.html"
+    },
+    {
+      "genreName": "macedonian pop",
+      "positioning": {
+        "top": 7423,
+        "left": 650
+      },
+      "style": {
+        "color": "#a9840b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8dd3232a47091eb3e04b86921517e2fdb14110ff",
+        "title": "e.g. Jovan Jovanov \"Itno Mi Trebas\"",
+        "trackId": "0n84o7IBHQrJQP4sEq225T"
+      },
+      "elementId": "item3859",
+      "href": "https://everynoise.com/engenremap-macedonianpop.html"
+    }
   ]
 }

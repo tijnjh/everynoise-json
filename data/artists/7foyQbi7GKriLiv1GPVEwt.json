@@ -15,9 +15,44 @@
   },
   "elementId": "item3",
   "href": "https://everynoise.com/artistprofile.html?id=7foyQbi7GKriLiv1GPVEwt",
-  "id": "7foyQbi7GKriLiv1GPVEwt",
+  "spotifyId": "7foyQbi7GKriLiv1GPVEwt",
+  "itunesId": null,
   "genres": [
-    "deepnewamericana",
-    "southcarolinaindie"
+    {
+      "genreName": "deep new americana",
+      "positioning": {
+        "top": 12117,
+        "left": 593
+      },
+      "style": {
+        "color": "#888d11",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d54c4b1fbd3edc43b17f58bc7d416b384533ccce",
+        "title": "e.g. Susto \"Get Down\"",
+        "trackId": "1uWp3OTBE1pryDJ4igGD1q"
+      },
+      "elementId": "item1878",
+      "href": "https://everynoise.com/engenremap-deepnewamericana.html"
+    },
+    {
+      "genreName": "south carolina indie",
+      "positioning": {
+        "top": 11230,
+        "left": 492
+      },
+      "style": {
+        "color": "#98861a",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7c47c2a713bae199cdbaf181838ec65f92d7f698",
+        "title": "e.g. She Returns From War \"Edgefield\"",
+        "trackId": "0vWvhwgYL1Cuvkdvii8UC5"
+      },
+      "elementId": "item2392",
+      "href": "https://everynoise.com/engenremap-southcarolinaindie.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item42",
   "href": "https://everynoise.com/artistprofile.html?id=0xNAWavJQKhOxqGUTuURQf",
-  "id": "0xNAWavJQKhOxqGUTuURQf",
+  "spotifyId": "0xNAWavJQKhOxqGUTuURQf",
+  "itunesId": null,
   "genres": [
-    "frenchshoegaze",
-    "niceindie"
+    {
+      "genreName": "french shoegaze",
+      "positioning": {
+        "top": 8309,
+        "left": 185
+      },
+      "style": {
+        "color": "#9b8883",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7c997a5e0eaa8fd472cd5420740930f29dba1683",
+        "title": "e.g. Bryan's Magic Tears \"Ghetto Blaster\"",
+        "trackId": "4ZTGfdpt0uJCXPogKP74fK"
+      },
+      "elementId": "item1299",
+      "href": "https://everynoise.com/engenremap-frenchshoegaze.html"
+    },
+    {
+      "genreName": "nice indie",
+      "positioning": {
+        "top": 7286,
+        "left": 499
+      },
+      "style": {
+        "color": "#ad8236",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6138db178e9ec0278ff35e0efdb52b8986a3be25",
+        "title": "e.g. Hyphen Hyphen \"Just Need Your Love\"",
+        "trackId": "7r1xsTOrqgQEaebj5wgFsj"
+      },
+      "elementId": "item3350",
+      "href": "https://everynoise.com/engenremap-niceindie.html"
+    }
   ]
 }

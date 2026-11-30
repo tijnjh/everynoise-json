@@ -15,11 +15,80 @@
   },
   "elementId": "item125",
   "href": "https://everynoise.com/artistprofile.html?id=7vkiEK5D7Gf0z4M1Va0CXD",
-  "id": "7vkiEK5D7Gf0z4M1Va0CXD",
+  "spotifyId": "7vkiEK5D7Gf0z4M1Va0CXD",
+  "itunesId": null,
   "genres": [
-    "modernrock",
-    "alternativerock",
-    "garagerock",
-    "dancepunk"
+    {
+      "genreName": "modern rock",
+      "positioning": {
+        "top": 5689,
+        "left": 471
+      },
+      "style": {
+        "color": "#bd7812",
+        "fontSize": "127%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a7a72315d777f4ed078d955238f9db158c915fc1",
+        "title": "e.g. Cage The Elephant \"Cigarette Daydreams\"",
+        "trackId": "2tznHmp70DxMyr2XhWLOW0"
+      },
+      "elementId": "item10",
+      "href": "https://everynoise.com/engenremap-modernrock.html"
+    },
+    {
+      "genreName": "alternative rock",
+      "positioning": {
+        "top": 9647,
+        "left": 416
+      },
+      "style": {
+        "color": "#b86d33",
+        "fontSize": "118%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/eca519f0a85862d9510d57d59df557081d375e3a",
+        "title": "e.g. The White Stripes \"Seven Nation Army\"",
+        "trackId": "3dPQuX8Gs42Y7b454ybpMR"
+      },
+      "elementId": "item36",
+      "href": "https://everynoise.com/engenremap-alternativerock.html"
+    },
+    {
+      "genreName": "garage rock",
+      "positioning": {
+        "top": 9106,
+        "left": 396
+      },
+      "style": {
+        "color": "#c6662d",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cc73c19243cd3f3a33b726d2bceec7d49429abc7",
+        "title": "e.g. The Raconteurs \"Steady, As She Goes\"",
+        "trackId": "4xlEKYv7HmC8zXoJIbpZKM"
+      },
+      "elementId": "item148",
+      "href": "https://everynoise.com/engenremap-garagerock.html"
+    },
+    {
+      "genreName": "dance-punk",
+      "positioning": {
+        "top": 3565,
+        "left": 639
+      },
+      "style": {
+        "color": "#c17640",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/704b4ddb7afe9346a76723d741b75d5fb41ae10a",
+        "title": "e.g. The Rapture \"Echoes\"",
+        "trackId": "7wg5h9uqPvRngy5WUQKlAs"
+      },
+      "elementId": "item631",
+      "href": "https://everynoise.com/engenremap-dancepunk.html"
+    }
   ]
 }

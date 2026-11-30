@@ -15,9 +15,44 @@
   },
   "elementId": "item10",
   "href": "https://everynoise.com/artistprofile.html?id=3q7wqPQNMDyXfXKBL8AEV3",
-  "id": "3q7wqPQNMDyXfXKBL8AEV3",
+  "spotifyId": "3q7wqPQNMDyXfXKBL8AEV3",
+  "itunesId": null,
   "genres": [
-    "eauclaireindie",
-    "christianuplift"
+    {
+      "genreName": "eau claire indie",
+      "positioning": {
+        "top": 13837,
+        "left": 456
+      },
+      "style": {
+        "color": "#798f3d",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ee9cbf9a897422e067427f901aa027b19cb22863",
+        "title": "e.g. Big Red Machine \"Renegade\"",
+        "trackId": "73W5aXorr5vxrySFcoZqIN"
+      },
+      "elementId": "item1126",
+      "href": "https://everynoise.com/engenremap-eauclaireindie.html"
+    },
+    {
+      "genreName": "christian uplift",
+      "positioning": {
+        "top": 10944,
+        "left": 370
+      },
+      "style": {
+        "color": "#85901b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2e7a2d707587da052ad0277719640aff1a89f95b",
+        "title": "e.g. Loud Harp \"Hide Me Away\"",
+        "trackId": "3qnrGDjLD5R75uhQOHpzg3"
+      },
+      "elementId": "item1964",
+      "href": "https://everynoise.com/engenremap-christianuplift.html"
+    }
   ]
 }

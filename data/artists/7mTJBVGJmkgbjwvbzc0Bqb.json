@@ -15,10 +15,62 @@
   },
   "elementId": "item42",
   "href": "https://everynoise.com/artistprofile.html?id=7mTJBVGJmkgbjwvbzc0Bqb",
-  "id": "7mTJBVGJmkgbjwvbzc0Bqb",
+  "spotifyId": "7mTJBVGJmkgbjwvbzc0Bqb",
+  "itunesId": 252010874,
   "genres": [
-    "experimentalelectronic",
-    "japaneseexperimental",
-    "japanesepostpunk"
+    {
+      "genreName": "experimental electronic",
+      "positioning": {
+        "top": 8199,
+        "left": 718
+      },
+      "style": {
+        "color": "#938a93",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/df4912edc782f7c25e4efbb07208a9c13301591c",
+        "title": "e.g. 7038634357 \"Square Heart\"",
+        "trackId": "1gug3DMDSRUvVabjWaH39s"
+      },
+      "elementId": "item3669",
+      "href": "https://everynoise.com/engenremap-experimentalelectronic.html"
+    },
+    {
+      "genreName": "japanese experimental",
+      "positioning": {
+        "top": 12597,
+        "left": 739
+      },
+      "style": {
+        "color": "#7c8087",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c5ccdf2ccb71ce68255088a4ef98dbc836bf9c1b",
+        "title": "e.g. Yasuaki Shimizu \"Seiko 2\"",
+        "trackId": "7vRbhipDnha1XKNlsEeIVr"
+      },
+      "elementId": "item4160",
+      "href": "https://everynoise.com/engenremap-japaneseexperimental.html"
+    },
+    {
+      "genreName": "japanese post-punk",
+      "positioning": {
+        "top": 7002,
+        "left": 497
+      },
+      "style": {
+        "color": "#bd6b56",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cb1edebea2f234b8de772dab2dbcc21fec733805",
+        "title": "e.g. 暗黒大陸じゃがたら \"タンゴ\"",
+        "trackId": "3fqtBN6aJBnqcLbh625USB"
+      },
+      "elementId": "item4734",
+      "href": "https://everynoise.com/engenremap-japanesepostpunk.html"
+    }
   ]
 }

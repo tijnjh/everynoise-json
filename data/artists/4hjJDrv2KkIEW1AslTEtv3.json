@@ -15,9 +15,44 @@
   },
   "elementId": "item48",
   "href": "https://everynoise.com/artistprofile.html?id=4hjJDrv2KkIEW1AslTEtv3",
-  "id": "4hjJDrv2KkIEW1AslTEtv3",
+  "spotifyId": "4hjJDrv2KkIEW1AslTEtv3",
+  "itunesId": null,
   "genres": [
-    "turkishpop",
-    "turkishaltpop"
+    {
+      "genreName": "turkish pop",
+      "positioning": {
+        "top": 7681,
+        "left": 744
+      },
+      "style": {
+        "color": "#a2880b",
+        "fontSize": "112%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0402af5596e6ca5b7a9dbedc81b0621e2fbd13d4",
+        "title": "e.g. Burcu Güneş \"Anıları Yak\"",
+        "trackId": "46f5m73YzI227nseI9LquF"
+      },
+      "elementId": "item100",
+      "href": "https://everynoise.com/engenremap-turkishpop.html"
+    },
+    {
+      "genreName": "turkish alt pop",
+      "positioning": {
+        "top": 10122,
+        "left": 708
+      },
+      "style": {
+        "color": "#799811",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bd94aa5536d6f13bb64d016692be73fe475199c9",
+        "title": "e.g. Canozan \"Ağlama ben ağlarım\"",
+        "trackId": "0JU2QfhTrgFsVq5yQ4YQlu"
+      },
+      "elementId": "item418",
+      "href": "https://everynoise.com/engenremap-turkishaltpop.html"
+    }
   ]
 }

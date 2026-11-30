@@ -15,9 +15,44 @@
   },
   "elementId": "item73",
   "href": "https://everynoise.com/artistprofile.html?id=3qdOnXkBNJC9hn2B9EgR1S",
-  "id": "3qdOnXkBNJC9hn2B9EgR1S",
+  "spotifyId": "3qdOnXkBNJC9hn2B9EgR1S",
+  "itunesId": 844213000,
   "genres": [
-    "bostonmetal",
-    "instrumentaldeathmetal"
+    {
+      "genreName": "boston metal",
+      "positioning": {
+        "top": 9303,
+        "left": 167
+      },
+      "style": {
+        "color": "#d75057",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a723deb644338717f2180129e45e3382c1131676",
+        "title": "e.g. Killswitch Engage \"My Curse\"",
+        "trackId": "6zKF4293k44ItKWJJgrhXv"
+      },
+      "elementId": "item2205",
+      "href": "https://everynoise.com/engenremap-bostonmetal.html"
+    },
+    {
+      "genreName": "instrumental death metal",
+      "positioning": {
+        "top": 6456,
+        "left": 207
+      },
+      "style": {
+        "color": "#d159ca",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3fc27e24f320fb12e0b6dbd3070e3b574eb55ff4",
+        "title": "e.g. Conquering Dystopia \"Ashes of Lesser Men\"",
+        "trackId": "09F9ERsvgwC4Kel6f9VAX1"
+      },
+      "elementId": "item5384",
+      "href": "https://everynoise.com/engenremap-instrumentaldeathmetal.html"
+    }
   ]
 }

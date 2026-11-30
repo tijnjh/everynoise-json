@@ -15,9 +15,44 @@
   },
   "elementId": "item43",
   "href": "https://everynoise.com/artistprofile.html?id=69ZAOHrDM5hzBkTaZlLVD9",
-  "id": "69ZAOHrDM5hzBkTaZlLVD9",
+  "spotifyId": "69ZAOHrDM5hzBkTaZlLVD9",
+  "itunesId": null,
   "genres": [
-    "cowboywestern",
-    "neotraditionalcountry"
+    {
+      "genreName": "cowboy western",
+      "positioning": {
+        "top": 17241,
+        "left": 860
+      },
+      "style": {
+        "color": "#5c8f0f",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d6049c0a06d4853a6c7c863c0a10d5d7c1ce8598",
+        "title": "e.g. Tex Ritter \"Rye Whiskey\"",
+        "trackId": "6qLqK9ThIBanu5f9ZrNAce"
+      },
+      "elementId": "item1697",
+      "href": "https://everynoise.com/engenremap-cowboywestern.html"
+    },
+    {
+      "genreName": "neo-traditional country",
+      "positioning": {
+        "top": 9625,
+        "left": 650
+      },
+      "style": {
+        "color": "#8f8e12",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4c1880c7850bf8a3d7a0aa54c57f675f589290a6",
+        "title": "e.g. The Mavericks \"Dance The Night Away\"",
+        "trackId": "1N67xd3y9s23vitoiP3Zv5"
+      },
+      "elementId": "item2387",
+      "href": "https://everynoise.com/engenremap-neotraditionalcountry.html"
+    }
   ]
 }

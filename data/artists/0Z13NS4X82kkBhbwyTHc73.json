@@ -15,9 +15,44 @@
   },
   "elementId": "item80",
   "href": "https://everynoise.com/artistprofile.html?id=0Z13NS4X82kkBhbwyTHc73",
-  "id": "0Z13NS4X82kkBhbwyTHc73",
+  "spotifyId": "0Z13NS4X82kkBhbwyTHc73",
+  "itunesId": null,
   "genres": [
-    "librarymusic",
-    "anthem"
+    {
+      "genreName": "library music",
+      "positioning": {
+        "top": 15868,
+        "left": 667
+      },
+      "style": {
+        "color": "#609093",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9545fd0bfa68d16ab60f2a2bdecd624a9a61cb0e",
+        "title": "e.g. Syd Dale \"Solo Theme\"",
+        "trackId": "1SQmnvbrEF8Ff0Arr78YZp"
+      },
+      "elementId": "item3032",
+      "href": "https://everynoise.com/engenremap-librarymusic.html"
+    },
+    {
+      "genreName": "anthem",
+      "positioning": {
+        "top": 17095,
+        "left": 443
+      },
+      "style": {
+        "color": "#5191ba",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/233a33c6ab3a13ff2c66deed5912ea9eabdc0da2",
+        "title": "e.g. U.S.N.B. \"Kanada - Canada (O Canada) Himno Nacionales Nationale Hymne National Anthem\"",
+        "trackId": "5R3DRi04hfWDU61Tp5PZ2I"
+      },
+      "elementId": "item4773",
+      "href": "https://everynoise.com/engenremap-anthem.html"
+    }
   ]
 }

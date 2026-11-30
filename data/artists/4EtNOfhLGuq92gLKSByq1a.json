@@ -15,9 +15,44 @@
   },
   "elementId": "item21",
   "href": "https://everynoise.com/artistprofile.html?id=4EtNOfhLGuq92gLKSByq1a",
-  "id": "4EtNOfhLGuq92gLKSByq1a",
+  "spotifyId": "4EtNOfhLGuq92gLKSByq1a",
+  "itunesId": 452819742,
   "genres": [
-    "deathgrass",
-    "westernamericana"
+    {
+      "genreName": "deathgrass",
+      "positioning": {
+        "top": 12500,
+        "left": 549
+      },
+      "style": {
+        "color": "#b66d1c",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8c4b434a3cd991a4513cb449cb2c1320d81472a1",
+        "title": "e.g. Filthy Still \"Everyone's Sinnin' but Me\"",
+        "trackId": "6avorRD8J6bRhI13xfQ4br"
+      },
+      "elementId": "item1847",
+      "href": "https://everynoise.com/engenremap-deathgrass.html"
+    },
+    {
+      "genreName": "western americana",
+      "positioning": {
+        "top": 13663,
+        "left": 642
+      },
+      "style": {
+        "color": "#838e0e",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/693031f3e69d0b1f17af3266e928767a74d9fa08",
+        "title": "e.g. John Craigie \"I Am California\"",
+        "trackId": "27ytYULTu6QSZBhGaOKq9i"
+      },
+      "elementId": "item2577",
+      "href": "https://everynoise.com/engenremap-westernamericana.html"
+    }
   ]
 }

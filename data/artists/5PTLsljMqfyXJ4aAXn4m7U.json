@@ -15,9 +15,44 @@
   },
   "elementId": "item132",
   "href": "https://everynoise.com/artistprofile.html?id=5PTLsljMqfyXJ4aAXn4m7U",
-  "id": "5PTLsljMqfyXJ4aAXn4m7U",
+  "spotifyId": "5PTLsljMqfyXJ4aAXn4m7U",
+  "itunesId": null,
   "genres": [
-    "postdoommetal",
-    "russianpostrock"
+    {
+      "genreName": "post-doom metal",
+      "positioning": {
+        "top": 11490,
+        "left": 127
+      },
+      "style": {
+        "color": "#c35993",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3621f441cbb5058373fb3a7d9614632f85d67eae",
+        "title": "e.g. Sumac \"Image of Control (II)\"",
+        "trackId": "309iQkCKxZMYsaHajSuah9"
+      },
+      "elementId": "item2919",
+      "href": "https://everynoise.com/engenremap-postdoommetal.html"
+    },
+    {
+      "genreName": "russian post-rock",
+      "positioning": {
+        "top": 8297,
+        "left": 232
+      },
+      "style": {
+        "color": "#9a8bbe",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/34b1241a06816bd330544ce5849febd9748a7cca",
+        "title": "e.g. Break My Fucking Sky \"The Letters We'll Never Send\"",
+        "trackId": "4HrZYWhVwy6oOzn5BUPjIv"
+      },
+      "elementId": "item4599",
+      "href": "https://everynoise.com/engenremap-russianpostrock.html"
+    }
   ]
 }

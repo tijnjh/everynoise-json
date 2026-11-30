@@ -15,9 +15,44 @@
   },
   "elementId": "item133",
   "href": "https://everynoise.com/artistprofile.html?id=3SfKtxOGpSEY7NGBCjBpNL",
-  "id": "3SfKtxOGpSEY7NGBCjBpNL",
+  "spotifyId": "3SfKtxOGpSEY7NGBCjBpNL",
+  "itunesId": null,
   "genres": [
-    "flamencoguitar",
-    "nuevoflamenco"
+    {
+      "genreName": "flamenco guitar",
+      "positioning": {
+        "top": 18043,
+        "left": 935
+      },
+      "style": {
+        "color": "#74929c",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fe20cffc4f2de64c4e9041b1b7dcaf066a868931",
+        "title": "e.g. Moraíto \"Sor Bulería\"",
+        "trackId": "6dvQ480iB4vsBsj6sja7ve"
+      },
+      "elementId": "item2413",
+      "href": "https://everynoise.com/engenremap-flamencoguitar.html"
+    },
+    {
+      "genreName": "nuevo flamenco",
+      "positioning": {
+        "top": 14180,
+        "left": 921
+      },
+      "style": {
+        "color": "#8f8b18",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f81400035446c24feb928efd769c3f5600ca432f",
+        "title": "e.g. La Fabi \"Con los Capitanes\"",
+        "trackId": "6KECyEjv6RhdvDRVu60s6O"
+      },
+      "elementId": "item3204",
+      "href": "https://everynoise.com/engenremap-nuevoflamenco.html"
+    }
   ]
 }

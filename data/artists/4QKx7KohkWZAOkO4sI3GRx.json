@@ -15,9 +15,44 @@
   },
   "elementId": "item30",
   "href": "https://everynoise.com/artistprofile.html?id=4QKx7KohkWZAOkO4sI3GRx",
-  "id": "4QKx7KohkWZAOkO4sI3GRx",
+  "spotifyId": "4QKx7KohkWZAOkO4sI3GRx",
+  "itunesId": 6314765,
   "genres": [
-    "childrensmusic",
-    "cartoon"
+    {
+      "genreName": "children's music",
+      "positioning": {
+        "top": 12524,
+        "left": 1066
+      },
+      "style": {
+        "color": "#78920f",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e164782566f1fc73e8b9bf658ad0ae83b2a4a4ea",
+        "title": "e.g. Grover \"Old MacDonald Had a Farm\"",
+        "trackId": "6w9nu3LpQlk1l55WTW4jRh"
+      },
+      "elementId": "item274",
+      "href": "https://everynoise.com/engenremap-childrensmusic.html"
+    },
+    {
+      "genreName": "cartoon",
+      "positioning": {
+        "top": 11665,
+        "left": 1203
+      },
+      "style": {
+        "color": "#7d8006",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/435ddf6013e10fc525cbc99f5ae74d3657a778b7",
+        "title": "e.g. Secunda Wood \"Spa Science (From Gabby's Dollhouse)\"",
+        "trackId": "7MSOKqfPJr8jrCC9CV1RJJ"
+      },
+      "elementId": "item659",
+      "href": "https://everynoise.com/engenremap-cartoon.html"
+    }
   ]
 }

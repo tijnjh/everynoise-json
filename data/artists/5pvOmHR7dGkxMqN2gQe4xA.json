@@ -15,9 +15,44 @@
   },
   "elementId": "item12",
   "href": "https://everynoise.com/artistprofile.html?id=5pvOmHR7dGkxMqN2gQe4xA",
-  "id": "5pvOmHR7dGkxMqN2gQe4xA",
+  "spotifyId": "5pvOmHR7dGkxMqN2gQe4xA",
+  "itunesId": null,
   "genres": [
-    "japanesecontemporaryclassical",
-    "tzadik"
+    {
+      "genreName": "japanese contemporary classical",
+      "positioning": {
+        "top": 20305,
+        "left": 370
+      },
+      "style": {
+        "color": "#249ca1",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/efeafae0c9c65b0f49b117f454d4f950f4b3e43e",
+        "title": "e.g. Toru Takemitsu \"Piano Pieces for Children: No. 2. Clouds\"",
+        "trackId": "0bfX5RnHIgT8QnPvzun98y"
+      },
+      "elementId": "item3127",
+      "href": "https://everynoise.com/engenremap-japanesecontemporaryclassical.html"
+    },
+    {
+      "genreName": "tzadik",
+      "positioning": {
+        "top": 18060,
+        "left": 521
+      },
+      "style": {
+        "color": "#4b8c84",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/506079c98361ec599da5216d6a77bc98a65826da",
+        "title": "e.g. Morton Feldman \"Rothko Chapel 5\"",
+        "trackId": "3ci95cJaK7fYZN3o9YBTXf"
+      },
+      "elementId": "item4387",
+      "href": "https://everynoise.com/engenremap-tzadik.html"
+    }
   ]
 }

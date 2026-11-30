@@ -15,10 +15,62 @@
   },
   "elementId": "item95",
   "href": "https://everynoise.com/artistprofile.html?id=1bshphZh29CbPD7uyWxxk3",
-  "id": "1bshphZh29CbPD7uyWxxk3",
+  "spotifyId": "1bshphZh29CbPD7uyWxxk3",
+  "itunesId": null,
   "genres": [
-    "vintagetango",
-    "orquestatipica",
-    "tangocancion"
+    {
+      "genreName": "vintage tango",
+      "positioning": {
+        "top": 20544,
+        "left": 961
+      },
+      "style": {
+        "color": "#4f934b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/82bb52b7004d5cd14f82564cea5fadf383670dbb",
+        "title": "e.g. Enrique Campos \"Una Emoción\"",
+        "trackId": "67XNoYO6rbBDXPPsngft1t"
+      },
+      "elementId": "item3013",
+      "href": "https://everynoise.com/engenremap-vintagetango.html"
+    },
+    {
+      "genreName": "orquesta tipica",
+      "positioning": {
+        "top": 20339,
+        "left": 998
+      },
+      "style": {
+        "color": "#4f9357",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b165d8ce96bc15837bf49b2e2a855cf273667b1f",
+        "title": "e.g. Francisco Lomuto y su Orquesta Típica \"Parque Patricios\"",
+        "trackId": "79gQIBGoAbbpoAfT2R5ckD"
+      },
+      "elementId": "item3397",
+      "href": "https://everynoise.com/engenremap-orquestatipica.html"
+    },
+    {
+      "genreName": "tango cancion",
+      "positioning": {
+        "top": 21011,
+        "left": 889
+      },
+      "style": {
+        "color": "#4d9621",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fc9a4565da4ff3ab9306a9ac36719b3bb4974062",
+        "title": "e.g. Lidia Borda \"Romance de barrio\"",
+        "trackId": "7xqxRNSEGMhdsVMmxLq36e"
+      },
+      "elementId": "item4269",
+      "href": "https://everynoise.com/engenremap-tangocancion.html"
+    }
   ]
 }

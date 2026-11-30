@@ -15,10 +15,62 @@
   },
   "elementId": "item187",
   "href": "https://everynoise.com/artistprofile.html?id=6xTV3ldIjgkkINpB7imYG1",
-  "id": "6xTV3ldIjgkkINpB7imYG1",
+  "spotifyId": "6xTV3ldIjgkkINpB7imYG1",
+  "itunesId": null,
   "genres": [
-    "contemporaryclassical",
-    "serialism",
-    "germancontemporaryclassical"
+    {
+      "genreName": "contemporary classical",
+      "positioning": {
+        "top": 21803,
+        "left": 329
+      },
+      "style": {
+        "color": "#1d9e96",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bffd59b41d8743374db2f2e44ca756d0ef02ce74",
+        "title": "e.g. Sofia Gubaidulina \"String Quartet No. 2\"",
+        "trackId": "0SmH4R3Crc2MjeKXZRWszq"
+      },
+      "elementId": "item1655",
+      "href": "https://everynoise.com/engenremap-contemporaryclassical.html"
+    },
+    {
+      "genreName": "serialism",
+      "positioning": {
+        "top": 21828,
+        "left": 366
+      },
+      "style": {
+        "color": "#1c9a67",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0c496980d420bd64a8e8f0b48011cedaa495f68d",
+        "title": "e.g. Luciano Berio \"6 Encores for Piano (1965): No. 3, Wasserklavier\"",
+        "trackId": "0RnF44RV45by9HTtZuttgl"
+      },
+      "elementId": "item4118",
+      "href": "https://everynoise.com/engenremap-serialism.html"
+    },
+    {
+      "genreName": "german contemporary classical",
+      "positioning": {
+        "top": 21097,
+        "left": 358
+      },
+      "style": {
+        "color": "#1e9166",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6fcb73302392d354224d8e5d200c8027c12debd6",
+        "title": "e.g. Helmut Lachenmann \"Lachenmann: Wiegenmusik\"",
+        "trackId": "4cKk4ZQSOcZU6A5yz8oAVd"
+      },
+      "elementId": "item5845",
+      "href": "https://everynoise.com/engenremap-germancontemporaryclassical.html"
+    }
   ]
 }

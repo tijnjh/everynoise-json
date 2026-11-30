@@ -15,9 +15,44 @@
   },
   "elementId": "item46",
   "href": "https://everynoise.com/artistprofile.html?id=26ib3Vuhrpl8LXfb5GGYCh",
-  "id": "26ib3Vuhrpl8LXfb5GGYCh",
+  "spotifyId": "26ib3Vuhrpl8LXfb5GGYCh",
+  "itunesId": null,
   "genres": [
-    "canadianpunk",
-    "orgcore"
+    {
+      "genreName": "canadian punk",
+      "positioning": {
+        "top": 7063,
+        "left": 258
+      },
+      "style": {
+        "color": "#e3501d",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/885da2d988f70504fd9b275a721bb81f6d8fc60c",
+        "title": "e.g. The Flatliners \"Fred's Got Slacks\"",
+        "trackId": "5GPrVZItFl0cxKNeRPDcPp"
+      },
+      "elementId": "item781",
+      "href": "https://everynoise.com/engenremap-canadianpunk.html"
+    },
+    {
+      "genreName": "orgcore",
+      "positioning": {
+        "top": 8432,
+        "left": 285
+      },
+      "style": {
+        "color": "#e05319",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/22a1709b599d9f96fe27cc9aaa9696de8cdef7f0",
+        "title": "e.g. American Steel \"Hurtlin'\"",
+        "trackId": "5cI6WyRCDItkzHGn5WOZn8"
+      },
+      "elementId": "item1914",
+      "href": "https://everynoise.com/engenremap-orgcore.html"
+    }
   ]
 }

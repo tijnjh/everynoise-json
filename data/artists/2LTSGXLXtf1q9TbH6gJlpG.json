@@ -15,9 +15,44 @@
   },
   "elementId": "item84",
   "href": "https://everynoise.com/artistprofile.html?id=2LTSGXLXtf1q9TbH6gJlpG",
-  "id": "2LTSGXLXtf1q9TbH6gJlpG",
+  "spotifyId": "2LTSGXLXtf1q9TbH6gJlpG",
+  "itunesId": null,
   "genres": [
-    "classicnorwegianpop",
-    "violin"
+    {
+      "genreName": "classic norwegian pop",
+      "positioning": {
+        "top": 13884,
+        "left": 689
+      },
+      "style": {
+        "color": "#779309",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/27c77620bd0c56c0d467710a7164f990761fe6f7",
+        "title": "e.g. Anita Skorgan \"Jeg Vil Bygge Meg En Gård\"",
+        "trackId": "0265r9LqyHSRicBonasjlz"
+      },
+      "elementId": "item1944",
+      "href": "https://everynoise.com/engenremap-classicnorwegianpop.html"
+    },
+    {
+      "genreName": "violin",
+      "positioning": {
+        "top": 21510,
+        "left": 454
+      },
+      "style": {
+        "color": "#2ca363",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/29722009ef611d4fb885af65acbff4a6a885ea90",
+        "title": "e.g. Pinchas Zukerman \"Adagio in E Major, K. 261\"",
+        "trackId": "2vBuaUzWANdghLfM1nF0Yw"
+      },
+      "elementId": "item3819",
+      "href": "https://everynoise.com/engenremap-violin.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item147",
   "href": "https://everynoise.com/artistprofile.html?id=4sWq4Z0mq3hTbgkUOqeMCW",
-  "id": "4sWq4Z0mq3hTbgkUOqeMCW",
+  "spotifyId": "4sWq4Z0mq3hTbgkUOqeMCW",
+  "itunesId": 3435941,
   "genres": [
-    "heartlandrock",
-    "pittsburghrock"
+    {
+      "genreName": "heartland rock",
+      "positioning": {
+        "top": 11956,
+        "left": 540
+      },
+      "style": {
+        "color": "#a17a10",
+        "fontSize": "114%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b03b592db51b8b06e0b04b538630912849195a14",
+        "title": "e.g. John Mellencamp \"Jack & Diane\"",
+        "trackId": "43btz2xjMKpcmjkuRsvxyg"
+      },
+      "elementId": "item73",
+      "href": "https://everynoise.com/engenremap-heartlandrock.html"
+    },
+    {
+      "genreName": "pittsburgh rock",
+      "positioning": {
+        "top": 9094,
+        "left": 410
+      },
+      "style": {
+        "color": "#b6731a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/673c4f031b54b96d15023d5af17df24e0b1bf220",
+        "title": "e.g. Rusted Root \"Send Me On My Way\"",
+        "trackId": "6XK6Zw6JkFsHXzAcMWNiIr"
+      },
+      "elementId": "item3231",
+      "href": "https://everynoise.com/engenremap-pittsburghrock.html"
+    }
   ]
 }

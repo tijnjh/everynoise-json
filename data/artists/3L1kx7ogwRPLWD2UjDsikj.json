@@ -15,9 +15,44 @@
   },
   "elementId": "item119",
   "href": "https://everynoise.com/artistprofile.html?id=3L1kx7ogwRPLWD2UjDsikj",
-  "id": "3L1kx7ogwRPLWD2UjDsikj",
+  "spotifyId": "3L1kx7ogwRPLWD2UjDsikj",
+  "itunesId": null,
   "genres": [
-    "stonerrock",
-    "deepmelodichardrock"
+    {
+      "genreName": "stoner rock",
+      "positioning": {
+        "top": 11234,
+        "left": 247
+      },
+      "style": {
+        "color": "#c56757",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c20f76f2f8f4b4505c092018e7bdb1669df4f205",
+        "title": "e.g. Orange Goblin \"Scorpionica\"",
+        "trackId": "0ff6bZqSzawPPiRMOfQWzu"
+      },
+      "elementId": "item596",
+      "href": "https://everynoise.com/engenremap-stonerrock.html"
+    },
+    {
+      "genreName": "deep melodic hard rock",
+      "positioning": {
+        "top": 6952,
+        "left": 260
+      },
+      "style": {
+        "color": "#d96117",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/de61fd967c34560c0c8414ffdd963fa9aa52dc3e",
+        "title": "e.g. Electric Mary \"Let Me Out\"",
+        "trackId": "0nC1xjsY8SBWL5qwA4pOnh"
+      },
+      "elementId": "item4361",
+      "href": "https://everynoise.com/engenremap-deepmelodichardrock.html"
+    }
   ]
 }

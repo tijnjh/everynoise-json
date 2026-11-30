@@ -15,9 +15,44 @@
   },
   "elementId": "item92",
   "href": "https://everynoise.com/artistprofile.html?id=7Fe16ZP56wzf3sq6T24uPa",
-  "id": "7Fe16ZP56wzf3sq6T24uPa",
+  "spotifyId": "7Fe16ZP56wzf3sq6T24uPa",
+  "itunesId": null,
   "genres": [
-    "blackgaze",
-    "ukrainianmetal"
+    {
+      "genreName": "blackgaze",
+      "positioning": {
+        "top": 9884,
+        "left": 87
+      },
+      "style": {
+        "color": "#b4609f",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/851b3485a1f3ddb46ceb671d86724ed35eaeee58",
+        "title": "e.g. Heretoir \"Golden Dust\"",
+        "trackId": "4nVuebCW2HxCAmTEpBSapc"
+      },
+      "elementId": "item2493",
+      "href": "https://everynoise.com/engenremap-blackgaze.html"
+    },
+    {
+      "genreName": "ukrainian metal",
+      "positioning": {
+        "top": 6407,
+        "left": 190
+      },
+      "style": {
+        "color": "#d35e63",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d501a45bdee6e17f824c3a04c38b0a508fa44e3f",
+        "title": "e.g. Khors \"My Cossack Way\"",
+        "trackId": "5reDt7BnskO7ni7ERCPbfr"
+      },
+      "elementId": "item4536",
+      "href": "https://everynoise.com/engenremap-ukrainianmetal.html"
+    }
   ]
 }

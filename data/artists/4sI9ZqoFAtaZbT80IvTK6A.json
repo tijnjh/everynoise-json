@@ -15,9 +15,44 @@
   },
   "elementId": "item31",
   "href": "https://everynoise.com/artistprofile.html?id=4sI9ZqoFAtaZbT80IvTK6A",
-  "id": "4sI9ZqoFAtaZbT80IvTK6A",
+  "spotifyId": "4sI9ZqoFAtaZbT80IvTK6A",
+  "itunesId": null,
   "genres": [
-    "minimaldnb",
-    "japaneseexperimental"
+    {
+      "genreName": "minimal dnb",
+      "positioning": {
+        "top": 3013,
+        "left": 1005
+      },
+      "style": {
+        "color": "#ac8cbc",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/af4498a5fd855ad76651c6d696c9bc3bd19248ab",
+        "title": "e.g. dBridge \"True Romance\"",
+        "trackId": "7cytZA2D0YE1Avedq1SwHI"
+      },
+      "elementId": "item4083",
+      "href": "https://everynoise.com/engenremap-minimaldnb.html"
+    },
+    {
+      "genreName": "japanese experimental",
+      "positioning": {
+        "top": 12597,
+        "left": 739
+      },
+      "style": {
+        "color": "#7c8087",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c5ccdf2ccb71ce68255088a4ef98dbc836bf9c1b",
+        "title": "e.g. Yasuaki Shimizu \"Seiko 2\"",
+        "trackId": "7vRbhipDnha1XKNlsEeIVr"
+      },
+      "elementId": "item4160",
+      "href": "https://everynoise.com/engenremap-japaneseexperimental.html"
+    }
   ]
 }

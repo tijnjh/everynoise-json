@@ -15,9 +15,44 @@
   },
   "elementId": "item30",
   "href": "https://everynoise.com/artistprofile.html?id=3XPgf3DLgtAfsc6IL8Ikui",
-  "id": "3XPgf3DLgtAfsc6IL8Ikui",
+  "spotifyId": "3XPgf3DLgtAfsc6IL8Ikui",
+  "itunesId": null,
   "genres": [
-    "deepmetalcore",
-    "portuguesemetal"
+    {
+      "genreName": "deep metalcore",
+      "positioning": {
+        "top": 3924,
+        "left": 227
+      },
+      "style": {
+        "color": "#e1572c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c96ecf803d5d07dc26ccc459f4287cae8133b32c",
+        "title": "e.g. Wake Up Hate \"I Just Don't Love You Anymore\"",
+        "trackId": "4pRbnsND1rDBXJk6lFLMne"
+      },
+      "elementId": "item4159",
+      "href": "https://everynoise.com/engenremap-deepmetalcore.html"
+    },
+    {
+      "genreName": "portuguese metal",
+      "positioning": {
+        "top": 6333,
+        "left": 205
+      },
+      "style": {
+        "color": "#d85568",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6fd133934145538ad8fafc8d6addfbc22d874fde",
+        "title": "e.g. Revolution Within \"Pure Hate\"",
+        "trackId": "1rlR9pbJQSRcRVpGnVHDhk"
+      },
+      "elementId": "item4368",
+      "href": "https://everynoise.com/engenremap-portuguesemetal.html"
+    }
   ]
 }

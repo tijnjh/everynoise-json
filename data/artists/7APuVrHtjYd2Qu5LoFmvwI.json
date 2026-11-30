@@ -15,10 +15,62 @@
   },
   "elementId": "item160",
   "href": "https://everynoise.com/artistprofile.html?id=7APuVrHtjYd2Qu5LoFmvwI",
-  "id": "7APuVrHtjYd2Qu5LoFmvwI",
+  "spotifyId": "7APuVrHtjYd2Qu5LoFmvwI",
+  "itunesId": 14628556,
   "genres": [
-    "popflamenco",
-    "flamenco",
-    "canteflamenco"
+    {
+      "genreName": "pop flamenco",
+      "positioning": {
+        "top": 9955,
+        "left": 849
+      },
+      "style": {
+        "color": "#ac8408",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d477cfb6ce33eceb5e1c983e54fcab072f8b1eb5",
+        "title": "e.g. Decai \"En Una Calita\"",
+        "trackId": "42WqMWzEVa0BKYezO9IBHD"
+      },
+      "elementId": "item362",
+      "href": "https://everynoise.com/engenremap-popflamenco.html"
+    },
+    {
+      "genreName": "flamenco",
+      "positioning": {
+        "top": 17943,
+        "left": 903
+      },
+      "style": {
+        "color": "#728e3c",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1382df50fe37718efcf86f910f979c4ab4aac15a",
+        "title": "e.g. Juan Habichuela \"Dale Al Aire (Bularias)\"",
+        "trackId": "3c2iJQotc6cmwPI97qNj2N"
+      },
+      "elementId": "item1177",
+      "href": "https://everynoise.com/engenremap-flamenco.html"
+    },
+    {
+      "genreName": "cante flamenco",
+      "positioning": {
+        "top": 19416,
+        "left": 851
+      },
+      "style": {
+        "color": "#5f931d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5d50ff0c6efc73ad156a7c800b0bb5c9ba5ccd08",
+        "title": "e.g. El Chocolate \"No Quitarme la Botella - Fandango\"",
+        "trackId": "2pC1Ke7EdiZUm5A7gB8DzH"
+      },
+      "elementId": "item2050",
+      "href": "https://everynoise.com/engenremap-canteflamenco.html"
+    }
   ]
 }

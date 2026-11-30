@@ -15,10 +15,62 @@
   },
   "elementId": "item129",
   "href": "https://everynoise.com/artistprofile.html?id=5fJqKIhjv3fatslXWyKysG",
-  "id": "5fJqKIhjv3fatslXWyKysG",
+  "spotifyId": "5fJqKIhjv3fatslXWyKysG",
+  "itunesId": 81747352,
   "genres": [
-    "traditionalblues",
-    "deltablues",
-    "prewarblues"
+    {
+      "genreName": "traditional blues",
+      "positioning": {
+        "top": 18815,
+        "left": 1032
+      },
+      "style": {
+        "color": "#628823",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1ef7d8ce578d449dd20f111e5cbd1c82cb93aaaa",
+        "title": "e.g. Blind Lemon Jefferson \"Match Box Blues\"",
+        "trackId": "1c676ThK6tHWNmCZw4yWGN"
+      },
+      "elementId": "item933",
+      "href": "https://everynoise.com/engenremap-traditionalblues.html"
+    },
+    {
+      "genreName": "delta blues",
+      "positioning": {
+        "top": 19988,
+        "left": 1101
+      },
+      "style": {
+        "color": "#588b24",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c7e9c2b8859fc6eacda3e9346dbc6f3d07130c3f",
+        "title": "e.g. Big Joe Williams \"Baby Please Don't Go\"",
+        "trackId": "1vjHFgIdNuLXojpkzysoV8"
+      },
+      "elementId": "item2208",
+      "href": "https://everynoise.com/engenremap-deltablues.html"
+    },
+    {
+      "genreName": "pre-war blues",
+      "positioning": {
+        "top": 21975,
+        "left": 1170
+      },
+      "style": {
+        "color": "#389b2a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/517f33f1da6529d5ff33e7d555c779675afd6023",
+        "title": "e.g. Robert Johnson \"Cross Road Blues\"",
+        "trackId": "1TrGdXSgiBm8W68D2K1COG"
+      },
+      "elementId": "item4644",
+      "href": "https://everynoise.com/engenremap-prewarblues.html"
+    }
   ]
 }

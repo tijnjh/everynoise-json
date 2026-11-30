@@ -15,9 +15,44 @@
   },
   "elementId": "item43",
   "href": "https://everynoise.com/artistprofile.html?id=4z6FshDl8yeHQSpFWdgN32",
-  "id": "4z6FshDl8yeHQSpFWdgN32",
+  "spotifyId": "4z6FshDl8yeHQSpFWdgN32",
+  "itunesId": null,
   "genres": [
-    "floathouse",
-    "lofihouse"
+    {
+      "genreName": "float house",
+      "positioning": {
+        "top": 1768,
+        "left": 1148
+      },
+      "style": {
+        "color": "#ab8ebd",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/aee38fd9392fa212568de86985c235b28dc6e4e0",
+        "title": "e.g. Lauer \"Make It Stay (Gerd Janson Remix)\"",
+        "trackId": "3CDcPx2e1fWeZpLMmkMCdf"
+      },
+      "elementId": "item957",
+      "href": "https://everynoise.com/engenremap-floathouse.html"
+    },
+    {
+      "genreName": "lo-fi house",
+      "positioning": {
+        "top": 2703,
+        "left": 1139
+      },
+      "style": {
+        "color": "#ad89b2",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e43cfca7ec58ad359bb1e8d4caa8a9e4a522a784",
+        "title": "e.g. Route 8 \"Relaxed\"",
+        "trackId": "3WeBHZ8z5YVdyDojUAARjs"
+      },
+      "elementId": "item1552",
+      "href": "https://everynoise.com/engenremap-lofihouse.html"
+    }
   ]
 }

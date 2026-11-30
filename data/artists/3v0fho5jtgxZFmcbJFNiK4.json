@@ -15,9 +15,44 @@
   },
   "elementId": "item38",
   "href": "https://everynoise.com/artistprofile.html?id=3v0fho5jtgxZFmcbJFNiK4",
-  "id": "3v0fho5jtgxZFmcbJFNiK4",
+  "spotifyId": "3v0fho5jtgxZFmcbJFNiK4",
+  "itunesId": null,
   "genres": [
-    "jazztronica",
-    "electrojazz"
+    {
+      "genreName": "jazztronica",
+      "positioning": {
+        "top": 5705,
+        "left": 895
+      },
+      "style": {
+        "color": "#a2877f",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/75bffc08ffdcab989bf6dd535cd8d20d20b01153",
+        "title": "e.g. Fila Brazillia \"A Zed And Two L's\"",
+        "trackId": "0zaNoKovmrdck2PeLdGpeQ"
+      },
+      "elementId": "item1091",
+      "href": "https://everynoise.com/engenremap-jazztronica.html"
+    },
+    {
+      "genreName": "electro jazz",
+      "positioning": {
+        "top": 4670,
+        "left": 971
+      },
+      "style": {
+        "color": "#9c8d78",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d517c7a72e3ba070bc74af01b7df30305f0ca3b3",
+        "title": "e.g. Michael Robinson \"The Bonny Light Horseman\"",
+        "trackId": "42RwmNjC12ZIadqRQJHQcG"
+      },
+      "elementId": "item1776",
+      "href": "https://everynoise.com/engenremap-electrojazz.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item6",
   "href": "https://everynoise.com/artistprofile.html?id=3HvDJH01baTm3p6Wcqh7x7",
-  "id": "3HvDJH01baTm3p6Wcqh7x7",
+  "spotifyId": "3HvDJH01baTm3p6Wcqh7x7",
+  "itunesId": null,
   "genres": [
-    "jambient",
-    "japanesepiano"
+    {
+      "genreName": "j-ambient",
+      "positioning": {
+        "top": 16014,
+        "left": 441
+      },
+      "style": {
+        "color": "#5498b1",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d6700c89578179c6744d9a16f4e45f5a7aab1495",
+        "title": "e.g. Daisuke Miyatani \"Memories of Furniture\"",
+        "trackId": "4rMUYNfP8tZGSr9oojyhGA"
+      },
+      "elementId": "item1850",
+      "href": "https://everynoise.com/engenremap-jambient.html"
+    },
+    {
+      "genreName": "japanese piano",
+      "positioning": {
+        "top": 19645,
+        "left": 519
+      },
+      "style": {
+        "color": "#2fa3c3",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/eee229c7d6efb7b40af432c886b827319b30ecb6",
+        "title": "e.g. Itoko Toma \"Erica\"",
+        "trackId": "4PYHW0oWq4kLX0XtCcizUR"
+      },
+      "elementId": "item2140",
+      "href": "https://everynoise.com/engenremap-japanesepiano.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item107",
   "href": "https://everynoise.com/artistprofile.html?id=3RYJ6sXPEo3RKoOWcQveMJ",
-  "id": "3RYJ6sXPEo3RKoOWcQveMJ",
+  "spotifyId": "3RYJ6sXPEo3RKoOWcQveMJ",
+  "itunesId": null,
   "genres": [
-    "swedishmelodeath",
-    "nordicfolkmetal"
+    {
+      "genreName": "swedish melodeath",
+      "positioning": {
+        "top": 5839,
+        "left": 158
+      },
+      "style": {
+        "color": "#e9475b",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/958dafa4ee8ad60485dc39b2726ac760b23ae850",
+        "title": "e.g. Nightrage \"Affliction\"",
+        "trackId": "4qYZqA8jZ9etOfvxgawV5D"
+      },
+      "elementId": "item1250",
+      "href": "https://everynoise.com/engenremap-swedishmelodeath.html"
+    },
+    {
+      "genreName": "nordic folk metal",
+      "positioning": {
+        "top": 5480,
+        "left": 198
+      },
+      "style": {
+        "color": "#d16244",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/91e7e3c08f67fa241f0f3e4159f95b65fe402e92",
+        "title": "e.g. Svartsot \"Gravollet\"",
+        "trackId": "2z1DQunZDMvEpdjMXqKRLp"
+      },
+      "elementId": "item2760",
+      "href": "https://everynoise.com/engenremap-nordicfolkmetal.html"
+    }
   ]
 }

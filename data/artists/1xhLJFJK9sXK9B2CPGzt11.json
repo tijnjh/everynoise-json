@@ -15,10 +15,62 @@
   },
   "elementId": "item13",
   "href": "https://everynoise.com/artistprofile.html?id=1xhLJFJK9sXK9B2CPGzt11",
-  "id": "1xhLJFJK9sXK9B2CPGzt11",
+  "spotifyId": "1xhLJFJK9sXK9B2CPGzt11",
+  "itunesId": null,
   "genres": [
-    "electro",
-    "miamibass",
-    "bassmusic"
+    {
+      "genreName": "electro",
+      "positioning": {
+        "top": 1675,
+        "left": 1148
+      },
+      "style": {
+        "color": "#b3848e",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e4aaaf3d8d6cad43b4853cab188385662aff64be",
+        "title": "e.g. The Egyptian Lover \"Egypt Egypt\"",
+        "trackId": "6noajkkuZkla4d8E6sYUiY"
+      },
+      "elementId": "item589",
+      "href": "https://everynoise.com/engenremap-electro.html"
+    },
+    {
+      "genreName": "miami bass",
+      "positioning": {
+        "top": 1826,
+        "left": 1237
+      },
+      "style": {
+        "color": "#a3813a",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c331b0b66235aefe8c673d7caba8643b43b912e6",
+        "title": "e.g. 69 Boyz \"Tootsee Roll (Dance Version)\"",
+        "trackId": "0SAIjVOwxVnO1l9HGvLuOU"
+      },
+      "elementId": "item1836",
+      "href": "https://everynoise.com/engenremap-miamibass.html"
+    },
+    {
+      "genreName": "bass music",
+      "positioning": {
+        "top": 1552,
+        "left": 1148
+      },
+      "style": {
+        "color": "#94978f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2e92406fbe28af7112052daff8b1743341122442",
+        "title": "e.g. Bass Cube \"Planet Bass 93\"",
+        "trackId": "4HfW6NYCrbeiK61C78sZZ4"
+      },
+      "elementId": "item3179",
+      "href": "https://everynoise.com/engenremap-bassmusic.html"
+    }
   ]
 }

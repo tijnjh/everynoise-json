@@ -15,10 +15,62 @@
   },
   "elementId": "item73",
   "href": "https://everynoise.com/artistprofile.html?id=5PC4Z8U0jo7FWPQZ4ybHIy",
-  "id": "5PC4Z8U0jo7FWPQZ4ybHIy",
+  "spotifyId": "5PC4Z8U0jo7FWPQZ4ybHIy",
+  "itunesId": null,
   "genres": [
-    "latvianrock",
-    "latvianmetal",
-    "balticblackmetal"
+    {
+      "genreName": "latvian rock",
+      "positioning": {
+        "top": 5386,
+        "left": 540
+      },
+      "style": {
+        "color": "#b17c27",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8ba8302a806fbc61490e95e85b8cec6881b786ee",
+        "title": "e.g. Oranžās Brīvdienas \"Debesis vaļā\"",
+        "trackId": "4BrmtfPeWg89JOuhW51gEi"
+      },
+      "elementId": "item4687",
+      "href": "https://everynoise.com/engenremap-latvianrock.html"
+    },
+    {
+      "genreName": "latvian metal",
+      "positioning": {
+        "top": 5377,
+        "left": 210
+      },
+      "style": {
+        "color": "#d75a54",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1ea1fdd88548bc423896324ef7b76340662fe81c",
+        "title": "e.g. DARRVA \"Rīts\"",
+        "trackId": "5ZdKbq87C6HZjC5b8moc0d"
+      },
+      "elementId": "item5995",
+      "href": "https://everynoise.com/engenremap-latvianmetal.html"
+    },
+    {
+      "genreName": "baltic black metal",
+      "positioning": {
+        "top": 9242,
+        "left": 99
+      },
+      "style": {
+        "color": "#d14a78",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6ce81c2ef0550f2f5538d42918f85273058ed88d",
+        "title": "e.g. Dissimulation \"Sliundra\"",
+        "trackId": "614zrm7PddzlnQfgtGuyMR"
+      },
+      "elementId": "item6036",
+      "href": "https://everynoise.com/engenremap-balticblackmetal.html"
+    }
   ]
 }

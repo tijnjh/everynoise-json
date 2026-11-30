@@ -15,9 +15,44 @@
   },
   "elementId": "item106",
   "href": "https://everynoise.com/artistprofile.html?id=7cZzJwbdQHC1fJFXqYBAwp",
-  "id": "7cZzJwbdQHC1fJFXqYBAwp",
+  "spotifyId": "7cZzJwbdQHC1fJFXqYBAwp",
+  "itunesId": null,
   "genres": [
-    "fingerstyle",
-    "hamptonroadsindie"
+    {
+      "genreName": "fingerstyle",
+      "positioning": {
+        "top": 18030,
+        "left": 969
+      },
+      "style": {
+        "color": "#4fa6b4",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8d6750f7a93ebc556cd183b1c71c799cc2ecd6b4",
+        "title": "e.g. Isato Nakagawa \"Sky Scraper\"",
+        "trackId": "7hmfnWD66xxYHXyhG5QyXN"
+      },
+      "elementId": "item2290",
+      "href": "https://everynoise.com/engenremap-fingerstyle.html"
+    },
+    {
+      "genreName": "hampton roads indie",
+      "positioning": {
+        "top": 10036,
+        "left": 435
+      },
+      "style": {
+        "color": "#a78227",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5cb0ec22f721160c15672f56a4f368dac5abfa64",
+        "title": "e.g. Demons \"Holy (My Body, Broken for You)\"",
+        "trackId": "2CXrnC2CwR34emwzzDqtHG"
+      },
+      "elementId": "item4846",
+      "href": "https://everynoise.com/engenremap-hamptonroadsindie.html"
+    }
   ]
 }

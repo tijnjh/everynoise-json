@@ -15,9 +15,44 @@
   },
   "elementId": "item168",
   "href": "https://everynoise.com/artistprofile.html?id=0SCe0foq4ScYNOQJJVPAjQ",
-  "id": "0SCe0foq4ScYNOQJJVPAjQ",
+  "spotifyId": "0SCe0foq4ScYNOQJJVPAjQ",
+  "itunesId": null,
   "genres": [
-    "ranchera",
-    "musicatabasquena"
+    {
+      "genreName": "ranchera",
+      "positioning": {
+        "top": 14637,
+        "left": 834
+      },
+      "style": {
+        "color": "#769507",
+        "fontSize": "115%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c854bfb4703a1edc834234811c4d89119b6ae116",
+        "title": "e.g. Lucha Villa \"No Discutamos\"",
+        "trackId": "1kEWmwBPNkG1LtMb1H0xtZ"
+      },
+      "elementId": "item60",
+      "href": "https://everynoise.com/engenremap-ranchera.html"
+    },
+    {
+      "genreName": "musica tabasquena",
+      "positioning": {
+        "top": 8470,
+        "left": 1175
+      },
+      "style": {
+        "color": "#af850e",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b73981bbcd7e6b1e11c537d6b6025ad426daaecd",
+        "title": "e.g. Karmito Jr.Y Los Supremos \"El Atractivo\"",
+        "trackId": "4mxGz0wMuiGYD496bAesJv"
+      },
+      "elementId": "item3001",
+      "href": "https://everynoise.com/engenremap-musicatabasquena.html"
+    }
   ]
 }

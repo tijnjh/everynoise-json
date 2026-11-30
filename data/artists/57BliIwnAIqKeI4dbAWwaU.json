@@ -15,9 +15,44 @@
   },
   "elementId": "item8",
   "href": "https://everynoise.com/artistprofile.html?id=57BliIwnAIqKeI4dbAWwaU",
-  "id": "57BliIwnAIqKeI4dbAWwaU",
+  "spotifyId": "57BliIwnAIqKeI4dbAWwaU",
+  "itunesId": null,
   "genres": [
-    "ambientidm",
-    "spaceambient"
+    {
+      "genreName": "ambient idm",
+      "positioning": {
+        "top": 8162,
+        "left": 633
+      },
+      "style": {
+        "color": "#8792ba",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/81b01e92c421a365b3e8f9c9c44155814dd4b770",
+        "title": "e.g. Melorman \"Hands of Time\"",
+        "trackId": "0sqYMUn9OwDgBmvpCxIj8c"
+      },
+      "elementId": "item2600",
+      "href": "https://everynoise.com/engenremap-ambientidm.html"
+    },
+    {
+      "genreName": "space ambient",
+      "positioning": {
+        "top": 11417,
+        "left": 312
+      },
+      "style": {
+        "color": "#6f9ad0",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f73ebdaee2bea1260a47787d62fe9ea7ab4b530a",
+        "title": "e.g. Germind \"Tapio\"",
+        "trackId": "2zTpgep6FhqYrDCNEZixmQ"
+      },
+      "elementId": "item2694",
+      "href": "https://everynoise.com/engenremap-spaceambient.html"
+    }
   ]
 }

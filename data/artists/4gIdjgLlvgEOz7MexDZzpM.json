@@ -15,10 +15,62 @@
   },
   "elementId": "item17",
   "href": "https://everynoise.com/artistprofile.html?id=4gIdjgLlvgEOz7MexDZzpM",
-  "id": "4gIdjgLlvgEOz7MexDZzpM",
+  "spotifyId": "4gIdjgLlvgEOz7MexDZzpM",
+  "itunesId": null,
   "genres": [
-    "glamrock",
-    "bluesrock",
-    "britishblues"
+    {
+      "genreName": "glam rock",
+      "positioning": {
+        "top": 11355,
+        "left": 528
+      },
+      "style": {
+        "color": "#ac711a",
+        "fontSize": "111%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/140ac147a161594b2af013c36f29ee52495df989",
+        "title": "e.g. T. Rex \"Get It On\"",
+        "trackId": "0LoQuiekvzqx7n8flgEKzF"
+      },
+      "elementId": "item133",
+      "href": "https://everynoise.com/engenremap-glamrock.html"
+    },
+    {
+      "genreName": "blues rock",
+      "positioning": {
+        "top": 14688,
+        "left": 781
+      },
+      "style": {
+        "color": "#957723",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8563d016ae70ed290ba446194adbe39f0cbf3cdb",
+        "title": "e.g. Derek & The Dominos \"Layla\"",
+        "trackId": "2kkvB3RNRzwjFdGhaUA0tz"
+      },
+      "elementId": "item209",
+      "href": "https://everynoise.com/engenremap-bluesrock.html"
+    },
+    {
+      "genreName": "british blues",
+      "positioning": {
+        "top": 12154,
+        "left": 586
+      },
+      "style": {
+        "color": "#a27824",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7158555616ff08c18b474500d258817bde01c08b",
+        "title": "e.g. Savoy Brown \"Hellbound Train\"",
+        "trackId": "3IPpgcViKQ2E81XgMnT3yw"
+      },
+      "elementId": "item795",
+      "href": "https://everynoise.com/engenremap-britishblues.html"
+    }
   ]
 }

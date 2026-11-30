@@ -15,9 +15,44 @@
   },
   "elementId": "item181",
   "href": "https://everynoise.com/artistprofile.html?id=7nnIPmXBiFdrHlUHn6S8Mi",
-  "id": "7nnIPmXBiFdrHlUHn6S8Mi",
+  "spotifyId": "7nnIPmXBiFdrHlUHn6S8Mi",
+  "itunesId": null,
   "genres": [
-    "classicalpiano",
-    "australianclassicalpiano"
+    {
+      "genreName": "classical piano",
+      "positioning": {
+        "top": 22297,
+        "left": 515
+      },
+      "style": {
+        "color": "#20a2d5",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/83e86903458eda0bd082214175d2bb75ceffdc64",
+        "title": "e.g. Arcadi Volodos \"Sechs Klavierstücke, Op. 118: II. Intermezzo in A Major\"",
+        "trackId": "1Oo7XEqkrwifJn17aA0ocF"
+      },
+      "elementId": "item2471",
+      "href": "https://everynoise.com/engenremap-classicalpiano.html"
+    },
+    {
+      "genreName": "australian classical piano",
+      "positioning": {
+        "top": 21852,
+        "left": 517
+      },
+      "style": {
+        "color": "#1ca3ba",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c2a5e2552c767f04250325c53699ffea80064592",
+        "title": "e.g. Elena Kats-Chernin \"Lullaby for Nick\"",
+        "trackId": "3sSGalPwfFt0XiNnYx7fBB"
+      },
+      "elementId": "item5275",
+      "href": "https://everynoise.com/engenremap-australianclassicalpiano.html"
+    }
   ]
 }

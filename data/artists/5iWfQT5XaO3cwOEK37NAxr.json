@@ -15,9 +15,44 @@
   },
   "elementId": "item73",
   "href": "https://everynoise.com/artistprofile.html?id=5iWfQT5XaO3cwOEK37NAxr",
-  "id": "5iWfQT5XaO3cwOEK37NAxr",
+  "spotifyId": "5iWfQT5XaO3cwOEK37NAxr",
+  "itunesId": null,
   "genres": [
-    "instrumentalgrime",
-    "russiangrime"
+    {
+      "genreName": "instrumental grime",
+      "positioning": {
+        "top": 3485,
+        "left": 1066
+      },
+      "style": {
+        "color": "#b3885c",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4739904c53410b4c740000d06878e7d22b43d60f",
+        "title": "e.g. Trends \"Nocturnal\"",
+        "trackId": "4b8reI6rIBecbxJU0lMVTH"
+      },
+      "elementId": "item1464",
+      "href": "https://everynoise.com/engenremap-instrumentalgrime.html"
+    },
+    {
+      "genreName": "russian grime",
+      "positioning": {
+        "top": 8804,
+        "left": 1009
+      },
+      "style": {
+        "color": "#b7870c",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bf51646405a3695aeb1b98ad6ea3a45d00784d08",
+        "title": "e.g. диктатор uav \"Бронепоезд\"",
+        "trackId": "6gEizgxtZuh3zLOORx4r2T"
+      },
+      "elementId": "item1624",
+      "href": "https://everynoise.com/engenremap-russiangrime.html"
+    }
   ]
 }

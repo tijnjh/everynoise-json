@@ -15,9 +15,44 @@
   },
   "elementId": "item6",
   "href": "https://everynoise.com/artistprofile.html?id=4DWnSG0RYPAds8EIKY26q3",
-  "id": "4DWnSG0RYPAds8EIKY26q3",
+  "spotifyId": "4DWnSG0RYPAds8EIKY26q3",
+  "itunesId": null,
   "genres": [
-    "cyberpunk",
-    "futurerock"
+    {
+      "genreName": "cyberpunk",
+      "positioning": {
+        "top": 3828,
+        "left": 447
+      },
+      "style": {
+        "color": "#b87788",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c580b6ee1692073de238ff753c2cb81fe23b2ea6",
+        "title": "e.g. Street Cleaner \"Nightlife\"",
+        "trackId": "3eOnpUxxM5FjSETY4fWXhd"
+      },
+      "elementId": "item1125",
+      "href": "https://everynoise.com/engenremap-cyberpunk.html"
+    },
+    {
+      "genreName": "future rock",
+      "positioning": {
+        "top": 2482,
+        "left": 390
+      },
+      "style": {
+        "color": "#d97065",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/34ea920800494cea6df2dbcda64aab915e53b749",
+        "title": "e.g. Circle of Dust \"Contagion\"",
+        "trackId": "6LMjSt9vwT4Q827avd4y8E"
+      },
+      "elementId": "item1728",
+      "href": "https://everynoise.com/engenremap-futurerock.html"
+    }
   ]
 }

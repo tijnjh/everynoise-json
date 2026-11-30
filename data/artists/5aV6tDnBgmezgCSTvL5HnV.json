@@ -15,9 +15,44 @@
   },
   "elementId": "item58",
   "href": "https://everynoise.com/artistprofile.html?id=5aV6tDnBgmezgCSTvL5HnV",
-  "id": "5aV6tDnBgmezgCSTvL5HnV",
+  "spotifyId": "5aV6tDnBgmezgCSTvL5HnV",
+  "itunesId": 41474542,
   "genres": [
-    "bluegrass",
-    "banjo"
+    {
+      "genreName": "bluegrass",
+      "positioning": {
+        "top": 15287,
+        "left": 834
+      },
+      "style": {
+        "color": "#729527",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c6aebdc93af4e622c9fac485c9ee4a4640c3ad40",
+        "title": "e.g. Del McCoury \"High On A Mountain\"",
+        "trackId": "2irrKhyx2kbg7BsWnpy4Jg"
+      },
+      "elementId": "item1487",
+      "href": "https://everynoise.com/engenremap-bluegrass.html"
+    },
+    {
+      "genreName": "banjo",
+      "positioning": {
+        "top": 16318,
+        "left": 885
+      },
+      "style": {
+        "color": "#709231",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7dc20a1799c5603653180febde3b68c49a1104e2",
+        "title": "e.g. J.D. Crowe & The New South \"Old Home Place\"",
+        "trackId": "4JQYyvk9dOqYNTyBzUoPxU"
+      },
+      "elementId": "item1851",
+      "href": "https://everynoise.com/engenremap-banjo.html"
+    }
   ]
 }

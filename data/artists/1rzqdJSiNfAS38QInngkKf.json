@@ -15,10 +15,62 @@
   },
   "elementId": "item31",
   "href": "https://everynoise.com/artistprofile.html?id=1rzqdJSiNfAS38QInngkKf",
-  "id": "1rzqdJSiNfAS38QInngkKf",
+  "spotifyId": "1rzqdJSiNfAS38QInngkKf",
+  "itunesId": null,
   "genres": [
-    "celticmetal",
-    "czechmetal",
-    "deepfolkmetal"
+    {
+      "genreName": "celtic metal",
+      "positioning": {
+        "top": 7445,
+        "left": 203
+      },
+      "style": {
+        "color": "#ca692d",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/93a24cafadad8f15c254a70189e96ec392a9850a",
+        "title": "e.g. Cruachan \"The Marching Song of Fiach Mac Hugh\"",
+        "trackId": "7tQA4As6Oqq1DxHBa8Mh0K"
+      },
+      "elementId": "item1403",
+      "href": "https://everynoise.com/engenremap-celticmetal.html"
+    },
+    {
+      "genreName": "czech metal",
+      "positioning": {
+        "top": 6382,
+        "left": 264
+      },
+      "style": {
+        "color": "#de593b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/083e6e0b45183415514dbcca2ddf7e9ce99a5fa6",
+        "title": "e.g. Debustrol \"Svět co zatočí s tebou\"",
+        "trackId": "3HrmIAy8BSK0SZ7QrcXZeg"
+      },
+      "elementId": "item3431",
+      "href": "https://everynoise.com/engenremap-czechmetal.html"
+    },
+    {
+      "genreName": "deep folk metal",
+      "positioning": {
+        "top": 7212,
+        "left": 192
+      },
+      "style": {
+        "color": "#d05e4f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/78f0164bf4ec0dbe8bab1d0d315908c3662b75ad",
+        "title": "e.g. Vanir \"Raise Your Horns\"",
+        "trackId": "0sny9Sbdgd0gFxMZuND4QA"
+      },
+      "elementId": "item4546",
+      "href": "https://everynoise.com/engenremap-deepfolkmetal.html"
+    }
   ]
 }

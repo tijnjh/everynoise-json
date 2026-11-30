@@ -15,9 +15,44 @@
   },
   "elementId": "item41",
   "href": "https://everynoise.com/artistprofile.html?id=4AUihoBJNbkJCtueZAxcJS",
-  "id": "4AUihoBJNbkJCtueZAxcJS",
+  "spotifyId": "4AUihoBJNbkJCtueZAxcJS",
+  "itunesId": 377827716,
   "genres": [
-    "oulumetal",
-    "ouluindie"
+    {
+      "genreName": "oulu metal",
+      "positioning": {
+        "top": 7039,
+        "left": 160
+      },
+      "style": {
+        "color": "#dc594f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6332302dd1d5e662d4b2ea3ab263dd15f94eaaf6",
+        "title": "e.g. Sentenced \"Mourn\"",
+        "trackId": "4KcNupwVIuM2AOoiKdgpRf"
+      },
+      "elementId": "item3502",
+      "href": "https://everynoise.com/engenremap-oulumetal.html"
+    },
+    {
+      "genreName": "oulu indie",
+      "positioning": {
+        "top": 8836,
+        "left": 376
+      },
+      "style": {
+        "color": "#b47722",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b2b2e4fe46425d33b90cc9015441c4fc38aaad6f",
+        "title": "e.g. Juliet Jonesin Sydän \"Helppo Elämä\"",
+        "trackId": "6AIFhVX3szY95EOxLAREDh"
+      },
+      "elementId": "item5353",
+      "href": "https://everynoise.com/engenremap-ouluindie.html"
+    }
   ]
 }

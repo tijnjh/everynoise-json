@@ -15,9 +15,44 @@
   },
   "elementId": "item26",
   "href": "https://everynoise.com/artistprofile.html?id=2BwXL2VSRDymrW03z8b4OC",
-  "id": "2BwXL2VSRDymrW03z8b4OC",
+  "spotifyId": "2BwXL2VSRDymrW03z8b4OC",
+  "itunesId": null,
   "genres": [
-    "finnishelectro",
-    "nuelectro"
+    {
+      "genreName": "finnish electro",
+      "positioning": {
+        "top": 3385,
+        "left": 795
+      },
+      "style": {
+        "color": "#a8887d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/dfa18df1a8e4dfc53f945c9f27ce54a46731015f",
+        "title": "e.g. Ruusut \"Alku (feat. Paperi T)\"",
+        "trackId": "2vkbV5G4RlpOKwM2QqQ1bK"
+      },
+      "elementId": "item4675",
+      "href": "https://everynoise.com/engenremap-finnishelectro.html"
+    },
+    {
+      "genreName": "nu electro",
+      "positioning": {
+        "top": 1478,
+        "left": 1219
+      },
+      "style": {
+        "color": "#b48ebb",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a236788d39af98594672839b3b77e3915ed78cfc",
+        "title": "e.g. Raw Mechanics \"Multifunction Assign\"",
+        "trackId": "0tRaTCXy6SZLm6PNqvRWDb"
+      },
+      "elementId": "item4931",
+      "href": "https://everynoise.com/engenremap-nuelectro.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item103",
   "href": "https://everynoise.com/artistprofile.html?id=2MfTaq5E3ClttaUjoBdI6p",
-  "id": "2MfTaq5E3ClttaUjoBdI6p",
+  "spotifyId": "2MfTaq5E3ClttaUjoBdI6p",
+  "itunesId": 195194902,
   "genres": [
-    "argentinerock",
-    "popargentino"
+    {
+      "genreName": "argentine rock",
+      "positioning": {
+        "top": 9011,
+        "left": 615
+      },
+      "style": {
+        "color": "#aa7d15",
+        "fontSize": "111%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8643135dd3bed8ccc58e7702530d16c5f2e782e5",
+        "title": "e.g. Pappo \"Juntos a la Par\"",
+        "trackId": "1Ig4pCPanhzXl7C86MmBUc"
+      },
+      "elementId": "item130",
+      "href": "https://everynoise.com/engenremap-argentinerock.html"
+    },
+    {
+      "genreName": "pop argentino",
+      "positioning": {
+        "top": 5742,
+        "left": 845
+      },
+      "style": {
+        "color": "#ab8b04",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/53bc9a1d933c4ff4bba5201e06b6e2bb443340d6",
+        "title": "e.g. Natalie Perez \"Algo Tiene\"",
+        "trackId": "40n1j3nwbuF44QZOiKDsQ3"
+      },
+      "elementId": "item293",
+      "href": "https://everynoise.com/engenremap-popargentino.html"
+    }
   ]
 }

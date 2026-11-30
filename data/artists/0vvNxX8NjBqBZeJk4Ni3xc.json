@@ -15,9 +15,44 @@
   },
   "elementId": "item21",
   "href": "https://everynoise.com/artistprofile.html?id=0vvNxX8NjBqBZeJk4Ni3xc",
-  "id": "0vvNxX8NjBqBZeJk4Ni3xc",
+  "spotifyId": "0vvNxX8NjBqBZeJk4Ni3xc",
+  "itunesId": null,
   "genres": [
-    "musicaandina",
-    "tinku"
+    {
+      "genreName": "musica andina",
+      "positioning": {
+        "top": 15285,
+        "left": 929
+      },
+      "style": {
+        "color": "#759438",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/42263de837e848d832d010b2c98457c09427bf3e",
+        "title": "e.g. Mallku De Los Andes \"Flor Hermosa\"",
+        "trackId": "0zXR77X03NKuehNjDpiPxm"
+      },
+      "elementId": "item1842",
+      "href": "https://everynoise.com/engenremap-musicaandina.html"
+    },
+    {
+      "genreName": "tinku",
+      "positioning": {
+        "top": 11894,
+        "left": 866
+      },
+      "style": {
+        "color": "#ac800c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8bbe39ec1d0f5e2b1c459e2d3dbcfd44699975c7",
+        "title": "e.g. Los Kjarkas \"Negrita\"",
+        "trackId": "2O041Z4dOB1Ne804OsxWka"
+      },
+      "elementId": "item3403",
+      "href": "https://everynoise.com/engenremap-tinku.html"
+    }
   ]
 }

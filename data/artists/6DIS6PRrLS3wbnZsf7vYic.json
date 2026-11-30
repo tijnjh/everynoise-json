@@ -15,12 +15,98 @@
   },
   "elementId": "item54",
   "href": "https://everynoise.com/artistprofile.html?id=6DIS6PRrLS3wbnZsf7vYic",
-  "id": "6DIS6PRrLS3wbnZsf7vYic",
+  "spotifyId": "6DIS6PRrLS3wbnZsf7vYic",
+  "itunesId": null,
   "genres": [
-    "modernrock",
-    "neomellow",
-    "poprock",
-    "modernalternativerock",
-    "dancerock"
+    {
+      "genreName": "modern rock",
+      "positioning": {
+        "top": 5689,
+        "left": 471
+      },
+      "style": {
+        "color": "#bd7812",
+        "fontSize": "127%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a7a72315d777f4ed078d955238f9db158c915fc1",
+        "title": "e.g. Cage The Elephant \"Cigarette Daydreams\"",
+        "trackId": "2tznHmp70DxMyr2XhWLOW0"
+      },
+      "elementId": "item10",
+      "href": "https://everynoise.com/engenremap-modernrock.html"
+    },
+    {
+      "genreName": "neo mellow",
+      "positioning": {
+        "top": 10411,
+        "left": 568
+      },
+      "style": {
+        "color": "#908e06",
+        "fontSize": "113%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c1b502bb0df9f6392a788ef786bf7cb14b9bf070",
+        "title": "e.g. Matt Nathanson \"Come On Get Higher\"",
+        "trackId": "38YgZVHPWOWsKrsCXz6JyP"
+      },
+      "elementId": "item81",
+      "href": "https://everynoise.com/engenremap-neomellow.html"
+    },
+    {
+      "genreName": "pop rock",
+      "positioning": {
+        "top": 6766,
+        "left": 469
+      },
+      "style": {
+        "color": "#b18007",
+        "fontSize": "113%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/30e2a899a94a089d5c341b782b00aa802fd87610",
+        "title": "e.g. The Goo Goo Dolls \"Iris\"",
+        "trackId": "6Qyc6fS4DsZjB2mRW9DsQs"
+      },
+      "elementId": "item82",
+      "href": "https://everynoise.com/engenremap-poprock.html"
+    },
+    {
+      "genreName": "modern alternative rock",
+      "positioning": {
+        "top": 5114,
+        "left": 443
+      },
+      "style": {
+        "color": "#be7713",
+        "fontSize": "112%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/19089162cd7d61e5cc80fbc1623332df0c59baa3",
+        "title": "e.g. Nothing But Thieves \"Overcome\"",
+        "trackId": "2YmJZWGcy0yONMCsEKOuVD"
+      },
+      "elementId": "item91",
+      "href": "https://everynoise.com/engenremap-modernalternativerock.html"
+    },
+    {
+      "genreName": "dance rock",
+      "positioning": {
+        "top": 2878,
+        "left": 705
+      },
+      "style": {
+        "color": "#c47228",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fa7015e65bf8da36eb49ef1fa02d247dbca2b293",
+        "title": "e.g. Frankie Goes To Hollywood \"Relax\"",
+        "trackId": "2K22nUTdyr48JDwI5t906t"
+      },
+      "elementId": "item162",
+      "href": "https://everynoise.com/engenremap-dancerock.html"
+    }
   ]
 }

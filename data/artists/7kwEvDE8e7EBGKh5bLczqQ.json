@@ -15,9 +15,44 @@
   },
   "elementId": "item23",
   "href": "https://everynoise.com/artistprofile.html?id=7kwEvDE8e7EBGKh5bLczqQ",
-  "id": "7kwEvDE8e7EBGKh5bLczqQ",
+  "spotifyId": "7kwEvDE8e7EBGKh5bLczqQ",
+  "itunesId": null,
   "genres": [
-    "viralpop",
-    "channelpop"
+    {
+      "genreName": "viral pop",
+      "positioning": {
+        "top": 10233,
+        "left": 765
+      },
+      "style": {
+        "color": "#849506",
+        "fontSize": "111%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/514581d4aa2483fc1ad89a46417418893aa387f1",
+        "title": "e.g. Sam Tsui \"Easy On Me - Piano Acoustic\"",
+        "trackId": "2obimSIFiANEV0k8LMX1GQ"
+      },
+      "elementId": "item111",
+      "href": "https://everynoise.com/engenremap-viralpop.html"
+    },
+    {
+      "genreName": "channel pop",
+      "positioning": {
+        "top": 14120,
+        "left": 748
+      },
+      "style": {
+        "color": "#689f07",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c334ca0c48dcf8506cc1619ce18feef6a1219278",
+        "title": "e.g. Landon Austin \"Send My Love / Sit Still, Look Pretty (Acoustic Mashup)\"",
+        "trackId": "55qNvU28lXUg71TKMqiXmM"
+      },
+      "elementId": "item1413",
+      "href": "https://everynoise.com/engenremap-channelpop.html"
+    }
   ]
 }

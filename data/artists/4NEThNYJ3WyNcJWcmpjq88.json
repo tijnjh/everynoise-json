@@ -15,10 +15,62 @@
   },
   "elementId": "item19",
   "href": "https://everynoise.com/artistprofile.html?id=4NEThNYJ3WyNcJWcmpjq88",
-  "id": "4NEThNYJ3WyNcJWcmpjq88",
+  "spotifyId": "4NEThNYJ3WyNcJWcmpjq88",
+  "itunesId": null,
   "genres": [
-    "dutchrappop",
-    "basshall",
-    "ritmokombina"
+    {
+      "genreName": "dutch rap pop",
+      "positioning": {
+        "top": 6829,
+        "left": 1150
+      },
+      "style": {
+        "color": "#a0940e",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2105c3845bdbaf838801117dafafa7d6343ec284",
+        "title": "e.g. Equalz \"Stop Met Typen\"",
+        "trackId": "2fBHmGi4cnKynlXd7P6GZD"
+      },
+      "elementId": "item569",
+      "href": "https://everynoise.com/engenremap-dutchrappop.html"
+    },
+    {
+      "genreName": "basshall",
+      "positioning": {
+        "top": 4248,
+        "left": 1121
+      },
+      "style": {
+        "color": "#bb8d16",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2f25a4f5971ffd7c5ccdef5d199d818926b4433b",
+        "title": "e.g. Merdan D \"Catalina (feat. Paloma Pradal) - Merdan D & Fabrie & Paolo Remix\"",
+        "trackId": "6onGFj3h3ALQsNHZpU0fiZ"
+      },
+      "elementId": "item1025",
+      "href": "https://everynoise.com/engenremap-basshall.html"
+    },
+    {
+      "genreName": "ritmo kombina",
+      "positioning": {
+        "top": 7005,
+        "left": 1103
+      },
+      "style": {
+        "color": "#a68e06",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/70f3c13c4030e97c46abf8231e2d8cec63cbe6f0",
+        "title": "e.g. Icons By Gio \"Mira Nos Basila\"",
+        "trackId": "11Vem9dD09iLhJT8yu414x"
+      },
+      "elementId": "item2810",
+      "href": "https://everynoise.com/engenremap-ritmokombina.html"
+    }
   ]
 }

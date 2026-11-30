@@ -15,9 +15,44 @@
   },
   "elementId": "item1",
   "href": "https://everynoise.com/artistprofile.html?id=40ZNYROS4zLfyyBSs2PGe2",
-  "id": "40ZNYROS4zLfyyBSs2PGe2",
+  "spotifyId": "40ZNYROS4zLfyyBSs2PGe2",
+  "itunesId": 1436413980,
   "genres": [
-    "moderncountrypop",
-    "classicoklahomacountry"
+    {
+      "genreName": "modern country pop",
+      "positioning": {
+        "top": 8297,
+        "left": 533
+      },
+      "style": {
+        "color": "#999000",
+        "fontSize": "113%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/edec90019e2f14e4d9725ca680c572780061c930",
+        "title": "e.g. Warren Zeiders \"Pretty Little Poison\"",
+        "trackId": "0MIp9iBm1V41ERxkZnmSUG"
+      },
+      "elementId": "item76",
+      "href": "https://everynoise.com/engenremap-moderncountrypop.html"
+    },
+    {
+      "genreName": "classic oklahoma country",
+      "positioning": {
+        "top": 15249,
+        "left": 786
+      },
+      "style": {
+        "color": "#6f8b14",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c532325862e13fc474846a96c49bf39a828aa2c3",
+        "title": "e.g. Joe Diffie \"Pickup Man\"",
+        "trackId": "60w5eL1G4Or7LlTSrR5r8a"
+      },
+      "elementId": "item181",
+      "href": "https://everynoise.com/engenremap-classicoklahomacountry.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item42",
   "href": "https://everynoise.com/artistprofile.html?id=6CB700RmKewkrLaqzKCZ3e",
-  "id": "6CB700RmKewkrLaqzKCZ3e",
+  "spotifyId": "6CB700RmKewkrLaqzKCZ3e",
+  "itunesId": 1453422062,
   "genres": [
-    "musicabrasiliense",
-    "bandolim"
+    {
+      "genreName": "musica brasiliense",
+      "positioning": {
+        "top": 12811,
+        "left": 802
+      },
+      "style": {
+        "color": "#7d9624",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5fc05615b0e32059048b8ae6b4330dbe15629a1b",
+        "title": "e.g. Letícia Fialho \"Corpo e Canção\"",
+        "trackId": "4K8hQawrqgSIvjnrBvzybg"
+      },
+      "elementId": "item5009",
+      "href": "https://everynoise.com/engenremap-musicabrasiliense.html"
+    },
+    {
+      "genreName": "bandolim",
+      "positioning": {
+        "top": 15106,
+        "left": 990
+      },
+      "style": {
+        "color": "#88977c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d64d9098ae9447dd70c768fb5803b1c79edf0f90",
+        "title": "e.g. Hamilton De Holanda \"Faltando um Pedaço\"",
+        "trackId": "2jW2agJpOIJjX4tbmDTIai"
+      },
+      "elementId": "item5136",
+      "href": "https://everynoise.com/engenremap-bandolim.html"
+    }
   ]
 }

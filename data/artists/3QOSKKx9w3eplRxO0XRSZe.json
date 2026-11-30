@@ -15,10 +15,62 @@
   },
   "elementId": "item128",
   "href": "https://everynoise.com/artistprofile.html?id=3QOSKKx9w3eplRxO0XRSZe",
-  "id": "3QOSKKx9w3eplRxO0XRSZe",
+  "spotifyId": "3QOSKKx9w3eplRxO0XRSZe",
+  "itunesId": 211879775,
   "genres": [
-    "brutaldeathmetal",
-    "deathgrind",
-    "newyorkdeathmetal"
+    {
+      "genreName": "brutal death metal",
+      "positioning": {
+        "top": 10379,
+        "left": 152
+      },
+      "style": {
+        "color": "#eb3986",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4b6ffe8f318788e02298ce9ab71e2b43885e461b",
+        "title": "e.g. Defeated Sanity \"Into The Soil\"",
+        "trackId": "4yT7izc5UroQbDBTvtV0A0"
+      },
+      "elementId": "item1396",
+      "href": "https://everynoise.com/engenremap-brutaldeathmetal.html"
+    },
+    {
+      "genreName": "deathgrind",
+      "positioning": {
+        "top": 10746,
+        "left": 136
+      },
+      "style": {
+        "color": "#e83381",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/91125255844f723b39e15aeaf60028430998f7d3",
+        "title": "e.g. Exhumed \"Necromaniac\"",
+        "trackId": "6E3CfnXv6GKVC9rBfGptp6"
+      },
+      "elementId": "item1744",
+      "href": "https://everynoise.com/engenremap-deathgrind.html"
+    },
+    {
+      "genreName": "new york death metal",
+      "positioning": {
+        "top": 11588,
+        "left": 131
+      },
+      "style": {
+        "color": "#e539a0",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0bb04d929c1d910b150e7b6a40245681ce2846c0",
+        "title": "e.g. Internal Bleeding \"Anointed in Servitude\"",
+        "trackId": "3rFbAAjM5kM37LyEH6yJrY"
+      },
+      "elementId": "item3741",
+      "href": "https://everynoise.com/engenremap-newyorkdeathmetal.html"
+    }
   ]
 }

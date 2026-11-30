@@ -15,9 +15,44 @@
   },
   "elementId": "item108",
   "href": "https://everynoise.com/artistprofile.html?id=143WrhdpwUoOhMFKVTIYvs",
-  "id": "143WrhdpwUoOhMFKVTIYvs",
+  "spotifyId": "143WrhdpwUoOhMFKVTIYvs",
+  "itunesId": null,
   "genres": [
-    "gospel",
-    "classicpraise"
+    {
+      "genreName": "gospel",
+      "positioning": {
+        "top": 14512,
+        "left": 537
+      },
+      "style": {
+        "color": "#828306",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/41fd64b70921bcba131296234e20870d2e5c24bf",
+        "title": "e.g. Kurt Carr & The Kurt Carr Singers \"In the Sanctuary - Live\"",
+        "trackId": "7hZRgQiZEKf1e8KTEVIkQN"
+      },
+      "elementId": "item847",
+      "href": "https://everynoise.com/engenremap-gospel.html"
+    },
+    {
+      "genreName": "classic praise",
+      "positioning": {
+        "top": 12947,
+        "left": 497
+      },
+      "style": {
+        "color": "#6b931e",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2d2768f3cbe2e3e4c6fc2c3aed3700440c2a48f0",
+        "title": "e.g. David Grothe \"How Excellent Is Thy Name\"",
+        "trackId": "1kAwdmRQ8yYCcb4Wh3FrxQ"
+      },
+      "elementId": "item1273",
+      "href": "https://everynoise.com/engenremap-classicpraise.html"
+    }
   ]
 }

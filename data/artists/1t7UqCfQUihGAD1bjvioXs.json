@@ -15,9 +15,44 @@
   },
   "elementId": "item10",
   "href": "https://everynoise.com/artistprofile.html?id=1t7UqCfQUihGAD1bjvioXs",
-  "id": "1t7UqCfQUihGAD1bjvioXs",
+  "spotifyId": "1t7UqCfQUihGAD1bjvioXs",
+  "itunesId": null,
   "genres": [
-    "colombianelectronic",
-    "postpunkcolombiano"
+    {
+      "genreName": "colombian electronic",
+      "positioning": {
+        "top": 1405,
+        "left": 1071
+      },
+      "style": {
+        "color": "#ba8acf",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1cb5e5d511320bcc3b0360d88f088a853c20b83e",
+        "title": "e.g. Verraco \"Escándaloo\"",
+        "trackId": "5LcoEsMgZTstzMoBU5AiAA"
+      },
+      "elementId": "item5515",
+      "href": "https://everynoise.com/engenremap-colombianelectronic.html"
+    },
+    {
+      "genreName": "post-punk colombiano",
+      "positioning": {
+        "top": 3578,
+        "left": 528
+      },
+      "style": {
+        "color": "#be7b61",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4bc44bfc91a9ad7d774714ee7a8eebabb9970c6e",
+        "title": "e.g. Hipsum \"Sueños en Rosa Reverberado\"",
+        "trackId": "4PzCufqO0vE0nLPVcX1Jcc"
+      },
+      "elementId": "item5697",
+      "href": "https://everynoise.com/engenremap-postpunkcolombiano.html"
+    }
   ]
 }

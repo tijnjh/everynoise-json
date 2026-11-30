@@ -15,9 +15,44 @@
   },
   "elementId": "item12",
   "href": "https://everynoise.com/artistprofile.html?id=2FPp6qhJw3g78gRaYcwraH",
-  "id": "2FPp6qhJw3g78gRaYcwraH",
+  "spotifyId": "2FPp6qhJw3g78gRaYcwraH",
+  "itunesId": null,
   "genres": [
-    "reggaecristao",
-    "gospelreggae"
+    {
+      "genreName": "reggae cristao",
+      "positioning": {
+        "top": 7643,
+        "left": 815
+      },
+      "style": {
+        "color": "#9e8c08",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3bc7cb951aef15891481f48a458012cc9fb22f79",
+        "title": "e.g. Ato Roots \"Tudo Ele Vê\"",
+        "trackId": "1DD8HK0JWREy1KG2aOuUEl"
+      },
+      "elementId": "item1701",
+      "href": "https://everynoise.com/engenremap-reggaecristao.html"
+    },
+    {
+      "genreName": "gospel reggae",
+      "positioning": {
+        "top": 6879,
+        "left": 992
+      },
+      "style": {
+        "color": "#9b8f0e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/502f5299b7d5c5a3799532c87f36c8822f3a2ede",
+        "title": "e.g. St. Matthew \"I Was Blind\"",
+        "trackId": "61dItSp0P0xvJMRLw5YZZF"
+      },
+      "elementId": "item3553",
+      "href": "https://everynoise.com/engenremap-gospelreggae.html"
+    }
   ]
 }

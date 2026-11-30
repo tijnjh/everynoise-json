@@ -15,9 +15,44 @@
   },
   "elementId": "item86",
   "href": "https://everynoise.com/artistprofile.html?id=6ySO93NA4jVaNFfMRXYtZg",
-  "id": "6ySO93NA4jVaNFfMRXYtZg",
+  "spotifyId": "6ySO93NA4jVaNFfMRXYtZg",
+  "itunesId": null,
   "genres": [
-    "brooklynindie",
-    "gravewave"
+    {
+      "genreName": "brooklyn indie",
+      "positioning": {
+        "top": 8546,
+        "left": 447
+      },
+      "style": {
+        "color": "#a5803f",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/19c90988b5e3a3d7a53c27a6dc7434c1d46e17f0",
+        "title": "e.g. DIIV \"Doused\"",
+        "trackId": "30uvCVEYqgktyLfDcI76Hx"
+      },
+      "elementId": "item292",
+      "href": "https://everynoise.com/engenremap-brooklynindie.html"
+    },
+    {
+      "genreName": "grave wave",
+      "positioning": {
+        "top": 5085,
+        "left": 479
+      },
+      "style": {
+        "color": "#ac807e",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c2c16e4ed14bbc4e83ea2063630a5e8d88cd90f4",
+        "title": "e.g. Led Er Est \"Port Isabel\"",
+        "trackId": "3n0Yv23kbggAdVdcLnoKpv"
+      },
+      "elementId": "item1205",
+      "href": "https://everynoise.com/engenremap-gravewave.html"
+    }
   ]
 }

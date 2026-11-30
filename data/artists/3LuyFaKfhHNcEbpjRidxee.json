@@ -15,9 +15,44 @@
   },
   "elementId": "item29",
   "href": "https://everynoise.com/artistprofile.html?id=3LuyFaKfhHNcEbpjRidxee",
-  "id": "3LuyFaKfhHNcEbpjRidxee",
+  "spotifyId": "3LuyFaKfhHNcEbpjRidxee",
+  "itunesId": null,
   "genres": [
-    "chineseclassicalpiano",
-    "chineseclassicalperformance"
+    {
+      "genreName": "chinese classical piano",
+      "positioning": {
+        "top": 22309,
+        "left": 471
+      },
+      "style": {
+        "color": "#20a5d0",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a3f2cb8e5bc8f64631d7087fc779e1d7ec3515ae",
+        "title": "e.g. Lang Lang \"Liebestraum No. 3 in A-Flat Major, S. 541 / 3\"",
+        "trackId": "2u9VGZmVz7Rm01SfDgzcfA"
+      },
+      "elementId": "item3396",
+      "href": "https://everynoise.com/engenremap-chineseclassicalpiano.html"
+    },
+    {
+      "genreName": "chinese classical performance",
+      "positioning": {
+        "top": 21743,
+        "left": 376
+      },
+      "style": {
+        "color": "#24a4bc",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/92015ec1cb4700f9173685fd8db461f59198cce5",
+        "title": "e.g. Yuja Wang \"Orfeo ed Euridice, Wq. 30 (Arranged by Sgambati): Melodie dell'Orfeo\"",
+        "trackId": "24cgBBhZD1cWekUqaYuqTB"
+      },
+      "elementId": "item3454",
+      "href": "https://everynoise.com/engenremap-chineseclassicalperformance.html"
+    }
   ]
 }

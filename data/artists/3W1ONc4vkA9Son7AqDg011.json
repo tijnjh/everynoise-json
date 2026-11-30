@@ -15,9 +15,44 @@
   },
   "elementId": "item208",
   "href": "https://everynoise.com/artistprofile.html?id=3W1ONc4vkA9Son7AqDg011",
-  "id": "3W1ONc4vkA9Son7AqDg011",
+  "spotifyId": "3W1ONc4vkA9Son7AqDg011",
+  "itunesId": null,
   "genres": [
-    "kompa",
-    "jazzcaraibes"
+    {
+      "genreName": "kompa",
+      "positioning": {
+        "top": 7409,
+        "left": 929
+      },
+      "style": {
+        "color": "#b98610",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ae2a9f2ceffa2994c076102596f599c6fe6d20d9",
+        "title": "e.g. Djakout Mizik \"La Familia\"",
+        "trackId": "5CarmzrKgb2VJIv1VOZMIx"
+      },
+      "elementId": "item2334",
+      "href": "https://everynoise.com/engenremap-kompa.html"
+    },
+    {
+      "genreName": "jazz caraibes",
+      "positioning": {
+        "top": 15149,
+        "left": 911
+      },
+      "style": {
+        "color": "#868f81",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/20aeaa5c11d08673885089b486ba906879fbcc4c",
+        "title": "e.g. Mario Canonge \"Lésé palé\"",
+        "trackId": "3tSmgPqDRn2oQzGOAXL1aO"
+      },
+      "elementId": "item5952",
+      "href": "https://everynoise.com/engenremap-jazzcaraibes.html"
+    }
   ]
 }

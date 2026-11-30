@@ -15,9 +15,44 @@
   },
   "elementId": "item145",
   "href": "https://everynoise.com/artistprofile.html?id=2dQerNdFoiwLUnBfji9ZBE",
-  "id": "2dQerNdFoiwLUnBfji9ZBE",
+  "spotifyId": "2dQerNdFoiwLUnBfji9ZBE",
+  "itunesId": 167280563,
   "genres": [
-    "modernblues",
-    "bluesrockguitar"
+    {
+      "genreName": "modern blues",
+      "positioning": {
+        "top": 12338,
+        "left": 703
+      },
+      "style": {
+        "color": "#9f7d21",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/61c77b7511b425011035164f239e10a1f3393daa",
+        "title": "e.g. Ana Popovic \"Slow Dance\"",
+        "trackId": "1GwzJMfSqoNDptZA5GHKqp"
+      },
+      "elementId": "item785",
+      "href": "https://everynoise.com/engenremap-modernblues.html"
+    },
+    {
+      "genreName": "blues-rock guitar",
+      "positioning": {
+        "top": 11452,
+        "left": 839
+      },
+      "style": {
+        "color": "#9d821c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bc5f55f322b184be51094a4accf7b34284e2aa00",
+        "title": "e.g. Blues Delight \"Slightly Hung Over\"",
+        "trackId": "6I8EbSSjimK98wiDCMtnBQ"
+      },
+      "elementId": "item4446",
+      "href": "https://everynoise.com/engenremap-bluesrockguitar.html"
+    }
   ]
 }

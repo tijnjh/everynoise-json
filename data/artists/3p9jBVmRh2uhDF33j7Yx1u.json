@@ -15,10 +15,62 @@
   },
   "elementId": "item51",
   "href": "https://everynoise.com/artistprofile.html?id=3p9jBVmRh2uhDF33j7Yx1u",
-  "id": "3p9jBVmRh2uhDF33j7Yx1u",
+  "spotifyId": "3p9jBVmRh2uhDF33j7Yx1u",
+  "itunesId": null,
   "genres": [
-    "chileanhardcore",
-    "symphonicdeathmetal",
-    "chileanblackmetal"
+    {
+      "genreName": "chilean hardcore",
+      "positioning": {
+        "top": 5361,
+        "left": 571
+      },
+      "style": {
+        "color": "#ce6818",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ad47d21b22db792eef4fac7a8c2d3dc15076daec",
+        "title": "e.g. Valium CL \"Mezcla Perfecta\"",
+        "trackId": "2yd6bl9Px6ix6Wg8mnHb7q"
+      },
+      "elementId": "item2076",
+      "href": "https://everynoise.com/engenremap-chileanhardcore.html"
+    },
+    {
+      "genreName": "symphonic death metal",
+      "positioning": {
+        "top": 6260,
+        "left": 138
+      },
+      "style": {
+        "color": "#d75a65",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2ef2033513fc3393b39412ca3c27b503c8187eca",
+        "title": "e.g. Shade Empire \"Anti-Life Saviour\"",
+        "trackId": "6ZLvGsqHR5C5K230eFXDkb"
+      },
+      "elementId": "item3024",
+      "href": "https://everynoise.com/engenremap-symphonicdeathmetal.html"
+    },
+    {
+      "genreName": "chilean black metal",
+      "positioning": {
+        "top": 11161,
+        "left": 85
+      },
+      "style": {
+        "color": "#cf437b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b4888cf9c9012467e1eb412cb7daa3580c5eb200",
+        "title": "e.g. Miserycore \"Milicia de Rabia\"",
+        "trackId": "2Q9ioktLG7vwS7TG5qJNuM"
+      },
+      "elementId": "item6166",
+      "href": "https://everynoise.com/engenremap-chileanblackmetal.html"
+    }
   ]
 }

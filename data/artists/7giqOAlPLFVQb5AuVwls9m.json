@@ -15,9 +15,44 @@
   },
   "elementId": "item57",
   "href": "https://everynoise.com/artistprofile.html?id=7giqOAlPLFVQb5AuVwls9m",
-  "id": "7giqOAlPLFVQb5AuVwls9m",
+  "spotifyId": "7giqOAlPLFVQb5AuVwls9m",
+  "itunesId": null,
   "genres": [
-    "vogue",
-    "demoscene"
+    {
+      "genreName": "vogue",
+      "positioning": {
+        "top": 2323,
+        "left": 1117
+      },
+      "style": {
+        "color": "#b78274",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8b0a390f55e1464511b07021f2413c5ca1fe850d",
+        "title": "e.g. MikeQ \"Feels Like\"",
+        "trackId": "3pWRtjjsWluelME3dyTfKB"
+      },
+      "elementId": "item3649",
+      "href": "https://everynoise.com/engenremap-vogue.html"
+    },
+    {
+      "genreName": "demoscene",
+      "positioning": {
+        "top": 4454,
+        "left": 765
+      },
+      "style": {
+        "color": "#9f88b8",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/39e50b74585e576371c5d640a6941692d567778f",
+        "title": "e.g. Jogeir Liljedahl \"Guitar Slinger\"",
+        "trackId": "5p7UTIm8NrZ6YqRyiQBo1X"
+      },
+      "elementId": "item5227",
+      "href": "https://everynoise.com/engenremap-demoscene.html"
+    }
   ]
 }

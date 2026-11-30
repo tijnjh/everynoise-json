@@ -15,9 +15,44 @@
   },
   "elementId": "item50",
   "href": "https://everynoise.com/artistprofile.html?id=17Eb4wzkEMdGVgHmA2Ui8C",
-  "id": "17Eb4wzkEMdGVgHmA2Ui8C",
+  "spotifyId": "17Eb4wzkEMdGVgHmA2Ui8C",
+  "itunesId": null,
   "genres": [
-    "psychedelicdoom",
-    "frenchstonerrock"
+    {
+      "genreName": "psychedelic doom",
+      "positioning": {
+        "top": 10990,
+        "left": 214
+      },
+      "style": {
+        "color": "#bd7366",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/536caaba0c8fa5cd530a2a82a8c7c112b4042ae4",
+        "title": "e.g. Mothership \"High Strangeness\"",
+        "trackId": "7BwH9joPpvHIVyFnghQ5h1"
+      },
+      "elementId": "item2496",
+      "href": "https://everynoise.com/engenremap-psychedelicdoom.html"
+    },
+    {
+      "genreName": "french stoner rock",
+      "positioning": {
+        "top": 10354,
+        "left": 220
+      },
+      "style": {
+        "color": "#b87268",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/eaf910822ae4c13197bc1d59542ee5100ecdb2b7",
+        "title": "e.g. Stone From the Sky \"Le Squinfus\"",
+        "trackId": "39Rcz81y7E41a7WObG37kn"
+      },
+      "elementId": "item5071",
+      "href": "https://everynoise.com/engenremap-frenchstonerrock.html"
+    }
   ]
 }

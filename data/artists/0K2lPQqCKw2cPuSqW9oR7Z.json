@@ -15,9 +15,44 @@
   },
   "elementId": "item34",
   "href": "https://everynoise.com/artistprofile.html?id=0K2lPQqCKw2cPuSqW9oR7Z",
-  "id": "0K2lPQqCKw2cPuSqW9oR7Z",
+  "spotifyId": "0K2lPQqCKw2cPuSqW9oR7Z",
+  "itunesId": null,
   "genres": [
-    "classicalpercussion",
-    "marimba"
+    {
+      "genreName": "classical percussion",
+      "positioning": {
+        "top": 19170,
+        "left": 677
+      },
+      "style": {
+        "color": "#34a0aa",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f45d44a6e29e53fadd6cda467a689d24c9f21439",
+        "title": "e.g. Chin Cheng Lin \"Cappuccino Lovely: No. 2. Milk\"",
+        "trackId": "0c0JQue8R16oT72mDIPmFk"
+      },
+      "elementId": "item5649",
+      "href": "https://everynoise.com/engenremap-classicalpercussion.html"
+    },
+    {
+      "genreName": "marimba",
+      "positioning": {
+        "top": 20923,
+        "left": 806
+      },
+      "style": {
+        "color": "#27b1c1",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5da5d47f26e518f00879a4e35a5b381f3028ba60",
+        "title": "e.g. Ludwig Albert \"Fantasy of Love (Improvisation Marimba Solo)\"",
+        "trackId": "5GUUdEDHbJ4J9YnSwtrOag"
+      },
+      "elementId": "item5711",
+      "href": "https://everynoise.com/engenremap-marimba.html"
+    }
   ]
 }

@@ -15,10 +15,62 @@
   },
   "elementId": "item88",
   "href": "https://everynoise.com/artistprofile.html?id=2aXiJJHJei5BmCykxI37y0",
-  "id": "2aXiJJHJei5BmCykxI37y0",
+  "spotifyId": "2aXiJJHJei5BmCykxI37y0",
+  "itunesId": null,
   "genres": [
-    "disco",
-    "quietstorm",
-    "motown"
+    {
+      "genreName": "disco",
+      "positioning": {
+        "top": 8690,
+        "left": 881
+      },
+      "style": {
+        "color": "#a07912",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c8e62c272be0fd81117f2059aaa6b5eaaa1e5b73",
+        "title": "e.g. Sister Sledge \"We Are Family - 1995 Remaster\"",
+        "trackId": "5IKLwqBQG6KU6MP2zP80Nu"
+      },
+      "elementId": "item169",
+      "href": "https://everynoise.com/engenremap-disco.html"
+    },
+    {
+      "genreName": "quiet storm",
+      "positioning": {
+        "top": 10991,
+        "left": 813
+      },
+      "style": {
+        "color": "#947d0a",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/96bbfe92bc8cd18a63bf0b276acbcec8e3c16981",
+        "title": "e.g. Atlantic Starr \"Always\"",
+        "trackId": "2TQaMcc3BEAF5Srn7FCipl"
+      },
+      "elementId": "item232",
+      "href": "https://everynoise.com/engenremap-quietstorm.html"
+    },
+    {
+      "genreName": "motown",
+      "positioning": {
+        "top": 12413,
+        "left": 777
+      },
+      "style": {
+        "color": "#977a0b",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cbec6992f014a194274675a7aaa6ca21e22b0b81",
+        "title": "e.g. Four Tops \"I Can't Help Myself (Sugar Pie, Honey Bunch)\"",
+        "trackId": "6b6IMqP565TbtFFZg9iFf3"
+      },
+      "elementId": "item233",
+      "href": "https://everynoise.com/engenremap-motown.html"
+    }
   ]
 }

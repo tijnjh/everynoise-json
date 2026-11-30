@@ -15,9 +15,44 @@
   },
   "elementId": "item101",
   "href": "https://everynoise.com/artistprofile.html?id=4yITT4lWMZ6Dmb5hQvyFZc",
-  "id": "4yITT4lWMZ6Dmb5hQvyFZc",
+  "spotifyId": "4yITT4lWMZ6Dmb5hQvyFZc",
+  "itunesId": null,
   "genres": [
-    "afrohouse",
-    "soulfulhouse"
+    {
+      "genreName": "afro house",
+      "positioning": {
+        "top": 1134,
+        "left": 1252
+      },
+      "style": {
+        "color": "#b1939d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/98e8c6b7f44c50e3fad20cb7f9cd5a237aa0666b",
+        "title": "e.g. Saint Evo \"Babe\"",
+        "trackId": "5ZJGyncNmrFfqGlst1hcdF"
+      },
+      "elementId": "item1958",
+      "href": "https://everynoise.com/engenremap-afrohouse.html"
+    },
+    {
+      "genreName": "soulful house",
+      "positioning": {
+        "top": 994,
+        "left": 1258
+      },
+      "style": {
+        "color": "#b68678",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3fa4f959782b2873d3b559520f88293c467e0792",
+        "title": "e.g. Reelsoul \"It Seems To Hang On - Groove N' Soul Classic Radio Mix\"",
+        "trackId": "2tW3WYEKQ9RHeNmX2f6P6H"
+      },
+      "elementId": "item2820",
+      "href": "https://everynoise.com/engenremap-soulfulhouse.html"
+    }
   ]
 }

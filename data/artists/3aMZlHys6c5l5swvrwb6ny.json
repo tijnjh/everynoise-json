@@ -15,9 +15,44 @@
   },
   "elementId": "item83",
   "href": "https://everynoise.com/artistprofile.html?id=3aMZlHys6c5l5swvrwb6ny",
-  "id": "3aMZlHys6c5l5swvrwb6ny",
+  "spotifyId": "3aMZlHys6c5l5swvrwb6ny",
+  "itunesId": null,
   "genres": [
-    "britishorchestra",
-    "stringorchestra"
+    {
+      "genreName": "british orchestra",
+      "positioning": {
+        "top": 19258,
+        "left": 251
+      },
+      "style": {
+        "color": "#359aa9",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a9328ebab3b3a8e505c7f8c597ce3652fd84d6ac",
+        "title": "e.g. Royal Liverpool Philharmonic Orchestra \"Cavalleria rusticana: Intermezzo\"",
+        "trackId": "6wKkWFhgOPKgiE360T6NNs"
+      },
+      "elementId": "item2877",
+      "href": "https://everynoise.com/engenremap-britishorchestra.html"
+    },
+    {
+      "genreName": "string orchestra",
+      "positioning": {
+        "top": 20200,
+        "left": 308
+      },
+      "style": {
+        "color": "#2ba893",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/eab00e0dbe8c9c0dc0eb11ca9bc885f16d27282f",
+        "title": "e.g. Budapest Strings \"Solomon, HWV 67, Act III: Sinfonia, \"Arrival of the Queen of Sheba\"\"",
+        "trackId": "15pAarYQjXMe63jiJIdIgN"
+      },
+      "elementId": "item5913",
+      "href": "https://everynoise.com/engenremap-stringorchestra.html"
+    }
   ]
 }

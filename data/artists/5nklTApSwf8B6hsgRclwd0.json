@@ -15,9 +15,44 @@
   },
   "elementId": "item185",
   "href": "https://everynoise.com/artistprofile.html?id=5nklTApSwf8B6hsgRclwd0",
-  "id": "5nklTApSwf8B6hsgRclwd0",
+  "spotifyId": "5nklTApSwf8B6hsgRclwd0",
+  "itunesId": null,
   "genres": [
-    "classicschlager",
-    "volksmusik"
+    {
+      "genreName": "classic schlager",
+      "positioning": {
+        "top": 10462,
+        "left": 686
+      },
+      "style": {
+        "color": "#9e8406",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b80181e4f53b820b7110a1a96bbc1667a9d1b0ed",
+        "title": "e.g. Katja Ebstein \"Wunder gibt es immer wieder\"",
+        "trackId": "68pun2nSn33MONTnLYKgpm"
+      },
+      "elementId": "item682",
+      "href": "https://everynoise.com/engenremap-classicschlager.html"
+    },
+    {
+      "genreName": "volksmusik",
+      "positioning": {
+        "top": 7817,
+        "left": 627
+      },
+      "style": {
+        "color": "#a9870a",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1f6bec2f925893652492041082f48a030d4301e6",
+        "title": "e.g. Alpentrio Tirol \"Rot sind die Rosen\"",
+        "trackId": "60h6S5vXboPU7iXj49u4Yi"
+      },
+      "elementId": "item1814",
+      "href": "https://everynoise.com/engenremap-volksmusik.html"
+    }
   ]
 }

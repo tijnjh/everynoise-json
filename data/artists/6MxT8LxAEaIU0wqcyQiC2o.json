@@ -15,10 +15,62 @@
   },
   "elementId": "item122",
   "href": "https://everynoise.com/artistprofile.html?id=6MxT8LxAEaIU0wqcyQiC2o",
-  "id": "6MxT8LxAEaIU0wqcyQiC2o",
+  "spotifyId": "6MxT8LxAEaIU0wqcyQiC2o",
+  "itunesId": null,
   "genres": [
-    "rockgaucho",
-    "psicodeliabrasileira",
-    "blackgaze"
+    {
+      "genreName": "rock gaucho",
+      "positioning": {
+        "top": 8662,
+        "left": 561
+      },
+      "style": {
+        "color": "#b37a12",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c3dc619854c7be89f17cd015e7dd18e0df9352f1",
+        "title": "e.g. Acústicos & Valvulados \"Fim de Tarde Com Você\"",
+        "trackId": "64n3vgI6JuqMv7F2H7kYdX"
+      },
+      "elementId": "item1120",
+      "href": "https://everynoise.com/engenremap-rockgaucho.html"
+    },
+    {
+      "genreName": "psicodelia brasileira",
+      "positioning": {
+        "top": 12896,
+        "left": 716
+      },
+      "style": {
+        "color": "#998036",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f81912113efb61a5014f65008e321a6f5570fbbc",
+        "title": "e.g. Som Imaginario \"Mar Azul\"",
+        "trackId": "6kvy0ok0wGY0kI9hJ61c8E"
+      },
+      "elementId": "item1898",
+      "href": "https://everynoise.com/engenremap-psicodeliabrasileira.html"
+    },
+    {
+      "genreName": "blackgaze",
+      "positioning": {
+        "top": 9884,
+        "left": 87
+      },
+      "style": {
+        "color": "#b4609f",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/851b3485a1f3ddb46ceb671d86724ed35eaeee58",
+        "title": "e.g. Heretoir \"Golden Dust\"",
+        "trackId": "4nVuebCW2HxCAmTEpBSapc"
+      },
+      "elementId": "item2493",
+      "href": "https://everynoise.com/engenremap-blackgaze.html"
+    }
   ]
 }

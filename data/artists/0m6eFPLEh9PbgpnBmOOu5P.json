@@ -15,9 +15,44 @@
   },
   "elementId": "item64",
   "href": "https://everynoise.com/artistprofile.html?id=0m6eFPLEh9PbgpnBmOOu5P",
-  "id": "0m6eFPLEh9PbgpnBmOOu5P",
+  "spotifyId": "0m6eFPLEh9PbgpnBmOOu5P",
+  "itunesId": null,
   "genres": [
-    "egyptiantrap",
-    "egyptianalternative"
+    {
+      "genreName": "egyptian trap",
+      "positioning": {
+        "top": 10660,
+        "left": 998
+      },
+      "style": {
+        "color": "#919317",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4f08b621550823acc9ca1c1af74cc6c902df58be",
+        "title": "e.g. L5VAV \"Escobar\"",
+        "trackId": "35SaLcWrRF8lRBiY93MSnn"
+      },
+      "elementId": "item1272",
+      "href": "https://everynoise.com/engenremap-egyptiantrap.html"
+    },
+    {
+      "genreName": "egyptian alternative",
+      "positioning": {
+        "top": 9969,
+        "left": 705
+      },
+      "style": {
+        "color": "#8e8e1d",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0bb8c8773b2ebce5dbd45c13c7a7c48921579ff8",
+        "title": "e.g. Dina El Wedidi \"El Koun\"",
+        "trackId": "3GoBo3IeBnqaRZWMieW5xo"
+      },
+      "elementId": "item1410",
+      "href": "https://everynoise.com/engenremap-egyptianalternative.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item103",
   "href": "https://everynoise.com/artistprofile.html?id=7FnJkZriQK3QQIQd2Zs6O2",
-  "id": "7FnJkZriQK3QQIQd2Zs6O2",
+  "spotifyId": "7FnJkZriQK3QQIQd2Zs6O2",
+  "itunesId": null,
   "genres": [
-    "canadianfolk",
-    "capebretonfolk"
+    {
+      "genreName": "canadian folk",
+      "positioning": {
+        "top": 13812,
+        "left": 663
+      },
+      "style": {
+        "color": "#719713",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4ee816ab7b94f6423a0fc2c2eb1e31b3aa8d545c",
+        "title": "e.g. Catherine MacLellan \"Water In The Ground\"",
+        "trackId": "7JLmcM4ALgw1HazqFfsLDt"
+      },
+      "elementId": "item1669",
+      "href": "https://everynoise.com/engenremap-canadianfolk.html"
+    },
+    {
+      "genreName": "cape breton folk",
+      "positioning": {
+        "top": 16151,
+        "left": 563
+      },
+      "style": {
+        "color": "#829837",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/19a559277dc9b531fd0277c946ee44233e1a7730",
+        "title": "e.g. Natalie MacMaster \"Fingal's Cave\"",
+        "trackId": "4xFCMHRp0RdieQ1HkPaw4t"
+      },
+      "elementId": "item5101",
+      "href": "https://everynoise.com/engenremap-capebretonfolk.html"
+    }
   ]
 }

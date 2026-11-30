@@ -15,9 +15,44 @@
   },
   "elementId": "item59",
   "href": "https://everynoise.com/artistprofile.html?id=1F7QDWyZTLGzkyGLgFjEhU",
-  "id": "1F7QDWyZTLGzkyGLgFjEhU",
+  "spotifyId": "1F7QDWyZTLGzkyGLgFjEhU",
+  "itunesId": null,
   "genres": [
-    "crankwave",
-    "newcastleindie"
+    {
+      "genreName": "crank wave",
+      "positioning": {
+        "top": 7423,
+        "left": 466
+      },
+      "style": {
+        "color": "#ba7449",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ed29cf8b3c43e352168516177322c98fc035c04c",
+        "title": "e.g. Squid \"Swing (In A Dream)\"",
+        "trackId": "3L7aQYaKfELkdsoMUAv8zN"
+      },
+      "elementId": "item1035",
+      "href": "https://everynoise.com/engenremap-crankwave.html"
+    },
+    {
+      "genreName": "newcastle indie",
+      "positioning": {
+        "top": 9676,
+        "left": 366
+      },
+      "style": {
+        "color": "#a87c2b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/143be084bea93fffd22cbc9b1eed7ee576707649",
+        "title": "e.g. The Pale White \"That Dress - Demo\"",
+        "trackId": "0Owkb88GE9Zp1NQex6vpaj"
+      },
+      "elementId": "item3818",
+      "href": "https://everynoise.com/engenremap-newcastleindie.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item102",
   "href": "https://everynoise.com/artistprofile.html?id=5ilZ4kmjjpyHWx3MkudoxR",
-  "id": "5ilZ4kmjjpyHWx3MkudoxR",
+  "spotifyId": "5ilZ4kmjjpyHWx3MkudoxR",
+  "itunesId": null,
   "genres": [
-    "frankfurtelectronic",
-    "deephardtechno"
+    {
+      "genreName": "frankfurt electronic",
+      "positioning": {
+        "top": 789,
+        "left": 1235
+      },
+      "style": {
+        "color": "#ba8ac0",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/64b32002801401861cd2240adfb4542298a500b2",
+        "title": "e.g. Butch \"I Want You\"",
+        "trackId": "5UM6P3y6794GYNOzZvj2zh"
+      },
+      "elementId": "item2792",
+      "href": "https://everynoise.com/engenremap-frankfurtelectronic.html"
+    },
+    {
+      "genreName": "deep hardtechno",
+      "positioning": {
+        "top": 921,
+        "left": 758
+      },
+      "style": {
+        "color": "#f136b4",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6bdf83309213285765840a45a27aa6ed8374de7d",
+        "title": "e.g. Tilthammer \"Mumbo Jumbo\"",
+        "trackId": "6pArImNCbzxNtkD0TmC9Ij"
+      },
+      "elementId": "item5261",
+      "href": "https://everynoise.com/engenremap-deephardtechno.html"
+    }
   ]
 }

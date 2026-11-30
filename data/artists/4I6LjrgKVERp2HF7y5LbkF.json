@@ -15,10 +15,62 @@
   },
   "elementId": "item28",
   "href": "https://everynoise.com/artistprofile.html?id=4I6LjrgKVERp2HF7y5LbkF",
-  "id": "4I6LjrgKVERp2HF7y5LbkF",
+  "spotifyId": "4I6LjrgKVERp2HF7y5LbkF",
+  "itunesId": null,
   "genres": [
-    "electropowerpop",
-    "geekrock",
-    "onepersonband"
+    {
+      "genreName": "electropowerpop",
+      "positioning": {
+        "top": 3068,
+        "left": 559
+      },
+      "style": {
+        "color": "#c8730e",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/71067ba0ae2f57ca5cdc80911c3023600922ba70",
+        "title": "e.g. Kill Paradise \"Fall From A Star\"",
+        "trackId": "1CY4v3ZrJgLNhDGBGtqLyL"
+      },
+      "elementId": "item1307",
+      "href": "https://everynoise.com/engenremap-electropowerpop.html"
+    },
+    {
+      "genreName": "geek rock",
+      "positioning": {
+        "top": 8538,
+        "left": 849
+      },
+      "style": {
+        "color": "#9e7c0b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4314dabb709efa8392ad74a399f8d750257e9fbd",
+        "title": "e.g. Worm Quartet \"10 Goto 10\"",
+        "trackId": "0g1ug4dw6OP8zN6bNnGlzY"
+      },
+      "elementId": "item3247",
+      "href": "https://everynoise.com/engenremap-geekrock.html"
+    },
+    {
+      "genreName": "one-person band",
+      "positioning": {
+        "top": 10438,
+        "left": 593
+      },
+      "style": {
+        "color": "#9c7f47",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4cf53d6a3a7b9bfaad0d3eed33642a4a05c844f1",
+        "title": "e.g. Scott H. Biram \"Blood Sweat & Murder\"",
+        "trackId": "6SBTPHeoGdEBOoP1DLWtdR"
+      },
+      "elementId": "item3618",
+      "href": "https://everynoise.com/engenremap-onepersonband.html"
+    }
   ]
 }

@@ -15,10 +15,62 @@
   },
   "elementId": "item197",
   "href": "https://everynoise.com/artistprofile.html?id=3BsGMZHoIcDTLtElPgYf0t",
-  "id": "3BsGMZHoIcDTLtElPgYf0t",
+  "spotifyId": "3BsGMZHoIcDTLtElPgYf0t",
+  "itunesId": null,
   "genres": [
-    "brazilianhiphop",
-    "rapfemininonacional",
-    "novamusicapernambucana"
+    {
+      "genreName": "brazilian hip hop",
+      "positioning": {
+        "top": 11377,
+        "left": 1066
+      },
+      "style": {
+        "color": "#a3860e",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/11cdc638ff43a7945ef9d05e26474428f8ee724a",
+        "title": "e.g. Edi Rock \"That's My Way\"",
+        "trackId": "4M7bbRsVNB8iWQaX8Sbfln"
+      },
+      "elementId": "item235",
+      "href": "https://everynoise.com/engenremap-brazilianhiphop.html"
+    },
+    {
+      "genreName": "rap feminino nacional",
+      "positioning": {
+        "top": 10122,
+        "left": 1073
+      },
+      "style": {
+        "color": "#9e8f04",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4a3582f72bde00951c1bc6ff947da790e38a383e",
+        "title": "e.g. Bivolt \"Qdo Ce Me Vê\"",
+        "trackId": "6b0vkISczGYEbeRpAUI6fv"
+      },
+      "elementId": "item1333",
+      "href": "https://everynoise.com/engenremap-rapfemininonacional.html"
+    },
+    {
+      "genreName": "nova musica pernambucana",
+      "positioning": {
+        "top": 10448,
+        "left": 793
+      },
+      "style": {
+        "color": "#968b22",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7cf9b59d9bc89ce42e014d457eada2654d283457",
+        "title": "e.g. Siba \"Coruja Muda\"",
+        "trackId": "6p8icuHHSKO4U0QhIb89wU"
+      },
+      "elementId": "item1809",
+      "href": "https://everynoise.com/engenremap-novamusicapernambucana.html"
+    }
   ]
 }

@@ -15,10 +15,62 @@
   },
   "elementId": "item170",
   "href": "https://everynoise.com/artistprofile.html?id=4Hp1gUsqUQI2G1tIxiIpFC",
-  "id": "4Hp1gUsqUQI2G1tIxiIpFC",
+  "spotifyId": "4Hp1gUsqUQI2G1tIxiIpFC",
+  "itunesId": null,
   "genres": [
-    "finnishhiphop",
-    "finnishdancepop",
-    "suomirap"
+    {
+      "genreName": "finnish hip hop",
+      "positioning": {
+        "top": 5935,
+        "left": 1021
+      },
+      "style": {
+        "color": "#af8408",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a6fd31894c8c2fef07afb03b64c72629de438902",
+        "title": "e.g. Heikki Kuula \"Kaksi karamellia\"",
+        "trackId": "3ets2aXsDgNkbZFz8EnplX"
+      },
+      "elementId": "item685",
+      "href": "https://everynoise.com/engenremap-finnishhiphop.html"
+    },
+    {
+      "genreName": "finnish dance pop",
+      "positioning": {
+        "top": 4413,
+        "left": 866
+      },
+      "style": {
+        "color": "#b58505",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3d71cd86a965444675ef4e25196591d638dfd238",
+        "title": "e.g. Nikke Ankara \"Rikkinäinen Prinsessa\"",
+        "trackId": "5eKpOnlRJC70PfzunR3UWO"
+      },
+      "elementId": "item836",
+      "href": "https://everynoise.com/engenremap-finnishdancepop.html"
+    },
+    {
+      "genreName": "suomirap",
+      "positioning": {
+        "top": 8322,
+        "left": 1055
+      },
+      "style": {
+        "color": "#ad800c",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ca36b322031c5d73afca632180f9b5430137a174",
+        "title": "e.g. Joku Roti Mafia \"Swängin´ kakskytä\"",
+        "trackId": "1IWbqye7ogIfyIoB7XcpbJ"
+      },
+      "elementId": "item2777",
+      "href": "https://everynoise.com/engenremap-suomirap.html"
+    }
   ]
 }

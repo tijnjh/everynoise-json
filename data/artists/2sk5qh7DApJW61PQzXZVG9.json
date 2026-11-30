@@ -15,9 +15,44 @@
   },
   "elementId": "item74",
   "href": "https://everynoise.com/artistprofile.html?id=2sk5qh7DApJW61PQzXZVG9",
-  "id": "2sk5qh7DApJW61PQzXZVG9",
+  "spotifyId": "2sk5qh7DApJW61PQzXZVG9",
+  "itunesId": null,
   "genres": [
-    "musicatradicionalcubana",
-    "soncubano"
+    {
+      "genreName": "musica tradicional cubana",
+      "positioning": {
+        "top": 16745,
+        "left": 1023
+      },
+      "style": {
+        "color": "#868331",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7e6da4424bc9db17120a5b13add904ca74862c18",
+        "title": "e.g. Ñico Saquito \"Maria Cristina\"",
+        "trackId": "3hqjYthxFa5f21ISWn9xdN"
+      },
+      "elementId": "item1268",
+      "href": "https://everynoise.com/engenremap-musicatradicionalcubana.html"
+    },
+    {
+      "genreName": "son cubano",
+      "positioning": {
+        "top": 16803,
+        "left": 1088
+      },
+      "style": {
+        "color": "#928413",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/11fe4c039187c1d55bb41edacfbf2e81ae4b4fb0",
+        "title": "e.g. Septeto Nacional \"Me Dieron la Clave\"",
+        "trackId": "2zKcT9uG15YJRT9m5gb8qZ"
+      },
+      "elementId": "item2921",
+      "href": "https://everynoise.com/engenremap-soncubano.html"
+    }
   ]
 }

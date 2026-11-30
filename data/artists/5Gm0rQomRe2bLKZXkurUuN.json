@@ -15,9 +15,44 @@
   },
   "elementId": "item125",
   "href": "https://everynoise.com/artistprofile.html?id=5Gm0rQomRe2bLKZXkurUuN",
-  "id": "5Gm0rQomRe2bLKZXkurUuN",
+  "spotifyId": "5Gm0rQomRe2bLKZXkurUuN",
+  "itunesId": null,
   "genres": [
-    "blackgaze",
-    "polishpostrock"
+    {
+      "genreName": "blackgaze",
+      "positioning": {
+        "top": 9884,
+        "left": 87
+      },
+      "style": {
+        "color": "#b4609f",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/851b3485a1f3ddb46ceb671d86724ed35eaeee58",
+        "title": "e.g. Heretoir \"Golden Dust\"",
+        "trackId": "4nVuebCW2HxCAmTEpBSapc"
+      },
+      "elementId": "item2493",
+      "href": "https://everynoise.com/engenremap-blackgaze.html"
+    },
+    {
+      "genreName": "polish post-rock",
+      "positioning": {
+        "top": 8656,
+        "left": 270
+      },
+      "style": {
+        "color": "#948cb4",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ab65aa0d96f0a95174a975066d7196c74ff18a86",
+        "title": "e.g. Spoiwo \"Skin\"",
+        "trackId": "6kE8jI28r6FpCQNmFN3fyB"
+      },
+      "elementId": "item5477",
+      "href": "https://everynoise.com/engenremap-polishpostrock.html"
+    }
   ]
 }

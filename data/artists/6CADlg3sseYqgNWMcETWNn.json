@@ -15,9 +15,44 @@
   },
   "elementId": "item37",
   "href": "https://everynoise.com/artistprofile.html?id=6CADlg3sseYqgNWMcETWNn",
-  "id": "6CADlg3sseYqgNWMcETWNn",
+  "spotifyId": "6CADlg3sseYqgNWMcETWNn",
+  "itunesId": null,
   "genres": [
-    "brassbandpop",
-    "marsmuziek"
+    {
+      "genreName": "brass band pop",
+      "positioning": {
+        "top": 11766,
+        "left": 864
+      },
+      "style": {
+        "color": "#9c7e7d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0beb07af299ac8e711ac413ff6bf9b5a1cf9e830",
+        "title": "e.g. Bullhorns \"Thunderstruck\"",
+        "trackId": "0guTN6CYSJpSoxTuRCFy58"
+      },
+      "elementId": "item3144",
+      "href": "https://everynoise.com/engenremap-brassbandpop.html"
+    },
+    {
+      "genreName": "marsmuziek",
+      "positioning": {
+        "top": 19007,
+        "left": 566
+      },
+      "style": {
+        "color": "#6b73b0",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/50d95230500da87ebee43effadd267a6fd63ecdf",
+        "title": "e.g. Johan Willem Friso Kapel \"Udo Jürgens Live\"",
+        "trackId": "4zOhT7FhxeW6ycmCVYwE6k"
+      },
+      "elementId": "item5953",
+      "href": "https://everynoise.com/engenremap-marsmuziek.html"
+    }
   ]
 }

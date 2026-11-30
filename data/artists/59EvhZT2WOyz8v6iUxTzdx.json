@@ -15,9 +15,44 @@
   },
   "elementId": "item140",
   "href": "https://everynoise.com/artistprofile.html?id=59EvhZT2WOyz8v6iUxTzdx",
-  "id": "59EvhZT2WOyz8v6iUxTzdx",
+  "spotifyId": "59EvhZT2WOyz8v6iUxTzdx",
+  "itunesId": null,
   "genres": [
-    "brightonindie",
-    "chamberpsych"
+    {
+      "genreName": "brighton indie",
+      "positioning": {
+        "top": 8137,
+        "left": 454
+      },
+      "style": {
+        "color": "#aa7d34",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0ba10cdcb1c731e63c21bae107d3e31c0e61169d",
+        "title": "e.g. Tigercub \"Play My Favourite Song\"",
+        "trackId": "4fNlUk5SjD5bltAlOZDCSC"
+      },
+      "elementId": "item937",
+      "href": "https://everynoise.com/engenremap-brightonindie.html"
+    },
+    {
+      "genreName": "chamber psych",
+      "positioning": {
+        "top": 10048,
+        "left": 515
+      },
+      "style": {
+        "color": "#8c8d56",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4fdea4bf38cc00b7f70a5723094ec031f964f09f",
+        "title": "e.g. Jane Weaver \"The Revolution of Super Visions\"",
+        "trackId": "63QQBvV5qzxQ4jIPg4stP4"
+      },
+      "elementId": "item2110",
+      "href": "https://everynoise.com/engenremap-chamberpsych.html"
+    }
   ]
 }

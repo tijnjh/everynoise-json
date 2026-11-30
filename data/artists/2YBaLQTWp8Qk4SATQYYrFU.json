@@ -15,9 +15,44 @@
   },
   "elementId": "item22",
   "href": "https://everynoise.com/artistprofile.html?id=2YBaLQTWp8Qk4SATQYYrFU",
-  "id": "2YBaLQTWp8Qk4SATQYYrFU",
+  "spotifyId": "2YBaLQTWp8Qk4SATQYYrFU",
+  "itunesId": null,
   "genres": [
-    "tamborazo",
-    "bandadeviento"
+    {
+      "genreName": "tamborazo",
+      "positioning": {
+        "top": 11329,
+        "left": 973
+      },
+      "style": {
+        "color": "#9b8b64",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c246b28fccea84538c7791c5f535dcd1567bca4b",
+        "title": "e.g. Autentico Tamborazo 2001 \"Arroyo Seco\"",
+        "trackId": "7j1VzbzFohJL4B4NfPSkVY"
+      },
+      "elementId": "item2910",
+      "href": "https://everynoise.com/engenremap-tamborazo.html"
+    },
+    {
+      "genreName": "banda de viento",
+      "positioning": {
+        "top": 12887,
+        "left": 1084
+      },
+      "style": {
+        "color": "#9a8077",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4439a0415c9b6c3d147c14ad9aff7a8d91f26b05",
+        "title": "e.g. Banda De Viento El Caimancito \"El Mil Amores\"",
+        "trackId": "0bK9LPdYfAIdHHIi4TqPqs"
+      },
+      "elementId": "item4988",
+      "href": "https://everynoise.com/engenremap-bandadeviento.html"
+    }
   ]
 }

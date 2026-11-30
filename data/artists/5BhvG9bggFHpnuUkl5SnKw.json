@@ -15,9 +15,44 @@
   },
   "elementId": "item58",
   "href": "https://everynoise.com/artistprofile.html?id=5BhvG9bggFHpnuUkl5SnKw",
-  "id": "5BhvG9bggFHpnuUkl5SnKw",
+  "spotifyId": "5BhvG9bggFHpnuUkl5SnKw",
+  "itunesId": null,
   "genres": [
-    "nycpop",
-    "neorb"
+    {
+      "genreName": "nyc pop",
+      "positioning": {
+        "top": 8249,
+        "left": 753
+      },
+      "style": {
+        "color": "#909112",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4badb0e24ef25b462c689171f86ae263e92ed5a2",
+        "title": "e.g. VÉRITÉ \"Somebody Else\"",
+        "trackId": "4sQAUIV88jrWg3I2cjBckE"
+      },
+      "elementId": "item774",
+      "href": "https://everynoise.com/engenremap-nycpop.html"
+    },
+    {
+      "genreName": "neo r&b",
+      "positioning": {
+        "top": 8753,
+        "left": 929
+      },
+      "style": {
+        "color": "#868d39",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/92c76d1cbfc47d028340733cbecfe86ad984cfc2",
+        "title": "e.g. Jordan Rakei \"Midnight Mischief (Tom Misch Remix)\"",
+        "trackId": "0aSPcMOs0ahKPGxsqMqbh2"
+      },
+      "elementId": "item1305",
+      "href": "https://everynoise.com/engenremap-neorb.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item109",
   "href": "https://everynoise.com/artistprofile.html?id=6MORDruPQe5LmpxyfAhA0N",
-  "id": "6MORDruPQe5LmpxyfAhA0N",
+  "spotifyId": "6MORDruPQe5LmpxyfAhA0N",
+  "itunesId": null,
   "genres": [
-    "southernsoulblues",
-    "smoothsoul"
+    {
+      "genreName": "southern soul blues",
+      "positioning": {
+        "top": 5138,
+        "left": 1045
+      },
+      "style": {
+        "color": "#988b0a",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0ce46fa37845dfff459fa1703aa0b1d8beef0253",
+        "title": "e.g. Stan Mosley \"Stomp\"",
+        "trackId": "5sraRdhps6BIkOFFVaBpGS"
+      },
+      "elementId": "item2638",
+      "href": "https://everynoise.com/engenremap-southernsoulblues.html"
+    },
+    {
+      "genreName": "smooth soul",
+      "positioning": {
+        "top": 5506,
+        "left": 959
+      },
+      "style": {
+        "color": "#948a18",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6ff7df40c04dee2dbbde01f8d42e7a3d57fd2d56",
+        "title": "e.g. Kloud 9 \"So Many Reasons (feat. Incognito)\"",
+        "trackId": "3eziLeVTBdftwsy4xyYuR1"
+      },
+      "elementId": "item3452",
+      "href": "https://everynoise.com/engenremap-smoothsoul.html"
+    }
   ]
 }

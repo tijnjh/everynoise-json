@@ -15,9 +15,44 @@
   },
   "elementId": "item10",
   "href": "https://everynoise.com/artistprofile.html?id=6eVWXmKBW7Iltub01D9R1c",
-  "id": "6eVWXmKBW7Iltub01D9R1c",
+  "spotifyId": "6eVWXmKBW7Iltub01D9R1c",
+  "itunesId": null,
   "genres": [
-    "modernalternativepop",
-    "bossbeat"
+    {
+      "genreName": "modern alternative pop",
+      "positioning": {
+        "top": 6916,
+        "left": 783
+      },
+      "style": {
+        "color": "#908f09",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7113aafe0475df7705ef19e7d8575e203499eb93",
+        "title": "e.g. Remi Wolf \"Photo ID (with Dominic Fike)\"",
+        "trackId": "1F35Dmog9pekyCVnH1eQpl"
+      },
+      "elementId": "item714",
+      "href": "https://everynoise.com/engenremap-modernalternativepop.html"
+    },
+    {
+      "genreName": "bossbeat",
+      "positioning": {
+        "top": 4367,
+        "left": 781
+      },
+      "style": {
+        "color": "#a68958",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9ddfa494c6e3a24a0ac2d82909432d13a13d2365",
+        "title": "e.g. Skinny Beats \"This Feeling\"",
+        "trackId": "6YevhEdqWRoU0UilJShzJA"
+      },
+      "elementId": "item808",
+      "href": "https://everynoise.com/engenremap-bossbeat.html"
+    }
   ]
 }

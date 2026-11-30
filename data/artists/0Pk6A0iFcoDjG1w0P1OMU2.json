@@ -15,10 +15,62 @@
   },
   "elementId": "item30",
   "href": "https://everynoise.com/artistprofile.html?id=0Pk6A0iFcoDjG1w0P1OMU2",
-  "id": "0Pk6A0iFcoDjG1w0P1OMU2",
+  "spotifyId": "0Pk6A0iFcoDjG1w0P1OMU2",
+  "itunesId": null,
   "genres": [
-    "argentineheavymetal",
-    "deathnroll",
-    "argentinemetal"
+    {
+      "genreName": "argentine heavy metal",
+      "positioning": {
+        "top": 8370,
+        "left": 287
+      },
+      "style": {
+        "color": "#d36220",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b5810f8c8e051a631c4ab378c1f3cf5741478ad2",
+        "title": "e.g. Tano Romano \"Te Quiero Contar\"",
+        "trackId": "4kKqAy3LfxiQhH3nnPY9et"
+      },
+      "elementId": "item1610",
+      "href": "https://everynoise.com/engenremap-argentineheavymetal.html"
+    },
+    {
+      "genreName": "death 'n' roll",
+      "positioning": {
+        "top": 10073,
+        "left": 176
+      },
+      "style": {
+        "color": "#e6476d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a36f77a328283e31661517f2a2784bb10ed76ac2",
+        "title": "e.g. Entombed \"Wolverine Blues\"",
+        "trackId": "6WBdwdLLif4kuG3s6ot8uB"
+      },
+      "elementId": "item3672",
+      "href": "https://everynoise.com/engenremap-deathnroll.html"
+    },
+    {
+      "genreName": "argentine metal",
+      "positioning": {
+        "top": 7780,
+        "left": 264
+      },
+      "style": {
+        "color": "#e1572e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9d58ff0b56a81456942da80f370c3c15840d8c7f",
+        "title": "e.g. Güemes \"Traidores de Mierda\"",
+        "trackId": "0Aex6mlMf0iyfp5jmeMQ1i"
+      },
+      "elementId": "item3929",
+      "href": "https://everynoise.com/engenremap-argentinemetal.html"
+    }
   ]
 }

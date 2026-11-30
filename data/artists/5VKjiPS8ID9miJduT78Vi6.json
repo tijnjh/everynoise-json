@@ -15,9 +15,44 @@
   },
   "elementId": "item105",
   "href": "https://everynoise.com/artistprofile.html?id=5VKjiPS8ID9miJduT78Vi6",
-  "id": "5VKjiPS8ID9miJduT78Vi6",
+  "spotifyId": "5VKjiPS8ID9miJduT78Vi6",
+  "itunesId": 5415723,
   "genres": [
-    "baroqueensemble",
-    "americanearlymusic"
+    {
+      "genreName": "baroque ensemble",
+      "positioning": {
+        "top": 20468,
+        "left": 298
+      },
+      "style": {
+        "color": "#22a65e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/216cf72952910abff24563eb9b30297c4fc88af0",
+        "title": "e.g. Ensemble Zefiro \"Ouverture \"Wassermusik\" in C Major, TWV 55:C3: I. Ouverture\"",
+        "trackId": "1Na10M1YfOgXulc8bVZc3P"
+      },
+      "elementId": "item5298",
+      "href": "https://everynoise.com/engenremap-baroqueensemble.html"
+    },
+    {
+      "genreName": "american early music",
+      "positioning": {
+        "top": 21535,
+        "left": 302
+      },
+      "style": {
+        "color": "#1da430",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8f3c864eb9d159305094f3be5ef4278400c73070",
+        "title": "e.g. Piffaro \"Si habrá en este baldrés?\"",
+        "trackId": "0xLQ3nSLKWyS11QxLI3x04"
+      },
+      "elementId": "item5548",
+      "href": "https://everynoise.com/engenremap-americanearlymusic.html"
+    }
   ]
 }

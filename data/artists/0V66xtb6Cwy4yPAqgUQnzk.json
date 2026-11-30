@@ -15,9 +15,44 @@
   },
   "elementId": "item19",
   "href": "https://everynoise.com/artistprofile.html?id=0V66xtb6Cwy4yPAqgUQnzk",
-  "id": "0V66xtb6Cwy4yPAqgUQnzk",
+  "spotifyId": "0V66xtb6Cwy4yPAqgUQnzk",
+  "itunesId": null,
   "genres": [
-    "vintagechanson",
-    "frenchfolk"
+    {
+      "genreName": "vintage chanson",
+      "positioning": {
+        "top": 20614,
+        "left": 821
+      },
+      "style": {
+        "color": "#4c9507",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/56cdcd55645a1eef33d34e51015f1c2db65caeeb",
+        "title": "e.g. Reda Caire \"Si Tu Reviens\"",
+        "trackId": "68nPGyxGba6MsxyPg0pLI2"
+      },
+      "elementId": "item3661",
+      "href": "https://everynoise.com/engenremap-vintagechanson.html"
+    },
+    {
+      "genreName": "french folk",
+      "positioning": {
+        "top": 17884,
+        "left": 841
+      },
+      "style": {
+        "color": "#4f9b0d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f7d670dbb4b7ac27e44f76484f46d5dbcd554685",
+        "title": "e.g. Marc Robine \"Le pieu (l'estaque)\"",
+        "trackId": "1CKo7cmrH8wF6teIh5dlDT"
+      },
+      "elementId": "item4462",
+      "href": "https://everynoise.com/engenremap-frenchfolk.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item1",
   "href": "https://everynoise.com/artistprofile.html?id=48nHO1cuTbpx4ELhChsxX1",
-  "id": "48nHO1cuTbpx4ELhChsxX1",
+  "spotifyId": "48nHO1cuTbpx4ELhChsxX1",
+  "itunesId": null,
   "genres": [
-    "wave",
-    "witchhouse"
+    {
+      "genreName": "wave",
+      "positioning": {
+        "top": 4354,
+        "left": 554
+      },
+      "style": {
+        "color": "#a49697",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f901bcada45b0b8e343894df6c2645551ce18bb1",
+        "title": "e.g. Sorsari \"Dyne\"",
+        "trackId": "4UCxJssdyskC2vMvbcrheM"
+      },
+      "elementId": "item1520",
+      "href": "https://everynoise.com/engenremap-wave.html"
+    },
+    {
+      "genreName": "witch house",
+      "positioning": {
+        "top": 5026,
+        "left": 384
+      },
+      "style": {
+        "color": "#ad8c9b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fe43be487522b6b3f3e474749ddf523095a9fb45",
+        "title": "e.g. DREAM BLACK \"Wasted Time\"",
+        "trackId": "69uONV2AtHVO7VB6KBwGFi"
+      },
+      "elementId": "item1979",
+      "href": "https://everynoise.com/engenremap-witchhouse.html"
+    }
   ]
 }

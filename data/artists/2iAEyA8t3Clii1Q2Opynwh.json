@@ -15,9 +15,44 @@
   },
   "elementId": "item68",
   "href": "https://everynoise.com/artistprofile.html?id=2iAEyA8t3Clii1Q2Opynwh",
-  "id": "2iAEyA8t3Clii1Q2Opynwh",
+  "spotifyId": "2iAEyA8t3Clii1Q2Opynwh",
+  "itunesId": null,
   "genres": [
-    "dixieland",
-    "swedishjazz"
+    {
+      "genreName": "dixieland",
+      "positioning": {
+        "top": 19521,
+        "left": 1028
+      },
+      "style": {
+        "color": "#5d8077",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/86e25b67bdabc01583ad4fd2f5797c07c2a4a615",
+        "title": "e.g. King Oliver \"Speakeasy Blues\"",
+        "trackId": "1mWA7EZ5MEVD7GJg57wPpB"
+      },
+      "elementId": "item1331",
+      "href": "https://everynoise.com/engenremap-dixieland.html"
+    },
+    {
+      "genreName": "swedish jazz",
+      "positioning": {
+        "top": 17926,
+        "left": 721
+      },
+      "style": {
+        "color": "#4f9a62",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a1a7acbbbdb7399646f5a00c3e5d7c5ec03d173b",
+        "title": "e.g. Esbjörn Svensson Trio \"Where We Used To Live\"",
+        "trackId": "0Y6WjYBWld3reWsTMT8FTd"
+      },
+      "elementId": "item1974",
+      "href": "https://everynoise.com/engenremap-swedishjazz.html"
+    }
   ]
 }

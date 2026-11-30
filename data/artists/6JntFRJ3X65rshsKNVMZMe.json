@@ -15,9 +15,44 @@
   },
   "elementId": "item147",
   "href": "https://everynoise.com/artistprofile.html?id=6JntFRJ3X65rshsKNVMZMe",
-  "id": "6JntFRJ3X65rshsKNVMZMe",
+  "spotifyId": "6JntFRJ3X65rshsKNVMZMe",
+  "itunesId": null,
   "genres": [
-    "powerbluesrock",
-    "germanblues"
+    {
+      "genreName": "power blues-rock",
+      "positioning": {
+        "top": 10945,
+        "left": 573
+      },
+      "style": {
+        "color": "#af7a22",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4c2d6e01b3db9b0d9b8456821790bbc406d4cb99",
+        "title": "e.g. The Beat Daddys \"These Chains\"",
+        "trackId": "5BsKgUDVlWBIoHvqdn7v6D"
+      },
+      "elementId": "item3507",
+      "href": "https://everynoise.com/engenremap-powerbluesrock.html"
+    },
+    {
+      "genreName": "german blues",
+      "positioning": {
+        "top": 12585,
+        "left": 815
+      },
+      "style": {
+        "color": "#928421",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a1a30152cd2b4dd9c8907d84fd162e97c73ab6de",
+        "title": "e.g. Gregor Hilden \"I Wouldn't Tread a Dog\"",
+        "trackId": "3ksGtFpyM4XLghPC5DFbeP"
+      },
+      "elementId": "item4298",
+      "href": "https://everynoise.com/engenremap-germanblues.html"
+    }
   ]
 }

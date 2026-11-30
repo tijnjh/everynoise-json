@@ -15,9 +15,44 @@
   },
   "elementId": "item70",
   "href": "https://everynoise.com/artistprofile.html?id=5Du6epzSA1P9MAdQTIzHwO",
-  "id": "5Du6epzSA1P9MAdQTIzHwO",
+  "spotifyId": "5Du6epzSA1P9MAdQTIzHwO",
+  "itunesId": 1363746789,
   "genres": [
-    "romanianrock",
-    "romanianpunk"
+    {
+      "genreName": "romanian rock",
+      "positioning": {
+        "top": 7360,
+        "left": 596
+      },
+      "style": {
+        "color": "#a28619",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5f0e5045d9ab2052841c1265be753cb3ec52dcf6",
+        "title": "e.g. Timpuri Noi \"Adeline\"",
+        "trackId": "7cgq9Q0vsC8zC6WuMNSSnj"
+      },
+      "elementId": "item2918",
+      "href": "https://everynoise.com/engenremap-romanianrock.html"
+    },
+    {
+      "genreName": "romanian punk",
+      "positioning": {
+        "top": 6112,
+        "left": 512
+      },
+      "style": {
+        "color": "#c56b27",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9a753316f0b3a7743c4bfd82ea5dfbea08238800",
+        "title": "e.g. Fuck You! Dracu \"Bătaie Pe Alee\"",
+        "trackId": "658YScRLsdiI6hxIBouags"
+      },
+      "elementId": "item5363",
+      "href": "https://everynoise.com/engenremap-romanianpunk.html"
+    }
   ]
 }

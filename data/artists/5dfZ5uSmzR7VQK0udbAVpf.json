@@ -15,10 +15,62 @@
   },
   "elementId": "item12",
   "href": "https://everynoise.com/artistprofile.html?id=5dfZ5uSmzR7VQK0udbAVpf",
-  "id": "5dfZ5uSmzR7VQK0udbAVpf",
+  "spotifyId": "5dfZ5uSmzR7VQK0udbAVpf",
+  "itunesId": null,
   "genres": [
-    "vpop",
-    "vietnamesemelodicrap",
-    "vietnameseidolpop"
+    {
+      "genreName": "v-pop",
+      "positioning": {
+        "top": 10785,
+        "left": 724
+      },
+      "style": {
+        "color": "#8c9407",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3b933496e9fbf6f241ab0b5758413c3297e7524e",
+        "title": "e.g. Miu Lê \"Vì Mẹ Anh Bắt Chia Tay\"",
+        "trackId": "5mG5cQE6SEYxnGCX3I09IC"
+      },
+      "elementId": "item345",
+      "href": "https://everynoise.com/engenremap-vpop.html"
+    },
+    {
+      "genreName": "vietnamese melodic rap",
+      "positioning": {
+        "top": 7778,
+        "left": 1017
+      },
+      "style": {
+        "color": "#999414",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a74326996084615040fa2f03ab959fcc2827b267",
+        "title": "e.g. Coldzy \"If You Said So (feat. Wxrdie & 2Pillz)\"",
+        "trackId": "0HoW6vYSTE9eutD16ZpXv0"
+      },
+      "elementId": "item845",
+      "href": "https://everynoise.com/engenremap-vietnamesemelodicrap.html"
+    },
+    {
+      "genreName": "vietnamese idol pop",
+      "positioning": {
+        "top": 8347,
+        "left": 879
+      },
+      "style": {
+        "color": "#a58708",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0573c7ef48a5df9401dea17db7c63acfd86820e6",
+        "title": "e.g. Tóc Tiên \"Có Ai Thương Em Như Anh\"",
+        "trackId": "7AD5F85waSb3yZxZxEXhJM"
+      },
+      "elementId": "item2320",
+      "href": "https://everynoise.com/engenremap-vietnameseidolpop.html"
+    }
   ]
 }

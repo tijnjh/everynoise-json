@@ -15,9 +15,44 @@
   },
   "elementId": "item37",
   "href": "https://everynoise.com/artistprofile.html?id=06OrJ7d6QzfsaHsk4NAW8W",
-  "id": "06OrJ7d6QzfsaHsk4NAW8W",
+  "spotifyId": "06OrJ7d6QzfsaHsk4NAW8W",
+  "itunesId": null,
   "genres": [
-    "metalmineiro",
-    "metalcristao"
+    {
+      "genreName": "metal mineiro",
+      "positioning": {
+        "top": 10515,
+        "left": 238
+      },
+      "style": {
+        "color": "#e04648",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8a045b95a4b986cfd56b34b3aeb12d79a13fe104",
+        "title": "e.g. Chakal \"May Not The Mankind Suffer\"",
+        "trackId": "24QH3CWWTeegBTh5K3Xx4A"
+      },
+      "elementId": "item2756",
+      "href": "https://everynoise.com/engenremap-metalmineiro.html"
+    },
+    {
+      "genreName": "metal cristao",
+      "positioning": {
+        "top": 8025,
+        "left": 225
+      },
+      "style": {
+        "color": "#d8533c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ee0e07ab00d2d922016231edbe55dab4c310b422",
+        "title": "e.g. Implement \"Pentecostal Insanity\"",
+        "trackId": "5FVPn1COdE3krnjhCVzDqy"
+      },
+      "elementId": "item6003",
+      "href": "https://everynoise.com/engenremap-metalcristao.html"
+    }
   ]
 }

@@ -15,10 +15,62 @@
   },
   "elementId": "item13",
   "href": "https://everynoise.com/artistprofile.html?id=1XgFuvRd7r5g0h844A5ZUQ",
-  "id": "1XgFuvRd7r5g0h844A5ZUQ",
+  "spotifyId": "1XgFuvRd7r5g0h844A5ZUQ",
+  "itunesId": null,
   "genres": [
-    "talentshow",
-    "boyband",
-    "europop"
+    {
+      "genreName": "talent show",
+      "positioning": {
+        "top": 4617,
+        "left": 683
+      },
+      "style": {
+        "color": "#b18405",
+        "fontSize": "111%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9569ed39233720069f71c9e0503af9b2862c33d6",
+        "title": "e.g. Olly Murs \"Troublemaker (feat. Flo Rida)\"",
+        "trackId": "6s8nHXTJVqFjXE4yVZPDHR"
+      },
+      "elementId": "item112",
+      "href": "https://everynoise.com/engenremap-talentshow.html"
+    },
+    {
+      "genreName": "boy band",
+      "positioning": {
+        "top": 3653,
+        "left": 718
+      },
+      "style": {
+        "color": "#ab8303",
+        "fontSize": "111%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/261d429233ad5f69295d41d5a7a115a9b79c59ef",
+        "title": "e.g. All-4-One \"I Swear\"",
+        "trackId": "4WUnM4KNZ0kjp0CUeoyOnS"
+      },
+      "elementId": "item119",
+      "href": "https://everynoise.com/engenremap-boyband.html"
+    },
+    {
+      "genreName": "europop",
+      "positioning": {
+        "top": 2922,
+        "left": 786
+      },
+      "style": {
+        "color": "#be7f11",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/eef43d18f73d83ff358852d874dd564f55e86932",
+        "title": "e.g. Ace of Base \"All That She Wants\"",
+        "trackId": "6kWJvPfC4DgUpRsXKNa9z9"
+      },
+      "elementId": "item152",
+      "href": "https://everynoise.com/engenremap-europop.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item130",
   "href": "https://everynoise.com/artistprofile.html?id=5fsijoYZJCSUFgM1c7rnxr",
-  "id": "5fsijoYZJCSUFgM1c7rnxr",
+  "spotifyId": "5fsijoYZJCSUFgM1c7rnxr",
+  "itunesId": null,
   "genres": [
-    "finnishdeathmetal",
-    "finnishblackmetal"
+    {
+      "genreName": "finnish death metal",
+      "positioning": {
+        "top": 6027,
+        "left": 127
+      },
+      "style": {
+        "color": "#e15766",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7e97625f5302e18c3090d7a6031f1fdf3e354d58",
+        "title": "e.g. Eternal Tears Of Sorrow \"Sakura No Rei\"",
+        "trackId": "3BiMXYAy3O9NGByIPNcyt0"
+      },
+      "elementId": "item2197",
+      "href": "https://everynoise.com/engenremap-finnishdeathmetal.html"
+    },
+    {
+      "genreName": "finnish black metal",
+      "positioning": {
+        "top": 9549,
+        "left": 47
+      },
+      "style": {
+        "color": "#d33e95",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ee0c612474090c7a613503ac53fe532e2608d0c9",
+        "title": "e.g. Sarastus \"Open The Noxious Veins\"",
+        "trackId": "7qa0hLmSqpxUfEzJAlcTpB"
+      },
+      "elementId": "item4306",
+      "href": "https://everynoise.com/engenremap-finnishblackmetal.html"
+    }
   ]
 }

@@ -15,11 +15,80 @@
   },
   "elementId": "item21",
   "href": "https://everynoise.com/artistprofile.html?id=13rS3lCWshTVt6HsCNjvBI",
-  "id": "13rS3lCWshTVt6HsCNjvBI",
+  "spotifyId": "13rS3lCWshTVt6HsCNjvBI",
+  "itunesId": null,
   "genres": [
-    "grungegaze",
-    "americanshoegaze",
-    "americanpostrock",
-    "doomgaze"
+    {
+      "genreName": "grungegaze",
+      "positioning": {
+        "top": 6530,
+        "left": 143
+      },
+      "style": {
+        "color": "#b9737b",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/28584f73b398e4af72bacc1fada4f3cfcf489cec",
+        "title": "e.g. Downward \"Your Way\"",
+        "trackId": "35vNfLChAWby8ybNdhARNK"
+      },
+      "elementId": "item1352",
+      "href": "https://everynoise.com/engenremap-grungegaze.html"
+    },
+    {
+      "genreName": "american shoegaze",
+      "positioning": {
+        "top": 8394,
+        "left": 147
+      },
+      "style": {
+        "color": "#ad749c",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5daf1c2476d9a1efac233cfcd8b4bf0734272ca7",
+        "title": "e.g. trauma ray \"Relay\"",
+        "trackId": "3vuG06ETVyqQlxW2wbBVjg"
+      },
+      "elementId": "item1364",
+      "href": "https://everynoise.com/engenremap-americanshoegaze.html"
+    },
+    {
+      "genreName": "american post-rock",
+      "positioning": {
+        "top": 11271,
+        "left": 310
+      },
+      "style": {
+        "color": "#8690c2",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ddf1da61fffc4deb1a7489595152c0084e978f9c",
+        "title": "e.g. Ranges \"Tower\"",
+        "trackId": "4ZYd1dYYikHsyurPN3jazZ"
+      },
+      "elementId": "item2469",
+      "href": "https://everynoise.com/engenremap-americanpostrock.html"
+    },
+    {
+      "genreName": "doomgaze",
+      "positioning": {
+        "top": 10042,
+        "left": 88
+      },
+      "style": {
+        "color": "#8b80ab",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7ad9cc8c7c2c76569e0ea2c09d117cbbe27bae8e",
+        "title": "e.g. Holy Fawn \"Dark Stone\"",
+        "trackId": "4WVb36fxYnEHVKDKiMRZHw"
+      },
+      "elementId": "item2649",
+      "href": "https://everynoise.com/engenremap-doomgaze.html"
+    }
   ]
 }

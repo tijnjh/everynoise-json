@@ -15,11 +15,80 @@
   },
   "elementId": "item31",
   "href": "https://everynoise.com/artistprofile.html?id=30iuQTTr3l7QihN6KKgJrG",
-  "id": "30iuQTTr3l7QihN6KKgJrG",
+  "spotifyId": "30iuQTTr3l7QihN6KKgJrG",
+  "itunesId": null,
   "genres": [
-    "cancionmelodica",
-    "musicatradicionalcubana",
-    "bolerocubano",
-    "spanishinvasion"
+    {
+      "genreName": "cancion melodica",
+      "positioning": {
+        "top": 16891,
+        "left": 607
+      },
+      "style": {
+        "color": "#6d9305",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/06d6db803f9abf09ef2869fa2af327905e1b6fd8",
+        "title": "e.g. Massiel \"Brindaremos por él\"",
+        "trackId": "3FVpM9dyJHgiTNYcp87dId"
+      },
+      "elementId": "item363",
+      "href": "https://everynoise.com/engenremap-cancionmelodica.html"
+    },
+    {
+      "genreName": "musica tradicional cubana",
+      "positioning": {
+        "top": 16745,
+        "left": 1023
+      },
+      "style": {
+        "color": "#868331",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7e6da4424bc9db17120a5b13add904ca74862c18",
+        "title": "e.g. Ñico Saquito \"Maria Cristina\"",
+        "trackId": "3hqjYthxFa5f21ISWn9xdN"
+      },
+      "elementId": "item1268",
+      "href": "https://everynoise.com/engenremap-musicatradicionalcubana.html"
+    },
+    {
+      "genreName": "bolero cubano",
+      "positioning": {
+        "top": 18147,
+        "left": 889
+      },
+      "style": {
+        "color": "#6b8c0e",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cb6491405814bea8613d698722936b7011e2e744",
+        "title": "e.g. Orlando Vallejo \"Un Amigo Mío\"",
+        "trackId": "4OXfZKIAfRQdFRaO9YXxkd"
+      },
+      "elementId": "item2807",
+      "href": "https://everynoise.com/engenremap-bolerocubano.html"
+    },
+    {
+      "genreName": "spanish invasion",
+      "positioning": {
+        "top": 15287,
+        "left": 694
+      },
+      "style": {
+        "color": "#8a8711",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bb934a28be4af8bae7bb2b1615f932b0d5b703d4",
+        "title": "e.g. Los Stop \"Tres Cosas (Salud, Dinero y Amor)\"",
+        "trackId": "4J3WKMplrSg2rM4lEvEBa0"
+      },
+      "elementId": "item2835",
+      "href": "https://everynoise.com/engenremap-spanishinvasion.html"
+    }
   ]
 }

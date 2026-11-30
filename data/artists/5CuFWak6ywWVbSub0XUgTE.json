@@ -15,9 +15,44 @@
   },
   "elementId": "item42",
   "href": "https://everynoise.com/artistprofile.html?id=5CuFWak6ywWVbSub0XUgTE",
-  "id": "5CuFWak6ywWVbSub0XUgTE",
+  "spotifyId": "5CuFWak6ywWVbSub0XUgTE",
+  "itunesId": null,
   "genres": [
-    "germandeathmetal",
-    "grimdeathmetal"
+    {
+      "genreName": "german death metal",
+      "positioning": {
+        "top": 6579,
+        "left": 176
+      },
+      "style": {
+        "color": "#e64471",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/dc82ba63b9027063f5d392c8fc6ba490e5c26773",
+        "title": "e.g. Deserted Fear \"Reborn Paradise\"",
+        "trackId": "07LT9HPRxaw6ZbkPZ9f4Ti"
+      },
+      "elementId": "item4392",
+      "href": "https://everynoise.com/engenremap-germandeathmetal.html"
+    },
+    {
+      "genreName": "grim death metal",
+      "positioning": {
+        "top": 11636,
+        "left": 163
+      },
+      "style": {
+        "color": "#da4294",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1296d849e71f56eae5d6ccbb00e343468e978b52",
+        "title": "e.g. Inverted \"Diabolical Ceremonies\"",
+        "trackId": "596fAyhuQ6qq9sVeBkHARA"
+      },
+      "elementId": "item5663",
+      "href": "https://everynoise.com/engenremap-grimdeathmetal.html"
+    }
   ]
 }

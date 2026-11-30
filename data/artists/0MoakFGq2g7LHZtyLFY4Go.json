@@ -15,9 +15,44 @@
   },
   "elementId": "item101",
   "href": "https://everynoise.com/artistprofile.html?id=0MoakFGq2g7LHZtyLFY4Go",
-  "id": "0MoakFGq2g7LHZtyLFY4Go",
+  "spotifyId": "0MoakFGq2g7LHZtyLFY4Go",
+  "itunesId": null,
   "genres": [
-    "americancontemporaryclassical",
-    "americanmodernclassical"
+    {
+      "genreName": "american contemporary classical",
+      "positioning": {
+        "top": 21316,
+        "left": 384
+      },
+      "style": {
+        "color": "#1ea1a1",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a2aeaffc67625ec826307b8215ad569d085e35a6",
+        "title": "e.g. John Cage \"In a Landscape\"",
+        "trackId": "1qbrS9PKOzsack0g7LiBhh"
+      },
+      "elementId": "item2314",
+      "href": "https://everynoise.com/engenremap-americancontemporaryclassical.html"
+    },
+    {
+      "genreName": "american modern classical",
+      "positioning": {
+        "top": 21133,
+        "left": 488
+      },
+      "style": {
+        "color": "#329a90",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d987256e9c9bb920a0845b835a1437ec21a7ac7c",
+        "title": "e.g. Howard Hanson \"Symphony No. 2, Op. 30, \"Romantic\": III. Allegro con brio\"",
+        "trackId": "120fEgghFDUva8mImcg2Zd"
+      },
+      "elementId": "item2395",
+      "href": "https://everynoise.com/engenremap-americanmodernclassical.html"
+    }
   ]
 }

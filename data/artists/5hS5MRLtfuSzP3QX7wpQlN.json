@@ -15,10 +15,62 @@
   },
   "elementId": "item88",
   "href": "https://everynoise.com/artistprofile.html?id=5hS5MRLtfuSzP3QX7wpQlN",
-  "id": "5hS5MRLtfuSzP3QX7wpQlN",
+  "spotifyId": "5hS5MRLtfuSzP3QX7wpQlN",
+  "itunesId": 1650369095,
   "genres": [
-    "russianpop",
-    "classicrussianpop",
-    "kavkaz"
+    {
+      "genreName": "russian pop",
+      "positioning": {
+        "top": 3632,
+        "left": 847
+      },
+      "style": {
+        "color": "#ba8308",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e9e94096a21faab92eab886e8b06dda16aed694e",
+        "title": "e.g. Elena Temnikova \"Импульсы города\"",
+        "trackId": "62nHtpBeYC0LVKLGkq1UyK"
+      },
+      "elementId": "item433",
+      "href": "https://everynoise.com/engenremap-russianpop.html"
+    },
+    {
+      "genreName": "classic russian pop",
+      "positioning": {
+        "top": 8651,
+        "left": 821
+      },
+      "style": {
+        "color": "#9c820a",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4da500af403c3221a992ae5e83ea0c2d9380cda0",
+        "title": "e.g. Alexander Buinov \"Пусть\"",
+        "trackId": "16EATs4npJbeIrBnO5WZnv"
+      },
+      "elementId": "item1135",
+      "href": "https://everynoise.com/engenremap-classicrussianpop.html"
+    },
+    {
+      "genreName": "kavkaz",
+      "positioning": {
+        "top": 4160,
+        "left": 905
+      },
+      "style": {
+        "color": "#c48009",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b174a6ce5bab7cabc95da303903b433f322612a3",
+        "title": "e.g. Азамат Пхешхов \"Роза\"",
+        "trackId": "4Go2WIMeY06Ri6NcB9Xkyt"
+      },
+      "elementId": "item1679",
+      "href": "https://everynoise.com/engenremap-kavkaz.html"
+    }
   ]
 }

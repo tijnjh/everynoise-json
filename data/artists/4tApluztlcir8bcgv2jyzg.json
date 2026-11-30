@@ -15,9 +15,44 @@
   },
   "elementId": "item253",
   "href": "https://everynoise.com/artistprofile.html?id=4tApluztlcir8bcgv2jyzg",
-  "id": "4tApluztlcir8bcgv2jyzg",
+  "spotifyId": "4tApluztlcir8bcgv2jyzg",
+  "itunesId": null,
   "genres": [
-    "earlymusicensemble",
-    "violadagamba"
+    {
+      "genreName": "early music ensemble",
+      "positioning": {
+        "top": 21230,
+        "left": 327
+      },
+      "style": {
+        "color": "#21a658",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c0024769625b11ea0fbf8d6684ec8863ecca2646",
+        "title": "e.g. The Rose Consort Of Viols \"Pavan\"",
+        "trackId": "2jaVkgkBqhb6OLH3qi4Qjr"
+      },
+      "elementId": "item2482",
+      "href": "https://everynoise.com/engenremap-earlymusicensemble.html"
+    },
+    {
+      "genreName": "viola da gamba",
+      "positioning": {
+        "top": 20690,
+        "left": 296
+      },
+      "style": {
+        "color": "#21a175",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/facacdc681032bc694d4052f48fc1860553c22ad",
+        "title": "e.g. Philippe Pierlot \"Pièces de viole, Livre 2 - Suite No. 3 in D Major: No. 63. Les Voix Humaines (Lentement)\"",
+        "trackId": "1b7Gui95FOHRRza7gh8KDf"
+      },
+      "elementId": "item5080",
+      "href": "https://everynoise.com/engenremap-violadagamba.html"
+    }
   ]
 }

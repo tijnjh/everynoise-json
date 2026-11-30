@@ -15,9 +15,44 @@
   },
   "elementId": "item41",
   "href": "https://everynoise.com/artistprofile.html?id=6ij1uoLkhBmylkfmXDctHs",
-  "id": "6ij1uoLkhBmylkfmXDctHs",
+  "spotifyId": "6ij1uoLkhBmylkfmXDctHs",
+  "itunesId": 278619504,
   "genres": [
-    "progressivedoom",
-    "neotraddoommetal"
+    {
+      "genreName": "progressive doom",
+      "positioning": {
+        "top": 9525,
+        "left": 158
+      },
+      "style": {
+        "color": "#b27558",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ffa3e027e2278b725671296393dd189be8acb511",
+        "title": "e.g. Anathema \"One Last Goodbye - Remastered\"",
+        "trackId": "0jQxDAN0CBuIdAqbR4OnzV"
+      },
+      "elementId": "item3401",
+      "href": "https://everynoise.com/engenremap-progressivedoom.html"
+    },
+    {
+      "genreName": "neo-trad doom metal",
+      "positioning": {
+        "top": 11283,
+        "left": 247
+      },
+      "style": {
+        "color": "#b57443",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/89575bd5044de15ea9c66dd9b77e58bb1a64b8d6",
+        "title": "e.g. Iron Void \"Grave Dance\"",
+        "trackId": "3xjz4cZDFCGUKkjxlP348b"
+      },
+      "elementId": "item5947",
+      "href": "https://everynoise.com/engenremap-neotraddoommetal.html"
+    }
   ]
 }

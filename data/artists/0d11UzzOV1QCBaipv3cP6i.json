@@ -15,10 +15,62 @@
   },
   "elementId": "item61",
   "href": "https://everynoise.com/artistprofile.html?id=0d11UzzOV1QCBaipv3cP6i",
-  "id": "0d11UzzOV1QCBaipv3cP6i",
+  "spotifyId": "0d11UzzOV1QCBaipv3cP6i",
+  "itunesId": null,
   "genres": [
-    "austropop",
-    "austrianhiphop",
-    "austrianindie"
+    {
+      "genreName": "austropop",
+      "positioning": {
+        "top": 11329,
+        "left": 832
+      },
+      "style": {
+        "color": "#91820b",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f69633c5fd69140d8d6a7b6407e25b30390a69f9",
+        "title": "e.g. Ostbahn-Kurti & Die Chefpartie \"Feuer\"",
+        "trackId": "0N6s9EmhiZv7mCOqyIUp4s"
+      },
+      "elementId": "item1053",
+      "href": "https://everynoise.com/engenremap-austropop.html"
+    },
+    {
+      "genreName": "austrian hip hop",
+      "positioning": {
+        "top": 10734,
+        "left": 1005
+      },
+      "style": {
+        "color": "#a8831d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a6586bf806aa14d03fb7ab2cc3a6cf5b51c65eaa",
+        "title": "e.g. Monobrother \"The Bill Please!\"",
+        "trackId": "3l30mQBH742WffS9a2iW0H"
+      },
+      "elementId": "item3120",
+      "href": "https://everynoise.com/engenremap-austrianhiphop.html"
+    },
+    {
+      "genreName": "austrian indie",
+      "positioning": {
+        "top": 8689,
+        "left": 713
+      },
+      "style": {
+        "color": "#8c9025",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6f795558e6870a25de524f533fa00280ec1b2cf9",
+        "title": "e.g. My Ugly Clementine \"Who\"",
+        "trackId": "5ChsCz0T4RykLavAqqwzHv"
+      },
+      "elementId": "item3156",
+      "href": "https://everynoise.com/engenremap-austrianindie.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item44",
   "href": "https://everynoise.com/artistprofile.html?id=7DEUTpGpjREmY0D3px08yY",
-  "id": "7DEUTpGpjREmY0D3px08yY",
+  "spotifyId": "7DEUTpGpjREmY0D3px08yY",
+  "itunesId": null,
   "genres": [
-    "rockandaluz",
-    "spanishprog"
+    {
+      "genreName": "rock andaluz",
+      "positioning": {
+        "top": 10628,
+        "left": 650
+      },
+      "style": {
+        "color": "#b67a0f",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f0326fa645f4ab00b3302cf143f5dd4ff72becad",
+        "title": "e.g. MARTIRES DEL COMPAS \"Colores\"",
+        "trackId": "7DuGsuSO82wJJLSrVS1Mqe"
+      },
+      "elementId": "item1595",
+      "href": "https://everynoise.com/engenremap-rockandaluz.html"
+    },
+    {
+      "genreName": "spanish prog",
+      "positioning": {
+        "top": 13096,
+        "left": 479
+      },
+      "style": {
+        "color": "#9d8024",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d85d0f922473f49ea29141f0bf8f8aa0936ed0ad",
+        "title": "e.g. Gualberto \"Terraplén (feat. Enrique Morente)\"",
+        "trackId": "7oiMqZxCPoejdiNICTXOP8"
+      },
+      "elementId": "item3948",
+      "href": "https://everynoise.com/engenremap-spanishprog.html"
+    }
   ]
 }

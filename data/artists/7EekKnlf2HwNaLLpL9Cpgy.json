@@ -15,10 +15,62 @@
   },
   "elementId": "item123",
   "href": "https://everynoise.com/artistprofile.html?id=7EekKnlf2HwNaLLpL9Cpgy",
-  "id": "7EekKnlf2HwNaLLpL9Cpgy",
+  "spotifyId": "7EekKnlf2HwNaLLpL9Cpgy",
+  "itunesId": 307648780,
   "genres": [
-    "contemporarycountry",
-    "countrypop",
-    "arkansascountry"
+    {
+      "genreName": "contemporary country",
+      "positioning": {
+        "top": 6852,
+        "left": 554
+      },
+      "style": {
+        "color": "#a58801",
+        "fontSize": "120%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3587df4ee9fd89943486a6b3ee7d0bb7c19bfb35",
+        "title": "e.g. Lee Brice \"One Of Them Girls\"",
+        "trackId": "6uyiyatWPCqC59Mm4rO8xL"
+      },
+      "elementId": "item31",
+      "href": "https://everynoise.com/engenremap-contemporarycountry.html"
+    },
+    {
+      "genreName": "country pop",
+      "positioning": {
+        "top": 6394,
+        "left": 537
+      },
+      "style": {
+        "color": "#a78902",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7f89d9a7d71a197df028f78f82fea448eea66730",
+        "title": "e.g. Brandon Ray \"Hold On (feat. Lauren Weintraub)\"",
+        "trackId": "1SaOxracjoBQ9I49nHP4a6"
+      },
+      "elementId": "item430",
+      "href": "https://everynoise.com/engenremap-countrypop.html"
+    },
+    {
+      "genreName": "arkansas country",
+      "positioning": {
+        "top": 16014,
+        "left": 937
+      },
+      "style": {
+        "color": "#718707",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ac0e9b639f69e209536002431e20a2d3337557d5",
+        "title": "e.g. Jim Ed Brown \"Pop a Top\"",
+        "trackId": "1YQa6yURPTxDHDjPHC5nEf"
+      },
+      "elementId": "item745",
+      "href": "https://everynoise.com/engenremap-arkansascountry.html"
+    }
   ]
 }

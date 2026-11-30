@@ -15,9 +15,44 @@
   },
   "elementId": "item70",
   "href": "https://everynoise.com/artistprofile.html?id=3BveROYfEF9Tggv7GtCyak",
-  "id": "3BveROYfEF9Tggv7GtCyak",
+  "spotifyId": "3BveROYfEF9Tggv7GtCyak",
+  "itunesId": null,
   "genres": [
-    "modernmelodichardcore",
-    "tulsaindie"
+    {
+      "genreName": "modern melodic hardcore",
+      "positioning": {
+        "top": 7804,
+        "left": 227
+      },
+      "style": {
+        "color": "#e7501e",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/29a346d34c32d1799a994d30c1d50e29c4e8aaf2",
+        "title": "e.g. Mil-Spec \"The Days Don't End\"",
+        "trackId": "2UYWP1CkAdBOy6XMgzaUCA"
+      },
+      "elementId": "item2019",
+      "href": "https://everynoise.com/engenremap-modernmelodichardcore.html"
+    },
+    {
+      "genreName": "tulsa indie",
+      "positioning": {
+        "top": 7497,
+        "left": 447
+      },
+      "style": {
+        "color": "#a48221",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ae70e83b3e762b09c0fdd11389bf50d6354f253c",
+        "title": "e.g. CLIFFDIVER \"New Vegas Bomb\"",
+        "trackId": "5Ep5ncHR6Tbv5ryKSRjYwr"
+      },
+      "elementId": "item3037",
+      "href": "https://everynoise.com/engenremap-tulsaindie.html"
+    }
   ]
 }

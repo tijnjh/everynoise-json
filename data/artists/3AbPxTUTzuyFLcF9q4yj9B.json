@@ -15,9 +15,44 @@
   },
   "elementId": "item33",
   "href": "https://everynoise.com/artistprofile.html?id=3AbPxTUTzuyFLcF9q4yj9B",
-  "id": "3AbPxTUTzuyFLcF9q4yj9B",
+  "spotifyId": "3AbPxTUTzuyFLcF9q4yj9B",
+  "itunesId": null,
   "genres": [
-    "lofiemo",
-    "5thwaveemo"
+    {
+      "genreName": "lo-fi emo",
+      "positioning": {
+        "top": 11612,
+        "left": 392
+      },
+      "style": {
+        "color": "#947d4c",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/63c065d7e073cf91ae27f685c0e6173e917ac4a2",
+        "title": "e.g. Your Arms Are My Cocoon \"Snowy!\"",
+        "trackId": "2eCfDUp3bPTS8gGSlfQBos"
+      },
+      "elementId": "item1215",
+      "href": "https://everynoise.com/engenremap-lofiemo.html"
+    },
+    {
+      "genreName": "5th wave emo",
+      "positioning": {
+        "top": 9045,
+        "left": 331
+      },
+      "style": {
+        "color": "#af7629",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/41b97774764a12b99de1bac4fda2fd8098cb97fd",
+        "title": "e.g. Oolong \"Roxies and Cigarettes\"",
+        "trackId": "2G1P7fzblRleUALoFmtJyD"
+      },
+      "elementId": "item1997",
+      "href": "https://everynoise.com/engenremap-5thwaveemo.html"
+    }
   ]
 }

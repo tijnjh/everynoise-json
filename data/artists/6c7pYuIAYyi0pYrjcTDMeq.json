@@ -15,9 +15,44 @@
   },
   "elementId": "item70",
   "href": "https://everynoise.com/artistprofile.html?id=6c7pYuIAYyi0pYrjcTDMeq",
-  "id": "6c7pYuIAYyi0pYrjcTDMeq",
+  "spotifyId": "6c7pYuIAYyi0pYrjcTDMeq",
+  "itunesId": null,
   "genres": [
-    "medievalrock",
-    "celticmetal"
+    {
+      "genreName": "medieval rock",
+      "positioning": {
+        "top": 5582,
+        "left": 435
+      },
+      "style": {
+        "color": "#c56d1c",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/84f91931325703bd63c3997cf7bce807b83da100",
+        "title": "e.g. Ignis Fatuu \"Spiel des Lebens\"",
+        "trackId": "3WKAp41p6HpTA0bdH3khKl"
+      },
+      "elementId": "item997",
+      "href": "https://everynoise.com/engenremap-medievalrock.html"
+    },
+    {
+      "genreName": "celtic metal",
+      "positioning": {
+        "top": 7445,
+        "left": 203
+      },
+      "style": {
+        "color": "#ca692d",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/93a24cafadad8f15c254a70189e96ec392a9850a",
+        "title": "e.g. Cruachan \"The Marching Song of Fiach Mac Hugh\"",
+        "trackId": "7tQA4As6Oqq1DxHBa8Mh0K"
+      },
+      "elementId": "item1403",
+      "href": "https://everynoise.com/engenremap-celticmetal.html"
+    }
   ]
 }

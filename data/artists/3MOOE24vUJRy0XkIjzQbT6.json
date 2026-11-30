@@ -15,9 +15,44 @@
   },
   "elementId": "item28",
   "href": "https://everynoise.com/artistprofile.html?id=3MOOE24vUJRy0XkIjzQbT6",
-  "id": "3MOOE24vUJRy0XkIjzQbT6",
+  "spotifyId": "3MOOE24vUJRy0XkIjzQbT6",
+  "itunesId": null,
   "genres": [
-    "neoclassicism",
-    "danishclassical"
+    {
+      "genreName": "neoclassicism",
+      "positioning": {
+        "top": 21852,
+        "left": 372
+      },
+      "style": {
+        "color": "#219a9f",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f5d3ee7dc3fa2be2076aab342ba503f0cc197f40",
+        "title": "e.g. Paul Hindemith \"In einer Nacht, Op. 15: No. 2, Sehr langsam\"",
+        "trackId": "0b0NXgRU5fX5U6dfjYsgKe"
+      },
+      "elementId": "item1747",
+      "href": "https://everynoise.com/engenremap-neoclassicism.html"
+    },
+    {
+      "genreName": "danish classical",
+      "positioning": {
+        "top": 22074,
+        "left": 312
+      },
+      "style": {
+        "color": "#1ca38f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c93c3d6b4653f9835f10295848a54776f7b1a27d",
+        "title": "e.g. Friedrich Kuhlau \"Piano Sonatina in C Major, Op. 55, No. 1: II. Vivace\"",
+        "trackId": "0n5Eo4B60yQ9FZntujVwzJ"
+      },
+      "elementId": "item5224",
+      "href": "https://everynoise.com/engenremap-danishclassical.html"
+    }
   ]
 }

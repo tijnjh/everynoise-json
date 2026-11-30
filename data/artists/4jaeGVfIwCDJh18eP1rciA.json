@@ -15,10 +15,62 @@
   },
   "elementId": "item30",
   "href": "https://everynoise.com/artistprofile.html?id=4jaeGVfIwCDJh18eP1rciA",
-  "id": "4jaeGVfIwCDJh18eP1rciA",
+  "spotifyId": "4jaeGVfIwCDJh18eP1rciA",
+  "itunesId": null,
   "genres": [
-    "chicagoindie",
-    "mathrock",
-    "instrumentalmathrock"
+    {
+      "genreName": "chicago indie",
+      "positioning": {
+        "top": 11527,
+        "left": 517
+      },
+      "style": {
+        "color": "#9a8135",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/997436e511c40119ff2c16659261d576dfcb6e62",
+        "title": "e.g. Wilco \"Jesus, Etc. - 2022 Remaster\"",
+        "trackId": "5JuYLzlxsSewBjO4v9a04U"
+      },
+      "elementId": "item801",
+      "href": "https://everynoise.com/engenremap-chicagoindie.html"
+    },
+    {
+      "genreName": "math rock",
+      "positioning": {
+        "top": 11563,
+        "left": 475
+      },
+      "style": {
+        "color": "#af727c",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3a7dd8ac4349b35bede237f42d945218dce871a5",
+        "title": "e.g. Faraquet \"Cut Self Not\"",
+        "trackId": "1aT2dSJgcxRs4q0sfB188o"
+      },
+      "elementId": "item2071",
+      "href": "https://everynoise.com/engenremap-mathrock.html"
+    },
+    {
+      "genreName": "instrumental math rock",
+      "positioning": {
+        "top": 9884,
+        "left": 515
+      },
+      "style": {
+        "color": "#b677aa",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/05e5aa5d93b68fcaddfcfe47cf427fcfcd8d2f8c",
+        "title": "e.g. Floral \"Marsh Partition\"",
+        "trackId": "3NrmXanmUQKkbJEUQlgQUv"
+      },
+      "elementId": "item2504",
+      "href": "https://everynoise.com/engenremap-instrumentalmathrock.html"
+    }
   ]
 }

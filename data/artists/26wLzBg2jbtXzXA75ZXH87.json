@@ -15,9 +15,44 @@
   },
   "elementId": "item128",
   "href": "https://everynoise.com/artistprofile.html?id=26wLzBg2jbtXzXA75ZXH87",
-  "id": "26wLzBg2jbtXzXA75ZXH87",
+  "spotifyId": "26wLzBg2jbtXzXA75ZXH87",
+  "itunesId": null,
   "genres": [
-    "belgianrock",
-    "belgianindierock"
+    {
+      "genreName": "belgian rock",
+      "positioning": {
+        "top": 8910,
+        "left": 607
+      },
+      "style": {
+        "color": "#978621",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/40069ac6b1078c090139621a237dc6f92b2eb64d",
+        "title": "e.g. De Mens \"Irene\"",
+        "trackId": "7aeMoOjk2XxtFopJOSesrO"
+      },
+      "elementId": "item1623",
+      "href": "https://everynoise.com/engenremap-belgianrock.html"
+    },
+    {
+      "genreName": "belgian indie rock",
+      "positioning": {
+        "top": 8481,
+        "left": 398
+      },
+      "style": {
+        "color": "#a67b56",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cd120c1b981a89390a46bcf441839d9cf1aeb3a9",
+        "title": "e.g. Evil Superstars \"It's A Sad Sad Planet - New Version\"",
+        "trackId": "4cRzFKu2Rm0ZEw2a3Zvbod"
+      },
+      "elementId": "item3594",
+      "href": "https://everynoise.com/engenremap-belgianindierock.html"
+    }
   ]
 }

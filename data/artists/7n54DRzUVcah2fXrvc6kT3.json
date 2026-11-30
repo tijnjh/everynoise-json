@@ -15,9 +15,44 @@
   },
   "elementId": "item31",
   "href": "https://everynoise.com/artistprofile.html?id=7n54DRzUVcah2fXrvc6kT3",
-  "id": "7n54DRzUVcah2fXrvc6kT3",
+  "spotifyId": "7n54DRzUVcah2fXrvc6kT3",
+  "itunesId": null,
   "genres": [
-    "frenchopera",
-    "belgiancontemporaryclassical"
+    {
+      "genreName": "french opera",
+      "positioning": {
+        "top": 21510,
+        "left": 360
+      },
+      "style": {
+        "color": "#2c995b",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5868d2753985645807ff1d44c1ce92972d1e2181",
+        "title": "e.g. Jules Massenet \"Méditation from Thaïs\"",
+        "trackId": "0XfFRLi9G87t57kqZAzeef"
+      },
+      "elementId": "item1626",
+      "href": "https://everynoise.com/engenremap-frenchopera.html"
+    },
+    {
+      "genreName": "belgian contemporary classical",
+      "positioning": {
+        "top": 21194,
+        "left": 456
+      },
+      "style": {
+        "color": "#2da3ad",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f0981d31ceda9815cd3e38917c4e3cd3f81d7973",
+        "title": "e.g. Wim Mertens \"Struggle for Pleasure\"",
+        "trackId": "4Jrbh5nbZdUIhRyoJ3aDVf"
+      },
+      "elementId": "item5112",
+      "href": "https://everynoise.com/engenremap-belgiancontemporaryclassical.html"
+    }
   ]
 }

@@ -15,10 +15,62 @@
   },
   "elementId": "item48",
   "href": "https://everynoise.com/artistprofile.html?id=4JrXdJNYihZhEghyLh98fz",
-  "id": "4JrXdJNYihZhEghyLh98fz",
+  "spotifyId": "4JrXdJNYihZhEghyLh98fz",
+  "itunesId": null,
   "genres": [
-    "swedishdeathmetal",
-    "swedishprogressivemetal",
-    "progressivedeathmetal"
+    {
+      "genreName": "swedish death metal",
+      "positioning": {
+        "top": 8527,
+        "left": 143
+      },
+      "style": {
+        "color": "#e64576",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/28188fe75b8550b089b59c9ba9d92fff7bfcbae3",
+        "title": "e.g. Desultory \"Life Shatters\"",
+        "trackId": "5sPe4QfWUL7Vmz3vhl2SdE"
+      },
+      "elementId": "item1320",
+      "href": "https://everynoise.com/engenremap-swedishdeathmetal.html"
+    },
+    {
+      "genreName": "swedish progressive metal",
+      "positioning": {
+        "top": 7596,
+        "left": 238
+      },
+      "style": {
+        "color": "#bf7034",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5433ffe57ff36440968922d14f888fc1b0be5ef8",
+        "title": "e.g. Darkwater \"Alive - Pt. II\"",
+        "trackId": "222tcTyYrqQJegW1FpoTIC"
+      },
+      "elementId": "item2364",
+      "href": "https://everynoise.com/engenremap-swedishprogressivemetal.html"
+    },
+    {
+      "genreName": "progressive death metal",
+      "positioning": {
+        "top": 9737,
+        "left": 185
+      },
+      "style": {
+        "color": "#d05f6b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e7aa36b70ce09f47264065c0fc4e953a3664cef1",
+        "title": "e.g. Alkaloid \"The Cambrian Explosion\"",
+        "trackId": "532OzeMf9bEVxbMEkI156e"
+      },
+      "elementId": "item2823",
+      "href": "https://everynoise.com/engenremap-progressivedeathmetal.html"
+    }
   ]
 }

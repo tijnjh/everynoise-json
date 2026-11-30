@@ -15,9 +15,44 @@
   },
   "elementId": "item170",
   "href": "https://everynoise.com/artistprofile.html?id=2pJflhmZb64BkpvozadRkP",
-  "id": "2pJflhmZb64BkpvozadRkP",
+  "spotifyId": "2pJflhmZb64BkpvozadRkP",
+  "itunesId": null,
   "genres": [
-    "basshouse",
-    "deepgroovehouse"
+    {
+      "genreName": "bass house",
+      "positioning": {
+        "top": 1502,
+        "left": 1214
+      },
+      "style": {
+        "color": "#ce7b75",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/35c1ce0c71a6b5a81d093376507da8b3c429410f",
+        "title": "e.g. Bushbaby \"Woman's Touch\"",
+        "trackId": "0gCk62c74B2D5TF6cOrmBt"
+      },
+      "elementId": "item586",
+      "href": "https://everynoise.com/engenremap-basshouse.html"
+    },
+    {
+      "genreName": "deep groove house",
+      "positioning": {
+        "top": 1453,
+        "left": 1150
+      },
+      "style": {
+        "color": "#cc815c",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9be6a01ff285653dd5da07f513aef0087d028fdf",
+        "title": "e.g. Ryan Blyth \"Show Me\"",
+        "trackId": "2RzLCfWMkXVWWquwf9wY4K"
+      },
+      "elementId": "item838",
+      "href": "https://everynoise.com/engenremap-deepgroovehouse.html"
+    }
   ]
 }

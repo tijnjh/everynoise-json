@@ -15,9 +15,44 @@
   },
   "elementId": "item12",
   "href": "https://everynoise.com/artistprofile.html?id=0QAhamKcGUMk9LleK3S9YO",
-  "id": "0QAhamKcGUMk9LleK3S9YO",
+  "spotifyId": "0QAhamKcGUMk9LleK3S9YO",
+  "itunesId": null,
   "genres": [
-    "oyunhavasi",
-    "ulkucusarkilar"
+    {
+      "genreName": "oyun havasi",
+      "positioning": {
+        "top": 10672,
+        "left": 959
+      },
+      "style": {
+        "color": "#af7f0b",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6dbafc3b6b23015ae282b9e44a789b9bd039d01f",
+        "title": "e.g. Özgür Koç \"Vur Oynasın\"",
+        "trackId": "0oWB1BwW5mspWx3tc1Lrjs"
+      },
+      "elementId": "item1564",
+      "href": "https://everynoise.com/engenremap-oyunhavasi.html"
+    },
+    {
+      "genreName": "ulkucu sarkilar",
+      "positioning": {
+        "top": 13470,
+        "left": 716
+      },
+      "style": {
+        "color": "#88861e",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/360bc0ab66cdc775ed7d8b26cc0e9a9d5342f91e",
+        "title": "e.g. Atilla Yılmaz \"Gündoğdu Marşı\"",
+        "trackId": "7C4ORt8MMwCH5FLmkdVill"
+      },
+      "elementId": "item2829",
+      "href": "https://everynoise.com/engenremap-ulkucusarkilar.html"
+    }
   ]
 }

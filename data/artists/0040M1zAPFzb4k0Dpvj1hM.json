@@ -15,9 +15,44 @@
   },
   "elementId": "item63",
   "href": "https://everynoise.com/artistprofile.html?id=0040M1zAPFzb4k0Dpvj1hM",
-  "id": "0040M1zAPFzb4k0Dpvj1hM",
+  "spotifyId": "0040M1zAPFzb4k0Dpvj1hM",
+  "itunesId": null,
   "genres": [
-    "urbanomexicano",
-    "trapmexicano"
+    {
+      "genreName": "urbano mexicano",
+      "positioning": {
+        "top": 5972,
+        "left": 1099
+      },
+      "style": {
+        "color": "#9c940b",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8b79d76e40740dddaa530134f55a4b6064c77688",
+        "title": "e.g. Leon Leiden \"Modo Melancólico\"",
+        "trackId": "4APwd61xpDtKY2rcac8VCI"
+      },
+      "elementId": "item276",
+      "href": "https://everynoise.com/engenremap-urbanomexicano.html"
+    },
+    {
+      "genreName": "trap mexicano",
+      "positioning": {
+        "top": 5693,
+        "left": 1105
+      },
+      "style": {
+        "color": "#9f9105",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/47e340eac9424ece92295ea0cb02029cb67951d0",
+        "title": "e.g. Go Golden Junk \"333 - Remix\"",
+        "trackId": "2THG5JnwWDXABaf3APvUr8"
+      },
+      "elementId": "item698",
+      "href": "https://everynoise.com/engenremap-trapmexicano.html"
+    }
   ]
 }

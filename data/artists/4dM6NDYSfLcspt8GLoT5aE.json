@@ -15,9 +15,44 @@
   },
   "elementId": "item45",
   "href": "https://everynoise.com/artistprofile.html?id=4dM6NDYSfLcspt8GLoT5aE",
-  "id": "4dM6NDYSfLcspt8GLoT5aE",
+  "spotifyId": "4dM6NDYSfLcspt8GLoT5aE",
+  "itunesId": null,
   "genres": [
-    "edm",
-    "electronictrap"
+    {
+      "genreName": "edm",
+      "positioning": {
+        "top": 2647,
+        "left": 767
+      },
+      "style": {
+        "color": "#ca803d",
+        "fontSize": "121%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/89dff34e3b51bd0aaa6c3910debda6476fe66e4a",
+        "title": "e.g. Sebastian Ingrosso \"Reload - Radio Edit\"",
+        "trackId": "5jyUBKpmaH670zrXrE0wmO"
+      },
+      "elementId": "item29",
+      "href": "https://everynoise.com/engenremap-edm.html"
+    },
+    {
+      "genreName": "electronic trap",
+      "positioning": {
+        "top": 3519,
+        "left": 858
+      },
+      "style": {
+        "color": "#c58240",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/55bed6188a62980f91f4fe05595e4e543ca1d4f8",
+        "title": "e.g. UZ \"Fire\"",
+        "trackId": "1ZHrfrQ9eH6TKxEqdpJumL"
+      },
+      "elementId": "item508",
+      "href": "https://everynoise.com/engenremap-electronictrap.html"
+    }
   ]
 }

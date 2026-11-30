@@ -15,9 +15,44 @@
   },
   "elementId": "item19",
   "href": "https://everynoise.com/artistprofile.html?id=32lbNRqLIPsbwzhEVED2BK",
-  "id": "32lbNRqLIPsbwzhEVED2BK",
+  "spotifyId": "32lbNRqLIPsbwzhEVED2BK",
+  "itunesId": null,
   "genres": [
-    "nzjazz",
-    "wellingtonindie"
+    {
+      "genreName": "nz jazz",
+      "positioning": {
+        "top": 14884,
+        "left": 808
+      },
+      "style": {
+        "color": "#6c904b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c337f1a6bc84f30a1d5075bb804df7cc2e4ba198",
+        "title": "e.g. Avantdale Bowling Club \"F(r)iends\"",
+        "trackId": "22SItrWEidaWyQJEVg6sMW"
+      },
+      "elementId": "item4900",
+      "href": "https://everynoise.com/engenremap-nzjazz.html"
+    },
+    {
+      "genreName": "wellington indie",
+      "positioning": {
+        "top": 11256,
+        "left": 481
+      },
+      "style": {
+        "color": "#8f8b41",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ef06e248be2f759b069e880d22483a206260ee08",
+        "title": "e.g. The Phoenix Foundation \"Buffalo\"",
+        "trackId": "2LU3jKuYHEKuV5E9seDd6Y"
+      },
+      "elementId": "item5022",
+      "href": "https://everynoise.com/engenremap-wellingtonindie.html"
+    }
   ]
 }

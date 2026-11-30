@@ -15,9 +15,44 @@
   },
   "elementId": "item12",
   "href": "https://everynoise.com/artistprofile.html?id=68EJE3Q7SkpKvCUotVVthY",
-  "id": "68EJE3Q7SkpKvCUotVVthY",
+  "spotifyId": "68EJE3Q7SkpKvCUotVVthY",
+  "itunesId": null,
   "genres": [
-    "polishrock",
-    "polishprog"
+    {
+      "genreName": "polish rock",
+      "positioning": {
+        "top": 8311,
+        "left": 554
+      },
+      "style": {
+        "color": "#b17917",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b42d0776b46e00916e30b50022dd5b43277aeaed",
+        "title": "e.g. Chłopcy Z Placu Broni \"Kocham wolność - Live\"",
+        "trackId": "2WrTRx6Jzzwyr2dMhfXZ7y"
+      },
+      "elementId": "item1416",
+      "href": "https://everynoise.com/engenremap-polishrock.html"
+    },
+    {
+      "genreName": "polish prog",
+      "positioning": {
+        "top": 9700,
+        "left": 368
+      },
+      "style": {
+        "color": "#948b4a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f46cf35ace1027223d1357592073fd3b57dfdf82",
+        "title": "e.g. tRKproject \"Twelve Spaceships\"",
+        "trackId": "1EZVOxFhn6u88OBgs0HCgM"
+      },
+      "elementId": "item3663",
+      "href": "https://everynoise.com/engenremap-polishprog.html"
+    }
   ]
 }

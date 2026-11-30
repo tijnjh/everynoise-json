@@ -15,9 +15,44 @@
   },
   "elementId": "item31",
   "href": "https://everynoise.com/artistprofile.html?id=67TIFzQmIJDuSLlYCjanUN",
-  "id": "67TIFzQmIJDuSLlYCjanUN",
+  "spotifyId": "67TIFzQmIJDuSLlYCjanUN",
+  "itunesId": 1123647263,
   "genres": [
-    "reggaemexicano",
-    "indiepoblano"
+    {
+      "genreName": "reggae mexicano",
+      "positioning": {
+        "top": 5162,
+        "left": 1062
+      },
+      "style": {
+        "color": "#a78c1e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c18b8b7ebf2faceba6d0fe345100e88edf00a41f",
+        "title": "e.g. Rastrillos \"La Musica\"",
+        "trackId": "1UWRoVKwatWvKCMFfn6Z6P"
+      },
+      "elementId": "item4141",
+      "href": "https://everynoise.com/engenremap-reggaemexicano.html"
+    },
+    {
+      "genreName": "indie poblano",
+      "positioning": {
+        "top": 9303,
+        "left": 528
+      },
+      "style": {
+        "color": "#a1803a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/24cf5fdbeb5bb582433e266c2c10cf1a1e403d8d",
+        "title": "e.g. Carlos Arellano \"Tomando café\"",
+        "trackId": "6S9DOgHtn1gKCdEElAW3FT"
+      },
+      "elementId": "item5340",
+      "href": "https://everynoise.com/engenremap-indiepoblano.html"
+    }
   ]
 }

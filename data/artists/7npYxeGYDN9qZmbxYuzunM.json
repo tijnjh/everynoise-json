@@ -15,9 +15,44 @@
   },
   "elementId": "item63",
   "href": "https://everynoise.com/artistprofile.html?id=7npYxeGYDN9qZmbxYuzunM",
-  "id": "7npYxeGYDN9qZmbxYuzunM",
+  "spotifyId": "7npYxeGYDN9qZmbxYuzunM",
+  "itunesId": null,
   "genres": [
-    "animescore",
-    "japaneseclassical"
+    {
+      "genreName": "anime score",
+      "positioning": {
+        "top": 14733,
+        "left": 454
+      },
+      "style": {
+        "color": "#509ab6",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/82ab4ee41c4ca181d96bcaac1d78ec8d8acc4ba1",
+        "title": "e.g. Katsu Hoshi \"Safflower - Piano Version\"",
+        "trackId": "6TYRnUhbIi830ERWtGKbSy"
+      },
+      "elementId": "item537",
+      "href": "https://everynoise.com/engenremap-animescore.html"
+    },
+    {
+      "genreName": "japanese classical",
+      "positioning": {
+        "top": 18615,
+        "left": 384
+      },
+      "style": {
+        "color": "#379cac",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c51a8678fd6a800a315612c8250bb1ba3658c93b",
+        "title": "e.g. Akira Miyoshi \"吹奏楽のための 《クロス・バイ マーチ》\"",
+        "trackId": "2HwTkrhrya7atYkwhH42Dv"
+      },
+      "elementId": "item1116",
+      "href": "https://everynoise.com/engenremap-japaneseclassical.html"
+    }
   ]
 }

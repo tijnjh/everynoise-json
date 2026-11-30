@@ -15,9 +15,44 @@
   },
   "elementId": "item20",
   "href": "https://everynoise.com/artistprofile.html?id=5OASGjcRSVU0IAS1nf7VHe",
-  "id": "5OASGjcRSVU0IAS1nf7VHe",
+  "spotifyId": "5OASGjcRSVU0IAS1nf7VHe",
+  "itunesId": null,
   "genres": [
-    "alabamarap",
-    "southernsoulblues"
+    {
+      "genreName": "alabama rap",
+      "positioning": {
+        "top": 5466,
+        "left": 1095
+      },
+      "style": {
+        "color": "#9a9602",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/dc4f484b4b8b23bf58228ec1912d744d5c9feeaf",
+        "title": "e.g. Lil Bam \"Julio\"",
+        "trackId": "7eUqK99sI3NBMyU2XAVYZB"
+      },
+      "elementId": "item1019",
+      "href": "https://everynoise.com/engenremap-alabamarap.html"
+    },
+    {
+      "genreName": "southern soul blues",
+      "positioning": {
+        "top": 5138,
+        "left": 1045
+      },
+      "style": {
+        "color": "#988b0a",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0ce46fa37845dfff459fa1703aa0b1d8beef0253",
+        "title": "e.g. Stan Mosley \"Stomp\"",
+        "trackId": "5sraRdhps6BIkOFFVaBpGS"
+      },
+      "elementId": "item2638",
+      "href": "https://everynoise.com/engenremap-southernsoulblues.html"
+    }
   ]
 }

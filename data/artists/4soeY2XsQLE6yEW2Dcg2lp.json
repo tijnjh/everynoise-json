@@ -15,9 +15,44 @@
   },
   "elementId": "item53",
   "href": "https://everynoise.com/artistprofile.html?id=4soeY2XsQLE6yEW2Dcg2lp",
-  "id": "4soeY2XsQLE6yEW2Dcg2lp",
+  "spotifyId": "4soeY2XsQLE6yEW2Dcg2lp",
+  "itunesId": null,
   "genres": [
-    "latinmetal",
-    "hardrockmexicano"
+    {
+      "genreName": "latin metal",
+      "positioning": {
+        "top": 9081,
+        "left": 298
+      },
+      "style": {
+        "color": "#d65b20",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1ccdd1056d95ad460f530a6345dd44e9ea3b6c8f",
+        "title": "e.g. Tren Loco \"Pueblo Motoquero\"",
+        "trackId": "3Qwk2xcvEh6VDp5QiKdmS4"
+      },
+      "elementId": "item1365",
+      "href": "https://everynoise.com/engenremap-latinmetal.html"
+    },
+    {
+      "genreName": "hard rock mexicano",
+      "positioning": {
+        "top": 6321,
+        "left": 337
+      },
+      "style": {
+        "color": "#c76e1a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e3bd72ba9d0df5868bd4e37fae660a1ec3916bb7",
+        "title": "e.g. Coda \"Aun\"",
+        "trackId": "1JTewgSxH7jQjolSwCn69u"
+      },
+      "elementId": "item4735",
+      "href": "https://everynoise.com/engenremap-hardrockmexicano.html"
+    }
   ]
 }

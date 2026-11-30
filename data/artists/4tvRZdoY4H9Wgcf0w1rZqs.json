@@ -15,11 +15,80 @@
   },
   "elementId": "item22",
   "href": "https://everynoise.com/artistprofile.html?id=4tvRZdoY4H9Wgcf0w1rZqs",
-  "id": "4tvRZdoY4H9Wgcf0w1rZqs",
+  "spotifyId": "4tvRZdoY4H9Wgcf0w1rZqs",
+  "itunesId": null,
   "genres": [
-    "germanromanticism",
-    "classicalperformance",
-    "orchestralperformance",
-    "historicorchestralperformance"
+    {
+      "genreName": "german romanticism",
+      "positioning": {
+        "top": 22049,
+        "left": 386
+      },
+      "style": {
+        "color": "#219fa0",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/121693ec6f113cb422d120feb975a9b13a35f942",
+        "title": "e.g. Robert Schumann \"Carnaval, Op. 9: No. 12. Chopin\"",
+        "trackId": "5i2SrkKMPRSgKosCNhZG4G"
+      },
+      "elementId": "item736",
+      "href": "https://everynoise.com/engenremap-germanromanticism.html"
+    },
+    {
+      "genreName": "classical performance",
+      "positioning": {
+        "top": 21596,
+        "left": 362
+      },
+      "style": {
+        "color": "#279a7d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e64ae1b6e789c754036bfd2db6630fe93250b688",
+        "title": "e.g. René Jacobs \"Le Nozze di Figaro, K. 492: Sinfonia\"",
+        "trackId": "4rjnWmrSRqXVkFWdKMG3pV"
+      },
+      "elementId": "item2340",
+      "href": "https://everynoise.com/engenremap-classicalperformance.html"
+    },
+    {
+      "genreName": "orchestral performance",
+      "positioning": {
+        "top": 21254,
+        "left": 368
+      },
+      "style": {
+        "color": "#2c958b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8ac312ba9a42cb2700b887147f2379738b5b7976",
+        "title": "e.g. Eugen Jochum \"Bach, JS: Mass in B Minor, BWV 232: Crucifixus\"",
+        "trackId": "5TdNSTXwCP9uXD4OFi7WVd"
+      },
+      "elementId": "item3762",
+      "href": "https://everynoise.com/engenremap-orchestralperformance.html"
+    },
+    {
+      "genreName": "historic orchestral performance",
+      "positioning": {
+        "top": 21951,
+        "left": 275
+      },
+      "style": {
+        "color": "#309391",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0ff673912034896b4db33c0038b934d4df19dc8f",
+        "title": "e.g. Joseph Keilberth \"Dvořák: Cello Concerto in B Minor, Op. 104, B. 191: II. Adagio ma non troppo\"",
+        "trackId": "0nufVSUhqUuu77jU4Oamfe"
+      },
+      "elementId": "item5989",
+      "href": "https://everynoise.com/engenremap-historicorchestralperformance.html"
+    }
   ]
 }

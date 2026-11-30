@@ -15,9 +15,44 @@
   },
   "elementId": "item43",
   "href": "https://everynoise.com/artistprofile.html?id=5SLEgJiXrAp2S1PdwVvPTg",
-  "id": "5SLEgJiXrAp2S1PdwVvPTg",
+  "spotifyId": "5SLEgJiXrAp2S1PdwVvPTg",
+  "itunesId": null,
   "genres": [
-    "irishrock",
-    "irishindierock"
+    {
+      "genreName": "irish rock",
+      "positioning": {
+        "top": 10337,
+        "left": 449
+      },
+      "style": {
+        "color": "#9b841a",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c544ab744cbf6ac2d9bde244e45b224072620b8c",
+        "title": "e.g. Bell X1 \"The Great Defector\"",
+        "trackId": "5r1y7XYDcTtDLJHzFgODOu"
+      },
+      "elementId": "item370",
+      "href": "https://everynoise.com/engenremap-irishrock.html"
+    },
+    {
+      "genreName": "irish indie rock",
+      "positioning": {
+        "top": 7448,
+        "left": 370
+      },
+      "style": {
+        "color": "#aa7d31",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c97174a7c48ae2c9e36e7db764030197961f99b1",
+        "title": "e.g. THUMPER \"The Loser\"",
+        "trackId": "0RN8kJDmnAmbf56YtqDpCs"
+      },
+      "elementId": "item2750",
+      "href": "https://everynoise.com/engenremap-irishindierock.html"
+    }
   ]
 }

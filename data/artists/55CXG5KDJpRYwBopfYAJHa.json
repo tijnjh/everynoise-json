@@ -15,10 +15,62 @@
   },
   "elementId": "item160",
   "href": "https://everynoise.com/artistprofile.html?id=55CXG5KDJpRYwBopfYAJHa",
-  "id": "55CXG5KDJpRYwBopfYAJHa",
+  "spotifyId": "55CXG5KDJpRYwBopfYAJHa",
+  "itunesId": null,
   "genres": [
-    "countryrock",
-    "countryblues",
-    "piedmontblues"
+    {
+      "genreName": "country rock",
+      "positioning": {
+        "top": 13862,
+        "left": 680
+      },
+      "style": {
+        "color": "#878213",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/13d49e04b9b549cf258c142773f90c2e457dd392",
+        "title": "e.g. Pure Prairie League \"Amie - Remastered January 1992\"",
+        "trackId": "0jxcw9bsXmHbPUSZqscNai"
+      },
+      "elementId": "item142",
+      "href": "https://everynoise.com/engenremap-countryrock.html"
+    },
+    {
+      "genreName": "country blues",
+      "positioning": {
+        "top": 20193,
+        "left": 1092
+      },
+      "style": {
+        "color": "#4d9226",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/515b6e0a268fa4ee926cfaae1190f4a80e6a1910",
+        "title": "e.g. Mance Lipscomb \"Sugar Babe\"",
+        "trackId": "4Er5rZBXn4DHdSRpnyLgRb"
+      },
+      "elementId": "item2066",
+      "href": "https://everynoise.com/engenremap-countryblues.html"
+    },
+    {
+      "genreName": "piedmont blues",
+      "positioning": {
+        "top": 20030,
+        "left": 1079
+      },
+      "style": {
+        "color": "#4a9728",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ea17d69c881f6d14f78ff153a850cbc44215059b",
+        "title": "e.g. Mississippi John Hurt \"Coffee Blues\"",
+        "trackId": "2azwzKd8xYex2PyJEyl8BX"
+      },
+      "elementId": "item3193",
+      "href": "https://everynoise.com/engenremap-piedmontblues.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item115",
   "href": "https://everynoise.com/artistprofile.html?id=0NAPmlw3oOKJ3BD7qcjLdQ",
-  "id": "0NAPmlw3oOKJ3BD7qcjLdQ",
+  "spotifyId": "0NAPmlw3oOKJ3BD7qcjLdQ",
+  "itunesId": null,
   "genres": [
-    "britpop",
-    "southamptonindie"
+    {
+      "genreName": "britpop",
+      "positioning": {
+        "top": 6827,
+        "left": 374
+      },
+      "style": {
+        "color": "#b97620",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/965410f1ef2fedb9474077ae8c6f4de167493863",
+        "title": "e.g. The Bluetones \"Slight Return\"",
+        "trackId": "3SyPTIK2xO4UhlpmKPsnK6"
+      },
+      "elementId": "item288",
+      "href": "https://everynoise.com/engenremap-britpop.html"
+    },
+    {
+      "genreName": "southampton indie",
+      "positioning": {
+        "top": 11268,
+        "left": 471
+      },
+      "style": {
+        "color": "#988216",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0ca43fba3b12ff8dd8566d018c2efb70440ec388",
+        "title": "e.g. Creeper \"Cry To Heaven\"",
+        "trackId": "1iNKQ8LIG4OVFK3o9vmmUY"
+      },
+      "elementId": "item3680",
+      "href": "https://everynoise.com/engenremap-southamptonindie.html"
+    }
   ]
 }

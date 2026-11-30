@@ -15,9 +15,44 @@
   },
   "elementId": "item87",
   "href": "https://everynoise.com/artistprofile.html?id=1WWJxH3nMA5AoEnghYv1ij",
-  "id": "1WWJxH3nMA5AoEnghYv1ij",
+  "spotifyId": "1WWJxH3nMA5AoEnghYv1ij",
+  "itunesId": null,
   "genres": [
-    "jazzrap",
-    "ambeat"
+    {
+      "genreName": "jazz rap",
+      "positioning": {
+        "top": 6717,
+        "left": 1119
+      },
+      "style": {
+        "color": "#a37932",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/943a8bd5a5c3df04b6d40d1f0e13543f1801e100",
+        "title": "e.g. Lone Catalysts \"Renaissance\"",
+        "trackId": "2me9IwYb6MkNI9tTqtm3zi"
+      },
+      "elementId": "item832",
+      "href": "https://everynoise.com/engenremap-jazzrap.html"
+    },
+    {
+      "genreName": "ambeat",
+      "positioning": {
+        "top": 6404,
+        "left": 957
+      },
+      "style": {
+        "color": "#908d69",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/aeb1740d8ed10b9acafa9ceb7b968c35f0ab3fe4",
+        "title": "e.g. Kondor \"Tribute to Nujabes\"",
+        "trackId": "1pWi0UbuUQzQRAJq93TeKd"
+      },
+      "elementId": "item1748",
+      "href": "https://everynoise.com/engenremap-ambeat.html"
+    }
   ]
 }

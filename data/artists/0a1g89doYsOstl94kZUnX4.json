@@ -15,9 +15,44 @@
   },
   "elementId": "item105",
   "href": "https://everynoise.com/artistprofile.html?id=0a1g89doYsOstl94kZUnX4",
-  "id": "0a1g89doYsOstl94kZUnX4",
+  "spotifyId": "0a1g89doYsOstl94kZUnX4",
+  "itunesId": null,
   "genres": [
-    "vikingmetal",
-    "hungarianmetal"
+    {
+      "genreName": "viking metal",
+      "positioning": {
+        "top": 6345,
+        "left": 160
+      },
+      "style": {
+        "color": "#dc5853",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f3441c219c3a5bba38565f917c5edb8a62b6b927",
+        "title": "e.g. Thyrfing \"Mjölner\"",
+        "trackId": "7mDMMw3CU4XyZGjfwRizVu"
+      },
+      "elementId": "item1383",
+      "href": "https://everynoise.com/engenremap-vikingmetal.html"
+    },
+    {
+      "genreName": "hungarian metal",
+      "positioning": {
+        "top": 5418,
+        "left": 298
+      },
+      "style": {
+        "color": "#db5c2e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/838318fff9c8a4480a7acd82f8e2423e0f6e0c1f",
+        "title": "e.g. Akela \"Rockernek Születtem\"",
+        "trackId": "6YmxtlVhu1rP0UZpokq8Bx"
+      },
+      "elementId": "item3500",
+      "href": "https://everynoise.com/engenremap-hungarianmetal.html"
+    }
   ]
 }

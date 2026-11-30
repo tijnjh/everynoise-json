@@ -15,9 +15,44 @@
   },
   "elementId": "item37",
   "href": "https://everynoise.com/artistprofile.html?id=6oxd7P9rgTzFtPFzYKc4jY",
-  "id": "6oxd7P9rgTzFtPFzYKc4jY",
+  "spotifyId": "6oxd7P9rgTzFtPFzYKc4jY",
+  "itunesId": null,
   "genres": [
-    "operetta",
-    "germanopera"
+    {
+      "genreName": "operetta",
+      "positioning": {
+        "top": 21486,
+        "left": 524
+      },
+      "style": {
+        "color": "#369154",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/52693bcf22847d1ef1f1044891316550f7e40feb",
+        "title": "e.g. Paul Lincke \"Berliner Luft\"",
+        "trackId": "4YbiqmFbX4myggbLZ8qK5q"
+      },
+      "elementId": "item2956",
+      "href": "https://everynoise.com/engenremap-operetta.html"
+    },
+    {
+      "genreName": "german opera",
+      "positioning": {
+        "top": 22098,
+        "left": 283
+      },
+      "style": {
+        "color": "#318f3d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4656b90ee64b65d6375d82200a2450a380a97222",
+        "title": "e.g. Leo Fall \"Der fidele Bauer: Jeder tragt sein Pinkerl\"",
+        "trackId": "3TwSjtSotoaftrCCqUUOaq"
+      },
+      "elementId": "item3379",
+      "href": "https://everynoise.com/engenremap-germanopera.html"
+    }
   ]
 }

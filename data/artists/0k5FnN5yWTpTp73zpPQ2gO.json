@@ -15,9 +15,44 @@
   },
   "elementId": "item58",
   "href": "https://everynoise.com/artistprofile.html?id=0k5FnN5yWTpTp73zpPQ2gO",
-  "id": "0k5FnN5yWTpTp73zpPQ2gO",
+  "spotifyId": "0k5FnN5yWTpTp73zpPQ2gO",
+  "itunesId": null,
   "genres": [
-    "boleromexicano",
-    "musicaguerrerense"
+    {
+      "genreName": "bolero mexicano",
+      "positioning": {
+        "top": 18381,
+        "left": 864
+      },
+      "style": {
+        "color": "#5a960c",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ab48c386318dd2651fe38a11e040e3f92b4fd885",
+        "title": "e.g. Los Fantasmas \"Pagina Blanca\"",
+        "trackId": "4QDMOJChtxXm5yjNTOgtxO"
+      },
+      "elementId": "item967",
+      "href": "https://everynoise.com/engenremap-boleromexicano.html"
+    },
+    {
+      "genreName": "musica guerrerense",
+      "positioning": {
+        "top": 13540,
+        "left": 1086
+      },
+      "style": {
+        "color": "#8c8f09",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6f803cf662202701cb814f3474badb851ebd723b",
+        "title": "e.g. Dueto Bertin Y Lalo \"Quererte Jamás\"",
+        "trackId": "0EQ5gejWQvFc3m6bS3zQlV"
+      },
+      "elementId": "item3487",
+      "href": "https://everynoise.com/engenremap-musicaguerrerense.html"
+    }
   ]
 }

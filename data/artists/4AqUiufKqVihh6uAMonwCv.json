@@ -15,10 +15,62 @@
   },
   "elementId": "item54",
   "href": "https://everynoise.com/artistprofile.html?id=4AqUiufKqVihh6uAMonwCv",
-  "id": "4AqUiufKqVihh6uAMonwCv",
+  "spotifyId": "4AqUiufKqVihh6uAMonwCv",
+  "itunesId": null,
   "genres": [
-    "oldschoolthrash",
-    "speedmetal",
-    "uspowermetal"
+    {
+      "genreName": "old school thrash",
+      "positioning": {
+        "top": 10048,
+        "left": 238
+      },
+      "style": {
+        "color": "#e4443e",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a0c497784123f075a8a9997aa5d19d5008fa5e97",
+        "title": "e.g. Sadus \"Certain Death\"",
+        "trackId": "6K6bdBIpKj3pL0IrA4b1Kt"
+      },
+      "elementId": "item312",
+      "href": "https://everynoise.com/engenremap-oldschoolthrash.html"
+    },
+    {
+      "genreName": "speed metal",
+      "positioning": {
+        "top": 8222,
+        "left": 203
+      },
+      "style": {
+        "color": "#e24a31",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fef6939070f877d0d6670492eeb2b8ae253ecc1a",
+        "title": "e.g. Metal Church \"Metal Church\"",
+        "trackId": "34LXW73avo8xz0NLiVuiow"
+      },
+      "elementId": "item435",
+      "href": "https://everynoise.com/engenremap-speedmetal.html"
+    },
+    {
+      "genreName": "us power metal",
+      "positioning": {
+        "top": 8825,
+        "left": 258
+      },
+      "style": {
+        "color": "#d35726",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/640ea7f41becec949745ca0e06433d926cf145dd",
+        "title": "e.g. Jag Panzer \"Achilles\"",
+        "trackId": "7GKjfrjaHDK0WQOFahQaef"
+      },
+      "elementId": "item2281",
+      "href": "https://everynoise.com/engenremap-uspowermetal.html"
+    }
   ]
 }

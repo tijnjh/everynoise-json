@@ -15,10 +15,62 @@
   },
   "elementId": "item60",
   "href": "https://everynoise.com/artistprofile.html?id=10qDQKbmh8qV5LDCFtHLIw",
-  "id": "10qDQKbmh8qV5LDCFtHLIw",
+  "spotifyId": "10qDQKbmh8qV5LDCFtHLIw",
+  "itunesId": null,
   "genres": [
-    "tropical",
-    "popreggaeton",
-    "venezuelanrock"
+    {
+      "genreName": "tropical",
+      "positioning": {
+        "top": 12948,
+        "left": 1066
+      },
+      "style": {
+        "color": "#b08805",
+        "fontSize": "111%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/19ec22ff7f245ccbf63467252bc04e0074ceefcc",
+        "title": "e.g. Jerry Rivera \"Amores Como el Nuestro\"",
+        "trackId": "3WLXf7K7mIGEBtFq41afce"
+      },
+      "elementId": "item132",
+      "href": "https://everynoise.com/engenremap-tropical.html"
+    },
+    {
+      "genreName": "pop reggaeton",
+      "positioning": {
+        "top": 4793,
+        "left": 1115
+      },
+      "style": {
+        "color": "#b78b01",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8f78ea09b3efe7211c95f7cde273219b074164d2",
+        "title": "e.g. Gustavo Elis \"No Me Dejes Solo\"",
+        "trackId": "4LNGo6d8IwTdAuIeJlmALt"
+      },
+      "elementId": "item227",
+      "href": "https://everynoise.com/engenremap-popreggaeton.html"
+    },
+    {
+      "genreName": "venezuelan rock",
+      "positioning": {
+        "top": 8964,
+        "left": 804
+      },
+      "style": {
+        "color": "#a88019",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/80d0d1a3b3dcf64ae7b52b3e8d2170c3ab9ec1fa",
+        "title": "e.g. Sentimiento Muerto \"Una Extraña Sensación de Soledad\"",
+        "trackId": "6mtlnE4RJ6jpJ4K6HoUEE5"
+      },
+      "elementId": "item1227",
+      "href": "https://everynoise.com/engenremap-venezuelanrock.html"
+    }
   ]
 }

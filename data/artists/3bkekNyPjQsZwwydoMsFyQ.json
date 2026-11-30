@@ -15,10 +15,62 @@
   },
   "elementId": "item20",
   "href": "https://everynoise.com/artistprofile.html?id=3bkekNyPjQsZwwydoMsFyQ",
-  "id": "3bkekNyPjQsZwwydoMsFyQ",
+  "spotifyId": "3bkekNyPjQsZwwydoMsFyQ",
+  "itunesId": 359677769,
   "genres": [
-    "britishpostrock",
-    "ukstonerrock",
-    "indiepsychedelicrock"
+    {
+      "genreName": "british post-rock",
+      "positioning": {
+        "top": 11404,
+        "left": 275
+      },
+      "style": {
+        "color": "#7d91b5",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/941a2f1852d4c550697a15bdff97c0cc0c4559e0",
+        "title": "e.g. Maybeshewill \"He Films The Clouds Pt. 2\"",
+        "trackId": "07nYZZQT49i7yAIs3k3tOe"
+      },
+      "elementId": "item3687",
+      "href": "https://everynoise.com/engenremap-britishpostrock.html"
+    },
+    {
+      "genreName": "uk stoner rock",
+      "positioning": {
+        "top": 11417,
+        "left": 207
+      },
+      "style": {
+        "color": "#bf6f54",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0bfd1a2117810c9f3aefe8fabc7823ff2b79c2da",
+        "title": "e.g. Elephant Tree \"Echoes\"",
+        "trackId": "1GfHQDtIduaP66nrjb2leG"
+      },
+      "elementId": "item4151",
+      "href": "https://everynoise.com/engenremap-ukstonerrock.html"
+    },
+    {
+      "genreName": "indie psychedelic rock",
+      "positioning": {
+        "top": 11149,
+        "left": 264
+      },
+      "style": {
+        "color": "#a47c5f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4dd1b5b9a27022cf862a427a301b2da4bfef4d16",
+        "title": "e.g. Rancho Relaxo \"Dead and Gone\"",
+        "trackId": "06NmqGdVLw5lUlQpDNirM9"
+      },
+      "elementId": "item5511",
+      "href": "https://everynoise.com/engenremap-indiepsychedelicrock.html"
+    }
   ]
 }

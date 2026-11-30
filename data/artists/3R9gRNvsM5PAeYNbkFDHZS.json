@@ -15,9 +15,44 @@
   },
   "elementId": "item32",
   "href": "https://everynoise.com/artistprofile.html?id=3R9gRNvsM5PAeYNbkFDHZS",
-  "id": "3R9gRNvsM5PAeYNbkFDHZS",
+  "spotifyId": "3R9gRNvsM5PAeYNbkFDHZS",
+  "itunesId": null,
   "genres": [
-    "bard",
-    "russianromance"
+    {
+      "genreName": "bard",
+      "positioning": {
+        "top": 17212,
+        "left": 881
+      },
+      "style": {
+        "color": "#5e910e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d79ed2bb406b649f01532165d4bd7163fd1563db",
+        "title": "e.g. Bulat Okudzhava \"Бери шинель, пошли домой (Из к/ф \"От зари до зари\")\"",
+        "trackId": "03t9agP0NqJNhtQ35VHUhK"
+      },
+      "elementId": "item3266",
+      "href": "https://everynoise.com/engenremap-bard.html"
+    },
+    {
+      "genreName": "russian romance",
+      "positioning": {
+        "top": 18469,
+        "left": 599
+      },
+      "style": {
+        "color": "#5a910e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b7ac77d82a0ae65c211c863ba6d42fbcc3fd4b2a",
+        "title": "e.g. Valentina Ponomaryova \"Любовь - волшебная страна\"",
+        "trackId": "6I1mTKxLwLldptUn0cjbNQ"
+      },
+      "elementId": "item4749",
+      "href": "https://everynoise.com/engenremap-russianromance.html"
+    }
   ]
 }

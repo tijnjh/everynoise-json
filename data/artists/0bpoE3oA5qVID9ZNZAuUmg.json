@@ -15,9 +15,44 @@
   },
   "elementId": "item60",
   "href": "https://everynoise.com/artistprofile.html?id=0bpoE3oA5qVID9ZNZAuUmg",
-  "id": "0bpoE3oA5qVID9ZNZAuUmg",
+  "spotifyId": "0bpoE3oA5qVID9ZNZAuUmg",
+  "itunesId": null,
   "genres": [
-    "jpoprock",
-    "japaneserockabilly"
+    {
+      "genreName": "j-poprock",
+      "positioning": {
+        "top": 4413,
+        "left": 420
+      },
+      "style": {
+        "color": "#ca7315",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/96da553587a290f0ecaf2d45af4f1967d29d00c1",
+        "title": "e.g. SPYAIR \"イマジネーション\"",
+        "trackId": "1xc9r9pgQ3CG7iViKPf0cQ"
+      },
+      "elementId": "item650",
+      "href": "https://everynoise.com/engenremap-jpoprock.html"
+    },
+    {
+      "genreName": "japanese rockabilly",
+      "positioning": {
+        "top": 6990,
+        "left": 486
+      },
+      "style": {
+        "color": "#ce6616",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a20fa50819d4afec003cc8091420c92acbe7b8da",
+        "title": "e.g. Hillbilly Bops \"ビシバシ純情！ - Single Version\"",
+        "trackId": "3MMLJBqqbllhAEHjgpWQnV"
+      },
+      "elementId": "item2706",
+      "href": "https://everynoise.com/engenremap-japaneserockabilly.html"
+    }
   ]
 }

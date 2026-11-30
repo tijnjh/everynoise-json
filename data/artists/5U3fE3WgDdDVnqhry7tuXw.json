@@ -15,10 +15,62 @@
   },
   "elementId": "item44",
   "href": "https://everynoise.com/artistprofile.html?id=5U3fE3WgDdDVnqhry7tuXw",
-  "id": "5U3fE3WgDdDVnqhry7tuXw",
+  "spotifyId": "5U3fE3WgDdDVnqhry7tuXw",
+  "itunesId": null,
   "genres": [
-    "marchingband",
-    "streetband",
-    "brassbandbrasileiro"
+    {
+      "genreName": "marching band",
+      "positioning": {
+        "top": 17224,
+        "left": 609
+      },
+      "style": {
+        "color": "#5d7aac",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/adadd4d8e0f86d656a65087f18acae6f556f488e",
+        "title": "e.g. United States Air Force Band \"The Stars & Stripes Forever: The Stars and Stripes Forever\"",
+        "trackId": "0gofLly4gIXVihch0rrMpk"
+      },
+      "elementId": "item4482",
+      "href": "https://everynoise.com/engenremap-marchingband.html"
+    },
+    {
+      "genreName": "street band",
+      "positioning": {
+        "top": 11218,
+        "left": 851
+      },
+      "style": {
+        "color": "#a8785e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/82a27a64a781d01f43c6c1d49a43c884c2f8da65",
+        "title": "e.g. Youngblood Brass Band \"Brooklyn\"",
+        "trackId": "7aNwURnV4t19bPQM4mvpLY"
+      },
+      "elementId": "item4486",
+      "href": "https://everynoise.com/engenremap-streetband.html"
+    },
+    {
+      "genreName": "brass band brasileiro",
+      "positioning": {
+        "top": 11243,
+        "left": 895
+      },
+      "style": {
+        "color": "#9d818f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/14af1c0d38010a08395b436ca0b48d8c8b42bb1f",
+        "title": "e.g. Orquestra Brasileira de Música Jamaicana \"Vai!\"",
+        "trackId": "5H7tujrpK7rMwVtASAUlLI"
+      },
+      "elementId": "item5336",
+      "href": "https://everynoise.com/engenremap-brassbandbrasileiro.html"
+    }
   ]
 }

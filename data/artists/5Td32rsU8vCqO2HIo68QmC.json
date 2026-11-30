@@ -15,9 +15,44 @@
   },
   "elementId": "item137",
   "href": "https://everynoise.com/artistprofile.html?id=5Td32rsU8vCqO2HIo68QmC",
-  "id": "5Td32rsU8vCqO2HIo68QmC",
+  "spotifyId": "5Td32rsU8vCqO2HIo68QmC",
+  "itunesId": null,
   "genres": [
-    "norwegianrock",
-    "norwegianhardcore"
+    {
+      "genreName": "norwegian rock",
+      "positioning": {
+        "top": 9786,
+        "left": 374
+      },
+      "style": {
+        "color": "#b57121",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4259b9ca04625bb3b8dcfb8703b61e13af10a30a",
+        "title": "e.g. Raga Rockers \"Noen å hate\"",
+        "trackId": "7BF9qnpZtRuQ0jxhEL327e"
+      },
+      "elementId": "item1857",
+      "href": "https://everynoise.com/engenremap-norwegianrock.html"
+    },
+    {
+      "genreName": "norwegian hardcore",
+      "positioning": {
+        "top": 8382,
+        "left": 151
+      },
+      "style": {
+        "color": "#e04b56",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8f0a61abcd616a51461b2db3b81975f7f6ebd4b3",
+        "title": "e.g. Exploding Head Syndrome \"Beautiful Day\"",
+        "trackId": "1DFbJYNVSAtZEa3rqSLxdk"
+      },
+      "elementId": "item5127",
+      "href": "https://everynoise.com/engenremap-norwegianhardcore.html"
+    }
   ]
 }

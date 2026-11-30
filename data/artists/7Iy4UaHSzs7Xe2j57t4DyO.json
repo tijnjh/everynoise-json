@@ -15,9 +15,44 @@
   },
   "elementId": "item70",
   "href": "https://everynoise.com/artistprofile.html?id=7Iy4UaHSzs7Xe2j57t4DyO",
-  "id": "7Iy4UaHSzs7Xe2j57t4DyO",
+  "spotifyId": "7Iy4UaHSzs7Xe2j57t4DyO",
+  "itunesId": null,
   "genres": [
-    "bolero",
-    "classiccolombianpop"
+    {
+      "genreName": "bolero",
+      "positioning": {
+        "top": 17316,
+        "left": 860
+      },
+      "style": {
+        "color": "#69920d",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ed020841439111d9783d0cb075a687383e280838",
+        "title": "e.g. Los Tres Diamantes \"La Gloria Eres Tu\"",
+        "trackId": "0T52imrJJ2sE9WKeLLxSsF"
+      },
+      "elementId": "item244",
+      "href": "https://everynoise.com/engenremap-bolero.html"
+    },
+    {
+      "genreName": "classic colombian pop",
+      "positioning": {
+        "top": 13794,
+        "left": 1126
+      },
+      "style": {
+        "color": "#85960c",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b2125b1b36c7b405cecb1fb20366eec385d0467e",
+        "title": "e.g. Los medicos \"El Aguacate\"",
+        "trackId": "5wbykas8g2Kn3SGUklWTAe"
+      },
+      "elementId": "item1113",
+      "href": "https://everynoise.com/engenremap-classiccolombianpop.html"
+    }
   ]
 }

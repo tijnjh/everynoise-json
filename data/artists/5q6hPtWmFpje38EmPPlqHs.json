@@ -15,9 +15,44 @@
   },
   "elementId": "item45",
   "href": "https://everynoise.com/artistprofile.html?id=5q6hPtWmFpje38EmPPlqHs",
-  "id": "5q6hPtWmFpje38EmPPlqHs",
+  "spotifyId": "5q6hPtWmFpje38EmPPlqHs",
+  "itunesId": null,
   "genres": [
-    "tejano",
-    "texmex"
+    {
+      "genreName": "tejano",
+      "positioning": {
+        "top": 8990,
+        "left": 1007
+      },
+      "style": {
+        "color": "#a38d08",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e1e5a0acd60c9d37112368dbe467c99171054300",
+        "title": "e.g. Shelly Lares \"Ganas De Besarte\"",
+        "trackId": "7yDSq1YW5P3LkvtPbeWuyG"
+      },
+      "elementId": "item354",
+      "href": "https://everynoise.com/engenremap-tejano.html"
+    },
+    {
+      "genreName": "tex-mex",
+      "positioning": {
+        "top": 9767,
+        "left": 1034
+      },
+      "style": {
+        "color": "#a79107",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8699a67e4bef977198a282e7814ddf829a88e9d5",
+        "title": "e.g. Grupo Enigma \"Antes de Irme\"",
+        "trackId": "4PIw6lregjInCNQY1M86PZ"
+      },
+      "elementId": "item1905",
+      "href": "https://everynoise.com/engenremap-texmex.html"
+    }
   ]
 }

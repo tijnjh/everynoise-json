@@ -15,10 +15,62 @@
   },
   "elementId": "item145",
   "href": "https://everynoise.com/artistprofile.html?id=0wYcRO9uOuCpQZ8qrQ1uRT",
-  "id": "0wYcRO9uOuCpQZ8qrQ1uRT",
+  "spotifyId": "0wYcRO9uOuCpQZ8qrQ1uRT",
+  "itunesId": null,
   "genres": [
-    "rockandroll",
-    "rockabilly",
-    "traditionalrockabilly"
+    {
+      "genreName": "rock-and-roll",
+      "positioning": {
+        "top": 15435,
+        "left": 739
+      },
+      "style": {
+        "color": "#84800e",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9ec42ccff69fddc168527bbb16e7aebf2d4e3476",
+        "title": "e.g. The Big Bopper \"Chantilly Lace\"",
+        "trackId": "07GtDOCxmye5KDWsTSACPk"
+      },
+      "elementId": "item230",
+      "href": "https://everynoise.com/engenremap-rockandroll.html"
+    },
+    {
+      "genreName": "rockabilly",
+      "positioning": {
+        "top": 15522,
+        "left": 763
+      },
+      "style": {
+        "color": "#877d0e",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ac03d09d91b7e32a83cf73f8230d2f8e52c8c16e",
+        "title": "e.g. Gene Vincent \"Lotta Lovin'\"",
+        "trackId": "6KQvsxXgoQ6kmgabMbRGXI"
+      },
+      "elementId": "item308",
+      "href": "https://everynoise.com/engenremap-rockabilly.html"
+    },
+    {
+      "genreName": "traditional rockabilly",
+      "positioning": {
+        "top": 15209,
+        "left": 881
+      },
+      "style": {
+        "color": "#a0730d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fa6ad9b2524e2809b51e7883bf479bf60e5cdae9",
+        "title": "e.g. Pat Cupp \"Do Me No Wrong (Demo)\"",
+        "trackId": "61vCg9VRY7AXw3rFRd39g9"
+      },
+      "elementId": "item4319",
+      "href": "https://everynoise.com/engenremap-traditionalrockabilly.html"
+    }
   ]
 }

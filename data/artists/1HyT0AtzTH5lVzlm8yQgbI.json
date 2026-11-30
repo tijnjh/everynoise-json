@@ -15,9 +15,44 @@
   },
   "elementId": "item20",
   "href": "https://everynoise.com/artistprofile.html?id=1HyT0AtzTH5lVzlm8yQgbI",
-  "id": "1HyT0AtzTH5lVzlm8yQgbI",
+  "spotifyId": "1HyT0AtzTH5lVzlm8yQgbI",
+  "itunesId": 281487444,
   "genres": [
-    "scottishfolk",
-    "bagpipe"
+    {
+      "genreName": "scottish folk",
+      "positioning": {
+        "top": 16051,
+        "left": 490
+      },
+      "style": {
+        "color": "#62a238",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e205dc9dc0b1ccdb7003cb5070cebfbbf924d5b5",
+        "title": "e.g. Breabach \"Knees Up\"",
+        "trackId": "49RXdBY5e5w0iutd2OwloU"
+      },
+      "elementId": "item2618",
+      "href": "https://everynoise.com/engenremap-scottishfolk.html"
+    },
+    {
+      "genreName": "bagpipe",
+      "positioning": {
+        "top": 12946,
+        "left": 201
+      },
+      "style": {
+        "color": "#7a8686",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1668d068efb03f5ef683344b4a05926809a69f44",
+        "title": "e.g. Scottish Power Pipe Band \"The Song of the Chanter / Alexander MacAskil of Berneray, Harris / Anne Weir’s / Molendinar / Dornie Ferry / Troll the Bar / Picnic in the Sky\"",
+        "trackId": "76Nki3rTaJTO1h4LwESVgt"
+      },
+      "elementId": "item3821",
+      "href": "https://everynoise.com/engenremap-bagpipe.html"
+    }
   ]
 }

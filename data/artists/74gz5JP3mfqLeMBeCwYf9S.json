@@ -15,9 +15,44 @@
   },
   "elementId": "item56",
   "href": "https://everynoise.com/artistprofile.html?id=74gz5JP3mfqLeMBeCwYf9S",
-  "id": "74gz5JP3mfqLeMBeCwYf9S",
+  "spotifyId": "74gz5JP3mfqLeMBeCwYf9S",
+  "itunesId": null,
   "genres": [
-    "retrosoul",
-    "spanishfolkrock"
+    {
+      "genreName": "retro soul",
+      "positioning": {
+        "top": 9534,
+        "left": 828
+      },
+      "style": {
+        "color": "#a08316",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/42a4349935a11ecc081c494ed4e6191858ef4cb3",
+        "title": "e.g. The Dip \"Sure Don't Miss You\"",
+        "trackId": "0lEWIegMNMQ7W1ooB1zWT2"
+      },
+      "elementId": "item1110",
+      "href": "https://everynoise.com/engenremap-retrosoul.html"
+    },
+    {
+      "genreName": "spanish folk rock",
+      "positioning": {
+        "top": 10399,
+        "left": 586
+      },
+      "style": {
+        "color": "#968b16",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/809ae80af9de1fec4b680b5aefc8d057c7f7d2fb",
+        "title": "e.g. Quique González \"Charo (feat. Los Detectives)\"",
+        "trackId": "3WIqOmbVEbDEtyoj4MFiXK"
+      },
+      "elementId": "item3173",
+      "href": "https://everynoise.com/engenremap-spanishfolkrock.html"
+    }
   ]
 }

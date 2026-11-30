@@ -15,9 +15,44 @@
   },
   "elementId": "item101",
   "href": "https://everynoise.com/artistprofile.html?id=1NkXoJ0I9BwaMVOdrAfHOp",
-  "id": "1NkXoJ0I9BwaMVOdrAfHOp",
+  "spotifyId": "1NkXoJ0I9BwaMVOdrAfHOp",
+  "itunesId": null,
   "genres": [
-    "electrodub",
-    "frenchdub"
+    {
+      "genreName": "electro dub",
+      "positioning": {
+        "top": 2701,
+        "left": 1023
+      },
+      "style": {
+        "color": "#a49171",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cb9bc6fefd1013305941e111510b230124078b8d",
+        "title": "e.g. Brainless Sound System \"The Brainless Experience\"",
+        "trackId": "6lnjuVgjXobCFCS9kkiVxh"
+      },
+      "elementId": "item2515",
+      "href": "https://everynoise.com/engenremap-electrodub.html"
+    },
+    {
+      "genreName": "french dub",
+      "positioning": {
+        "top": 2777,
+        "left": 1023
+      },
+      "style": {
+        "color": "#a39068",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/40cfbe5072691537cfe1957d3482805e3e52ba73",
+        "title": "e.g. Mahom \"Le temps de l'amour\"",
+        "trackId": "2lbcuhTF5m5act8BVBKlcO"
+      },
+      "elementId": "item2862",
+      "href": "https://everynoise.com/engenremap-frenchdub.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item133",
   "href": "https://everynoise.com/artistprofile.html?id=5c9kvShpETVJGCuyA5ex8m",
-  "id": "5c9kvShpETVJGCuyA5ex8m",
+  "spotifyId": "5c9kvShpETVJGCuyA5ex8m",
+  "itunesId": null,
   "genres": [
-    "progressivebluegrass",
-    "bluegrassfiddle"
+    {
+      "genreName": "progressive bluegrass",
+      "positioning": {
+        "top": 15349,
+        "left": 751
+      },
+      "style": {
+        "color": "#779436",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/09b9ed261aaad519d1d29283fcbb96f0cf5a104a",
+        "title": "e.g. Sam Bush \"Play By Your Own Rules\"",
+        "trackId": "1ckFSTIyJECBMf9PX0Ezhc"
+      },
+      "elementId": "item900",
+      "href": "https://everynoise.com/engenremap-progressivebluegrass.html"
+    },
+    {
+      "genreName": "bluegrass fiddle",
+      "positioning": {
+        "top": 15374,
+        "left": 609
+      },
+      "style": {
+        "color": "#75986f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b0d08f82f08707854891cf7f19aed158a2b37647",
+        "title": "e.g. Aubrey Haynie \"Eternal Blues\"",
+        "trackId": "4HitPhJOcrzOSmk7FyqkE6"
+      },
+      "elementId": "item5114",
+      "href": "https://everynoise.com/engenremap-bluegrassfiddle.html"
+    }
   ]
 }

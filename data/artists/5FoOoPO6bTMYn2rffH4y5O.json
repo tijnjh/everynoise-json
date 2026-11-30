@@ -15,9 +15,44 @@
   },
   "elementId": "item143",
   "href": "https://everynoise.com/artistprofile.html?id=5FoOoPO6bTMYn2rffH4y5O",
-  "id": "5FoOoPO6bTMYn2rffH4y5O",
+  "spotifyId": "5FoOoPO6bTMYn2rffH4y5O",
+  "itunesId": null,
   "genres": [
-    "posthardcore",
-    "chicagohardcore"
+    {
+      "genreName": "post-hardcore",
+      "positioning": {
+        "top": 9660,
+        "left": 281
+      },
+      "style": {
+        "color": "#cc5e36",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/06bbdf3653d4656e6014cc5cc39b367d04deb104",
+        "title": "e.g. Drive Like Jehu \"Here Come The Rome Plows\"",
+        "trackId": "2CWA9x0ahUkluLg7hfeSdD"
+      },
+      "elementId": "item718",
+      "href": "https://everynoise.com/engenremap-posthardcore.html"
+    },
+    {
+      "genreName": "chicago hardcore",
+      "positioning": {
+        "top": 9008,
+        "left": 262
+      },
+      "style": {
+        "color": "#e24d3f",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/07067d8cd7b96f539e8cb83281f521bb8483d69c",
+        "title": "e.g. MH Chaos \"Death Before Fear\"",
+        "trackId": "3nM84xbVXt4iJ940oEpPEZ"
+      },
+      "elementId": "item1353",
+      "href": "https://everynoise.com/engenremap-chicagohardcore.html"
+    }
   ]
 }

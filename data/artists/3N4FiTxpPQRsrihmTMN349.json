@@ -15,9 +15,44 @@
   },
   "elementId": "item12",
   "href": "https://everynoise.com/artistprofile.html?id=3N4FiTxpPQRsrihmTMN349",
-  "id": "3N4FiTxpPQRsrihmTMN349",
+  "spotifyId": "3N4FiTxpPQRsrihmTMN349",
+  "itunesId": 551127180,
   "genres": [
-    "norwegianpop",
-    "talentkonkurranse"
+    {
+      "genreName": "norwegian pop",
+      "positioning": {
+        "top": 8802,
+        "left": 624
+      },
+      "style": {
+        "color": "#8e9112",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e786a574eb5ba9cf3cf84a88b6024d19584b55eb",
+        "title": "e.g. Sondre Justad \"Ikke som de andre\"",
+        "trackId": "3lYlbSVfxrSDE7FwO5fzzI"
+      },
+      "elementId": "item502",
+      "href": "https://everynoise.com/engenremap-norwegianpop.html"
+    },
+    {
+      "genreName": "talentkonkurranse",
+      "positioning": {
+        "top": 7668,
+        "left": 763
+      },
+      "style": {
+        "color": "#8b932b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7d01758826398ebf7a9761b521a1c03eb58c34ae",
+        "title": "e.g. Maria Petra \"lonely\"",
+        "trackId": "35XdJIXG4Y4vIbecsxwiFN"
+      },
+      "elementId": "item2599",
+      "href": "https://everynoise.com/engenremap-talentkonkurranse.html"
+    }
   ]
 }

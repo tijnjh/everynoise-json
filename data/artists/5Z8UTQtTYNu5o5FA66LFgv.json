@@ -15,9 +15,44 @@
   },
   "elementId": "item14",
   "href": "https://everynoise.com/artistprofile.html?id=5Z8UTQtTYNu5o5FA66LFgv",
-  "id": "5Z8UTQtTYNu5o5FA66LFgv",
+  "spotifyId": "5Z8UTQtTYNu5o5FA66LFgv",
+  "itunesId": null,
   "genres": [
-    "popsoul",
-    "chillrb"
+    {
+      "genreName": "pop soul",
+      "positioning": {
+        "top": 9831,
+        "left": 799
+      },
+      "style": {
+        "color": "#87910c",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3970f8df24bee0f6bbed7357e000d1b14e044628",
+        "title": "e.g. Emily King \"Distance\"",
+        "trackId": "1IlBPaXuM7Fl6tiH9CPQlQ"
+      },
+      "elementId": "item212",
+      "href": "https://everynoise.com/engenremap-popsoul.html"
+    },
+    {
+      "genreName": "chill r&b",
+      "positioning": {
+        "top": 10499,
+        "left": 860
+      },
+      "style": {
+        "color": "#779b07",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4b9076179e98e6ef97c7346dadf0aedf332ff1c2",
+        "title": "e.g. Thomas Ng \"One Last Dance (feat. Milky Day)\"",
+        "trackId": "1ebn8pmLr7RDAzrBaIpsw8"
+      },
+      "elementId": "item513",
+      "href": "https://everynoise.com/engenremap-chillrb.html"
+    }
   ]
 }

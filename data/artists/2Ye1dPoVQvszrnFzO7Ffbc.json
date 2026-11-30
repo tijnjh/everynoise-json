@@ -15,9 +15,44 @@
   },
   "elementId": "item96",
   "href": "https://everynoise.com/artistprofile.html?id=2Ye1dPoVQvszrnFzO7Ffbc",
-  "id": "2Ye1dPoVQvszrnFzO7Ffbc",
+  "spotifyId": "2Ye1dPoVQvszrnFzO7Ffbc",
+  "itunesId": 731068671,
   "genres": [
-    "musicbox",
-    "barnalog"
+    {
+      "genreName": "music box",
+      "positioning": {
+        "top": 15194,
+        "left": 973
+      },
+      "style": {
+        "color": "#36b7a9",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/45caef1edde96041a36b1be68d756e22cc8ebb81",
+        "title": "e.g. Irving Simon \"Cloud Castles\"",
+        "trackId": "6Fq1ceTEqN9eMDq7QNPMld"
+      },
+      "elementId": "item1634",
+      "href": "https://everynoise.com/engenremap-musicbox.html"
+    },
+    {
+      "genreName": "barnalog",
+      "positioning": {
+        "top": 14625,
+        "left": 1019
+      },
+      "style": {
+        "color": "#6a8b08",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0f7b10d57cb86cfa12905dc152cffc21fd5bcf44",
+        "title": "e.g. Olga Guðrún Árnadóttir \"Ryksugulag\"",
+        "trackId": "7yGVXyBQBqzjCMM45XN82t"
+      },
+      "elementId": "item4372",
+      "href": "https://everynoise.com/engenremap-barnalog.html"
+    }
   ]
 }

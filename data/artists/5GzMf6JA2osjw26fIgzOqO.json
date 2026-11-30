@@ -15,9 +15,44 @@
   },
   "elementId": "item75",
   "href": "https://everynoise.com/artistprofile.html?id=5GzMf6JA2osjw26fIgzOqO",
-  "id": "5GzMf6JA2osjw26fIgzOqO",
+  "spotifyId": "5GzMf6JA2osjw26fIgzOqO",
+  "itunesId": null,
   "genres": [
-    "worldworship",
-    "indonesianworship"
+    {
+      "genreName": "world worship",
+      "positioning": {
+        "top": 9426,
+        "left": 275
+      },
+      "style": {
+        "color": "#918d0e",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9f5231a76ac7f7e2d828098fe229aa4e9b042c1d",
+        "title": "e.g. Hillsong Young & Free \"Sinking Deep\"",
+        "trackId": "3QntQwzIBV704yqCHLLmyH"
+      },
+      "elementId": "item275",
+      "href": "https://everynoise.com/engenremap-worldworship.html"
+    },
+    {
+      "genreName": "indonesian worship",
+      "positioning": {
+        "top": 12388,
+        "left": 495
+      },
+      "style": {
+        "color": "#7f9517",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/52ae2f83b2a68830161b0ba9d0cddd8cf8cb45ab",
+        "title": "e.g. Wawan Yap \"Yesus KemuliaanMu\"",
+        "trackId": "2vZSrFTqZHkGG91KyuEN4k"
+      },
+      "elementId": "item1080",
+      "href": "https://everynoise.com/engenremap-indonesianworship.html"
+    }
   ]
 }

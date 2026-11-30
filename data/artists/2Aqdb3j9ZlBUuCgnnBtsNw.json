@@ -15,9 +15,44 @@
   },
   "elementId": "item66",
   "href": "https://everynoise.com/artistprofile.html?id=2Aqdb3j9ZlBUuCgnnBtsNw",
-  "id": "2Aqdb3j9ZlBUuCgnnBtsNw",
+  "spotifyId": "2Aqdb3j9ZlBUuCgnnBtsNw",
+  "itunesId": null,
   "genres": [
-    "canadianpunk",
-    "indiepunk"
+    {
+      "genreName": "canadian punk",
+      "positioning": {
+        "top": 7063,
+        "left": 258
+      },
+      "style": {
+        "color": "#e3501d",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/885da2d988f70504fd9b275a721bb81f6d8fc60c",
+        "title": "e.g. The Flatliners \"Fred's Got Slacks\"",
+        "trackId": "5GPrVZItFl0cxKNeRPDcPp"
+      },
+      "elementId": "item781",
+      "href": "https://everynoise.com/engenremap-canadianpunk.html"
+    },
+    {
+      "genreName": "indie punk",
+      "positioning": {
+        "top": 9315,
+        "left": 281
+      },
+      "style": {
+        "color": "#c36739",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7dd73cf655791f14da87e5ef35c6c3b1bb61603b",
+        "title": "e.g. Swearin' \"Grow into a Ghost\"",
+        "trackId": "6N9fpsLzS5isZUBzgwEQyQ"
+      },
+      "elementId": "item1189",
+      "href": "https://everynoise.com/engenremap-indiepunk.html"
+    }
   ]
 }

@@ -15,11 +15,80 @@
   },
   "elementId": "item15",
   "href": "https://everynoise.com/artistprofile.html?id=4vqWLYaTepbIjfKZOq8Ys1",
-  "id": "4vqWLYaTepbIjfKZOq8Ys1",
+  "spotifyId": "4vqWLYaTepbIjfKZOq8Ys1",
+  "itunesId": null,
   "genres": [
-    "progressivegroovemetal",
-    "frenchmetal",
-    "frenchdeathmetal",
-    "progressivedeathmetal"
+    {
+      "genreName": "progressive groove metal",
+      "positioning": {
+        "top": 7792,
+        "left": 242
+      },
+      "style": {
+        "color": "#df5245",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/04b06d2599f7f9dcc26e21847a376e9fecfcd53b",
+        "title": "e.g. Nevermore \"Believe in Nothing\"",
+        "trackId": "3zdUWmaNcbTqv2V7ZYLXQ8"
+      },
+      "elementId": "item1523",
+      "href": "https://everynoise.com/engenremap-progressivegroovemetal.html"
+    },
+    {
+      "genreName": "french metal",
+      "positioning": {
+        "top": 7383,
+        "left": 212
+      },
+      "style": {
+        "color": "#d55957",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/281129bab48411d1fe385fda7617373063077e5f",
+        "title": "e.g. Blut Aus Nord \"Chorea Macchabeorum\"",
+        "trackId": "7m1qTSmWhE90fbB5lfGa0C"
+      },
+      "elementId": "item1943",
+      "href": "https://everynoise.com/engenremap-frenchmetal.html"
+    },
+    {
+      "genreName": "french death metal",
+      "positioning": {
+        "top": 8491,
+        "left": 167
+      },
+      "style": {
+        "color": "#e04c74",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7c153b1c254c73fe348016ce9b56c5f18a1b8f19",
+        "title": "e.g. Gojira \"Stranded\"",
+        "trackId": "60fUDmIWuKhngaeBIVhqIV"
+      },
+      "elementId": "item2234",
+      "href": "https://everynoise.com/engenremap-frenchdeathmetal.html"
+    },
+    {
+      "genreName": "progressive death metal",
+      "positioning": {
+        "top": 9737,
+        "left": 185
+      },
+      "style": {
+        "color": "#d05f6b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e7aa36b70ce09f47264065c0fc4e953a3664cef1",
+        "title": "e.g. Alkaloid \"The Cambrian Explosion\"",
+        "trackId": "532OzeMf9bEVxbMEkI156e"
+      },
+      "elementId": "item2823",
+      "href": "https://everynoise.com/engenremap-progressivedeathmetal.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item99",
   "href": "https://everynoise.com/artistprofile.html?id=2qoCsst6gf4UEoFJZcyfwv",
-  "id": "2qoCsst6gf4UEoFJZcyfwv",
+  "spotifyId": "2qoCsst6gf4UEoFJZcyfwv",
+  "itunesId": null,
   "genres": [
-    "germanmetal",
-    "neotradmetal"
+    {
+      "genreName": "german metal",
+      "positioning": {
+        "top": 5890,
+        "left": 249
+      },
+      "style": {
+        "color": "#d95926",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f6857a2ec6f8e6d5950c8a93e956b04cc653e6a2",
+        "title": "e.g. Iron Savior \"Heavy Metal Never Dies\"",
+        "trackId": "4mJmi9z3o1B6k2vry39Ufh"
+      },
+      "elementId": "item397",
+      "href": "https://everynoise.com/engenremap-germanmetal.html"
+    },
+    {
+      "genreName": "neo-trad metal",
+      "positioning": {
+        "top": 5590,
+        "left": 207
+      },
+      "style": {
+        "color": "#e25521",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/603144957bc5f972fdfef3d18b9cb96db90d43bd",
+        "title": "e.g. Jack Starr's Burning Starr \"Sands Of Time\"",
+        "trackId": "7ImFDdwt6EcB6AJUd3vavc"
+      },
+      "elementId": "item4502",
+      "href": "https://everynoise.com/engenremap-neotradmetal.html"
+    }
   ]
 }

@@ -15,10 +15,62 @@
   },
   "elementId": "item82",
   "href": "https://everynoise.com/artistprofile.html?id=5O1GkdCKBSYzioJb4Jysiv",
-  "id": "5O1GkdCKBSYzioJb4Jysiv",
+  "spotifyId": "5O1GkdCKBSYzioJb4Jysiv",
+  "itunesId": null,
   "genres": [
-    "yachtrock",
-    "swedishmelodicrock",
-    "deepsoftrock"
+    {
+      "genreName": "yacht rock",
+      "positioning": {
+        "top": 10904,
+        "left": 746
+      },
+      "style": {
+        "color": "#8d8418",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/881049d7c8b8c47468326b0b1a4c57e70ff28944",
+        "title": "e.g. Ambrosia \"Biggest Part of Me\"",
+        "trackId": "6JHXiRD1QjMK1N6AQEnL04"
+      },
+      "elementId": "item155",
+      "href": "https://everynoise.com/engenremap-yachtrock.html"
+    },
+    {
+      "genreName": "swedish melodic rock",
+      "positioning": {
+        "top": 4734,
+        "left": 310
+      },
+      "style": {
+        "color": "#cb6c0d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b99d70d77f0655a796a71731391852896d485583",
+        "title": "e.g. Palace \"Way up Here\"",
+        "trackId": "54Sm4dFy8dzLyb0dVa7TAF"
+      },
+      "elementId": "item1889",
+      "href": "https://everynoise.com/engenremap-swedishmelodicrock.html"
+    },
+    {
+      "genreName": "deep soft rock",
+      "positioning": {
+        "top": 9957,
+        "left": 731
+      },
+      "style": {
+        "color": "#818d20",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1ef8c2796ebefeb834b205bc21ce914a1c1d2c8e",
+        "title": "e.g. David Roberts \"Boys of Autumn\"",
+        "trackId": "0pDCVNozy0RLEfQpJ6bPYJ"
+      },
+      "elementId": "item3274",
+      "href": "https://everynoise.com/engenremap-deepsoftrock.html"
+    }
   ]
 }

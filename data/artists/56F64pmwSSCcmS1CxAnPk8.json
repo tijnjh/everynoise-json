@@ -15,10 +15,62 @@
   },
   "elementId": "item42",
   "href": "https://everynoise.com/artistprofile.html?id=56F64pmwSSCcmS1CxAnPk8",
-  "id": "56F64pmwSSCcmS1CxAnPk8",
+  "spotifyId": "56F64pmwSSCcmS1CxAnPk8",
+  "itunesId": 447857020,
   "genres": [
-    "oldschoolthrash",
-    "groovemetal",
-    "southernmetal"
+    {
+      "genreName": "old school thrash",
+      "positioning": {
+        "top": 10048,
+        "left": 238
+      },
+      "style": {
+        "color": "#e4443e",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a0c497784123f075a8a9997aa5d19d5008fa5e97",
+        "title": "e.g. Sadus \"Certain Death\"",
+        "trackId": "6K6bdBIpKj3pL0IrA4b1Kt"
+      },
+      "elementId": "item312",
+      "href": "https://everynoise.com/engenremap-oldschoolthrash.html"
+    },
+    {
+      "genreName": "groove metal",
+      "positioning": {
+        "top": 8552,
+        "left": 242
+      },
+      "style": {
+        "color": "#e6473b",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0caff60ca782cce034748c592e4823915d03f96c",
+        "title": "e.g. Cavalera Conspiracy \"Inflikted\"",
+        "trackId": "3bSnE01X7tezLVR8ppZjvB"
+      },
+      "elementId": "item374",
+      "href": "https://everynoise.com/engenremap-groovemetal.html"
+    },
+    {
+      "genreName": "southern metal",
+      "positioning": {
+        "top": 7396,
+        "left": 283
+      },
+      "style": {
+        "color": "#da5e28",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fefeb759d104b59c8e62afce7b4f31289bee744d",
+        "title": "e.g. The Sign of the Southern Cross \"The South Is Rising\"",
+        "trackId": "2dzswWZOg4Sf0B2vEYMAnj"
+      },
+      "elementId": "item2252",
+      "href": "https://everynoise.com/engenremap-southernmetal.html"
+    }
   ]
 }

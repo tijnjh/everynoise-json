@@ -15,9 +15,44 @@
   },
   "elementId": "item60",
   "href": "https://everynoise.com/artistprofile.html?id=0IhVmzWnvLeyeGRu7k5vTy",
-  "id": "0IhVmzWnvLeyeGRu7k5vTy",
+  "spotifyId": "0IhVmzWnvLeyeGRu7k5vTy",
+  "itunesId": null,
   "genres": [
-    "medievalfolk",
-    "tavern"
+    {
+      "genreName": "medieval folk",
+      "positioning": {
+        "top": 12350,
+        "left": 368
+      },
+      "style": {
+        "color": "#7a9450",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/15163044dda8539cef4040b5e4953d5a3e8dff20",
+        "title": "e.g. Qntal \"Flamma\"",
+        "trackId": "6vgDvbPU232vR5ZrndgU8z"
+      },
+      "elementId": "item2367",
+      "href": "https://everynoise.com/engenremap-medievalfolk.html"
+    },
+    {
+      "genreName": "tavern",
+      "positioning": {
+        "top": 13343,
+        "left": 556
+      },
+      "style": {
+        "color": "#80926b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d3b01ef0e74587917d34021bb7265ce86715fea6",
+        "title": "e.g. Jessica Baran-Surel \"Laridé\"",
+        "trackId": "1L2uumDuOxndZvcBWrQ64w"
+      },
+      "elementId": "item4934",
+      "href": "https://everynoise.com/engenremap-tavern.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item24",
   "href": "https://everynoise.com/artistprofile.html?id=6RCI4WXRwG9jnRHZgzBYFr",
-  "id": "6RCI4WXRwG9jnRHZgzBYFr",
+  "spotifyId": "6RCI4WXRwG9jnRHZgzBYFr",
+  "itunesId": null,
   "genres": [
-    "bedroomsoul",
-    "lofirap"
+    {
+      "genreName": "bedroom soul",
+      "positioning": {
+        "top": 9854,
+        "left": 975
+      },
+      "style": {
+        "color": "#799808",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f9db43c10cfab231d9448792464a23f6e6d607e7",
+        "title": "e.g. Omar Apollo \"Evergreen (You Didn’t Deserve Me At All)\"",
+        "trackId": "2TktkzfozZifbQhXjT6I33"
+      },
+      "elementId": "item658",
+      "href": "https://everynoise.com/engenremap-bedroomsoul.html"
+    },
+    {
+      "genreName": "lo-fi rap",
+      "positioning": {
+        "top": 11053,
+        "left": 988
+      },
+      "style": {
+        "color": "#848d3d",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1ea3e3c5d7b113f10822d594323e9a7ce8212ece",
+        "title": "e.g. Scuare \"Hillside\"",
+        "trackId": "541h4d7WuZdj3BMzkCv4mN"
+      },
+      "elementId": "item1192",
+      "href": "https://everynoise.com/engenremap-lofirap.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item87",
   "href": "https://everynoise.com/artistprofile.html?id=4TOiBfNl4HSu1UM6AL0umr",
-  "id": "4TOiBfNl4HSu1UM6AL0umr",
+  "spotifyId": "4TOiBfNl4HSu1UM6AL0umr",
+  "itunesId": null,
   "genres": [
-    "anarchopunk",
-    "deathrock"
+    {
+      "genreName": "anarcho-punk",
+      "positioning": {
+        "top": 11051,
+        "left": 302
+      },
+      "style": {
+        "color": "#d44743",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b2c43d9d13a88caacf01365bb43247e9bd75beb4",
+        "title": "e.g. Icons Of Filth \"Fucked Up State\"",
+        "trackId": "5PjquT4W5iy8L45wKYZOgB"
+      },
+      "elementId": "item2702",
+      "href": "https://everynoise.com/engenremap-anarchopunk.html"
+    },
+    {
+      "genreName": "deathrock",
+      "positioning": {
+        "top": 6407,
+        "left": 317
+      },
+      "style": {
+        "color": "#c46751",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/94239c9234759b7c0e46132ef957bafe90c3da7c",
+        "title": "e.g. Christ vs. Warhol \"Cross Of Lorraine\"",
+        "trackId": "5gu6bKtY1ijtrGUAuPV4km"
+      },
+      "elementId": "item3212",
+      "href": "https://everynoise.com/engenremap-deathrock.html"
+    }
   ]
 }

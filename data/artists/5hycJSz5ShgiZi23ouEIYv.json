@@ -15,9 +15,44 @@
   },
   "elementId": "item125",
   "href": "https://everynoise.com/artistprofile.html?id=5hycJSz5ShgiZi23ouEIYv",
-  "id": "5hycJSz5ShgiZi23ouEIYv",
+  "spotifyId": "5hycJSz5ShgiZi23ouEIYv",
+  "itunesId": 261957725,
   "genres": [
-    "nouvellechansonfrancaise",
-    "frenchfolkpop"
+    {
+      "genreName": "nouvelle chanson francaise",
+      "positioning": {
+        "top": 11280,
+        "left": 758
+      },
+      "style": {
+        "color": "#80931e",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8798183e12852f74771390bd9c3a9c505311ab68",
+        "title": "e.g. Jeanne Cherhal \"Brandt Rhapsodie (Bonus)\"",
+        "trackId": "7qu5ioF2pG4H4PRUVXGvSy"
+      },
+      "elementId": "item587",
+      "href": "https://everynoise.com/engenremap-nouvellechansonfrancaise.html"
+    },
+    {
+      "genreName": "french folk pop",
+      "positioning": {
+        "top": 10685,
+        "left": 901
+      },
+      "style": {
+        "color": "#968709",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/545d87e31457756f3d32ee496c1bcc22c48a2716",
+        "title": "e.g. Tournée Générale \"Avancer Mes Groles\"",
+        "trackId": "1giwIBjikHYdK6bguXnWXu"
+      },
+      "elementId": "item2633",
+      "href": "https://everynoise.com/engenremap-frenchfolkpop.html"
+    }
   ]
 }

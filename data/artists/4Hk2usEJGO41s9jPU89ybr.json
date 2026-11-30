@@ -15,10 +15,62 @@
   },
   "elementId": "item17",
   "href": "https://everynoise.com/artistprofile.html?id=4Hk2usEJGO41s9jPU89ybr",
-  "id": "4Hk2usEJGO41s9jPU89ybr",
+  "spotifyId": "4Hk2usEJGO41s9jPU89ybr",
+  "itunesId": null,
   "genres": [
-    "tekno",
-    "acidcore",
-    "raggatek"
+    {
+      "genreName": "tekno",
+      "positioning": {
+        "top": 1198,
+        "left": 965
+      },
+      "style": {
+        "color": "#e1779b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e8564e34c70e362855f7f876e99e51171c8444bf",
+        "title": "e.g. Guigoo \"La Teuf du Farfadet\"",
+        "trackId": "5UD7lUztoHE12aTkwUWw7x"
+      },
+      "elementId": "item2801",
+      "href": "https://everynoise.com/engenremap-tekno.html"
+    },
+    {
+      "genreName": "acidcore",
+      "positioning": {
+        "top": 935,
+        "left": 1019
+      },
+      "style": {
+        "color": "#e17bb2",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f3b99fd4a7d227dc456e80e8448756e7c91c422d",
+        "title": "e.g. SKRY \"Looped Circuit\"",
+        "trackId": "4WLBkyXpkhF1BOR7firc6d"
+      },
+      "elementId": "item3337",
+      "href": "https://everynoise.com/engenremap-acidcore.html"
+    },
+    {
+      "genreName": "raggatek",
+      "positioning": {
+        "top": 1576,
+        "left": 915
+      },
+      "style": {
+        "color": "#ea7a77",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/80fd21aa3f4489ce4a44769c5126c5eb0e4bfb97",
+        "title": "e.g. NeuroKontrol \"Asylum23\"",
+        "trackId": "1bZH66RuwJRlrrpBv0yTMV"
+      },
+      "elementId": "item3568",
+      "href": "https://everynoise.com/engenremap-raggatek.html"
+    }
   ]
 }

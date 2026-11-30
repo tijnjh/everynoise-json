@@ -15,9 +15,44 @@
   },
   "elementId": "item77",
   "href": "https://everynoise.com/artistprofile.html?id=0kKjCWWMapErPzp2IyStEV",
-  "id": "0kKjCWWMapErPzp2IyStEV",
+  "spotifyId": "0kKjCWWMapErPzp2IyStEV",
+  "itunesId": null,
   "genres": [
-    "tolkienmetal",
-    "belarusianmetal"
+    {
+      "genreName": "tolkien metal",
+      "positioning": {
+        "top": 8074,
+        "left": 142
+      },
+      "style": {
+        "color": "#cf5666",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/21199322e9e7fa6f32d695e925002b4bd0390b83",
+        "title": "e.g. Emyn Muil \"Turin Son of Hurin\"",
+        "trackId": "7L35B0BIyyiMBAUDkifqUX"
+      },
+      "elementId": "item2058",
+      "href": "https://everynoise.com/engenremap-tolkienmetal.html"
+    },
+    {
+      "genreName": "belarusian metal",
+      "positioning": {
+        "top": 6063,
+        "left": 160
+      },
+      "style": {
+        "color": "#d4597c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e01b76a71b5e8baa9c1a343e36abe3a1719b7aa4",
+        "title": "e.g. Gods Tower \"People in the Swamp (Belarusian Version)\"",
+        "trackId": "22fIVOjywu7qjcuf7DvxP7"
+      },
+      "elementId": "item5592",
+      "href": "https://everynoise.com/engenremap-belarusianmetal.html"
+    }
   ]
 }

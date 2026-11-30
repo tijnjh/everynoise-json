@@ -15,12 +15,98 @@
   },
   "elementId": "item30",
   "href": "https://everynoise.com/artistprofile.html?id=35pV6EUbherudlvAftoueR",
-  "id": "35pV6EUbherudlvAftoueR",
+  "spotifyId": "35pV6EUbherudlvAftoueR",
+  "itunesId": null,
   "genres": [
-    "lounge",
-    "easylistening",
-    "laboratorio",
-    "librarymusic",
-    "exotica"
+    {
+      "genreName": "lounge",
+      "positioning": {
+        "top": 19345,
+        "left": 630
+      },
+      "style": {
+        "color": "#489122",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6f8162900d7dada097b6bbff356b85640655488c",
+        "title": "e.g. Arthur Lyman \"Yellow Bird\"",
+        "trackId": "5MsuoXYls2KeWfqo2JVvV6"
+      },
+      "elementId": "item221",
+      "href": "https://everynoise.com/engenremap-lounge.html"
+    },
+    {
+      "genreName": "easy listening",
+      "positioning": {
+        "top": 18744,
+        "left": 519
+      },
+      "style": {
+        "color": "#519139",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f82e4e42d99db8c1808469d66b287c3f81dcc63f",
+        "title": "e.g. Percy Faith \"The Song from Moulin Rouge (Alternate Take)\"",
+        "trackId": "1fcGLyglvnCDoaZivomA0H"
+      },
+      "elementId": "item243",
+      "href": "https://everynoise.com/engenremap-easylistening.html"
+    },
+    {
+      "genreName": "laboratorio",
+      "positioning": {
+        "top": 18206,
+        "left": 437
+      },
+      "style": {
+        "color": "#4b8f86",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/40536d269299fb7020fcd01b7fad8f4774448676",
+        "title": "e.g. Pauline Oliveros \"Sound Patterns\"",
+        "trackId": "4A7U5MG1gtnEciBG9MxNP5"
+      },
+      "elementId": "item1714",
+      "href": "https://everynoise.com/engenremap-laboratorio.html"
+    },
+    {
+      "genreName": "library music",
+      "positioning": {
+        "top": 15868,
+        "left": 667
+      },
+      "style": {
+        "color": "#609093",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9545fd0bfa68d16ab60f2a2bdecd624a9a61cb0e",
+        "title": "e.g. Syd Dale \"Solo Theme\"",
+        "trackId": "1SQmnvbrEF8Ff0Arr78YZp"
+      },
+      "elementId": "item3032",
+      "href": "https://everynoise.com/engenremap-librarymusic.html"
+    },
+    {
+      "genreName": "exotica",
+      "positioning": {
+        "top": 17241,
+        "left": 650
+      },
+      "style": {
+        "color": "#658c74",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/14dc7f395d0dbe090573deb6dbf1610b3b4496c7",
+        "title": "e.g. Robert Drasnin \"Chant Of The Moon\"",
+        "trackId": "6j46ude4neMZMiEagbYkie"
+      },
+      "elementId": "item3482",
+      "href": "https://everynoise.com/engenremap-exotica.html"
+    }
   ]
 }

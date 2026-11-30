@@ -15,9 +15,44 @@
   },
   "elementId": "item129",
   "href": "https://everynoise.com/artistprofile.html?id=7rXjPsYdwAj8C48IpEo6YS",
-  "id": "7rXjPsYdwAj8C48IpEo6YS",
+  "spotifyId": "7rXjPsYdwAj8C48IpEo6YS",
+  "itunesId": 34367169,
   "genres": [
-    "soundart",
-    "dutchcontemporaryclassical"
+    {
+      "genreName": "sound art",
+      "positioning": {
+        "top": 16803,
+        "left": 220
+      },
+      "style": {
+        "color": "#5078b5",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/de9033c13238bb254902a6ef5e0f170b65f74c03",
+        "title": "e.g. William Basinski \"Melancholia II\"",
+        "trackId": "243SYVzBHECQf3paZxeHGd"
+      },
+      "elementId": "item3400",
+      "href": "https://everynoise.com/engenremap-soundart.html"
+    },
+    {
+      "genreName": "dutch contemporary classical",
+      "positioning": {
+        "top": 20714,
+        "left": 402
+      },
+      "style": {
+        "color": "#2b989e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/db8fce3deee8a8b9ca4e8aa4a39d67efecc2d19a",
+        "title": "e.g. Simeon ten Holt \"Canto Ostinato: Section 1 - Live\"",
+        "trackId": "65LP2nfdoYNMggfwPJLKXx"
+      },
+      "elementId": "item5687",
+      "href": "https://everynoise.com/engenremap-dutchcontemporaryclassical.html"
+    }
   ]
 }

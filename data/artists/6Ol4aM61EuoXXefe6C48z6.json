@@ -15,9 +15,44 @@
   },
   "elementId": "item42",
   "href": "https://everynoise.com/artistprofile.html?id=6Ol4aM61EuoXXefe6C48z6",
-  "id": "6Ol4aM61EuoXXefe6C48z6",
+  "spotifyId": "6Ol4aM61EuoXXefe6C48z6",
+  "itunesId": null,
   "genres": [
-    "rockcampineiro",
-    "musicacampineira"
+    {
+      "genreName": "rock campineiro",
+      "positioning": {
+        "top": 8571,
+        "left": 443
+      },
+      "style": {
+        "color": "#cc6528",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/aeeeb68797541cc459028b872c4838b70a9dd474",
+        "title": "e.g. Francisco, el Hombre \"Triste, Louca ou Má\"",
+        "trackId": "5wMrWkvLD4TnTFwclqgjo6"
+      },
+      "elementId": "item4726",
+      "href": "https://everynoise.com/engenremap-rockcampineiro.html"
+    },
+    {
+      "genreName": "musica campineira",
+      "positioning": {
+        "top": 10994,
+        "left": 604
+      },
+      "style": {
+        "color": "#8e8d17",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/be05d93c7ac0213a2359c2bb28debf0b0357ba23",
+        "title": "e.g. Čao Laru \"Paira no Ar\"",
+        "trackId": "5JFZgF38a3bINUXwEr8YSx"
+      },
+      "elementId": "item5875",
+      "href": "https://everynoise.com/engenremap-musicacampineira.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item75",
   "href": "https://everynoise.com/artistprofile.html?id=6lB8vOoI4DRrrVxXwuV19c",
-  "id": "6lB8vOoI4DRrrVxXwuV19c",
+  "spotifyId": "6lB8vOoI4DRrrVxXwuV19c",
+  "itunesId": null,
   "genres": [
-    "popdance",
-    "swedishtropicalhouse"
+    {
+      "genreName": "pop dance",
+      "positioning": {
+        "top": 2608,
+        "left": 779
+      },
+      "style": {
+        "color": "#ca8136",
+        "fontSize": "121%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1164c378d1a70ec8cfa42a28dc108503e8f62768",
+        "title": "e.g. Alesso \"Words (feat. Zara Larsson)\"",
+        "trackId": "1bgKMxPQU7JIZEhNsM1vFs"
+      },
+      "elementId": "item27",
+      "href": "https://everynoise.com/engenremap-popdance.html"
+    },
+    {
+      "genreName": "swedish tropical house",
+      "positioning": {
+        "top": 2528,
+        "left": 862
+      },
+      "style": {
+        "color": "#b48d4f",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d6c7f625e502c1e5fde4a710dd764aac22e9892f",
+        "title": "e.g. Ludvigsson \"Globetrotter\"",
+        "trackId": "1bFQhFmmfURmAIzyp5nIRO"
+      },
+      "elementId": "item1343",
+      "href": "https://everynoise.com/engenremap-swedishtropicalhouse.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item89",
   "href": "https://everynoise.com/artistprofile.html?id=0TWTJophavu8mv6OF8st9q",
-  "id": "0TWTJophavu8mv6OF8st9q",
+  "spotifyId": "0TWTJophavu8mv6OF8st9q",
+  "itunesId": null,
   "genres": [
-    "romanianfolk",
-    "muzicapopulara"
+    {
+      "genreName": "romanian folk",
+      "positioning": {
+        "top": 17797,
+        "left": 627
+      },
+      "style": {
+        "color": "#6f9a22",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e60bd5d82a286e14155c2d2a45f2368d50eebceb",
+        "title": "e.g. Ileana Sărăroiu \"Unde E Târgoviștea?\"",
+        "trackId": "2XRqZ5D4gqmFgpblB5W2AB"
+      },
+      "elementId": "item4074",
+      "href": "https://everynoise.com/engenremap-romanianfolk.html"
+    },
+    {
+      "genreName": "muzica populara",
+      "positioning": {
+        "top": 18147,
+        "left": 618
+      },
+      "style": {
+        "color": "#709920",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/835a20536c9dd43d7f90d9163e4454fb2606b988",
+        "title": "e.g. Maria Ciobanu \"Trece vremea, anii-mi trec pe rand\"",
+        "trackId": "24wtA3QmWFPT9vHPccGA05"
+      },
+      "elementId": "item4771",
+      "href": "https://everynoise.com/engenremap-muzicapopulara.html"
+    }
   ]
 }

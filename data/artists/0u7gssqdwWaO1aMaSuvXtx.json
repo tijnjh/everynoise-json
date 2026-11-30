@@ -15,9 +15,44 @@
   },
   "elementId": "item2",
   "href": "https://everynoise.com/artistprofile.html?id=0u7gssqdwWaO1aMaSuvXtx",
-  "id": "0u7gssqdwWaO1aMaSuvXtx",
+  "spotifyId": "0u7gssqdwWaO1aMaSuvXtx",
+  "itunesId": null,
   "genres": [
-    "steelguitar",
-    "sacredsteel"
+    {
+      "genreName": "steel guitar",
+      "positioning": {
+        "top": 14983,
+        "left": 854
+      },
+      "style": {
+        "color": "#69947f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/92040514cd162a63612f2fe9743150fb5c666ae6",
+        "title": "e.g. Buddy Emmons \"Wild Mountain Thyme\"",
+        "trackId": "2HksQXPOxFfClgPwJCy4Li"
+      },
+      "elementId": "item4892",
+      "href": "https://everynoise.com/engenremap-steelguitar.html"
+    },
+    {
+      "genreName": "sacred steel",
+      "positioning": {
+        "top": 13996,
+        "left": 618
+      },
+      "style": {
+        "color": "#987a62",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/04ca9d754b4873d64b138ac818b6d3da3d38b8b6",
+        "title": "e.g. Robert Randolph & The Family Band \"Simple Man\"",
+        "trackId": "3bNM6obnxsPd9hbJlsrQhL"
+      },
+      "elementId": "item5137",
+      "href": "https://everynoise.com/engenremap-sacredsteel.html"
+    }
   ]
 }

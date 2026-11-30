@@ -15,10 +15,62 @@
   },
   "elementId": "item54",
   "href": "https://everynoise.com/artistprofile.html?id=2tvK2nmvNiOVxizxg7u7yT",
-  "id": "2tvK2nmvNiOVxizxg7u7yT",
+  "spotifyId": "2tvK2nmvNiOVxizxg7u7yT",
+  "itunesId": null,
   "genres": [
-    "phillyindie",
-    "pennsylvaniahardcore",
-    "deeppunkrock"
+    {
+      "genreName": "philly indie",
+      "positioning": {
+        "top": 10097,
+        "left": 352
+      },
+      "style": {
+        "color": "#ae7936",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/81be39e822f18cac5ad3faf4cf14f0a7ad5a2c30",
+        "title": "e.g. Glocca Morra \"Ya'll Boots Hats? (Die Angry)\"",
+        "trackId": "5Ipz5x7qcYgvvaM1qgNySO"
+      },
+      "elementId": "item619",
+      "href": "https://everynoise.com/engenremap-phillyindie.html"
+    },
+    {
+      "genreName": "pennsylvania hardcore",
+      "positioning": {
+        "top": 11320,
+        "left": 249
+      },
+      "style": {
+        "color": "#e54839",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/395a43d1b79aeccefedb6e143fe25cf0431b1ac1",
+        "title": "e.g. Enemy Mind \"Watch Yourself\"",
+        "trackId": "6SDhcpCAJ736QcXGN66l1K"
+      },
+      "elementId": "item3393",
+      "href": "https://everynoise.com/engenremap-pennsylvaniahardcore.html"
+    },
+    {
+      "genreName": "deep punk rock",
+      "positioning": {
+        "top": 10687,
+        "left": 400
+      },
+      "style": {
+        "color": "#c85822",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/47268f5aca93c31e521aece43c4b29632837d185",
+        "title": "e.g. Satan's Rats \"You Make Me Sick\"",
+        "trackId": "2o1rN5QhKveneGrlBZiMYu"
+      },
+      "elementId": "item4820",
+      "href": "https://everynoise.com/engenremap-deeppunkrock.html"
+    }
   ]
 }

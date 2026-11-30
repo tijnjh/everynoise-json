@@ -15,9 +15,44 @@
   },
   "elementId": "item17",
   "href": "https://everynoise.com/artistprofile.html?id=1HeBugQ53vQkWjgMcZEjKD",
-  "id": "1HeBugQ53vQkWjgMcZEjKD",
+  "spotifyId": "1HeBugQ53vQkWjgMcZEjKD",
+  "itunesId": 459333074,
   "genres": [
-    "bulgarianrock",
-    "bulgarianmetal"
+    {
+      "genreName": "bulgarian rock",
+      "positioning": {
+        "top": 8601,
+        "left": 642
+      },
+      "style": {
+        "color": "#a88018",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7f4a91d41a3a55702db0fc82a94062dfe018c7fa",
+        "title": "e.g. Poduene Blues Band \"Den Sled Den\"",
+        "trackId": "7MNhfZfDBe3P3Bp63rgZpT"
+      },
+      "elementId": "item3961",
+      "href": "https://everynoise.com/engenremap-bulgarianrock.html"
+    },
+    {
+      "genreName": "bulgarian metal",
+      "positioning": {
+        "top": 7249,
+        "left": 255
+      },
+      "style": {
+        "color": "#ce634a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9600cb1d57be02890faa101a7ff8a6e59c82bff5",
+        "title": "e.g. Odd Crew \"In Silence\"",
+        "trackId": "4GDPKRiAbgHj43jllomgQc"
+      },
+      "elementId": "item5763",
+      "href": "https://everynoise.com/engenremap-bulgarianmetal.html"
+    }
   ]
 }

@@ -15,10 +15,62 @@
   },
   "elementId": "item46",
   "href": "https://everynoise.com/artistprofile.html?id=2XyhFyaYZ6QhlcVxsaiYew",
-  "id": "2XyhFyaYZ6QhlcVxsaiYew",
+  "spotifyId": "2XyhFyaYZ6QhlcVxsaiYew",
+  "itunesId": null,
   "genres": [
-    "birminghammetal",
-    "ukdoommetal",
-    "ukpostmetal"
+    {
+      "genreName": "birmingham metal",
+      "positioning": {
+        "top": 9920,
+        "left": 192
+      },
+      "style": {
+        "color": "#d14d4c",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/65f7a628ea029b7ca78825f3d050619f28fe043b",
+        "title": "e.g. Memoriam \"Undefeated\"",
+        "trackId": "3fh241Vermb9OusRhK8IEm"
+      },
+      "elementId": "item704",
+      "href": "https://everynoise.com/engenremap-birminghammetal.html"
+    },
+    {
+      "genreName": "uk doom metal",
+      "positioning": {
+        "top": 11563,
+        "left": 172
+      },
+      "style": {
+        "color": "#b26d65",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7e6c349684540bd20f9b9812a32542f7218ea904",
+        "title": "e.g. Slomatics \"Seven Echoes\"",
+        "trackId": "3wgxqqklJjngKStA5K3nls"
+      },
+      "elementId": "item1089",
+      "href": "https://everynoise.com/engenremap-ukdoommetal.html"
+    },
+    {
+      "genreName": "uk post-metal",
+      "positioning": {
+        "top": 9855,
+        "left": 108
+      },
+      "style": {
+        "color": "#a377af",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/77a7b9d82b1ce61c47edff9988bc070519a78059",
+        "title": "e.g. Conjurer \"Endeavour\"",
+        "trackId": "0HZpa8uOznXxk6uGirHHLo"
+      },
+      "elementId": "item5266",
+      "href": "https://everynoise.com/engenremap-ukpostmetal.html"
+    }
   ]
 }

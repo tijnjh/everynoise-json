@@ -15,10 +15,62 @@
   },
   "elementId": "item92",
   "href": "https://everynoise.com/artistprofile.html?id=2sc5IHyZ3Bqsol0JdbFd9G",
-  "id": "2sc5IHyZ3Bqsol0JdbFd9G",
+  "spotifyId": "2sc5IHyZ3Bqsol0JdbFd9G",
+  "itunesId": 1737864575,
   "genres": [
-    "contemporaryclassical",
-    "britishcontemporaryclassical",
-    "britishelectroacoustic"
+    {
+      "genreName": "contemporary classical",
+      "positioning": {
+        "top": 21803,
+        "left": 329
+      },
+      "style": {
+        "color": "#1d9e96",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bffd59b41d8743374db2f2e44ca756d0ef02ce74",
+        "title": "e.g. Sofia Gubaidulina \"String Quartet No. 2\"",
+        "trackId": "0SmH4R3Crc2MjeKXZRWszq"
+      },
+      "elementId": "item1655",
+      "href": "https://everynoise.com/engenremap-contemporaryclassical.html"
+    },
+    {
+      "genreName": "british contemporary classical",
+      "positioning": {
+        "top": 21425,
+        "left": 306
+      },
+      "style": {
+        "color": "#209e7d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/26e278189bdbc93a2472245102699efb546ac462",
+        "title": "e.g. James MacMillan \"O Radiant Dawn\"",
+        "trackId": "4c4QTolF01FqXRBY2ZmPga"
+      },
+      "elementId": "item3042",
+      "href": "https://everynoise.com/engenremap-britishcontemporaryclassical.html"
+    },
+    {
+      "genreName": "british electroacoustic",
+      "positioning": {
+        "top": 18072,
+        "left": 344
+      },
+      "style": {
+        "color": "#44867b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cde93f8f44ebc8c165167bb7eedf03d5c3569e1b",
+        "title": "e.g. Delia Derbyshire \"Pot au Feu - BBC Version\"",
+        "trackId": "6Y29BVuOV3mk21WLPFELU7"
+      },
+      "elementId": "item5883",
+      "href": "https://everynoise.com/engenremap-britishelectroacoustic.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item53",
   "href": "https://everynoise.com/artistprofile.html?id=15Phddkrtt00KTVrq1WkR4",
-  "id": "15Phddkrtt00KTVrq1WkR4",
+  "spotifyId": "15Phddkrtt00KTVrq1WkR4",
+  "itunesId": null,
   "genres": [
-    "cumbia",
-    "classiccolombianpop"
+    {
+      "genreName": "cumbia",
+      "positioning": {
+        "top": 11440,
+        "left": 1141
+      },
+      "style": {
+        "color": "#a18c10",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ea4a02dd4edf39ca3e65af84a7bc4c630f367842",
+        "title": "e.g. Gabriel Romero \"La Subienda\"",
+        "trackId": "17drX2eiXycTkC7Fjj44wf"
+      },
+      "elementId": "item675",
+      "href": "https://everynoise.com/engenremap-cumbia.html"
+    },
+    {
+      "genreName": "classic colombian pop",
+      "positioning": {
+        "top": 13794,
+        "left": 1126
+      },
+      "style": {
+        "color": "#85960c",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b2125b1b36c7b405cecb1fb20366eec385d0467e",
+        "title": "e.g. Los medicos \"El Aguacate\"",
+        "trackId": "5wbykas8g2Kn3SGUklWTAe"
+      },
+      "elementId": "item1113",
+      "href": "https://everynoise.com/engenremap-classiccolombianpop.html"
+    }
   ]
 }

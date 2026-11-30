@@ -15,10 +15,62 @@
   },
   "elementId": "item75",
   "href": "https://everynoise.com/artistprofile.html?id=5Cmht6FxXbw5GtPOCrzjNM",
-  "id": "5Cmht6FxXbw5GtPOCrzjNM",
+  "spotifyId": "5Cmht6FxXbw5GtPOCrzjNM",
+  "itunesId": null,
   "genres": [
-    "pianorock",
-    "candypop",
-    "ectofolk"
+    {
+      "genreName": "piano rock",
+      "positioning": {
+        "top": 12549,
+        "left": 588
+      },
+      "style": {
+        "color": "#9a820c",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/12219c6fd17e96b5196e2ec083d825ee8d13b8e3",
+        "title": "e.g. Jack's Mannequin \"Dark Blue - 2015 Remastered\"",
+        "trackId": "3tZwKujD64Ad6vlDVxZOrg"
+      },
+      "elementId": "item139",
+      "href": "https://everynoise.com/engenremap-pianorock.html"
+    },
+    {
+      "genreName": "candy pop",
+      "positioning": {
+        "top": 4500,
+        "left": 544
+      },
+      "style": {
+        "color": "#bd7a0d",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c19460dcc25199f4514c2f08fa912668b18dd921",
+        "title": "e.g. Michelle Branch \"Everywhere\"",
+        "trackId": "1u0l8zWpQeMYStFkc2mLD7"
+      },
+      "elementId": "item306",
+      "href": "https://everynoise.com/engenremap-candypop.html"
+    },
+    {
+      "genreName": "ectofolk",
+      "positioning": {
+        "top": 14192,
+        "left": 624
+      },
+      "style": {
+        "color": "#6a980b",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/53706a1fbab873e05a8385c6988bfde69760b4b4",
+        "title": "e.g. Dar Williams \"The Beauty Of The Rain\"",
+        "trackId": "1BTuLC5SER17fj9WEnFy1y"
+      },
+      "elementId": "item652",
+      "href": "https://everynoise.com/engenremap-ectofolk.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item167",
   "href": "https://everynoise.com/artistprofile.html?id=0aGeGBEzbiTKZvSdqZq0Ib",
-  "id": "0aGeGBEzbiTKZvSdqZq0Ib",
+  "spotifyId": "0aGeGBEzbiTKZvSdqZq0Ib",
+  "itunesId": null,
   "genres": [
-    "banjo",
-    "vaudeville"
+    {
+      "genreName": "banjo",
+      "positioning": {
+        "top": 16318,
+        "left": 885
+      },
+      "style": {
+        "color": "#709231",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7dc20a1799c5603653180febde3b68c49a1104e2",
+        "title": "e.g. J.D. Crowe & The New South \"Old Home Place\"",
+        "trackId": "4JQYyvk9dOqYNTyBzUoPxU"
+      },
+      "elementId": "item1851",
+      "href": "https://everynoise.com/engenremap-banjo.html"
+    },
+    {
+      "genreName": "vaudeville",
+      "positioning": {
+        "top": 20807,
+        "left": 860
+      },
+      "style": {
+        "color": "#488e3a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8a9501e12ec5be0f2dd004c7cb1ab4032c51375e",
+        "title": "e.g. Arthur Collins \"Alexander's Ragtime Band\"",
+        "trackId": "44LCoJXUG6Kc7geNWgjhGt"
+      },
+      "elementId": "item4367",
+      "href": "https://everynoise.com/engenremap-vaudeville.html"
+    }
   ]
 }

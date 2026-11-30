@@ -15,9 +15,44 @@
   },
   "elementId": "item122",
   "href": "https://everynoise.com/artistprofile.html?id=7DDrntdfq0JGGDjDq0cIk8",
-  "id": "7DDrntdfq0JGGDjDq0cIk8",
+  "spotifyId": "7DDrntdfq0JGGDjDq0cIk8",
+  "itunesId": null,
   "genres": [
-    "japanesejazz",
-    "ryukoka"
+    {
+      "genreName": "japanese jazz",
+      "positioning": {
+        "top": 14552,
+        "left": 779
+      },
+      "style": {
+        "color": "#7a8d97",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a1ba59e6e4bb0465d51a9053457e852f75ad6695",
+        "title": "e.g. Chihiro Yamanaka \"To S.\"",
+        "trackId": "1fxupOuHbut5ml1Dsu4q2c"
+      },
+      "elementId": "item2564",
+      "href": "https://everynoise.com/engenremap-japanesejazz.html"
+    },
+    {
+      "genreName": "ryukoka",
+      "positioning": {
+        "top": 20105,
+        "left": 573
+      },
+      "style": {
+        "color": "#48a00e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d7389c50067128e11de06534e29e64b0dda377e9",
+        "title": "e.g. Fujiyama Ichiro \"青い山脈\"",
+        "trackId": "4RHcT6jByvetkHK1dHcEIr"
+      },
+      "elementId": "item5248",
+      "href": "https://everynoise.com/engenremap-ryukoka.html"
+    }
   ]
 }

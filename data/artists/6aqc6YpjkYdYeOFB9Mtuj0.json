@@ -15,9 +15,44 @@
   },
   "elementId": "item32",
   "href": "https://everynoise.com/artistprofile.html?id=6aqc6YpjkYdYeOFB9Mtuj0",
-  "id": "6aqc6YpjkYdYeOFB9Mtuj0",
+  "spotifyId": "6aqc6YpjkYdYeOFB9Mtuj0",
+  "itunesId": null,
   "genres": [
-    "vaporhouse",
-    "portugueseexperimental"
+    {
+      "genreName": "vapor house",
+      "positioning": {
+        "top": 3025,
+        "left": 1032
+      },
+      "style": {
+        "color": "#b4817b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ff51783dc7bb2db1af3860aa62ec8f61bf96ff48",
+        "title": "e.g. DV-i \"Resonance\"",
+        "trackId": "5ulTCY1ufOKo1wjTVcdJvr"
+      },
+      "elementId": "item5864",
+      "href": "https://everynoise.com/engenremap-vaporhouse.html"
+    },
+    {
+      "genreName": "portuguese experimental",
+      "positioning": {
+        "top": 14278,
+        "left": 512
+      },
+      "style": {
+        "color": "#6e82a5",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3297a5c0f99453517ddfc6b044133e0d16baa532",
+        "title": "e.g. Tó Trips \"Tango Surdina\"",
+        "trackId": "7kUGxyuZZ5BBeyUVndrGwk"
+      },
+      "elementId": "item6100",
+      "href": "https://everynoise.com/engenremap-portugueseexperimental.html"
+    }
   ]
 }

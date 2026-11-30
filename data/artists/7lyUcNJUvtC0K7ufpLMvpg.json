@@ -15,9 +15,44 @@
   },
   "elementId": "item54",
   "href": "https://everynoise.com/artistprofile.html?id=7lyUcNJUvtC0K7ufpLMvpg",
-  "id": "7lyUcNJUvtC0K7ufpLMvpg",
+  "spotifyId": "7lyUcNJUvtC0K7ufpLMvpg",
+  "itunesId": 15621603,
   "genres": [
-    "groovemetal",
-    "hungarianmetal"
+    {
+      "genreName": "groove metal",
+      "positioning": {
+        "top": 8552,
+        "left": 242
+      },
+      "style": {
+        "color": "#e6473b",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0caff60ca782cce034748c592e4823915d03f96c",
+        "title": "e.g. Cavalera Conspiracy \"Inflikted\"",
+        "trackId": "3bSnE01X7tezLVR8ppZjvB"
+      },
+      "elementId": "item374",
+      "href": "https://everynoise.com/engenremap-groovemetal.html"
+    },
+    {
+      "genreName": "hungarian metal",
+      "positioning": {
+        "top": 5418,
+        "left": 298
+      },
+      "style": {
+        "color": "#db5c2e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/838318fff9c8a4480a7acd82f8e2423e0f6e0c1f",
+        "title": "e.g. Akela \"Rockernek Születtem\"",
+        "trackId": "6YmxtlVhu1rP0UZpokq8Bx"
+      },
+      "elementId": "item3500",
+      "href": "https://everynoise.com/engenremap-hungarianmetal.html"
+    }
   ]
 }

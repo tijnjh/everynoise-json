@@ -15,9 +15,44 @@
   },
   "elementId": "item59",
   "href": "https://everynoise.com/artistprofile.html?id=27KzB8TzyDHIpnvCDq2NzP",
-  "id": "27KzB8TzyDHIpnvCDq2NzP",
+  "spotifyId": "27KzB8TzyDHIpnvCDq2NzP",
+  "itunesId": null,
   "genres": [
-    "torontoindie",
-    "canadianpostrock"
+    {
+      "genreName": "toronto indie",
+      "positioning": {
+        "top": 9798,
+        "left": 443
+      },
+      "style": {
+        "color": "#998430",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d46b76a3887bc80ea67b6eeeb51c532405ba9f18",
+        "title": "e.g. The Beaches \"Blame Brett\"",
+        "trackId": "6twjuBZfRJIZnoHrghzWLk"
+      },
+      "elementId": "item987",
+      "href": "https://everynoise.com/engenremap-torontoindie.html"
+    },
+    {
+      "genreName": "canadian post-rock",
+      "positioning": {
+        "top": 13141,
+        "left": 302
+      },
+      "style": {
+        "color": "#7f87a1",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0b4eb44227102cd41c22246fa61baab019835e5c",
+        "title": "e.g. Silver Mt. Zion \"13 Angels Standing Guard 'Round The Side Of Your Bed\"",
+        "trackId": "7jbLjvNlKbfCRUoFWKo5TR"
+      },
+      "elementId": "item4484",
+      "href": "https://everynoise.com/engenremap-canadianpostrock.html"
+    }
   ]
 }

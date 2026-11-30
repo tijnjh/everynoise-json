@@ -15,9 +15,44 @@
   },
   "elementId": "item207",
   "href": "https://everynoise.com/artistprofile.html?id=3ihh3Z0unnE69FutqGWM5d",
-  "id": "3ihh3Z0unnE69FutqGWM5d",
+  "spotifyId": "3ihh3Z0unnE69FutqGWM5d",
+  "itunesId": null,
   "genres": [
-    "swedishpop",
-    "swedishindiepop"
+    {
+      "genreName": "swedish pop",
+      "positioning": {
+        "top": 6679,
+        "left": 677
+      },
+      "style": {
+        "color": "#a48809",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/36cf13b4e5318f5e11e4fcd3f62db48468379492",
+        "title": "e.g. Miriam Bryant \"Under någon ny\"",
+        "trackId": "2eOLvT5HNiHZQb4BTSiwQl"
+      },
+      "elementId": "item180",
+      "href": "https://everynoise.com/engenremap-swedishpop.html"
+    },
+    {
+      "genreName": "swedish indie pop",
+      "positioning": {
+        "top": 9036,
+        "left": 510
+      },
+      "style": {
+        "color": "#958d2e",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b3365560ce1e3cbc19c6b7fe41cd2a8baa2da726",
+        "title": "e.g. Säkert! \"Vi kommer att dö samtidigt\"",
+        "trackId": "1sQxrKrojCSuBk6XuaT8vm"
+      },
+      "elementId": "item959",
+      "href": "https://everynoise.com/engenremap-swedishindiepop.html"
+    }
   ]
 }

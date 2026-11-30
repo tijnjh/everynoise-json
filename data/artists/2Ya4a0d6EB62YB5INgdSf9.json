@@ -15,9 +15,44 @@
   },
   "elementId": "item201",
   "href": "https://everynoise.com/artistprofile.html?id=2Ya4a0d6EB62YB5INgdSf9",
-  "id": "2Ya4a0d6EB62YB5INgdSf9",
+  "spotifyId": "2Ya4a0d6EB62YB5INgdSf9",
+  "itunesId": null,
   "genres": [
-    "metallichardcore",
-    "floridahardcore"
+    {
+      "genreName": "metallic hardcore",
+      "positioning": {
+        "top": 9562,
+        "left": 262
+      },
+      "style": {
+        "color": "#e54f3f",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/670496e71a64c06c2aa41951b4d49b2e1414ae1e",
+        "title": "e.g. Vamachara \"Reign of Hate\"",
+        "trackId": "6RBV4bWrlEU1pGx26SkjOe"
+      },
+      "elementId": "item1703",
+      "href": "https://everynoise.com/engenremap-metallichardcore.html"
+    },
+    {
+      "genreName": "florida hardcore",
+      "positioning": {
+        "top": 11112,
+        "left": 283
+      },
+      "style": {
+        "color": "#e04d36",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/376942eb50986d7334197b8c266418f484c75bef",
+        "title": "e.g. Point Of Contact \"Our Stand\"",
+        "trackId": "1tpIetBh4BQfzQElyupzJ1"
+      },
+      "elementId": "item4525",
+      "href": "https://everynoise.com/engenremap-floridahardcore.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item91",
   "href": "https://everynoise.com/artistprofile.html?id=5R56NYbLCC2HpOwlYBnmeN",
-  "id": "5R56NYbLCC2HpOwlYBnmeN",
+  "spotifyId": "5R56NYbLCC2HpOwlYBnmeN",
+  "itunesId": null,
   "genres": [
-    "mandopop",
-    "mainlandchinesepop"
+    {
+      "genreName": "mandopop",
+      "positioning": {
+        "top": 9986,
+        "left": 583
+      },
+      "style": {
+        "color": "#8b9107",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b2f0df35d5194e7889bc92d44b67424bc080ad9e",
+        "title": "e.g. Princess Ai \"對的人\"",
+        "trackId": "0tsEr5a7QUap42Rm55Nief"
+      },
+      "elementId": "item220",
+      "href": "https://everynoise.com/engenremap-mandopop.html"
+    },
+    {
+      "genreName": "mainland chinese pop",
+      "positioning": {
+        "top": 9574,
+        "left": 588
+      },
+      "style": {
+        "color": "#86971a",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f70466b9d51248b85a731d7dfd8123336f861347",
+        "title": "e.g. Hu Xia \"那些年\"",
+        "trackId": "3v8FOuA8jxAC5SOA2uN6Mg"
+      },
+      "elementId": "item919",
+      "href": "https://everynoise.com/engenremap-mainlandchinesepop.html"
+    }
   ]
 }

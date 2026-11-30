@@ -15,9 +15,44 @@
   },
   "elementId": "item195",
   "href": "https://everynoise.com/artistprofile.html?id=0uDxhdIwGZkqy8oC0rpdg8",
-  "id": "0uDxhdIwGZkqy8oC0rpdg8",
+  "spotifyId": "0uDxhdIwGZkqy8oC0rpdg8",
+  "itunesId": null,
   "genres": [
-    "indiequebecois",
-    "montrealindie"
+    {
+      "genreName": "indie quebecois",
+      "positioning": {
+        "top": 11381,
+        "left": 593
+      },
+      "style": {
+        "color": "#858f26",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/14088ae72905a6910814ede2f9c36ccfb6574d7c",
+        "title": "e.g. Philippe B \"Explosion\"",
+        "trackId": "0JKO9jlTWf5yzIMSyiS78i"
+      },
+      "elementId": "item994",
+      "href": "https://everynoise.com/engenremap-indiequebecois.html"
+    },
+    {
+      "genreName": "montreal indie",
+      "positioning": {
+        "top": 9776,
+        "left": 646
+      },
+      "style": {
+        "color": "#8b8d4c",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6f42d02b060c72f3cc7847d73f4d86355fa0a793",
+        "title": "e.g. Laurence-Anne \"Polymorphe\"",
+        "trackId": "2A8mCfjcGkxaAqnSEhCkwJ"
+      },
+      "elementId": "item2200",
+      "href": "https://everynoise.com/engenremap-montrealindie.html"
+    }
   ]
 }

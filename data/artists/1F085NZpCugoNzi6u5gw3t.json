@@ -15,10 +15,62 @@
   },
   "elementId": "item21",
   "href": "https://everynoise.com/artistprofile.html?id=1F085NZpCugoNzi6u5gw3t",
-  "id": "1F085NZpCugoNzi6u5gw3t",
+  "spotifyId": "1F085NZpCugoNzi6u5gw3t",
+  "itunesId": null,
   "genres": [
-    "acousmatic",
-    "danishexperimental",
-    "electroacousticcomposition"
+    {
+      "genreName": "acousmatic",
+      "positioning": {
+        "top": 19784,
+        "left": 456
+      },
+      "style": {
+        "color": "#3d7e7f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8dfaf59c06e6a963b9b625c36f9947d97c33c617",
+        "title": "e.g. Laurie Spiegel \"The Unquestioned Answer\"",
+        "trackId": "2Xi2uBeFHI8zs5spiNmyqg"
+      },
+      "elementId": "item4676",
+      "href": "https://everynoise.com/engenremap-acousmatic.html"
+    },
+    {
+      "genreName": "danish experimental",
+      "positioning": {
+        "top": 13812,
+        "left": 410
+      },
+      "style": {
+        "color": "#6f88a4",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cdf8a9b0d1fefa5de548a5a872515eea619b7e73",
+        "title": "e.g. Croatian Amor \"LA Hills Burn At The Peak Of Winter\"",
+        "trackId": "3FlYQ4cpdpT1JObsSy0zy3"
+      },
+      "elementId": "item4928",
+      "href": "https://everynoise.com/engenremap-danishexperimental.html"
+    },
+    {
+      "genreName": "electroacoustic composition",
+      "positioning": {
+        "top": 18469,
+        "left": 374
+      },
+      "style": {
+        "color": "#516777",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e7f859c4d9fbd40e62b488ae4530a32fe118bd64",
+        "title": "e.g. Daphne Oram \"Rotolock\"",
+        "trackId": "6UAaByvqqfvzVVLBbsj6MC"
+      },
+      "elementId": "item5868",
+      "href": "https://everynoise.com/engenremap-electroacousticcomposition.html"
+    }
   ]
 }

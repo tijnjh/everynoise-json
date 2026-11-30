@@ -15,9 +15,44 @@
   },
   "elementId": "item132",
   "href": "https://everynoise.com/artistprofile.html?id=4R6SaO3njvO2C834AnK57c",
-  "id": "4R6SaO3njvO2C834AnK57c",
+  "spotifyId": "4R6SaO3njvO2C834AnK57c",
+  "itunesId": null,
   "genres": [
-    "mbalax",
-    "senegalesetraditional"
+    {
+      "genreName": "mbalax",
+      "positioning": {
+        "top": 12861,
+        "left": 923
+      },
+      "style": {
+        "color": "#9c8313",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7cbaa4af6cd1de1ddc3428696c98fa9f47ea8ceb",
+        "title": "e.g. Fallou Dieng \"Askanu Laobé\"",
+        "trackId": "2uwZtBNRg7NeQQpShxRIen"
+      },
+      "elementId": "item2799",
+      "href": "https://everynoise.com/engenremap-mbalax.html"
+    },
+    {
+      "genreName": "senegalese traditional",
+      "positioning": {
+        "top": 15875,
+        "left": 1034
+      },
+      "style": {
+        "color": "#8a7f4b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4f5219f9d61525e031cc60d058fdfaaaf16d9ef2",
+        "title": "e.g. Diogal \"Sore\"",
+        "trackId": "3ZHMpOHZktAISTZlrZIror"
+      },
+      "elementId": "item5652",
+      "href": "https://everynoise.com/engenremap-senegalesetraditional.html"
+    }
   ]
 }

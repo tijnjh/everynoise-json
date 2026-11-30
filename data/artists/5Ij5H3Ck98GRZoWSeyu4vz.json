@@ -15,12 +15,98 @@
   },
   "elementId": "item102",
   "href": "https://everynoise.com/artistprofile.html?id=5Ij5H3Ck98GRZoWSeyu4vz",
-  "id": "5Ij5H3Ck98GRZoWSeyu4vz",
+  "spotifyId": "5Ij5H3Ck98GRZoWSeyu4vz",
+  "itunesId": null,
   "genres": [
-    "stonerrock",
-    "stonermetal",
-    "palmdesertscene",
-    "sludgemetal",
-    "dronemetal"
+    {
+      "genreName": "stoner rock",
+      "positioning": {
+        "top": 11234,
+        "left": 247
+      },
+      "style": {
+        "color": "#c56757",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c20f76f2f8f4b4505c092018e7bdb1669df4f205",
+        "title": "e.g. Orange Goblin \"Scorpionica\"",
+        "trackId": "0ff6bZqSzawPPiRMOfQWzu"
+      },
+      "elementId": "item596",
+      "href": "https://everynoise.com/engenremap-stonerrock.html"
+    },
+    {
+      "genreName": "stoner metal",
+      "positioning": {
+        "top": 11173,
+        "left": 234
+      },
+      "style": {
+        "color": "#c36963",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6e603f4447af04fd67c4bd91a72ab39118f8f2fb",
+        "title": "e.g. Goatsnake \"Innocent\"",
+        "trackId": "3fzDxRXvN39hxFyGosiUiT"
+      },
+      "elementId": "item859",
+      "href": "https://everynoise.com/engenremap-stonermetal.html"
+    },
+    {
+      "genreName": "palm desert scene",
+      "positioning": {
+        "top": 11031,
+        "left": 358
+      },
+      "style": {
+        "color": "#b96e50",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/52bf257985025b7669a75c8489118718e1d0ce0c",
+        "title": "e.g. Fatso Jetson \"Pleasure Bent\"",
+        "trackId": "4FB7iBhvmiMlujomohiGJ1"
+      },
+      "elementId": "item1193",
+      "href": "https://everynoise.com/engenremap-palmdesertscene.html"
+    },
+    {
+      "genreName": "sludge metal",
+      "positioning": {
+        "top": 11453,
+        "left": 163
+      },
+      "style": {
+        "color": "#c65d81",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2a89131aa28a33bffc4ce606d3ee7a44ca001b84",
+        "title": "e.g. High On Fire \"Snakes For The Divine\"",
+        "trackId": "4pFVqSDtIfdQGdPRImBbfN"
+      },
+      "elementId": "item1354",
+      "href": "https://everynoise.com/engenremap-sludgemetal.html"
+    },
+    {
+      "genreName": "drone metal",
+      "positioning": {
+        "top": 11661,
+        "left": 120
+      },
+      "style": {
+        "color": "#a66bad",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a0e2a665b11c5fe106842c9e784a4f018d0e0dc4",
+        "title": "e.g. Earth \"Omens And Portents 1: The Driver\"",
+        "trackId": "6XGLiFTNkatlSjGimT0tGU"
+      },
+      "elementId": "item2292",
+      "href": "https://everynoise.com/engenremap-dronemetal.html"
+    }
   ]
 }

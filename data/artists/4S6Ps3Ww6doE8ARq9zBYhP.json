@@ -15,9 +15,44 @@
   },
   "elementId": "item19",
   "href": "https://everynoise.com/artistprofile.html?id=4S6Ps3Ww6doE8ARq9zBYhP",
-  "id": "4S6Ps3Ww6doE8ARq9zBYhP",
+  "spotifyId": "4S6Ps3Ww6doE8ARq9zBYhP",
+  "itunesId": 1008391925,
   "genres": [
-    "bitpop",
-    "chiptune"
+    {
+      "genreName": "bitpop",
+      "positioning": {
+        "top": 3302,
+        "left": 633
+      },
+      "style": {
+        "color": "#b9826b",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e015ea09e3afbcde697903b5111178b808ed61e5",
+        "title": "e.g. Anamanaguchi \"Miku\"",
+        "trackId": "7aux5UvnlBDYlrlwoczifW"
+      },
+      "elementId": "item1171",
+      "href": "https://everynoise.com/engenremap-bitpop.html"
+    },
+    {
+      "genreName": "chiptune",
+      "positioning": {
+        "top": 4939,
+        "left": 591
+      },
+      "style": {
+        "color": "#a187a9",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a62e5d837fa8c3e3e97d79db47ad8820bfc9e36b",
+        "title": "e.g. Dubmood \"The Scene Is Dead (MASTER BOOT RECORD Remix)\"",
+        "trackId": "4WxmlI6IjRJJYcfRHU25BB"
+      },
+      "elementId": "item1568",
+      "href": "https://everynoise.com/engenremap-chiptune.html"
+    }
   ]
 }

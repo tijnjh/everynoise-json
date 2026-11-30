@@ -15,9 +15,44 @@
   },
   "elementId": "item82",
   "href": "https://everynoise.com/artistprofile.html?id=0874X5llMALkW6K070U1vM",
-  "id": "0874X5llMALkW6K070U1vM",
+  "spotifyId": "0874X5llMALkW6K070U1vM",
+  "itunesId": 942854322,
   "genres": [
-    "bostonrock",
-    "newenglandamericana"
+    {
+      "genreName": "boston rock",
+      "positioning": {
+        "top": 10662,
+        "left": 398
+      },
+      "style": {
+        "color": "#ae7225",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/eca7033266b0585faf8ced3f7ad1c9cd34f637b4",
+        "title": "e.g. The Breeders \"Cannonball\"",
+        "trackId": "1KdwPeY1WRWQGHCmRJTveb"
+      },
+      "elementId": "item910",
+      "href": "https://everynoise.com/engenremap-bostonrock.html"
+    },
+    {
+      "genreName": "new england americana",
+      "positioning": {
+        "top": 14303,
+        "left": 599
+      },
+      "style": {
+        "color": "#779415",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7a4a2d7d43ec4ceb319dd3c50586b7bef8894c48",
+        "title": "e.g. The Ballroom Thieves \"In the Morning\"",
+        "trackId": "4CAdFDe8JiL6P992pHAGwy"
+      },
+      "elementId": "item2681",
+      "href": "https://everynoise.com/engenremap-newenglandamericana.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item128",
   "href": "https://everynoise.com/artistprofile.html?id=7MDtMP4hxyV8PHytWx7QDx",
-  "id": "7MDtMP4hxyV8PHytWx7QDx",
+  "spotifyId": "7MDtMP4hxyV8PHytWx7QDx",
+  "itunesId": null,
   "genres": [
-    "chamberchoir",
-    "icelandicchoir"
+    {
+      "genreName": "chamber choir",
+      "positioning": {
+        "top": 22151,
+        "left": 110
+      },
+      "style": {
+        "color": "#219c45",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/24df2c05eef7506802f54787cf3ec8ab06f698f1",
+        "title": "e.g. Tenebrae \"Miserere\"",
+        "trackId": "2ED1VZ53iRImo252U2PEsu"
+      },
+      "elementId": "item5238",
+      "href": "https://everynoise.com/engenremap-chamberchoir.html"
+    },
+    {
+      "genreName": "icelandic choir",
+      "positioning": {
+        "top": 20281,
+        "left": 264
+      },
+      "style": {
+        "color": "#36981b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c18e2d9fbae31e1c4df86fc54c8f9391534d27e4",
+        "title": "e.g. Karlakór Reykjavíkur \"Undir Dalanna sól\"",
+        "trackId": "5hmAuY5JF2q1t48JUiWSa0"
+      },
+      "elementId": "item5959",
+      "href": "https://everynoise.com/engenremap-icelandicchoir.html"
+    }
   ]
 }

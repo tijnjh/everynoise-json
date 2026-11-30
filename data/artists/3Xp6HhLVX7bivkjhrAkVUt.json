@@ -15,9 +15,44 @@
   },
   "elementId": "item103",
   "href": "https://everynoise.com/artistprofile.html?id=3Xp6HhLVX7bivkjhrAkVUt",
-  "id": "3Xp6HhLVX7bivkjhrAkVUt",
+  "spotifyId": "3Xp6HhLVX7bivkjhrAkVUt",
+  "itunesId": null,
   "genres": [
-    "cantautor",
-    "trova"
+    {
+      "genreName": "cantautor",
+      "positioning": {
+        "top": 13996,
+        "left": 763
+      },
+      "style": {
+        "color": "#7e900d",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cfdb3c31b1b2cf09906e6e1a6aa7dd9fd61d5ef6",
+        "title": "e.g. Pedro Guerra \"Loco\"",
+        "trackId": "4OCBvT6SZHbNVQF4i2x5HX"
+      },
+      "elementId": "item258",
+      "href": "https://everynoise.com/engenremap-cantautor.html"
+    },
+    {
+      "genreName": "trova",
+      "positioning": {
+        "top": 16715,
+        "left": 860
+      },
+      "style": {
+        "color": "#619812",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3e4ce0bac763515aedd38d71848b1243ef852777",
+        "title": "e.g. Santiago Feliú \"Para Bárbara\"",
+        "trackId": "1osBVTaQ0sK1omLUlP7CWi"
+      },
+      "elementId": "item672",
+      "href": "https://everynoise.com/engenremap-trova.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item95",
   "href": "https://everynoise.com/artistprofile.html?id=2eutad3VCXdembmIgWdwjH",
-  "id": "2eutad3VCXdembmIgWdwjH",
+  "spotifyId": "2eutad3VCXdembmIgWdwjH",
+  "itunesId": null,
   "genres": [
-    "anime",
-    "japanesesoundtrack"
+    {
+      "genreName": "anime",
+      "positioning": {
+        "top": 5555,
+        "left": 414
+      },
+      "style": {
+        "color": "#b9792d",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/65c332d8b05c373ab3bbee46ceafe2d1a55059da",
+        "title": "e.g. 亜咲花 \"SHINY DAYS\"",
+        "trackId": "3exMduVgbfvLO7FiKgO3tk"
+      },
+      "elementId": "item167",
+      "href": "https://everynoise.com/engenremap-anime.html"
+    },
+    {
+      "genreName": "japanese soundtrack",
+      "positioning": {
+        "top": 14773,
+        "left": 384
+      },
+      "style": {
+        "color": "#5595b9",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/68faeb25548707ce27cf50de659d54652e720e61",
+        "title": "e.g. Kenji Kawai \"Utai IV: Reawakening (From \"Ghost in the Shell\") - Steve Aoki Remix\"",
+        "trackId": "716PGfras74GHmZavyZcpJ"
+      },
+      "elementId": "item692",
+      "href": "https://everynoise.com/engenremap-japanesesoundtrack.html"
+    }
   ]
 }

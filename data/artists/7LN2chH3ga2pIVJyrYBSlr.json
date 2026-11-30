@@ -15,9 +15,44 @@
   },
   "elementId": "item35",
   "href": "https://everynoise.com/artistprofile.html?id=7LN2chH3ga2pIVJyrYBSlr",
-  "id": "7LN2chH3ga2pIVJyrYBSlr",
+  "spotifyId": "7LN2chH3ga2pIVJyrYBSlr",
+  "itunesId": 34284960,
   "genres": [
-    "cimbalom",
-    "yiddishfolk"
+    {
+      "genreName": "cimbalom",
+      "positioning": {
+        "top": 17943,
+        "left": 705
+      },
+      "style": {
+        "color": "#71966f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b6f9238ee41557d50b20af8ea314079d0155d406",
+        "title": "e.g. Kálmán Balogh \"Bulgar Cigany Horo\"",
+        "trackId": "5o2ElMVWfLpj9tkshpKpOA"
+      },
+      "elementId": "item5987",
+      "href": "https://everynoise.com/engenremap-cimbalom.html"
+    },
+    {
+      "genreName": "yiddish folk",
+      "positioning": {
+        "top": 19855,
+        "left": 929
+      },
+      "style": {
+        "color": "#4d9629",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5a17db88bba3d4e5c824882e6e4de29cb85b9c53",
+        "title": "e.g. Dave Tarras \"Unzer Toirele\"",
+        "trackId": "5as6xyZHv8DSEekF8xkFje"
+      },
+      "elementId": "item6095",
+      "href": "https://everynoise.com/engenremap-yiddishfolk.html"
+    }
   ]
 }

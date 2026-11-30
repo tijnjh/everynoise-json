@@ -15,10 +15,62 @@
   },
   "elementId": "item143",
   "href": "https://everynoise.com/artistprofile.html?id=6Uhp7WA6sjm5ZL6Xz561de",
-  "id": "6Uhp7WA6sjm5ZL6Xz561de",
+  "spotifyId": "6Uhp7WA6sjm5ZL6Xz561de",
+  "itunesId": null,
   "genres": [
-    "hardrock",
-    "funkmetal",
-    "funkrock"
+    {
+      "genreName": "hard rock",
+      "positioning": {
+        "top": 10110,
+        "left": 368
+      },
+      "style": {
+        "color": "#c26220",
+        "fontSize": "120%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ad97ce828e504498e211b6525c5ccee86642786b",
+        "title": "e.g. Blue Öyster Cult \"(Don't Fear) The Reaper\"",
+        "trackId": "5QTxFnGygVM4jFQiBovmRo"
+      },
+      "elementId": "item30",
+      "href": "https://everynoise.com/engenremap-hardrock.html"
+    },
+    {
+      "genreName": "funk metal",
+      "positioning": {
+        "top": 7273,
+        "left": 499
+      },
+      "style": {
+        "color": "#ca651d",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5a7418b48e2ce653e9f2fd5c68b74973d1ff18bf",
+        "title": "e.g. Faith No More \"Epic\"",
+        "trackId": "4ReyTz0y3TGkX48wO3Llot"
+      },
+      "elementId": "item192",
+      "href": "https://everynoise.com/engenremap-funkmetal.html"
+    },
+    {
+      "genreName": "funk rock",
+      "positioning": {
+        "top": 7236,
+        "left": 774
+      },
+      "style": {
+        "color": "#b96925",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/32eb8ce9e7c32c8a90cc356ef418f4ccc4206d12",
+        "title": "e.g. Primus \"Jerry Was A Race Car Driver\"",
+        "trackId": "19C0LKY3DCcQtuviPJNy5d"
+      },
+      "elementId": "item242",
+      "href": "https://everynoise.com/engenremap-funkrock.html"
+    }
   ]
 }

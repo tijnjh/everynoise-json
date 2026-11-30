@@ -15,11 +15,80 @@
   },
   "elementId": "item123",
   "href": "https://everynoise.com/artistprofile.html?id=7CupnpXpCD4FV7nZHQtXDE",
-  "id": "7CupnpXpCD4FV7nZHQtXDE",
+  "spotifyId": "7CupnpXpCD4FV7nZHQtXDE",
+  "itunesId": 1805612832,
   "genres": [
-    "newjackswing",
-    "postdisco",
-    "synthfunk",
-    "postdiscosoul"
+    {
+      "genreName": "new jack swing",
+      "positioning": {
+        "top": 4135,
+        "left": 984
+      },
+      "style": {
+        "color": "#9d8009",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2dc2d4bb0af1b5e053d400b196a41fb8a54f5f40",
+        "title": "e.g. Ralph Tresvant \"Sensitivity\"",
+        "trackId": "3lRgzwd3g1TewI4zjgbh9V"
+      },
+      "elementId": "item472",
+      "href": "https://everynoise.com/engenremap-newjackswing.html"
+    },
+    {
+      "genreName": "post-disco",
+      "positioning": {
+        "top": 5326,
+        "left": 1023
+      },
+      "style": {
+        "color": "#aa7619",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f7d82f9af425649813b2eb83882539839559ba85",
+        "title": "e.g. D-Train \"You're the One for Me\"",
+        "trackId": "66i1lieIMso7ef4P7KdWcE"
+      },
+      "elementId": "item766",
+      "href": "https://everynoise.com/engenremap-postdisco.html"
+    },
+    {
+      "genreName": "synth funk",
+      "positioning": {
+        "top": 5063,
+        "left": 1009
+      },
+      "style": {
+        "color": "#a47830",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c21380168f4f9263a3c30505e5d1d9e5b4d99187",
+        "title": "e.g. Psychic Mirrors \"Island Girl\"",
+        "trackId": "2n2C5eahczWXA8mY08TqgR"
+      },
+      "elementId": "item1067",
+      "href": "https://everynoise.com/engenremap-synthfunk.html"
+    },
+    {
+      "genreName": "post-disco soul",
+      "positioning": {
+        "top": 3444,
+        "left": 1099
+      },
+      "style": {
+        "color": "#a47d36",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/05953cedc1f1cbdc6266a2e24fc69e4351daf850",
+        "title": "e.g. Jerry Knight \"Do It All For You\"",
+        "trackId": "74WCNOWNrn6aPMcmqc1acQ"
+      },
+      "elementId": "item3644",
+      "href": "https://everynoise.com/engenremap-postdiscosoul.html"
+    }
   ]
 }

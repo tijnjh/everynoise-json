@@ -15,9 +15,44 @@
   },
   "elementId": "item88",
   "href": "https://everynoise.com/artistprofile.html?id=7bYgUzgUILyzwkf6RHZf9J",
-  "id": "7bYgUzgUILyzwkf6RHZf9J",
+  "spotifyId": "7bYgUzgUILyzwkf6RHZf9J",
+  "itunesId": 79645081,
   "genres": [
-    "neosoul",
-    "smoothsoul"
+    {
+      "genreName": "neo soul",
+      "positioning": {
+        "top": 13763,
+        "left": 772
+      },
+      "style": {
+        "color": "#7c8a0d",
+        "fontSize": "111%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/426cd317745626f2b0f3acd09f32bc986363084e",
+        "title": "e.g. Angie Stone \"Wish I Didn't Miss You\"",
+        "trackId": "3tZm76otWH20xzJC7icHCk"
+      },
+      "elementId": "item108",
+      "href": "https://everynoise.com/engenremap-neosoul.html"
+    },
+    {
+      "genreName": "smooth soul",
+      "positioning": {
+        "top": 5506,
+        "left": 959
+      },
+      "style": {
+        "color": "#948a18",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6ff7df40c04dee2dbbde01f8d42e7a3d57fd2d56",
+        "title": "e.g. Kloud 9 \"So Many Reasons (feat. Incognito)\"",
+        "trackId": "3eziLeVTBdftwsy4xyYuR1"
+      },
+      "elementId": "item3452",
+      "href": "https://everynoise.com/engenremap-smoothsoul.html"
+    }
   ]
 }

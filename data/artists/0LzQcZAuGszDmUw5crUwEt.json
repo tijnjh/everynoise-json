@@ -15,9 +15,44 @@
   },
   "elementId": "item40",
   "href": "https://everynoise.com/artistprofile.html?id=0LzQcZAuGszDmUw5crUwEt",
-  "id": "0LzQcZAuGszDmUw5crUwEt",
+  "spotifyId": "0LzQcZAuGszDmUw5crUwEt",
+  "itunesId": null,
   "genres": [
-    "jazzmetal",
-    "germanprog"
+    {
+      "genreName": "jazz metal",
+      "positioning": {
+        "top": 10428,
+        "left": 308
+      },
+      "style": {
+        "color": "#b46a78",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/17523d7babdd6a3defa13c8dac2408d2a35fbe09",
+        "title": "e.g. Exivious \"Entrust\"",
+        "trackId": "4bieJtAzd1p1GaDgYTjNUJ"
+      },
+      "elementId": "item3171",
+      "href": "https://everynoise.com/engenremap-jazzmetal.html"
+    },
+    {
+      "genreName": "german prog",
+      "positioning": {
+        "top": 10613,
+        "left": 364
+      },
+      "style": {
+        "color": "#978669",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7cbea5d39914d033296406c3e33d07391835915d",
+        "title": "e.g. Hoelderlin \"Waren wir - Remastered\"",
+        "trackId": "0cWEFVvle5bSl4hrbDNhJC"
+      },
+      "elementId": "item3654",
+      "href": "https://everynoise.com/engenremap-germanprog.html"
+    }
   ]
 }

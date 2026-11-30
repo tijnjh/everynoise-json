@@ -15,10 +15,62 @@
   },
   "elementId": "item13",
   "href": "https://everynoise.com/artistprofile.html?id=6NW0Q3AGUCNu0caHCk5A1m",
-  "id": "6NW0Q3AGUCNu0caHCk5A1m",
+  "spotifyId": "6NW0Q3AGUCNu0caHCk5A1m",
+  "itunesId": null,
   "genres": [
-    "postpunkbrasileiro",
-    "goticobrasileiro",
-    "rockabcpaulista"
+    {
+      "genreName": "post-punk brasileiro",
+      "positioning": {
+        "top": 5256,
+        "left": 445
+      },
+      "style": {
+        "color": "#ba785c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7fed4ef20c51c8607232e80974f4d2768d67350f",
+        "title": "e.g. Tempos De Morte \"Deathbird\"",
+        "trackId": "5Ibb3OfQaj3wAzClr0Qab0"
+      },
+      "elementId": "item5393",
+      "href": "https://everynoise.com/engenremap-postpunkbrasileiro.html"
+    },
+    {
+      "genreName": "gotico brasileiro",
+      "positioning": {
+        "top": 4354,
+        "left": 414
+      },
+      "style": {
+        "color": "#c17754",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/16de328e5a02c06dc8e4ce5b3117f468816e0173",
+        "title": "e.g. 1983 \"Baile de Máscaras\"",
+        "trackId": "1d57cUhNz6lK3HrJodNwJi"
+      },
+      "elementId": "item5562",
+      "href": "https://everynoise.com/engenremap-goticobrasileiro.html"
+    },
+    {
+      "genreName": "rock abc paulista",
+      "positioning": {
+        "top": 8960,
+        "left": 296
+      },
+      "style": {
+        "color": "#d65c30",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5169623a4cd49df58af826a2e729c3c81fff86be",
+        "title": "e.g. Garage Fuzz \"Cortex\"",
+        "trackId": "4KMBpnQnxVfLqRDtUuYSWp"
+      },
+      "elementId": "item5946",
+      "href": "https://everynoise.com/engenremap-rockabcpaulista.html"
+    }
   ]
 }

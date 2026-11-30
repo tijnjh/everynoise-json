@@ -15,11 +15,80 @@
   },
   "elementId": "item110",
   "href": "https://everynoise.com/artistprofile.html?id=3x1aecvlOZRUe1ecY7Xzgz",
-  "id": "3x1aecvlOZRUe1ecY7Xzgz",
+  "spotifyId": "3x1aecvlOZRUe1ecY7Xzgz",
+  "itunesId": null,
   "genres": [
-    "sludgemetal",
-    "postmetal",
-    "dronemetal",
-    "atmosphericpostmetal"
+    {
+      "genreName": "sludge metal",
+      "positioning": {
+        "top": 11453,
+        "left": 163
+      },
+      "style": {
+        "color": "#c65d81",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2a89131aa28a33bffc4ce606d3ee7a44ca001b84",
+        "title": "e.g. High On Fire \"Snakes For The Divine\"",
+        "trackId": "4pFVqSDtIfdQGdPRImBbfN"
+      },
+      "elementId": "item1354",
+      "href": "https://everynoise.com/engenremap-sludgemetal.html"
+    },
+    {
+      "genreName": "post-metal",
+      "positioning": {
+        "top": 10697,
+        "left": 133
+      },
+      "style": {
+        "color": "#b069a2",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a7949a2c9171e6f64a40559785df353ca970beda",
+        "title": "e.g. Rosetta \"Homesick\"",
+        "trackId": "2qveJNR21hBHXi1IAWulR4"
+      },
+      "elementId": "item1942",
+      "href": "https://everynoise.com/engenremap-postmetal.html"
+    },
+    {
+      "genreName": "drone metal",
+      "positioning": {
+        "top": 11661,
+        "left": 120
+      },
+      "style": {
+        "color": "#a66bad",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a0e2a665b11c5fe106842c9e784a4f018d0e0dc4",
+        "title": "e.g. Earth \"Omens And Portents 1: The Driver\"",
+        "trackId": "6XGLiFTNkatlSjGimT0tGU"
+      },
+      "elementId": "item2292",
+      "href": "https://everynoise.com/engenremap-dronemetal.html"
+    },
+    {
+      "genreName": "atmospheric post-metal",
+      "positioning": {
+        "top": 10806,
+        "left": 167
+      },
+      "style": {
+        "color": "#a972a6",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/01ac8d204ebe7a49a2de1316b4befe868f2a92ad",
+        "title": "e.g. ISIS \"So Did We\"",
+        "trackId": "4o4xa9HE2kvHrcLVSKCtn4"
+      },
+      "elementId": "item3611",
+      "href": "https://everynoise.com/engenremap-atmosphericpostmetal.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item192",
   "href": "https://everynoise.com/artistprofile.html?id=6i0JhXG2KXShKhwlIbOXsF",
-  "id": "6i0JhXG2KXShKhwlIbOXsF",
+  "spotifyId": "6i0JhXG2KXShKhwlIbOXsF",
+  "itunesId": null,
   "genres": [
-    "bulgarianpop",
-    "chalga"
+    {
+      "genreName": "bulgarian pop",
+      "positioning": {
+        "top": 4633,
+        "left": 899
+      },
+      "style": {
+        "color": "#b6860c",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/873b564abd3d47e35a6c41764e16b1b85c95d0b9",
+        "title": "e.g. Yanitsa \"Vartelezhkata\"",
+        "trackId": "3nVOYCyx1tmmOrNO87SPoN"
+      },
+      "elementId": "item1348",
+      "href": "https://everynoise.com/engenremap-bulgarianpop.html"
+    },
+    {
+      "genreName": "chalga",
+      "positioning": {
+        "top": 3644,
+        "left": 943
+      },
+      "style": {
+        "color": "#c2830e",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6c6f72351cacfd6a90ebe95b474f7cb3e958ef94",
+        "title": "e.g. Alisia \"Полудях\"",
+        "trackId": "5SVhcxTgaQjQZBg8bFWiAV"
+      },
+      "elementId": "item1717",
+      "href": "https://everynoise.com/engenremap-chalga.html"
+    }
   ]
 }

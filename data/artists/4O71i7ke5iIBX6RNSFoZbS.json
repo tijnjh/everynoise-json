@@ -15,12 +15,98 @@
   },
   "elementId": "item99",
   "href": "https://everynoise.com/artistprofile.html?id=4O71i7ke5iIBX6RNSFoZbS",
-  "id": "4O71i7ke5iIBX6RNSFoZbS",
+  "spotifyId": "4O71i7ke5iIBX6RNSFoZbS",
+  "itunesId": 42067251,
   "genres": [
-    "electronica",
-    "triphop",
-    "minimaltechno",
-    "danishelectronic",
-    "danishelectropop"
+    {
+      "genreName": "electronica",
+      "positioning": {
+        "top": 4483,
+        "left": 817
+      },
+      "style": {
+        "color": "#9e8982",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/723823fc69400fdf4dd0ada971633170961b668e",
+        "title": "e.g. Caribou \"Can't Do Without You\"",
+        "trackId": "2f14cB0pXqhgQDeNmQDkXf"
+      },
+      "elementId": "item224",
+      "href": "https://everynoise.com/engenremap-electronica.html"
+    },
+    {
+      "genreName": "trip hop",
+      "positioning": {
+        "top": 4530,
+        "left": 868
+      },
+      "style": {
+        "color": "#9f876f",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/139744ebfb0f9be242465e337fab2d16b7992cb3",
+        "title": "e.g. The Herbaliser \"The Sensual Woman\"",
+        "trackId": "31U21fwH5izi4fVA2f1HKa"
+      },
+      "elementId": "item342",
+      "href": "https://everynoise.com/engenremap-triphop.html"
+    },
+    {
+      "genreName": "minimal techno",
+      "positioning": {
+        "top": 964,
+        "left": 1261
+      },
+      "style": {
+        "color": "#ae91c7",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a2b5c546aa604c205ddbada01421a9f938e542c8",
+        "title": "e.g. Ricardo Villalobos \"Recat\"",
+        "trackId": "5AxF9GFsJIMZMBgvxhazMi"
+      },
+      "elementId": "item809",
+      "href": "https://everynoise.com/engenremap-minimaltechno.html"
+    },
+    {
+      "genreName": "danish electronic",
+      "positioning": {
+        "top": 1863,
+        "left": 1026
+      },
+      "style": {
+        "color": "#bd8475",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5dba0d704dc36acbe60347b6bef82775f46f2f74",
+        "title": "e.g. Morten Hampenberg \"Easy\"",
+        "trackId": "5sDsJTZWHoXZfLgVXzW6fb"
+      },
+      "elementId": "item1542",
+      "href": "https://everynoise.com/engenremap-danishelectronic.html"
+    },
+    {
+      "genreName": "danish electropop",
+      "positioning": {
+        "top": 5063,
+        "left": 830
+      },
+      "style": {
+        "color": "#959351",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0e36cb0063e062f6993401a8ef0c4c6d854634dc",
+        "title": "e.g. Liss \"Vibrations\"",
+        "trackId": "51QhYFGDDbyNXKzlqcCRbN"
+      },
+      "elementId": "item2929",
+      "href": "https://everynoise.com/engenremap-danishelectropop.html"
+    }
   ]
 }

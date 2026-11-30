@@ -15,9 +15,44 @@
   },
   "elementId": "item129",
   "href": "https://everynoise.com/artistprofile.html?id=7zejo99XCAwPzycPCCaoM8",
-  "id": "7zejo99XCAwPzycPCCaoM8",
+  "spotifyId": "7zejo99XCAwPzycPCCaoM8",
+  "itunesId": 4792651,
   "genres": [
-    "compositionalambient",
-    "modernperformance"
+    {
+      "genreName": "compositional ambient",
+      "positioning": {
+        "top": 20317,
+        "left": 366
+      },
+      "style": {
+        "color": "#29a5be",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cdf16706e57a63373e0969bf6b1de5a0cfa47550",
+        "title": "e.g. Jóhann Jóhannsson \"A Model of the Universe\"",
+        "trackId": "5ay0cvjtVAbMLOe8gTadFh"
+      },
+      "elementId": "item314",
+      "href": "https://everynoise.com/engenremap-compositionalambient.html"
+    },
+    {
+      "genreName": "modern performance",
+      "positioning": {
+        "top": 20076,
+        "left": 348
+      },
+      "style": {
+        "color": "#2e9479",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7533b606f9154cb78bcd65171b94b6ec7b4ea130",
+        "title": "e.g. Ensemble Recherche \"Something Wild in the City: Mary Ann's Theme (1960) for horn, celesta, and string Quartet\"",
+        "trackId": "1p7PMNcrcRC8AZ5aQRHB8u"
+      },
+      "elementId": "item5902",
+      "href": "https://everynoise.com/engenremap-modernperformance.html"
+    }
   ]
 }

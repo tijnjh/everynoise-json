@@ -15,10 +15,62 @@
   },
   "elementId": "item126",
   "href": "https://everynoise.com/artistprofile.html?id=3THbOOxwMgBb3Cw7fsnW1P",
-  "id": "3THbOOxwMgBb3Cw7fsnW1P",
+  "spotifyId": "3THbOOxwMgBb3Cw7fsnW1P",
+  "itunesId": 160115959,
   "genres": [
-    "bluegrass",
-    "appalachianfolk",
-    "traditionalbluegrass"
+    {
+      "genreName": "bluegrass",
+      "positioning": {
+        "top": 15287,
+        "left": 834
+      },
+      "style": {
+        "color": "#729527",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c6aebdc93af4e622c9fac485c9ee4a4640c3ad40",
+        "title": "e.g. Del McCoury \"High On A Mountain\"",
+        "trackId": "2irrKhyx2kbg7BsWnpy4Jg"
+      },
+      "elementId": "item1487",
+      "href": "https://everynoise.com/engenremap-bluegrass.html"
+    },
+    {
+      "genreName": "appalachian folk",
+      "positioning": {
+        "top": 19095,
+        "left": 957
+      },
+      "style": {
+        "color": "#529820",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/33b4e571ff0ef7f3ccc0f85b2ed4033572389ee4",
+        "title": "e.g. Frank Proffitt \"Going Across the Mountain\"",
+        "trackId": "3akEzCj6bZtwG4LDKPWgCF"
+      },
+      "elementId": "item3707",
+      "href": "https://everynoise.com/engenremap-appalachianfolk.html"
+    },
+    {
+      "genreName": "traditional bluegrass",
+      "positioning": {
+        "top": 14033,
+        "left": 770
+      },
+      "style": {
+        "color": "#88903e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4410a685f781e71c6376c6fc30a2d692227e56c0",
+        "title": "e.g. The Bluegrass Cardinals \"Just A Little Talk With Jesus\"",
+        "trackId": "60BqTcNIvFFMNeql8WQ6mH"
+      },
+      "elementId": "item5040",
+      "href": "https://everynoise.com/engenremap-traditionalbluegrass.html"
+    }
   ]
 }

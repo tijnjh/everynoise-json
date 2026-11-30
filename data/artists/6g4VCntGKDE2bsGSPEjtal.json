@@ -15,9 +15,44 @@
   },
   "elementId": "item17",
   "href": "https://everynoise.com/artistprofile.html?id=6g4VCntGKDE2bsGSPEjtal",
-  "id": "6g4VCntGKDE2bsGSPEjtal",
+  "spotifyId": "6g4VCntGKDE2bsGSPEjtal",
+  "itunesId": null,
   "genres": [
-    "perthindie",
-    "fremantleindie"
+    {
+      "genreName": "perth indie",
+      "positioning": {
+        "top": 9266,
+        "left": 481
+      },
+      "style": {
+        "color": "#a08423",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/102251a7624f1a834d2b8c35c337accc2e458b9c",
+        "title": "e.g. Carla Geneve \"The Right Reasons\"",
+        "trackId": "7CIWLQbC6pP1P3YJqTb1Y9"
+      },
+      "elementId": "item2129",
+      "href": "https://everynoise.com/engenremap-perthindie.html"
+    },
+    {
+      "genreName": "fremantle indie",
+      "positioning": {
+        "top": 7519,
+        "left": 624
+      },
+      "style": {
+        "color": "#a1851e",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/14014591ce46d6be5f7b73ad4a59eb68b19a1a6b",
+        "title": "e.g. Spacey Jane \"Booster Seat\"",
+        "trackId": "72RC6Kw32QfJi6RzlDKNxs"
+      },
+      "elementId": "item2480",
+      "href": "https://everynoise.com/engenremap-fremantleindie.html"
+    }
   ]
 }

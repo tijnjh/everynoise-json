@@ -15,9 +15,44 @@
   },
   "elementId": "item143",
   "href": "https://everynoise.com/artistprofile.html?id=2vUpX2Zq1DBdCHuoEnmzkK",
-  "id": "2vUpX2Zq1DBdCHuoEnmzkK",
+  "spotifyId": "2vUpX2Zq1DBdCHuoEnmzkK",
+  "itunesId": null,
   "genres": [
-    "dutchhouse",
-    "floathouse"
+    {
+      "genreName": "dutch house",
+      "positioning": {
+        "top": 2339,
+        "left": 832
+      },
+      "style": {
+        "color": "#d27a52",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f81e2e8a2bb25f1c8eedd11622ca9cfdb8eb9cd4",
+        "title": "e.g. Blasterjaxx \"Narco\"",
+        "trackId": "4TuNI3WEMyLQAKRMJmcQdA"
+      },
+      "elementId": "item216",
+      "href": "https://everynoise.com/engenremap-dutchhouse.html"
+    },
+    {
+      "genreName": "float house",
+      "positioning": {
+        "top": 1768,
+        "left": 1148
+      },
+      "style": {
+        "color": "#ab8ebd",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/aee38fd9392fa212568de86985c235b28dc6e4e0",
+        "title": "e.g. Lauer \"Make It Stay (Gerd Janson Remix)\"",
+        "trackId": "3CDcPx2e1fWeZpLMmkMCdf"
+      },
+      "elementId": "item957",
+      "href": "https://everynoise.com/engenremap-floathouse.html"
+    }
   ]
 }

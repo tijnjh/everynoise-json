@@ -15,9 +15,44 @@
   },
   "elementId": "item15",
   "href": "https://everynoise.com/artistprofile.html?id=16stVZzfepXu5EiLt3AF0H",
-  "id": "16stVZzfepXu5EiLt3AF0H",
+  "spotifyId": "16stVZzfepXu5EiLt3AF0H",
+  "itunesId": 381671362,
   "genres": [
-    "musicasarda",
-    "cantialpini"
+    {
+      "genreName": "musica sarda",
+      "positioning": {
+        "top": 14688,
+        "left": 642
+      },
+      "style": {
+        "color": "#7d8d13",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/eb9cca3e25393ef0911e2c4a360bf699caae6268",
+        "title": "e.g. Bertas \"Como cheria\"",
+        "trackId": "2L0BFA84Cg0myc4OokPovn"
+      },
+      "elementId": "item2784",
+      "href": "https://everynoise.com/engenremap-musicasarda.html"
+    },
+    {
+      "genreName": "canti alpini",
+      "positioning": {
+        "top": 19258,
+        "left": 433
+      },
+      "style": {
+        "color": "#488f23",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c6959a8d001b2652df074a01ea987e79dd5b56d4",
+        "title": "e.g. Coro A.N.A. Coste Bianche \"La Tradotta\"",
+        "trackId": "1Zt77VET6cefhYNicbgl5Q"
+      },
+      "elementId": "item5213",
+      "href": "https://everynoise.com/engenremap-cantialpini.html"
+    }
   ]
 }

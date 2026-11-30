@@ -15,9 +15,44 @@
   },
   "elementId": "item44",
   "href": "https://everynoise.com/artistprofile.html?id=3GE9JZmytatDhDhfVnimOp",
-  "id": "3GE9JZmytatDhDhfVnimOp",
+  "spotifyId": "3GE9JZmytatDhDhfVnimOp",
+  "itunesId": null,
   "genres": [
-    "russiansynthpop",
-    "minimalsynth"
+    {
+      "genreName": "russian synthpop",
+      "positioning": {
+        "top": 2833,
+        "left": 772
+      },
+      "style": {
+        "color": "#b1884a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/93d7fe33d5ffc4f4e07c6db411eeaa7dea525c92",
+        "title": "e.g. Хадн дадн \"Мы сегодня дома\"",
+        "trackId": "1kgAhvQLNQ6epNgFb1k8ZN"
+      },
+      "elementId": "item3111",
+      "href": "https://everynoise.com/engenremap-russiansynthpop.html"
+    },
+    {
+      "genreName": "minimal synth",
+      "positioning": {
+        "top": 4208,
+        "left": 739
+      },
+      "style": {
+        "color": "#9e8aa6",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a2a7d1ed8fc4a9dc64792313a079729e317a424d",
+        "title": "e.g. Ortrotasce \"World Unrelated\"",
+        "trackId": "0MzEfBVrKL4pgTWqnpeBeC"
+      },
+      "elementId": "item5605",
+      "href": "https://everynoise.com/engenremap-minimalsynth.html"
+    }
   ]
 }

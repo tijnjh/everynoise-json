@@ -15,9 +15,44 @@
   },
   "elementId": "item27",
   "href": "https://everynoise.com/artistprofile.html?id=5P8t9oD6tPmWdQQ1FfulHR",
-  "id": "5P8t9oD6tPmWdQQ1FfulHR",
+  "spotifyId": "5P8t9oD6tPmWdQQ1FfulHR",
+  "itunesId": 18520520,
   "genres": [
-    "canterburyscene",
-    "scottishjazz"
+    {
+      "genreName": "canterbury scene",
+      "positioning": {
+        "top": 13800,
+        "left": 420
+      },
+      "style": {
+        "color": "#8b7d49",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7e4abce82534f849f2c1e14b3466d4898513ccc4",
+        "title": "e.g. Egg \"While Growing My Hair\"",
+        "trackId": "2Z10DheUv1fDPuHoMrh40Q"
+      },
+      "elementId": "item3103",
+      "href": "https://everynoise.com/engenremap-canterburyscene.html"
+    },
+    {
+      "genreName": "scottish jazz",
+      "positioning": {
+        "top": 18072,
+        "left": 815
+      },
+      "style": {
+        "color": "#55947e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fef35d19ca6f57c4546070efda2d854380744f38",
+        "title": "e.g. Matt Carmichael \"Cononbridge\"",
+        "trackId": "6AcH1igUiRu0wXJnCIq5qk"
+      },
+      "elementId": "item5050",
+      "href": "https://everynoise.com/engenremap-scottishjazz.html"
+    }
   ]
 }

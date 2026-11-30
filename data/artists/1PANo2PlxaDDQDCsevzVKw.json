@@ -15,9 +15,44 @@
   },
   "elementId": "item19",
   "href": "https://everynoise.com/artistprofile.html?id=1PANo2PlxaDDQDCsevzVKw",
-  "id": "1PANo2PlxaDDQDCsevzVKw",
+  "spotifyId": "1PANo2PlxaDDQDCsevzVKw",
+  "itunesId": null,
   "genres": [
-    "dronerock",
-    "ragarock"
+    {
+      "genreName": "drone rock",
+      "positioning": {
+        "top": 13092,
+        "left": 127
+      },
+      "style": {
+        "color": "#8d75b8",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f209e4dc6d1821e2396ab04139f52dc23e5275de",
+        "title": "e.g. Bardo Pond \"Kali Yuga Blues\"",
+        "trackId": "1saly6ZlzRFq4gwH2taQxz"
+      },
+      "elementId": "item5392",
+      "href": "https://everynoise.com/engenremap-dronerock.html"
+    },
+    {
+      "genreName": "raga rock",
+      "positioning": {
+        "top": 13527,
+        "left": 439
+      },
+      "style": {
+        "color": "#808876",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/28c60b385adcb6e4f0b33891ad67997fb5da7129",
+        "title": "e.g. Ananda Shankar \"Jumpin' Jack Flash\"",
+        "trackId": "6BkeuHmO4P69Ln2BSonrXi"
+      },
+      "elementId": "item5636",
+      "href": "https://everynoise.com/engenremap-ragarock.html"
+    }
   ]
 }

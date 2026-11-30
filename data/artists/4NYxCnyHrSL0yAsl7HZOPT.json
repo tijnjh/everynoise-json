@@ -15,9 +15,44 @@
   },
   "elementId": "item225",
   "href": "https://everynoise.com/artistprofile.html?id=4NYxCnyHrSL0yAsl7HZOPT",
-  "id": "4NYxCnyHrSL0yAsl7HZOPT",
+  "spotifyId": "4NYxCnyHrSL0yAsl7HZOPT",
+  "itunesId": null,
   "genres": [
-    "sierreno",
-    "classicsierreno"
+    {
+      "genreName": "sierreno",
+      "positioning": {
+        "top": 13402,
+        "left": 1032
+      },
+      "style": {
+        "color": "#9f8d01",
+        "fontSize": "121%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3c714f7761f69f05e01a9ef084e6f31d2f4a643d",
+        "title": "e.g. Hijos De Barron \"Y Si Se Quiere Ir\"",
+        "trackId": "2qWX4mvuOfCvGgHAV1sWQO"
+      },
+      "elementId": "item24",
+      "href": "https://everynoise.com/engenremap-sierreno.html"
+    },
+    {
+      "genreName": "classic sierreno",
+      "positioning": {
+        "top": 13615,
+        "left": 1060
+      },
+      "style": {
+        "color": "#978d02",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5c9d74e00cfdf23ed4632137de2691014197fd39",
+        "title": "e.g. Los Nuevos de Sinaloa \"Jardin Olvidado\"",
+        "trackId": "7aOzAKV1A7auw4S5cDHpsS"
+      },
+      "elementId": "item1271",
+      "href": "https://everynoise.com/engenremap-classicsierreno.html"
+    }
   ]
 }

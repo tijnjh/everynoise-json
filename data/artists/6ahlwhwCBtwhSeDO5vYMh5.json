@@ -15,9 +15,44 @@
   },
   "elementId": "item113",
   "href": "https://everynoise.com/artistprofile.html?id=6ahlwhwCBtwhSeDO5vYMh5",
-  "id": "6ahlwhwCBtwhSeDO5vYMh5",
+  "spotifyId": "6ahlwhwCBtwhSeDO5vYMh5",
+  "itunesId": null,
   "genres": [
-    "synthpop",
-    "gothicrock"
+    {
+      "genreName": "synthpop",
+      "positioning": {
+        "top": 3168,
+        "left": 741
+      },
+      "style": {
+        "color": "#b57929",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a3a5b270a25d4af63e81d324be86adeb536f5659",
+        "title": "e.g. Kajagoogoo \"Too Shy\"",
+        "trackId": "6WEBIVqiEsevfgJefTyuQQ"
+      },
+      "elementId": "item146",
+      "href": "https://everynoise.com/engenremap-synthpop.html"
+    },
+    {
+      "genreName": "gothic rock",
+      "positioning": {
+        "top": 5639,
+        "left": 356
+      },
+      "style": {
+        "color": "#b56f47",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e54d492eabb3cc8fd8fe48f6dce80ebe769505e2",
+        "title": "e.g. The March Violets \"Snake Dance\"",
+        "trackId": "20CMNatKGvGsH9H1WjSYYZ"
+      },
+      "elementId": "item1587",
+      "href": "https://everynoise.com/engenremap-gothicrock.html"
+    }
   ]
 }

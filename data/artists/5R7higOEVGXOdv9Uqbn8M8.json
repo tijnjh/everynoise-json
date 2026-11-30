@@ -15,9 +15,44 @@
   },
   "elementId": "item22",
   "href": "https://everynoise.com/artistprofile.html?id=5R7higOEVGXOdv9Uqbn8M8",
-  "id": "5R7higOEVGXOdv9Uqbn8M8",
+  "spotifyId": "5R7higOEVGXOdv9Uqbn8M8",
+  "itunesId": null,
   "genres": [
-    "nzindie",
-    "wellingtonindie"
+    {
+      "genreName": "nz indie",
+      "positioning": {
+        "top": 9132,
+        "left": 460
+      },
+      "style": {
+        "color": "#9c843d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a14fd9a43adabeeee0f6e166362c25490c6fe345",
+        "title": "e.g. The Beths \"Expert In A Dying Field\"",
+        "trackId": "1bPcxJHusTrlr2Kj4kjK7e"
+      },
+      "elementId": "item2977",
+      "href": "https://everynoise.com/engenremap-nzindie.html"
+    },
+    {
+      "genreName": "wellington indie",
+      "positioning": {
+        "top": 11256,
+        "left": 481
+      },
+      "style": {
+        "color": "#8f8b41",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ef06e248be2f759b069e880d22483a206260ee08",
+        "title": "e.g. The Phoenix Foundation \"Buffalo\"",
+        "trackId": "2LU3jKuYHEKuV5E9seDd6Y"
+      },
+      "elementId": "item5022",
+      "href": "https://everynoise.com/engenremap-wellingtonindie.html"
+    }
   ]
 }

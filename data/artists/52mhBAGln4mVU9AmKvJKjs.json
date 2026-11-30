@@ -15,9 +15,44 @@
   },
   "elementId": "item18",
   "href": "https://everynoise.com/artistprofile.html?id=52mhBAGln4mVU9AmKvJKjs",
-  "id": "52mhBAGln4mVU9AmKvJKjs",
+  "spotifyId": "52mhBAGln4mVU9AmKvJKjs",
+  "itunesId": null,
   "genres": [
-    "dutchdnb",
-    "breakcore"
+    {
+      "genreName": "dutch dnb",
+      "positioning": {
+        "top": 2253,
+        "left": 925
+      },
+      "style": {
+        "color": "#d87f99",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/652078dcfb98398f9b87d291eaac681b105689a0",
+        "title": "e.g. Nymfo \"Do Me No Good\"",
+        "trackId": "0q5cIBpQvyE1tVbmZzNN54"
+      },
+      "elementId": "item2898",
+      "href": "https://everynoise.com/engenremap-dutchdnb.html"
+    },
+    {
+      "genreName": "breakcore",
+      "positioning": {
+        "top": 4237,
+        "left": 783
+      },
+      "style": {
+        "color": "#c96792",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c8cf98befeca6f8584324f5ad74bf9fa2286de9b",
+        "title": "e.g. Ladyscraper \"My Gums Bleed For This Type Of Shit\"",
+        "trackId": "5taH4EtIKoVksnO8zomhrk"
+      },
+      "elementId": "item3209",
+      "href": "https://everynoise.com/engenremap-breakcore.html"
+    }
   ]
 }

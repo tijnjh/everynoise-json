@@ -15,9 +15,44 @@
   },
   "elementId": "item10",
   "href": "https://everynoise.com/artistprofile.html?id=0qkHX97sDy887iAczTzWtq",
-  "id": "0qkHX97sDy887iAczTzWtq",
+  "spotifyId": "0qkHX97sDy887iAczTzWtq",
+  "itunesId": null,
   "genres": [
-    "brazilianindierock",
-    "rockgoiano"
+    {
+      "genreName": "brazilian indie rock",
+      "positioning": {
+        "top": 9725,
+        "left": 433
+      },
+      "style": {
+        "color": "#9e8437",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d17cc932c589750e605dd710ab7946171ab2b2d9",
+        "title": "e.g. Fernando Motta \"Tridimensional\"",
+        "trackId": "6n56PKPV5dmuzaoCQFOz0t"
+      },
+      "elementId": "item4292",
+      "href": "https://everynoise.com/engenremap-brazilianindierock.html"
+    },
+    {
+      "genreName": "rock goiano",
+      "positioning": {
+        "top": 7498,
+        "left": 341
+      },
+      "style": {
+        "color": "#c66b24",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1556dd664bd96f094007be81f704fa29bc87affe",
+        "title": "e.g. Hellbenders \"Hurricane\"",
+        "trackId": "77cjP7wezcvIGfOGIoyBaS"
+      },
+      "elementId": "item4881",
+      "href": "https://everynoise.com/engenremap-rockgoiano.html"
+    }
   ]
 }

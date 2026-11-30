@@ -15,9 +15,44 @@
   },
   "elementId": "item134",
   "href": "https://everynoise.com/artistprofile.html?id=175qL2YEZZULSVvKrwO2Fi",
-  "id": "175qL2YEZZULSVvKrwO2Fi",
+  "spotifyId": "175qL2YEZZULSVvKrwO2Fi",
+  "itunesId": null,
   "genres": [
-    "gregorianchant",
-    "chantreligieux"
+    {
+      "genreName": "gregorian chant",
+      "positioning": {
+        "top": 20355,
+        "left": 408
+      },
+      "style": {
+        "color": "#2fa15d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0caa5652c6fa3479ed89aac5e746b7fb724b8a4d",
+        "title": "e.g. Cappella Musicale del Duomo di Milano \"Cantus Officiorum: Responsorium: Tenebrae factae sunt\"",
+        "trackId": "6KYnWycJiAg3w4cdNoXx3X"
+      },
+      "elementId": "item1833",
+      "href": "https://everynoise.com/engenremap-gregorianchant.html"
+    },
+    {
+      "genreName": "chant religieux",
+      "positioning": {
+        "top": 19141,
+        "left": 300
+      },
+      "style": {
+        "color": "#3fa31e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/35f6799ac332576c70ba745522f764be5d0faa39",
+        "title": "e.g. Fabienne Martet \"Cantique de frère Soleil\"",
+        "trackId": "5iB9IrVCrWVkgAvlidFfbK"
+      },
+      "elementId": "item3319",
+      "href": "https://everynoise.com/engenremap-chantreligieux.html"
+    }
   ]
 }

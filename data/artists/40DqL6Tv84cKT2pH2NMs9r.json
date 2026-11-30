@@ -15,12 +15,98 @@
   },
   "elementId": "item136",
   "href": "https://everynoise.com/artistprofile.html?id=40DqL6Tv84cKT2pH2NMs9r",
-  "id": "40DqL6Tv84cKT2pH2NMs9r",
+  "spotifyId": "40DqL6Tv84cKT2pH2NMs9r",
+  "itunesId": null,
   "genres": [
-    "classicrock",
-    "albumrock",
-    "artrock",
-    "progressiverock",
-    "symphonicrock"
+    {
+      "genreName": "classic rock",
+      "positioning": {
+        "top": 13282,
+        "left": 646
+      },
+      "style": {
+        "color": "#9a7917",
+        "fontSize": "125%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6c1f5377ae30c65577835dce021c23bcf198591f",
+        "title": "e.g. Steppenwolf \"Born To Be Wild\"",
+        "trackId": "63OFKbMaZSDZ4wtesuuq6f"
+      },
+      "elementId": "item14",
+      "href": "https://everynoise.com/engenremap-classicrock.html"
+    },
+    {
+      "genreName": "album rock",
+      "positioning": {
+        "top": 10880,
+        "left": 490
+      },
+      "style": {
+        "color": "#ae7119",
+        "fontSize": "121%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4e8704349932ecb754e3c03cdf3b1563309627a0",
+        "title": "e.g. Boston \"More Than a Feeling\"",
+        "trackId": "1QEEqeFIZktqIpPI4jSVSF"
+      },
+      "elementId": "item25",
+      "href": "https://everynoise.com/engenremap-albumrock.html"
+    },
+    {
+      "genreName": "art rock",
+      "positioning": {
+        "top": 12934,
+        "left": 521
+      },
+      "style": {
+        "color": "#917d29",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c82f78cdb980913052039da865227c934160df33",
+        "title": "e.g. Yes \"Owner of a Lonely Heart\"",
+        "trackId": "0GTK6TesV108Jj5D3MHsYb"
+      },
+      "elementId": "item154",
+      "href": "https://everynoise.com/engenremap-artrock.html"
+    },
+    {
+      "genreName": "progressive rock",
+      "positioning": {
+        "top": 12672,
+        "left": 412
+      },
+      "style": {
+        "color": "#947e3a",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/057d5caf3148d48d357f5cce33f1e01cf1de2a0a",
+        "title": "e.g. Steve Hackett \"Spectral Mornings - Remastered 2005\"",
+        "trackId": "45c7mjTXPfjuaB1QoZfRbx"
+      },
+      "elementId": "item247",
+      "href": "https://everynoise.com/engenremap-progressiverock.html"
+    },
+    {
+      "genreName": "symphonic rock",
+      "positioning": {
+        "top": 12884,
+        "left": 435
+      },
+      "style": {
+        "color": "#8d8036",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6edfb135549e2fc92671e8c8a4dd365155fa06ad",
+        "title": "e.g. Emerson, Lake & Palmer \"Lucky Man\"",
+        "trackId": "4hToeA1JqbZYM6sONocroe"
+      },
+      "elementId": "item319",
+      "href": "https://everynoise.com/engenremap-symphonicrock.html"
+    }
   ]
 }

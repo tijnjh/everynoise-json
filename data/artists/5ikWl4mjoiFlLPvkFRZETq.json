@@ -15,11 +15,80 @@
   },
   "elementId": "item37",
   "href": "https://everynoise.com/artistprofile.html?id=5ikWl4mjoiFlLPvkFRZETq",
-  "id": "5ikWl4mjoiFlLPvkFRZETq",
+  "spotifyId": "5ikWl4mjoiFlLPvkFRZETq",
+  "itunesId": null,
   "genres": [
-    "soundtrack",
-    "videogamemusic",
-    "scorecore",
-    "canadiansoundtrack"
+    {
+      "genreName": "soundtrack",
+      "positioning": {
+        "top": 16511,
+        "left": 210
+      },
+      "style": {
+        "color": "#3a9cc5",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/65272decca1ff641e3491bc32ec076e891d08697",
+        "title": "e.g. Harry Gregson-Williams \"Only The Beginning of The Adventure\"",
+        "trackId": "7zY46aSULMG2pDG2fMlaI7"
+      },
+      "elementId": "item191",
+      "href": "https://everynoise.com/engenremap-soundtrack.html"
+    },
+    {
+      "genreName": "video game music",
+      "positioning": {
+        "top": 12423,
+        "left": 272
+      },
+      "style": {
+        "color": "#5f91c7",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2ee4bde1aba818882e17f66eab4f158b463faaff",
+        "title": "e.g. Inon Zur \"Fallout 4 Main Theme\"",
+        "trackId": "11wKe8bZjcb3npZX6aAcXi"
+      },
+      "elementId": "item410",
+      "href": "https://everynoise.com/engenremap-videogamemusic.html"
+    },
+    {
+      "genreName": "scorecore",
+      "positioning": {
+        "top": 12560,
+        "left": 325
+      },
+      "style": {
+        "color": "#6496b6",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d07ad17740cf69119e7b45e42820e6f141f94df9",
+        "title": "e.g. Brian Tyler \"Formula 1 Theme\"",
+        "trackId": "5r7egnfTIQjaKSGREhIky9"
+      },
+      "elementId": "item724",
+      "href": "https://everynoise.com/engenremap-scorecore.html"
+    },
+    {
+      "genreName": "canadian soundtrack",
+      "positioning": {
+        "top": 16160,
+        "left": 209
+      },
+      "style": {
+        "color": "#3d9dc2",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a1b7b322f51ca7d2818236d584a0e88a9b430469",
+        "title": "e.g. Mychael Danna \"Tsimtsum\"",
+        "trackId": "1RxaEvQCmT36nIZFYjpk5F"
+      },
+      "elementId": "item1270",
+      "href": "https://everynoise.com/engenremap-canadiansoundtrack.html"
+    }
   ]
 }

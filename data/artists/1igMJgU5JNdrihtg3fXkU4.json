@@ -15,9 +15,44 @@
   },
   "elementId": "item65",
   "href": "https://everynoise.com/artistprofile.html?id=1igMJgU5JNdrihtg3fXkU4",
-  "id": "1igMJgU5JNdrihtg3fXkU4",
+  "spotifyId": "1igMJgU5JNdrihtg3fXkU4",
+  "itunesId": null,
   "genres": [
-    "polishindie",
-    "polishalternativerock"
+    {
+      "genreName": "polish indie",
+      "positioning": {
+        "top": 7594,
+        "left": 618
+      },
+      "style": {
+        "color": "#948d34",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1348edc3a54bbe963e0ec509c48cf6954e1ca43c",
+        "title": "e.g. SKUBAS \"Co i tak nadejdzie\"",
+        "trackId": "5HCKfxiRdjw6Zbr8VorNhY"
+      },
+      "elementId": "item1680",
+      "href": "https://everynoise.com/engenremap-polishindie.html"
+    },
+    {
+      "genreName": "polish alternative rock",
+      "positioning": {
+        "top": 6754,
+        "left": 477
+      },
+      "style": {
+        "color": "#b5791d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/eb99755b2394c4ae9952ea730e01a5aa1815d482",
+        "title": "e.g. Lao Che \"Wojenka\"",
+        "trackId": "675FZ1NEbcwiCO9vHoiQpu"
+      },
+      "elementId": "item1868",
+      "href": "https://everynoise.com/engenremap-polishalternativerock.html"
+    }
   ]
 }

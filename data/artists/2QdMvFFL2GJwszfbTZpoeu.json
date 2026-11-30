@@ -15,9 +15,44 @@
   },
   "elementId": "item107",
   "href": "https://everynoise.com/artistprofile.html?id=2QdMvFFL2GJwszfbTZpoeu",
-  "id": "2QdMvFFL2GJwszfbTZpoeu",
+  "spotifyId": "2QdMvFFL2GJwszfbTZpoeu",
+  "itunesId": null,
   "genres": [
-    "deepchill",
-    "deepsunsetlounge"
+    {
+      "genreName": "deep chill",
+      "positioning": {
+        "top": 4123,
+        "left": 949
+      },
+      "style": {
+        "color": "#8d9aab",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/39da91fa0ba4a3435b490fabb701b29c77b3a208",
+        "title": "e.g. 351 Lake Shore Drive \"You Make My Day\"",
+        "trackId": "6HfNGA4WoFO97AIQqmDeHL"
+      },
+      "elementId": "item2002",
+      "href": "https://everynoise.com/engenremap-deepchill.html"
+    },
+    {
+      "genreName": "deep sunset lounge",
+      "positioning": {
+        "top": 7718,
+        "left": 646
+      },
+      "style": {
+        "color": "#9388aa",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/703e376c8071c265d8b367380d8cea52ef53a26f",
+        "title": "e.g. Drops of Honey \"Pura Vida - Puro Del Mar Sunset Mix\"",
+        "trackId": "0xTfJNGiiXe7y2bhwnLByx"
+      },
+      "elementId": "item4919",
+      "href": "https://everynoise.com/engenremap-deepsunsetlounge.html"
+    }
   ]
 }

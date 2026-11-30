@@ -15,9 +15,44 @@
   },
   "elementId": "item130",
   "href": "https://everynoise.com/artistprofile.html?id=1b8HUl7Vo67Y9cNjnRirwv",
-  "id": "1b8HUl7Vo67Y9cNjnRirwv",
+  "spotifyId": "1b8HUl7Vo67Y9cNjnRirwv",
+  "itunesId": null,
   "genres": [
-    "torontoindie",
-    "deepnewamericana"
+    {
+      "genreName": "toronto indie",
+      "positioning": {
+        "top": 9798,
+        "left": 443
+      },
+      "style": {
+        "color": "#998430",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d46b76a3887bc80ea67b6eeeb51c532405ba9f18",
+        "title": "e.g. The Beaches \"Blame Brett\"",
+        "trackId": "6twjuBZfRJIZnoHrghzWLk"
+      },
+      "elementId": "item987",
+      "href": "https://everynoise.com/engenremap-torontoindie.html"
+    },
+    {
+      "genreName": "deep new americana",
+      "positioning": {
+        "top": 12117,
+        "left": 593
+      },
+      "style": {
+        "color": "#888d11",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d54c4b1fbd3edc43b17f58bc7d416b384533ccce",
+        "title": "e.g. Susto \"Get Down\"",
+        "trackId": "1uWp3OTBE1pryDJ4igGD1q"
+      },
+      "elementId": "item1878",
+      "href": "https://everynoise.com/engenremap-deepnewamericana.html"
+    }
   ]
 }

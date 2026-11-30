@@ -15,9 +15,44 @@
   },
   "elementId": "item129",
   "href": "https://everynoise.com/artistprofile.html?id=3Om5Gv2z0ihZClihpscSJe",
-  "id": "3Om5Gv2z0ihZClihpscSJe",
+  "spotifyId": "3Om5Gv2z0ihZClihpscSJe",
+  "itunesId": null,
   "genres": [
-    "nwothm",
-    "pittsburghmetal"
+    {
+      "genreName": "nwothm",
+      "positioning": {
+        "top": 7136,
+        "left": 216
+      },
+      "style": {
+        "color": "#df562e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cc3777a5caf624c3dbc2d8ab39f71a2dbc6b5d50",
+        "title": "e.g. HIGH SPIRITS \"This Is the Night\"",
+        "trackId": "3NFbjY7c562BrA6KgNTazz"
+      },
+      "elementId": "item3620",
+      "href": "https://everynoise.com/engenremap-nwothm.html"
+    },
+    {
+      "genreName": "pittsburgh metal",
+      "positioning": {
+        "top": 11186,
+        "left": 187
+      },
+      "style": {
+        "color": "#d8485a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/655ced05b316f7389c56e4d7f942d1b87c461b07",
+        "title": "e.g. Lady Beast \"Metal Machine\"",
+        "trackId": "7BXz7i9rFoE5LQThw4vAyL"
+      },
+      "elementId": "item4008",
+      "href": "https://everynoise.com/engenremap-pittsburghmetal.html"
+    }
   ]
 }

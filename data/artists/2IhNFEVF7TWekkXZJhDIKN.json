@@ -15,9 +15,44 @@
   },
   "elementId": "item112",
   "href": "https://everynoise.com/artistprofile.html?id=2IhNFEVF7TWekkXZJhDIKN",
-  "id": "2IhNFEVF7TWekkXZJhDIKN",
+  "spotifyId": "2IhNFEVF7TWekkXZJhDIKN",
+  "itunesId": null,
   "genres": [
-    "bells",
-    "handbells"
+    {
+      "genreName": "bells",
+      "positioning": {
+        "top": 20573,
+        "left": 289
+      },
+      "style": {
+        "color": "#4e81c8",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/46ac0c73ee525d373bae44a7b33cd2cd5d9a067a",
+        "title": "e.g. Church Bells \"Church Bells in Miradoux in France\"",
+        "trackId": "0CDUHfMeqctqOeRB1RUTok"
+      },
+      "elementId": "item6168",
+      "href": "https://everynoise.com/engenremap-bells.html"
+    },
+    {
+      "genreName": "handbells",
+      "positioning": {
+        "top": 19053,
+        "left": 251
+      },
+      "style": {
+        "color": "#2aa67a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/221e62bbfce6dbbb1c9fe0071a605c52e07d5ea7",
+        "title": "e.g. Arsis Handbell Ensemble \"The Nutcracker Suite, Op. 71a: IIb. Dance of the Sugar Plum Fairy (arr. F. Gramann)\"",
+        "trackId": "3Cqso1Lk2KiMgGcf4K1VH9"
+      },
+      "elementId": "item6195",
+      "href": "https://everynoise.com/engenremap-handbells.html"
+    }
   ]
 }

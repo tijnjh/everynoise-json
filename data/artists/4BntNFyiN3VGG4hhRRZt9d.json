@@ -15,10 +15,62 @@
   },
   "elementId": "item35",
   "href": "https://everynoise.com/artistprofile.html?id=4BntNFyiN3VGG4hhRRZt9d",
-  "id": "4BntNFyiN3VGG4hhRRZt9d",
+  "spotifyId": "4BntNFyiN3VGG4hhRRZt9d",
+  "itunesId": null,
   "genres": [
-    "garagerock",
-    "dancepunk",
-    "garagerockrevival"
+    {
+      "genreName": "garage rock",
+      "positioning": {
+        "top": 9106,
+        "left": 396
+      },
+      "style": {
+        "color": "#c6662d",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cc73c19243cd3f3a33b726d2bceec7d49429abc7",
+        "title": "e.g. The Raconteurs \"Steady, As She Goes\"",
+        "trackId": "4xlEKYv7HmC8zXoJIbpZKM"
+      },
+      "elementId": "item148",
+      "href": "https://everynoise.com/engenremap-garagerock.html"
+    },
+    {
+      "genreName": "dance-punk",
+      "positioning": {
+        "top": 3565,
+        "left": 639
+      },
+      "style": {
+        "color": "#c17640",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/704b4ddb7afe9346a76723d741b75d5fb41ae10a",
+        "title": "e.g. The Rapture \"Echoes\"",
+        "trackId": "7wg5h9uqPvRngy5WUQKlAs"
+      },
+      "elementId": "item631",
+      "href": "https://everynoise.com/engenremap-dancepunk.html"
+    },
+    {
+      "genreName": "garage rock revival",
+      "positioning": {
+        "top": 8493,
+        "left": 358
+      },
+      "style": {
+        "color": "#c86722",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cb001a47c4a06f5e3d9cd986e60fabd388efacfb",
+        "title": "e.g. Black Rebel Motorcycle Club \"Beat the Devil's Tattoo\"",
+        "trackId": "61OOEzfcJvTLHhFiLZOGRN"
+      },
+      "elementId": "item1244",
+      "href": "https://everynoise.com/engenremap-garagerockrevival.html"
+    }
   ]
 }

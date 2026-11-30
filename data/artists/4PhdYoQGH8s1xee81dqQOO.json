@@ -15,10 +15,62 @@
   },
   "elementId": "item3",
   "href": "https://everynoise.com/artistprofile.html?id=4PhdYoQGH8s1xee81dqQOO",
-  "id": "4PhdYoQGH8s1xee81dqQOO",
+  "spotifyId": "4PhdYoQGH8s1xee81dqQOO",
+  "itunesId": 90233657,
   "genres": [
-    "brazilianrock",
-    "brazilianreggae",
-    "reggaetuga"
+    {
+      "genreName": "brazilian rock",
+      "positioning": {
+        "top": 7956,
+        "left": 596
+      },
+      "style": {
+        "color": "#b7790b",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/16e478ed3dd84061a7882efd75b79ffa8e1d6b83",
+        "title": "e.g. menores atos \"À Distância\"",
+        "trackId": "67BLxClTNYBMrzdqKe3Rqr"
+      },
+      "elementId": "item255",
+      "href": "https://everynoise.com/engenremap-brazilianrock.html"
+    },
+    {
+      "genreName": "brazilian reggae",
+      "positioning": {
+        "top": 8740,
+        "left": 1009
+      },
+      "style": {
+        "color": "#a38907",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/817bc1e6fca2a56d2a9e348cc452bc5b15bc6c64",
+        "title": "e.g. Leoes De Israel \"Etnia\"",
+        "trackId": "3AKgCXmGKMGoynBDRZIHDU"
+      },
+      "elementId": "item404",
+      "href": "https://everynoise.com/engenremap-brazilianreggae.html"
+    },
+    {
+      "genreName": "reggae tuga",
+      "positioning": {
+        "top": 4939,
+        "left": 1055
+      },
+      "style": {
+        "color": "#a38f23",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/da9c5b4d1e9d01e45935f0630432f66aedda32d2",
+        "title": "e.g. Kussondulola \"Perigosa\"",
+        "trackId": "23cnUxyZzxek9esuoRTbGE"
+      },
+      "elementId": "item1667",
+      "href": "https://everynoise.com/engenremap-reggaetuga.html"
+    }
   ]
 }

@@ -15,10 +15,62 @@
   },
   "elementId": "item42",
   "href": "https://everynoise.com/artistprofile.html?id=0X0JZd4gZGYs1MdZUwHgMg",
-  "id": "0X0JZd4gZGYs1MdZUwHgMg",
+  "spotifyId": "0X0JZd4gZGYs1MdZUwHgMg",
+  "itunesId": 512547132,
   "genres": [
-    "salsapuertorriquena",
-    "puertoricanfolk",
-    "bombayplena"
+    {
+      "genreName": "salsa puertorriquena",
+      "positioning": {
+        "top": 13831,
+        "left": 1041
+      },
+      "style": {
+        "color": "#ac8806",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6b077996e0c44dcc6571b13edf0c3fb6c834018a",
+        "title": "e.g. Bobby Valentin \"El Muñeco de la Ciudad\"",
+        "trackId": "2WL3ME4dKCpCIs8bWBhMnK"
+      },
+      "elementId": "item444",
+      "href": "https://everynoise.com/engenremap-salsapuertorriquena.html"
+    },
+    {
+      "genreName": "puerto rican folk",
+      "positioning": {
+        "top": 15119,
+        "left": 994
+      },
+      "style": {
+        "color": "#8f880d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/28e48566905ca882aa24a983d2c56e77ff81bdc2",
+        "title": "e.g. Chuito El De Bayamon \"El Zorzal\"",
+        "trackId": "4Kqj0NL7XhyPdyk6BEhImO"
+      },
+      "elementId": "item2948",
+      "href": "https://everynoise.com/engenremap-puertoricanfolk.html"
+    },
+    {
+      "genreName": "bomba y plena",
+      "positioning": {
+        "top": 14835,
+        "left": 1023
+      },
+      "style": {
+        "color": "#a4800d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/37368965a94232febb775cc018845ec2f1a46921",
+        "title": "e.g. Los Pleneros de la 23 Abajo \"Golpe de Plena\"",
+        "trackId": "4aHrUycaCAPVKm1wNK3TS7"
+      },
+      "elementId": "item3651",
+      "href": "https://everynoise.com/engenremap-bombayplena.html"
+    }
   ]
 }

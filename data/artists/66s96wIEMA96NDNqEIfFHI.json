@@ -15,9 +15,44 @@
   },
   "elementId": "item96",
   "href": "https://everynoise.com/artistprofile.html?id=66s96wIEMA96NDNqEIfFHI",
-  "id": "66s96wIEMA96NDNqEIfFHI",
+  "spotifyId": "66s96wIEMA96NDNqEIfFHI",
+  "itunesId": null,
   "genres": [
-    "britishchoir",
-    "chamberchoir"
+    {
+      "genreName": "british choir",
+      "positioning": {
+        "top": 21391,
+        "left": 142
+      },
+      "style": {
+        "color": "#269845",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a87a643ff80858b652135129620f062f40779519",
+        "title": "e.g. Gloucester Cathedral Choir \"God Save the Queen (Arr. T. Arne for Choir & Organ)\"",
+        "trackId": "0UpQaqjV00fhEAviF6xWPL"
+      },
+      "elementId": "item3566",
+      "href": "https://everynoise.com/engenremap-britishchoir.html"
+    },
+    {
+      "genreName": "chamber choir",
+      "positioning": {
+        "top": 22151,
+        "left": 110
+      },
+      "style": {
+        "color": "#219c45",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/24df2c05eef7506802f54787cf3ec8ab06f698f1",
+        "title": "e.g. Tenebrae \"Miserere\"",
+        "trackId": "2ED1VZ53iRImo252U2PEsu"
+      },
+      "elementId": "item5238",
+      "href": "https://everynoise.com/engenremap-chamberchoir.html"
+    }
   ]
 }

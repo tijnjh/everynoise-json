@@ -15,9 +15,44 @@
   },
   "elementId": "item30",
   "href": "https://everynoise.com/artistprofile.html?id=3FT2gnR0oxBirr2rD3OmwQ",
-  "id": "3FT2gnR0oxBirr2rD3OmwQ",
+  "spotifyId": "3FT2gnR0oxBirr2rD3OmwQ",
+  "itunesId": 15772693,
   "genres": [
-    "psychobilly",
-    "cowpunk"
+    {
+      "genreName": "psychobilly",
+      "positioning": {
+        "top": 9206,
+        "left": 429
+      },
+      "style": {
+        "color": "#db5324",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c39f248d83d9615d5fdddf783efbe95d38618c48",
+        "title": "e.g. The Quakes \"Paint it black\"",
+        "trackId": "331SBcTVAaP8zeQ7zX1wBw"
+      },
+      "elementId": "item2064",
+      "href": "https://everynoise.com/engenremap-psychobilly.html"
+    },
+    {
+      "genreName": "cowpunk",
+      "positioning": {
+        "top": 10232,
+        "left": 433
+      },
+      "style": {
+        "color": "#c0671f",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3b12c99b6cae1daf649761644b719a10010af47e",
+        "title": "e.g. Joe Buck Yourself \"Dig My Grave\"",
+        "trackId": "6xyfsr9PWcV0csIthRocFk"
+      },
+      "elementId": "item2723",
+      "href": "https://everynoise.com/engenremap-cowpunk.html"
+    }
   ]
 }

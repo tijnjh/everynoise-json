@@ -15,9 +15,44 @@
   },
   "elementId": "item71",
   "href": "https://everynoise.com/artistprofile.html?id=1VXIgEpnZ0YPycPpMNVMI2",
-  "id": "1VXIgEpnZ0YPycPpMNVMI2",
+  "spotifyId": "1VXIgEpnZ0YPycPpMNVMI2",
+  "itunesId": null,
   "genres": [
-    "tolkienmetal",
-    "paganblackmetal"
+    {
+      "genreName": "tolkien metal",
+      "positioning": {
+        "top": 8074,
+        "left": 142
+      },
+      "style": {
+        "color": "#cf5666",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/21199322e9e7fa6f32d695e925002b4bd0390b83",
+        "title": "e.g. Emyn Muil \"Turin Son of Hurin\"",
+        "trackId": "7L35B0BIyyiMBAUDkifqUX"
+      },
+      "elementId": "item2058",
+      "href": "https://everynoise.com/engenremap-tolkienmetal.html"
+    },
+    {
+      "genreName": "pagan black metal",
+      "positioning": {
+        "top": 10440,
+        "left": 67
+      },
+      "style": {
+        "color": "#ce4590",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/859b45ec00e96a214cba13cf8f89fccf7432193d",
+        "title": "e.g. Totalselfhatred \"Enlightment\"",
+        "trackId": "1ghbMdugKTOluXxDiIc1Pp"
+      },
+      "elementId": "item2397",
+      "href": "https://everynoise.com/engenremap-paganblackmetal.html"
+    }
   ]
 }

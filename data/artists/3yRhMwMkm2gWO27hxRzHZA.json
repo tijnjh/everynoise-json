@@ -15,9 +15,44 @@
   },
   "elementId": "item20",
   "href": "https://everynoise.com/artistprofile.html?id=3yRhMwMkm2gWO27hxRzHZA",
-  "id": "3yRhMwMkm2gWO27hxRzHZA",
+  "spotifyId": "3yRhMwMkm2gWO27hxRzHZA",
+  "itunesId": null,
   "genres": [
-    "annarborindie",
-    "michiganfolk"
+    {
+      "genreName": "ann arbor indie",
+      "positioning": {
+        "top": 11734,
+        "left": 551
+      },
+      "style": {
+        "color": "#8b8b20",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f86e48fc454e583a1954873a4819629219748c47",
+        "title": "e.g. Vulfpeck \"Back Pocket\"",
+        "trackId": "1DrlLvlYd1FIjNavRm6NdX"
+      },
+      "elementId": "item1470",
+      "href": "https://everynoise.com/engenremap-annarborindie.html"
+    },
+    {
+      "genreName": "michigan folk",
+      "positioning": {
+        "top": 14515,
+        "left": 724
+      },
+      "style": {
+        "color": "#6e9717",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b97b1776168edc2523feb87aa2aae0775ac51051",
+        "title": "e.g. Rachael Davis \"Sweetwater Sea\"",
+        "trackId": "4mmQvZyjUSFI95kmNLMzho"
+      },
+      "elementId": "item4680",
+      "href": "https://everynoise.com/engenremap-michiganfolk.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item18",
   "href": "https://everynoise.com/artistprofile.html?id=3pGgFAbmQ22e2LWjOtv5jH",
-  "id": "3pGgFAbmQ22e2LWjOtv5jH",
+  "spotifyId": "3pGgFAbmQ22e2LWjOtv5jH",
+  "itunesId": null,
   "genres": [
-    "belgianpop",
-    "belgianjazz"
+    {
+      "genreName": "belgian pop",
+      "positioning": {
+        "top": 6691,
+        "left": 793
+      },
+      "style": {
+        "color": "#988e15",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d0e1dd2428b6e8189a804cc2f4104f90f074d4b1",
+        "title": "e.g. Bazart \"Goud\"",
+        "trackId": "7mrKDTg9hyGJYwNWPczjQT"
+      },
+      "elementId": "item843",
+      "href": "https://everynoise.com/engenremap-belgianpop.html"
+    },
+    {
+      "genreName": "belgian jazz",
+      "positioning": {
+        "top": 18732,
+        "left": 808
+      },
+      "style": {
+        "color": "#519d74",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/621f3d571b76821629ccf38ed244cf07e196c9d1",
+        "title": "e.g. Philip Catherine \"Je me suis dait tout petit\"",
+        "trackId": "7rpzJI8s1mCu86z9bevugc"
+      },
+      "elementId": "item4227",
+      "href": "https://everynoise.com/engenremap-belgianjazz.html"
+    }
   ]
 }

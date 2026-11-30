@@ -15,11 +15,80 @@
   },
   "elementId": "item101",
   "href": "https://everynoise.com/artistprofile.html?id=1ne2c2YEgt4MmJCJGCsfsZ",
-  "id": "1ne2c2YEgt4MmJCJGCsfsZ",
+  "spotifyId": "1ne2c2YEgt4MmJCJGCsfsZ",
+  "itunesId": 1525600,
   "genres": [
-    "rockenespanol",
-    "latinalternative",
-    "mexicanrock",
-    "cantautoramexicana"
+    {
+      "genreName": "rock en espanol",
+      "positioning": {
+        "top": 5172,
+        "left": 739
+      },
+      "style": {
+        "color": "#b6800d",
+        "fontSize": "115%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1687c34f87c13a2c8f76e7608e065218527fa295",
+        "title": "e.g. Maldita Vecindad Y Los Hijos Del 5to. Patio \"Kumbala\"",
+        "trackId": "5EfHXTq8UPCFyPDvCNIKMm"
+      },
+      "elementId": "item65",
+      "href": "https://everynoise.com/engenremap-rockenespanol.html"
+    },
+    {
+      "genreName": "latin alternative",
+      "positioning": {
+        "top": 5892,
+        "left": 765
+      },
+      "style": {
+        "color": "#b18212",
+        "fontSize": "115%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0c11ad00229b2e9a03c0c9b1bfbdbfd34ac4f0c4",
+        "title": "e.g. Aterciopelados \"Bolero Falaz\"",
+        "trackId": "5yMXpZhVnUAFT154F3MQ8G"
+      },
+      "elementId": "item66",
+      "href": "https://everynoise.com/engenremap-latinalternative.html"
+    },
+    {
+      "genreName": "mexican rock",
+      "positioning": {
+        "top": 5348,
+        "left": 636
+      },
+      "style": {
+        "color": "#b97d1c",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e45755421e33849a741dce2469f7e5817d8c682c",
+        "title": "e.g. Tijuana No! \"Pobre De Ti\"",
+        "trackId": "0j14D2Jp4i9zg9KKm9aSBk"
+      },
+      "elementId": "item185",
+      "href": "https://everynoise.com/engenremap-mexicanrock.html"
+    },
+    {
+      "genreName": "cantautora mexicana",
+      "positioning": {
+        "top": 9167,
+        "left": 779
+      },
+      "style": {
+        "color": "#88950a",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2a417188c8ce210e159f502666d16232497c54fb",
+        "title": "e.g. Daniela Spalla \"Estábamos Tan Bien\"",
+        "trackId": "3uRSGfI30pIW4efbKh4age"
+      },
+      "elementId": "item583",
+      "href": "https://everynoise.com/engenremap-cantautoramexicana.html"
+    }
   ]
 }

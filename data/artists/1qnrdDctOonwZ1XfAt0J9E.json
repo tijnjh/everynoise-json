@@ -15,9 +15,44 @@
   },
   "elementId": "item31",
   "href": "https://everynoise.com/artistprofile.html?id=1qnrdDctOonwZ1XfAt0J9E",
-  "id": "1qnrdDctOonwZ1XfAt0J9E",
+  "spotifyId": "1qnrdDctOonwZ1XfAt0J9E",
+  "itunesId": null,
   "genres": [
-    "modernchambermusic",
-    "modernperformance"
+    {
+      "genreName": "modern chamber music",
+      "positioning": {
+        "top": 19579,
+        "left": 481
+      },
+      "style": {
+        "color": "#38a49a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/de7d6abca949b9b7dc92eddba8a9d132118a4011",
+        "title": "e.g. Clogs \"Kapsburger\"",
+        "trackId": "5DeLNXQcfZSJvOnKvMTReP"
+      },
+      "elementId": "item5337",
+      "href": "https://everynoise.com/engenremap-modernchambermusic.html"
+    },
+    {
+      "genreName": "modern performance",
+      "positioning": {
+        "top": 20076,
+        "left": 348
+      },
+      "style": {
+        "color": "#2e9479",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7533b606f9154cb78bcd65171b94b6ec7b4ea130",
+        "title": "e.g. Ensemble Recherche \"Something Wild in the City: Mary Ann's Theme (1960) for horn, celesta, and string Quartet\"",
+        "trackId": "1p7PMNcrcRC8AZ5aQRHB8u"
+      },
+      "elementId": "item5902",
+      "href": "https://everynoise.com/engenremap-modernperformance.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item120",
   "href": "https://everynoise.com/artistprofile.html?id=2oXlRFuAhCNnKcjQDu64GI",
-  "id": "2oXlRFuAhCNnKcjQDu64GI",
+  "spotifyId": "2oXlRFuAhCNnKcjQDu64GI",
+  "itunesId": null,
   "genres": [
-    "noisepop",
-    "moderndreampop"
+    {
+      "genreName": "noise pop",
+      "positioning": {
+        "top": 10637,
+        "left": 337
+      },
+      "style": {
+        "color": "#ad725a",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3a8c27d8264a0a8de4ba68fd472e4bb490015214",
+        "title": "e.g. Deerhunter \"Revival\"",
+        "trackId": "2h1tUggJBTBYNbi2SqM4tK"
+      },
+      "elementId": "item434",
+      "href": "https://everynoise.com/engenremap-noisepop.html"
+    },
+    {
+      "genreName": "modern dream pop",
+      "positioning": {
+        "top": 6444,
+        "left": 352
+      },
+      "style": {
+        "color": "#a08968",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/afad7c000435a5c70ddd6516dced7f4106414a20",
+        "title": "e.g. Launder \"Annie Blue\"",
+        "trackId": "2CL9DIH08V6ZrpsmDMcZxM"
+      },
+      "elementId": "item693",
+      "href": "https://everynoise.com/engenremap-moderndreampop.html"
+    }
   ]
 }

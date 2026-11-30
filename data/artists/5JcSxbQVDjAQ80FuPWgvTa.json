@@ -15,10 +15,62 @@
   },
   "elementId": "item90",
   "href": "https://everynoise.com/artistprofile.html?id=5JcSxbQVDjAQ80FuPWgvTa",
-  "id": "5JcSxbQVDjAQ80FuPWgvTa",
+  "spotifyId": "5JcSxbQVDjAQ80FuPWgvTa",
+  "itunesId": null,
   "genres": [
-    "voidgaze",
-    "dissonantdeathmetal",
-    "usbm"
+    {
+      "genreName": "voidgaze",
+      "positioning": {
+        "top": 10575,
+        "left": 34
+      },
+      "style": {
+        "color": "#bf50b3",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/dd3b9bc0d7e430b6ddcbdf8516328e24a578f8dd",
+        "title": "e.g. Akhlys \"Somniloquy\"",
+        "trackId": "2VcUCQOHipFsstRNAublQD"
+      },
+      "elementId": "item2901",
+      "href": "https://everynoise.com/engenremap-voidgaze.html"
+    },
+    {
+      "genreName": "dissonant death metal",
+      "positioning": {
+        "top": 11685,
+        "left": 94
+      },
+      "style": {
+        "color": "#dd3ba1",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/801a8392c256ce0dff24c2862aad0517d40223eb",
+        "title": "e.g. Artificial Brain \"Celestial Cyst\"",
+        "trackId": "3m758NcN0GwiZN5WqvAzgF"
+      },
+      "elementId": "item3128",
+      "href": "https://everynoise.com/engenremap-dissonantdeathmetal.html"
+    },
+    {
+      "genreName": "usbm",
+      "positioning": {
+        "top": 11551,
+        "left": 50
+      },
+      "style": {
+        "color": "#c840aa",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/487a016fa7b4f87ca780ae2f51ea3678b584c464",
+        "title": "e.g. Judas Iscariot \"Bathed in Clouds of Blood\"",
+        "trackId": "2Mt2Ts76CDUtBqcYCwFdlz"
+      },
+      "elementId": "item3727",
+      "href": "https://everynoise.com/engenremap-usbm.html"
+    }
   ]
 }

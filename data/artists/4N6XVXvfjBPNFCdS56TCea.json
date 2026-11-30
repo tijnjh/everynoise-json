@@ -15,9 +15,44 @@
   },
   "elementId": "item41",
   "href": "https://everynoise.com/artistprofile.html?id=4N6XVXvfjBPNFCdS56TCea",
-  "id": "4N6XVXvfjBPNFCdS56TCea",
+  "spotifyId": "4N6XVXvfjBPNFCdS56TCea",
+  "itunesId": null,
   "genres": [
-    "deepeurohouse",
-    "organicelectronic"
+    {
+      "genreName": "deep euro house",
+      "positioning": {
+        "top": 945,
+        "left": 1275
+      },
+      "style": {
+        "color": "#a498a6",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8d4d1722315642e499f08abc1a09a80977a276e0",
+        "title": "e.g. Oliver Schories \"Caprice\"",
+        "trackId": "6UJTyXQvDe3hv8NQXOKOCl"
+      },
+      "elementId": "item584",
+      "href": "https://everynoise.com/engenremap-deepeurohouse.html"
+    },
+    {
+      "genreName": "organic electronic",
+      "positioning": {
+        "top": 1812,
+        "left": 1244
+      },
+      "style": {
+        "color": "#a098b7",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7206348edfccbb8c6b23a5d7aa1c0f086122aa26",
+        "title": "e.g. Dandara \"Quiero - Radio Edit\"",
+        "trackId": "60MvW5eHV1a7iyQk3Ne2le"
+      },
+      "elementId": "item1236",
+      "href": "https://everynoise.com/engenremap-organicelectronic.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item102",
   "href": "https://everynoise.com/artistprofile.html?id=6s4aMmRmTd75NyKq9veghd",
-  "id": "6s4aMmRmTd75NyKq9veghd",
+  "spotifyId": "6s4aMmRmTd75NyKq9veghd",
+  "itunesId": null,
   "genres": [
-    "soundart",
-    "noise"
+    {
+      "genreName": "sound art",
+      "positioning": {
+        "top": 16803,
+        "left": 220
+      },
+      "style": {
+        "color": "#5078b5",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/de9033c13238bb254902a6ef5e0f170b65f74c03",
+        "title": "e.g. William Basinski \"Melancholia II\"",
+        "trackId": "243SYVzBHECQf3paZxeHGd"
+      },
+      "elementId": "item3400",
+      "href": "https://everynoise.com/engenremap-soundart.html"
+    },
+    {
+      "genreName": "noise",
+      "positioning": {
+        "top": 12887,
+        "left": 167
+      },
+      "style": {
+        "color": "#ac39a4",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7ccef224aea1d9f7b3d194999b2d0857796dc036",
+        "title": "e.g. John Wiese \"Atural Magic\"",
+        "trackId": "3hpFCrNeCL4bHrKDiHjnCd"
+      },
+      "elementId": "item5197",
+      "href": "https://everynoise.com/engenremap-noise.html"
+    }
   ]
 }

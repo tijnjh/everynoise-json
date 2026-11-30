@@ -15,9 +15,44 @@
   },
   "elementId": "item113",
   "href": "https://everynoise.com/artistprofile.html?id=2Mjqb4HQpRBuDjn84nOYS9",
-  "id": "2Mjqb4HQpRBuDjn84nOYS9",
+  "spotifyId": "2Mjqb4HQpRBuDjn84nOYS9",
+  "itunesId": null,
   "genres": [
-    "indiegaragerock",
-    "westernmassindie"
+    {
+      "genreName": "indie garage rock",
+      "positioning": {
+        "top": 8911,
+        "left": 441
+      },
+      "style": {
+        "color": "#ad7d54",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8c4047647921978ec531d7ef11b53b2a67081bc5",
+        "title": "e.g. Jurassic Shark \"Maybe\"",
+        "trackId": "61sHYSKJSyndNCLtmtRcv3"
+      },
+      "elementId": "item609",
+      "href": "https://everynoise.com/engenremap-indiegaragerock.html"
+    },
+    {
+      "genreName": "western mass indie",
+      "positioning": {
+        "top": 11994,
+        "left": 481
+      },
+      "style": {
+        "color": "#9a8134",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b0fa67441e34d8b45474609aa4c334737a0be4ba",
+        "title": "e.g. Sebadoh \"Skull - Remastered\"",
+        "trackId": "56Q8GaEPssuYI7VyqxPzxh"
+      },
+      "elementId": "item3416",
+      "href": "https://everynoise.com/engenremap-westernmassindie.html"
+    }
   ]
 }

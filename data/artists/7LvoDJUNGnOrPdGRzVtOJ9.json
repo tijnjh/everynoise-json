@@ -15,12 +15,98 @@
   },
   "elementId": "item162",
   "href": "https://everynoise.com/artistprofile.html?id=7LvoDJUNGnOrPdGRzVtOJ9",
-  "id": "7LvoDJUNGnOrPdGRzVtOJ9",
+  "spotifyId": "7LvoDJUNGnOrPdGRzVtOJ9",
+  "itunesId": null,
   "genres": [
-    "rap",
-    "trap",
-    "alternativerb",
-    "lgbtqhiphop",
-    "nycrap"
+    {
+      "genreName": "rap",
+      "positioning": {
+        "top": 5866,
+        "left": 1068
+      },
+      "style": {
+        "color": "#a78a03",
+        "fontSize": "144%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6a8b8a604866070283a65bc021cb51330555e9c7",
+        "title": "e.g. Gucci Mane \"Wake Up in the Sky\"",
+        "trackId": "2G1tXoGBaEMJ7FKGnkf6ud"
+      },
+      "elementId": "item2",
+      "href": "https://everynoise.com/engenremap-rap.html"
+    },
+    {
+      "genreName": "trap",
+      "positioning": {
+        "top": 5478,
+        "left": 1064
+      },
+      "style": {
+        "color": "#a38f02",
+        "fontSize": "124%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1e15f2d4ac12c4f851604da51d13eccc5db47cef",
+        "title": "e.g. Rich Homie Quan \"Flex (Ooh, Ooh, Ooh)\"",
+        "trackId": "4T0ScSPdQKmGvruK7pavNP"
+      },
+      "elementId": "item17",
+      "href": "https://everynoise.com/engenremap-trap.html"
+    },
+    {
+      "genreName": "alternative r&b",
+      "positioning": {
+        "top": 10520,
+        "left": 967
+      },
+      "style": {
+        "color": "#938e0f",
+        "fontSize": "111%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/46d659581011d901f8cd9a0870c6e3d46a39e603",
+        "title": "e.g. Mereba \"Sandstorm (feat. JID)\"",
+        "trackId": "1NlWBpNYAnFT7gMGyC0Y1M"
+      },
+      "elementId": "item115",
+      "href": "https://everynoise.com/engenremap-alternativerb.html"
+    },
+    {
+      "genreName": "lgbtq+ hip hop",
+      "positioning": {
+        "top": 5493,
+        "left": 1021
+      },
+      "style": {
+        "color": "#aa8414",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e1ca895f1408a9befc30d18f4cefe2ed19163ecb",
+        "title": "e.g. Mykki Blanco \"French Lessons\"",
+        "trackId": "7kivbAAHjxCOnBtkQzRO8p"
+      },
+      "elementId": "item199",
+      "href": "https://everynoise.com/engenremap-lgbtqhiphop.html"
+    },
+    {
+      "genreName": "nyc rap",
+      "positioning": {
+        "top": 11553,
+        "left": 1051
+      },
+      "style": {
+        "color": "#ab8405",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6b2c4703cb27147a036b7e0acae9f3d0116e8a47",
+        "title": "e.g. Don Q \"Don't Get Me Started\"",
+        "trackId": "1aK44dZdk5o1vSpC2uINMN"
+      },
+      "elementId": "item329",
+      "href": "https://everynoise.com/engenremap-nycrap.html"
+    }
   ]
 }

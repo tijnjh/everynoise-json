@@ -15,9 +15,44 @@
   },
   "elementId": "item61",
   "href": "https://everynoise.com/artistprofile.html?id=16rfiZrUbpoIJKqvJjbOk1",
-  "id": "16rfiZrUbpoIJKqvJjbOk1",
+  "spotifyId": "16rfiZrUbpoIJKqvJjbOk1",
+  "itunesId": null,
   "genres": [
-    "germanindie",
-    "neueneuedeutschewelle"
+    {
+      "genreName": "german indie",
+      "positioning": {
+        "top": 8087,
+        "left": 703
+      },
+      "style": {
+        "color": "#9a8627",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/eae3ed34d540ce647c238fda91453a714c1ad8db",
+        "title": "e.g. Gisbert Zu Knyphausen \"Dreh dich nicht um\"",
+        "trackId": "2c9NNuOGFS3L9QOs0RdB9M"
+      },
+      "elementId": "item955",
+      "href": "https://everynoise.com/engenremap-germanindie.html"
+    },
+    {
+      "genreName": "neue neue deutsche welle",
+      "positioning": {
+        "top": 4571,
+        "left": 786
+      },
+      "style": {
+        "color": "#a08e44",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6d9a7f80bbb019a91e92c42c3ac07fa8f7f6824b",
+        "title": "e.g. Miese Mau \"Teufel\"",
+        "trackId": "4RLxtMWIu6mUaMSZXA9Z4b"
+      },
+      "elementId": "item1261",
+      "href": "https://everynoise.com/engenremap-neueneuedeutschewelle.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item1",
   "href": "https://everynoise.com/artistprofile.html?id=47mIJdHORyRerp4os813jD",
-  "id": "47mIJdHORyRerp4os813jD",
+  "spotifyId": "47mIJdHORyRerp4os813jD",
+  "itunesId": null,
   "genres": [
-    "videogamemusic",
-    "speedrun"
+    {
+      "genreName": "video game music",
+      "positioning": {
+        "top": 12423,
+        "left": 272
+      },
+      "style": {
+        "color": "#5f91c7",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2ee4bde1aba818882e17f66eab4f158b463faaff",
+        "title": "e.g. Inon Zur \"Fallout 4 Main Theme\"",
+        "trackId": "11wKe8bZjcb3npZX6aAcXi"
+      },
+      "elementId": "item410",
+      "href": "https://everynoise.com/engenremap-videogamemusic.html"
+    },
+    {
+      "genreName": "speedrun",
+      "positioning": {
+        "top": 5658,
+        "left": 753
+      },
+      "style": {
+        "color": "#9091b2",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/64753310177f18df3b4b8cf0ffa4e74773ca28a2",
+        "title": "e.g. KaixoMusic \"Pyrolysis - Original Mix\"",
+        "trackId": "6YJ0sUnBsVpoPw0uSjXJVY"
+      },
+      "elementId": "item676",
+      "href": "https://everynoise.com/engenremap-speedrun.html"
+    }
   ]
 }

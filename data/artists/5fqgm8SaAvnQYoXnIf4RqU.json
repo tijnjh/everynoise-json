@@ -15,9 +15,44 @@
   },
   "elementId": "item5",
   "href": "https://everynoise.com/artistprofile.html?id=5fqgm8SaAvnQYoXnIf4RqU",
-  "id": "5fqgm8SaAvnQYoXnIf4RqU",
+  "spotifyId": "5fqgm8SaAvnQYoXnIf4RqU",
+  "itunesId": 5318517,
   "genres": [
-    "gregoriandance",
-    "vocaltrance"
+    {
+      "genreName": "gregorian dance",
+      "positioning": {
+        "top": 6604,
+        "left": 460
+      },
+      "style": {
+        "color": "#929063",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8d0f01fd6d9a32c44b652d883086bc7ac6cc08eb",
+        "title": "e.g. Gregorian Choir \"Feel\"",
+        "trackId": "4KS994u9G7pJxRANm38QUW"
+      },
+      "elementId": "item1773",
+      "href": "https://everynoise.com/engenremap-gregoriandance.html"
+    },
+    {
+      "genreName": "vocal trance",
+      "positioning": {
+        "top": 2438,
+        "left": 578
+      },
+      "style": {
+        "color": "#c78046",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8dc711edb2d97702b53eb6bbda6dd7036c5c4732",
+        "title": "e.g. Neev Kennedy \"One Step Behind - Gal Abutbul Radio Edit\"",
+        "trackId": "0PVk5LbYbKTbgGkyub3zCv"
+      },
+      "elementId": "item3256",
+      "href": "https://everynoise.com/engenremap-vocaltrance.html"
+    }
   ]
 }

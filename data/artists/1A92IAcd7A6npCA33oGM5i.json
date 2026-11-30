@@ -15,9 +15,44 @@
   },
   "elementId": "item3",
   "href": "https://everynoise.com/artistprofile.html?id=1A92IAcd7A6npCA33oGM5i",
-  "id": "1A92IAcd7A6npCA33oGM5i",
+  "spotifyId": "1A92IAcd7A6npCA33oGM5i",
+  "itunesId": 396562,
   "genres": [
-    "celticrock",
-    "scottishrock"
+    {
+      "genreName": "celtic rock",
+      "positioning": {
+        "top": 10956,
+        "left": 439
+      },
+      "style": {
+        "color": "#a1811d",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ac2998ec85cf529f6ae6af384b756f92c9a4dbdc",
+        "title": "e.g. Young Dubliners \"Foggy Dew\"",
+        "trackId": "3P5xGbdRQxsCOAcrz9B6GN"
+      },
+      "elementId": "item592",
+      "href": "https://everynoise.com/engenremap-celticrock.html"
+    },
+    {
+      "genreName": "scottish rock",
+      "positioning": {
+        "top": 7878,
+        "left": 406
+      },
+      "style": {
+        "color": "#ae7a25",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4c4e9445462a39692536aa21df72daef1d0a71d4",
+        "title": "e.g. Frightened Rabbit \"The Woodpile\"",
+        "trackId": "5Zt5q2j5OEdcR3HtwxivZQ"
+      },
+      "elementId": "item711",
+      "href": "https://everynoise.com/engenremap-scottishrock.html"
+    }
   ]
 }

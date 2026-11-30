@@ -15,9 +15,44 @@
   },
   "elementId": "item55",
   "href": "https://everynoise.com/artistprofile.html?id=3WFMMQ1fyhtNWADfkMwhTn",
-  "id": "3WFMMQ1fyhtNWADfkMwhTn",
+  "spotifyId": "3WFMMQ1fyhtNWADfkMwhTn",
+  "itunesId": null,
   "genres": [
-    "soulfulhouse",
-    "deepfunkhouse"
+    {
+      "genreName": "soulful house",
+      "positioning": {
+        "top": 994,
+        "left": 1258
+      },
+      "style": {
+        "color": "#b68678",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3fa4f959782b2873d3b559520f88293c467e0792",
+        "title": "e.g. Reelsoul \"It Seems To Hang On - Groove N' Soul Classic Radio Mix\"",
+        "trackId": "2tW3WYEKQ9RHeNmX2f6P6H"
+      },
+      "elementId": "item2820",
+      "href": "https://everynoise.com/engenremap-soulfulhouse.html"
+    },
+    {
+      "genreName": "deep funk house",
+      "positioning": {
+        "top": 424,
+        "left": 1389
+      },
+      "style": {
+        "color": "#bc82a5",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/718ca9d68f75abf2b8c4bf454c903a59a0703820",
+        "title": "e.g. Stacy Kidd \"Music For You - MF\"",
+        "trackId": "4ysf1sA54FlCE6StBWFVGn"
+      },
+      "elementId": "item4421",
+      "href": "https://everynoise.com/engenremap-deepfunkhouse.html"
+    }
   ]
 }

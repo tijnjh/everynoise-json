@@ -15,9 +15,44 @@
   },
   "elementId": "item25",
   "href": "https://everynoise.com/artistprofile.html?id=0xIrZp36YYSHSm5J5BKKW4",
-  "id": "0xIrZp36YYSHSm5J5BKKW4",
+  "spotifyId": "0xIrZp36YYSHSm5J5BKKW4",
+  "itunesId": null,
   "genres": [
-    "progressivetrancehouse",
-    "glittertrance"
+    {
+      "genreName": "progressive trance house",
+      "positioning": {
+        "top": 1430,
+        "left": 1041
+      },
+      "style": {
+        "color": "#b48fb1",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/45abcadc7ba8c3bd37ef07ae5d22410005ce4e3d",
+        "title": "e.g. Jacob Henry \"Hopeful Romantic - Johan Vilborg Remix\"",
+        "trackId": "0cJRPQtwOAnZqLNx5MhuvI"
+      },
+      "elementId": "item2558",
+      "href": "https://everynoise.com/engenremap-progressivetrancehouse.html"
+    },
+    {
+      "genreName": "glitter trance",
+      "positioning": {
+        "top": 1300,
+        "left": 927
+      },
+      "style": {
+        "color": "#bd89bd",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b3f79d1a6ddf9c0ca77e8a1440a4de6d2c643dc3",
+        "title": "e.g. Blugazer \"Yhi's Whisper\"",
+        "trackId": "4b5jlFq01tQcWGA4UjgPbH"
+      },
+      "elementId": "item5694",
+      "href": "https://everynoise.com/engenremap-glittertrance.html"
+    }
   ]
 }

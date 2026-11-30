@@ -15,9 +15,44 @@
   },
   "elementId": "item142",
   "href": "https://everynoise.com/artistprofile.html?id=2bdmbVusUFYCIpNCpaZNsg",
-  "id": "2bdmbVusUFYCIpNCpaZNsg",
+  "spotifyId": "2bdmbVusUFYCIpNCpaZNsg",
+  "itunesId": null,
   "genres": [
-    "emorap",
-    "lofichill"
+    {
+      "genreName": "emo rap",
+      "positioning": {
+        "top": 6791,
+        "left": 758
+      },
+      "style": {
+        "color": "#909711",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7dfde7160ac2845663372b1da8fbf744326ef2fb",
+        "title": "e.g. 93FEETOFSMOKE \"TOOTHPASTE - DEDLINE PHONK REMIX\"",
+        "trackId": "6RZBBle1IHtR2TGIHRRhCI"
+      },
+      "elementId": "item195",
+      "href": "https://everynoise.com/engenremap-emorap.html"
+    },
+    {
+      "genreName": "lo-fi chill",
+      "positioning": {
+        "top": 11304,
+        "left": 917
+      },
+      "style": {
+        "color": "#619f44",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e2fc6b80c86db8b965d833f133f549727024255b",
+        "title": "e.g. Monty Datta \"Can't Love Myself\"",
+        "trackId": "0MO1qNhm8aRZchi8CJlIRo"
+      },
+      "elementId": "item825",
+      "href": "https://everynoise.com/engenremap-lofichill.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item56",
   "href": "https://everynoise.com/artistprofile.html?id=7IuSnbAPEySACDDYEKdBcn",
-  "id": "7IuSnbAPEySACDDYEKdBcn",
+  "spotifyId": "7IuSnbAPEySACDDYEKdBcn",
+  "itunesId": null,
   "genres": [
-    "christmasinstrumental",
-    "christmasproduct"
+    {
+      "genreName": "christmas instrumental",
+      "positioning": {
+        "top": 17266,
+        "left": 864
+      },
+      "style": {
+        "color": "#35acc9",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/51b419ebac1665b378c7fe2cf0812246d253cedc",
+        "title": "e.g. John Bladh \"See Amidst The Winter's Snow\"",
+        "trackId": "3JWJdn9hTC9IumZx6bUoQM"
+      },
+      "elementId": "item2297",
+      "href": "https://everynoise.com/engenremap-christmasinstrumental.html"
+    },
+    {
+      "genreName": "christmas product",
+      "positioning": {
+        "top": 14996,
+        "left": 692
+      },
+      "style": {
+        "color": "#45a388",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/392abcb5ea38615b0b57973651f70ddd7cdaf38d",
+        "title": "e.g. Holiday Guitar \"Away in a Manger\"",
+        "trackId": "1A4J7RKNdJaIelW5wKTNAi"
+      },
+      "elementId": "item3697",
+      "href": "https://everynoise.com/engenremap-christmasproduct.html"
+    }
   ]
 }

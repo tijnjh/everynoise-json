@@ -15,10 +15,62 @@
   },
   "elementId": "item45",
   "href": "https://everynoise.com/artistprofile.html?id=3mP1HcptHbbD816LLKLVTP",
-  "id": "3mP1HcptHbbD816LLKLVTP",
+  "spotifyId": "3mP1HcptHbbD816LLKLVTP",
+  "itunesId": null,
   "genres": [
-    "womensmusic",
-    "michiganindie",
-    "queercountry"
+    {
+      "genreName": "women's music",
+      "positioning": {
+        "top": 14478,
+        "left": 802
+      },
+      "style": {
+        "color": "#669507",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c163660874d25898b21f123b880a6314232c96d9",
+        "title": "e.g. Catie Curtis \"Patience\"",
+        "trackId": "3uE5hOz6EHFu6SkrpMVfSY"
+      },
+      "elementId": "item1021",
+      "href": "https://everynoise.com/engenremap-womensmusic.html"
+    },
+    {
+      "genreName": "michigan indie",
+      "positioning": {
+        "top": 12860,
+        "left": 559
+      },
+      "style": {
+        "color": "#8a8722",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/28c15c65f22c540e077b62608757c490cf85f56c",
+        "title": "e.g. May Erlewine \"Days Go By\"",
+        "trackId": "5NgXLG5PSZ3ANr25I6cDJu"
+      },
+      "elementId": "item2308",
+      "href": "https://everynoise.com/engenremap-michiganindie.html"
+    },
+    {
+      "genreName": "queer country",
+      "positioning": {
+        "top": 13404,
+        "left": 581
+      },
+      "style": {
+        "color": "#78940a",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/24be79cfcba71cdd134c220b40ae4fb9bfb1d5eb",
+        "title": "e.g. Paisley Fields \"Ride Me Cowboy\"",
+        "trackId": "3TdwOxeKcl7yhvTas8mqiB"
+      },
+      "elementId": "item2769",
+      "href": "https://everynoise.com/engenremap-queercountry.html"
+    }
   ]
 }

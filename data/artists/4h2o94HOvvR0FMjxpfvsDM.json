@@ -15,10 +15,62 @@
   },
   "elementId": "item52",
   "href": "https://everynoise.com/artistprofile.html?id=4h2o94HOvvR0FMjxpfvsDM",
-  "id": "4h2o94HOvvR0FMjxpfvsDM",
+  "spotifyId": "4h2o94HOvvR0FMjxpfvsDM",
+  "itunesId": null,
   "genres": [
-    "neworleansjazz",
-    "dixieland",
-    "jazztrombone"
+    {
+      "genreName": "new orleans jazz",
+      "positioning": {
+        "top": 19433,
+        "left": 1002
+      },
+      "style": {
+        "color": "#5a8472",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/09c87fc7d722f72143f38c6e9cb85bd4d8c678b2",
+        "title": "e.g. Kid Ory \"The Bucket's Got a Hole in It\"",
+        "trackId": "6ZRsVuvtvim8tY5H3gWBxG"
+      },
+      "elementId": "item1329",
+      "href": "https://everynoise.com/engenremap-neworleansjazz.html"
+    },
+    {
+      "genreName": "dixieland",
+      "positioning": {
+        "top": 19521,
+        "left": 1028
+      },
+      "style": {
+        "color": "#5d8077",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/86e25b67bdabc01583ad4fd2f5797c07c2a4a615",
+        "title": "e.g. King Oliver \"Speakeasy Blues\"",
+        "trackId": "1mWA7EZ5MEVD7GJg57wPpB"
+      },
+      "elementId": "item1331",
+      "href": "https://everynoise.com/engenremap-dixieland.html"
+    },
+    {
+      "genreName": "jazz trombone",
+      "positioning": {
+        "top": 19428,
+        "left": 858
+      },
+      "style": {
+        "color": "#568470",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/685ddc9feeb44ba686a56e8293dd4851368ff39b",
+        "title": "e.g. Frank Rosolino \"Autumn Leaves\"",
+        "trackId": "2Es56C4pQg3pDyVoh6Ujkq"
+      },
+      "elementId": "item2708",
+      "href": "https://everynoise.com/engenremap-jazztrombone.html"
+    }
   ]
 }

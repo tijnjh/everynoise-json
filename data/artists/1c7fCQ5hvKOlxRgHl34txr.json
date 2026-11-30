@@ -15,9 +15,44 @@
   },
   "elementId": "item68",
   "href": "https://everynoise.com/artistprofile.html?id=1c7fCQ5hvKOlxRgHl34txr",
-  "id": "1c7fCQ5hvKOlxRgHl34txr",
+  "spotifyId": "1c7fCQ5hvKOlxRgHl34txr",
+  "itunesId": null,
   "genres": [
-    "hamburgindie",
-    "germanpostrock"
+    {
+      "genreName": "hamburg indie",
+      "positioning": {
+        "top": 8087,
+        "left": 551
+      },
+      "style": {
+        "color": "#a3841b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/04de8dd2466e26d25dab8ead76585ed9ee0a9159",
+        "title": "e.g. Olli Schulz \"Einfach so\"",
+        "trackId": "4PcfTdEYAgoxrOw230Jq9C"
+      },
+      "elementId": "item3358",
+      "href": "https://everynoise.com/engenremap-hamburgindie.html"
+    },
+    {
+      "genreName": "german post-rock",
+      "positioning": {
+        "top": 8236,
+        "left": 420
+      },
+      "style": {
+        "color": "#938cc4",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4179fed75360dc5468ec05f0bd81e85015462da2",
+        "title": "e.g. Glasgow Coma Scale \"Venice Calling\"",
+        "trackId": "4t8TA1QtdFjkNlKZiL76ir"
+      },
+      "elementId": "item5108",
+      "href": "https://everynoise.com/engenremap-germanpostrock.html"
+    }
   ]
 }

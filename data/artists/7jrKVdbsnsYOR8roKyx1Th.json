@@ -15,9 +15,44 @@
   },
   "elementId": "item45",
   "href": "https://everynoise.com/artistprofile.html?id=7jrKVdbsnsYOR8roKyx1Th",
-  "id": "7jrKVdbsnsYOR8roKyx1Th",
+  "spotifyId": "7jrKVdbsnsYOR8roKyx1Th",
+  "itunesId": null,
   "genres": [
-    "chicagoindie",
-    "indiepunk"
+    {
+      "genreName": "chicago indie",
+      "positioning": {
+        "top": 11527,
+        "left": 517
+      },
+      "style": {
+        "color": "#9a8135",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/997436e511c40119ff2c16659261d576dfcb6e62",
+        "title": "e.g. Wilco \"Jesus, Etc. - 2022 Remaster\"",
+        "trackId": "5JuYLzlxsSewBjO4v9a04U"
+      },
+      "elementId": "item801",
+      "href": "https://everynoise.com/engenremap-chicagoindie.html"
+    },
+    {
+      "genreName": "indie punk",
+      "positioning": {
+        "top": 9315,
+        "left": 281
+      },
+      "style": {
+        "color": "#c36739",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7dd73cf655791f14da87e5ef35c6c3b1bb61603b",
+        "title": "e.g. Swearin' \"Grow into a Ghost\"",
+        "trackId": "6N9fpsLzS5isZUBzgwEQyQ"
+      },
+      "elementId": "item1189",
+      "href": "https://everynoise.com/engenremap-indiepunk.html"
+    }
   ]
 }

@@ -15,10 +15,62 @@
   },
   "elementId": "item123",
   "href": "https://everynoise.com/artistprofile.html?id=2FZLOlw11Ta6hcSK6a7FPU",
-  "id": "2FZLOlw11Ta6hcSK6a7FPU",
+  "spotifyId": "2FZLOlw11Ta6hcSK6a7FPU",
+  "itunesId": 269995181,
   "genres": [
-    "alternativecountry",
-    "southernamericana",
-    "rootsamericana"
+    {
+      "genreName": "alternative country",
+      "positioning": {
+        "top": 13454,
+        "left": 542
+      },
+      "style": {
+        "color": "#818d1a",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/262e8c745ee4b8296c04c197e56b43c7c1761847",
+        "title": "e.g. The Bottle Rockets \"Indianapolis\"",
+        "trackId": "4dCFpIPmSWi2fDQvcdp9dK"
+      },
+      "elementId": "item810",
+      "href": "https://everynoise.com/engenremap-alternativecountry.html"
+    },
+    {
+      "genreName": "southern americana",
+      "positioning": {
+        "top": 12770,
+        "left": 549
+      },
+      "style": {
+        "color": "#858f0c",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/076ae974fe925b68bf1d01ddf7025c8e462f50d1",
+        "title": "e.g. Arlo McKinley \"This Damn Town\"",
+        "trackId": "2B6bCiyST8M1RmixvRmXqr"
+      },
+      "elementId": "item1656",
+      "href": "https://everynoise.com/engenremap-southernamericana.html"
+    },
+    {
+      "genreName": "roots americana",
+      "positioning": {
+        "top": 11144,
+        "left": 604
+      },
+      "style": {
+        "color": "#908d08",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5a9729c682c4329472d9f4d326bfd82d5fa4c3c3",
+        "title": "e.g. Jeremy Pinnell \"Ballad of 1892\"",
+        "trackId": "0hMQ7O4h9m3C3GJfXHRvAl"
+      },
+      "elementId": "item1933",
+      "href": "https://everynoise.com/engenremap-rootsamericana.html"
+    }
   ]
 }

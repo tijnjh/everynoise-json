@@ -15,10 +15,62 @@
   },
   "elementId": "item91",
   "href": "https://everynoise.com/artistprofile.html?id=67bE9AqELmkZbdgnhU5621",
-  "id": "67bE9AqELmkZbdgnhU5621",
+  "spotifyId": "67bE9AqELmkZbdgnhU5621",
+  "itunesId": null,
   "genres": [
-    "oldschoolthrash",
-    "euskalrock",
-    "euskalmetal"
+    {
+      "genreName": "old school thrash",
+      "positioning": {
+        "top": 10048,
+        "left": 238
+      },
+      "style": {
+        "color": "#e4443e",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a0c497784123f075a8a9997aa5d19d5008fa5e97",
+        "title": "e.g. Sadus \"Certain Death\"",
+        "trackId": "6K6bdBIpKj3pL0IrA4b1Kt"
+      },
+      "elementId": "item312",
+      "href": "https://everynoise.com/engenremap-oldschoolthrash.html"
+    },
+    {
+      "genreName": "euskal rock",
+      "positioning": {
+        "top": 8346,
+        "left": 512
+      },
+      "style": {
+        "color": "#b37913",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b7a56a3f4594f5e301771a160eb17f1e3cb1e80f",
+        "title": "e.g. EH Sukarra \"Aspaldiko loreak\"",
+        "trackId": "4eOmK9BReSB6edyjWvasPS"
+      },
+      "elementId": "item2145",
+      "href": "https://everynoise.com/engenremap-euskalrock.html"
+    },
+    {
+      "genreName": "euskal metal",
+      "positioning": {
+        "top": 5815,
+        "left": 281
+      },
+      "style": {
+        "color": "#db5937",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/12acf28972eac2156ad2c523fb1095f0fdffd2ac",
+        "title": "e.g. Latzen \"Laztana\"",
+        "trackId": "6bur0inOa0RL5QDB8ltS6L"
+      },
+      "elementId": "item4498",
+      "href": "https://everynoise.com/engenremap-euskalmetal.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item32",
   "href": "https://everynoise.com/artistprofile.html?id=0cuIIYEWDS7V1iBl65NtL6",
-  "id": "0cuIIYEWDS7V1iBl65NtL6",
+  "spotifyId": "0cuIIYEWDS7V1iBl65NtL6",
+  "itunesId": null,
   "genres": [
-    "bedroompop",
-    "aestheticrap"
+    {
+      "genreName": "bedroom pop",
+      "positioning": {
+        "top": 9805,
+        "left": 716
+      },
+      "style": {
+        "color": "#809424",
+        "fontSize": "112%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8b7ebeab31351c105a4136630edc77238cfb2959",
+        "title": "e.g. Jakob \"You Might Be Sleeping\"",
+        "trackId": "2KvbRojbZGMsWr1Nuj5n2f"
+      },
+      "elementId": "item101",
+      "href": "https://everynoise.com/engenremap-bedroompop.html"
+    },
+    {
+      "genreName": "aesthetic rap",
+      "positioning": {
+        "top": 5088,
+        "left": 1011
+      },
+      "style": {
+        "color": "#919610",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3a84cf7f0af712b08271570139902232de3a018f",
+        "title": "e.g. Pay4n \"nobody on my line (solo)\"",
+        "trackId": "3DNCVTLoayr41yoZqWIxOI"
+      },
+      "elementId": "item361",
+      "href": "https://everynoise.com/engenremap-aestheticrap.html"
+    }
   ]
 }

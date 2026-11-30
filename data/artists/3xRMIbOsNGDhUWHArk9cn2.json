@@ -15,9 +15,44 @@
   },
   "elementId": "item86",
   "href": "https://everynoise.com/artistprofile.html?id=3xRMIbOsNGDhUWHArk9cn2",
-  "id": "3xRMIbOsNGDhUWHArk9cn2",
+  "spotifyId": "3xRMIbOsNGDhUWHArk9cn2",
+  "itunesId": null,
   "genres": [
-    "kavkaz",
-    "metalcatarinense"
+    {
+      "genreName": "kavkaz",
+      "positioning": {
+        "top": 4160,
+        "left": 905
+      },
+      "style": {
+        "color": "#c48009",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b174a6ce5bab7cabc95da303903b433f322612a3",
+        "title": "e.g. Азамат Пхешхов \"Роза\"",
+        "trackId": "4Go2WIMeY06Ri6NcB9Xkyt"
+      },
+      "elementId": "item1679",
+      "href": "https://everynoise.com/engenremap-kavkaz.html"
+    },
+    {
+      "genreName": "metal catarinense",
+      "positioning": {
+        "top": 7371,
+        "left": 218
+      },
+      "style": {
+        "color": "#de4e56",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7aa1b5fb1fc6e938b1108678f081979ec3c4bcaa",
+        "title": "e.g. As the Palaces Burn \"Obbey\"",
+        "trackId": "23NdDx78GBfVLAsAt9ZiKp"
+      },
+      "elementId": "item6072",
+      "href": "https://everynoise.com/engenremap-metalcatarinense.html"
+    }
   ]
 }

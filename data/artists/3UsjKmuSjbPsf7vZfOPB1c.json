@@ -15,9 +15,44 @@
   },
   "elementId": "item51",
   "href": "https://everynoise.com/artistprofile.html?id=3UsjKmuSjbPsf7vZfOPB1c",
-  "id": "3UsjKmuSjbPsf7vZfOPB1c",
+  "spotifyId": "3UsjKmuSjbPsf7vZfOPB1c",
+  "itunesId": null,
   "genres": [
-    "contemporaryclassicalpiano",
-    "austrianclassicalpiano"
+    {
+      "genreName": "contemporary classical piano",
+      "positioning": {
+        "top": 21376,
+        "left": 581
+      },
+      "style": {
+        "color": "#1b9db6",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4d09cb0ff1f2d0982290b64883df3fb4de15b8bf",
+        "title": "e.g. Nicolas Hodges \"Adams: Hallelujah Junction: 1st Movement\"",
+        "trackId": "4A1VmZQ2rdCS07En1TLDNb"
+      },
+      "elementId": "item5206",
+      "href": "https://everynoise.com/engenremap-contemporaryclassicalpiano.html"
+    },
+    {
+      "genreName": "austrian classical piano",
+      "positioning": {
+        "top": 22350,
+        "left": 571
+      },
+      "style": {
+        "color": "#20a2cb",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/31d36178770bbf91924d0ce1215c8294c3ffd628",
+        "title": "e.g. Alfred Brendel \"Fantasia in D Minor, K. 397\"",
+        "trackId": "7IHEJdJhju1F2rhIiwgawx"
+      },
+      "elementId": "item5993",
+      "href": "https://everynoise.com/engenremap-austrianclassicalpiano.html"
+    }
   ]
 }

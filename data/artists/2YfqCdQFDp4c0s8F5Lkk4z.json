@@ -15,10 +15,62 @@
   },
   "elementId": "item10",
   "href": "https://everynoise.com/artistprofile.html?id=2YfqCdQFDp4c0s8F5Lkk4z",
-  "id": "2YfqCdQFDp4c0s8F5Lkk4z",
+  "spotifyId": "2YfqCdQFDp4c0s8F5Lkk4z",
+  "itunesId": 403546020,
   "genres": [
-    "soundart",
-    "mandible",
-    "freeimprovisation"
+    {
+      "genreName": "sound art",
+      "positioning": {
+        "top": 16803,
+        "left": 220
+      },
+      "style": {
+        "color": "#5078b5",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/de9033c13238bb254902a6ef5e0f170b65f74c03",
+        "title": "e.g. William Basinski \"Melancholia II\"",
+        "trackId": "243SYVzBHECQf3paZxeHGd"
+      },
+      "elementId": "item3400",
+      "href": "https://everynoise.com/engenremap-soundart.html"
+    },
+    {
+      "genreName": "mandible",
+      "positioning": {
+        "top": 12480,
+        "left": 364
+      },
+      "style": {
+        "color": "#7286b8",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bec82e8a5fa34ffa262939d6701ae2190c5e1bfd",
+        "title": "e.g. Vladislav Delay \"Untitled Track\"",
+        "trackId": "4iLR3VSwca22jEErOGC9rT"
+      },
+      "elementId": "item3846",
+      "href": "https://everynoise.com/engenremap-mandible.html"
+    },
+    {
+      "genreName": "free improvisation",
+      "positioning": {
+        "top": 18130,
+        "left": 586
+      },
+      "style": {
+        "color": "#5b837d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3424fe0a23cdc4e4cdd5786cfb3b7fb8436245b2",
+        "title": "e.g. Fred Frith \"Barn Dance\"",
+        "trackId": "0RzR7PJ8CPFt3RxI1UUQFM"
+      },
+      "elementId": "item5117",
+      "href": "https://everynoise.com/engenremap-freeimprovisation.html"
+    }
   ]
 }

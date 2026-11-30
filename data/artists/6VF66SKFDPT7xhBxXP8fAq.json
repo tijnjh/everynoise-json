@@ -15,9 +15,44 @@
   },
   "elementId": "item191",
   "href": "https://everynoise.com/artistprofile.html?id=6VF66SKFDPT7xhBxXP8fAq",
-  "id": "6VF66SKFDPT7xhBxXP8fAq",
+  "spotifyId": "6VF66SKFDPT7xhBxXP8fAq",
+  "itunesId": null,
   "genres": [
-    "metropopolis",
-    "atlantaindie"
+    {
+      "genreName": "metropopolis",
+      "positioning": {
+        "top": 5410,
+        "left": 535
+      },
+      "style": {
+        "color": "#a78926",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/60c0795cc706877dc802903376c2d3a2ac370644",
+        "title": "e.g. MS MR \"Hurricane\"",
+        "trackId": "4YLrDf8qrpEfGo8Btndj08"
+      },
+      "elementId": "item147",
+      "href": "https://everynoise.com/engenremap-metropopolis.html"
+    },
+    {
+      "genreName": "atlanta indie",
+      "positioning": {
+        "top": 9737,
+        "left": 414
+      },
+      "style": {
+        "color": "#ac7a3e",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/96f110577b459779801d046613d56b1953153e8a",
+        "title": "e.g. Omni \"Wire\"",
+        "trackId": "0FGiC5vLsqueDtRtuzXCWN"
+      },
+      "elementId": "item1170",
+      "href": "https://everynoise.com/engenremap-atlantaindie.html"
+    }
   ]
 }

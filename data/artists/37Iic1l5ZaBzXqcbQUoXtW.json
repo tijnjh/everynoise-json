@@ -15,10 +15,62 @@
   },
   "elementId": "item139",
   "href": "https://everynoise.com/artistprofile.html?id=37Iic1l5ZaBzXqcbQUoXtW",
-  "id": "37Iic1l5ZaBzXqcbQUoXtW",
+  "spotifyId": "37Iic1l5ZaBzXqcbQUoXtW",
+  "itunesId": null,
   "genres": [
-    "neosynthpop",
-    "albuquerqueindie",
-    "christiandance"
+    {
+      "genreName": "neo-synthpop",
+      "positioning": {
+        "top": 2718,
+        "left": 734
+      },
+      "style": {
+        "color": "#b68447",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/551fa43f4dc5cf78435eb1ed2de49faa2bb1398e",
+        "title": "e.g. Rupesh Cartel \"Embers\"",
+        "trackId": "3pzeBXcv4FNQfVnnPbsTh9"
+      },
+      "elementId": "item241",
+      "href": "https://everynoise.com/engenremap-neosynthpop.html"
+    },
+    {
+      "genreName": "albuquerque indie",
+      "positioning": {
+        "top": 9561,
+        "left": 621
+      },
+      "style": {
+        "color": "#92852f",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fe6304a496f32bcbe6f80974abd4cd6df52caffc",
+        "title": "e.g. The Shins \"New Slang - 2021 Remaster\"",
+        "trackId": "0NslHuacjxQYfUTOW3HCIV"
+      },
+      "elementId": "item1930",
+      "href": "https://everynoise.com/engenremap-albuquerqueindie.html"
+    },
+    {
+      "genreName": "christian dance",
+      "positioning": {
+        "top": 2249,
+        "left": 774
+      },
+      "style": {
+        "color": "#bd815f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/38b1fa316b5fcf5ec83ffdf4c68e167b054e5ff3",
+        "title": "e.g. David Thulin \"Light In Me - Chris Howland Remix\"",
+        "trackId": "6h9ZvRuv1ASTdoEBG0HjlA"
+      },
+      "elementId": "item3851",
+      "href": "https://everynoise.com/engenremap-christiandance.html"
+    }
   ]
 }

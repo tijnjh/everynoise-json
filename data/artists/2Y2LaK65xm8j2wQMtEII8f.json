@@ -15,10 +15,62 @@
   },
   "elementId": "item6",
   "href": "https://everynoise.com/artistprofile.html?id=2Y2LaK65xm8j2wQMtEII8f",
-  "id": "2Y2LaK65xm8j2wQMtEII8f",
+  "spotifyId": "2Y2LaK65xm8j2wQMtEII8f",
+  "itunesId": 161165614,
   "genres": [
-    "westernsaharanfolk",
-    "gnawa",
-    "algerianfolk"
+    {
+      "genreName": "western saharan folk",
+      "positioning": {
+        "top": 14625,
+        "left": 870
+      },
+      "style": {
+        "color": "#898d2e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3b44277764dac89ba90b785a572fa8128d5fac7f",
+        "title": "e.g. Mariem Hassan \"Arrabi al Arabe\"",
+        "trackId": "4anx9dy5q5vU1B0kwNRmrR"
+      },
+      "elementId": "item4358",
+      "href": "https://everynoise.com/engenremap-westernsaharanfolk.html"
+    },
+    {
+      "genreName": "gnawa",
+      "positioning": {
+        "top": 13945,
+        "left": 965
+      },
+      "style": {
+        "color": "#a5792e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c4a9d8a3b01c07624421059a62478bc0fe230d4b",
+        "title": "e.g. Maalem Said Damir & Gnawa Allstars \"Soudani Manayou\"",
+        "trackId": "2erBxmWBvqxXqQiGo4Sp8q"
+      },
+      "elementId": "item4509",
+      "href": "https://everynoise.com/engenremap-gnawa.html"
+    },
+    {
+      "genreName": "algerian folk",
+      "positioning": {
+        "top": 17680,
+        "left": 708
+      },
+      "style": {
+        "color": "#838c24",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/01980ae5f636c96cf572398dac443246acdd58dd",
+        "title": "e.g. Dahmane El Harrachi \"Bahdja beida\"",
+        "trackId": "4GB1jiCyUr6Yk0SYiBkSMW"
+      },
+      "elementId": "item4704",
+      "href": "https://everynoise.com/engenremap-algerianfolk.html"
+    }
   ]
 }

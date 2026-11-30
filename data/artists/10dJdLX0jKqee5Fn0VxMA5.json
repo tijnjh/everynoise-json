@@ -15,9 +15,44 @@
   },
   "elementId": "item42",
   "href": "https://everynoise.com/artistprofile.html?id=10dJdLX0jKqee5Fn0VxMA5",
-  "id": "10dJdLX0jKqee5Fn0VxMA5",
+  "spotifyId": "10dJdLX0jKqee5Fn0VxMA5",
+  "itunesId": 261202851,
   "genres": [
-    "balkanbrass",
-    "gypsy"
+    {
+      "genreName": "balkan brass",
+      "positioning": {
+        "top": 9282,
+        "left": 874
+      },
+      "style": {
+        "color": "#a38449",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4fb39b04fde84e534cbd1a876015d28f66277460",
+        "title": "e.g. Fanfare Ciocarlia \"Moliendo Café\"",
+        "trackId": "7eOtKm3fNAeAhAoIZmJuEY"
+      },
+      "elementId": "item2795",
+      "href": "https://everynoise.com/engenremap-balkanbrass.html"
+    },
+    {
+      "genreName": "gypsy",
+      "positioning": {
+        "top": 17709,
+        "left": 607
+      },
+      "style": {
+        "color": "#6b9762",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/036e3ab6e29610782e68d861106e1243e6eb95f6",
+        "title": "e.g. Kanizsa Csillagai \"Ahuz, mama (Listen, mother)\"",
+        "trackId": "4hdxOIPoIV98Qq5k8aA2zr"
+      },
+      "elementId": "item6031",
+      "href": "https://everynoise.com/engenremap-gypsy.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item44",
   "href": "https://everynoise.com/artistprofile.html?id=63SMaRPrZIawgJdx2zzMuD",
-  "id": "63SMaRPrZIawgJdx2zzMuD",
+  "spotifyId": "63SMaRPrZIawgJdx2zzMuD",
+  "itunesId": null,
   "genres": [
-    "musicasonorense",
-    "cumbiasonorense"
+    {
+      "genreName": "musica sonorense",
+      "positioning": {
+        "top": 13298,
+        "left": 1082
+      },
+      "style": {
+        "color": "#908e04",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/22653048b8b946bd56133f22c60c6591532a4025",
+        "title": "e.g. Ke Cura Norteña \"El Bombón - En Vivo\"",
+        "trackId": "2oEcOyE63Kti2Pd87b66kj"
+      },
+      "elementId": "item783",
+      "href": "https://everynoise.com/engenremap-musicasonorense.html"
+    },
+    {
+      "genreName": "cumbia sonorense",
+      "positioning": {
+        "top": 12685,
+        "left": 1071
+      },
+      "style": {
+        "color": "#a68909",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6a9815872075586ffb205402d8ddfade561e3578",
+        "title": "e.g. Grupo PautAzul \"La Pergola\"",
+        "trackId": "6dHS9VwI5uiikL7ndmUXy1"
+      },
+      "elementId": "item1240",
+      "href": "https://everynoise.com/engenremap-cumbiasonorense.html"
+    }
   ]
 }

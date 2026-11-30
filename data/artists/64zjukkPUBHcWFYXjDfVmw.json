@@ -15,9 +15,44 @@
   },
   "elementId": "item411",
   "href": "https://everynoise.com/artistprofile.html?id=64zjukkPUBHcWFYXjDfVmw",
-  "id": "64zjukkPUBHcWFYXjDfVmw",
+  "spotifyId": "64zjukkPUBHcWFYXjDfVmw",
+  "itunesId": null,
   "genres": [
-    "frenchhiphop",
-    "rapinde"
+    {
+      "genreName": "french hip hop",
+      "positioning": {
+        "top": 10918,
+        "left": 1073
+      },
+      "style": {
+        "color": "#ae8805",
+        "fontSize": "116%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/58d86b35819bf30c3cd3779b590511b3f672edd2",
+        "title": "e.g. Heuss L'enfoiré \"Saiyan\"",
+        "trackId": "2BvjmY4Mp5q1AHL0laetd6"
+      },
+      "elementId": "item51",
+      "href": "https://everynoise.com/engenremap-frenchhiphop.html"
+    },
+    {
+      "genreName": "rap inde",
+      "positioning": {
+        "top": 12611,
+        "left": 1045
+      },
+      "style": {
+        "color": "#ad8117",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ab6fb892b2e68211277be3730a415e4ebefc428b",
+        "title": "e.g. L'Hexaler \"Les yeux fermés - Remix\"",
+        "trackId": "2Lpc3ycduDYwjO1Pg2WWXf"
+      },
+      "elementId": "item2881",
+      "href": "https://everynoise.com/engenremap-rapinde.html"
+    }
   ]
 }

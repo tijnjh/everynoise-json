@@ -15,10 +15,62 @@
   },
   "elementId": "item104",
   "href": "https://everynoise.com/artistprofile.html?id=5AVGx9Dhw7OLeJ5at3Y19f",
-  "id": "5AVGx9Dhw7OLeJ5at3Y19f",
+  "spotifyId": "5AVGx9Dhw7OLeJ5at3Y19f",
+  "itunesId": null,
   "genres": [
-    "compositionalambient",
-    "icelandicclassical",
-    "icelandicexperimental"
+    {
+      "genreName": "compositional ambient",
+      "positioning": {
+        "top": 20317,
+        "left": 366
+      },
+      "style": {
+        "color": "#29a5be",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cdf16706e57a63373e0969bf6b1de5a0cfa47550",
+        "title": "e.g. Jóhann Jóhannsson \"A Model of the Universe\"",
+        "trackId": "5ay0cvjtVAbMLOe8gTadFh"
+      },
+      "elementId": "item314",
+      "href": "https://everynoise.com/engenremap-compositionalambient.html"
+    },
+    {
+      "genreName": "icelandic classical",
+      "positioning": {
+        "top": 20088,
+        "left": 346
+      },
+      "style": {
+        "color": "#23a3ae",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/43bc57c08fb08e8797c407bba62a5e4b6f8d0613",
+        "title": "e.g. Ólafur Arnalds \"Reminiscence\"",
+        "trackId": "7tJi6GDPUK9PgIA44dLWtn"
+      },
+      "elementId": "item1518",
+      "href": "https://everynoise.com/engenremap-icelandicclassical.html"
+    },
+    {
+      "genreName": "icelandic experimental",
+      "positioning": {
+        "top": 13959,
+        "left": 325
+      },
+      "style": {
+        "color": "#5d9476",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6042bc07a17c0acfd02294261477597eb6b2e53c",
+        "title": "e.g. Hildur Guðnadóttir \"Call Me Joker\"",
+        "trackId": "257SoE95qEweGItCB9Q5rE"
+      },
+      "elementId": "item1574",
+      "href": "https://everynoise.com/engenremap-icelandicexperimental.html"
+    }
   ]
 }

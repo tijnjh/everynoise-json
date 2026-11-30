@@ -15,9 +15,44 @@
   },
   "elementId": "item98",
   "href": "https://everynoise.com/artistprofile.html?id=3gDcp3vWFvqRy2umwJ7KtT",
-  "id": "3gDcp3vWFvqRy2umwJ7KtT",
+  "spotifyId": "3gDcp3vWFvqRy2umwJ7KtT",
+  "itunesId": null,
   "genres": [
-    "scifimetal",
-    "finnishblackmetal"
+    {
+      "genreName": "sci-fi metal",
+      "positioning": {
+        "top": 7112,
+        "left": 152
+      },
+      "style": {
+        "color": "#c96061",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/83b15323ddf007b9c2ebdbe445f2baaa551f3382",
+        "title": "e.g. The Zenith Passage \"Algorithmic Salvation\"",
+        "trackId": "2F5CzgmsnW9tKZY4bQZSnr"
+      },
+      "elementId": "item3591",
+      "href": "https://everynoise.com/engenremap-scifimetal.html"
+    },
+    {
+      "genreName": "finnish black metal",
+      "positioning": {
+        "top": 9549,
+        "left": 47
+      },
+      "style": {
+        "color": "#d33e95",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ee0c612474090c7a613503ac53fe532e2608d0c9",
+        "title": "e.g. Sarastus \"Open The Noxious Veins\"",
+        "trackId": "7qa0hLmSqpxUfEzJAlcTpB"
+      },
+      "elementId": "item4306",
+      "href": "https://everynoise.com/engenremap-finnishblackmetal.html"
+    }
   ]
 }

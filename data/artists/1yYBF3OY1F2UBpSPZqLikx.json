@@ -15,10 +15,62 @@
   },
   "elementId": "item298",
   "href": "https://everynoise.com/artistprofile.html?id=1yYBF3OY1F2UBpSPZqLikx",
-  "id": "1yYBF3OY1F2UBpSPZqLikx",
+  "spotifyId": "1yYBF3OY1F2UBpSPZqLikx",
+  "itunesId": null,
   "genres": [
-    "classicalperformance",
-    "italianbaroqueensemble",
-    "italianorchestra"
+    {
+      "genreName": "classical performance",
+      "positioning": {
+        "top": 21596,
+        "left": 362
+      },
+      "style": {
+        "color": "#279a7d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e64ae1b6e789c754036bfd2db6630fe93250b688",
+        "title": "e.g. René Jacobs \"Le Nozze di Figaro, K. 492: Sinfonia\"",
+        "trackId": "4rjnWmrSRqXVkFWdKMG3pV"
+      },
+      "elementId": "item2340",
+      "href": "https://everynoise.com/engenremap-classicalperformance.html"
+    },
+    {
+      "genreName": "italian baroque ensemble",
+      "positioning": {
+        "top": 20785,
+        "left": 360
+      },
+      "style": {
+        "color": "#22a731",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/364c3f4de944ea08160154aac8a94c828e241fdb",
+        "title": "e.g. Concerto Italiano \"The Four Seasons, Violin Concerto No. 2 in G Minor, RV 315 \"Summer\": III. Presto\"",
+        "trackId": "4PXLwl009dif5xJb5oTlVE"
+      },
+      "elementId": "item5942",
+      "href": "https://everynoise.com/engenremap-italianbaroqueensemble.html"
+    },
+    {
+      "genreName": "italian orchestra",
+      "positioning": {
+        "top": 21644,
+        "left": 366
+      },
+      "style": {
+        "color": "#369544",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/992c1dc97d782efba1bcb632616f2938b3260aeb",
+        "title": "e.g. Orchestra Del Teatro Alla Scala, Milano \"Aida, Act II: Grand March\"",
+        "trackId": "08JONvsvhWj4fKIjWnZiGu"
+      },
+      "elementId": "item6062",
+      "href": "https://everynoise.com/engenremap-italianorchestra.html"
+    }
   ]
 }

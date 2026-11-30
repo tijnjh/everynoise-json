@@ -15,15 +15,152 @@
   },
   "elementId": "item11",
   "href": "https://everynoise.com/artistprofile.html?id=38eUVFRyGFT6VnEbaFRScQ",
-  "id": "38eUVFRyGFT6VnEbaFRScQ",
+  "spotifyId": "38eUVFRyGFT6VnEbaFRScQ",
+  "itunesId": null,
   "genres": [
-    "ukdoommetal",
-    "sludgemetal",
-    "postmetal",
-    "chaotichardcore",
-    "postdoommetal",
-    "britishdeathmetal",
-    "atmosphericpostmetal",
-    "ukpostmetal"
+    {
+      "genreName": "uk doom metal",
+      "positioning": {
+        "top": 11563,
+        "left": 172
+      },
+      "style": {
+        "color": "#b26d65",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7e6c349684540bd20f9b9812a32542f7218ea904",
+        "title": "e.g. Slomatics \"Seven Echoes\"",
+        "trackId": "3wgxqqklJjngKStA5K3nls"
+      },
+      "elementId": "item1089",
+      "href": "https://everynoise.com/engenremap-ukdoommetal.html"
+    },
+    {
+      "genreName": "sludge metal",
+      "positioning": {
+        "top": 11453,
+        "left": 163
+      },
+      "style": {
+        "color": "#c65d81",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2a89131aa28a33bffc4ce606d3ee7a44ca001b84",
+        "title": "e.g. High On Fire \"Snakes For The Divine\"",
+        "trackId": "4pFVqSDtIfdQGdPRImBbfN"
+      },
+      "elementId": "item1354",
+      "href": "https://everynoise.com/engenremap-sludgemetal.html"
+    },
+    {
+      "genreName": "post-metal",
+      "positioning": {
+        "top": 10697,
+        "left": 133
+      },
+      "style": {
+        "color": "#b069a2",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a7949a2c9171e6f64a40559785df353ca970beda",
+        "title": "e.g. Rosetta \"Homesick\"",
+        "trackId": "2qveJNR21hBHXi1IAWulR4"
+      },
+      "elementId": "item1942",
+      "href": "https://everynoise.com/engenremap-postmetal.html"
+    },
+    {
+      "genreName": "chaotic hardcore",
+      "positioning": {
+        "top": 10929,
+        "left": 152
+      },
+      "style": {
+        "color": "#df4557",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1e5d900a7f72e050f7de34e90b1c6ad6dd4ecb83",
+        "title": "e.g. Baptists \"Betterment\"",
+        "trackId": "7j4hdUnDlhZno5LKfnaMd1"
+      },
+      "elementId": "item2277",
+      "href": "https://everynoise.com/engenremap-chaotichardcore.html"
+    },
+    {
+      "genreName": "post-doom metal",
+      "positioning": {
+        "top": 11490,
+        "left": 127
+      },
+      "style": {
+        "color": "#c35993",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3621f441cbb5058373fb3a7d9614632f85d67eae",
+        "title": "e.g. Sumac \"Image of Control (II)\"",
+        "trackId": "309iQkCKxZMYsaHajSuah9"
+      },
+      "elementId": "item2919",
+      "href": "https://everynoise.com/engenremap-postdoommetal.html"
+    },
+    {
+      "genreName": "british death metal",
+      "positioning": {
+        "top": 10867,
+        "left": 138
+      },
+      "style": {
+        "color": "#e33988",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4b029a5e29b381c2e73706f2c55c5df66badddb9",
+        "title": "e.g. Benediction \"Stormcrow\"",
+        "trackId": "2vEU8DLZzKSiouUtL9UnZ9"
+      },
+      "elementId": "item3324",
+      "href": "https://everynoise.com/engenremap-britishdeathmetal.html"
+    },
+    {
+      "genreName": "atmospheric post-metal",
+      "positioning": {
+        "top": 10806,
+        "left": 167
+      },
+      "style": {
+        "color": "#a972a6",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/01ac8d204ebe7a49a2de1316b4befe868f2a92ad",
+        "title": "e.g. ISIS \"So Did We\"",
+        "trackId": "4o4xa9HE2kvHrcLVSKCtn4"
+      },
+      "elementId": "item3611",
+      "href": "https://everynoise.com/engenremap-atmosphericpostmetal.html"
+    },
+    {
+      "genreName": "uk post-metal",
+      "positioning": {
+        "top": 9855,
+        "left": 108
+      },
+      "style": {
+        "color": "#a377af",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/77a7b9d82b1ce61c47edff9988bc070519a78059",
+        "title": "e.g. Conjurer \"Endeavour\"",
+        "trackId": "0HZpa8uOznXxk6uGirHHLo"
+      },
+      "elementId": "item5266",
+      "href": "https://everynoise.com/engenremap-ukpostmetal.html"
+    }
   ]
 }

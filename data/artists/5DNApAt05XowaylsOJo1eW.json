@@ -15,10 +15,62 @@
   },
   "elementId": "item16",
   "href": "https://everynoise.com/artistprofile.html?id=5DNApAt05XowaylsOJo1eW",
-  "id": "5DNApAt05XowaylsOJo1eW",
+  "spotifyId": "5DNApAt05XowaylsOJo1eW",
+  "itunesId": null,
   "genres": [
-    "cyberpunk",
-    "futurerock",
-    "germandnb"
+    {
+      "genreName": "cyberpunk",
+      "positioning": {
+        "top": 3828,
+        "left": 447
+      },
+      "style": {
+        "color": "#b87788",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c580b6ee1692073de238ff753c2cb81fe23b2ea6",
+        "title": "e.g. Street Cleaner \"Nightlife\"",
+        "trackId": "3eOnpUxxM5FjSETY4fWXhd"
+      },
+      "elementId": "item1125",
+      "href": "https://everynoise.com/engenremap-cyberpunk.html"
+    },
+    {
+      "genreName": "future rock",
+      "positioning": {
+        "top": 2482,
+        "left": 390
+      },
+      "style": {
+        "color": "#d97065",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/34ea920800494cea6df2dbcda64aab915e53b749",
+        "title": "e.g. Circle of Dust \"Contagion\"",
+        "trackId": "6LMjSt9vwT4Q827avd4y8E"
+      },
+      "elementId": "item1728",
+      "href": "https://everynoise.com/engenremap-futurerock.html"
+    },
+    {
+      "genreName": "german dnb",
+      "positioning": {
+        "top": 1701,
+        "left": 982
+      },
+      "style": {
+        "color": "#d984a8",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/03747894f433860d76f2f5c539f119b2252a845a",
+        "title": "e.g. Zombie Cats \"No More\"",
+        "trackId": "6l5K015UvtXS170aLQvPtP"
+      },
+      "elementId": "item4042",
+      "href": "https://everynoise.com/engenremap-germandnb.html"
+    }
   ]
 }

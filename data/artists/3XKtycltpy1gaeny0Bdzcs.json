@@ -15,9 +15,44 @@
   },
   "elementId": "item18",
   "href": "https://everynoise.com/artistprofile.html?id=3XKtycltpy1gaeny0Bdzcs",
-  "id": "3XKtycltpy1gaeny0Bdzcs",
+  "spotifyId": "3XKtycltpy1gaeny0Bdzcs",
+  "itunesId": null,
   "genres": [
-    "antiviralpop",
-    "comedyrock"
+    {
+      "genreName": "antiviral pop",
+      "positioning": {
+        "top": 6433,
+        "left": 824
+      },
+      "style": {
+        "color": "#ae7d27",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3178c29241ec4f6ec3fc56198bf353323a47f7c5",
+        "title": "e.g. Brad Knauber \"Don't Mine At Night - Minecraft Parody\"",
+        "trackId": "68qjS7DsWSTfxuaKLcPc3j"
+      },
+      "elementId": "item1023",
+      "href": "https://everynoise.com/engenremap-antiviralpop.html"
+    },
+    {
+      "genreName": "comedy rock",
+      "positioning": {
+        "top": 15546,
+        "left": 1171
+      },
+      "style": {
+        "color": "#589404",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/81798230c38131654a6a110cac530b08336d1247",
+        "title": "e.g. The Very Nice Interesting Singer Man \"The Butt Cheeks Song\"",
+        "trackId": "5WCXuVTL4FtaVQTiJHyaDw"
+      },
+      "elementId": "item1812",
+      "href": "https://everynoise.com/engenremap-comedyrock.html"
+    }
   ]
 }

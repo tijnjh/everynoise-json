@@ -15,9 +15,44 @@
   },
   "elementId": "item13",
   "href": "https://everynoise.com/artistprofile.html?id=5DKMxoSsZBKkZG22hJHbfq",
-  "id": "5DKMxoSsZBKkZG22hJHbfq",
+  "spotifyId": "5DKMxoSsZBKkZG22hJHbfq",
+  "itunesId": null,
   "genres": [
-    "afghanpop",
-    "classicpersianpop"
+    {
+      "genreName": "afghan pop",
+      "positioning": {
+        "top": 12476,
+        "left": 808
+      },
+      "style": {
+        "color": "#b87b15",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/48994a8155e39631c16d978dffefdfbe1cafbdde",
+        "title": "e.g. Ajmal Zahin \"Khalona\"",
+        "trackId": "51N4fhSLVjuHjWgKJDB8I3"
+      },
+      "elementId": "item1195",
+      "href": "https://everynoise.com/engenremap-afghanpop.html"
+    },
+    {
+      "genreName": "classic persian pop",
+      "positioning": {
+        "top": 15796,
+        "left": 596
+      },
+      "style": {
+        "color": "#6f9429",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/87581146af1065a1e2e7044fb7e9f7deee991a37",
+        "title": "e.g. Sattar \"Shazdeh Khanoom\"",
+        "trackId": "6eco7d0bNN7iQWTaUW3qdf"
+      },
+      "elementId": "item1949",
+      "href": "https://everynoise.com/engenremap-classicpersianpop.html"
+    }
   ]
 }

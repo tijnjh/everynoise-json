@@ -15,9 +15,44 @@
   },
   "elementId": "item213",
   "href": "https://everynoise.com/artistprofile.html?id=1PdqLDxeibj3VcZ0PwZGDp",
-  "id": "1PdqLDxeibj3VcZ0PwZGDp",
+  "spotifyId": "1PdqLDxeibj3VcZ0PwZGDp",
+  "itunesId": null,
   "genres": [
-    "forro",
-    "lambadao"
+    {
+      "genreName": "forro",
+      "positioning": {
+        "top": 7729,
+        "left": 965
+      },
+      "style": {
+        "color": "#c78703",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3f796e5e22e265a6053dbecccbb20a0f0a191c56",
+        "title": "e.g. Avine Vinny \"Anota Aí - Ao Vivo\"",
+        "trackId": "5a2CIQaMW3Keqtx4BdXbEY"
+      },
+      "elementId": "item179",
+      "href": "https://everynoise.com/engenremap-forro.html"
+    },
+    {
+      "genreName": "lambadao",
+      "positioning": {
+        "top": 5618,
+        "left": 1180
+      },
+      "style": {
+        "color": "#c98f03",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/61cd64e2f70ee23aae4c71b6bc15bd60e398a87c",
+        "title": "e.g. Banda Big Som \"Tem Cabaré Essa Noite\"",
+        "trackId": "5JVr8frhbNKFverS8elMcf"
+      },
+      "elementId": "item2100",
+      "href": "https://everynoise.com/engenremap-lambadao.html"
+    }
   ]
 }

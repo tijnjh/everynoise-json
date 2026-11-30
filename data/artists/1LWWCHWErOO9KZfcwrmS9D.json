@@ -15,10 +15,62 @@
   },
   "elementId": "item35",
   "href": "https://everynoise.com/artistprofile.html?id=1LWWCHWErOO9KZfcwrmS9D",
-  "id": "1LWWCHWErOO9KZfcwrmS9D",
+  "spotifyId": "1LWWCHWErOO9KZfcwrmS9D",
+  "itunesId": 407687164,
   "genres": [
-    "jazzpop",
-    "contemporaryvocaljazz",
-    "canadianmodernjazz"
+    {
+      "genreName": "jazz pop",
+      "positioning": {
+        "top": 15809,
+        "left": 790
+      },
+      "style": {
+        "color": "#589a13",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e952dc08d40f75d7cdd701e0b41bc1b11ae1b627",
+        "title": "e.g. Tom Petrone \"Fly Again\"",
+        "trackId": "6Z5aIVVWy31Wjm0GPoyoWT"
+      },
+      "elementId": "item412",
+      "href": "https://everynoise.com/engenremap-jazzpop.html"
+    },
+    {
+      "genreName": "contemporary vocal jazz",
+      "positioning": {
+        "top": 17303,
+        "left": 802
+      },
+      "style": {
+        "color": "#4f9c0d",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f30b99ff2faf120fd42cf61be6014f3fc94ad754",
+        "title": "e.g. Ann Hampton Callaway \"A Kiss To Build A Dream On\"",
+        "trackId": "5ZFWfIZhKqwG8l1UGqqLig"
+      },
+      "elementId": "item534",
+      "href": "https://everynoise.com/engenremap-contemporaryvocaljazz.html"
+    },
+    {
+      "genreName": "canadian modern jazz",
+      "positioning": {
+        "top": 17329,
+        "left": 729
+      },
+      "style": {
+        "color": "#5e9887",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ee0fb5520ad237f8d4675b8b0a44e9977c040414",
+        "title": "e.g. BADBADNOTGOOD \"Time Moves Slow\"",
+        "trackId": "1IqF5PUDUnaykHLs0RWbDO"
+      },
+      "elementId": "item2994",
+      "href": "https://everynoise.com/engenremap-canadianmodernjazz.html"
+    }
   ]
 }

@@ -15,10 +15,62 @@
   },
   "elementId": "item121",
   "href": "https://everynoise.com/artistprofile.html?id=5Igodu9EXJZtu9TRVckGRk",
-  "id": "5Igodu9EXJZtu9TRVckGRk",
+  "spotifyId": "5Igodu9EXJZtu9TRVckGRk",
+  "itunesId": null,
   "genres": [
-    "schlager",
-    "pacificislandspop",
-    "volksmusik"
+    {
+      "genreName": "schlager",
+      "positioning": {
+        "top": 3127,
+        "left": 746
+      },
+      "style": {
+        "color": "#c77f05",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c79767545c5c468e55286a7eadd971786f7acd45",
+        "title": "e.g. Christin Stark \"Kein Plan\"",
+        "trackId": "3bybbFCvK77t8FqXOPrTd0"
+      },
+      "elementId": "item553",
+      "href": "https://everynoise.com/engenremap-schlager.html"
+    },
+    {
+      "genreName": "pacific islands pop",
+      "positioning": {
+        "top": 5643,
+        "left": 982
+      },
+      "style": {
+        "color": "#9d8b0b",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/71e150e447a14816db0e28ddf11d265ab9b82ad7",
+        "title": "e.g. Three Houses Down \"Love & Affection\"",
+        "trackId": "1OXATK0lfZlyz5B3a0xoGd"
+      },
+      "elementId": "item1355",
+      "href": "https://everynoise.com/engenremap-pacificislandspop.html"
+    },
+    {
+      "genreName": "volksmusik",
+      "positioning": {
+        "top": 7817,
+        "left": 627
+      },
+      "style": {
+        "color": "#a9870a",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1f6bec2f925893652492041082f48a030d4301e6",
+        "title": "e.g. Alpentrio Tirol \"Rot sind die Rosen\"",
+        "trackId": "60h6S5vXboPU7iXj49u4Yi"
+      },
+      "elementId": "item1814",
+      "href": "https://everynoise.com/engenremap-volksmusik.html"
+    }
   ]
 }

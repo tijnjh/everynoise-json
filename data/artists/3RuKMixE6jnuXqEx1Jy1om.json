@@ -15,10 +15,62 @@
   },
   "elementId": "item53",
   "href": "https://everynoise.com/artistprofile.html?id=3RuKMixE6jnuXqEx1Jy1om",
-  "id": "3RuKMixE6jnuXqEx1Jy1om",
+  "spotifyId": "3RuKMixE6jnuXqEx1Jy1om",
+  "itunesId": null,
   "genres": [
-    "slaphouse",
-    "tropicalhouse",
-    "canadianelectronic"
+    {
+      "genreName": "slap house",
+      "positioning": {
+        "top": 2352,
+        "left": 868
+      },
+      "style": {
+        "color": "#cc8232",
+        "fontSize": "113%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2c4b983548830cd246d4a10a451a1c1f2fb25efa",
+        "title": "e.g. VINAI \"Rise Up (feat. Vamero)\"",
+        "trackId": "46lyJh9GYmWsHez3EsvmAx"
+      },
+      "elementId": "item90",
+      "href": "https://everynoise.com/engenremap-slaphouse.html"
+    },
+    {
+      "genreName": "tropical house",
+      "positioning": {
+        "top": 3569,
+        "left": 864
+      },
+      "style": {
+        "color": "#b2911b",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/de865e819c2ba4d4e2dbf04f505fe5a5c75dc99c",
+        "title": "e.g. FPXL \"Hold On To The Night\"",
+        "trackId": "2Ou5bIxrNTwNFrwfNaOr3R"
+      },
+      "elementId": "item158",
+      "href": "https://everynoise.com/engenremap-tropicalhouse.html"
+    },
+    {
+      "genreName": "canadian electronic",
+      "positioning": {
+        "top": 2177,
+        "left": 986
+      },
+      "style": {
+        "color": "#bf846d",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/16a85b6dfa325f9e56d90784fef549e3cd02d04c",
+        "title": "e.g. Zeds Dead \"One Three Nine\"",
+        "trackId": "5WsSAyixmdLYcl3FRMjZM1"
+      },
+      "elementId": "item851",
+      "href": "https://everynoise.com/engenremap-canadianelectronic.html"
+    }
   ]
 }

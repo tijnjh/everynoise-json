@@ -15,10 +15,62 @@
   },
   "elementId": "item83",
   "href": "https://everynoise.com/artistprofile.html?id=7uWl4hqdYBBOVSvl30kzTG",
-  "id": "7uWl4hqdYBBOVSvl30kzTG",
+  "spotifyId": "7uWl4hqdYBBOVSvl30kzTG",
+  "itunesId": null,
   "genres": [
-    "morelosindie",
-    "mexicanpostrock",
-    "postrocklatinoamericano"
+    {
+      "genreName": "morelos indie",
+      "positioning": {
+        "top": 6741,
+        "left": 492
+      },
+      "style": {
+        "color": "#a58b3f",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4e19e06efe25ff272fdc991ee5d5034b1b2740fb",
+        "title": "e.g. Zoé \"Labios Rotos - En Vivo Desde México / 2010\"",
+        "trackId": "1nULBrlzWatdcjA2ZctIMv"
+      },
+      "elementId": "item1229",
+      "href": "https://everynoise.com/engenremap-morelosindie.html"
+    },
+    {
+      "genreName": "mexican post-rock",
+      "positioning": {
+        "top": 10625,
+        "left": 308
+      },
+      "style": {
+        "color": "#988baa",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3efb0954b09f47fd9c58e3f8ac24a6c16adee8fa",
+        "title": "e.g. Wohl \"Luciérnagas\"",
+        "trackId": "0kNB7AljqCOhP8SZ9WQkQT"
+      },
+      "elementId": "item5063",
+      "href": "https://everynoise.com/engenremap-mexicanpostrock.html"
+    },
+    {
+      "genreName": "post-rock latinoamericano",
+      "positioning": {
+        "top": 10711,
+        "left": 287
+      },
+      "style": {
+        "color": "#968cb1",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7e027339f00a8b66663718f5275169c4b5c3f7a2",
+        "title": "e.g. Helices \"Crucemos los Puentes...\"",
+        "trackId": "0a8K9xaZzEmjoE7LemJUjE"
+      },
+      "elementId": "item6054",
+      "href": "https://everynoise.com/engenremap-postrocklatinoamericano.html"
+    }
   ]
 }

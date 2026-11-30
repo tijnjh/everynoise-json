@@ -15,9 +15,44 @@
   },
   "elementId": "item25",
   "href": "https://everynoise.com/artistprofile.html?id=0zBShgJCo19qQZtM0CZxJv",
-  "id": "0zBShgJCo19qQZtM0CZxJv",
+  "spotifyId": "0zBShgJCo19qQZtM0CZxJv",
+  "itunesId": null,
   "genres": [
-    "christianrock",
-    "indierockism"
+    {
+      "genreName": "christian rock",
+      "positioning": {
+        "top": 3899,
+        "left": 287
+      },
+      "style": {
+        "color": "#d26a10",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7dfd9d09f5dddf8da5764ace4a31e2cbe3cde465",
+        "title": "e.g. As We Ascend \"Tell Me\"",
+        "trackId": "0681lQWtB4ZP2n8YAxGqaZ"
+      },
+      "elementId": "item561",
+      "href": "https://everynoise.com/engenremap-christianrock.html"
+    },
+    {
+      "genreName": "indie rockism",
+      "positioning": {
+        "top": 3945,
+        "left": 433
+      },
+      "style": {
+        "color": "#bc7e09",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/62a429d1755126f7084dc2e74e938f6f57d8d24b",
+        "title": "e.g. Olen \"DOA\"",
+        "trackId": "4sy86utWrvEKd2w7zfnzL3"
+      },
+      "elementId": "item2144",
+      "href": "https://everynoise.com/engenremap-indierockism.html"
+    }
   ]
 }

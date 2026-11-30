@@ -15,10 +15,62 @@
   },
   "elementId": "item102",
   "href": "https://everynoise.com/artistprofile.html?id=7j7j2bTOawrElFWLh1bsoK",
-  "id": "7j7j2bTOawrElFWLh1bsoK",
+  "spotifyId": "7j7j2bTOawrElFWLh1bsoK",
+  "itunesId": 353932262,
   "genres": [
-    "latinrock",
-    "spanishindiepop",
-    "spanishblues"
+    {
+      "genreName": "latin rock",
+      "positioning": {
+        "top": 5289,
+        "left": 711
+      },
+      "style": {
+        "color": "#b28212",
+        "fontSize": "113%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a5c1c6d54c02805228618fb5cf7496b6475086c9",
+        "title": "e.g. Los Fabulosos Cadillacs \"Vasos Vacíos - Remasterizado 2008\"",
+        "trackId": "198qSChSMQFuSimdeeY9gK"
+      },
+      "elementId": "item83",
+      "href": "https://everynoise.com/engenremap-latinrock.html"
+    },
+    {
+      "genreName": "spanish indie pop",
+      "positioning": {
+        "top": 7510,
+        "left": 462
+      },
+      "style": {
+        "color": "#aa8228",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/114f2bcd2d72b304ae7b1e5d5a8a52654fcd445f",
+        "title": "e.g. Los Planetas \"Un Buen Dia\"",
+        "trackId": "53AdGgVPCP8P4CutTFKJ1V"
+      },
+      "elementId": "item591",
+      "href": "https://everynoise.com/engenremap-spanishindiepop.html"
+    },
+    {
+      "genreName": "spanish blues",
+      "positioning": {
+        "top": 11106,
+        "left": 736
+      },
+      "style": {
+        "color": "#a38126",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/49c84822da33c0a48e340dadc426a05f5fb5edc0",
+        "title": "e.g. The Limboos \"Big Shot\"",
+        "trackId": "2WhllhN6szvZmZfE5jc7zh"
+      },
+      "elementId": "item5547",
+      "href": "https://everynoise.com/engenremap-spanishblues.html"
+    }
   ]
 }

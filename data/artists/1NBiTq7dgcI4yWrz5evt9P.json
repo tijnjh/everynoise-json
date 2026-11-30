@@ -15,10 +15,62 @@
   },
   "elementId": "item17",
   "href": "https://everynoise.com/artistprofile.html?id=1NBiTq7dgcI4yWrz5evt9P",
-  "id": "1NBiTq7dgcI4yWrz5evt9P",
+  "spotifyId": "1NBiTq7dgcI4yWrz5evt9P",
+  "itunesId": null,
   "genres": [
-    "classicalguitar",
-    "japaneseguitar",
-    "japaneseclassicalperformance"
+    {
+      "genreName": "classical guitar",
+      "positioning": {
+        "top": 21946,
+        "left": 866
+      },
+      "style": {
+        "color": "#20acd0",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cf6bf593f1e19427f785571ca08c55dc15b3e5c3",
+        "title": "e.g. Lorenzo Micheli \"Romanza\"",
+        "trackId": "1ezqle0CLSBPjjZcjKhFuh"
+      },
+      "elementId": "item2729",
+      "href": "https://everynoise.com/engenremap-classicalguitar.html"
+    },
+    {
+      "genreName": "japanese guitar",
+      "positioning": {
+        "top": 17008,
+        "left": 937
+      },
+      "style": {
+        "color": "#4fa9c7",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/323793bc81209b5a0071c0b74390170b531e3b56",
+        "title": "e.g. paniyolo \"Color\"",
+        "trackId": "2uuykQmIKK4g0vjowVChO3"
+      },
+      "elementId": "item3133",
+      "href": "https://everynoise.com/engenremap-japaneseguitar.html"
+    },
+    {
+      "genreName": "japanese classical performance",
+      "positioning": {
+        "top": 21036,
+        "left": 382
+      },
+      "style": {
+        "color": "#29a0a4",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/09fb578e8b626c2b7809c2cbcdbb95dd802a7f8f",
+        "title": "e.g. Mariko Senju \"愛の挨拶\"",
+        "trackId": "1OHuOUHY1xJWdko2nnjCik"
+      },
+      "elementId": "item4706",
+      "href": "https://everynoise.com/engenremap-japaneseclassicalperformance.html"
+    }
   ]
 }

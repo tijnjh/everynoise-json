@@ -15,9 +15,44 @@
   },
   "elementId": "item42",
   "href": "https://everynoise.com/artistprofile.html?id=5uFwWpDYu3LSDTqtlw0gCM",
-  "id": "5uFwWpDYu3LSDTqtlw0gCM",
+  "spotifyId": "5uFwWpDYu3LSDTqtlw0gCM",
+  "itunesId": 214771194,
   "genres": [
-    "birminghammetal",
-    "dubmetal"
+    {
+      "genreName": "birmingham metal",
+      "positioning": {
+        "top": 9920,
+        "left": 192
+      },
+      "style": {
+        "color": "#d14d4c",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/65f7a628ea029b7ca78825f3d050619f28fe043b",
+        "title": "e.g. Memoriam \"Undefeated\"",
+        "trackId": "3fh241Vermb9OusRhK8IEm"
+      },
+      "elementId": "item704",
+      "href": "https://everynoise.com/engenremap-birminghammetal.html"
+    },
+    {
+      "genreName": "dub metal",
+      "positioning": {
+        "top": 8644,
+        "left": 335
+      },
+      "style": {
+        "color": "#a76ca4",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a8e1e30fdae0dc29ecd35f1fb539335c2c12083e",
+        "title": "e.g. Scorn \"Exodus\"",
+        "trackId": "5r6RpYe7eKYBJH1jeVjG88"
+      },
+      "elementId": "item4695",
+      "href": "https://everynoise.com/engenremap-dubmetal.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item102",
   "href": "https://everynoise.com/artistprofile.html?id=4KFTWoCcR5qsYzeoN9J6AU",
-  "id": "4KFTWoCcR5qsYzeoN9J6AU",
+  "spotifyId": "4KFTWoCcR5qsYzeoN9J6AU",
+  "itunesId": null,
   "genres": [
-    "rosary",
-    "anglicanliturgy"
+    {
+      "genreName": "rosary",
+      "positioning": {
+        "top": 17154,
+        "left": 360
+      },
+      "style": {
+        "color": "#48a429",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3d4f25b0ca079e5cd255e0baa260214f76d7c444",
+        "title": "e.g. Michael Joncas \"Take and Eat\"",
+        "trackId": "2mOqngA1suSp5CHIHVlMLK"
+      },
+      "elementId": "item2867",
+      "href": "https://everynoise.com/engenremap-rosary.html"
+    },
+    {
+      "genreName": "anglican liturgy",
+      "positioning": {
+        "top": 21767,
+        "left": 136
+      },
+      "style": {
+        "color": "#1da16d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bb965c9b62e021a9544c830a287d504b05cf64fe",
+        "title": "e.g. Edward Bairstow \"Let all mortal flesh keep silence\"",
+        "trackId": "4v5wcScHBySf8cxmlfuxjC"
+      },
+      "elementId": "item3517",
+      "href": "https://everynoise.com/engenremap-anglicanliturgy.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item251",
   "href": "https://everynoise.com/artistprofile.html?id=5Fe7lgCHgCB8oZhG3KoTZz",
-  "id": "5Fe7lgCHgCB8oZhG3KoTZz",
+  "spotifyId": "5Fe7lgCHgCB8oZhG3KoTZz",
+  "itunesId": null,
   "genres": [
-    "newwavepop",
-    "minneapolissound"
+    {
+      "genreName": "new wave pop",
+      "positioning": {
+        "top": 5552,
+        "left": 705
+      },
+      "style": {
+        "color": "#ab7d14",
+        "fontSize": "115%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/14bab659cdd73644ed4dbe48409c370fd1b587a9",
+        "title": "e.g. Belinda Carlisle \"Heaven Is A Place On Earth - Promo 7\" Edit\"",
+        "trackId": "3EvpaRZkKWxsgDIO2zMH7g"
+      },
+      "elementId": "item61",
+      "href": "https://everynoise.com/engenremap-newwavepop.html"
+    },
+    {
+      "genreName": "minneapolis sound",
+      "positioning": {
+        "top": 3510,
+        "left": 1028
+      },
+      "style": {
+        "color": "#a47a16",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5575847f260fd42ddd69e7741f7149c20d494a2a",
+        "title": "e.g. Sheila E. \"The Glamorous Life\"",
+        "trackId": "179SfVFJ0ZN41toTxnpgRD"
+      },
+      "elementId": "item1014",
+      "href": "https://everynoise.com/engenremap-minneapolissound.html"
+    }
   ]
 }

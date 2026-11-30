@@ -15,9 +15,44 @@
   },
   "elementId": "item39",
   "href": "https://everynoise.com/artistprofile.html?id=23YNUFldWzq83lPtgEmrp9",
-  "id": "23YNUFldWzq83lPtgEmrp9",
+  "spotifyId": "23YNUFldWzq83lPtgEmrp9",
+  "itunesId": null,
   "genres": [
-    "reggaeenespanol",
-    "reggaemexicano"
+    {
+      "genreName": "reggae en espanol",
+      "positioning": {
+        "top": 5285,
+        "left": 1119
+      },
+      "style": {
+        "color": "#a98d08",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f825ba7c9e2b267a10b0be7c447822ff96166981",
+        "title": "e.g. La Muza \"Una Vez Mas\"",
+        "trackId": "4FfNa7HIrMUzHm3veqXr2i"
+      },
+      "elementId": "item1255",
+      "href": "https://everynoise.com/engenremap-reggaeenespanol.html"
+    },
+    {
+      "genreName": "reggae mexicano",
+      "positioning": {
+        "top": 5162,
+        "left": 1062
+      },
+      "style": {
+        "color": "#a78c1e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c18b8b7ebf2faceba6d0fe345100e88edf00a41f",
+        "title": "e.g. Rastrillos \"La Musica\"",
+        "trackId": "1UWRoVKwatWvKCMFfn6Z6P"
+      },
+      "elementId": "item4141",
+      "href": "https://everynoise.com/engenremap-reggaemexicano.html"
+    }
   ]
 }

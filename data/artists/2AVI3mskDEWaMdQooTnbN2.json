@@ -15,9 +15,44 @@
   },
   "elementId": "item100",
   "href": "https://everynoise.com/artistprofile.html?id=2AVI3mskDEWaMdQooTnbN2",
-  "id": "2AVI3mskDEWaMdQooTnbN2",
+  "spotifyId": "2AVI3mskDEWaMdQooTnbN2",
+  "itunesId": null,
   "genres": [
-    "guadalajaraindie",
-    "psicodeliamexicana"
+    {
+      "genreName": "guadalajara indie",
+      "positioning": {
+        "top": 6543,
+        "left": 756
+      },
+      "style": {
+        "color": "#a0882c",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0837feb0094dafebfcf43a78ee5a62f0df96e7f4",
+        "title": "e.g. Porter \"Espiral\"",
+        "trackId": "3LLMudAmQlHRqmD5BG3CQS"
+      },
+      "elementId": "item1451",
+      "href": "https://everynoise.com/engenremap-guadalajaraindie.html"
+    },
+    {
+      "genreName": "psicodelia mexicana",
+      "positioning": {
+        "top": 8763,
+        "left": 281
+      },
+      "style": {
+        "color": "#ae7978",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3b2865a40387d74dbbf2587389b84bb6d2c313e4",
+        "title": "e.g. Diles que no me maten \"Outro\"",
+        "trackId": "3HFtCewZzBRxOESSqk1nVn"
+      },
+      "elementId": "item5005",
+      "href": "https://everynoise.com/engenremap-psicodeliamexicana.html"
+    }
   ]
 }

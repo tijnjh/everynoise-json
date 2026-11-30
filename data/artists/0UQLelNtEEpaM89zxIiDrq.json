@@ -15,9 +15,44 @@
   },
   "elementId": "item19",
   "href": "https://everynoise.com/artistprofile.html?id=0UQLelNtEEpaM89zxIiDrq",
-  "id": "0UQLelNtEEpaM89zxIiDrq",
+  "spotifyId": "0UQLelNtEEpaM89zxIiDrq",
+  "itunesId": 768028473,
   "genres": [
-    "volkspop",
-    "bayerischerrap"
+    {
+      "genreName": "volkspop",
+      "positioning": {
+        "top": 7496,
+        "left": 915
+      },
+      "style": {
+        "color": "#a98011",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/485b3d55dce3c051b272941db5006f54b912cebe",
+        "title": "e.g. Lenze & De Buam \"Aloa Aloa\"",
+        "trackId": "3aUkNN7KuyxnljnQitmfK4"
+      },
+      "elementId": "item1678",
+      "href": "https://everynoise.com/engenremap-volkspop.html"
+    },
+    {
+      "genreName": "bayerischer rap",
+      "positioning": {
+        "top": 8552,
+        "left": 1108
+      },
+      "style": {
+        "color": "#a4831b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a2ff32b6ad78484fcd8f36b91f10c18fa2d4db71",
+        "title": "e.g. Grämsn \"Wieder Bock\"",
+        "trackId": "4RNy1YHJ2olyS8IWfwxpXB"
+      },
+      "elementId": "item2818",
+      "href": "https://everynoise.com/engenremap-bayerischerrap.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item42",
   "href": "https://everynoise.com/artistprofile.html?id=2Waw2sSbqvAwK8NwACNjVo",
-  "id": "2Waw2sSbqvAwK8NwACNjVo",
+  "spotifyId": "2Waw2sSbqvAwK8NwACNjVo",
+  "itunesId": 282799190,
   "genres": [
-    "povindie",
-    "comic"
+    {
+      "genreName": "pov: indie",
+      "positioning": {
+        "top": 7866,
+        "left": 615
+      },
+      "style": {
+        "color": "#9c8717",
+        "fontSize": "126%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/53c0dac3cd40e29fb0b9b6a22f03879a744f7105",
+        "title": "e.g. Cavetown \"Devil Town\"",
+        "trackId": "0vf2eBw2inhl8y61cYQMv2"
+      },
+      "elementId": "item11",
+      "href": "https://everynoise.com/engenremap-povindie.html"
+    },
+    {
+      "genreName": "comic",
+      "positioning": {
+        "top": 14502,
+        "left": 961
+      },
+      "style": {
+        "color": "#84790c",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/357692e8a1f439a69e3ed2ed87b451ba8cf39a15",
+        "title": "e.g. \"Weird Al\" Yankovic \"Amish Paradise (Parody of \"Gangsta's Paradise\" by Coolio)\"",
+        "trackId": "5r96TaQquRrlo3Ym3ZlSL2"
+      },
+      "elementId": "item624",
+      "href": "https://everynoise.com/engenremap-comic.html"
+    }
   ]
 }

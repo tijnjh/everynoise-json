@@ -15,9 +15,44 @@
   },
   "elementId": "item50",
   "href": "https://everynoise.com/artistprofile.html?id=1Z4sHcpzg0xnN8X3WYzvgx",
-  "id": "1Z4sHcpzg0xnN8X3WYzvgx",
+  "spotifyId": "1Z4sHcpzg0xnN8X3WYzvgx",
+  "itunesId": null,
   "genres": [
-    "spanishpunk",
-    "latinska"
+    {
+      "genreName": "spanish punk",
+      "positioning": {
+        "top": 6852,
+        "left": 416
+      },
+      "style": {
+        "color": "#df5a10",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/88392f747558a8a7efd4fe12bf054e0482636d9a",
+        "title": "e.g. Segismundo Toxicómano \"Por Ti\"",
+        "trackId": "02DFLIT4ctTWHJeGstT7ON"
+      },
+      "elementId": "item1122",
+      "href": "https://everynoise.com/engenremap-spanishpunk.html"
+    },
+    {
+      "genreName": "latin ska",
+      "positioning": {
+        "top": 7078,
+        "left": 729
+      },
+      "style": {
+        "color": "#d27213",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a536e6cd0691e7c6ee5bfdb2cf58bdc0eabec84c",
+        "title": "e.g. Infames \"Hoy Tengo Ganas\"",
+        "trackId": "08n8dO3IzlEbxht7hAapDo"
+      },
+      "elementId": "item2574",
+      "href": "https://everynoise.com/engenremap-latinska.html"
+    }
   ]
 }

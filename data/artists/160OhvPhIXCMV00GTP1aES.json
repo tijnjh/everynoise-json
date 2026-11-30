@@ -15,9 +15,44 @@
   },
   "elementId": "item181",
   "href": "https://everynoise.com/artistprofile.html?id=160OhvPhIXCMV00GTP1aES",
-  "id": "160OhvPhIXCMV00GTP1aES",
+  "spotifyId": "160OhvPhIXCMV00GTP1aES",
+  "itunesId": null,
   "genres": [
-    "chileanindie",
-    "electronicachilena"
+    {
+      "genreName": "chilean indie",
+      "positioning": {
+        "top": 8613,
+        "left": 650
+      },
+      "style": {
+        "color": "#998b2f",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8338e5ac34ad64bff3f03decc13c6aa7f18695e3",
+        "title": "e.g. Chini and The Technicians \"Arriba\"",
+        "trackId": "7o3kKOdoMX38izCcM4PdRQ"
+      },
+      "elementId": "item1625",
+      "href": "https://everynoise.com/engenremap-chileanindie.html"
+    },
+    {
+      "genreName": "electronica chilena",
+      "positioning": {
+        "top": 2847,
+        "left": 1090
+      },
+      "style": {
+        "color": "#a7899a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/54d2ca5854444bdf836c588b3ca34fe9ba2a82b7",
+        "title": "e.g. Alejandro Paz \"El House\"",
+        "trackId": "0KYk7CjvXEfYlrVUr1vwch"
+      },
+      "elementId": "item4139",
+      "href": "https://everynoise.com/engenremap-electronicachilena.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item167",
   "href": "https://everynoise.com/artistprofile.html?id=4xlqU0G9EloUPHL1qlmWY6",
-  "id": "4xlqU0G9EloUPHL1qlmWY6",
+  "spotifyId": "4xlqU0G9EloUPHL1qlmWY6",
+  "itunesId": null,
   "genres": [
-    "filmi",
-    "tollywood"
+    {
+      "genreName": "filmi",
+      "positioning": {
+        "top": 15070,
+        "left": 772
+      },
+      "style": {
+        "color": "#8b8719",
+        "fontSize": "124%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2fae1d6e0e7a0c6ffdeb22472b8df6ddc9cef296",
+        "title": "e.g. Kavita Krishnamurthy \"Koi Mil Gaya\"",
+        "trackId": "5L9fLNHSj5SuGvJRljdWJb"
+      },
+      "elementId": "item15",
+      "href": "https://everynoise.com/engenremap-filmi.html"
+    },
+    {
+      "genreName": "tollywood",
+      "positioning": {
+        "top": 7742,
+        "left": 980
+      },
+      "style": {
+        "color": "#ac8008",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/db0a6a293ba94cf920739cc58d5ad2cad80b07f7",
+        "title": "e.g. Bheems Ceciroleo \"College Papa\"",
+        "trackId": "4ZguAeEoNjipSbQFzfDsYI"
+      },
+      "elementId": "item449",
+      "href": "https://everynoise.com/engenremap-tollywood.html"
+    }
   ]
 }

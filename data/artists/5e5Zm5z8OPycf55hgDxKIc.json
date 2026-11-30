@@ -15,10 +15,62 @@
   },
   "elementId": "item111",
   "href": "https://everynoise.com/artistprofile.html?id=5e5Zm5z8OPycf55hgDxKIc",
-  "id": "5e5Zm5z8OPycf55hgDxKIc",
+  "spotifyId": "5e5Zm5z8OPycf55hgDxKIc",
+  "itunesId": null,
   "genres": [
-    "newamericana",
-    "blackamericana",
-    "westernamericana"
+    {
+      "genreName": "new americana",
+      "positioning": {
+        "top": 14205,
+        "left": 618
+      },
+      "style": {
+        "color": "#799210",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a61f0bc45c93c97763ab3e4d84b1c89e9a355251",
+        "title": "e.g. Justin Townes Earle \"Maybe A Moment\"",
+        "trackId": "5tZGN34gCAwk7Rz3RXy3Dv"
+      },
+      "elementId": "item353",
+      "href": "https://everynoise.com/engenremap-newamericana.html"
+    },
+    {
+      "genreName": "black americana",
+      "positioning": {
+        "top": 11618,
+        "left": 763
+      },
+      "style": {
+        "color": "#8d8d0b",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1369c10db836b0f2d89b01429c622c09e275a078",
+        "title": "e.g. Amythyst Kiah \"Black Myself\"",
+        "trackId": "2BbFd78ykW1pnR5vZreQkr"
+      },
+      "elementId": "item754",
+      "href": "https://everynoise.com/engenremap-blackamericana.html"
+    },
+    {
+      "genreName": "western americana",
+      "positioning": {
+        "top": 13663,
+        "left": 642
+      },
+      "style": {
+        "color": "#838e0e",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/693031f3e69d0b1f17af3266e928767a74d9fa08",
+        "title": "e.g. John Craigie \"I Am California\"",
+        "trackId": "27ytYULTu6QSZBhGaOKq9i"
+      },
+      "elementId": "item2577",
+      "href": "https://everynoise.com/engenremap-westernamericana.html"
+    }
   ]
 }

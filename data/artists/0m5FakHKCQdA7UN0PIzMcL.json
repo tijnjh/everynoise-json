@@ -15,9 +15,44 @@
   },
   "elementId": "item50",
   "href": "https://everynoise.com/artistprofile.html?id=0m5FakHKCQdA7UN0PIzMcL",
-  "id": "0m5FakHKCQdA7UN0PIzMcL",
+  "spotifyId": "0m5FakHKCQdA7UN0PIzMcL",
+  "itunesId": 1213291525,
   "genres": [
-    "povindie",
-    "lofiindie"
+    {
+      "genreName": "pov: indie",
+      "positioning": {
+        "top": 7866,
+        "left": 615
+      },
+      "style": {
+        "color": "#9c8717",
+        "fontSize": "126%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/53c0dac3cd40e29fb0b9b6a22f03879a744f7105",
+        "title": "e.g. Cavetown \"Devil Town\"",
+        "trackId": "0vf2eBw2inhl8y61cYQMv2"
+      },
+      "elementId": "item11",
+      "href": "https://everynoise.com/engenremap-povindie.html"
+    },
+    {
+      "genreName": "lo-fi indie",
+      "positioning": {
+        "top": 13701,
+        "left": 501
+      },
+      "style": {
+        "color": "#768e76",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/dd8f04fca96a2c2d748776f5c96eb48e09a5ff2f",
+        "title": "e.g. The Loners With Parentheses \"#2\"",
+        "trackId": "7zHDZ31DUFnCO6FdfWxkbf"
+      },
+      "elementId": "item387",
+      "href": "https://everynoise.com/engenremap-lofiindie.html"
+    }
   ]
 }

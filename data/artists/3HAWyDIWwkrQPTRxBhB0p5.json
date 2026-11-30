@@ -15,10 +15,62 @@
   },
   "elementId": "item80",
   "href": "https://everynoise.com/artistprofile.html?id=3HAWyDIWwkrQPTRxBhB0p5",
-  "id": "3HAWyDIWwkrQPTRxBhB0p5",
+  "spotifyId": "3HAWyDIWwkrQPTRxBhB0p5",
+  "itunesId": null,
   "genres": [
-    "lithuanianpop",
-    "sungpoetry",
-    "dainuojamojipoezija"
+    {
+      "genreName": "lithuanian pop",
+      "positioning": {
+        "top": 4968,
+        "left": 851
+      },
+      "style": {
+        "color": "#a58816",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8c6202cc8a484001c568f8e3d52f309c0c83c9fd",
+        "title": "e.g. Leon Somov \"Dūšia\"",
+        "trackId": "6EDkypy5ljL7oAmYBALM1T"
+      },
+      "elementId": "item1963",
+      "href": "https://everynoise.com/engenremap-lithuanianpop.html"
+    },
+    {
+      "genreName": "sung poetry",
+      "positioning": {
+        "top": 15374,
+        "left": 751
+      },
+      "style": {
+        "color": "#6f930b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/634ce1a46a03fe4eab06cc5d54ded504feaeef69",
+        "title": "e.g. Wojciech Młynarski \"Nie ma jak u mamy\"",
+        "trackId": "7p40ClatdXb2ZG1o29ODP2"
+      },
+      "elementId": "item2400",
+      "href": "https://everynoise.com/engenremap-sungpoetry.html"
+    },
+    {
+      "genreName": "dainuojamoji poezija",
+      "positioning": {
+        "top": 13813,
+        "left": 774
+      },
+      "style": {
+        "color": "#6e9611",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4bfd8e913a742cefdf6114bae83e4bc4c32a9a46",
+        "title": "e.g. Saulius Mykolaitis \"Matrica\"",
+        "trackId": "6YQrdscks6T3yN69kbmCra"
+      },
+      "elementId": "item4565",
+      "href": "https://everynoise.com/engenremap-dainuojamojipoezija.html"
+    }
   ]
 }

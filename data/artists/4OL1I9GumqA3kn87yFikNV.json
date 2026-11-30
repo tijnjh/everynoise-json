@@ -15,9 +15,44 @@
   },
   "elementId": "item46",
   "href": "https://everynoise.com/artistprofile.html?id=4OL1I9GumqA3kn87yFikNV",
-  "id": "4OL1I9GumqA3kn87yFikNV",
+  "spotifyId": "4OL1I9GumqA3kn87yFikNV",
+  "itunesId": null,
   "genres": [
-    "lullaby",
-    "musicaperbambini"
+    {
+      "genreName": "lullaby",
+      "positioning": {
+        "top": 17797,
+        "left": 462
+      },
+      "style": {
+        "color": "#2994ae",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f3915ec4f5404b6c93dfd1a8c2ef0de283ea3330",
+        "title": "e.g. Zee Zee Sleeps \"Mummy Love You\"",
+        "trackId": "3dzk98kSoXR4eZTDeK0YrP"
+      },
+      "elementId": "item425",
+      "href": "https://everynoise.com/engenremap-lullaby.html"
+    },
+    {
+      "genreName": "musica per bambini",
+      "positioning": {
+        "top": 8248,
+        "left": 931
+      },
+      "style": {
+        "color": "#8f8d26",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c00b5aa7f4658726e14e40de7aeadead60ffcbfb",
+        "title": "e.g. Babies Singers \"Bia la sfida della magia\"",
+        "trackId": "1bzeVbbT35OrTs4RkN5987"
+      },
+      "elementId": "item1820",
+      "href": "https://everynoise.com/engenremap-musicaperbambini.html"
+    }
   ]
 }

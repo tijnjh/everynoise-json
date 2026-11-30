@@ -15,9 +15,44 @@
   },
   "elementId": "item49",
   "href": "https://everynoise.com/artistprofile.html?id=364ovD0MRp9ezaNTkRoLeA",
-  "id": "364ovD0MRp9ezaNTkRoLeA",
+  "spotifyId": "364ovD0MRp9ezaNTkRoLeA",
+  "itunesId": null,
   "genres": [
-    "viralpop",
-    "pianorock"
+    {
+      "genreName": "viral pop",
+      "positioning": {
+        "top": 10233,
+        "left": 765
+      },
+      "style": {
+        "color": "#849506",
+        "fontSize": "111%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/514581d4aa2483fc1ad89a46417418893aa387f1",
+        "title": "e.g. Sam Tsui \"Easy On Me - Piano Acoustic\"",
+        "trackId": "2obimSIFiANEV0k8LMX1GQ"
+      },
+      "elementId": "item111",
+      "href": "https://everynoise.com/engenremap-viralpop.html"
+    },
+    {
+      "genreName": "piano rock",
+      "positioning": {
+        "top": 12549,
+        "left": 588
+      },
+      "style": {
+        "color": "#9a820c",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/12219c6fd17e96b5196e2ec083d825ee8d13b8e3",
+        "title": "e.g. Jack's Mannequin \"Dark Blue - 2015 Remastered\"",
+        "trackId": "3tZwKujD64Ad6vlDVxZOrg"
+      },
+      "elementId": "item139",
+      "href": "https://everynoise.com/engenremap-pianorock.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item21",
   "href": "https://everynoise.com/artistprofile.html?id=39n26t1ksGP6zwBmfIPkPN",
-  "id": "39n26t1ksGP6zwBmfIPkPN",
+  "spotifyId": "39n26t1ksGP6zwBmfIPkPN",
+  "itunesId": null,
   "genres": [
-    "musicacostarricense",
-    "rocktico"
+    {
+      "genreName": "musica costarricense",
+      "positioning": {
+        "top": 13010,
+        "left": 824
+      },
+      "style": {
+        "color": "#84911d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/78d61d776cd00f656243639fb398b8b376a81bd2",
+        "title": "e.g. Max Goldenberg \"Ausencia\"",
+        "trackId": "6oMWMgDdmwZQvC46B1N0B8"
+      },
+      "elementId": "item4113",
+      "href": "https://everynoise.com/engenremap-musicacostarricense.html"
+    },
+    {
+      "genreName": "rock tico",
+      "positioning": {
+        "top": 6641,
+        "left": 471
+      },
+      "style": {
+        "color": "#be7419",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/570b3505ef32bd1155012a030cf6e5a370280c62",
+        "title": "e.g. El Parque \"Juana Escobar (Juanita)\"",
+        "trackId": "0EdLNXLUojmemtNXmgWYrX"
+      },
+      "elementId": "item4334",
+      "href": "https://everynoise.com/engenremap-rocktico.html"
+    }
   ]
 }

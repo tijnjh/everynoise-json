@@ -15,9 +15,44 @@
   },
   "elementId": "item18",
   "href": "https://everynoise.com/artistprofile.html?id=6nTXL0DkmSqjvcKjn6hCUz",
-  "id": "6nTXL0DkmSqjvcKjn6hCUz",
+  "spotifyId": "6nTXL0DkmSqjvcKjn6hCUz",
+  "itunesId": null,
   "genres": [
-    "bongoflava",
-    "ugandanpop"
+    {
+      "genreName": "bongo flava",
+      "positioning": {
+        "top": 9418,
+        "left": 1077
+      },
+      "style": {
+        "color": "#b48b0a",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/899b896b554d1bf22f44928d779f0e1bbace01b3",
+        "title": "e.g. MwanaFA \"We Endelea Tu\"",
+        "trackId": "7oRMxaUh0zlqLKirR9p86j"
+      },
+      "elementId": "item2001",
+      "href": "https://everynoise.com/engenremap-bongoflava.html"
+    },
+    {
+      "genreName": "ugandan pop",
+      "positioning": {
+        "top": 6550,
+        "left": 1084
+      },
+      "style": {
+        "color": "#bc8905",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c4a4189299398bf96d8e6ad14f3320787646b09c",
+        "title": "e.g. Irene Ntale \"Gyobera\"",
+        "trackId": "3Z3S2T9qMVwoQbp28QtF9P"
+      },
+      "elementId": "item2990",
+      "href": "https://everynoise.com/engenremap-ugandanpop.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item91",
   "href": "https://everynoise.com/artistprofile.html?id=0r5NjH98kO8P3gmofHWXrI",
-  "id": "0r5NjH98kO8P3gmofHWXrI",
+  "spotifyId": "0r5NjH98kO8P3gmofHWXrI",
+  "itunesId": null,
   "genres": [
-    "musicacostena",
-    "musicamixteca"
+    {
+      "genreName": "musica costena",
+      "positioning": {
+        "top": 10833,
+        "left": 1112
+      },
+      "style": {
+        "color": "#aa8b06",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/85c1ae75e4034e0cf116618f5635c3f7cec53630",
+        "title": "e.g. Raza Costeña \"Coyuyo\"",
+        "trackId": "5Ae6gz5x08Fnr3ryeahykN"
+      },
+      "elementId": "item1692",
+      "href": "https://everynoise.com/engenremap-musicacostena.html"
+    },
+    {
+      "genreName": "musica mixteca",
+      "positioning": {
+        "top": 11489,
+        "left": 1032
+      },
+      "style": {
+        "color": "#aa8f1b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/dc10e50ec99899196089ffca4ccdbcb36127010d",
+        "title": "e.g. El Atrevido Y Su Organo Melodico \"La Morena\"",
+        "trackId": "0cwxAa8c2h4k4mHsrl40nG"
+      },
+      "elementId": "item3371",
+      "href": "https://everynoise.com/engenremap-musicamixteca.html"
+    }
   ]
 }

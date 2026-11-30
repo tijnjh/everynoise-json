@@ -15,11 +15,80 @@
   },
   "elementId": "item9",
   "href": "https://everynoise.com/artistprofile.html?id=53KwLdlmrlCelAZMaLVZqU",
-  "id": "53KwLdlmrlCelAZMaLVZqU",
+  "spotifyId": "53KwLdlmrlCelAZMaLVZqU",
+  "itunesId": null,
   "genres": [
-    "artpop",
-    "indietronica",
-    "indiesoul",
-    "ukalternativepop"
+    {
+      "genreName": "art pop",
+      "positioning": {
+        "top": 9611,
+        "left": 599
+      },
+      "style": {
+        "color": "#8c8b3b",
+        "fontSize": "117%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/559376c76e6833bf834b2cd49190be0c1531a456",
+        "title": "e.g. Julia Holter \"Sun Girl\"",
+        "trackId": "0sMgwHapnEjJ7ixPHuvE8m"
+      },
+      "elementId": "item43",
+      "href": "https://everynoise.com/engenremap-artpop.html"
+    },
+    {
+      "genreName": "indietronica",
+      "positioning": {
+        "top": 5143,
+        "left": 677
+      },
+      "style": {
+        "color": "#a78747",
+        "fontSize": "115%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5f13f4fe96ec9766dfcf0ea5b977190245502a4b",
+        "title": "e.g. Phantogram \"Black Out Days\"",
+        "trackId": "6xWIuPEnPIODp4dCRsAd5I"
+      },
+      "elementId": "item62",
+      "href": "https://everynoise.com/engenremap-indietronica.html"
+    },
+    {
+      "genreName": "indie soul",
+      "positioning": {
+        "top": 7210,
+        "left": 949
+      },
+      "style": {
+        "color": "#928d4a",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/632d6c82c76df12239b31e81936f7ca316a3d45b",
+        "title": "e.g. Tom Misch \"It Runs Through Me\"",
+        "trackId": "0vMctOnb4YNIvbqgkbWNDy"
+      },
+      "elementId": "item186",
+      "href": "https://everynoise.com/engenremap-indiesoul.html"
+    },
+    {
+      "genreName": "uk alternative pop",
+      "positioning": {
+        "top": 7643,
+        "left": 650
+      },
+      "style": {
+        "color": "#968d1c",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5c70671d300023689f92f565aa23cfa82c6daf39",
+        "title": "e.g. James Blake \"Mile High (feat. Travis Scott & Metro Boomin)\"",
+        "trackId": "4cQrSREMqBSvJ8ZzBZjVb8"
+      },
+      "elementId": "item482",
+      "href": "https://everynoise.com/engenremap-ukalternativepop.html"
+    }
   ]
 }

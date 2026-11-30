@@ -15,10 +15,62 @@
   },
   "elementId": "item124",
   "href": "https://everynoise.com/artistprofile.html?id=5GC20ois9v1Fn9SvW4NXiz",
-  "id": "5GC20ois9v1Fn9SvW4NXiz",
+  "spotifyId": "5GC20ois9v1Fn9SvW4NXiz",
+  "itunesId": null,
   "genres": [
-    "musicatradicionalcubana",
-    "cubanrumba",
-    "cubanfunk"
+    {
+      "genreName": "musica tradicional cubana",
+      "positioning": {
+        "top": 16745,
+        "left": 1023
+      },
+      "style": {
+        "color": "#868331",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7e6da4424bc9db17120a5b13add904ca74862c18",
+        "title": "e.g. Ñico Saquito \"Maria Cristina\"",
+        "trackId": "3hqjYthxFa5f21ISWn9xdN"
+      },
+      "elementId": "item1268",
+      "href": "https://everynoise.com/engenremap-musicatradicionalcubana.html"
+    },
+    {
+      "genreName": "cuban rumba",
+      "positioning": {
+        "top": 16628,
+        "left": 986
+      },
+      "style": {
+        "color": "#877f3a",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/df443db646e5d47de1361c166355835eb214fce0",
+        "title": "e.g. Los Papines \"Mi Quinto\"",
+        "trackId": "4mt3saw0fMbkI4hH0yggx0"
+      },
+      "elementId": "item2588",
+      "href": "https://everynoise.com/engenremap-cubanrumba.html"
+    },
+    {
+      "genreName": "cuban funk",
+      "positioning": {
+        "top": 14736,
+        "left": 1002
+      },
+      "style": {
+        "color": "#9c7b4b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1c79b3e61a5c662c87c371b4545561d09aa98953",
+        "title": "e.g. Irakere \"La Explosión (Instrumental) - Ao Vivo\"",
+        "trackId": "460e8voeb8mHQA8kl4AQMq"
+      },
+      "elementId": "item5199",
+      "href": "https://everynoise.com/engenremap-cubanfunk.html"
+    }
   ]
 }

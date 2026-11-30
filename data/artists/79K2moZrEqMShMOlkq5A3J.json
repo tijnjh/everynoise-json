@@ -15,11 +15,80 @@
   },
   "elementId": "item131",
   "href": "https://everynoise.com/artistprofile.html?id=79K2moZrEqMShMOlkq5A3J",
-  "id": "79K2moZrEqMShMOlkq5A3J",
+  "spotifyId": "79K2moZrEqMShMOlkq5A3J",
+  "itunesId": null,
   "genres": [
-    "progressivebluegrass",
-    "instrumentalbluegrass",
-    "mandolin",
-    "classicalmandolin"
+    {
+      "genreName": "progressive bluegrass",
+      "positioning": {
+        "top": 15349,
+        "left": 751
+      },
+      "style": {
+        "color": "#779436",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/09b9ed261aaad519d1d29283fcbb96f0cf5a104a",
+        "title": "e.g. Sam Bush \"Play By Your Own Rules\"",
+        "trackId": "1ckFSTIyJECBMf9PX0Ezhc"
+      },
+      "elementId": "item900",
+      "href": "https://everynoise.com/engenremap-progressivebluegrass.html"
+    },
+    {
+      "genreName": "instrumental bluegrass",
+      "positioning": {
+        "top": 15009,
+        "left": 793
+      },
+      "style": {
+        "color": "#759a6f",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/89d9205616e27e4bdb9ddad9b395819ae7a4d71d",
+        "title": "e.g. Adam Steffey \"Durang's Hornpipe\"",
+        "trackId": "3641YZnq3rVsdJB4DPXDpt"
+      },
+      "elementId": "item2499",
+      "href": "https://everynoise.com/engenremap-instrumentalbluegrass.html"
+    },
+    {
+      "genreName": "mandolin",
+      "positioning": {
+        "top": 15693,
+        "left": 860
+      },
+      "style": {
+        "color": "#709b5b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4cdf7113a6f7e5df0438f59fd2deece0174e6a8b",
+        "title": "e.g. Mike Marshall \"Big Country - Instrumental\"",
+        "trackId": "7N3SAicdAPqwRXu7luvNl2"
+      },
+      "elementId": "item3077",
+      "href": "https://everynoise.com/engenremap-mandolin.html"
+    },
+    {
+      "genreName": "classical mandolin",
+      "positioning": {
+        "top": 17914,
+        "left": 1009
+      },
+      "style": {
+        "color": "#43a07c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/14d51fc2ce028a94a02abe5235042402fceadd50",
+        "title": "e.g. Avi Avital \"Mandolin Concerto in C Major, RV 425: I. Allegro\"",
+        "trackId": "72zbFmNmMRp3ERWpf5YC1h"
+      },
+      "elementId": "item5113",
+      "href": "https://everynoise.com/engenremap-classicalmandolin.html"
+    }
   ]
 }

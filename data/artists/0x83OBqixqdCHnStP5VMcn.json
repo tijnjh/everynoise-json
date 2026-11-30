@@ -15,13 +15,116 @@
   },
   "elementId": "item76",
   "href": "https://everynoise.com/artistprofile.html?id=0x83OBqixqdCHnStP5VMcn",
-  "id": "0x83OBqixqdCHnStP5VMcn",
+  "spotifyId": "0x83OBqixqdCHnStP5VMcn",
+  "itunesId": null,
   "genres": [
-    "soul",
-    "classicsoul",
-    "rockandroll",
-    "motown",
-    "doowop",
-    "classicgirlgroup"
+    {
+      "genreName": "soul",
+      "positioning": {
+        "top": 16511,
+        "left": 832
+      },
+      "style": {
+        "color": "#698716",
+        "fontSize": "114%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b7d1edc8d69475f33a6025d4746bb02b04df4adc",
+        "title": "e.g. Curtis Mayfield \"Move On Up\"",
+        "trackId": "2cK7SJ2O3CqDRHeixvFKgh"
+      },
+      "elementId": "item68",
+      "href": "https://everynoise.com/engenremap-soul.html"
+    },
+    {
+      "genreName": "classic soul",
+      "positioning": {
+        "top": 14736,
+        "left": 802
+      },
+      "style": {
+        "color": "#7f820f",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/aaa5ade3fb7152515dc70e4814d98ccff6d91be9",
+        "title": "e.g. The Persuaders \"Thin Line Between Love and Hate\"",
+        "trackId": "6uDRZi9MOTtkuNUHMfREib"
+      },
+      "elementId": "item204",
+      "href": "https://everynoise.com/engenremap-classicsoul.html"
+    },
+    {
+      "genreName": "rock-and-roll",
+      "positioning": {
+        "top": 15435,
+        "left": 739
+      },
+      "style": {
+        "color": "#84800e",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9ec42ccff69fddc168527bbb16e7aebf2d4e3476",
+        "title": "e.g. The Big Bopper \"Chantilly Lace\"",
+        "trackId": "07GtDOCxmye5KDWsTSACPk"
+      },
+      "elementId": "item230",
+      "href": "https://everynoise.com/engenremap-rockandroll.html"
+    },
+    {
+      "genreName": "motown",
+      "positioning": {
+        "top": 12413,
+        "left": 777
+      },
+      "style": {
+        "color": "#977a0b",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cbec6992f014a194274675a7aaa6ca21e22b0b81",
+        "title": "e.g. Four Tops \"I Can't Help Myself (Sugar Pie, Honey Bunch)\"",
+        "trackId": "6b6IMqP565TbtFFZg9iFf3"
+      },
+      "elementId": "item233",
+      "href": "https://everynoise.com/engenremap-motown.html"
+    },
+    {
+      "genreName": "doo-wop",
+      "positioning": {
+        "top": 15361,
+        "left": 700
+      },
+      "style": {
+        "color": "#7b8105",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/08532c5911e60b516d9e176252299a6a09f3cf27",
+        "title": "e.g. The Crests \"Step By Step\"",
+        "trackId": "0z8iTPpDbxL2JckvIids6T"
+      },
+      "elementId": "item861",
+      "href": "https://everynoise.com/engenremap-doowop.html"
+    },
+    {
+      "genreName": "classic girl group",
+      "positioning": {
+        "top": 14095,
+        "left": 703
+      },
+      "style": {
+        "color": "#8e7e05",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5bc1034ab040f4abe664edf9446c7642bf8d3e73",
+        "title": "e.g. The Crystals \"Then He Kissed Me\"",
+        "trackId": "7jeOETwLUP84mPQzxlD5nh"
+      },
+      "elementId": "item1043",
+      "href": "https://everynoise.com/engenremap-classicgirlgroup.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item6",
   "href": "https://everynoise.com/artistprofile.html?id=2i7eicY861BbA05MgY3bpr",
-  "id": "2i7eicY861BbA05MgY3bpr",
+  "spotifyId": "2i7eicY861BbA05MgY3bpr",
+  "itunesId": 1446926113,
   "genres": [
-    "staffband",
-    "marsmuziek"
+    {
+      "genreName": "staff band",
+      "positioning": {
+        "top": 21620,
+        "left": 231
+      },
+      "style": {
+        "color": "#349593",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d43c50f1b46daed67e94a5fd5bbd92557aa8d844",
+        "title": "e.g. Newton Citadel Band \"Red Shield\"",
+        "trackId": "6jmYItF50WjPxHdMFw8gTd"
+      },
+      "elementId": "item5435",
+      "href": "https://everynoise.com/engenremap-staffband.html"
+    },
+    {
+      "genreName": "marsmuziek",
+      "positioning": {
+        "top": 19007,
+        "left": 566
+      },
+      "style": {
+        "color": "#6b73b0",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/50d95230500da87ebee43effadd267a6fd63ecdf",
+        "title": "e.g. Johan Willem Friso Kapel \"Udo Jürgens Live\"",
+        "trackId": "4zOhT7FhxeW6ycmCVYwE6k"
+      },
+      "elementId": "item5953",
+      "href": "https://everynoise.com/engenremap-marsmuziek.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item155",
   "href": "https://everynoise.com/artistprofile.html?id=0WuwdC5RXZ3UNa1CI64O6p",
-  "id": "0WuwdC5RXZ3UNa1CI64O6p",
+  "spotifyId": "0WuwdC5RXZ3UNa1CI64O6p",
+  "itunesId": null,
   "genres": [
-    "reunionpop",
-    "sega"
+    {
+      "genreName": "reunion pop",
+      "positioning": {
+        "top": 9027,
+        "left": 1060
+      },
+      "style": {
+        "color": "#a78b13",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2165732d3fac791f5ae4ba4eaa92b05f32a31895",
+        "title": "e.g. Soldat Tatane \"Le médicament\"",
+        "trackId": "74F0MmLYpOg1m4GIAPvn7X"
+      },
+      "elementId": "item2570",
+      "href": "https://everynoise.com/engenremap-reunionpop.html"
+    },
+    {
+      "genreName": "sega",
+      "positioning": {
+        "top": 9100,
+        "left": 1015
+      },
+      "style": {
+        "color": "#a6850f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8748cba39370698c7514c0cdae93736461c4b6a3",
+        "title": "e.g. Racine des Iles \"Moin lé la mem - Séga\"",
+        "trackId": "0qcQhsvAS7zyXI4YpjrmSj"
+      },
+      "elementId": "item4077",
+      "href": "https://everynoise.com/engenremap-sega.html"
+    }
   ]
 }

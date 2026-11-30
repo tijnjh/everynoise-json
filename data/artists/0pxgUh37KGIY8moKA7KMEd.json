@@ -15,9 +15,44 @@
   },
   "elementId": "item128",
   "href": "https://everynoise.com/artistprofile.html?id=0pxgUh37KGIY8moKA7KMEd",
-  "id": "0pxgUh37KGIY8moKA7KMEd",
+  "spotifyId": "0pxgUh37KGIY8moKA7KMEd",
+  "itunesId": null,
   "genres": [
-    "bostonindie",
-    "diyemo"
+    {
+      "genreName": "boston indie",
+      "positioning": {
+        "top": 10907,
+        "left": 435
+      },
+      "style": {
+        "color": "#9b822f",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/766faf3442b882b6b3280068ff9faa1bb55f8fda",
+        "title": "e.g. Palehound \"Eye On The Bat\"",
+        "trackId": "7HRBGUCJQSjsPoYeB96OlM"
+      },
+      "elementId": "item1440",
+      "href": "https://everynoise.com/engenremap-bostonindie.html"
+    },
+    {
+      "genreName": "diy emo",
+      "positioning": {
+        "top": 8025,
+        "left": 341
+      },
+      "style": {
+        "color": "#b37725",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a4b8001a7dcbab8dd0045a7dd776d2433f43a951",
+        "title": "e.g. Stars Hollow \"Tadpole\"",
+        "trackId": "4fzDMXvDbfi78rLM9cdkEv"
+      },
+      "elementId": "item1739",
+      "href": "https://everynoise.com/engenremap-diyemo.html"
+    }
   ]
 }

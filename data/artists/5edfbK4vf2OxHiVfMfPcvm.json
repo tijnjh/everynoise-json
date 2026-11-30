@@ -15,9 +15,44 @@
   },
   "elementId": "item25",
   "href": "https://everynoise.com/artistprofile.html?id=5edfbK4vf2OxHiVfMfPcvm",
-  "id": "5edfbK4vf2OxHiVfMfPcvm",
+  "spotifyId": "5edfbK4vf2OxHiVfMfPcvm",
+  "itunesId": null,
   "genres": [
-    "nederpop",
-    "piratenmuziek"
+    {
+      "genreName": "nederpop",
+      "positioning": {
+        "top": 12338,
+        "left": 615
+      },
+      "style": {
+        "color": "#868713",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/25242b870979fd70243b80448294fc4b5f85b5fe",
+        "title": "e.g. Earth & Fire \"Weekend\"",
+        "trackId": "5COEZEGmgolCyrMZPvWviH"
+      },
+      "elementId": "item1188",
+      "href": "https://everynoise.com/engenremap-nederpop.html"
+    },
+    {
+      "genreName": "piratenmuziek",
+      "positioning": {
+        "top": 9495,
+        "left": 748
+      },
+      "style": {
+        "color": "#9a860a",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c8ee845f8f2ea95e49000de6bc97fa8b5843c7d4",
+        "title": "e.g. Jenny \"Als de Dag Begint\"",
+        "trackId": "089wWZhswXIMKc4bDvCP9D"
+      },
+      "elementId": "item2560",
+      "href": "https://everynoise.com/engenremap-piratenmuziek.html"
+    }
   ]
 }

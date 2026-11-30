@@ -15,9 +15,44 @@
   },
   "elementId": "item202",
   "href": "https://everynoise.com/artistprofile.html?id=3cG0EWvyO2JGkNLL0ecizy",
-  "id": "3cG0EWvyO2JGkNLL0ecizy",
+  "spotifyId": "3cG0EWvyO2JGkNLL0ecizy",
+  "itunesId": null,
   "genres": [
-    "southernsoul",
-    "soulblues"
+    {
+      "genreName": "southern soul",
+      "positioning": {
+        "top": 13274,
+        "left": 845
+      },
+      "style": {
+        "color": "#848110",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/38159b3c325bc06dc42c4858b8296e1f03e8e957",
+        "title": "e.g. Joe Simon \"Drowning in the Sea of Love\"",
+        "trackId": "1hbf8AWhIfIQk8V9KqTRAl"
+      },
+      "elementId": "item389",
+      "href": "https://everynoise.com/engenremap-southernsoul.html"
+    },
+    {
+      "genreName": "soul blues",
+      "positioning": {
+        "top": 16423,
+        "left": 854
+      },
+      "style": {
+        "color": "#728412",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e2d93ca798309a135b8e9a687b738f26e2c936fa",
+        "title": "e.g. John Primer \"Pay the Price\"",
+        "trackId": "7wWH5g020mkyhjo0zzL3ty"
+      },
+      "elementId": "item579",
+      "href": "https://everynoise.com/engenremap-soulblues.html"
+    }
   ]
 }

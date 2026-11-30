@@ -15,9 +15,44 @@
   },
   "elementId": "item55",
   "href": "https://everynoise.com/artistprofile.html?id=32jhwDRPAFGsySbXUw2Z1t",
-  "id": "32jhwDRPAFGsySbXUw2Z1t",
+  "spotifyId": "32jhwDRPAFGsySbXUw2Z1t",
+  "itunesId": null,
   "genres": [
-    "progressivedeathmetal",
-    "dutchdeathmetal"
+    {
+      "genreName": "progressive death metal",
+      "positioning": {
+        "top": 9737,
+        "left": 185
+      },
+      "style": {
+        "color": "#d05f6b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e7aa36b70ce09f47264065c0fc4e953a3664cef1",
+        "title": "e.g. Alkaloid \"The Cambrian Explosion\"",
+        "trackId": "532OzeMf9bEVxbMEkI156e"
+      },
+      "elementId": "item2823",
+      "href": "https://everynoise.com/engenremap-progressivedeathmetal.html"
+    },
+    {
+      "genreName": "dutch death metal",
+      "positioning": {
+        "top": 10330,
+        "left": 138
+      },
+      "style": {
+        "color": "#e83e78",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fdb417c8c16a33f19f6e2604fed3955443a2b67b",
+        "title": "e.g. Asphyx \"Deathhammer\"",
+        "trackId": "2ksYrC3madk64jdG4XMt10"
+      },
+      "elementId": "item4778",
+      "href": "https://everynoise.com/engenremap-dutchdeathmetal.html"
+    }
   ]
 }

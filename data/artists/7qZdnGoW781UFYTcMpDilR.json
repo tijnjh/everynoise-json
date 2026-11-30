@@ -15,9 +15,44 @@
   },
   "elementId": "item62",
   "href": "https://everynoise.com/artistprofile.html?id=7qZdnGoW781UFYTcMpDilR",
-  "id": "7qZdnGoW781UFYTcMpDilR",
+  "spotifyId": "7qZdnGoW781UFYTcMpDilR",
+  "itunesId": null,
   "genres": [
-    "glamrock",
-    "pubrock"
+    {
+      "genreName": "glam rock",
+      "positioning": {
+        "top": 11355,
+        "left": 528
+      },
+      "style": {
+        "color": "#ac711a",
+        "fontSize": "111%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/140ac147a161594b2af013c36f29ee52495df989",
+        "title": "e.g. T. Rex \"Get It On\"",
+        "trackId": "0LoQuiekvzqx7n8flgEKzF"
+      },
+      "elementId": "item133",
+      "href": "https://everynoise.com/engenremap-glamrock.html"
+    },
+    {
+      "genreName": "pub rock",
+      "positioning": {
+        "top": 9390,
+        "left": 563
+      },
+      "style": {
+        "color": "#b76c1d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/086ccde158b4818e27086fe34551ca1d71d86aca",
+        "title": "e.g. Graham Parker \"Almost Thanksgiving Day\"",
+        "trackId": "6HoTkT5bN1U5uvyPG6l9U2"
+      },
+      "elementId": "item2014",
+      "href": "https://everynoise.com/engenremap-pubrock.html"
+    }
   ]
 }

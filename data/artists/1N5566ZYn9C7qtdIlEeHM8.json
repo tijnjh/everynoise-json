@@ -15,9 +15,44 @@
   },
   "elementId": "item90",
   "href": "https://everynoise.com/artistprofile.html?id=1N5566ZYn9C7qtdIlEeHM8",
-  "id": "1N5566ZYn9C7qtdIlEeHM8",
+  "spotifyId": "1N5566ZYn9C7qtdIlEeHM8",
+  "itunesId": null,
   "genres": [
-    "norwegianpop",
-    "classicnorwegianpop"
+    {
+      "genreName": "norwegian pop",
+      "positioning": {
+        "top": 8802,
+        "left": 624
+      },
+      "style": {
+        "color": "#8e9112",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e786a574eb5ba9cf3cf84a88b6024d19584b55eb",
+        "title": "e.g. Sondre Justad \"Ikke som de andre\"",
+        "trackId": "3lYlbSVfxrSDE7FwO5fzzI"
+      },
+      "elementId": "item502",
+      "href": "https://everynoise.com/engenremap-norwegianpop.html"
+    },
+    {
+      "genreName": "classic norwegian pop",
+      "positioning": {
+        "top": 13884,
+        "left": 689
+      },
+      "style": {
+        "color": "#779309",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/27c77620bd0c56c0d467710a7164f990761fe6f7",
+        "title": "e.g. Anita Skorgan \"Jeg Vil Bygge Meg En Gård\"",
+        "trackId": "0265r9LqyHSRicBonasjlz"
+      },
+      "elementId": "item1944",
+      "href": "https://everynoise.com/engenremap-classicnorwegianpop.html"
+    }
   ]
 }

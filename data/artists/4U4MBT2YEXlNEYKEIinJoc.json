@@ -15,9 +15,44 @@
   },
   "elementId": "item109",
   "href": "https://everynoise.com/artistprofile.html?id=4U4MBT2YEXlNEYKEIinJoc",
-  "id": "4U4MBT2YEXlNEYKEIinJoc",
+  "spotifyId": "4U4MBT2YEXlNEYKEIinJoc",
+  "itunesId": null,
   "genres": [
-    "indiepop",
-    "londonindie"
+    {
+      "genreName": "indie pop",
+      "positioning": {
+        "top": 11292,
+        "left": 573
+      },
+      "style": {
+        "color": "#81931e",
+        "fontSize": "112%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/24014ce72466a645baf03cee71fb065bfffef740",
+        "title": "e.g. Phoebe Bridgers \"Motion Sickness\"",
+        "trackId": "5xo8RrjJ9CVNrtRg2S3B1R"
+      },
+      "elementId": "item92",
+      "href": "https://everynoise.com/engenremap-indiepop.html"
+    },
+    {
+      "genreName": "london indie",
+      "positioning": {
+        "top": 7866,
+        "left": 506
+      },
+      "style": {
+        "color": "#a78220",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4a9e9651f00a874c5ec9965d3aef6fc5409ab73e",
+        "title": "e.g. The Big Moon \"Your Light\"",
+        "trackId": "1oA9hE3IxT8moluIvq9Uc8"
+      },
+      "elementId": "item2656",
+      "href": "https://everynoise.com/engenremap-londonindie.html"
+    }
   ]
 }

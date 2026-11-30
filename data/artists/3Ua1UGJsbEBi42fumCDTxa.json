@@ -15,9 +15,44 @@
   },
   "elementId": "item41",
   "href": "https://everynoise.com/artistprofile.html?id=3Ua1UGJsbEBi42fumCDTxa",
-  "id": "3Ua1UGJsbEBi42fumCDTxa",
+  "spotifyId": "3Ua1UGJsbEBi42fumCDTxa",
+  "itunesId": 201603340,
   "genres": [
-    "neoclassicism",
-    "britishmodernclassical"
+    {
+      "genreName": "neoclassicism",
+      "positioning": {
+        "top": 21852,
+        "left": 372
+      },
+      "style": {
+        "color": "#219a9f",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f5d3ee7dc3fa2be2076aab342ba503f0cc197f40",
+        "title": "e.g. Paul Hindemith \"In einer Nacht, Op. 15: No. 2, Sehr langsam\"",
+        "trackId": "0b0NXgRU5fX5U6dfjYsgKe"
+      },
+      "elementId": "item1747",
+      "href": "https://everynoise.com/engenremap-neoclassicism.html"
+    },
+    {
+      "genreName": "british modern classical",
+      "positioning": {
+        "top": 21914,
+        "left": 229
+      },
+      "style": {
+        "color": "#1d9c89",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3bb747f15bb86577a37f1bc47c34815a40dd0f63",
+        "title": "e.g. Frank Bridge \"Berceuse (Arr. For viola and piano)\"",
+        "trackId": "6tWg05l8fgCms52XX9qI2C"
+      },
+      "elementId": "item2339",
+      "href": "https://everynoise.com/engenremap-britishmodernclassical.html"
+    }
   ]
 }

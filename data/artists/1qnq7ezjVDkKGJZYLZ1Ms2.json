@@ -15,10 +15,62 @@
   },
   "elementId": "item195",
   "href": "https://everynoise.com/artistprofile.html?id=1qnq7ezjVDkKGJZYLZ1Ms2",
-  "id": "1qnq7ezjVDkKGJZYLZ1Ms2",
+  "spotifyId": "1qnq7ezjVDkKGJZYLZ1Ms2",
+  "itunesId": null,
   "genres": [
-    "vintagejazz",
-    "stride",
-    "ragtime"
+    {
+      "genreName": "vintage jazz",
+      "positioning": {
+        "top": 20164,
+        "left": 1032
+      },
+      "style": {
+        "color": "#56847a",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/80f8c2ace00bb8b176a78707f0a4690e2d03e65d",
+        "title": "e.g. Aileen Stanley \"My Little Bimbo Down On the Bambo Isle (Recorded August 1920)\"",
+        "trackId": "0pQNrBhxJTO0JEA7JAIJUe"
+      },
+      "elementId": "item2284",
+      "href": "https://everynoise.com/engenremap-vintagejazz.html"
+    },
+    {
+      "genreName": "stride",
+      "positioning": {
+        "top": 20351,
+        "left": 1051
+      },
+      "style": {
+        "color": "#4d8f98",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/05c49b807c668c2ba8a5c5de1b1ca5c2d57ae3cd",
+        "title": "e.g. Don Ewell \"Good Morning Blues\"",
+        "trackId": "0p27TIJNIrckXsBHq1AeHo"
+      },
+      "elementId": "item2661",
+      "href": "https://everynoise.com/engenremap-stride.html"
+    },
+    {
+      "genreName": "ragtime",
+      "positioning": {
+        "top": 20526,
+        "left": 1075
+      },
+      "style": {
+        "color": "#5490a8",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a36b283bf0d0653c9b1ce50b11c0d65f39d0a3b0",
+        "title": "e.g. James P. Johnson \"If I Could Be With You\"",
+        "trackId": "2ok60XQkeCE7EuEJB8OJNU"
+      },
+      "elementId": "item4330",
+      "href": "https://everynoise.com/engenremap-ragtime.html"
+    }
   ]
 }

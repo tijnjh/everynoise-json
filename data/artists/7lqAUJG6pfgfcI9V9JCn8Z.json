@@ -15,9 +15,44 @@
   },
   "elementId": "item86",
   "href": "https://everynoise.com/artistprofile.html?id=7lqAUJG6pfgfcI9V9JCn8Z",
-  "id": "7lqAUJG6pfgfcI9V9JCn8Z",
+  "spotifyId": "7lqAUJG6pfgfcI9V9JCn8Z",
+  "itunesId": 983294064,
   "genres": [
-    "medievalrock",
-    "tavern"
+    {
+      "genreName": "medieval rock",
+      "positioning": {
+        "top": 5582,
+        "left": 435
+      },
+      "style": {
+        "color": "#c56d1c",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/84f91931325703bd63c3997cf7bce807b83da100",
+        "title": "e.g. Ignis Fatuu \"Spiel des Lebens\"",
+        "trackId": "3WKAp41p6HpTA0bdH3khKl"
+      },
+      "elementId": "item997",
+      "href": "https://everynoise.com/engenremap-medievalrock.html"
+    },
+    {
+      "genreName": "tavern",
+      "positioning": {
+        "top": 13343,
+        "left": 556
+      },
+      "style": {
+        "color": "#80926b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d3b01ef0e74587917d34021bb7265ce86715fea6",
+        "title": "e.g. Jessica Baran-Surel \"Laridé\"",
+        "trackId": "1L2uumDuOxndZvcBWrQ64w"
+      },
+      "elementId": "item4934",
+      "href": "https://everynoise.com/engenremap-tavern.html"
+    }
   ]
 }

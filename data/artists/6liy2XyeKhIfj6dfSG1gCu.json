@@ -15,10 +15,62 @@
   },
   "elementId": "item148",
   "href": "https://everynoise.com/artistprofile.html?id=6liy2XyeKhIfj6dfSG1gCu",
-  "id": "6liy2XyeKhIfj6dfSG1gCu",
+  "spotifyId": "6liy2XyeKhIfj6dfSG1gCu",
+  "itunesId": null,
   "genres": [
-    "funkcarioca",
-    "funkrj",
-    "ravefunk"
+    {
+      "genreName": "funk carioca",
+      "positioning": {
+        "top": 6550,
+        "left": 1205
+      },
+      "style": {
+        "color": "#b38605",
+        "fontSize": "111%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/00e6f782cba094089dc177063fe2db8cb0dcdc3b",
+        "title": "e.g. ZAAC \"Vai Embrazando\"",
+        "trackId": "41RtcX3L4Ee6AzgZEBkMFC"
+      },
+      "elementId": "item134",
+      "href": "https://everynoise.com/engenremap-funkcarioca.html"
+    },
+    {
+      "genreName": "funk rj",
+      "positioning": {
+        "top": 6166,
+        "left": 1278
+      },
+      "style": {
+        "color": "#b3840d",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2e7253404c1cf5fbc9a076fad70f8d3e3f90dc15",
+        "title": "e.g. MC LEON \"Olha Quem Tá Vindo Ali, Tropa do Bx\"",
+        "trackId": "5ofc5c2LAqFeiTUDsQMME5"
+      },
+      "elementId": "item281",
+      "href": "https://everynoise.com/engenremap-funkrj.html"
+    },
+    {
+      "genreName": "rave funk",
+      "positioning": {
+        "top": 6941,
+        "left": 1337
+      },
+      "style": {
+        "color": "#b3800c",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/26b32ea9d0e1b43be5dc9a5c5473fb9f09c3344b",
+        "title": "e.g. DJ DN \"Só Tapão Nervoso Vs Toma Catucada Violenta\"",
+        "trackId": "2BEGTomoM88uGMOzRmZirl"
+      },
+      "elementId": "item913",
+      "href": "https://everynoise.com/engenremap-ravefunk.html"
+    }
   ]
 }

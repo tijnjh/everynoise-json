@@ -15,9 +15,44 @@
   },
   "elementId": "item69",
   "href": "https://everynoise.com/artistprofile.html?id=4C1LxwmYEq4gpJOkhL7jm9",
-  "id": "4C1LxwmYEq4gpJOkhL7jm9",
+  "spotifyId": "4C1LxwmYEq4gpJOkhL7jm9",
+  "itunesId": null,
   "genres": [
-    "operametal",
-    "finnishmelodeath"
+    {
+      "genreName": "opera metal",
+      "positioning": {
+        "top": 7571,
+        "left": 198
+      },
+      "style": {
+        "color": "#c07034",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/021dffb7133f9a1b9aa13fc1e5c21e18fd64dd7c",
+        "title": "e.g. Diabulus in Musica \"The Misfit's Swing\"",
+        "trackId": "5mSYEalxJDAFW6nWGAWBpH"
+      },
+      "elementId": "item1468",
+      "href": "https://everynoise.com/engenremap-operametal.html"
+    },
+    {
+      "genreName": "finnish melodeath",
+      "positioning": {
+        "top": 4759,
+        "left": 131
+      },
+      "style": {
+        "color": "#e05c56",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/94d52b2b7fe9dea03cbbece64ad0e73f68bd68f5",
+        "title": "e.g. Before The Dawn \"Deadsong\"",
+        "trackId": "70uBwhlKqPLWDPu49q9Rut"
+      },
+      "elementId": "item2082",
+      "href": "https://everynoise.com/engenremap-finnishmelodeath.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item56",
   "href": "https://everynoise.com/artistprofile.html?id=6MmRTVIPIe35OsFqWgRKQJ",
-  "id": "6MmRTVIPIe35OsFqWgRKQJ",
+  "spotifyId": "6MmRTVIPIe35OsFqWgRKQJ",
+  "itunesId": null,
   "genres": [
-    "chanson",
-    "vintagefrenchelectronic"
+    {
+      "genreName": "chanson",
+      "positioning": {
+        "top": 16202,
+        "left": 756
+      },
+      "style": {
+        "color": "#6b9007",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8de86861b43512362a32d9e5afb72ae98a9a6a14",
+        "title": "e.g. Alain Souchon \"Foule sentimentale\"",
+        "trackId": "2W4ZxAHZAXOf6r65pCskGR"
+      },
+      "elementId": "item259",
+      "href": "https://everynoise.com/engenremap-chanson.html"
+    },
+    {
+      "genreName": "vintage french electronic",
+      "positioning": {
+        "top": 13392,
+        "left": 573
+      },
+      "style": {
+        "color": "#7c8878",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/65d336d44de7dafcb6a17ab8aa5c32fd689a645a",
+        "title": "e.g. François de Roubaix \"Dernier domicile connu - Bande originale du film \"Dernier domicile connu\"\"",
+        "trackId": "1iBF9A9VgSYOxhAhSlxJ5F"
+      },
+      "elementId": "item1801",
+      "href": "https://everynoise.com/engenremap-vintagefrenchelectronic.html"
+    }
   ]
 }

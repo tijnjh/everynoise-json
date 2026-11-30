@@ -15,9 +15,44 @@
   },
   "elementId": "item46",
   "href": "https://everynoise.com/artistprofile.html?id=5Hx1PRV6i7vQdc8gAGE8eq",
-  "id": "5Hx1PRV6i7vQdc8gAGE8eq",
+  "spotifyId": "5Hx1PRV6i7vQdc8gAGE8eq",
+  "itunesId": null,
   "genres": [
-    "chineseindie",
-    "chineseelectropop"
+    {
+      "genreName": "chinese indie",
+      "positioning": {
+        "top": 10907,
+        "left": 530
+      },
+      "style": {
+        "color": "#84901a",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/351018fa875b16cc7a377726c753c60fb53b73fa",
+        "title": "e.g. 黃小楨 \"just like you\"",
+        "trackId": "41Rk18JqD8CbBcWM8VH0kk"
+      },
+      "elementId": "item1608",
+      "href": "https://everynoise.com/engenremap-chineseindie.html"
+    },
+    {
+      "genreName": "chinese electropop",
+      "positioning": {
+        "top": 5419,
+        "left": 779
+      },
+      "style": {
+        "color": "#a38f1b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1389da624bf5802fe8ab62d1ae0806e682931d07",
+        "title": "e.g. Karencici \"Bad Girls Behave\"",
+        "trackId": "0xPwQnlwiZM1StSik1g4a4"
+      },
+      "elementId": "item2423",
+      "href": "https://everynoise.com/engenremap-chineseelectropop.html"
+    }
   ]
 }

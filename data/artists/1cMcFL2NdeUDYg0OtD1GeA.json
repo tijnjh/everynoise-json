@@ -15,9 +15,44 @@
   },
   "elementId": "item123",
   "href": "https://everynoise.com/artistprofile.html?id=1cMcFL2NdeUDYg0OtD1GeA",
-  "id": "1cMcFL2NdeUDYg0OtD1GeA",
+  "spotifyId": "1cMcFL2NdeUDYg0OtD1GeA",
+  "itunesId": 13492839,
   "genres": [
-    "melancholia",
-    "c86"
+    {
+      "genreName": "melancholia",
+      "positioning": {
+        "top": 13589,
+        "left": 469
+      },
+      "style": {
+        "color": "#729133",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/48a0c49f1b9535c993aa10f214ebff14a3ceaef9",
+        "title": "e.g. Low \"Lullaby\"",
+        "trackId": "1De66xUavye2fNqhCwtgyo"
+      },
+      "elementId": "item211",
+      "href": "https://everynoise.com/engenremap-melancholia.html"
+    },
+    {
+      "genreName": "c86",
+      "positioning": {
+        "top": 8124,
+        "left": 406
+      },
+      "style": {
+        "color": "#ac773a",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4e6fc751bd03d21bc346520edafdc1028070664f",
+        "title": "e.g. 14 Iced Bears \"Come Get Me\"",
+        "trackId": "6pNXRFfvBls9RxRnMsaaCj"
+      },
+      "elementId": "item2922",
+      "href": "https://everynoise.com/engenremap-c86.html"
+    }
   ]
 }

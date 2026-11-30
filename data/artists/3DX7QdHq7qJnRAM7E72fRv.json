@@ -15,9 +15,44 @@
   },
   "elementId": "item101",
   "href": "https://everynoise.com/artistprofile.html?id=3DX7QdHq7qJnRAM7E72fRv",
-  "id": "3DX7QdHq7qJnRAM7E72fRv",
+  "spotifyId": "3DX7QdHq7qJnRAM7E72fRv",
+  "itunesId": 204812394,
   "genres": [
-    "melbourneindie",
-    "tassieindie"
+    {
+      "genreName": "melbourne indie",
+      "positioning": {
+        "top": 12314,
+        "left": 486
+      },
+      "style": {
+        "color": "#918a37",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f7521cecb91f7c40504e4be1161ad51ce606e5ec",
+        "title": "e.g. Scott & Charlene's Wedding \"Don't Bother Me\"",
+        "trackId": "1p6MvXoeviiEN6aKW0lNuH"
+      },
+      "elementId": "item2540",
+      "href": "https://everynoise.com/engenremap-melbourneindie.html"
+    },
+    {
+      "genreName": "tassie indie",
+      "positioning": {
+        "top": 11380,
+        "left": 484
+      },
+      "style": {
+        "color": "#898b65",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/72cf113b360bf5f29baf1cd44a747d31904f8559",
+        "title": "e.g. Luca Brasi \"Iris - triple j Like A Version\"",
+        "trackId": "7pEfEyyzMYRZhcJMaUt5aZ"
+      },
+      "elementId": "item3820",
+      "href": "https://everynoise.com/engenremap-tassieindie.html"
+    }
   ]
 }

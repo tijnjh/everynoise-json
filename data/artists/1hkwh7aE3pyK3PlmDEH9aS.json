@@ -15,10 +15,62 @@
   },
   "elementId": "item143",
   "href": "https://everynoise.com/artistprofile.html?id=1hkwh7aE3pyK3PlmDEH9aS",
-  "id": "1hkwh7aE3pyK3PlmDEH9aS",
+  "spotifyId": "1hkwh7aE3pyK3PlmDEH9aS",
+  "itunesId": 536646455,
   "genres": [
-    "melodicdeathmetal",
-    "russianmetal",
-    "russiandeathmetal"
+    {
+      "genreName": "melodic death metal",
+      "positioning": {
+        "top": 6051,
+        "left": 138
+      },
+      "style": {
+        "color": "#e4505c",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7d741b24134624be65f8ff0aac13d2a997909ef7",
+        "title": "e.g. Mors Principium Est \"Reclaim the Sun\"",
+        "trackId": "6gkIo1NdnBsHm0S4pCp3Mw"
+      },
+      "elementId": "item895",
+      "href": "https://everynoise.com/engenremap-melodicdeathmetal.html"
+    },
+    {
+      "genreName": "russian metal",
+      "positioning": {
+        "top": 6149,
+        "left": 249
+      },
+      "style": {
+        "color": "#d16931",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b0280f682d6d9fcf264495bf850dce4f6ecf763f",
+        "title": "e.g. Артерия \"Один на один\"",
+        "trackId": "0QB5TnQBaEVLu7GGeCactC"
+      },
+      "elementId": "item1978",
+      "href": "https://everynoise.com/engenremap-russianmetal.html"
+    },
+    {
+      "genreName": "russian death metal",
+      "positioning": {
+        "top": 5114,
+        "left": 221
+      },
+      "style": {
+        "color": "#e55082",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4de0565a3fe19991329cbcae11abd0786cc77cd1",
+        "title": "e.g. Cannibalistic Infancy \"Brain Penetration\"",
+        "trackId": "2NwoUQqHPXEDE6BCqZMQps"
+      },
+      "elementId": "item5640",
+      "href": "https://everynoise.com/engenremap-russiandeathmetal.html"
+    }
   ]
 }

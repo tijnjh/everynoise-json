@@ -15,9 +15,44 @@
   },
   "elementId": "item2",
   "href": "https://everynoise.com/artistprofile.html?id=5EssQRYnIgCOcvPauVySR1",
-  "id": "5EssQRYnIgCOcvPauVySR1",
+  "spotifyId": "5EssQRYnIgCOcvPauVySR1",
+  "itunesId": null,
   "genres": [
-    "czechindie",
-    "slovakindie"
+    {
+      "genreName": "czech indie",
+      "positioning": {
+        "top": 9011,
+        "left": 528
+      },
+      "style": {
+        "color": "#92883b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f8a524eb11864be52b1710ee8b9bf52f016f1ea4",
+        "title": "e.g. Kittchen \"Sudety\"",
+        "trackId": "6AbKpdAJPLqLhH9wZQVqSX"
+      },
+      "elementId": "item4035",
+      "href": "https://everynoise.com/engenremap-czechindie.html"
+    },
+    {
+      "genreName": "slovak indie",
+      "positioning": {
+        "top": 9106,
+        "left": 571
+      },
+      "style": {
+        "color": "#938b41",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5e0f3cadafa0a37040da1afc9951f2bf41ec19b9",
+        "title": "e.g. Tolstoys \"Time in Space\"",
+        "trackId": "4ZIhcYSGkvybh4tAJChLBK"
+      },
+      "elementId": "item4715",
+      "href": "https://everynoise.com/engenremap-slovakindie.html"
+    }
   ]
 }

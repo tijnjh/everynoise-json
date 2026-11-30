@@ -15,11 +15,80 @@
   },
   "elementId": "item123",
   "href": "https://everynoise.com/artistprofile.html?id=4sbB4Yy6Qig51pKCIKSLw3",
-  "id": "4sbB4Yy6Qig51pKCIKSLw3",
+  "spotifyId": "4sbB4Yy6Qig51pKCIKSLw3",
+  "itunesId": 147919,
   "genres": [
-    "rb",
-    "urbancontemporary",
-    "contemporaryrb",
-    "newjackswing"
+    {
+      "genreName": "r&b",
+      "positioning": {
+        "top": 6238,
+        "left": 919
+      },
+      "style": {
+        "color": "#998b05",
+        "fontSize": "123%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6527596393b3ea9d71d6e58b9f08c67fe69eac9e",
+        "title": "e.g. Xscape \"Who Can I Run To\"",
+        "trackId": "0wdaPticLmmqJdhgLDJ9zI"
+      },
+      "elementId": "item20",
+      "href": "https://everynoise.com/engenremap-rb.html"
+    },
+    {
+      "genreName": "urban contemporary",
+      "positioning": {
+        "top": 5618,
+        "left": 937
+      },
+      "style": {
+        "color": "#9e8707",
+        "fontSize": "117%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6ff0fdd232b5d0434f1e30f1a86c47a3890c83aa",
+        "title": "e.g. Sisqo \"Thong Song\"",
+        "trackId": "5Mmk2ii6laakqfeCT7OnVD"
+      },
+      "elementId": "item45",
+      "href": "https://everynoise.com/engenremap-urbancontemporary.html"
+    },
+    {
+      "genreName": "contemporary r&b",
+      "positioning": {
+        "top": 5022,
+        "left": 929
+      },
+      "style": {
+        "color": "#998707",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/96a6dd3d7f26c1cc2cb74095c3a1c76852063ef2",
+        "title": "e.g. Total \"Can't You See\"",
+        "trackId": "0coGyBNQcxxqkOOT2UhT4v"
+      },
+      "elementId": "item187",
+      "href": "https://everynoise.com/engenremap-contemporaryrb.html"
+    },
+    {
+      "genreName": "new jack swing",
+      "positioning": {
+        "top": 4135,
+        "left": 984
+      },
+      "style": {
+        "color": "#9d8009",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2dc2d4bb0af1b5e053d400b196a41fb8a54f5f40",
+        "title": "e.g. Ralph Tresvant \"Sensitivity\"",
+        "trackId": "3lRgzwd3g1TewI4zjgbh9V"
+      },
+      "elementId": "item472",
+      "href": "https://everynoise.com/engenremap-newjackswing.html"
+    }
   ]
 }

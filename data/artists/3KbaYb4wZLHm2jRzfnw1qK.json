@@ -15,9 +15,44 @@
   },
   "elementId": "item107",
   "href": "https://everynoise.com/artistprofile.html?id=3KbaYb4wZLHm2jRzfnw1qK",
-  "id": "3KbaYb4wZLHm2jRzfnw1qK",
+  "spotifyId": "3KbaYb4wZLHm2jRzfnw1qK",
+  "itunesId": null,
   "genres": [
-    "progressivepowermetal",
-    "romanianmetal"
+    {
+      "genreName": "progressive power metal",
+      "positioning": {
+        "top": 5866,
+        "left": 247
+      },
+      "style": {
+        "color": "#d66224",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ad1a7533cb26da4d1c525fb036b0ef351461074d",
+        "title": "e.g. Pyramaze \"Back for More\"",
+        "trackId": "1rfztlEkSrTzBbHz7xRC29"
+      },
+      "elementId": "item2897",
+      "href": "https://everynoise.com/engenremap-progressivepowermetal.html"
+    },
+    {
+      "genreName": "romanian metal",
+      "positioning": {
+        "top": 8135,
+        "left": 187
+      },
+      "style": {
+        "color": "#d05e51",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a478b7ae6b1f05495c1cc6bff1b45f934fcf29c4",
+        "title": "e.g. Breathelast \"Monstrul\"",
+        "trackId": "34DCVY22hVEjNb1oVam9yN"
+      },
+      "elementId": "item5313",
+      "href": "https://everynoise.com/engenremap-romanianmetal.html"
+    }
   ]
 }

@@ -15,10 +15,62 @@
   },
   "elementId": "item233",
   "href": "https://everynoise.com/artistprofile.html?id=2Uit4jAq3C2qcsPQcFXWhm",
-  "id": "2Uit4jAq3C2qcsPQcFXWhm",
+  "spotifyId": "2Uit4jAq3C2qcsPQcFXWhm",
+  "itunesId": 1139795663,
   "genres": [
-    "forro",
-    "brazilianreggae",
-    "forrotradicional"
+    {
+      "genreName": "forro",
+      "positioning": {
+        "top": 7729,
+        "left": 965
+      },
+      "style": {
+        "color": "#c78703",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3f796e5e22e265a6053dbecccbb20a0f0a191c56",
+        "title": "e.g. Avine Vinny \"Anota Aí - Ao Vivo\"",
+        "trackId": "5a2CIQaMW3Keqtx4BdXbEY"
+      },
+      "elementId": "item179",
+      "href": "https://everynoise.com/engenremap-forro.html"
+    },
+    {
+      "genreName": "brazilian reggae",
+      "positioning": {
+        "top": 8740,
+        "left": 1009
+      },
+      "style": {
+        "color": "#a38907",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/817bc1e6fca2a56d2a9e348cc452bc5b15bc6c64",
+        "title": "e.g. Leoes De Israel \"Etnia\"",
+        "trackId": "3AKgCXmGKMGoynBDRZIHDU"
+      },
+      "elementId": "item404",
+      "href": "https://everynoise.com/engenremap-brazilianreggae.html"
+    },
+    {
+      "genreName": "forro tradicional",
+      "positioning": {
+        "top": 10907,
+        "left": 917
+      },
+      "style": {
+        "color": "#b27e0e",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6690c83b63b74b7a79329213ced4428dd5658c89",
+        "title": "e.g. Benício Guimarães \"Quer Beber\"",
+        "trackId": "0qyjfJsrW32W0bDRA2e7gD"
+      },
+      "elementId": "item2718",
+      "href": "https://everynoise.com/engenremap-forrotradicional.html"
+    }
   ]
 }

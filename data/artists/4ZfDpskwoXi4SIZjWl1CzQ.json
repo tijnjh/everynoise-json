@@ -15,9 +15,44 @@
   },
   "elementId": "item93",
   "href": "https://everynoise.com/artistprofile.html?id=4ZfDpskwoXi4SIZjWl1CzQ",
-  "id": "4ZfDpskwoXi4SIZjWl1CzQ",
+  "spotifyId": "4ZfDpskwoXi4SIZjWl1CzQ",
+  "itunesId": null,
   "genres": [
-    "minimalism",
-    "frenchcontemporaryclassical"
+    {
+      "genreName": "minimalism",
+      "positioning": {
+        "top": 20923,
+        "left": 354
+      },
+      "style": {
+        "color": "#23a7af",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2ebf816cc705544460cc05dab25b874e149f624f",
+        "title": "e.g. Terry Riley \"A Rainbow in the Curved Air - Instrumental\"",
+        "trackId": "0aGvcIUEdMq9PelZIGJOBU"
+      },
+      "elementId": "item1716",
+      "href": "https://everynoise.com/engenremap-minimalism.html"
+    },
+    {
+      "genreName": "french contemporary classical",
+      "positioning": {
+        "top": 20772,
+        "left": 294
+      },
+      "style": {
+        "color": "#258e88",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3ae15e53811b32ea934419c58534f4f8a4cce531",
+        "title": "e.g. Gérard Pesson \"Nebenstück\"",
+        "trackId": "1nDU8fzyQAwIsn6Shr1AP4"
+      },
+      "elementId": "item5901",
+      "href": "https://everynoise.com/engenremap-frenchcontemporaryclassical.html"
+    }
   ]
 }

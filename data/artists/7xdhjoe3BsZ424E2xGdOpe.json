@@ -15,9 +15,44 @@
   },
   "elementId": "item42",
   "href": "https://everynoise.com/artistprofile.html?id=7xdhjoe3BsZ424E2xGdOpe",
-  "id": "7xdhjoe3BsZ424E2xGdOpe",
+  "spotifyId": "7xdhjoe3BsZ424E2xGdOpe",
+  "itunesId": 309886716,
   "genres": [
-    "manguebeat",
-    "brazilianindie"
+    {
+      "genreName": "manguebeat",
+      "positioning": {
+        "top": 9180,
+        "left": 870
+      },
+      "style": {
+        "color": "#a97f16",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/095dc809b2f0273b9e55cb2ce5f6dd74c41d8cd4",
+        "title": "e.g. Mundo Livre S/A \"Meu Esquema\"",
+        "trackId": "5hO3HgwIygwqjkGsw6wdP3"
+      },
+      "elementId": "item923",
+      "href": "https://everynoise.com/engenremap-manguebeat.html"
+    },
+    {
+      "genreName": "brazilian indie",
+      "positioning": {
+        "top": 9431,
+        "left": 856
+      },
+      "style": {
+        "color": "#9b8629",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/334872d552302aaf3e054429fd6524acc4c25df2",
+        "title": "e.g. Mombojó \"nem parece\"",
+        "trackId": "49zLmHG7EXfAWD3BehzjHx"
+      },
+      "elementId": "item1934",
+      "href": "https://everynoise.com/engenremap-brazilianindie.html"
+    }
   ]
 }

@@ -15,11 +15,80 @@
   },
   "elementId": "item5",
   "href": "https://everynoise.com/artistprofile.html?id=2UwJRAgSOi1zcLkvUNc8XL",
-  "id": "2UwJRAgSOi1zcLkvUNc8XL",
+  "spotifyId": "2UwJRAgSOi1zcLkvUNc8XL",
+  "itunesId": null,
   "genres": [
-    "indiegamesoundtrack",
-    "nintendocore",
-    "bitpop",
-    "chiptune"
+    {
+      "genreName": "indie game soundtrack",
+      "positioning": {
+        "top": 11944,
+        "left": 501
+      },
+      "style": {
+        "color": "#7494b8",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7701d44676c6db61592724db261d3be3cdb5b4c9",
+        "title": "e.g. Ben Prunty \"Open a Breach\"",
+        "trackId": "1QygXYhg0VVbSSCIJUTWvU"
+      },
+      "elementId": "item805",
+      "href": "https://everynoise.com/engenremap-indiegamesoundtrack.html"
+    },
+    {
+      "genreName": "nintendocore",
+      "positioning": {
+        "top": 6493,
+        "left": 323
+      },
+      "style": {
+        "color": "#ce6546",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6823124fa816ee9e0ecf6d64b4c729bfefc31c13",
+        "title": "e.g. Horse The Band \"Murder\"",
+        "trackId": "0BSEqyoDvHHl5M5H1BrmdA"
+      },
+      "elementId": "item1139",
+      "href": "https://everynoise.com/engenremap-nintendocore.html"
+    },
+    {
+      "genreName": "bitpop",
+      "positioning": {
+        "top": 3302,
+        "left": 633
+      },
+      "style": {
+        "color": "#b9826b",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e015ea09e3afbcde697903b5111178b808ed61e5",
+        "title": "e.g. Anamanaguchi \"Miku\"",
+        "trackId": "7aux5UvnlBDYlrlwoczifW"
+      },
+      "elementId": "item1171",
+      "href": "https://everynoise.com/engenremap-bitpop.html"
+    },
+    {
+      "genreName": "chiptune",
+      "positioning": {
+        "top": 4939,
+        "left": 591
+      },
+      "style": {
+        "color": "#a187a9",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a62e5d837fa8c3e3e97d79db47ad8820bfc9e36b",
+        "title": "e.g. Dubmood \"The Scene Is Dead (MASTER BOOT RECORD Remix)\"",
+        "trackId": "4WxmlI6IjRJJYcfRHU25BB"
+      },
+      "elementId": "item1568",
+      "href": "https://everynoise.com/engenremap-chiptune.html"
+    }
   ]
 }

@@ -15,10 +15,62 @@
   },
   "elementId": "item87",
   "href": "https://everynoise.com/artistprofile.html?id=5Nl8pUjgb9I7fAxbrpmcXh",
-  "id": "5Nl8pUjgb9I7fAxbrpmcXh",
+  "spotifyId": "5Nl8pUjgb9I7fAxbrpmcXh",
+  "itunesId": 81408171,
   "genres": [
-    "earlymusic",
-    "renaissance",
-    "medieval"
+    {
+      "genreName": "early music",
+      "positioning": {
+        "top": 20660,
+        "left": 388
+      },
+      "style": {
+        "color": "#2ba47a",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f05d0ddeea2bbc7851327f842d186db8e02ef682",
+        "title": "e.g. Johannes Ockeghem \"Intemerata Dei mater\"",
+        "trackId": "13dTXGC6c4t9XPMaAzumtU"
+      },
+      "elementId": "item493",
+      "href": "https://everynoise.com/engenremap-earlymusic.html"
+    },
+    {
+      "genreName": "renaissance",
+      "positioning": {
+        "top": 21852,
+        "left": 244
+      },
+      "style": {
+        "color": "#20a65b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/54c100ee480cfbf28970502441b02c4042ffbb1c",
+        "title": "e.g. Jacob Obrecht \"Salve Regina\"",
+        "trackId": "0bDp3oq2bu2DM696YPAAdE"
+      },
+      "elementId": "item2682",
+      "href": "https://everynoise.com/engenremap-renaissance.html"
+    },
+    {
+      "genreName": "medieval",
+      "positioning": {
+        "top": 21316,
+        "left": 306
+      },
+      "style": {
+        "color": "#21a64f",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/387189fbcffa8104beff8e5f3f47c0543285be41",
+        "title": "e.g. Guillaume de Machaut \"Douce dame jolie\"",
+        "trackId": "16EFosNh2wJGWP6KotAsK8"
+      },
+      "elementId": "item2900",
+      "href": "https://everynoise.com/engenremap-medieval.html"
+    }
   ]
 }

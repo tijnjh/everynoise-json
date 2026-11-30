@@ -15,9 +15,44 @@
   },
   "elementId": "item108",
   "href": "https://everynoise.com/artistprofile.html?id=6VoXxJxGRpGyEEuUOeGNMG",
-  "id": "6VoXxJxGRpGyEEuUOeGNMG",
+  "spotifyId": "6VoXxJxGRpGyEEuUOeGNMG",
+  "itunesId": 1035299961,
   "genres": [
-    "deathgrind",
-    "germangrindcore"
+    {
+      "genreName": "deathgrind",
+      "positioning": {
+        "top": 10746,
+        "left": 136
+      },
+      "style": {
+        "color": "#e83381",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/91125255844f723b39e15aeaf60028430998f7d3",
+        "title": "e.g. Exhumed \"Necromaniac\"",
+        "trackId": "6E3CfnXv6GKVC9rBfGptp6"
+      },
+      "elementId": "item1744",
+      "href": "https://everynoise.com/engenremap-deathgrind.html"
+    },
+    {
+      "genreName": "german grindcore",
+      "positioning": {
+        "top": 7940,
+        "left": 207
+      },
+      "style": {
+        "color": "#e83978",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/402ca3f36526de3a378f47a52a92174ba687ff14",
+        "title": "e.g. Milking the Goatmachine \"Ding Dong\"",
+        "trackId": "01l8wGMLhmgdmsIc3QEhds"
+      },
+      "elementId": "item5975",
+      "href": "https://everynoise.com/engenremap-germangrindcore.html"
+    }
   ]
 }

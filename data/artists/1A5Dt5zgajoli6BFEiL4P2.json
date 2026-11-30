@@ -15,9 +15,44 @@
   },
   "elementId": "item42",
   "href": "https://everynoise.com/artistprofile.html?id=1A5Dt5zgajoli6BFEiL4P2",
-  "id": "1A5Dt5zgajoli6BFEiL4P2",
+  "spotifyId": "1A5Dt5zgajoli6BFEiL4P2",
+  "itunesId": null,
   "genres": [
-    "mexicanmetal",
-    "nwothm"
+    {
+      "genreName": "mexican metal",
+      "positioning": {
+        "top": 8613,
+        "left": 251
+      },
+      "style": {
+        "color": "#dc5342",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/deb3c86c1f72f85a20f5b96b2308183492fcdaea",
+        "title": "e.g. Lethal Creation \"Oídos Sordos\"",
+        "trackId": "2O5p5Q5wxrzTD1MUePdeGL"
+      },
+      "elementId": "item2783",
+      "href": "https://everynoise.com/engenremap-mexicanmetal.html"
+    },
+    {
+      "genreName": "nwothm",
+      "positioning": {
+        "top": 7136,
+        "left": 216
+      },
+      "style": {
+        "color": "#df562e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cc3777a5caf624c3dbc2d8ab39f71a2dbc6b5d50",
+        "title": "e.g. HIGH SPIRITS \"This Is the Night\"",
+        "trackId": "3NFbjY7c562BrA6KgNTazz"
+      },
+      "elementId": "item3620",
+      "href": "https://everynoise.com/engenremap-nwothm.html"
+    }
   ]
 }

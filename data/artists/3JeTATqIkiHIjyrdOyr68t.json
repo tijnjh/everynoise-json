@@ -15,10 +15,62 @@
   },
   "elementId": "item100",
   "href": "https://everynoise.com/artistprofile.html?id=3JeTATqIkiHIjyrdOyr68t",
-  "id": "3JeTATqIkiHIjyrdOyr68t",
+  "spotifyId": "3JeTATqIkiHIjyrdOyr68t",
+  "itunesId": 14910880,
   "genres": [
-    "progressiverock",
-    "nederpop",
-    "dutchblues"
+    {
+      "genreName": "progressive rock",
+      "positioning": {
+        "top": 12672,
+        "left": 412
+      },
+      "style": {
+        "color": "#947e3a",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/057d5caf3148d48d357f5cce33f1e01cf1de2a0a",
+        "title": "e.g. Steve Hackett \"Spectral Mornings - Remastered 2005\"",
+        "trackId": "45c7mjTXPfjuaB1QoZfRbx"
+      },
+      "elementId": "item247",
+      "href": "https://everynoise.com/engenremap-progressiverock.html"
+    },
+    {
+      "genreName": "nederpop",
+      "positioning": {
+        "top": 12338,
+        "left": 615
+      },
+      "style": {
+        "color": "#868713",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/25242b870979fd70243b80448294fc4b5f85b5fe",
+        "title": "e.g. Earth & Fire \"Weekend\"",
+        "trackId": "5COEZEGmgolCyrMZPvWviH"
+      },
+      "elementId": "item1188",
+      "href": "https://everynoise.com/engenremap-nederpop.html"
+    },
+    {
+      "genreName": "dutch blues",
+      "positioning": {
+        "top": 12474,
+        "left": 593
+      },
+      "style": {
+        "color": "#978221",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5b096c6ff67cd122fdca06e9a8a50869f9dcc337",
+        "title": "e.g. Cuby & The Blizzards \"Window Of My Eyes - From \"The American\" Soundtrack\"",
+        "trackId": "5sTFozFnwuXbWyw0Qaj4LX"
+      },
+      "elementId": "item4208",
+      "href": "https://everynoise.com/engenremap-dutchblues.html"
+    }
   ]
 }

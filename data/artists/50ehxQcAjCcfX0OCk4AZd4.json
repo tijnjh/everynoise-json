@@ -15,10 +15,62 @@
   },
   "elementId": "item32",
   "href": "https://everynoise.com/artistprofile.html?id=50ehxQcAjCcfX0OCk4AZd4",
-  "id": "50ehxQcAjCcfX0OCk4AZd4",
+  "spotifyId": "50ehxQcAjCcfX0OCk4AZd4",
+  "itunesId": null,
   "genres": [
-    "russianrock",
-    "classicrussianpop",
-    "bard"
+    {
+      "genreName": "russian rock",
+      "positioning": {
+        "top": 8726,
+        "left": 683
+      },
+      "style": {
+        "color": "#a97914",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b39af4442806bfd470acceafa83d69db5ced31b8",
+        "title": "e.g. Krematorij \"Маленькая девочка\"",
+        "trackId": "0XJ5a6k1plnnTXvhYCEDzI"
+      },
+      "elementId": "item964",
+      "href": "https://everynoise.com/engenremap-russianrock.html"
+    },
+    {
+      "genreName": "classic russian pop",
+      "positioning": {
+        "top": 8651,
+        "left": 821
+      },
+      "style": {
+        "color": "#9c820a",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4da500af403c3221a992ae5e83ea0c2d9380cda0",
+        "title": "e.g. Alexander Buinov \"Пусть\"",
+        "trackId": "16EATs4npJbeIrBnO5WZnv"
+      },
+      "elementId": "item1135",
+      "href": "https://everynoise.com/engenremap-classicrussianpop.html"
+    },
+    {
+      "genreName": "bard",
+      "positioning": {
+        "top": 17212,
+        "left": 881
+      },
+      "style": {
+        "color": "#5e910e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d79ed2bb406b649f01532165d4bd7163fd1563db",
+        "title": "e.g. Bulat Okudzhava \"Бери шинель, пошли домой (Из к/ф \"От зари до зари\")\"",
+        "trackId": "03t9agP0NqJNhtQ35VHUhK"
+      },
+      "elementId": "item3266",
+      "href": "https://everynoise.com/engenremap-bard.html"
+    }
   ]
 }

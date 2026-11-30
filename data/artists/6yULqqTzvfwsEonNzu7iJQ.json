@@ -15,9 +15,44 @@
   },
   "elementId": "item54",
   "href": "https://everynoise.com/artistprofile.html?id=6yULqqTzvfwsEonNzu7iJQ",
-  "id": "6yULqqTzvfwsEonNzu7iJQ",
+  "spotifyId": "6yULqqTzvfwsEonNzu7iJQ",
+  "itunesId": null,
   "genres": [
-    "progressivebluegrass",
-    "michiganindie"
+    {
+      "genreName": "progressive bluegrass",
+      "positioning": {
+        "top": 15349,
+        "left": 751
+      },
+      "style": {
+        "color": "#779436",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/09b9ed261aaad519d1d29283fcbb96f0cf5a104a",
+        "title": "e.g. Sam Bush \"Play By Your Own Rules\"",
+        "trackId": "1ckFSTIyJECBMf9PX0Ezhc"
+      },
+      "elementId": "item900",
+      "href": "https://everynoise.com/engenremap-progressivebluegrass.html"
+    },
+    {
+      "genreName": "michigan indie",
+      "positioning": {
+        "top": 12860,
+        "left": 559
+      },
+      "style": {
+        "color": "#8a8722",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/28c15c65f22c540e077b62608757c490cf85f56c",
+        "title": "e.g. May Erlewine \"Days Go By\"",
+        "trackId": "5NgXLG5PSZ3ANr25I6cDJu"
+      },
+      "elementId": "item2308",
+      "href": "https://everynoise.com/engenremap-michiganindie.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item59",
   "href": "https://everynoise.com/artistprofile.html?id=1eOJX1nIlL1OQ0vLy7prdZ",
-  "id": "1eOJX1nIlL1OQ0vLy7prdZ",
+  "spotifyId": "1eOJX1nIlL1OQ0vLy7prdZ",
+  "itunesId": null,
   "genres": [
-    "musicatradicionalcubana",
-    "classicperuvianpop"
+    {
+      "genreName": "musica tradicional cubana",
+      "positioning": {
+        "top": 16745,
+        "left": 1023
+      },
+      "style": {
+        "color": "#868331",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7e6da4424bc9db17120a5b13add904ca74862c18",
+        "title": "e.g. Ñico Saquito \"Maria Cristina\"",
+        "trackId": "3hqjYthxFa5f21ISWn9xdN"
+      },
+      "elementId": "item1268",
+      "href": "https://everynoise.com/engenremap-musicatradicionalcubana.html"
+    },
+    {
+      "genreName": "classic peruvian pop",
+      "positioning": {
+        "top": 14202,
+        "left": 1047
+      },
+      "style": {
+        "color": "#938d0f",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2ed8c0eb0b77de776ca077ee6328cb077352b632",
+        "title": "e.g. Jesus Vasquez \"El Plebeyo\"",
+        "trackId": "2co98ph7fwOEZMmVciNVGg"
+      },
+      "elementId": "item1588",
+      "href": "https://everynoise.com/engenremap-classicperuvianpop.html"
+    }
   ]
 }

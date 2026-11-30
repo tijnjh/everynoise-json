@@ -15,9 +15,44 @@
   },
   "elementId": "item58",
   "href": "https://everynoise.com/artistprofile.html?id=03qxvoECCA1x6c814d4mTK",
-  "id": "03qxvoECCA1x6c814d4mTK",
+  "spotifyId": "03qxvoECCA1x6c814d4mTK",
+  "itunesId": null,
   "genres": [
-    "chamberchoir",
-    "finnishchoir"
+    {
+      "genreName": "chamber choir",
+      "positioning": {
+        "top": 22151,
+        "left": 110
+      },
+      "style": {
+        "color": "#219c45",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/24df2c05eef7506802f54787cf3ec8ab06f698f1",
+        "title": "e.g. Tenebrae \"Miserere\"",
+        "trackId": "2ED1VZ53iRImo252U2PEsu"
+      },
+      "elementId": "item5238",
+      "href": "https://everynoise.com/engenremap-chamberchoir.html"
+    },
+    {
+      "genreName": "finnish choir",
+      "positioning": {
+        "top": 22180,
+        "left": 158
+      },
+      "style": {
+        "color": "#259a3e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/643ab19e92f761d199aa69dca12673b97fd6d343",
+        "title": "e.g. SRK:n kamarikuoro (Kuopio) \"Virsi 178 Myös isämme uskoivat ennen\"",
+        "trackId": "7dOajk4mF18G0pqA76aW8V"
+      },
+      "elementId": "item5264",
+      "href": "https://everynoise.com/engenremap-finnishchoir.html"
+    }
   ]
 }

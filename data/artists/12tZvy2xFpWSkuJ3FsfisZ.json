@@ -15,9 +15,44 @@
   },
   "elementId": "item67",
   "href": "https://everynoise.com/artistprofile.html?id=12tZvy2xFpWSkuJ3FsfisZ",
-  "id": "12tZvy2xFpWSkuJ3FsfisZ",
+  "spotifyId": "12tZvy2xFpWSkuJ3FsfisZ",
+  "itunesId": null,
   "genres": [
-    "electronica",
-    "frenchindietronica"
+    {
+      "genreName": "electronica",
+      "positioning": {
+        "top": 4483,
+        "left": 817
+      },
+      "style": {
+        "color": "#9e8982",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/723823fc69400fdf4dd0ada971633170961b668e",
+        "title": "e.g. Caribou \"Can't Do Without You\"",
+        "trackId": "2f14cB0pXqhgQDeNmQDkXf"
+      },
+      "elementId": "item224",
+      "href": "https://everynoise.com/engenremap-electronica.html"
+    },
+    {
+      "genreName": "french indietronica",
+      "positioning": {
+        "top": 4657,
+        "left": 810
+      },
+      "style": {
+        "color": "#9a9464",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/74236ed73055a2648d3f5d6d618a0336a3115dcd",
+        "title": "e.g. Kazy Lambist \"Love Song (feat. Glasses)\"",
+        "trackId": "0fD6vPYWty2Jy4VVozWzfp"
+      },
+      "elementId": "item686",
+      "href": "https://everynoise.com/engenremap-frenchindietronica.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item60",
   "href": "https://everynoise.com/artistprofile.html?id=5qJoiS3XGfOTRhpXZEraRX",
-  "id": "5qJoiS3XGfOTRhpXZEraRX",
+  "spotifyId": "5qJoiS3XGfOTRhpXZEraRX",
+  "itunesId": null,
   "genres": [
-    "runefolk",
-    "neofolk"
+    {
+      "genreName": "rune folk",
+      "positioning": {
+        "top": 11392,
+        "left": 315
+      },
+      "style": {
+        "color": "#788f66",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bcd5f73d15edd613ab07518b159b5bd5e24164f8",
+        "title": "e.g. Hagalaz' Runedance \"The Dawning\"",
+        "trackId": "6XmOyhSg0cM62RycKuPJCr"
+      },
+      "elementId": "item1507",
+      "href": "https://everynoise.com/engenremap-runefolk.html"
+    },
+    {
+      "genreName": "neofolk",
+      "positioning": {
+        "top": 11806,
+        "left": 313
+      },
+      "style": {
+        "color": "#808370",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c9d247fcc66b91208899b3c336593321dd9ec664",
+        "title": "e.g. Sonne Hagal \"The Shapes of Things to Come\"",
+        "trackId": "3jCowIhDbYJxtLxlYdZCK9"
+      },
+      "elementId": "item3497",
+      "href": "https://everynoise.com/engenremap-neofolk.html"
+    }
   ]
 }

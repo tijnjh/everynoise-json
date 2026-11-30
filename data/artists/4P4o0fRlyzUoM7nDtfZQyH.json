@@ -15,9 +15,44 @@
   },
   "elementId": "item52",
   "href": "https://everynoise.com/artistprofile.html?id=4P4o0fRlyzUoM7nDtfZQyH",
-  "id": "4P4o0fRlyzUoM7nDtfZQyH",
+  "spotifyId": "4P4o0fRlyzUoM7nDtfZQyH",
+  "itunesId": null,
   "genres": [
-    "animescore",
-    "japaneseinstrumental"
+    {
+      "genreName": "anime score",
+      "positioning": {
+        "top": 14733,
+        "left": 454
+      },
+      "style": {
+        "color": "#509ab6",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/82ab4ee41c4ca181d96bcaac1d78ec8d8acc4ba1",
+        "title": "e.g. Katsu Hoshi \"Safflower - Piano Version\"",
+        "trackId": "6TYRnUhbIi830ERWtGKbSy"
+      },
+      "elementId": "item537",
+      "href": "https://everynoise.com/engenremap-animescore.html"
+    },
+    {
+      "genreName": "japanese instrumental",
+      "positioning": {
+        "top": 16051,
+        "left": 839
+      },
+      "style": {
+        "color": "#43accb",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3019a9e5582b8a248e5c5351baa1c06b9db05725",
+        "title": "e.g. arachang \"Inspirational Japanese Piano\"",
+        "trackId": "6t4lUxK2AQ0AvycEHbO84m"
+      },
+      "elementId": "item1900",
+      "href": "https://everynoise.com/engenremap-japaneseinstrumental.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item10",
   "href": "https://everynoise.com/artistprofile.html?id=73HvLPUjbk78z3CgDtK2ht",
-  "id": "73HvLPUjbk78z3CgDtK2ht",
+  "spotifyId": "73HvLPUjbk78z3CgDtK2ht",
+  "itunesId": 206473667,
   "genres": [
-    "parody",
-    "novelty"
+    {
+      "genreName": "parody",
+      "positioning": {
+        "top": 12055,
+        "left": 945
+      },
+      "style": {
+        "color": "#917707",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0b516801ec0a770edee38f4436ae26cbbc3c0e5f",
+        "title": "e.g. Tenacious D \"Tribute\"",
+        "trackId": "6crBy2sODw2HS53xquM6us"
+      },
+      "elementId": "item1725",
+      "href": "https://everynoise.com/engenremap-parody.html"
+    },
+    {
+      "genreName": "novelty",
+      "positioning": {
+        "top": 13733,
+        "left": 965
+      },
+      "style": {
+        "color": "#81810f",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8055fb2ddbc5cb2c18144c176b1a1e5cd157a3d5",
+        "title": "e.g. Sheb Wooley \"The Purple People Eater\"",
+        "trackId": "0WkZQPNC0c7yrsMX1arVAd"
+      },
+      "elementId": "item1977",
+      "href": "https://everynoise.com/engenremap-novelty.html"
+    }
   ]
 }

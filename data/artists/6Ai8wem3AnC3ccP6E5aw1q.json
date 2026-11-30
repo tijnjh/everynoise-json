@@ -15,8 +15,26 @@
   },
   "elementId": "item123",
   "href": "https://everynoise.com/artistprofile.html?id=6Ai8wem3AnC3ccP6E5aw1q",
-  "id": "6Ai8wem3AnC3ccP6E5aw1q",
+  "spotifyId": "6Ai8wem3AnC3ccP6E5aw1q",
+  "itunesId": null,
   "genres": [
-    "hippop"
+    {
+      "genreName": "hip pop",
+      "positioning": {
+        "top": 5113,
+        "left": 1013
+      },
+      "style": {
+        "color": "#a68605",
+        "fontSize": "111%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/53db459e35419d85ead0512b5144df7e1e176f6b",
+        "title": "e.g. Eve \"Let Me Blow Ya Mind\"",
+        "trackId": "3RmKpob8xzv1pzHEQrMJah"
+      },
+      "elementId": "item126",
+      "href": "https://everynoise.com/engenremap-hippop.html"
+    }
   ]
 }

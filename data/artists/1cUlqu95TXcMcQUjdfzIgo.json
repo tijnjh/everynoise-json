@@ -15,10 +15,62 @@
   },
   "elementId": "item21",
   "href": "https://everynoise.com/artistprofile.html?id=1cUlqu95TXcMcQUjdfzIgo",
-  "id": "1cUlqu95TXcMcQUjdfzIgo",
+  "spotifyId": "1cUlqu95TXcMcQUjdfzIgo",
+  "itunesId": 869655,
   "genres": [
-    "latinclassical",
-    "vintagetango",
-    "orquestatipica"
+    {
+      "genreName": "latin classical",
+      "positioning": {
+        "top": 20953,
+        "left": 748
+      },
+      "style": {
+        "color": "#3d9c7f",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5ab39045cf6947669f008767ede5cefdcdd5cc70",
+        "title": "e.g. Camargo Guarnieri \"Dansa brasileira\"",
+        "trackId": "1cLcL6WQY5wN92sHHGVZUu"
+      },
+      "elementId": "item1576",
+      "href": "https://everynoise.com/engenremap-latinclassical.html"
+    },
+    {
+      "genreName": "vintage tango",
+      "positioning": {
+        "top": 20544,
+        "left": 961
+      },
+      "style": {
+        "color": "#4f934b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/82bb52b7004d5cd14f82564cea5fadf383670dbb",
+        "title": "e.g. Enrique Campos \"Una Emoción\"",
+        "trackId": "67XNoYO6rbBDXPPsngft1t"
+      },
+      "elementId": "item3013",
+      "href": "https://everynoise.com/engenremap-vintagetango.html"
+    },
+    {
+      "genreName": "orquesta tipica",
+      "positioning": {
+        "top": 20339,
+        "left": 998
+      },
+      "style": {
+        "color": "#4f9357",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b165d8ce96bc15837bf49b2e2a855cf273667b1f",
+        "title": "e.g. Francisco Lomuto y su Orquesta Típica \"Parque Patricios\"",
+        "trackId": "79gQIBGoAbbpoAfT2R5ckD"
+      },
+      "elementId": "item3397",
+      "href": "https://everynoise.com/engenremap-orquestatipica.html"
+    }
   ]
 }

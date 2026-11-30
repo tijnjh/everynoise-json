@@ -15,10 +15,62 @@
   },
   "elementId": "item99",
   "href": "https://everynoise.com/artistprofile.html?id=1TCSet7pGZCDkcXCOzH359",
-  "id": "1TCSet7pGZCDkcXCOzH359",
+  "spotifyId": "1TCSet7pGZCDkcXCOzH359",
+  "itunesId": 158070470,
   "genres": [
-    "musicamexicana",
-    "duranguense",
-    "chilena"
+    {
+      "genreName": "musica mexicana",
+      "positioning": {
+        "top": 13121,
+        "left": 986
+      },
+      "style": {
+        "color": "#988f04",
+        "fontSize": "126%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/77d607329b195dceb8adc4fac811e2456c5ef410",
+        "title": "e.g. Voz De Mando \"Levantando Polvadera\"",
+        "trackId": "4rQyZTWAh23M9fndTO0TWG"
+      },
+      "elementId": "item12",
+      "href": "https://everynoise.com/engenremap-musicamexicana.html"
+    },
+    {
+      "genreName": "duranguense",
+      "positioning": {
+        "top": 8953,
+        "left": 992
+      },
+      "style": {
+        "color": "#ab8b06",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ac6c896a61b44d014416c277522b621c2c974cca",
+        "title": "e.g. Brazeros Musical De Durango \"La Abeja Miope - En Vivo - Houston, Tx / 2005\"",
+        "trackId": "33U5ObLitg5YNCmDOzKZJb"
+      },
+      "elementId": "item827",
+      "href": "https://everynoise.com/engenremap-duranguense.html"
+    },
+    {
+      "genreName": "chilena",
+      "positioning": {
+        "top": 12351,
+        "left": 1079
+      },
+      "style": {
+        "color": "#ab8a13",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0765e396d3a22053bc78f69220cc82238c6c7c49",
+        "title": "e.g. La Excelencia De Oaxaca \"Mi Linda Tierra\"",
+        "trackId": "7GWYJL3em1sPE3zFzCuYYA"
+      },
+      "elementId": "item1345",
+      "href": "https://everynoise.com/engenremap-chilena.html"
+    }
   ]
 }

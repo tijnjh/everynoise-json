@@ -15,9 +15,44 @@
   },
   "elementId": "item44",
   "href": "https://everynoise.com/artistprofile.html?id=6PgkpTrCKMe9TtPwRHtI3B",
-  "id": "6PgkpTrCKMe9TtPwRHtI3B",
+  "spotifyId": "6PgkpTrCKMe9TtPwRHtI3B",
+  "itunesId": null,
   "genres": [
-    "gothicblackmetal",
-    "belgiandeathmetal"
+    {
+      "genreName": "gothic black metal",
+      "positioning": {
+        "top": 6928,
+        "left": 167
+      },
+      "style": {
+        "color": "#d45e5c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ebe33de0dceda0217150352704a02572e33e7175",
+        "title": "e.g. Siebenbürgen \"Rebirth of the Nameless\"",
+        "trackId": "0Ck2ckYj4I3XGgXHo6AJCg"
+      },
+      "elementId": "item3221",
+      "href": "https://everynoise.com/engenremap-gothicblackmetal.html"
+    },
+    {
+      "genreName": "belgian death metal",
+      "positioning": {
+        "top": 7964,
+        "left": 160
+      },
+      "style": {
+        "color": "#e34581",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/144f94e0d14caa7552c49972d88eb48abe738cbc",
+        "title": "e.g. Aborted \"Infinite Terror\"",
+        "trackId": "799oyNdfrUgicei5MEi1nC"
+      },
+      "elementId": "item5255",
+      "href": "https://everynoise.com/engenremap-belgiandeathmetal.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item28",
   "href": "https://everynoise.com/artistprofile.html?id=0bwKEOznEbnmCK85SPEYuK",
-  "id": "0bwKEOznEbnmCK85SPEYuK",
+  "spotifyId": "0bwKEOznEbnmCK85SPEYuK",
+  "itunesId": null,
   "genres": [
-    "speedrun",
-    "rhythmgame"
+    {
+      "genreName": "speedrun",
+      "positioning": {
+        "top": 5658,
+        "left": 753
+      },
+      "style": {
+        "color": "#9091b2",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/64753310177f18df3b4b8cf0ffa4e74773ca28a2",
+        "title": "e.g. KaixoMusic \"Pyrolysis - Original Mix\"",
+        "trackId": "6YJ0sUnBsVpoPw0uSjXJVY"
+      },
+      "elementId": "item676",
+      "href": "https://everynoise.com/engenremap-speedrun.html"
+    },
+    {
+      "genreName": "rhythm game",
+      "positioning": {
+        "top": 4646,
+        "left": 559
+      },
+      "style": {
+        "color": "#bc7a79",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c6adca36516b4d1c17b00605230d27af4ec61964",
+        "title": "e.g. Matt$ \"Markov\"",
+        "trackId": "0DwzQyIzxPIRgyPyRXH2tP"
+      },
+      "elementId": "item1106",
+      "href": "https://everynoise.com/engenremap-rhythmgame.html"
+    }
   ]
 }

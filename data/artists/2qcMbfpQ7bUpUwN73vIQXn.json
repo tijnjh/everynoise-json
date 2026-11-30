@@ -15,9 +15,44 @@
   },
   "elementId": "item17",
   "href": "https://everynoise.com/artistprofile.html?id=2qcMbfpQ7bUpUwN73vIQXn",
-  "id": "2qcMbfpQ7bUpUwN73vIQXn",
+  "spotifyId": "2qcMbfpQ7bUpUwN73vIQXn",
+  "itunesId": null,
   "genres": [
-    "bretonfolk",
-    "frenchfolk"
+    {
+      "genreName": "breton folk",
+      "positioning": {
+        "top": 14550,
+        "left": 551
+      },
+      "style": {
+        "color": "#7e9440",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/402b9594befebc9bf20ae4ba339e5b21e26638eb",
+        "title": "e.g. Carré Manchot \"Scottish\"",
+        "trackId": "1x47U735f9AemXG24SSiSw"
+      },
+      "elementId": "item3800",
+      "href": "https://everynoise.com/engenremap-bretonfolk.html"
+    },
+    {
+      "genreName": "french folk",
+      "positioning": {
+        "top": 17884,
+        "left": 841
+      },
+      "style": {
+        "color": "#4f9b0d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f7d670dbb4b7ac27e44f76484f46d5dbcd554685",
+        "title": "e.g. Marc Robine \"Le pieu (l'estaque)\"",
+        "trackId": "1CKo7cmrH8wF6teIh5dlDT"
+      },
+      "elementId": "item4462",
+      "href": "https://everynoise.com/engenremap-frenchfolk.html"
+    }
   ]
 }

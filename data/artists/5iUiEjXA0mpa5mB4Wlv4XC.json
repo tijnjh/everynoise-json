@@ -15,9 +15,44 @@
   },
   "elementId": "item35",
   "href": "https://everynoise.com/artistprofile.html?id=5iUiEjXA0mpa5mB4Wlv4XC",
-  "id": "5iUiEjXA0mpa5mB4Wlv4XC",
+  "spotifyId": "5iUiEjXA0mpa5mB4Wlv4XC",
+  "itunesId": null,
   "genres": [
-    "sasscore",
-    "noisecore"
+    {
+      "genreName": "sasscore",
+      "positioning": {
+        "top": 11039,
+        "left": 264
+      },
+      "style": {
+        "color": "#db3e5a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9071b74f439a4159a60c9560154f4c5be2002aad",
+        "title": "e.g. me and him call it us \"Sarsaparilla\"",
+        "trackId": "5tk9jPrH27ns8BWc4mJBLi"
+      },
+      "elementId": "item4342",
+      "href": "https://everynoise.com/engenremap-sasscore.html"
+    },
+    {
+      "genreName": "noisecore",
+      "positioning": {
+        "top": 11441,
+        "left": 179
+      },
+      "style": {
+        "color": "#d61c94",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a95c5837a1d719f1271fc0176ce7e9c0321f1c6f",
+        "title": "e.g. Full Of Hell \"Spend The Grace\"",
+        "trackId": "0oR8hCuNGBlHDY6bdiOVry"
+      },
+      "elementId": "item4561",
+      "href": "https://everynoise.com/engenremap-noisecore.html"
+    }
   ]
 }

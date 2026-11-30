@@ -15,10 +15,62 @@
   },
   "elementId": "item12",
   "href": "https://everynoise.com/artistprofile.html?id=0TW3Kr7qVPFc5fBQz9Q3WV",
-  "id": "0TW3Kr7qVPFc5fBQz9Q3WV",
+  "spotifyId": "0TW3Kr7qVPFc5fBQz9Q3WV",
+  "itunesId": null,
   "genres": [
-    "lithuanianelectronic",
-    "balticfolk",
-    "lithuanianfolk"
+    {
+      "genreName": "lithuanian electronic",
+      "positioning": {
+        "top": 2091,
+        "left": 1126
+      },
+      "style": {
+        "color": "#a491ae",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/edd22cbdef32f3955a28fcfe3aac9f0e304ad3b8",
+        "title": "e.g. Vaikinai Iš Padorių Šeimų \"Natūralumo, Pt. Two\"",
+        "trackId": "3erHb2Lkwh1Ii0i8lcY87O"
+      },
+      "elementId": "item2185",
+      "href": "https://everynoise.com/engenremap-lithuanianelectronic.html"
+    },
+    {
+      "genreName": "baltic folk",
+      "positioning": {
+        "top": 11418,
+        "left": 694
+      },
+      "style": {
+        "color": "#769648",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bcfc570189b57d7a80da9c9d2bdffd9bc747573b",
+        "title": "e.g. Laiksne \"Svātki Guoja\"",
+        "trackId": "1HG66WWcZpXFXiaAtRHThF"
+      },
+      "elementId": "item4879",
+      "href": "https://everynoise.com/engenremap-balticfolk.html"
+    },
+    {
+      "genreName": "lithuanian folk",
+      "positioning": {
+        "top": 11747,
+        "left": 718
+      },
+      "style": {
+        "color": "#699859",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6d07d893a7a95e81088676dc6704e31d14ad7bf4",
+        "title": "e.g. Atalyja \"Leliumai\"",
+        "trackId": "26rohAdwJeS6OM4M1SOnVF"
+      },
+      "elementId": "item5608",
+      "href": "https://everynoise.com/engenremap-lithuanianfolk.html"
+    }
   ]
 }

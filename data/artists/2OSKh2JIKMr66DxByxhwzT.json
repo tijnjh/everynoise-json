@@ -15,10 +15,62 @@
   },
   "elementId": "item34",
   "href": "https://everynoise.com/artistprofile.html?id=2OSKh2JIKMr66DxByxhwzT",
-  "id": "2OSKh2JIKMr66DxByxhwzT",
+  "spotifyId": "2OSKh2JIKMr66DxByxhwzT",
+  "itunesId": null,
   "genres": [
-    "tropical",
-    "musicapopularcolombiana",
-    "salsacolombiana"
+    {
+      "genreName": "tropical",
+      "positioning": {
+        "top": 12948,
+        "left": 1066
+      },
+      "style": {
+        "color": "#b08805",
+        "fontSize": "111%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/19ec22ff7f245ccbf63467252bc04e0074ceefcc",
+        "title": "e.g. Jerry Rivera \"Amores Como el Nuestro\"",
+        "trackId": "3WLXf7K7mIGEBtFq41afce"
+      },
+      "elementId": "item132",
+      "href": "https://everynoise.com/engenremap-tropical.html"
+    },
+    {
+      "genreName": "musica popular colombiana",
+      "positioning": {
+        "top": 12611,
+        "left": 1157
+      },
+      "style": {
+        "color": "#8a9704",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e958edfe10e94c8fa7c679adacc7429198bbd7d1",
+        "title": "e.g. Luisito Muñoz \"Si Supieras\"",
+        "trackId": "61mR662HCf0H7igoIoN07Q"
+      },
+      "elementId": "item559",
+      "href": "https://everynoise.com/engenremap-musicapopularcolombiana.html"
+    },
+    {
+      "genreName": "salsa colombiana",
+      "positioning": {
+        "top": 9443,
+        "left": 1125
+      },
+      "style": {
+        "color": "#be8f07",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e78937785523c93857401dcc23a022a28dd73d6c",
+        "title": "e.g. Mariano Civico \"Te Voy a Hacer Feliz\"",
+        "trackId": "4jBkRRscUmbKtUbngf2WQf"
+      },
+      "elementId": "item778",
+      "href": "https://everynoise.com/engenremap-salsacolombiana.html"
+    }
   ]
 }

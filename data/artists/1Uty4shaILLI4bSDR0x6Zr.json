@@ -15,9 +15,44 @@
   },
   "elementId": "item15",
   "href": "https://everynoise.com/artistprofile.html?id=1Uty4shaILLI4bSDR0x6Zr",
-  "id": "1Uty4shaILLI4bSDR0x6Zr",
+  "spotifyId": "1Uty4shaILLI4bSDR0x6Zr",
+  "itunesId": null,
   "genres": [
-    "italiandeathmetal",
-    "grimdeathmetal"
+    {
+      "genreName": "italian death metal",
+      "positioning": {
+        "top": 7854,
+        "left": 167
+      },
+      "style": {
+        "color": "#e23e7b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3aec6c798d467cb475bc304096739890d0f686e4",
+        "title": "e.g. Hideous Divinity \"Mysterium Tremendum\"",
+        "trackId": "6xBa9tqwNgEzq3ToJQ8SJX"
+      },
+      "elementId": "item4657",
+      "href": "https://everynoise.com/engenremap-italiandeathmetal.html"
+    },
+    {
+      "genreName": "grim death metal",
+      "positioning": {
+        "top": 11636,
+        "left": 163
+      },
+      "style": {
+        "color": "#da4294",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1296d849e71f56eae5d6ccbb00e343468e978b52",
+        "title": "e.g. Inverted \"Diabolical Ceremonies\"",
+        "trackId": "596fAyhuQ6qq9sVeBkHARA"
+      },
+      "elementId": "item5663",
+      "href": "https://everynoise.com/engenremap-grimdeathmetal.html"
+    }
   ]
 }

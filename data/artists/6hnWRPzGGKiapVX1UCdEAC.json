@@ -15,10 +15,62 @@
   },
   "elementId": "item16",
   "href": "https://everynoise.com/artistprofile.html?id=6hnWRPzGGKiapVX1UCdEAC",
-  "id": "6hnWRPzGGKiapVX1UCdEAC",
+  "spotifyId": "6hnWRPzGGKiapVX1UCdEAC",
+  "itunesId": null,
   "genres": [
-    "soul",
-    "vocaljazz",
-    "classicsoul"
+    {
+      "genreName": "soul",
+      "positioning": {
+        "top": 16511,
+        "left": 832
+      },
+      "style": {
+        "color": "#698716",
+        "fontSize": "114%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b7d1edc8d69475f33a6025d4746bb02b04df4adc",
+        "title": "e.g. Curtis Mayfield \"Move On Up\"",
+        "trackId": "2cK7SJ2O3CqDRHeixvFKgh"
+      },
+      "elementId": "item68",
+      "href": "https://everynoise.com/engenremap-soul.html"
+    },
+    {
+      "genreName": "vocal jazz",
+      "positioning": {
+        "top": 19562,
+        "left": 795
+      },
+      "style": {
+        "color": "#4b912d",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7a59310caa3447875d61882e5d5eda6ce150018c",
+        "title": "e.g. Dinah Washington \"What A Diff'rence A Day Made\"",
+        "trackId": "66iKqUazBbTlAEjcZrpDkD"
+      },
+      "elementId": "item150",
+      "href": "https://everynoise.com/engenremap-vocaljazz.html"
+    },
+    {
+      "genreName": "classic soul",
+      "positioning": {
+        "top": 14736,
+        "left": 802
+      },
+      "style": {
+        "color": "#7f820f",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/aaa5ade3fb7152515dc70e4814d98ccff6d91be9",
+        "title": "e.g. The Persuaders \"Thin Line Between Love and Hate\"",
+        "trackId": "6uDRZi9MOTtkuNUHMfREib"
+      },
+      "elementId": "item204",
+      "href": "https://everynoise.com/engenremap-classicsoul.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item112",
   "href": "https://everynoise.com/artistprofile.html?id=0yDSaA49FQGIzoVsa2Tj7x",
-  "id": "0yDSaA49FQGIzoVsa2Tj7x",
+  "spotifyId": "0yDSaA49FQGIzoVsa2Tj7x",
+  "itunesId": null,
   "genres": [
-    "electricbass",
-    "italianjazzfusion"
+    {
+      "genreName": "electric bass",
+      "positioning": {
+        "top": 15547,
+        "left": 806
+      },
+      "style": {
+        "color": "#698d7b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1da7c469d3c323fd625118b8123d89adef71dfb7",
+        "title": "e.g. Alain Caron \"P.A.C. Man\"",
+        "trackId": "3zvq4tHlCZCNor1HpUtKnU"
+      },
+      "elementId": "item2357",
+      "href": "https://everynoise.com/engenremap-electricbass.html"
+    },
+    {
+      "genreName": "italian jazz fusion",
+      "positioning": {
+        "top": 12116,
+        "left": 832
+      },
+      "style": {
+        "color": "#808d99",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cc059f4eda09ac863021e4728dac35b77858eded",
+        "title": "e.g. Cristiano Parato \"Inside My Memory\"",
+        "trackId": "3gaGmRxUQ8n2vMC4BmDXSE"
+      },
+      "elementId": "item4727",
+      "href": "https://everynoise.com/engenremap-italianjazzfusion.html"
+    }
   ]
 }

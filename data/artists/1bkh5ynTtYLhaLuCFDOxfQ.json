@@ -15,9 +15,44 @@
   },
   "elementId": "item122",
   "href": "https://everynoise.com/artistprofile.html?id=1bkh5ynTtYLhaLuCFDOxfQ",
-  "id": "1bkh5ynTtYLhaLuCFDOxfQ",
+  "spotifyId": "1bkh5ynTtYLhaLuCFDOxfQ",
+  "itunesId": null,
   "genres": [
-    "ecuadorianindie",
-    "traditionalska"
+    {
+      "genreName": "ecuadorian indie",
+      "positioning": {
+        "top": 8174,
+        "left": 700
+      },
+      "style": {
+        "color": "#9c8634",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b4f9e28ed9f7c8c0be6ad7481a1a2f47e10cafb3",
+        "title": "e.g. Jodamassa \"Charanga\"",
+        "trackId": "1FX3XsuFn2xIOMncjF2iSV"
+      },
+      "elementId": "item2749",
+      "href": "https://everynoise.com/engenremap-ecuadorianindie.html"
+    },
+    {
+      "genreName": "traditional ska",
+      "positioning": {
+        "top": 9995,
+        "left": 1060
+      },
+      "style": {
+        "color": "#a68935",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d7c961a19e991b2009f5428ebe9ad6a9346ff651",
+        "title": "e.g. The Void Union \"Trick or Trump\"",
+        "trackId": "40fcAhIIUypdARt5aOcetA"
+      },
+      "elementId": "item4526",
+      "href": "https://everynoise.com/engenremap-traditionalska.html"
+    }
   ]
 }

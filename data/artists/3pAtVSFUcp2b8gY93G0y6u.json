@@ -15,9 +15,44 @@
   },
   "elementId": "item132",
   "href": "https://everynoise.com/artistprofile.html?id=3pAtVSFUcp2b8gY93G0y6u",
-  "id": "3pAtVSFUcp2b8gY93G0y6u",
+  "spotifyId": "3pAtVSFUcp2b8gY93G0y6u",
+  "itunesId": null,
   "genres": [
-    "atlhiphop",
-    "atltrap"
+    {
+      "genreName": "atl hip hop",
+      "positioning": {
+        "top": 4354,
+        "left": 1062
+      },
+      "style": {
+        "color": "#a28e04",
+        "fontSize": "117%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/be360a507094a10639c1da4d1e8da31514d744dc",
+        "title": "e.g. Lil Jon & The East Side Boyz \"Get Low\"",
+        "trackId": "0r2Bul2NuCViraT2zX1l5j"
+      },
+      "elementId": "item44",
+      "href": "https://everynoise.com/engenremap-atlhiphop.html"
+    },
+    {
+      "genreName": "atl trap",
+      "positioning": {
+        "top": 4702,
+        "left": 1148
+      },
+      "style": {
+        "color": "#929a03",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/222d2d396505aa3f9a131d4f8570e1c4a1b7dcd0",
+        "title": "e.g. Guap Tarantino \"Look At My Diamonds\"",
+        "trackId": "0wV7ZzGFQ69JEiZmdEgg7a"
+      },
+      "elementId": "item311",
+      "href": "https://everynoise.com/engenremap-atltrap.html"
+    }
   ]
 }

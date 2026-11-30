@@ -15,9 +15,44 @@
   },
   "elementId": "item145",
   "href": "https://everynoise.com/artistprofile.html?id=6llqw2QLLAhGQkiFwCZ0RZ",
-  "id": "6llqw2QLLAhGQkiFwCZ0RZ",
+  "spotifyId": "6llqw2QLLAhGQkiFwCZ0RZ",
+  "itunesId": null,
   "genres": [
-    "ecuadorianindie",
-    "rapecuatoriano"
+    {
+      "genreName": "ecuadorian indie",
+      "positioning": {
+        "top": 8174,
+        "left": 700
+      },
+      "style": {
+        "color": "#9c8634",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b4f9e28ed9f7c8c0be6ad7481a1a2f47e10cafb3",
+        "title": "e.g. Jodamassa \"Charanga\"",
+        "trackId": "1FX3XsuFn2xIOMncjF2iSV"
+      },
+      "elementId": "item2749",
+      "href": "https://everynoise.com/engenremap-ecuadorianindie.html"
+    },
+    {
+      "genreName": "rap ecuatoriano",
+      "positioning": {
+        "top": 6842,
+        "left": 1143
+      },
+      "style": {
+        "color": "#ab850e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1655540ea1681ccf084d33d1bebd0572e4f64fac",
+        "title": "e.g. Marmota \"Rap Pesado\"",
+        "trackId": "6rHPUth4dRjIBmS6yAT6dn"
+      },
+      "elementId": "item4491",
+      "href": "https://everynoise.com/engenremap-rapecuatoriano.html"
+    }
   ]
 }

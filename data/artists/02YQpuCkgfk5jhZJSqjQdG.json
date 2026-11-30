@@ -15,9 +15,44 @@
   },
   "elementId": "item106",
   "href": "https://everynoise.com/artistprofile.html?id=02YQpuCkgfk5jhZJSqjQdG",
-  "id": "02YQpuCkgfk5jhZJSqjQdG",
+  "spotifyId": "02YQpuCkgfk5jhZJSqjQdG",
+  "itunesId": null,
   "genres": [
-    "drift",
-    "popambient"
+    {
+      "genreName": "drift",
+      "positioning": {
+        "top": 19871,
+        "left": 41
+      },
+      "style": {
+        "color": "#329adc",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2f1982632a34b308a5ff6889c1c6db87910fea9d",
+        "title": "e.g. Gallery Six \"Level Line (Sleep Mix)\"",
+        "trackId": "5ohbsAWWlEWZqknkoW5KBa"
+      },
+      "elementId": "item2477",
+      "href": "https://everynoise.com/engenremap-drift.html"
+    },
+    {
+      "genreName": "pop ambient",
+      "positioning": {
+        "top": 7161,
+        "left": 724
+      },
+      "style": {
+        "color": "#7598c7",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a0b4287bfacea5cc0a3af4525df2d389b795e82f",
+        "title": "e.g. Triola \"Ag Penthouse\"",
+        "trackId": "0gszaxCVJqaceiOTjfLajg"
+      },
+      "elementId": "item2945",
+      "href": "https://everynoise.com/engenremap-popambient.html"
+    }
   ]
 }

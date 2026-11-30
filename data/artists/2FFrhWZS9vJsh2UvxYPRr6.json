@@ -15,9 +15,44 @@
   },
   "elementId": "item48",
   "href": "https://everynoise.com/artistprofile.html?id=2FFrhWZS9vJsh2UvxYPRr6",
-  "id": "2FFrhWZS9vJsh2UvxYPRr6",
+  "spotifyId": "2FFrhWZS9vJsh2UvxYPRr6",
+  "itunesId": null,
   "genres": [
-    "argentinerock",
-    "rocknacional"
+    {
+      "genreName": "argentine rock",
+      "positioning": {
+        "top": 9011,
+        "left": 615
+      },
+      "style": {
+        "color": "#aa7d15",
+        "fontSize": "111%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8643135dd3bed8ccc58e7702530d16c5f2e782e5",
+        "title": "e.g. Pappo \"Juntos a la Par\"",
+        "trackId": "1Ig4pCPanhzXl7C86MmBUc"
+      },
+      "elementId": "item130",
+      "href": "https://everynoise.com/engenremap-argentinerock.html"
+    },
+    {
+      "genreName": "rock nacional",
+      "positioning": {
+        "top": 15196,
+        "left": 718
+      },
+      "style": {
+        "color": "#768d2e",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b6d38fbaa3bc9cf9fd33d936e182edc955cb29ef",
+        "title": "e.g. Manal \"Jugo de Tomate\"",
+        "trackId": "0agzpJR3jRbfLKhG5nWxx3"
+      },
+      "elementId": "item1118",
+      "href": "https://everynoise.com/engenremap-rocknacional.html"
+    }
   ]
 }

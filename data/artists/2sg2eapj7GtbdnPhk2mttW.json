@@ -15,9 +15,44 @@
   },
   "elementId": "item119",
   "href": "https://everynoise.com/artistprofile.html?id=2sg2eapj7GtbdnPhk2mttW",
-  "id": "2sg2eapj7GtbdnPhk2mttW",
+  "spotifyId": "2sg2eapj7GtbdnPhk2mttW",
+  "itunesId": null,
   "genres": [
-    "israelirock",
-    "israeliindie"
+    {
+      "genreName": "israeli rock",
+      "positioning": {
+        "top": 12141,
+        "left": 596
+      },
+      "style": {
+        "color": "#868f10",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/571942133694758156a73f197ce9a4babc37f662",
+        "title": "e.g. Korin Allal \"שיר לשירה\"",
+        "trackId": "42SQu1kUEJfcQgpW3gbeyl"
+      },
+      "elementId": "item1381",
+      "href": "https://everynoise.com/engenremap-israelirock.html"
+    },
+    {
+      "genreName": "israeli indie",
+      "positioning": {
+        "top": 9727,
+        "left": 621
+      },
+      "style": {
+        "color": "#908d3c",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/69a06fb79dc1b430a0c8450bbacc22a183899cf5",
+        "title": "e.g. Yehu Yaron \"מי מפריע לך לרקוד כפרה\"",
+        "trackId": "3PmsTqKSOUAjK395NzVELB"
+      },
+      "elementId": "item3022",
+      "href": "https://everynoise.com/engenremap-israeliindie.html"
+    }
   ]
 }

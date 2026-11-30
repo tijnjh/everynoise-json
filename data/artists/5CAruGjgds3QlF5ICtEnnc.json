@@ -15,9 +15,44 @@
   },
   "elementId": "item4",
   "href": "https://everynoise.com/artistprofile.html?id=5CAruGjgds3QlF5ICtEnnc",
-  "id": "5CAruGjgds3QlF5ICtEnnc",
+  "spotifyId": "5CAruGjgds3QlF5ICtEnnc",
+  "itunesId": null,
   "genres": [
-    "urbanochileno",
-    "mambochileno"
+    {
+      "genreName": "urbano chileno",
+      "positioning": {
+        "top": 5387,
+        "left": 1137
+      },
+      "style": {
+        "color": "#a69503",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/be33f16fd42dbecc2a2f984c9bff293d51f32333",
+        "title": "e.g. King Savagge \"2 Hielos\"",
+        "trackId": "5Q9WL6KjOioqfqJdX2W72I"
+      },
+      "elementId": "item272",
+      "href": "https://everynoise.com/engenremap-urbanochileno.html"
+    },
+    {
+      "genreName": "mambo chileno",
+      "positioning": {
+        "top": 4016,
+        "left": 1168
+      },
+      "style": {
+        "color": "#b09105",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d99a03523cfeb0429e1acbfdd9e1b730ea3a3914",
+        "title": "e.g. Luxian \"Amor de Colegio\"",
+        "trackId": "1mVr9nlGK8jcvEpDroZKlw"
+      },
+      "elementId": "item560",
+      "href": "https://everynoise.com/engenremap-mambochileno.html"
+    }
   ]
 }

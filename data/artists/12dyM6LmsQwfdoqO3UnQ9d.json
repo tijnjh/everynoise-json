@@ -15,9 +15,44 @@
   },
   "elementId": "item32",
   "href": "https://everynoise.com/artistprofile.html?id=12dyM6LmsQwfdoqO3UnQ9d",
-  "id": "12dyM6LmsQwfdoqO3UnQ9d",
+  "spotifyId": "12dyM6LmsQwfdoqO3UnQ9d",
+  "itunesId": null,
   "genres": [
-    "musicaantigua",
-    "baroqueensemble"
+    {
+      "genreName": "musica antigua",
+      "positioning": {
+        "top": 20439,
+        "left": 515
+      },
+      "style": {
+        "color": "#2aa460",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8895875cfdb887fbe3573e3976daeca8fe099f02",
+        "title": "e.g. Jordi Savall \"Mozart : Requiem K. 626 - Lacrimosa\"",
+        "trackId": "3hj6jHDmZfoQdukMi6bWF6"
+      },
+      "elementId": "item4590",
+      "href": "https://everynoise.com/engenremap-musicaantigua.html"
+    },
+    {
+      "genreName": "baroque ensemble",
+      "positioning": {
+        "top": 20468,
+        "left": 298
+      },
+      "style": {
+        "color": "#22a65e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/216cf72952910abff24563eb9b30297c4fc88af0",
+        "title": "e.g. Ensemble Zefiro \"Ouverture \"Wassermusik\" in C Major, TWV 55:C3: I. Ouverture\"",
+        "trackId": "1Na10M1YfOgXulc8bVZc3P"
+      },
+      "elementId": "item5298",
+      "href": "https://everynoise.com/engenremap-baroqueensemble.html"
+    }
   ]
 }

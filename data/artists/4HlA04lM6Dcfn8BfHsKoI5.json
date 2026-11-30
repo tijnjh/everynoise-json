@@ -15,9 +15,44 @@
   },
   "elementId": "item65",
   "href": "https://everynoise.com/artistprofile.html?id=4HlA04lM6Dcfn8BfHsKoI5",
-  "id": "4HlA04lM6Dcfn8BfHsKoI5",
+  "spotifyId": "4HlA04lM6Dcfn8BfHsKoI5",
+  "itunesId": null,
   "genres": [
-    "sleazerock",
-    "melodichardrock"
+    {
+      "genreName": "sleaze rock",
+      "positioning": {
+        "top": 6075,
+        "left": 275
+      },
+      "style": {
+        "color": "#d95c16",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c653b7cd75443452d3ff34aa5916de27e5faa497",
+        "title": "e.g. Dirty Penny \"Midnight Ride\"",
+        "trackId": "5odcsQIIb5KnBBEJfiurfg"
+      },
+      "elementId": "item1101",
+      "href": "https://everynoise.com/engenremap-sleazerock.html"
+    },
+    {
+      "genreName": "melodic hard rock",
+      "positioning": {
+        "top": 4087,
+        "left": 264
+      },
+      "style": {
+        "color": "#d26b09",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6e434131057bcb5104ed0e376b5131da0c0dc866",
+        "title": "e.g. First Signal \"Rain for Your Roses\"",
+        "trackId": "6VrU0lltLsU5k13xrP76Da"
+      },
+      "elementId": "item2975",
+      "href": "https://everynoise.com/engenremap-melodichardrock.html"
+    }
   ]
 }

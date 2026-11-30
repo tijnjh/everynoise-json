@@ -15,9 +15,44 @@
   },
   "elementId": "item12",
   "href": "https://everynoise.com/artistprofile.html?id=54dz2oZHyoh9ZmfldoKogN",
-  "id": "54dz2oZHyoh9ZmfldoKogN",
+  "spotifyId": "54dz2oZHyoh9ZmfldoKogN",
+  "itunesId": null,
   "genres": [
-    "tone",
-    "singingbowl"
+    {
+      "genreName": "tone",
+      "positioning": {
+        "top": 19375,
+        "left": 158
+      },
+      "style": {
+        "color": "#23aed2",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8a4071178d7203453e51a7718e3d0b302ba5e66c",
+        "title": "e.g. Source Vibrations \"528 Hz Miracle\"",
+        "trackId": "1q3xwIfq35vhqid8rDCTci"
+      },
+      "elementId": "item2069",
+      "href": "https://everynoise.com/engenremap-tone.html"
+    },
+    {
+      "genreName": "singing bowl",
+      "positioning": {
+        "top": 19842,
+        "left": 136
+      },
+      "style": {
+        "color": "#2da1c0",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/82bef4da719d7ea2cb1db9b7d4a53e3648a4594d",
+        "title": "e.g. Gong Spa \"Calming Bowl Waves\"",
+        "trackId": "1lB9k3QiJtRrEw7sXGbRhx"
+      },
+      "elementId": "item2486",
+      "href": "https://everynoise.com/engenremap-singingbowl.html"
+    }
   ]
 }

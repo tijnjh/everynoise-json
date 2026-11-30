@@ -15,9 +15,44 @@
   },
   "elementId": "item98",
   "href": "https://everynoise.com/artistprofile.html?id=33HLOae9rhJfw6Mh0e8g5r",
-  "id": "33HLOae9rhJfw6Mh0e8g5r",
+  "spotifyId": "33HLOae9rhJfw6Mh0e8g5r",
+  "itunesId": null,
   "genres": [
-    "posthardcore",
-    "noiserock"
+    {
+      "genreName": "post-hardcore",
+      "positioning": {
+        "top": 9660,
+        "left": 281
+      },
+      "style": {
+        "color": "#cc5e36",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/06bbdf3653d4656e6014cc5cc39b367d04deb104",
+        "title": "e.g. Drive Like Jehu \"Here Come The Rome Plows\"",
+        "trackId": "2CWA9x0ahUkluLg7hfeSdD"
+      },
+      "elementId": "item718",
+      "href": "https://everynoise.com/engenremap-posthardcore.html"
+    },
+    {
+      "genreName": "noise rock",
+      "positioning": {
+        "top": 11002,
+        "left": 285
+      },
+      "style": {
+        "color": "#c05772",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/20fb571834b261ce0c7d236940cbf985c685db5c",
+        "title": "e.g. The Jesus Lizard \"Mouth Breather\"",
+        "trackId": "6YRslm9ng5QIwlqaU7BSHr"
+      },
+      "elementId": "item1231",
+      "href": "https://everynoise.com/engenremap-noiserock.html"
+    }
   ]
 }

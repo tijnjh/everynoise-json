@@ -15,9 +15,44 @@
   },
   "elementId": "item2",
   "href": "https://everynoise.com/artistprofile.html?id=3axaLrA0gIANDLYAv9pC9P",
-  "id": "3axaLrA0gIANDLYAv9pC9P",
+  "spotifyId": "3axaLrA0gIANDLYAv9pC9P",
+  "itunesId": null,
   "genres": [
-    "drama",
-    "poetry"
+    {
+      "genreName": "drama",
+      "positioning": {
+        "top": 16511,
+        "left": 1377
+      },
+      "style": {
+        "color": "#417203",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0b9395c300055d25b7c27e09ad314785823dbaa9",
+        "title": "e.g. Orson Welles \"The War of the Worlds (The Original 1938 Broadcast)\"",
+        "trackId": "5M140IrbCkkCLFYCGhomWr"
+      },
+      "elementId": "item5327",
+      "href": "https://everynoise.com/engenremap-drama.html"
+    },
+    {
+      "genreName": "poetry",
+      "positioning": {
+        "top": 16745,
+        "left": 1354
+      },
+      "style": {
+        "color": "#436b03",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ca9f409e6e64d9a8bdeafb4987445cf8d5d38c0b",
+        "title": "e.g. Robert Frost \"Mending Wall\"",
+        "trackId": "7i7Td0fz40WxGA8ANVP0x5"
+      },
+      "elementId": "item5529",
+      "href": "https://everynoise.com/engenremap-poetry.html"
+    }
   ]
 }

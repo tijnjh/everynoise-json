@@ -15,9 +15,44 @@
   },
   "elementId": "item224",
   "href": "https://everynoise.com/artistprofile.html?id=6j9tBH5lAmxHPGEwPMlEEG",
-  "id": "6j9tBH5lAmxHPGEwPMlEEG",
+  "spotifyId": "6j9tBH5lAmxHPGEwPMlEEG",
+  "itunesId": null,
   "genres": [
-    "afrikaans",
-    "southafricanhiphop"
+    {
+      "genreName": "afrikaans",
+      "positioning": {
+        "top": 8763,
+        "left": 663
+      },
+      "style": {
+        "color": "#8f8f08",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/32611a5251f483cc0850fb8a090e9811aa5f468e",
+        "title": "e.g. Lianie May \"Bietjie Benoni\"",
+        "trackId": "5JGkomhAMrzfikSR4BGuYh"
+      },
+      "elementId": "item1379",
+      "href": "https://everynoise.com/engenremap-afrikaans.html"
+    },
+    {
+      "genreName": "south african hip hop",
+      "positioning": {
+        "top": 9644,
+        "left": 1041
+      },
+      "style": {
+        "color": "#a48908",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/847680f2b37834ac3355decf9cd345b4ed6216d7",
+        "title": "e.g. Okmalumkoolkat \"Amalobolo (Slow Jam Sase Mlazi)\"",
+        "trackId": "7EfCRUZ7MYQKtZVBpuT5Q3"
+      },
+      "elementId": "item1399",
+      "href": "https://everynoise.com/engenremap-southafricanhiphop.html"
+    }
   ]
 }

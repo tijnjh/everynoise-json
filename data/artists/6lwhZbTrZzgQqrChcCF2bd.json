@@ -15,9 +15,44 @@
   },
   "elementId": "item215",
   "href": "https://everynoise.com/artistprofile.html?id=6lwhZbTrZzgQqrChcCF2bd",
-  "id": "6lwhZbTrZzgQqrChcCF2bd",
+  "spotifyId": "6lwhZbTrZzgQqrChcCF2bd",
+  "itunesId": null,
   "genres": [
-    "binaural",
-    "asmr"
+    {
+      "genreName": "binaural",
+      "positioning": {
+        "top": 18352,
+        "left": 104
+      },
+      "style": {
+        "color": "#375bcf",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2f9bfa55c90e399865577c6706a961b00d1dfc99",
+        "title": "e.g. Hidden in Sound \"Zeit ist Gold - Alpha Sinus 87Hz - 94Hz\"",
+        "trackId": "0pcQFGXlymeolv47TfIzn7"
+      },
+      "elementId": "item396",
+      "href": "https://everynoise.com/engenremap-binaural.html"
+    },
+    {
+      "genreName": "asmr",
+      "positioning": {
+        "top": 15546,
+        "left": 443
+      },
+      "style": {
+        "color": "#79009a",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7192d131a1692eda01c9f78edc936173e050a8c2",
+        "title": "e.g. Alexa ASMR \"Intense Crinkle Sounds for Sleep\"",
+        "trackId": "47kEl0e0BGd3Y1afqIPWIM"
+      },
+      "elementId": "item817",
+      "href": "https://everynoise.com/engenremap-asmr.html"
+    }
   ]
 }

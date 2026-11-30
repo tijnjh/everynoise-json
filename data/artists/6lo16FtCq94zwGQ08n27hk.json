@@ -15,9 +15,44 @@
   },
   "elementId": "item4",
   "href": "https://everynoise.com/artistprofile.html?id=6lo16FtCq94zwGQ08n27hk",
-  "id": "6lo16FtCq94zwGQ08n27hk",
+  "spotifyId": "6lo16FtCq94zwGQ08n27hk",
+  "itunesId": null,
   "genres": [
-    "georgianhiphop",
-    "georgianalternative"
+    {
+      "genreName": "georgian hip hop",
+      "positioning": {
+        "top": 7323,
+        "left": 1038
+      },
+      "style": {
+        "color": "#919123",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/74ed31928621bb14c42d20ed76f9f381de4775e4",
+        "title": "e.g. TurboHikari \"Dynamite FM\"",
+        "trackId": "7uArFYjBFjUL5Ttdk7vf2U"
+      },
+      "elementId": "item4402",
+      "href": "https://everynoise.com/engenremap-georgianhiphop.html"
+    },
+    {
+      "genreName": "georgian alternative",
+      "positioning": {
+        "top": 7606,
+        "left": 767
+      },
+      "style": {
+        "color": "#8d8c56",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/97ce90afb0b9c3a19ed38a1cdd716ce85d81d5a5",
+        "title": "e.g. Eko and Vinda Folio \"Shen Anateb\"",
+        "trackId": "0GZ1jgWrzHQe4bXAjEAOJd"
+      },
+      "elementId": "item4428",
+      "href": "https://everynoise.com/engenremap-georgianalternative.html"
+    }
   ]
 }

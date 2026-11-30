@@ -15,9 +15,44 @@
   },
   "elementId": "item125",
   "href": "https://everynoise.com/artistprofile.html?id=1ilW1SElvWsvqtEmnxQaMx",
-  "id": "1ilW1SElvWsvqtEmnxQaMx",
+  "spotifyId": "1ilW1SElvWsvqtEmnxQaMx",
+  "itunesId": null,
   "genres": [
-    "latinrock",
-    "guadalajaraindie"
+    {
+      "genreName": "latin rock",
+      "positioning": {
+        "top": 5289,
+        "left": 711
+      },
+      "style": {
+        "color": "#b28212",
+        "fontSize": "113%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a5c1c6d54c02805228618fb5cf7496b6475086c9",
+        "title": "e.g. Los Fabulosos Cadillacs \"Vasos Vacíos - Remasterizado 2008\"",
+        "trackId": "198qSChSMQFuSimdeeY9gK"
+      },
+      "elementId": "item83",
+      "href": "https://everynoise.com/engenremap-latinrock.html"
+    },
+    {
+      "genreName": "guadalajara indie",
+      "positioning": {
+        "top": 6543,
+        "left": 756
+      },
+      "style": {
+        "color": "#a0882c",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0837feb0094dafebfcf43a78ee5a62f0df96e7f4",
+        "title": "e.g. Porter \"Espiral\"",
+        "trackId": "3LLMudAmQlHRqmD5BG3CQS"
+      },
+      "elementId": "item1451",
+      "href": "https://everynoise.com/engenremap-guadalajaraindie.html"
+    }
   ]
 }

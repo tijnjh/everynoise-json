@@ -15,9 +15,44 @@
   },
   "elementId": "item29",
   "href": "https://everynoise.com/artistprofile.html?id=5VUpECSENCeXb3O6EXCjOy",
-  "id": "5VUpECSENCeXb3O6EXCjOy",
+  "spotifyId": "5VUpECSENCeXb3O6EXCjOy",
+  "itunesId": null,
   "genres": [
-    "reggaeenespanol",
-    "spanishreggae"
+    {
+      "genreName": "reggae en espanol",
+      "positioning": {
+        "top": 5285,
+        "left": 1119
+      },
+      "style": {
+        "color": "#a98d08",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f825ba7c9e2b267a10b0be7c447822ff96166981",
+        "title": "e.g. La Muza \"Una Vez Mas\"",
+        "trackId": "4FfNa7HIrMUzHm3veqXr2i"
+      },
+      "elementId": "item1255",
+      "href": "https://everynoise.com/engenremap-reggaeenespanol.html"
+    },
+    {
+      "genreName": "spanish reggae",
+      "positioning": {
+        "top": 5781,
+        "left": 1105
+      },
+      "style": {
+        "color": "#b38a0f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e4467128adcf650655e07f9f393ccf520b9c20e5",
+        "title": "e.g. Lasai \"Healing Of The Nation\"",
+        "trackId": "73zjV19AyRsUadw3CC9jXP"
+      },
+      "elementId": "item3164",
+      "href": "https://everynoise.com/engenremap-spanishreggae.html"
+    }
   ]
 }

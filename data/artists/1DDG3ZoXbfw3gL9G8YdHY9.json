@@ -15,9 +15,44 @@
   },
   "elementId": "item63",
   "href": "https://everynoise.com/artistprofile.html?id=1DDG3ZoXbfw3gL9G8YdHY9",
-  "id": "1DDG3ZoXbfw3gL9G8YdHY9",
+  "spotifyId": "1DDG3ZoXbfw3gL9G8YdHY9",
+  "itunesId": null,
   "genres": [
-    "celticrock",
-    "irishrebelsong"
+    {
+      "genreName": "celtic rock",
+      "positioning": {
+        "top": 10956,
+        "left": 439
+      },
+      "style": {
+        "color": "#a1811d",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ac2998ec85cf529f6ae6af384b756f92c9a4dbdc",
+        "title": "e.g. Young Dubliners \"Foggy Dew\"",
+        "trackId": "3P5xGbdRQxsCOAcrz9B6GN"
+      },
+      "elementId": "item592",
+      "href": "https://everynoise.com/engenremap-celticrock.html"
+    },
+    {
+      "genreName": "irish rebel song",
+      "positioning": {
+        "top": 14737,
+        "left": 578
+      },
+      "style": {
+        "color": "#798e0b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/25690b8a07e72aac6e5387685ba78bf659813d22",
+        "title": "e.g. Terry O' Neill \"Something Inside So Strong\"",
+        "trackId": "2SqfMnaYOCzaF0gOGLMxXT"
+      },
+      "elementId": "item3900",
+      "href": "https://everynoise.com/engenremap-irishrebelsong.html"
+    }
   ]
 }

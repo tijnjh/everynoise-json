@@ -15,9 +15,44 @@
   },
   "elementId": "item104",
   "href": "https://everynoise.com/artistprofile.html?id=2hIXP8gSB7skCa2lL2QAqY",
-  "id": "2hIXP8gSB7skCa2lL2QAqY",
+  "spotifyId": "2hIXP8gSB7skCa2lL2QAqY",
+  "itunesId": null,
   "genres": [
-    "euskalrock",
-    "skaespanol"
+    {
+      "genreName": "euskal rock",
+      "positioning": {
+        "top": 8346,
+        "left": 512
+      },
+      "style": {
+        "color": "#b37913",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b7a56a3f4594f5e301771a160eb17f1e3cb1e80f",
+        "title": "e.g. EH Sukarra \"Aspaldiko loreak\"",
+        "trackId": "4eOmK9BReSB6edyjWvasPS"
+      },
+      "elementId": "item2145",
+      "href": "https://everynoise.com/engenremap-euskalrock.html"
+    },
+    {
+      "genreName": "ska espanol",
+      "positioning": {
+        "top": 5448,
+        "left": 774
+      },
+      "style": {
+        "color": "#cc7514",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b21ed251ffae78d87d59e8f17731c5fc462202aa",
+        "title": "e.g. La Gran Orquesta Republicana \"Vida De Colores\"",
+        "trackId": "1bZp0wijHWNxDyk9W2wRsg"
+      },
+      "elementId": "item2972",
+      "href": "https://everynoise.com/engenremap-skaespanol.html"
+    }
   ]
 }

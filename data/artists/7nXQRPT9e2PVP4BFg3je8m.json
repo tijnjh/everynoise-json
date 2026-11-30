@@ -15,10 +15,62 @@
   },
   "elementId": "item200",
   "href": "https://everynoise.com/artistprofile.html?id=7nXQRPT9e2PVP4BFg3je8m",
-  "id": "7nXQRPT9e2PVP4BFg3je8m",
+  "spotifyId": "7nXQRPT9e2PVP4BFg3je8m",
+  "itunesId": null,
   "genres": [
-    "smoothjazz",
-    "jazzfunk",
-    "jazzviolin"
+    {
+      "genreName": "smooth jazz",
+      "positioning": {
+        "top": 9768,
+        "left": 931
+      },
+      "style": {
+        "color": "#889075",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0209574123491f729bff409733eafa90a1bcf5e5",
+        "title": "e.g. Joyce Cooling \"Third Wish\"",
+        "trackId": "6nrafhMBvaXH9srTIk5Y6U"
+      },
+      "elementId": "item649",
+      "href": "https://everynoise.com/engenremap-smoothjazz.html"
+    },
+    {
+      "genreName": "jazz funk",
+      "positioning": {
+        "top": 14649,
+        "left": 909
+      },
+      "style": {
+        "color": "#7e875f",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c0c9c74aca5a35f802d3967519cb20b247ad0657",
+        "title": "e.g. Lonnie Liston Smith \"Expansions\"",
+        "trackId": "1DoWUjcc5sqpRioFPioogU"
+      },
+      "elementId": "item690",
+      "href": "https://everynoise.com/engenremap-jazzfunk.html"
+    },
+    {
+      "genreName": "jazz violin",
+      "positioning": {
+        "top": 18293,
+        "left": 808
+      },
+      "style": {
+        "color": "#5c9269",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b74030db0313f034b93b6cf8cece096ac6b45947",
+        "title": "e.g. Stéphane Grappelli \"Les Valseuses\"",
+        "trackId": "0iPBmj4tOQjQv1k20vVf77"
+      },
+      "elementId": "item4346",
+      "href": "https://everynoise.com/engenremap-jazzviolin.html"
+    }
   ]
 }

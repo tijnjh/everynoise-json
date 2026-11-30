@@ -15,9 +15,44 @@
   },
   "elementId": "item91",
   "href": "https://everynoise.com/artistprofile.html?id=2itLSd4CWLF5pzGfUUBqUV",
-  "id": "2itLSd4CWLF5pzGfUUBqUV",
+  "spotifyId": "2itLSd4CWLF5pzGfUUBqUV",
+  "itunesId": null,
   "genres": [
-    "symphonicblackmetal",
-    "scifimetal"
+    {
+      "genreName": "symphonic black metal",
+      "positioning": {
+        "top": 8419,
+        "left": 101
+      },
+      "style": {
+        "color": "#d74c76",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0bc8c6e24a9271344c43d802cf2ffa61d13c0eee",
+        "title": "e.g. Old Man's Child \"Black Seeds On Virgin Soil\"",
+        "trackId": "4vbAYKo9MTCfsmDD47JTk2"
+      },
+      "elementId": "item2080",
+      "href": "https://everynoise.com/engenremap-symphonicblackmetal.html"
+    },
+    {
+      "genreName": "sci-fi metal",
+      "positioning": {
+        "top": 7112,
+        "left": 152
+      },
+      "style": {
+        "color": "#c96061",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/83b15323ddf007b9c2ebdbe445f2baaa551f3382",
+        "title": "e.g. The Zenith Passage \"Algorithmic Salvation\"",
+        "trackId": "2F5CzgmsnW9tKZY4bQZSnr"
+      },
+      "elementId": "item3591",
+      "href": "https://everynoise.com/engenremap-scifimetal.html"
+    }
   ]
 }

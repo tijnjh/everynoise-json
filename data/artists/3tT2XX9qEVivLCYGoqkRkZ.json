@@ -15,10 +15,62 @@
   },
   "elementId": "item3",
   "href": "https://everynoise.com/artistprofile.html?id=3tT2XX9qEVivLCYGoqkRkZ",
-  "id": "3tT2XX9qEVivLCYGoqkRkZ",
+  "spotifyId": "3tT2XX9qEVivLCYGoqkRkZ",
+  "itunesId": 359019534,
   "genres": [
-    "funkyhouse",
-    "italiantechhouse",
-    "jackinhouse"
+    {
+      "genreName": "funky house",
+      "positioning": {
+        "top": 684,
+        "left": 1285
+      },
+      "style": {
+        "color": "#ce7887",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a0db60a77d4986eb9a51587252f126f0df015e74",
+        "title": "e.g. Disko Junkie \"Just The Two Of Us - Radio Mix\"",
+        "trackId": "1svv06bLsgP8wMm7phcaAB"
+      },
+      "elementId": "item2213",
+      "href": "https://everynoise.com/engenremap-funkyhouse.html"
+    },
+    {
+      "genreName": "italian tech house",
+      "positioning": {
+        "top": 117,
+        "left": 1416
+      },
+      "style": {
+        "color": "#d47ebb",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/28aa2695a8e17dead05bc99193e125beaa38caef",
+        "title": "e.g. Proudly People \"Latitude Zero - Sublee 44.4268 N Remix\"",
+        "trackId": "3qk2YLhuJ9Qu3a9T2zW3wi"
+      },
+      "elementId": "item2453",
+      "href": "https://everynoise.com/engenremap-italiantechhouse.html"
+    },
+    {
+      "genreName": "jackin' house",
+      "positioning": {
+        "top": 640,
+        "left": 1296
+      },
+      "style": {
+        "color": "#d4738b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4f0d8dd2279113198344a93cfaea0bdc58cdb007",
+        "title": "e.g. Sammy Deuce \"All I Want - Edit\"",
+        "trackId": "0DcyKoeIQNDCeZfbVmqaOW"
+      },
+      "elementId": "item3257",
+      "href": "https://everynoise.com/engenremap-jackinhouse.html"
+    }
   ]
 }

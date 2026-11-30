@@ -15,9 +15,44 @@
   },
   "elementId": "item19",
   "href": "https://everynoise.com/artistprofile.html?id=6D3a84zSo2B70Oz22urKNh",
-  "id": "6D3a84zSo2B70Oz22urKNh",
+  "spotifyId": "6D3a84zSo2B70Oz22urKNh",
+  "itunesId": null,
   "genres": [
-    "operetta",
-    "zarzuela"
+    {
+      "genreName": "operetta",
+      "positioning": {
+        "top": 21486,
+        "left": 524
+      },
+      "style": {
+        "color": "#369154",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/52693bcf22847d1ef1f1044891316550f7e40feb",
+        "title": "e.g. Paul Lincke \"Berliner Luft\"",
+        "trackId": "4YbiqmFbX4myggbLZ8qK5q"
+      },
+      "elementId": "item2956",
+      "href": "https://everynoise.com/engenremap-operetta.html"
+    },
+    {
+      "genreName": "zarzuela",
+      "positioning": {
+        "top": 21352,
+        "left": 481
+      },
+      "style": {
+        "color": "#439539",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/74339797fe00de740bf8cdf8db83fc109557b190",
+        "title": "e.g. Amadeo Vives \"Doña Francisquita, Act III: Fandango\"",
+        "trackId": "3cmhVxTqjhwkdeYyWgPvJ1"
+      },
+      "elementId": "item5469",
+      "href": "https://everynoise.com/engenremap-zarzuela.html"
+    }
   ]
 }

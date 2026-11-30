@@ -15,11 +15,80 @@
   },
   "elementId": "item42",
   "href": "https://everynoise.com/artistprofile.html?id=5nObFnlOBawrX748LB4ioF",
-  "id": "5nObFnlOBawrX748LB4ioF",
+  "spotifyId": "5nObFnlOBawrX748LB4ioF",
+  "itunesId": null,
   "genres": [
-    "arabesk",
-    "turkishfolk",
-    "baglama",
-    "bozlak"
+    {
+      "genreName": "arabesk",
+      "positioning": {
+        "top": 13775,
+        "left": 612
+      },
+      "style": {
+        "color": "#968609",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7af01e68dc66e93c20f76dbd1b5983e368a426a1",
+        "title": "e.g. Gökhan Güney \"El Değmesin\"",
+        "trackId": "2Lomdp5fE4paKZVSIHugpN"
+      },
+      "elementId": "item505",
+      "href": "https://everynoise.com/engenremap-arabesk.html"
+    },
+    {
+      "genreName": "turkish folk",
+      "positioning": {
+        "top": 15746,
+        "left": 609
+      },
+      "style": {
+        "color": "#779212",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8a34e5df38d6d6d255373f2dd026f536982cb5b8",
+        "title": "e.g. Hüseyin Turan \"Edremit'in Gelini\"",
+        "trackId": "4u6nd30NTdh5sjE815I6N3"
+      },
+      "elementId": "item571",
+      "href": "https://everynoise.com/engenremap-turkishfolk.html"
+    },
+    {
+      "genreName": "baglama",
+      "positioning": {
+        "top": 16699,
+        "left": 718
+      },
+      "style": {
+        "color": "#6f9822",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/825252ac370846dd8c2d1f104705501095cdf79a",
+        "title": "e.g. Cem Dogan \"Melullenme Deli Gönül\"",
+        "trackId": "7u0qjqm3CvAd713hCnEniw"
+      },
+      "elementId": "item2219",
+      "href": "https://everynoise.com/engenremap-baglama.html"
+    },
+    {
+      "genreName": "bozlak",
+      "positioning": {
+        "top": 17095,
+        "left": 724
+      },
+      "style": {
+        "color": "#779314",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c0a19791f0d392db07293e8467cd48dd2ed51166",
+        "title": "e.g. Bahri Altaş \"Kozan Dağı\"",
+        "trackId": "1qJmuE3BW86nEmeFMc9h4E"
+      },
+      "elementId": "item2373",
+      "href": "https://everynoise.com/engenremap-bozlak.html"
+    }
   ]
 }

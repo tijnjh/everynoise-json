@@ -15,9 +15,44 @@
   },
   "elementId": "item58",
   "href": "https://everynoise.com/artistprofile.html?id=2xTKhPtZBOeD8wGRAVNvV6",
-  "id": "2xTKhPtZBOeD8wGRAVNvV6",
+  "spotifyId": "2xTKhPtZBOeD8wGRAVNvV6",
+  "itunesId": null,
   "genres": [
-    "acidhouse",
-    "deephardcore"
+    {
+      "genreName": "acid house",
+      "positioning": {
+        "top": 1467,
+        "left": 1110
+      },
+      "style": {
+        "color": "#be7f94",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7334812aba7a878eab3641e3c124d6db115a6fd4",
+        "title": "e.g. Joey Beltram \"Energy Flash\"",
+        "trackId": "46ddej1ibGIgs58H0wakoK"
+      },
+      "elementId": "item2227",
+      "href": "https://everynoise.com/engenremap-acidhouse.html"
+    },
+    {
+      "genreName": "deep hardcore",
+      "positioning": {
+        "top": 1870,
+        "left": 856
+      },
+      "style": {
+        "color": "#cf6e90",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f84c8b52a99dfa60c91ad62df5e80f2075ccd9ef",
+        "title": "e.g. Undercover Anarchist \"Kingdom\"",
+        "trackId": "4LVMKdbbeOtdw0ySM83PcP"
+      },
+      "elementId": "item5479",
+      "href": "https://everynoise.com/engenremap-deephardcore.html"
+    }
   ]
 }

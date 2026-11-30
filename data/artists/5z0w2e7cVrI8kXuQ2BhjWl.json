@@ -15,9 +15,44 @@
   },
   "elementId": "item30",
   "href": "https://everynoise.com/artistprofile.html?id=5z0w2e7cVrI8kXuQ2BhjWl",
-  "id": "5z0w2e7cVrI8kXuQ2BhjWl",
+  "spotifyId": "5z0w2e7cVrI8kXuQ2BhjWl",
+  "itunesId": null,
   "genres": [
-    "australianexperimental",
-    "minimalsynth"
+    {
+      "genreName": "australian experimental",
+      "positioning": {
+        "top": 13874,
+        "left": 339
+      },
+      "style": {
+        "color": "#6b8aa8",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4bd2b8df7632137467f534620de695f0dd07ebe1",
+        "title": "e.g. HTRK \"Bio\"",
+        "trackId": "7kq0K3sJywhA3J4MCh8s8z"
+      },
+      "elementId": "item4146",
+      "href": "https://everynoise.com/engenremap-australianexperimental.html"
+    },
+    {
+      "genreName": "minimal synth",
+      "positioning": {
+        "top": 4208,
+        "left": 739
+      },
+      "style": {
+        "color": "#9e8aa6",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a2a7d1ed8fc4a9dc64792313a079729e317a424d",
+        "title": "e.g. Ortrotasce \"World Unrelated\"",
+        "trackId": "0MzEfBVrKL4pgTWqnpeBeC"
+      },
+      "elementId": "item5605",
+      "href": "https://everynoise.com/engenremap-minimalsynth.html"
+    }
   ]
 }

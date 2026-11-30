@@ -15,9 +15,44 @@
   },
   "elementId": "item81",
   "href": "https://everynoise.com/artistprofile.html?id=2snBLq7pgphB4ObS2otWiM",
-  "id": "2snBLq7pgphB4ObS2otWiM",
+  "spotifyId": "2snBLq7pgphB4ObS2otWiM",
+  "itunesId": null,
   "genres": [
-    "japanesetrap",
-    "japanesedrill"
+    {
+      "genreName": "japanese trap",
+      "positioning": {
+        "top": 4559,
+        "left": 973
+      },
+      "style": {
+        "color": "#b18e0d",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c78fee1943ddb42e5da8c642e55ceddfebdbf363",
+        "title": "e.g. Young Coco \"No Pressure!!!\"",
+        "trackId": "1DqDOrSrrlU0r0aI43DkKD"
+      },
+      "elementId": "item1409",
+      "href": "https://everynoise.com/engenremap-japanesetrap.html"
+    },
+    {
+      "genreName": "japanese drill",
+      "positioning": {
+        "top": 5076,
+        "left": 1049
+      },
+      "style": {
+        "color": "#aa9210",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fd2e8927e2647f5d6630d32ebb9b84a5686c7dff",
+        "title": "e.g. Showy \"Take over\"",
+        "trackId": "3Mjj9hpfSp8c7lkOgvrNF4"
+      },
+      "elementId": "item2240",
+      "href": "https://everynoise.com/engenremap-japanesedrill.html"
+    }
   ]
 }

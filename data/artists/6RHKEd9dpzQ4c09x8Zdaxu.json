@@ -15,9 +15,44 @@
   },
   "elementId": "item102",
   "href": "https://everynoise.com/artistprofile.html?id=6RHKEd9dpzQ4c09x8Zdaxu",
-  "id": "6RHKEd9dpzQ4c09x8Zdaxu",
+  "spotifyId": "6RHKEd9dpzQ4c09x8Zdaxu",
+  "itunesId": null,
   "genres": [
-    "altz",
-    "swedishpop"
+    {
+      "genreName": "alt z",
+      "positioning": {
+        "top": 8689,
+        "left": 834
+      },
+      "style": {
+        "color": "#899503",
+        "fontSize": "115%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/dd93e63fb8dc92be561a59c12da03a281629cfef",
+        "title": "e.g. FLETCHER \"Bitter\"",
+        "trackId": "2M92oXk1TaeT6diExjKtVw"
+      },
+      "elementId": "item53",
+      "href": "https://everynoise.com/engenremap-altz.html"
+    },
+    {
+      "genreName": "swedish pop",
+      "positioning": {
+        "top": 6679,
+        "left": 677
+      },
+      "style": {
+        "color": "#a48809",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/36cf13b4e5318f5e11e4fcd3f62db48468379492",
+        "title": "e.g. Miriam Bryant \"Under någon ny\"",
+        "trackId": "2eOLvT5HNiHZQb4BTSiwQl"
+      },
+      "elementId": "item180",
+      "href": "https://everynoise.com/engenremap-swedishpop.html"
+    }
   ]
 }

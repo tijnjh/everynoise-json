@@ -15,10 +15,62 @@
   },
   "elementId": "item99",
   "href": "https://everynoise.com/artistprofile.html?id=7fMhppMTr3ElTOEJqSbkEq",
-  "id": "7fMhppMTr3ElTOEJqSbkEq",
+  "spotifyId": "7fMhppMTr3ElTOEJqSbkEq",
+  "itunesId": null,
   "genres": [
-    "russianhiphop",
-    "russiangrime",
-    "russianundergroundrap"
+    {
+      "genreName": "russian hip hop",
+      "positioning": {
+        "top": 8652,
+        "left": 1004
+      },
+      "style": {
+        "color": "#aa8808",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/698a4fff69e075d39d5a4cfe93cb8ff01ae21dcb",
+        "title": "e.g. Markul \"Стрелы\"",
+        "trackId": "2xKA5mKz7swl48YzRsw6d3"
+      },
+      "elementId": "item266",
+      "href": "https://everynoise.com/engenremap-russianhiphop.html"
+    },
+    {
+      "genreName": "russian grime",
+      "positioning": {
+        "top": 8804,
+        "left": 1009
+      },
+      "style": {
+        "color": "#b7870c",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bf51646405a3695aeb1b98ad6ea3a45d00784d08",
+        "title": "e.g. диктатор uav \"Бронепоезд\"",
+        "trackId": "6gEizgxtZuh3zLOORx4r2T"
+      },
+      "elementId": "item1624",
+      "href": "https://everynoise.com/engenremap-russiangrime.html"
+    },
+    {
+      "genreName": "russian underground rap",
+      "positioning": {
+        "top": 12697,
+        "left": 984
+      },
+      "style": {
+        "color": "#ad8007",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/528d4b54c6286bb1a3c24fd449f221ce883022dc",
+        "title": "e.g. Рыночные Отношения \"Красивая\"",
+        "trackId": "0frHNOH9Elntnoc08XvwTI"
+      },
+      "elementId": "item1879",
+      "href": "https://everynoise.com/engenremap-russianundergroundrap.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item226",
   "href": "https://everynoise.com/artistprofile.html?id=6YLWRVTViX4bm2mGxRy9XN",
-  "id": "6YLWRVTViX4bm2mGxRy9XN",
+  "spotifyId": "6YLWRVTViX4bm2mGxRy9XN",
+  "itunesId": null,
   "genres": [
-    "metalcore",
-    "postscreamo"
+    {
+      "genreName": "metalcore",
+      "positioning": {
+        "top": 5143,
+        "left": 207
+      },
+      "style": {
+        "color": "#e65121",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8e092b34292c9e65ebb185de3e118d15bfd39093",
+        "title": "e.g. Kingdom Of Giants \"Wasted Space\"",
+        "trackId": "2swqb0ij8Xpksi4A7tqE6i"
+      },
+      "elementId": "item172",
+      "href": "https://everynoise.com/engenremap-metalcore.html"
+    },
+    {
+      "genreName": "post-screamo",
+      "positioning": {
+        "top": 3156,
+        "left": 253
+      },
+      "style": {
+        "color": "#dd6414",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/129df4160c80158ed4ff0791519b4e3df4192acc",
+        "title": "e.g. Heartist \"Skeletons\"",
+        "trackId": "0Kxo5gRKRJTsZdoBZW2a5L"
+      },
+      "elementId": "item1800",
+      "href": "https://everynoise.com/engenremap-postscreamo.html"
+    }
   ]
 }

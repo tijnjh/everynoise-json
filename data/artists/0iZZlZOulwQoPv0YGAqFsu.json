@@ -15,9 +15,44 @@
   },
   "elementId": "item68",
   "href": "https://everynoise.com/artistprofile.html?id=0iZZlZOulwQoPv0YGAqFsu",
-  "id": "0iZZlZOulwQoPv0YGAqFsu",
+  "spotifyId": "0iZZlZOulwQoPv0YGAqFsu",
+  "itunesId": null,
   "genres": [
-    "comedyrock",
-    "ringtone"
+    {
+      "genreName": "comedy rock",
+      "positioning": {
+        "top": 15546,
+        "left": 1171
+      },
+      "style": {
+        "color": "#589404",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/81798230c38131654a6a110cac530b08336d1247",
+        "title": "e.g. The Very Nice Interesting Singer Man \"The Butt Cheeks Song\"",
+        "trackId": "5WCXuVTL4FtaVQTiJHyaDw"
+      },
+      "elementId": "item1812",
+      "href": "https://everynoise.com/engenremap-comedyrock.html"
+    },
+    {
+      "genreName": "ringtone",
+      "positioning": {
+        "top": 9326,
+        "left": 830
+      },
+      "style": {
+        "color": "#6c7752",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1653dd4cee3a6085cb4d4cc8421da00125a0247b",
+        "title": "e.g. Wake Up Ringtones \"Trumpet - Military Wake Up\"",
+        "trackId": "4SBBlR0G04SJRcjNQxGmfC"
+      },
+      "elementId": "item5443",
+      "href": "https://everynoise.com/engenremap-ringtone.html"
+    }
   ]
 }

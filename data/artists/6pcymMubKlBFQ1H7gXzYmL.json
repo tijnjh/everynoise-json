@@ -15,9 +15,44 @@
   },
   "elementId": "item58",
   "href": "https://everynoise.com/artistprofile.html?id=6pcymMubKlBFQ1H7gXzYmL",
-  "id": "6pcymMubKlBFQ1H7gXzYmL",
+  "spotifyId": "6pcymMubKlBFQ1H7gXzYmL",
+  "itunesId": null,
   "genres": [
-    "postscreamo",
-    "electronicore"
+    {
+      "genreName": "post-screamo",
+      "positioning": {
+        "top": 3156,
+        "left": 253
+      },
+      "style": {
+        "color": "#dd6414",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/129df4160c80158ed4ff0791519b4e3df4192acc",
+        "title": "e.g. Heartist \"Skeletons\"",
+        "trackId": "0Kxo5gRKRJTsZdoBZW2a5L"
+      },
+      "elementId": "item1800",
+      "href": "https://everynoise.com/engenremap-postscreamo.html"
+    },
+    {
+      "genreName": "electronicore",
+      "positioning": {
+        "top": 4179,
+        "left": 210
+      },
+      "style": {
+        "color": "#e45619",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5c2003bc37cdf5b865606d1c62ca9c3ddc480344",
+        "title": "e.g. For Fear Itself \"RØT\"",
+        "trackId": "1nOJvcbe4Uwrz64lLEDUpg"
+      },
+      "elementId": "item4472",
+      "href": "https://everynoise.com/engenremap-electronicore.html"
+    }
   ]
 }

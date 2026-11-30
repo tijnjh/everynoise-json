@@ -15,9 +15,44 @@
   },
   "elementId": "item160",
   "href": "https://everynoise.com/artistprofile.html?id=2ShZnDCaDLdlCHz5MMaBFj",
-  "id": "2ShZnDCaDLdlCHz5MMaBFj",
+  "spotifyId": "2ShZnDCaDLdlCHz5MMaBFj",
+  "itunesId": null,
   "genres": [
-    "norwegianblackmetal",
-    "nordicfolkmetal"
+    {
+      "genreName": "norwegian black metal",
+      "positioning": {
+        "top": 10514,
+        "left": 53
+      },
+      "style": {
+        "color": "#d73c84",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fe8a5853c863dcbcac7250db068f6d0d82d4a90c",
+        "title": "e.g. Djevel \"Englene som falt ned i min seng, skal jeg sette fri med brukne vinger og torneglorier\"",
+        "trackId": "1KbI7HrSQRT2MukgWXHBJG"
+      },
+      "elementId": "item2235",
+      "href": "https://everynoise.com/engenremap-norwegianblackmetal.html"
+    },
+    {
+      "genreName": "nordic folk metal",
+      "positioning": {
+        "top": 5480,
+        "left": 198
+      },
+      "style": {
+        "color": "#d16244",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/91e7e3c08f67fa241f0f3e4159f95b65fe402e92",
+        "title": "e.g. Svartsot \"Gravollet\"",
+        "trackId": "2z1DQunZDMvEpdjMXqKRLp"
+      },
+      "elementId": "item2760",
+      "href": "https://everynoise.com/engenremap-nordicfolkmetal.html"
+    }
   ]
 }

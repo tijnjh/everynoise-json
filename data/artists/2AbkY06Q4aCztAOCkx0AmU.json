@@ -15,9 +15,44 @@
   },
   "elementId": "item10",
   "href": "https://everynoise.com/artistprofile.html?id=2AbkY06Q4aCztAOCkx0AmU",
-  "id": "2AbkY06Q4aCztAOCkx0AmU",
+  "spotifyId": "2AbkY06Q4aCztAOCkx0AmU",
+  "itunesId": 892123623,
   "genres": [
-    "germanhardrock",
-    "deutschrock"
+    {
+      "genreName": "german hard rock",
+      "positioning": {
+        "top": 6879,
+        "left": 270
+      },
+      "style": {
+        "color": "#ce6520",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1a039361471a7fc870097f93eac1ffd2ddadb0b3",
+        "title": "e.g. Voodoo Circle \"Higher Love\"",
+        "trackId": "7xqDFlVE4MSx1auDR2nmpW"
+      },
+      "elementId": "item1011",
+      "href": "https://everynoise.com/engenremap-germanhardrock.html"
+    },
+    {
+      "genreName": "deutschrock",
+      "positioning": {
+        "top": 5678,
+        "left": 356
+      },
+      "style": {
+        "color": "#de5e0a",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/83c51a867a6f934a3372b611f3b01ecbb3dd1682",
+        "title": "e.g. Leidbild \"Vollgas\"",
+        "trackId": "43ligrl9EQvv5TPG2wJXJT"
+      },
+      "elementId": "item1908",
+      "href": "https://everynoise.com/engenremap-deutschrock.html"
+    }
   ]
 }

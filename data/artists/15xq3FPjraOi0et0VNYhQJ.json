@@ -15,9 +15,44 @@
   },
   "elementId": "item38",
   "href": "https://everynoise.com/artistprofile.html?id=15xq3FPjraOi0et0VNYhQJ",
-  "id": "15xq3FPjraOi0et0VNYhQJ",
+  "spotifyId": "15xq3FPjraOi0et0VNYhQJ",
+  "itunesId": null,
   "genres": [
-    "hammondorgan",
-    "ragarock"
+    {
+      "genreName": "hammond organ",
+      "positioning": {
+        "top": 14662,
+        "left": 893
+      },
+      "style": {
+        "color": "#82877a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/99f2f8044d9d2391d598619e6f2a7b83ed995805",
+        "title": "e.g. Jimmy Smith \"Midnight Special - Remastered 2007/Rudy Van Gelder Edition\"",
+        "trackId": "6oWhUfePc5h9r5pfw7wvPN"
+      },
+      "elementId": "item3125",
+      "href": "https://everynoise.com/engenremap-hammondorgan.html"
+    },
+    {
+      "genreName": "raga rock",
+      "positioning": {
+        "top": 13527,
+        "left": 439
+      },
+      "style": {
+        "color": "#808876",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/28c60b385adcb6e4f0b33891ad67997fb5da7129",
+        "title": "e.g. Ananda Shankar \"Jumpin' Jack Flash\"",
+        "trackId": "6BkeuHmO4P69Ln2BSonrXi"
+      },
+      "elementId": "item5636",
+      "href": "https://everynoise.com/engenremap-ragarock.html"
+    }
   ]
 }

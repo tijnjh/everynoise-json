@@ -15,9 +15,44 @@
   },
   "elementId": "item102",
   "href": "https://everynoise.com/artistprofile.html?id=0BHgnS2i3KUvotZbwn9dLG",
-  "id": "0BHgnS2i3KUvotZbwn9dLG",
+  "spotifyId": "0BHgnS2i3KUvotZbwn9dLG",
+  "itunesId": null,
   "genres": [
-    "plugbrasileiro",
-    "rapcapixaba"
+    {
+      "genreName": "plug brasileiro",
+      "positioning": {
+        "top": 6121,
+        "left": 1056
+      },
+      "style": {
+        "color": "#869d06",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4ed0570fb62e73aebeb49e8e1ef5950c2ed1d9fd",
+        "title": "e.g. Kauai Shawty \"Pharaopium\"",
+        "trackId": "4ACY862qeDOgSREKxkwgtz"
+      },
+      "elementId": "item1740",
+      "href": "https://everynoise.com/engenremap-plugbrasileiro.html"
+    },
+    {
+      "genreName": "rap capixaba",
+      "positioning": {
+        "top": 10033,
+        "left": 1056
+      },
+      "style": {
+        "color": "#909804",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0845c838a698976634df5fe933f0f9534dc1cb14",
+        "title": "e.g. Dudu \"Lista De Contato\"",
+        "trackId": "6HQG4Qek65p5TwbMalqN1M"
+      },
+      "elementId": "item3057",
+      "href": "https://everynoise.com/engenremap-rapcapixaba.html"
+    }
   ]
 }

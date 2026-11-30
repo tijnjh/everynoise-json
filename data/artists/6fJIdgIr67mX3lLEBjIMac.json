@@ -15,9 +15,44 @@
   },
   "elementId": "item148",
   "href": "https://everynoise.com/artistprofile.html?id=6fJIdgIr67mX3lLEBjIMac",
-  "id": "6fJIdgIr67mX3lLEBjIMac",
+  "spotifyId": "6fJIdgIr67mX3lLEBjIMac",
+  "itunesId": 1212571584,
   "genres": [
-    "movietunes",
-    "hollywood"
+    {
+      "genreName": "movie tunes",
+      "positioning": {
+        "top": 16335,
+        "left": 705
+      },
+      "style": {
+        "color": "#5d8e2b",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3994419c9a602c540f11b33ede826192599f5b42",
+        "title": "e.g. Robby Benson \"Something There\"",
+        "trackId": "7qQDSdhFkh0MMAE1LO5c3K"
+      },
+      "elementId": "item264",
+      "href": "https://everynoise.com/engenremap-movietunes.html"
+    },
+    {
+      "genreName": "hollywood",
+      "positioning": {
+        "top": 16102,
+        "left": 627
+      },
+      "style": {
+        "color": "#658d0d",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e6f6c4494ceca7aa44dc86c4e32b932044180d8c",
+        "title": "e.g. Meryl Streep \"Slipping Through My Fingers - From 'Mamma Mia!' Original Motion Picture Soundtrack\"",
+        "trackId": "1QRKeAlaLqJUeCWMBRP20A"
+      },
+      "elementId": "item419",
+      "href": "https://everynoise.com/engenremap-hollywood.html"
+    }
   ]
 }

@@ -15,10 +15,62 @@
   },
   "elementId": "item36",
   "href": "https://everynoise.com/artistprofile.html?id=5fGp7NJKHwbRlvQvDudkxk",
-  "id": "5fGp7NJKHwbRlvQvDudkxk",
+  "spotifyId": "5fGp7NJKHwbRlvQvDudkxk",
+  "itunesId": 1454570438,
   "genres": [
-    "kenyanrb",
-    "gengetone",
-    "kenyanhiphop"
+    {
+      "genreName": "kenyan r&b",
+      "positioning": {
+        "top": 9213,
+        "left": 967
+      },
+      "style": {
+        "color": "#8e960a",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/00cfdf295a2542e5c6651be3e9968f33fec0dc54",
+        "title": "e.g. SERRO \"Aheri\"",
+        "trackId": "5vEmN5ml5878eDF1vJI1Uc"
+      },
+      "elementId": "item2488",
+      "href": "https://everynoise.com/engenremap-kenyanrb.html"
+    },
+    {
+      "genreName": "gengetone",
+      "positioning": {
+        "top": 8102,
+        "left": 1110
+      },
+      "style": {
+        "color": "#aa8f08",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a6c7734fda9a279c70b7b4e4b95dcc64452e9f6b",
+        "title": "e.g. Gwaash \"Wabebe\"",
+        "trackId": "504wO3dsq7ZEuRQzgTFSh6"
+      },
+      "elementId": "item2893",
+      "href": "https://everynoise.com/engenremap-gengetone.html"
+    },
+    {
+      "genreName": "kenyan hip hop",
+      "positioning": {
+        "top": 7815,
+        "left": 1128
+      },
+      "style": {
+        "color": "#939219",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/efd0ea348839a775b739c8f23d881656dd76a52a",
+        "title": "e.g. Steph Kapela \"Wewe Ni Nani (feat. Scar Mkadinali)\"",
+        "trackId": "20sgPenr5AT3lKTxvEO0sk"
+      },
+      "elementId": "item3495",
+      "href": "https://everynoise.com/engenremap-kenyanhiphop.html"
+    }
   ]
 }

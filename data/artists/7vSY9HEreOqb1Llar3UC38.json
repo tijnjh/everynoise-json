@@ -15,9 +15,44 @@
   },
   "elementId": "item55",
   "href": "https://everynoise.com/artistprofile.html?id=7vSY9HEreOqb1Llar3UC38",
-  "id": "7vSY9HEreOqb1Llar3UC38",
+  "spotifyId": "7vSY9HEreOqb1Llar3UC38",
+  "itunesId": null,
   "genres": [
-    "melodicrap",
-    "emorap"
+    {
+      "genreName": "melodic rap",
+      "positioning": {
+        "top": 4726,
+        "left": 1060
+      },
+      "style": {
+        "color": "#979c02",
+        "fontSize": "119%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5375749526c97f47a4dd645ca575a107c3423c13",
+        "title": "e.g. Rich The Kid \"Plug Walk\"",
+        "trackId": "1ZAyjvIk9YiD76yYy0TEG6"
+      },
+      "elementId": "item34",
+      "href": "https://everynoise.com/engenremap-melodicrap.html"
+    },
+    {
+      "genreName": "emo rap",
+      "positioning": {
+        "top": 6791,
+        "left": 758
+      },
+      "style": {
+        "color": "#909711",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7dfde7160ac2845663372b1da8fbf744326ef2fb",
+        "title": "e.g. 93FEETOFSMOKE \"TOOTHPASTE - DEDLINE PHONK REMIX\"",
+        "trackId": "6RZBBle1IHtR2TGIHRRhCI"
+      },
+      "elementId": "item195",
+      "href": "https://everynoise.com/engenremap-emorap.html"
+    }
   ]
 }

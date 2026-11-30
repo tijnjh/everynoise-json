@@ -15,10 +15,62 @@
   },
   "elementId": "item120",
   "href": "https://everynoise.com/artistprofile.html?id=4hrqKUsX9wAcZ6Yipr5f02",
-  "id": "4hrqKUsX9wAcZ6Yipr5f02",
+  "spotifyId": "4hrqKUsX9wAcZ6Yipr5f02",
+  "itunesId": null,
   "genres": [
-    "stonerrock",
-    "psychedelicdoom",
-    "retrometal"
+    {
+      "genreName": "stoner rock",
+      "positioning": {
+        "top": 11234,
+        "left": 247
+      },
+      "style": {
+        "color": "#c56757",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c20f76f2f8f4b4505c092018e7bdb1669df4f205",
+        "title": "e.g. Orange Goblin \"Scorpionica\"",
+        "trackId": "0ff6bZqSzawPPiRMOfQWzu"
+      },
+      "elementId": "item596",
+      "href": "https://everynoise.com/engenremap-stonerrock.html"
+    },
+    {
+      "genreName": "psychedelic doom",
+      "positioning": {
+        "top": 10990,
+        "left": 214
+      },
+      "style": {
+        "color": "#bd7366",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/536caaba0c8fa5cd530a2a82a8c7c112b4042ae4",
+        "title": "e.g. Mothership \"High Strangeness\"",
+        "trackId": "7BwH9joPpvHIVyFnghQ5h1"
+      },
+      "elementId": "item2496",
+      "href": "https://everynoise.com/engenremap-psychedelicdoom.html"
+    },
+    {
+      "genreName": "retro metal",
+      "positioning": {
+        "top": 11027,
+        "left": 234
+      },
+      "style": {
+        "color": "#c66d4e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5ec723be482a6865fb46b69ac31347f2eb2c1c92",
+        "title": "e.g. Rainbows Are Free \"The Botanist\"",
+        "trackId": "4Oy1tuqfiD7prUyIhqOrU0"
+      },
+      "elementId": "item3190",
+      "href": "https://everynoise.com/engenremap-retrometal.html"
+    }
   ]
 }

@@ -15,10 +15,62 @@
   },
   "elementId": "item125",
   "href": "https://everynoise.com/artistprofile.html?id=4WVXhPrYJnFDnwHQcLaqze",
-  "id": "4WVXhPrYJnFDnwHQcLaqze",
+  "spotifyId": "4WVXhPrYJnFDnwHQcLaqze",
+  "itunesId": null,
   "genres": [
-    "grindcore",
-    "texaspunk",
-    "texasdeathmetal"
+    {
+      "genreName": "grindcore",
+      "positioning": {
+        "top": 11319,
+        "left": 113
+      },
+      "style": {
+        "color": "#e72a8f",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e71c0f550ab39af146b0e712015d6e271e610a6d",
+        "title": "e.g. Phobia \"Beer, Bitches And Bulletbelts\"",
+        "trackId": "3z3iDXfzlPPFuHdmnxNiVJ"
+      },
+      "elementId": "item2407",
+      "href": "https://everynoise.com/engenremap-grindcore.html"
+    },
+    {
+      "genreName": "texas punk",
+      "positioning": {
+        "top": 9995,
+        "left": 335
+      },
+      "style": {
+        "color": "#d8532e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d3b665eeda1b206ab583328ff0fbf84587cab5b8",
+        "title": "e.g. Sniper 66 \"Annihilator\"",
+        "trackId": "6iuyJWITxQK57XgFeDVpbj"
+      },
+      "elementId": "item4116",
+      "href": "https://everynoise.com/engenremap-texaspunk.html"
+    },
+    {
+      "genreName": "texas death metal",
+      "positioning": {
+        "top": 10880,
+        "left": 170
+      },
+      "style": {
+        "color": "#e43fa6",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6d41af1cccb68ffe0d039eace5e4c05570cf9e0b",
+        "title": "e.g. Stabbing \"Inhaling the Dead\"",
+        "trackId": "3GS3TGPTLU4tV9lCC5MOku"
+      },
+      "elementId": "item4665",
+      "href": "https://everynoise.com/engenremap-texasdeathmetal.html"
+    }
   ]
 }

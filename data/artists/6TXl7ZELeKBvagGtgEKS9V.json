@@ -15,9 +15,44 @@
   },
   "elementId": "item21",
   "href": "https://everynoise.com/artistprofile.html?id=6TXl7ZELeKBvagGtgEKS9V",
-  "id": "6TXl7ZELeKBvagGtgEKS9V",
+  "spotifyId": "6TXl7ZELeKBvagGtgEKS9V",
+  "itunesId": null,
   "genres": [
-    "southafricanchoral",
-    "zimurbangroove"
+    {
+      "genreName": "south african choral",
+      "positioning": {
+        "top": 16978,
+        "left": 670
+      },
+      "style": {
+        "color": "#688704",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/876f63f523785d9613fc6be7d235140e9162eaab",
+        "title": "e.g. Soweto Gospel Choir \"Shosholoza\"",
+        "trackId": "3adLkKm3qlM85mzQMdOoyB"
+      },
+      "elementId": "item3218",
+      "href": "https://everynoise.com/engenremap-southafricanchoral.html"
+    },
+    {
+      "genreName": "zim urban groove",
+      "positioning": {
+        "top": 12166,
+        "left": 929
+      },
+      "style": {
+        "color": "#a28b19",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b37ec32a0b47121a8072f816d2dbba9b13ce7dc0",
+        "title": "e.g. James Chimombe \"Zvaitika\"",
+        "trackId": "7y0BjOFoE3NNTQ90DCwmQA"
+      },
+      "elementId": "item3666",
+      "href": "https://everynoise.com/engenremap-zimurbangroove.html"
+    }
   ]
 }

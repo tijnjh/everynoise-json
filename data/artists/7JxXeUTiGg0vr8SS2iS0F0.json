@@ -15,11 +15,80 @@
   },
   "elementId": "item109",
   "href": "https://everynoise.com/artistprofile.html?id=7JxXeUTiGg0vr8SS2iS0F0",
-  "id": "7JxXeUTiGg0vr8SS2iS0F0",
+  "spotifyId": "7JxXeUTiGg0vr8SS2iS0F0",
+  "itunesId": null,
   "genres": [
-    "classicbollywood",
-    "sufi",
-    "classicpakistanipop",
-    "ghazal"
+    {
+      "genreName": "classic bollywood",
+      "positioning": {
+        "top": 17388,
+        "left": 689
+      },
+      "style": {
+        "color": "#7b8823",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/db74f63119414f93bac37166717bf58e0658b4a4",
+        "title": "e.g. Kalyanji-Anandji \"Neele Neele Ambar Par - Male Version\"",
+        "trackId": "02zPo0Dt0R4TTFY5zLJZnK"
+      },
+      "elementId": "item313",
+      "href": "https://everynoise.com/engenremap-classicbollywood.html"
+    },
+    {
+      "genreName": "sufi",
+      "positioning": {
+        "top": 12872,
+        "left": 731
+      },
+      "style": {
+        "color": "#9b8010",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/723158708c1b681c5c7e13df9a6e067d0eb1c5b5",
+        "title": "e.g. Abida Parveen \"Chaap Tilak\"",
+        "trackId": "2mVqfKbKGmxVXlVswhlI5T"
+      },
+      "elementId": "item416",
+      "href": "https://everynoise.com/engenremap-sufi.html"
+    },
+    {
+      "genreName": "classic pakistani pop",
+      "positioning": {
+        "top": 14490,
+        "left": 739
+      },
+      "style": {
+        "color": "#9b7f12",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/576519e9ba85e5e0149ff4486efb0e6e9c05de6e",
+        "title": "e.g. Abrar Ul Haq \"Chamkeeli\"",
+        "trackId": "46sg1YT6SJ48buHbUnQiMR"
+      },
+      "elementId": "item509",
+      "href": "https://everynoise.com/engenremap-classicpakistanipop.html"
+    },
+    {
+      "genreName": "ghazal",
+      "positioning": {
+        "top": 15324,
+        "left": 724
+      },
+      "style": {
+        "color": "#88871a",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/eac1eee1a101058bd228aee13cf434649fab8994",
+        "title": "e.g. Begum Akhtar \"Ae Mohabbat Tere Anjaam Pe Rona Aya\"",
+        "trackId": "3p9JjECq01yIeTzIGgmu1r"
+      },
+      "elementId": "item755",
+      "href": "https://everynoise.com/engenremap-ghazal.html"
+    }
   ]
 }

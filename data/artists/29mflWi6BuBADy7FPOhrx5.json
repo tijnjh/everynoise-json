@@ -15,9 +15,44 @@
   },
   "elementId": "item35",
   "href": "https://everynoise.com/artistprofile.html?id=29mflWi6BuBADy7FPOhrx5",
-  "id": "29mflWi6BuBADy7FPOhrx5",
+  "spotifyId": "29mflWi6BuBADy7FPOhrx5",
+  "itunesId": null,
   "genres": [
-    "russianfolk",
-    "russianromance"
+    {
+      "genreName": "russian folk",
+      "positioning": {
+        "top": 19608,
+        "left": 530
+      },
+      "style": {
+        "color": "#638423",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/257380fd6fc53cb6879a056f52b456a7cfab041b",
+        "title": "e.g. Balalaika Ensemble Wolga \"Kalakoltschik (The little bell)\"",
+        "trackId": "6tpbkSiwtcycjByOTDBFL0"
+      },
+      "elementId": "item3189",
+      "href": "https://everynoise.com/engenremap-russianfolk.html"
+    },
+    {
+      "genreName": "russian romance",
+      "positioning": {
+        "top": 18469,
+        "left": 599
+      },
+      "style": {
+        "color": "#5a910e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b7ac77d82a0ae65c211c863ba6d42fbcc3fd4b2a",
+        "title": "e.g. Valentina Ponomaryova \"Любовь - волшебная страна\"",
+        "trackId": "6I1mTKxLwLldptUn0cjbNQ"
+      },
+      "elementId": "item4749",
+      "href": "https://everynoise.com/engenremap-russianromance.html"
+    }
   ]
 }

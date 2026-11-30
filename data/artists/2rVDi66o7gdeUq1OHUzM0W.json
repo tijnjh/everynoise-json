@@ -15,9 +15,44 @@
   },
   "elementId": "item10",
   "href": "https://everynoise.com/artistprofile.html?id=2rVDi66o7gdeUq1OHUzM0W",
-  "id": "2rVDi66o7gdeUq1OHUzM0W",
+  "spotifyId": "2rVDi66o7gdeUq1OHUzM0W",
+  "itunesId": null,
   "genres": [
-    "nightrun",
-    "nerdcore"
+    {
+      "genreName": "nightrun",
+      "positioning": {
+        "top": 2747,
+        "left": 348
+      },
+      "style": {
+        "color": "#ca7933",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0e74fa6602edb0a42b7f2e408a33f5d7c1a66a25",
+        "title": "e.g. Cry of Dawn \"Tell Me\"",
+        "trackId": "45v7HJSnKKHYd0CxZJtI2x"
+      },
+      "elementId": "item1929",
+      "href": "https://everynoise.com/engenremap-nightrun.html"
+    },
+    {
+      "genreName": "nerdcore",
+      "positioning": {
+        "top": 6575,
+        "left": 1011
+      },
+      "style": {
+        "color": "#b3791c",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f9322c274cf0b68287bc42a3b9f24897b4c30e2b",
+        "title": "e.g. Beefy \"Game Store Girl\"",
+        "trackId": "3ESfTgqBuA8rUR1APQ97Zh"
+      },
+      "elementId": "item2655",
+      "href": "https://everynoise.com/engenremap-nerdcore.html"
+    }
   ]
 }

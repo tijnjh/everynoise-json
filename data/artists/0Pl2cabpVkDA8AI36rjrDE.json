@@ -15,9 +15,44 @@
   },
   "elementId": "item138",
   "href": "https://everynoise.com/artistprofile.html?id=0Pl2cabpVkDA8AI36rjrDE",
-  "id": "0Pl2cabpVkDA8AI36rjrDE",
+  "spotifyId": "0Pl2cabpVkDA8AI36rjrDE",
+  "itunesId": null,
   "genres": [
-    "classictexascountry",
-    "classiccountrypop"
+    {
+      "genreName": "classic texas country",
+      "positioning": {
+        "top": 12451,
+        "left": 705
+      },
+      "style": {
+        "color": "#838c0c",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b75852c4cb27d406c353bfcff0fd5625132fb387",
+        "title": "e.g. Cory Morrow \"Lonesome\"",
+        "trackId": "6Ca9qN2UcEgenWa5px1HyR"
+      },
+      "elementId": "item278",
+      "href": "https://everynoise.com/engenremap-classictexascountry.html"
+    },
+    {
+      "genreName": "classic country pop",
+      "positioning": {
+        "top": 15448,
+        "left": 772
+      },
+      "style": {
+        "color": "#67910b",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/918a64c4ba003f7f57a3df6ca37d781dded15b92",
+        "title": "e.g. Donna Fargo \"The Happiest Girl In The Whole U.S.A.\"",
+        "trackId": "60ut42dYikYXfCZQcvVXYV"
+      },
+      "elementId": "item377",
+      "href": "https://everynoise.com/engenremap-classiccountrypop.html"
+    }
   ]
 }

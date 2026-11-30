@@ -15,9 +15,44 @@
   },
   "elementId": "item8",
   "href": "https://everynoise.com/artistprofile.html?id=2FwDTncULUnmANIh7qKa5z",
-  "id": "2FwDTncULUnmANIh7qKa5z",
+  "spotifyId": "2FwDTncULUnmANIh7qKa5z",
+  "itunesId": null,
   "genres": [
-    "indiesoul",
-    "filterhouse"
+    {
+      "genreName": "indie soul",
+      "positioning": {
+        "top": 7210,
+        "left": 949
+      },
+      "style": {
+        "color": "#928d4a",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/632d6c82c76df12239b31e81936f7ca316a3d45b",
+        "title": "e.g. Tom Misch \"It Runs Through Me\"",
+        "trackId": "0vMctOnb4YNIvbqgkbWNDy"
+      },
+      "elementId": "item186",
+      "href": "https://everynoise.com/engenremap-indiesoul.html"
+    },
+    {
+      "genreName": "filter house",
+      "positioning": {
+        "top": 1973,
+        "left": 982
+      },
+      "style": {
+        "color": "#bd8064",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d620951f963688301eab90755263d97f8bef6fac",
+        "title": "e.g. Étienne de Crécy \"You\"",
+        "trackId": "0UViccSfxzfv9ffJzYTJFX"
+      },
+      "elementId": "item409",
+      "href": "https://everynoise.com/engenremap-filterhouse.html"
+    }
   ]
 }

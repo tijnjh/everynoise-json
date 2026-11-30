@@ -15,9 +15,44 @@
   },
   "elementId": "item112",
   "href": "https://everynoise.com/artistprofile.html?id=4Effz4LHZB1bdCiCM4nCSK",
-  "id": "4Effz4LHZB1bdCiCM4nCSK",
+  "spotifyId": "4Effz4LHZB1bdCiCM4nCSK",
+  "itunesId": 2416051,
   "genres": [
-    "belgianrock",
-    "belgianblues"
+    {
+      "genreName": "belgian rock",
+      "positioning": {
+        "top": 8910,
+        "left": 607
+      },
+      "style": {
+        "color": "#978621",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/40069ac6b1078c090139621a237dc6f92b2eb64d",
+        "title": "e.g. De Mens \"Irene\"",
+        "trackId": "7aeMoOjk2XxtFopJOSesrO"
+      },
+      "elementId": "item1623",
+      "href": "https://everynoise.com/engenremap-belgianrock.html"
+    },
+    {
+      "genreName": "belgian blues",
+      "positioning": {
+        "top": 11255,
+        "left": 716
+      },
+      "style": {
+        "color": "#967d1b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4cfdcde4a1ae74e13537c987a83fec2feed6abc0",
+        "title": "e.g. Arno \"Putain putain - Remix\"",
+        "trackId": "0ZehCGSYpPkYSperkquVF5"
+      },
+      "elementId": "item5028",
+      "href": "https://everynoise.com/engenremap-belgianblues.html"
+    }
   ]
 }

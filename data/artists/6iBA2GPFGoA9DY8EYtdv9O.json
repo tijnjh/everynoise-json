@@ -15,9 +15,44 @@
   },
   "elementId": "item11",
   "href": "https://everynoise.com/artistprofile.html?id=6iBA2GPFGoA9DY8EYtdv9O",
-  "id": "6iBA2GPFGoA9DY8EYtdv9O",
+  "spotifyId": "6iBA2GPFGoA9DY8EYtdv9O",
+  "itunesId": null,
   "genres": [
-    "surinamesepop",
-    "baithakgana"
+    {
+      "genreName": "surinamese pop",
+      "positioning": {
+        "top": 12500,
+        "left": 1011
+      },
+      "style": {
+        "color": "#9d8b0a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a7ba147c22144ada5b53725ed124e96a3c2a5cfa",
+        "title": "e.g. Tjatjie \"Kon Go\"",
+        "trackId": "53VzcG80fntV40NcAr33j1"
+      },
+      "elementId": "item4190",
+      "href": "https://everynoise.com/engenremap-surinamesepop.html"
+    },
+    {
+      "genreName": "baithak gana",
+      "positioning": {
+        "top": 9626,
+        "left": 837
+      },
+      "style": {
+        "color": "#aa8218",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e5436cadcbd646b7a0aeeb630e64eaf5b0e13d81",
+        "title": "e.g. IRFAAN \"Dekha Hai Teri Aankhon\"",
+        "trackId": "20RHhQ40K7SymciDCBrL1H"
+      },
+      "elementId": "item5549",
+      "href": "https://everynoise.com/engenremap-baithakgana.html"
+    }
   ]
 }

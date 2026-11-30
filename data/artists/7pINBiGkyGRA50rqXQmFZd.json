@@ -15,9 +15,44 @@
   },
   "elementId": "item112",
   "href": "https://everynoise.com/artistprofile.html?id=7pINBiGkyGRA50rqXQmFZd",
-  "id": "7pINBiGkyGRA50rqXQmFZd",
+  "spotifyId": "7pINBiGkyGRA50rqXQmFZd",
+  "itunesId": null,
   "genres": [
-    "jazzrap",
-    "albertahiphop"
+    {
+      "genreName": "jazz rap",
+      "positioning": {
+        "top": 6717,
+        "left": 1119
+      },
+      "style": {
+        "color": "#a37932",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/943a8bd5a5c3df04b6d40d1f0e13543f1801e100",
+        "title": "e.g. Lone Catalysts \"Renaissance\"",
+        "trackId": "2me9IwYb6MkNI9tTqtm3zi"
+      },
+      "elementId": "item832",
+      "href": "https://everynoise.com/engenremap-jazzrap.html"
+    },
+    {
+      "genreName": "alberta hip hop",
+      "positioning": {
+        "top": 7827,
+        "left": 1079
+      },
+      "style": {
+        "color": "#969206",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/eabd9eeeff19876071dca481c05b28e970115f2e",
+        "title": "e.g. Eazy Mac \"#Monkeybars\"",
+        "trackId": "6iu0Ucjgf6GjMraB0ZdWki"
+      },
+      "elementId": "item3381",
+      "href": "https://everynoise.com/engenremap-albertahiphop.html"
+    }
   ]
 }

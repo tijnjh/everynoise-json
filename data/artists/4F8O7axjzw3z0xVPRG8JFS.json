@@ -15,9 +15,44 @@
   },
   "elementId": "item6",
   "href": "https://everynoise.com/artistprofile.html?id=4F8O7axjzw3z0xVPRG8JFS",
-  "id": "4F8O7axjzw3z0xVPRG8JFS",
+  "spotifyId": "4F8O7axjzw3z0xVPRG8JFS",
+  "itunesId": 28046836,
   "genres": [
-    "ambeat",
-    "japanesejazztronica"
+    {
+      "genreName": "ambeat",
+      "positioning": {
+        "top": 6404,
+        "left": 957
+      },
+      "style": {
+        "color": "#908d69",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/aeb1740d8ed10b9acafa9ceb7b968c35f0ab3fe4",
+        "title": "e.g. Kondor \"Tribute to Nujabes\"",
+        "trackId": "1pWi0UbuUQzQRAJq93TeKd"
+      },
+      "elementId": "item1748",
+      "href": "https://everynoise.com/engenremap-ambeat.html"
+    },
+    {
+      "genreName": "japanese jazztronica",
+      "positioning": {
+        "top": 5760,
+        "left": 851
+      },
+      "style": {
+        "color": "#af836b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/aace2bbe937ab0f577497004155727ce0b41f227",
+        "title": "e.g. Jazztronik \"Hizuru - Jazztronik Remix\"",
+        "trackId": "12ycPl7hDIiidFQYvDJHpU"
+      },
+      "elementId": "item2759",
+      "href": "https://everynoise.com/engenremap-japanesejazztronica.html"
+    }
   ]
 }

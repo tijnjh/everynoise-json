@@ -15,9 +15,44 @@
   },
   "elementId": "item15",
   "href": "https://everynoise.com/artistprofile.html?id=1AgMeNNBBjmQS0jH6SCoZm",
-  "id": "1AgMeNNBBjmQS0jH6SCoZm",
+  "spotifyId": "1AgMeNNBBjmQS0jH6SCoZm",
+  "itunesId": null,
   "genres": [
-    "belarusianpop",
-    "russianccm"
+    {
+      "genreName": "belarusian pop",
+      "positioning": {
+        "top": 5615,
+        "left": 765
+      },
+      "style": {
+        "color": "#ac8719",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bc61a9d5bc7b9c742b5eba5457ffbd52c2689eb8",
+        "title": "e.g. Dmitry Koldun \"Корабли\"",
+        "trackId": "2w1eUNLkgfgmMjkv3G0Ags"
+      },
+      "elementId": "item2890",
+      "href": "https://everynoise.com/engenremap-belarusianpop.html"
+    },
+    {
+      "genreName": "russian ccm",
+      "positioning": {
+        "top": 9844,
+        "left": 542
+      },
+      "style": {
+        "color": "#8a930b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/350ceb6d8bbfd6b3e9e350b2cb8ebd69a2e026ef",
+        "title": "e.g. ПИРС \"Что Ты Скажешь Ему\"",
+        "trackId": "5dX4mcNkKQUwb5vrhlTobL"
+      },
+      "elementId": "item3732",
+      "href": "https://everynoise.com/engenremap-russianccm.html"
+    }
   ]
 }

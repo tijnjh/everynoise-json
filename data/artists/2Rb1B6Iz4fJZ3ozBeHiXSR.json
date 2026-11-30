@@ -15,9 +15,44 @@
   },
   "elementId": "item163",
   "href": "https://everynoise.com/artistprofile.html?id=2Rb1B6Iz4fJZ3ozBeHiXSR",
-  "id": "2Rb1B6Iz4fJZ3ozBeHiXSR",
+  "spotifyId": "2Rb1B6Iz4fJZ3ozBeHiXSR",
+  "itunesId": null,
   "genres": [
-    "ukdoommetal",
-    "blacksludge"
+    {
+      "genreName": "uk doom metal",
+      "positioning": {
+        "top": 11563,
+        "left": 172
+      },
+      "style": {
+        "color": "#b26d65",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7e6c349684540bd20f9b9812a32542f7218ea904",
+        "title": "e.g. Slomatics \"Seven Echoes\"",
+        "trackId": "3wgxqqklJjngKStA5K3nls"
+      },
+      "elementId": "item1089",
+      "href": "https://everynoise.com/engenremap-ukdoommetal.html"
+    },
+    {
+      "genreName": "black sludge",
+      "positioning": {
+        "top": 11213,
+        "left": 147
+      },
+      "style": {
+        "color": "#c36290",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e551a98f385832abb2567526195ec6f5a03d90eb",
+        "title": "e.g. Inter Arma \"Purple Rain\"",
+        "trackId": "0tzfH5AOmKZElt7Q6me7Gb"
+      },
+      "elementId": "item5218",
+      "href": "https://everynoise.com/engenremap-blacksludge.html"
+    }
   ]
 }

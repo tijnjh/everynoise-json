@@ -15,9 +15,44 @@
   },
   "elementId": "item74",
   "href": "https://everynoise.com/artistprofile.html?id=6MGCxD7birGVfSKmQHiTz0",
-  "id": "6MGCxD7birGVfSKmQHiTz0",
+  "spotifyId": "6MGCxD7birGVfSKmQHiTz0",
+  "itunesId": null,
   "genres": [
-    "countrygaze",
-    "seattleindie"
+    {
+      "genreName": "countrygaze",
+      "positioning": {
+        "top": 13763,
+        "left": 466
+      },
+      "style": {
+        "color": "#71933c",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e2d939054c9d00c2d5a63619daa6f787c05cef2a",
+        "title": "e.g. Adrianne Lenker \"anything\"",
+        "trackId": "4PwWESSlTwzvw9B7bmtTLS"
+      },
+      "elementId": "item608",
+      "href": "https://everynoise.com/engenremap-countrygaze.html"
+    },
+    {
+      "genreName": "seattle indie",
+      "positioning": {
+        "top": 9688,
+        "left": 469
+      },
+      "style": {
+        "color": "#9e8433",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e80d2c5e3e8035ea3532db3d2fdb1413504763f5",
+        "title": "e.g. The Black Tones \"Ghetto Spaceship\"",
+        "trackId": "6mKjP3dieubimPW0tniZK7"
+      },
+      "elementId": "item914",
+      "href": "https://everynoise.com/engenremap-seattleindie.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item50",
   "href": "https://everynoise.com/artistprofile.html?id=3wyhierPZyuM7KvbH3Uf5O",
-  "id": "3wyhierPZyuM7KvbH3Uf5O",
+  "spotifyId": "3wyhierPZyuM7KvbH3Uf5O",
+  "itunesId": null,
   "genres": [
-    "noisecore",
-    "danishelectro"
+    {
+      "genreName": "noisecore",
+      "positioning": {
+        "top": 11441,
+        "left": 179
+      },
+      "style": {
+        "color": "#d61c94",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a95c5837a1d719f1271fc0176ce7e9c0321f1c6f",
+        "title": "e.g. Full Of Hell \"Spend The Grace\"",
+        "trackId": "0oR8hCuNGBlHDY6bdiOVry"
+      },
+      "elementId": "item4561",
+      "href": "https://everynoise.com/engenremap-noisecore.html"
+    },
+    {
+      "genreName": "danish electro",
+      "positioning": {
+        "top": 1929,
+        "left": 760
+      },
+      "style": {
+        "color": "#b4868d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8fea112832f099ba6ed57ba509f5648728fc3397",
+        "title": "e.g. Lights Of Euphoria \"Puppeteer\"",
+        "trackId": "2zpFsO1LUQ17QTPJgpBNL8"
+      },
+      "elementId": "item5666",
+      "href": "https://everynoise.com/engenremap-danishelectro.html"
+    }
   ]
 }

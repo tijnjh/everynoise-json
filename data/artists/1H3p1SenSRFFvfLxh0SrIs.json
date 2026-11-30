@@ -15,9 +15,44 @@
   },
   "elementId": "item61",
   "href": "https://everynoise.com/artistprofile.html?id=1H3p1SenSRFFvfLxh0SrIs",
-  "id": "1H3p1SenSRFFvfLxh0SrIs",
+  "spotifyId": "1H3p1SenSRFFvfLxh0SrIs",
+  "itunesId": null,
   "genres": [
-    "oud",
-    "turkishclassical"
+    {
+      "genreName": "oud",
+      "positioning": {
+        "top": 18819,
+        "left": 815
+      },
+      "style": {
+        "color": "#569e88",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/013936ea37dd372394985a69b210fa992e566e95",
+        "title": "e.g. Simon Shaheen \"Longa Farahfaza\"",
+        "trackId": "6R8mQUQwnXNmC6QUlC1w5o"
+      },
+      "elementId": "item3292",
+      "href": "https://everynoise.com/engenremap-oud.html"
+    },
+    {
+      "genreName": "turkish classical",
+      "positioning": {
+        "top": 19901,
+        "left": 447
+      },
+      "style": {
+        "color": "#49a472",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1a6e0ee8a75497b5b94358f71f4fec59dfc40ef1",
+        "title": "e.g. Ihsan Özgen \"Hicazkar Peşrevi\"",
+        "trackId": "4wMMqnw9FAJRIgWSIK1iYP"
+      },
+      "elementId": "item4723",
+      "href": "https://everynoise.com/engenremap-turkishclassical.html"
+    }
   ]
 }

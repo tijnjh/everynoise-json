@@ -15,9 +15,44 @@
   },
   "elementId": "item85",
   "href": "https://everynoise.com/artistprofile.html?id=5Ssue4NKgXFwte9xe6azsu",
-  "id": "5Ssue4NKgXFwte9xe6azsu",
+  "spotifyId": "5Ssue4NKgXFwte9xe6azsu",
+  "itunesId": null,
   "genres": [
-    "indiegaragerock",
-    "crankwave"
+    {
+      "genreName": "indie garage rock",
+      "positioning": {
+        "top": 8911,
+        "left": 441
+      },
+      "style": {
+        "color": "#ad7d54",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8c4047647921978ec531d7ef11b53b2a67081bc5",
+        "title": "e.g. Jurassic Shark \"Maybe\"",
+        "trackId": "61sHYSKJSyndNCLtmtRcv3"
+      },
+      "elementId": "item609",
+      "href": "https://everynoise.com/engenremap-indiegaragerock.html"
+    },
+    {
+      "genreName": "crank wave",
+      "positioning": {
+        "top": 7423,
+        "left": 466
+      },
+      "style": {
+        "color": "#ba7449",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ed29cf8b3c43e352168516177322c98fc035c04c",
+        "title": "e.g. Squid \"Swing (In A Dream)\"",
+        "trackId": "3L7aQYaKfELkdsoMUAv8zN"
+      },
+      "elementId": "item1035",
+      "href": "https://everynoise.com/engenremap-crankwave.html"
+    }
   ]
 }

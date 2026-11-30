@@ -15,9 +15,44 @@
   },
   "elementId": "item33",
   "href": "https://everynoise.com/artistprofile.html?id=6hGIk5bVpe5BSDQFJ1ZZVZ",
-  "id": "6hGIk5bVpe5BSDQFJ1ZZVZ",
+  "spotifyId": "6hGIk5bVpe5BSDQFJ1ZZVZ",
+  "itunesId": 251054909,
   "genres": [
-    "tolkienmetal",
-    "serbianmetal"
+    {
+      "genreName": "tolkien metal",
+      "positioning": {
+        "top": 8074,
+        "left": 142
+      },
+      "style": {
+        "color": "#cf5666",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/21199322e9e7fa6f32d695e925002b4bd0390b83",
+        "title": "e.g. Emyn Muil \"Turin Son of Hurin\"",
+        "trackId": "7L35B0BIyyiMBAUDkifqUX"
+      },
+      "elementId": "item2058",
+      "href": "https://everynoise.com/engenremap-tolkienmetal.html"
+    },
+    {
+      "genreName": "serbian metal",
+      "positioning": {
+        "top": 7755,
+        "left": 201
+      },
+      "style": {
+        "color": "#d9573e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/21dadb9e8f679371242bea72b2facecaef3b1e49",
+        "title": "e.g. Mortal Kombat \"Papučar\"",
+        "trackId": "2mAuvauSk7Bh39cil5j6N7"
+      },
+      "elementId": "item5824",
+      "href": "https://everynoise.com/engenremap-serbianmetal.html"
+    }
   ]
 }

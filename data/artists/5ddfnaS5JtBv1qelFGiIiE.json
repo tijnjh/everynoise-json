@@ -15,9 +15,44 @@
   },
   "elementId": "item20",
   "href": "https://everynoise.com/artistprofile.html?id=5ddfnaS5JtBv1qelFGiIiE",
-  "id": "5ddfnaS5JtBv1qelFGiIiE",
+  "spotifyId": "5ddfnaS5JtBv1qelFGiIiE",
+  "itunesId": null,
   "genres": [
-    "memphisamericana",
-    "memphisindie"
+    {
+      "genreName": "memphis americana",
+      "positioning": {
+        "top": 12464,
+        "left": 694
+      },
+      "style": {
+        "color": "#8d8819",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2ad7e9926a065471d63eb34f7acc7a07ca6ff04e",
+        "title": "e.g. Mark Edgar Stuart \"Remote Control\"",
+        "trackId": "2fCCVUfUWRCHTMDW9zQE4U"
+      },
+      "elementId": "item3864",
+      "href": "https://everynoise.com/engenremap-memphisamericana.html"
+    },
+    {
+      "genreName": "memphis indie",
+      "positioning": {
+        "top": 10993,
+        "left": 384
+      },
+      "style": {
+        "color": "#ad7734",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f210e756306ed806fc319e86aaefc08dcf939b46",
+        "title": "e.g. Reigning Sound \"Stormy Weather\"",
+        "trackId": "1g0M6MolOlyTNpkmrpFN4w"
+      },
+      "elementId": "item3980",
+      "href": "https://everynoise.com/engenremap-memphisindie.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item82",
   "href": "https://everynoise.com/artistprofile.html?id=7dY2OxuVLTMXVfMGC6JDpj",
-  "id": "7dY2OxuVLTMXVfMGC6JDpj",
+  "spotifyId": "7dY2OxuVLTMXVfMGC6JDpj",
+  "itunesId": null,
   "genres": [
-    "mandepop",
-    "guineanpop"
+    {
+      "genreName": "mande pop",
+      "positioning": {
+        "top": 12413,
+        "left": 955
+      },
+      "style": {
+        "color": "#998d24",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/99987cc5e859841a69ed3802e45619328176718b",
+        "title": "e.g. Kandia Kouyate \"Doninké\"",
+        "trackId": "7K238myNLYjRm86JZ14xhl"
+      },
+      "elementId": "item2090",
+      "href": "https://everynoise.com/engenremap-mandepop.html"
+    },
+    {
+      "genreName": "guinean pop",
+      "positioning": {
+        "top": 12029,
+        "left": 1021
+      },
+      "style": {
+        "color": "#b6890d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/da0e828ab6cd3e042fb0021c81ba01a9303f432a",
+        "title": "e.g. Petit Kandia \"à l'ombre des baobabs\"",
+        "trackId": "6g0qPAjmJqMeMbbq3v0WeQ"
+      },
+      "elementId": "item3427",
+      "href": "https://everynoise.com/engenremap-guineanpop.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item22",
   "href": "https://everynoise.com/artistprofile.html?id=2eFRaSZ323WvjfjYZR6A34",
-  "id": "2eFRaSZ323WvjfjYZR6A34",
+  "spotifyId": "2eFRaSZ323WvjfjYZR6A34",
+  "itunesId": 307369595,
   "genres": [
-    "neosingersongwriter",
-    "scottishsingersongwriter"
+    {
+      "genreName": "neo-singer-songwriter",
+      "positioning": {
+        "top": 13601,
+        "left": 591
+      },
+      "style": {
+        "color": "#739c06",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ac3206cce8d660a8927d16f9247cf3a90c4a3f98",
+        "title": "e.g. Gabrielle Aplin \"Losing Me\"",
+        "trackId": "3BjJMiJqjWSNkokmrCcTDJ"
+      },
+      "elementId": "item977",
+      "href": "https://everynoise.com/engenremap-neosingersongwriter.html"
+    },
+    {
+      "genreName": "scottish singer-songwriter",
+      "positioning": {
+        "top": 13825,
+        "left": 636
+      },
+      "style": {
+        "color": "#709416",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fa67ebc180f1021ffd8c2ffe05c0260b6fef2401",
+        "title": "e.g. King Creosote \"Blue Marbled Elm Trees\"",
+        "trackId": "71wTcC03dBgJv3Xwkl5C7l"
+      },
+      "elementId": "item1127",
+      "href": "https://everynoise.com/engenremap-scottishsingersongwriter.html"
+    }
   ]
 }

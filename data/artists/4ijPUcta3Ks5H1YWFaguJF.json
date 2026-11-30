@@ -15,9 +15,44 @@
   },
   "elementId": "item199",
   "href": "https://everynoise.com/artistprofile.html?id=4ijPUcta3Ks5H1YWFaguJF",
-  "id": "4ijPUcta3Ks5H1YWFaguJF",
+  "spotifyId": "4ijPUcta3Ks5H1YWFaguJF",
+  "itunesId": null,
   "genres": [
-    "dangdut",
-    "indonesianhiphop"
+    {
+      "genreName": "dangdut",
+      "positioning": {
+        "top": 7668,
+        "left": 677
+      },
+      "style": {
+        "color": "#9a950f",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/15a9848ad7bb4fc17fc47026d815930277158d60",
+        "title": "e.g. Ikke Nurjanah \"Memandangmu\"",
+        "trackId": "3fxjxW6tchPM6zYfOZH4zZ"
+      },
+      "elementId": "item477",
+      "href": "https://everynoise.com/engenremap-dangdut.html"
+    },
+    {
+      "genreName": "indonesian hip hop",
+      "positioning": {
+        "top": 5531,
+        "left": 1028
+      },
+      "style": {
+        "color": "#ac851a",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d11cb1b5a68fb993c3a01499c6bd42b4c79de22f",
+        "title": "e.g. Laze \"Geppetto\"",
+        "trackId": "7pNeu8eclzU2sIZjqLiHwU"
+      },
+      "elementId": "item1463",
+      "href": "https://everynoise.com/engenremap-indonesianhiphop.html"
+    }
   ]
 }

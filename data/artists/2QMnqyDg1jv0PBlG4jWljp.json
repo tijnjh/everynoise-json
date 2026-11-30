@@ -15,9 +15,44 @@
   },
   "elementId": "item69",
   "href": "https://everynoise.com/artistprofile.html?id=2QMnqyDg1jv0PBlG4jWljp",
-  "id": "2QMnqyDg1jv0PBlG4jWljp",
+  "spotifyId": "2QMnqyDg1jv0PBlG4jWljp",
+  "itunesId": null,
   "genres": [
-    "neoclassicalmetal",
-    "metalgaucho"
+    {
+      "genreName": "neo classical metal",
+      "positioning": {
+        "top": 7608,
+        "left": 225
+      },
+      "style": {
+        "color": "#cc623c",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/76b89d7a0188361006ed828a3667a3b1976cd2cf",
+        "title": "e.g. Vinnie Moore \"The Maze\"",
+        "trackId": "4scAsdd1L0LONlyYdusyR0"
+      },
+      "elementId": "item1745",
+      "href": "https://everynoise.com/engenremap-neoclassicalmetal.html"
+    },
+    {
+      "genreName": "metal gaucho",
+      "positioning": {
+        "top": 7707,
+        "left": 220
+      },
+      "style": {
+        "color": "#de4c49",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8357dceafb8c51d6dd7a8f1661a2fc2dc12918d5",
+        "title": "e.g. Hibria \"Tiger Punch\"",
+        "trackId": "3b2r68qapQGSdvIG5GuCNp"
+      },
+      "elementId": "item5278",
+      "href": "https://everynoise.com/engenremap-metalgaucho.html"
+    }
   ]
 }

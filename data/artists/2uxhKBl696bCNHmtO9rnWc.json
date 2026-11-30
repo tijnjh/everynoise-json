@@ -15,10 +15,62 @@
   },
   "elementId": "item13",
   "href": "https://everynoise.com/artistprofile.html?id=2uxhKBl696bCNHmtO9rnWc",
-  "id": "2uxhKBl696bCNHmtO9rnWc",
+  "spotifyId": "2uxhKBl696bCNHmtO9rnWc",
+  "itunesId": 213806299,
   "genres": [
-    "zouk",
-    "kizombaantigas",
-    "gabonesepop"
+    {
+      "genreName": "zouk",
+      "positioning": {
+        "top": 2862,
+        "left": 1004
+      },
+      "style": {
+        "color": "#bb8e14",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/43707ee46a7a117e1b3370731fcc16d332a8c38c",
+        "title": "e.g. Jocelyne Beroard \"Kolé Séré\"",
+        "trackId": "01CrPv9jX9sUMd4fmSMIWp"
+      },
+      "elementId": "item1988",
+      "href": "https://everynoise.com/engenremap-zouk.html"
+    },
+    {
+      "genreName": "kizomba antigas",
+      "positioning": {
+        "top": 3062,
+        "left": 1055
+      },
+      "style": {
+        "color": "#b88d1c",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3b9a163d55bd0f80f645a3bda41437aa8b2e7e39",
+        "title": "e.g. Beto Dias \"Sin Sabeba\"",
+        "trackId": "6p6whmNU5FPpZaVSi1qx0F"
+      },
+      "elementId": "item2902",
+      "href": "https://everynoise.com/engenremap-kizombaantigas.html"
+    },
+    {
+      "genreName": "gabonese pop",
+      "positioning": {
+        "top": 9189,
+        "left": 1013
+      },
+      "style": {
+        "color": "#aa8912",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5340d50e8aa381cf6d6ea8ce04109231c8a045bc",
+        "title": "e.g. La Fuente \"Le Proprio\"",
+        "trackId": "1b9lrSnShZb9LhZzwGJ5zY"
+      },
+      "elementId": "item4752",
+      "href": "https://everynoise.com/engenremap-gabonesepop.html"
+    }
   ]
 }

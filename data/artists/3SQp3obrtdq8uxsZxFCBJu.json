@@ -15,10 +15,62 @@
   },
   "elementId": "item160",
   "href": "https://everynoise.com/artistprofile.html?id=3SQp3obrtdq8uxsZxFCBJu",
-  "id": "3SQp3obrtdq8uxsZxFCBJu",
+  "spotifyId": "3SQp3obrtdq8uxsZxFCBJu",
+  "itunesId": null,
   "genres": [
-    "classiccountrypop",
-    "arkansascountry",
-    "countrygospel"
+    {
+      "genreName": "classic country pop",
+      "positioning": {
+        "top": 15448,
+        "left": 772
+      },
+      "style": {
+        "color": "#67910b",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/918a64c4ba003f7f57a3df6ca37d781dded15b92",
+        "title": "e.g. Donna Fargo \"The Happiest Girl In The Whole U.S.A.\"",
+        "trackId": "60ut42dYikYXfCZQcvVXYV"
+      },
+      "elementId": "item377",
+      "href": "https://everynoise.com/engenremap-classiccountrypop.html"
+    },
+    {
+      "genreName": "arkansas country",
+      "positioning": {
+        "top": 16014,
+        "left": 937
+      },
+      "style": {
+        "color": "#718707",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ac0e9b639f69e209536002431e20a2d3337557d5",
+        "title": "e.g. Jim Ed Brown \"Pop a Top\"",
+        "trackId": "1YQa6yURPTxDHDjPHC5nEf"
+      },
+      "elementId": "item745",
+      "href": "https://everynoise.com/engenremap-arkansascountry.html"
+    },
+    {
+      "genreName": "country gospel",
+      "positioning": {
+        "top": 17329,
+        "left": 893
+      },
+      "style": {
+        "color": "#5a9410",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2de2e4f31487ded6459da89d8e816f98b62007c3",
+        "title": "e.g. The Carter Family \"Will the Circle Be Unbroken\"",
+        "trackId": "0QpactOWKs6d2vbTdDyVsS"
+      },
+      "elementId": "item1788",
+      "href": "https://everynoise.com/engenremap-countrygospel.html"
+    }
   ]
 }

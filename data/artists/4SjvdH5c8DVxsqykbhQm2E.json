@@ -15,9 +15,44 @@
   },
   "elementId": "item73",
   "href": "https://everynoise.com/artistprofile.html?id=4SjvdH5c8DVxsqykbhQm2E",
-  "id": "4SjvdH5c8DVxsqykbhQm2E",
+  "spotifyId": "4SjvdH5c8DVxsqykbhQm2E",
+  "itunesId": null,
   "genres": [
-    "stockholmindie",
-    "nordicshoegaze"
+    {
+      "genreName": "stockholm indie",
+      "positioning": {
+        "top": 8972,
+        "left": 404
+      },
+      "style": {
+        "color": "#a38433",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ae1c2fb17772117f0c12cedc06015ae4935b6608",
+        "title": "e.g. Les Big Byrd \"Two Man Gang\"",
+        "trackId": "0QmFeNR1JRxUos2gGRsXnb"
+      },
+      "elementId": "item3386",
+      "href": "https://everynoise.com/engenremap-stockholmindie.html"
+    },
+    {
+      "genreName": "nordic shoegaze",
+      "positioning": {
+        "top": 7100,
+        "left": 221
+      },
+      "style": {
+        "color": "#af8072",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f3052303088e4f9800eabc1d622b8a8c9856affb",
+        "title": "e.g. The Radio Dept. \"Pulling Our Weight\"",
+        "trackId": "5JfibYpOT2Rtw6a0iWHiNm"
+      },
+      "elementId": "item4300",
+      "href": "https://everynoise.com/engenremap-nordicshoegaze.html"
+    }
   ]
 }

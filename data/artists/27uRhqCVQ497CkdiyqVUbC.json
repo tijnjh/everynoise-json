@@ -15,9 +15,44 @@
   },
   "elementId": "item37",
   "href": "https://everynoise.com/artistprofile.html?id=27uRhqCVQ497CkdiyqVUbC",
-  "id": "27uRhqCVQ497CkdiyqVUbC",
+  "spotifyId": "27uRhqCVQ497CkdiyqVUbC",
+  "itunesId": null,
   "genres": [
-    "spanishfolkmetal",
-    "pirate"
+    {
+      "genreName": "spanish folk metal",
+      "positioning": {
+        "top": 7915,
+        "left": 229
+      },
+      "style": {
+        "color": "#cd6a27",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3edc97340e7b73ddad2e9552a699be57c47cf8e1",
+        "title": "e.g. Salduie \"Los Fuegos de Belenus\"",
+        "trackId": "7dFWF94Tp1es3dKkZ5N46a"
+      },
+      "elementId": "item1543",
+      "href": "https://everynoise.com/engenremap-spanishfolkmetal.html"
+    },
+    {
+      "genreName": "pirate",
+      "positioning": {
+        "top": 8013,
+        "left": 412
+      },
+      "style": {
+        "color": "#cd5e18",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b3b411f151908706670a03cf5f6d6ae2e9d9ce01",
+        "title": "e.g. Stormfrun \"On The Sea of Thieves\"",
+        "trackId": "4WCHJ2K2xQ99Mb8h42k7RL"
+      },
+      "elementId": "item2212",
+      "href": "https://everynoise.com/engenremap-pirate.html"
+    }
   ]
 }

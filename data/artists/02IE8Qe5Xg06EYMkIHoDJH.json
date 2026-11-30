@@ -15,9 +15,44 @@
   },
   "elementId": "item22",
   "href": "https://everynoise.com/artistprofile.html?id=02IE8Qe5Xg06EYMkIHoDJH",
-  "id": "02IE8Qe5Xg06EYMkIHoDJH",
+  "spotifyId": "02IE8Qe5Xg06EYMkIHoDJH",
+  "itunesId": null,
   "genres": [
-    "rockabillyenespanol",
-    "indiepoblano"
+    {
+      "genreName": "rockabilly en espanol",
+      "positioning": {
+        "top": 9664,
+        "left": 636
+      },
+      "style": {
+        "color": "#c07218",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f6463951caed3ce291068a608d09ec6bc1851655",
+        "title": "e.g. Rock'n'Bordes \"Dios de mí se olvidó\"",
+        "trackId": "5ung99BEMFpQLLjnyKysXA"
+      },
+      "elementId": "item3681",
+      "href": "https://everynoise.com/engenremap-rockabillyenespanol.html"
+    },
+    {
+      "genreName": "indie poblano",
+      "positioning": {
+        "top": 9303,
+        "left": 528
+      },
+      "style": {
+        "color": "#a1803a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/24cf5fdbeb5bb582433e266c2c10cf1a1e403d8d",
+        "title": "e.g. Carlos Arellano \"Tomando café\"",
+        "trackId": "6S9DOgHtn1gKCdEElAW3FT"
+      },
+      "elementId": "item5340",
+      "href": "https://everynoise.com/engenremap-indiepoblano.html"
+    }
   ]
 }

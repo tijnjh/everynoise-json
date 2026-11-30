@@ -15,9 +15,44 @@
   },
   "elementId": "item144",
   "href": "https://everynoise.com/artistprofile.html?id=1VUUpsdQfbaJg0zIVOWG0J",
-  "id": "1VUUpsdQfbaJg0zIVOWG0J",
+  "spotifyId": "1VUUpsdQfbaJg0zIVOWG0J",
+  "itunesId": null,
   "genres": [
-    "banjo",
-    "appalachianfolk"
+    {
+      "genreName": "banjo",
+      "positioning": {
+        "top": 16318,
+        "left": 885
+      },
+      "style": {
+        "color": "#709231",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7dc20a1799c5603653180febde3b68c49a1104e2",
+        "title": "e.g. J.D. Crowe & The New South \"Old Home Place\"",
+        "trackId": "4JQYyvk9dOqYNTyBzUoPxU"
+      },
+      "elementId": "item1851",
+      "href": "https://everynoise.com/engenremap-banjo.html"
+    },
+    {
+      "genreName": "appalachian folk",
+      "positioning": {
+        "top": 19095,
+        "left": 957
+      },
+      "style": {
+        "color": "#529820",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/33b4e571ff0ef7f3ccc0f85b2ed4033572389ee4",
+        "title": "e.g. Frank Proffitt \"Going Across the Mountain\"",
+        "trackId": "3akEzCj6bZtwG4LDKPWgCF"
+      },
+      "elementId": "item3707",
+      "href": "https://everynoise.com/engenremap-appalachianfolk.html"
+    }
   ]
 }

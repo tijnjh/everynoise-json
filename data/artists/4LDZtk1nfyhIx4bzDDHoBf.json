@@ -15,9 +15,44 @@
   },
   "elementId": "item18",
   "href": "https://everynoise.com/artistprofile.html?id=4LDZtk1nfyhIx4bzDDHoBf",
-  "id": "4LDZtk1nfyhIx4bzDDHoBf",
+  "spotifyId": "4LDZtk1nfyhIx4bzDDHoBf",
+  "itunesId": 13431944,
   "genres": [
-    "kindermusik",
-    "liedermacher"
+    {
+      "genreName": "kindermusik",
+      "positioning": {
+        "top": 13578,
+        "left": 1077
+      },
+      "style": {
+        "color": "#7c7f1e",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a5f5feb418f2650a84490888768965a0d584d978",
+        "title": "e.g. Simone Sommerland \"La-Le-Lu\"",
+        "trackId": "4fvriHKtGQhSBBKOi6z4Tg"
+      },
+      "elementId": "item327",
+      "href": "https://everynoise.com/engenremap-kindermusik.html"
+    },
+    {
+      "genreName": "liedermacher",
+      "positioning": {
+        "top": 14847,
+        "left": 927
+      },
+      "style": {
+        "color": "#728408",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0b7b4898ed4f50c2c2bf44a4681a87c23cc22178",
+        "title": "e.g. Hannes Wader \"Heute hier, morgen dort\"",
+        "trackId": "2TTXOjntCIepJNboJtpbbD"
+      },
+      "elementId": "item1706",
+      "href": "https://everynoise.com/engenremap-liedermacher.html"
+    }
   ]
 }

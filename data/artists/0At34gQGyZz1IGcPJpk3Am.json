@@ -15,9 +15,44 @@
   },
   "elementId": "item23",
   "href": "https://everynoise.com/artistprofile.html?id=0At34gQGyZz1IGcPJpk3Am",
-  "id": "0At34gQGyZz1IGcPJpk3Am",
+  "spotifyId": "0At34gQGyZz1IGcPJpk3Am",
+  "itunesId": null,
   "genres": [
-    "danishindie",
-    "danishsingersongwriter"
+    {
+      "genreName": "danish indie",
+      "positioning": {
+        "top": 9291,
+        "left": 556
+      },
+      "style": {
+        "color": "#908d50",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/dea99f5a36b375863efbc6e6bbb66d0a48d6d750",
+        "title": "e.g. Mellemblond \"Et øje\"",
+        "trackId": "0ArwUVGyB9elzSci5ndmNq"
+      },
+      "elementId": "item2879",
+      "href": "https://everynoise.com/engenremap-danishindie.html"
+    },
+    {
+      "genreName": "danish singer-songwriter",
+      "positioning": {
+        "top": 13564,
+        "left": 547
+      },
+      "style": {
+        "color": "#739621",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0c5a5d9c36ceecefe9ba0f5f09eaecb6c66b789a",
+        "title": "e.g. Claus Hempler \"Op\"",
+        "trackId": "5TjDwWPZ5vScUEG0NeRtuB"
+      },
+      "elementId": "item3947",
+      "href": "https://everynoise.com/engenremap-danishsingersongwriter.html"
+    }
   ]
 }

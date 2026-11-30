@@ -15,9 +15,44 @@
   },
   "elementId": "item9",
   "href": "https://everynoise.com/artistprofile.html?id=0BLHMPWOZ2aTI0ZCCbtZem",
-  "id": "0BLHMPWOZ2aTI0ZCCbtZem",
+  "spotifyId": "0BLHMPWOZ2aTI0ZCCbtZem",
+  "itunesId": null,
   "genres": [
-    "japanesevgm",
-    "animescore"
+    {
+      "genreName": "japanese vgm",
+      "positioning": {
+        "top": 11056,
+        "left": 427
+      },
+      "style": {
+        "color": "#788db5",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/efb1f6939f8dca92a8f2f41907b90b497a76591e",
+        "title": "e.g. Masashi Hamauzu \"Blinded By Light\"",
+        "trackId": "0WIAZIziAzAC52iyuZELn1"
+      },
+      "elementId": "item516",
+      "href": "https://everynoise.com/engenremap-japanesevgm.html"
+    },
+    {
+      "genreName": "anime score",
+      "positioning": {
+        "top": 14733,
+        "left": 454
+      },
+      "style": {
+        "color": "#509ab6",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/82ab4ee41c4ca181d96bcaac1d78ec8d8acc4ba1",
+        "title": "e.g. Katsu Hoshi \"Safflower - Piano Version\"",
+        "trackId": "6TYRnUhbIi830ERWtGKbSy"
+      },
+      "elementId": "item537",
+      "href": "https://everynoise.com/engenremap-animescore.html"
+    }
   ]
 }

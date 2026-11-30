@@ -15,9 +15,44 @@
   },
   "elementId": "item36",
   "href": "https://everynoise.com/artistprofile.html?id=2ioKctK98MK0FXVyX2H2mn",
-  "id": "2ioKctK98MK0FXVyX2H2mn",
+  "spotifyId": "2ioKctK98MK0FXVyX2H2mn",
+  "itunesId": null,
   "genres": [
-    "classicalguitar",
-    "italianclassicalguitar"
+    {
+      "genreName": "classical guitar",
+      "positioning": {
+        "top": 21946,
+        "left": 866
+      },
+      "style": {
+        "color": "#20acd0",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cf6bf593f1e19427f785571ca08c55dc15b3e5c3",
+        "title": "e.g. Lorenzo Micheli \"Romanza\"",
+        "trackId": "1ezqle0CLSBPjjZcjKhFuh"
+      },
+      "elementId": "item2729",
+      "href": "https://everynoise.com/engenremap-classicalguitar.html"
+    },
+    {
+      "genreName": "italian classical guitar",
+      "positioning": {
+        "top": 20410,
+        "left": 917
+      },
+      "style": {
+        "color": "#32add7",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/773f8f08bd9823cda036cf3db9006fd489b7af13",
+        "title": "e.g. Cristiano Porqueddu \"Etude No. 1\"",
+        "trackId": "6uofSnBqRXpSjFaZJUmUmJ"
+      },
+      "elementId": "item6023",
+      "href": "https://everynoise.com/engenremap-italianclassicalguitar.html"
+    }
   ]
 }

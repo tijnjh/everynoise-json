@@ -15,9 +15,44 @@
   },
   "elementId": "item121",
   "href": "https://everynoise.com/artistprofile.html?id=2jabDfWozfWUm6qTlar7c2",
-  "id": "2jabDfWozfWUm6qTlar7c2",
+  "spotifyId": "2jabDfWozfWUm6qTlar7c2",
+  "itunesId": null,
   "genres": [
-    "drone",
-    "icelandicpop"
+    {
+      "genreName": "drone",
+      "positioning": {
+        "top": 16745,
+        "left": 194
+      },
+      "style": {
+        "color": "#4e8cc0",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/38364f218cbfee55d902e28e585386ad593dbf55",
+        "title": "e.g. Tim Hecker \"Trade Winds, White Heat\"",
+        "trackId": "56DtANH92Wh0BE7cUrb7hy"
+      },
+      "elementId": "item1371",
+      "href": "https://everynoise.com/engenremap-drone.html"
+    },
+    {
+      "genreName": "icelandic pop",
+      "positioning": {
+        "top": 10031,
+        "left": 683
+      },
+      "style": {
+        "color": "#868d19",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ea5d67e01cd2faa3da19ba7867da699d4a5900c4",
+        "title": "e.g. Friðrik Dór \"Í síðasta skipti\"",
+        "trackId": "0s6wluanO3gDy0IU5wyQYW"
+      },
+      "elementId": "item1391",
+      "href": "https://everynoise.com/engenremap-icelandicpop.html"
+    }
   ]
 }

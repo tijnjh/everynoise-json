@@ -15,9 +15,44 @@
   },
   "elementId": "item33",
   "href": "https://everynoise.com/artistprofile.html?id=221xfE0WccRACjbY5QeRIr",
-  "id": "221xfE0WccRACjbY5QeRIr",
+  "spotifyId": "221xfE0WccRACjbY5QeRIr",
+  "itunesId": null,
   "genres": [
-    "musicatabasquena",
-    "musicaindigenamexicana"
+    {
+      "genreName": "musica tabasquena",
+      "positioning": {
+        "top": 8470,
+        "left": 1175
+      },
+      "style": {
+        "color": "#af850e",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b73981bbcd7e6b1e11c537d6b6025ad426daaecd",
+        "title": "e.g. Karmito Jr.Y Los Supremos \"El Atractivo\"",
+        "trackId": "4mxGz0wMuiGYD496bAesJv"
+      },
+      "elementId": "item3001",
+      "href": "https://everynoise.com/engenremap-musicatabasquena.html"
+    },
+    {
+      "genreName": "musica indigena mexicana",
+      "positioning": {
+        "top": 13161,
+        "left": 1015
+      },
+      "style": {
+        "color": "#819628",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fd8a69e2af53f4c33423499d49a54351a2d920e3",
+        "title": "e.g. Los Folkloristas \"Danza de los Viejitos (Danza)\"",
+        "trackId": "6Mck8kESmnb4bh6anpqGSp"
+      },
+      "elementId": "item4411",
+      "href": "https://everynoise.com/engenremap-musicaindigenamexicana.html"
+    }
   ]
 }

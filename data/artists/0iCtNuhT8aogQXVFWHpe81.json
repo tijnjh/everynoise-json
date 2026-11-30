@@ -15,10 +15,62 @@
   },
   "elementId": "item159",
   "href": "https://everynoise.com/artistprofile.html?id=0iCtNuhT8aogQXVFWHpe81",
-  "id": "0iCtNuhT8aogQXVFWHpe81",
+  "spotifyId": "0iCtNuhT8aogQXVFWHpe81",
+  "itunesId": null,
   "genres": [
-    "yugoslavrock",
-    "croatianrock",
-    "croatianmetal"
+    {
+      "genreName": "yugoslav rock",
+      "positioning": {
+        "top": 9377,
+        "left": 599
+      },
+      "style": {
+        "color": "#a77e0b",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e57e563200bede32d3fd08a78d3c6ee982ee51a1",
+        "title": "e.g. Elektricni Orgazam \"Igra Rok En Rol Cela Jugoslavija\"",
+        "trackId": "2ZtBqDaSrcV3iA03zhNLrn"
+      },
+      "elementId": "item1500",
+      "href": "https://everynoise.com/engenremap-yugoslavrock.html"
+    },
+    {
+      "genreName": "croatian rock",
+      "positioning": {
+        "top": 7606,
+        "left": 609
+      },
+      "style": {
+        "color": "#b4780d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/446fc0a46ce85903855c83d749843b8982865e62",
+        "title": "e.g. Psihomodo Pop \"Frida - Remastered\"",
+        "trackId": "2E4O5fTegjyDIcAYyP7vU1"
+      },
+      "elementId": "item2379",
+      "href": "https://everynoise.com/engenremap-croatianrock.html"
+    },
+    {
+      "genreName": "croatian metal",
+      "positioning": {
+        "top": 5468,
+        "left": 285
+      },
+      "style": {
+        "color": "#db5d31",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0ed49140a29f970e83f76d5ded2e4746d4e38e43",
+        "title": "e.g. Manntra \"Ori Ori\"",
+        "trackId": "7xl2RRRKy0Q7oldxpPpfVK"
+      },
+      "elementId": "item5461",
+      "href": "https://everynoise.com/engenremap-croatianmetal.html"
+    }
   ]
 }

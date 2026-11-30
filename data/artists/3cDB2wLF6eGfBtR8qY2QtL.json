@@ -15,9 +15,44 @@
   },
   "elementId": "item98",
   "href": "https://everynoise.com/artistprofile.html?id=3cDB2wLF6eGfBtR8qY2QtL",
-  "id": "3cDB2wLF6eGfBtR8qY2QtL",
+  "spotifyId": "3cDB2wLF6eGfBtR8qY2QtL",
+  "itunesId": null,
   "genres": [
-    "sufi",
-    "qawwali"
+    {
+      "genreName": "sufi",
+      "positioning": {
+        "top": 12872,
+        "left": 731
+      },
+      "style": {
+        "color": "#9b8010",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/723158708c1b681c5c7e13df9a6e067d0eb1c5b5",
+        "title": "e.g. Abida Parveen \"Chaap Tilak\"",
+        "trackId": "2mVqfKbKGmxVXlVswhlI5T"
+      },
+      "elementId": "item416",
+      "href": "https://everynoise.com/engenremap-sufi.html"
+    },
+    {
+      "genreName": "qawwali",
+      "positioning": {
+        "top": 14589,
+        "left": 779
+      },
+      "style": {
+        "color": "#a9760b",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f211e629855842f15f4efdf8755493aa85af7cdb",
+        "title": "e.g. Nusrat Fateh Ali Khan \"Mere Rashke Qamar\"",
+        "trackId": "4sNiMTu47WkUgW87qeUlWF"
+      },
+      "elementId": "item1252",
+      "href": "https://everynoise.com/engenremap-qawwali.html"
+    }
   ]
 }

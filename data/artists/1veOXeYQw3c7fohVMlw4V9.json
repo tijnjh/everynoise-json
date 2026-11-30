@@ -15,9 +15,44 @@
   },
   "elementId": "item34",
   "href": "https://everynoise.com/artistprofile.html?id=1veOXeYQw3c7fohVMlw4V9",
-  "id": "1veOXeYQw3c7fohVMlw4V9",
+  "spotifyId": "1veOXeYQw3c7fohVMlw4V9",
+  "itunesId": null,
   "genres": [
-    "alabamametal",
-    "lovecraftianmetal"
+    {
+      "genreName": "alabama metal",
+      "positioning": {
+        "top": 7547,
+        "left": 227
+      },
+      "style": {
+        "color": "#d95349",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ca6a2b97db78241c557d5dc857b13c232d6d0944",
+        "title": "e.g. Gideon \"No Love/No One\"",
+        "trackId": "327WXOY26JOPcjRVMSZsY1"
+      },
+      "elementId": "item3283",
+      "href": "https://everynoise.com/engenremap-alabamametal.html"
+    },
+    {
+      "genreName": "lovecraftian metal",
+      "positioning": {
+        "top": 9094,
+        "left": 145
+      },
+      "style": {
+        "color": "#d35287",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/43858114a6dd131a9f65a1c2fc4cdae3aa3e4f29",
+        "title": "e.g. Sulphur Aeon \"Hammer From The Howling Void\"",
+        "trackId": "4UWMzooh5IDW1WzrMjq6dY"
+      },
+      "elementId": "item5094",
+      "href": "https://everynoise.com/engenremap-lovecraftianmetal.html"
+    }
   ]
 }

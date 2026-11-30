@@ -15,9 +15,44 @@
   },
   "elementId": "item7",
   "href": "https://everynoise.com/artistprofile.html?id=07VU01S53IQXG9yXvqRKeL",
-  "id": "07VU01S53IQXG9yXvqRKeL",
+  "spotifyId": "07VU01S53IQXG9yXvqRKeL",
+  "itunesId": null,
   "genres": [
-    "freeformhardcore",
-    "deephappyhardcore"
+    {
+      "genreName": "freeform hardcore",
+      "positioning": {
+        "top": 1812,
+        "left": 700
+      },
+      "style": {
+        "color": "#e36e70",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3b99b7b5d154b2bf474f23b16cef2144cff630ff",
+        "title": "e.g. A.B \"Hold On - S3RL Remix\"",
+        "trackId": "0ANhHkWFhdbecdK3Dgq7Rj"
+      },
+      "elementId": "item3176",
+      "href": "https://everynoise.com/engenremap-freeformhardcore.html"
+    },
+    {
+      "genreName": "deep happy hardcore",
+      "positioning": {
+        "top": 1630,
+        "left": 765
+      },
+      "style": {
+        "color": "#e5725d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1358b45ea15451d6fc60de523da3cd5ac29438ee",
+        "title": "e.g. Technikore \"DMT\"",
+        "trackId": "3HuNjm20NPOD5BzlvBlWXD"
+      },
+      "elementId": "item3295",
+      "href": "https://everynoise.com/engenremap-deephappyhardcore.html"
+    }
   ]
 }

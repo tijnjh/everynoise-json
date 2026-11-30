@@ -15,10 +15,62 @@
   },
   "elementId": "item12",
   "href": "https://everynoise.com/artistprofile.html?id=7v5E9zviGMsOGHRdMVmhDc",
-  "id": "7v5E9zviGMsOGHRdMVmhDc",
+  "spotifyId": "7v5E9zviGMsOGHRdMVmhDc",
+  "itunesId": 5899385,
   "genres": [
-    "fourthworld",
-    "krautrock",
-    "berlinschool"
+    {
+      "genreName": "fourth world",
+      "positioning": {
+        "top": 16248,
+        "left": 386
+      },
+      "style": {
+        "color": "#4c99b2",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3985acee9036419ab6048fbfd1d643a28f352099",
+        "title": "e.g. Jon Hassell \"Caracas Night September 11, 1975\"",
+        "trackId": "7dUACqKWi92PQti04r4cLO"
+      },
+      "elementId": "item1632",
+      "href": "https://everynoise.com/engenremap-fourthworld.html"
+    },
+    {
+      "genreName": "krautrock",
+      "positioning": {
+        "top": 12611,
+        "left": 460
+      },
+      "style": {
+        "color": "#84848b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ea33173f1cc5684dc75141c8a32dca6d29f05637",
+        "title": "e.g. Cluster \"Schöne Hände\"",
+        "trackId": "1WbwlYiiMZGQlrFGirRnHv"
+      },
+      "elementId": "item3007",
+      "href": "https://everynoise.com/engenremap-krautrock.html"
+    },
+    {
+      "genreName": "berlin school",
+      "positioning": {
+        "top": 11161,
+        "left": 392
+      },
+      "style": {
+        "color": "#6a98bc",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d21cbdb3e4a629b2b636ced956118babff245e59",
+        "title": "e.g. Fanger & Schönwälder \"Mopho Me Babe - Spacedisco Mix\"",
+        "trackId": "5dXo2rBexxJjI7e6YQP7D1"
+      },
+      "elementId": "item3664",
+      "href": "https://everynoise.com/engenremap-berlinschool.html"
+    }
   ]
 }

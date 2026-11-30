@@ -15,9 +15,44 @@
   },
   "elementId": "item54",
   "href": "https://everynoise.com/artistprofile.html?id=4ZxaHQTQkBR5QnFN6l3P3x",
-  "id": "4ZxaHQTQkBR5QnFN6l3P3x",
+  "spotifyId": "4ZxaHQTQkBR5QnFN6l3P3x",
+  "itunesId": null,
   "genres": [
-    "melodicthrash",
-    "denvermetal"
+    {
+      "genreName": "melodic thrash",
+      "positioning": {
+        "top": 7498,
+        "left": 231
+      },
+      "style": {
+        "color": "#e94c3c",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6bbda0d3a9267f88327cb2f3ca939165f69a8c71",
+        "title": "e.g. Kreator \"Satan Is Real\"",
+        "trackId": "14M68PdZSSMRzTBuJNuxO6"
+      },
+      "elementId": "item1212",
+      "href": "https://everynoise.com/engenremap-melodicthrash.html"
+    },
+    {
+      "genreName": "denver metal",
+      "positioning": {
+        "top": 8061,
+        "left": 172
+      },
+      "style": {
+        "color": "#df4e71",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f23d270d08cc2dd76c5a532b169922188eef7146",
+        "title": "e.g. Blood Incantation \"Obliquity of the Ecliptic\"",
+        "trackId": "0c1EnTUEQoXVH73NbVDi3D"
+      },
+      "elementId": "item4287",
+      "href": "https://everynoise.com/engenremap-denvermetal.html"
+    }
   ]
 }

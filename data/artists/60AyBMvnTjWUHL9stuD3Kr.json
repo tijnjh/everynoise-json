@@ -15,9 +15,44 @@
   },
   "elementId": "item160",
   "href": "https://everynoise.com/artistprofile.html?id=60AyBMvnTjWUHL9stuD3Kr",
-  "id": "60AyBMvnTjWUHL9stuD3Kr",
+  "spotifyId": "60AyBMvnTjWUHL9stuD3Kr",
+  "itunesId": null,
   "genres": [
-    "pinoyindie",
-    "pinoysingersongwriter"
+    {
+      "genreName": "pinoy indie",
+      "positioning": {
+        "top": 9982,
+        "left": 711
+      },
+      "style": {
+        "color": "#7f9427",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/85079710577a0197c8fe501dc389d7386b46e64b",
+        "title": "e.g. Oh, Flamingo! \"Sigurado\"",
+        "trackId": "1F8cTgBNmRxk6sqTA4n9QT"
+      },
+      "elementId": "item1538",
+      "href": "https://everynoise.com/engenremap-pinoyindie.html"
+    },
+    {
+      "genreName": "pinoy singer-songwriter",
+      "positioning": {
+        "top": 13688,
+        "left": 646
+      },
+      "style": {
+        "color": "#6b9908",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/916aa5e5048c55c5c208affb3b0693daeda742fa",
+        "title": "e.g. Andrej Agas \"Laging Sa'yo\"",
+        "trackId": "6ZRyeMRw27BX4RFYX9BIkO"
+      },
+      "elementId": "item1544",
+      "href": "https://everynoise.com/engenremap-pinoysingersongwriter.html"
+    }
   ]
 }

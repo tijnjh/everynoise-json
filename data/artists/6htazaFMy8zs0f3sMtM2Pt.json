@@ -15,9 +15,44 @@
   },
   "elementId": "item82",
   "href": "https://everynoise.com/artistprofile.html?id=6htazaFMy8zs0f3sMtM2Pt",
-  "id": "6htazaFMy8zs0f3sMtM2Pt",
+  "spotifyId": "6htazaFMy8zs0f3sMtM2Pt",
+  "itunesId": 417050,
   "genres": [
-    "vocaljazz",
-    "swing"
+    {
+      "genreName": "vocal jazz",
+      "positioning": {
+        "top": 19562,
+        "left": 795
+      },
+      "style": {
+        "color": "#4b912d",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7a59310caa3447875d61882e5d5eda6ce150018c",
+        "title": "e.g. Dinah Washington \"What A Diff'rence A Day Made\"",
+        "trackId": "66iKqUazBbTlAEjcZrpDkD"
+      },
+      "elementId": "item150",
+      "href": "https://everynoise.com/engenremap-vocaljazz.html"
+    },
+    {
+      "genreName": "swing",
+      "positioning": {
+        "top": 19842,
+        "left": 925
+      },
+      "style": {
+        "color": "#4e884f",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fd100903c46606aa6e9340df85ef87bdb8dd8eeb",
+        "title": "e.g. Benny Goodman \"Sing, Sing, Sing\"",
+        "trackId": "61znp1Iy11bdJ2YAbwaqw7"
+      },
+      "elementId": "item478",
+      "href": "https://everynoise.com/engenremap-swing.html"
+    }
   ]
 }

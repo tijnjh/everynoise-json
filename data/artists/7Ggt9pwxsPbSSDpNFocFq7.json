@@ -15,9 +15,44 @@
   },
   "elementId": "item34",
   "href": "https://everynoise.com/artistprofile.html?id=7Ggt9pwxsPbSSDpNFocFq7",
-  "id": "7Ggt9pwxsPbSSDpNFocFq7",
+  "spotifyId": "7Ggt9pwxsPbSSDpNFocFq7",
+  "itunesId": null,
   "genres": [
-    "belarusianrock",
-    "belarusianmetal"
+    {
+      "genreName": "belarusian rock",
+      "positioning": {
+        "top": 6456,
+        "left": 563
+      },
+      "style": {
+        "color": "#bc7415",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1ea2eae90c0f20225abb0b20460c7bc480bea122",
+        "title": "e.g. КРАМА \"Будзь разам за намi\"",
+        "trackId": "4YN2sAqAToKgtLvSl4WeNh"
+      },
+      "elementId": "item3389",
+      "href": "https://everynoise.com/engenremap-belarusianrock.html"
+    },
+    {
+      "genreName": "belarusian metal",
+      "positioning": {
+        "top": 6063,
+        "left": 160
+      },
+      "style": {
+        "color": "#d4597c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e01b76a71b5e8baa9c1a343e36abe3a1719b7aa4",
+        "title": "e.g. Gods Tower \"People in the Swamp (Belarusian Version)\"",
+        "trackId": "22fIVOjywu7qjcuf7DvxP7"
+      },
+      "elementId": "item5592",
+      "href": "https://everynoise.com/engenremap-belarusianmetal.html"
+    }
   ]
 }

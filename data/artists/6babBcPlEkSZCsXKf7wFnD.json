@@ -15,10 +15,62 @@
   },
   "elementId": "item72",
   "href": "https://everynoise.com/artistprofile.html?id=6babBcPlEkSZCsXKf7wFnD",
-  "id": "6babBcPlEkSZCsXKf7wFnD",
+  "spotifyId": "6babBcPlEkSZCsXKf7wFnD",
+  "itunesId": null,
   "genres": [
-    "canadianmetal",
-    "melodicdeathmetal",
-    "quebecdeathmetal"
+    {
+      "genreName": "canadian metal",
+      "positioning": {
+        "top": 8122,
+        "left": 232
+      },
+      "style": {
+        "color": "#da533e",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2a9701ee77a836a0e77310babdc7b3899dabd6a4",
+        "title": "e.g. Beyond Creation \"Omnipresent Perception\"",
+        "trackId": "37tmFNDLCoe1U9zfZqQ1Qf"
+      },
+      "elementId": "item606",
+      "href": "https://everynoise.com/engenremap-canadianmetal.html"
+    },
+    {
+      "genreName": "melodic death metal",
+      "positioning": {
+        "top": 6051,
+        "left": 138
+      },
+      "style": {
+        "color": "#e4505c",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7d741b24134624be65f8ff0aac13d2a997909ef7",
+        "title": "e.g. Mors Principium Est \"Reclaim the Sun\"",
+        "trackId": "6gkIo1NdnBsHm0S4pCp3Mw"
+      },
+      "elementId": "item895",
+      "href": "https://everynoise.com/engenremap-melodicdeathmetal.html"
+    },
+    {
+      "genreName": "quebec death metal",
+      "positioning": {
+        "top": 8478,
+        "left": 207
+      },
+      "style": {
+        "color": "#ea415b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e0646e161ee0487ca806dd66207b2efdd215df74",
+        "title": "e.g. Quo Vadis \"Silence Calls The Storm\"",
+        "trackId": "5ZDOidQYwSMC1H6mctTcbE"
+      },
+      "elementId": "item3801",
+      "href": "https://everynoise.com/engenremap-quebecdeathmetal.html"
+    }
   ]
 }

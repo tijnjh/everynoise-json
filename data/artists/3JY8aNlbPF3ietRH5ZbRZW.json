@@ -15,9 +15,44 @@
   },
   "elementId": "item146",
   "href": "https://everynoise.com/artistprofile.html?id=3JY8aNlbPF3ietRH5ZbRZW",
-  "id": "3JY8aNlbPF3ietRH5ZbRZW",
+  "spotifyId": "3JY8aNlbPF3ietRH5ZbRZW",
+  "itunesId": null,
   "genres": [
-    "frenchreggae",
-    "rennesindie"
+    {
+      "genreName": "french reggae",
+      "positioning": {
+        "top": 8878,
+        "left": 1041
+      },
+      "style": {
+        "color": "#ae860b",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/68a34df63a44519b46a3b3de68a44d2db5d4c47f",
+        "title": "e.g. Yaniss Odua \"Rouge jaune vert\"",
+        "trackId": "3wvfAvFNKkT0nMOMTAzSMk"
+      },
+      "elementId": "item1166",
+      "href": "https://everynoise.com/engenremap-frenchreggae.html"
+    },
+    {
+      "genreName": "rennes indie",
+      "positioning": {
+        "top": 9844,
+        "left": 804
+      },
+      "style": {
+        "color": "#8d882b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fed3ad3c82274fe8a4aee4d8abbb00225deb13c2",
+        "title": "e.g. Étienne Daho \"Le Premier jour (Du reste de ta vie)\"",
+        "trackId": "7ycDyrJEPBwzy2uAvtTZyh"
+      },
+      "elementId": "item3167",
+      "href": "https://everynoise.com/engenremap-rennesindie.html"
+    }
   ]
 }

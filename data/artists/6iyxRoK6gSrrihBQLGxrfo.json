@@ -15,9 +15,44 @@
   },
   "elementId": "item380",
   "href": "https://everynoise.com/artistprofile.html?id=6iyxRoK6gSrrihBQLGxrfo",
-  "id": "6iyxRoK6gSrrihBQLGxrfo",
+  "spotifyId": "6iyxRoK6gSrrihBQLGxrfo",
+  "itunesId": null,
   "genres": [
-    "fallenangel",
-    "aarhusindie"
+    {
+      "genreName": "fallen angel",
+      "positioning": {
+        "top": 5639,
+        "left": 218
+      },
+      "style": {
+        "color": "#c7721f",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2df99daeea1879545fce3fef01c7a67f352d9ff0",
+        "title": "e.g. Elegy Of Madness \"Hybrid Love\"",
+        "trackId": "6QpCH8AdgXnMOdAFYyF9m2"
+      },
+      "elementId": "item2884",
+      "href": "https://everynoise.com/engenremap-fallenangel.html"
+    },
+    {
+      "genreName": "aarhus indie",
+      "positioning": {
+        "top": 11637,
+        "left": 458
+      },
+      "style": {
+        "color": "#97853c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/350d7dcef0f7f9e978e4f4cd9f97b0151e1ee0c1",
+        "title": "e.g. Lowly \"baglaens\"",
+        "trackId": "2sDurGdooRkMxYRGfRvPdn"
+      },
+      "elementId": "item4047",
+      "href": "https://everynoise.com/engenremap-aarhusindie.html"
+    }
   ]
 }

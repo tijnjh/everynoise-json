@@ -15,9 +15,44 @@
   },
   "elementId": "item86",
   "href": "https://everynoise.com/artistprofile.html?id=1M6Haz9vxliXQXeVO49CSY",
-  "id": "1M6Haz9vxliXQXeVO49CSY",
+  "spotifyId": "1M6Haz9vxliXQXeVO49CSY",
+  "itunesId": null,
   "genres": [
-    "urbanoespanol",
-    "hyperpopenespanol"
+    {
+      "genreName": "urbano espanol",
+      "positioning": {
+        "top": 10083,
+        "left": 1047
+      },
+      "style": {
+        "color": "#a48f07",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/37c30a46efb9e88375f5b4c38345dd29ae423dd4",
+        "title": "e.g. Soto Asa \"Smartphone\"",
+        "trackId": "7Dhvtb3KnYj2KaRKhdLhMS"
+      },
+      "elementId": "item159",
+      "href": "https://everynoise.com/engenremap-urbanoespanol.html"
+    },
+    {
+      "genreName": "hyperpop en espanol",
+      "positioning": {
+        "top": 5539,
+        "left": 799
+      },
+      "style": {
+        "color": "#a0960d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1fa4acc4895575f5fb7d45834ef0267797d7c756",
+        "title": "e.g. Loyalkidx \"offside\"",
+        "trackId": "3ok9PipuglFPEAEiskD38U"
+      },
+      "elementId": "item2273",
+      "href": "https://everynoise.com/engenremap-hyperpopenespanol.html"
+    }
   ]
 }

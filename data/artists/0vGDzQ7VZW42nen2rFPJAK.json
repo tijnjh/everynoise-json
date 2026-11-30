@@ -15,10 +15,62 @@
   },
   "elementId": "item45",
   "href": "https://everynoise.com/artistprofile.html?id=0vGDzQ7VZW42nen2rFPJAK",
-  "id": "0vGDzQ7VZW42nen2rFPJAK",
+  "spotifyId": "0vGDzQ7VZW42nen2rFPJAK",
+  "itunesId": 2576562,
   "genres": [
-    "harp",
-    "celticharp",
-    "welshfolk"
+    {
+      "genreName": "harp",
+      "positioning": {
+        "top": 19930,
+        "left": 694
+      },
+      "style": {
+        "color": "#36a8a6",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f115787e459f3febca2a39e3bed15e2ce7326647",
+        "title": "e.g. Marcel Grandjany \"Fantaisie sur un Thème de Haydn, Op. 31\"",
+        "trackId": "3rlLnvERdXNazSgb0rIH4l"
+      },
+      "elementId": "item3365",
+      "href": "https://everynoise.com/engenremap-harp.html"
+    },
+    {
+      "genreName": "celtic harp",
+      "positioning": {
+        "top": 20456,
+        "left": 763
+      },
+      "style": {
+        "color": "#2eb1ad",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4fd82998d2353faadc41d8e0ef8e8db90701cbf8",
+        "title": "e.g. Gráinne Hambly \"Sir Arthur Shaen\"",
+        "trackId": "3mrhQayC2vDbqp1ArINfFT"
+      },
+      "elementId": "item4351",
+      "href": "https://everynoise.com/engenremap-celticharp.html"
+    },
+    {
+      "genreName": "welsh folk",
+      "positioning": {
+        "top": 16577,
+        "left": 783
+      },
+      "style": {
+        "color": "#4c9d28",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bbe6c771746fe3b5f0d8144467472fe60c1e3467",
+        "title": "e.g. Gwenan Gibbard \"Cysga Di Fy Mhlentyn Tlws\"",
+        "trackId": "7LjDkv7KyPyHHi40m5W6BR"
+      },
+      "elementId": "item4925",
+      "href": "https://everynoise.com/engenremap-welshfolk.html"
+    }
   ]
 }

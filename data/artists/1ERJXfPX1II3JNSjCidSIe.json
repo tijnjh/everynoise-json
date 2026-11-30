@@ -15,9 +15,44 @@
   },
   "elementId": "item126",
   "href": "https://everynoise.com/artistprofile.html?id=1ERJXfPX1II3JNSjCidSIe",
-  "id": "1ERJXfPX1II3JNSjCidSIe",
+  "spotifyId": "1ERJXfPX1II3JNSjCidSIe",
+  "itunesId": null,
   "genres": [
-    "norwegianmetal",
-    "crypticblackmetal"
+    {
+      "genreName": "norwegian metal",
+      "positioning": {
+        "top": 9206,
+        "left": 108
+      },
+      "style": {
+        "color": "#d24e68",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/50bc43cf873d384592b6cfb40ba7b367611d4355",
+        "title": "e.g. Kampfar \"Urkraft\"",
+        "trackId": "43RLF0GrpxKwXwGTg3u5ad"
+      },
+      "elementId": "item1994",
+      "href": "https://everynoise.com/engenremap-norwegianmetal.html"
+    },
+    {
+      "genreName": "cryptic black metal",
+      "positioning": {
+        "top": 10685,
+        "left": 19
+      },
+      "style": {
+        "color": "#d8309b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e5f648a052112b9d425fcfd8fe738cb7301702cf",
+        "title": "e.g. Unhuman Disease \"Darkest Night\"",
+        "trackId": "6ElIL8ShR56JsB1ftgjBKU"
+      },
+      "elementId": "item6009",
+      "href": "https://everynoise.com/engenremap-crypticblackmetal.html"
+    }
   ]
 }

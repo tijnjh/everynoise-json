@@ -15,9 +15,44 @@
   },
   "elementId": "item36",
   "href": "https://everynoise.com/artistprofile.html?id=5FAnfswpebFLferTkVIcSj",
-  "id": "5FAnfswpebFLferTkVIcSj",
+  "spotifyId": "5FAnfswpebFLferTkVIcSj",
+  "itunesId": null,
   "genres": [
-    "czechindie",
-    "czechpsychedelic"
+    {
+      "genreName": "czech indie",
+      "positioning": {
+        "top": 9011,
+        "left": 528
+      },
+      "style": {
+        "color": "#92883b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f8a524eb11864be52b1710ee8b9bf52f016f1ea4",
+        "title": "e.g. Kittchen \"Sudety\"",
+        "trackId": "6AbKpdAJPLqLhH9wZQVqSX"
+      },
+      "elementId": "item4035",
+      "href": "https://everynoise.com/engenremap-czechindie.html"
+    },
+    {
+      "genreName": "czech psychedelic",
+      "positioning": {
+        "top": 10956,
+        "left": 313
+      },
+      "style": {
+        "color": "#9d8272",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0e4010c05c6e90ff48f9e62f8afae5c25667d515",
+        "title": "e.g. Madhouse Express \"Drip Off\"",
+        "trackId": "5HemKPZuyjhmr46CnwIawk"
+      },
+      "elementId": "item6010",
+      "href": "https://everynoise.com/engenremap-czechpsychedelic.html"
+    }
   ]
 }

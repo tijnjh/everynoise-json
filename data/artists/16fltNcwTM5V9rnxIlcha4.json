@@ -15,9 +15,44 @@
   },
   "elementId": "item5",
   "href": "https://everynoise.com/artistprofile.html?id=16fltNcwTM5V9rnxIlcha4",
-  "id": "16fltNcwTM5V9rnxIlcha4",
+  "spotifyId": "16fltNcwTM5V9rnxIlcha4",
+  "itunesId": 1436762874,
   "genres": [
-    "progmetal",
-    "australianmetal"
+    {
+      "genreName": "prog metal",
+      "positioning": {
+        "top": 7432,
+        "left": 268
+      },
+      "style": {
+        "color": "#b67b23",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2cd2f43c23f6ee7e91bdf8c06d0b4cb94359b2ef",
+        "title": "e.g. Kingcrow \"The Moth\"",
+        "trackId": "6dAKCFOiGSkkaDTQtI2n6F"
+      },
+      "elementId": "item1108",
+      "href": "https://everynoise.com/engenremap-progmetal.html"
+    },
+    {
+      "genreName": "australian metal",
+      "positioning": {
+        "top": 8037,
+        "left": 176
+      },
+      "style": {
+        "color": "#d7505c",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b704a28539e46b7e321802ee3e0f8ccae676f0dd",
+        "title": "e.g. Psycroptic \"Ob(Servant)\"",
+        "trackId": "5kiTQa4zZbzWpinynTou1X"
+      },
+      "elementId": "item2951",
+      "href": "https://everynoise.com/engenremap-australianmetal.html"
+    }
   ]
 }

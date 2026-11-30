@@ -15,9 +15,44 @@
   },
   "elementId": "item99",
   "href": "https://everynoise.com/artistprofile.html?id=5Vm1a5egat2B7oYPRA2yem",
-  "id": "5Vm1a5egat2B7oYPRA2yem",
+  "spotifyId": "5Vm1a5egat2B7oYPRA2yem",
+  "itunesId": 907532416,
   "genres": [
-    "bboy",
-    "popping"
+    {
+      "genreName": "bboy",
+      "positioning": {
+        "top": 3244,
+        "left": 1094
+      },
+      "style": {
+        "color": "#b97d5c",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e614baf91c61bb512aeef3b2a9c2c5ad165d4bc9",
+        "title": "e.g. Mr. Confuse \"Time to Move (feat. Alicia Cibola)\"",
+        "trackId": "2ho3qg0CbNupfUTsnJ3YpB"
+      },
+      "elementId": "item1230",
+      "href": "https://everynoise.com/engenremap-bboy.html"
+    },
+    {
+      "genreName": "popping",
+      "positioning": {
+        "top": 4267,
+        "left": 1146
+      },
+      "style": {
+        "color": "#a77a31",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6e44403c6799fb2d667a2d9e70177af7df584b0d",
+        "title": "e.g. Kay-Bee \"Kali (feat. Tinman)\"",
+        "trackId": "6CtKf7zJKvJjg00mUJWjFN"
+      },
+      "elementId": "item1986",
+      "href": "https://everynoise.com/engenremap-popping.html"
+    }
   ]
 }

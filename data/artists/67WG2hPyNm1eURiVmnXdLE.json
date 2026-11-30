@@ -15,9 +15,44 @@
   },
   "elementId": "item12",
   "href": "https://everynoise.com/artistprofile.html?id=67WG2hPyNm1eURiVmnXdLE",
-  "id": "67WG2hPyNm1eURiVmnXdLE",
+  "spotifyId": "67WG2hPyNm1eURiVmnXdLE",
+  "itunesId": 987658984,
   "genres": [
-    "rockcuritibano",
-    "brazilianblues"
+    {
+      "genreName": "rock curitibano",
+      "positioning": {
+        "top": 7532,
+        "left": 528
+      },
+      "style": {
+        "color": "#c17115",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8135f3883371d89da82c540cc40de81c5530667d",
+        "title": "e.g. Relespública \"Garoa e Solidão (Remaster)\"",
+        "trackId": "149IAVpZQemtNh9CjbbkOy"
+      },
+      "elementId": "item3827",
+      "href": "https://everynoise.com/engenremap-rockcuritibano.html"
+    },
+    {
+      "genreName": "brazilian blues",
+      "positioning": {
+        "top": 10246,
+        "left": 689
+      },
+      "style": {
+        "color": "#ac7d28",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/90f1397d4bfea1611edc6f770c252aeb87078d58",
+        "title": "e.g. Blues Etílicos \"Puro Malte\"",
+        "trackId": "0HXa4mx50KFN7aSfTGsff1"
+      },
+      "elementId": "item4339",
+      "href": "https://everynoise.com/engenremap-brazilianblues.html"
+    }
   ]
 }

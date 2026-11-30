@@ -15,9 +15,44 @@
   },
   "elementId": "item104",
   "href": "https://everynoise.com/artistprofile.html?id=282UIRNs6aprjrs0ynDn6v",
-  "id": "282UIRNs6aprjrs0ynDn6v",
+  "spotifyId": "282UIRNs6aprjrs0ynDn6v",
+  "itunesId": null,
   "genres": [
-    "rockenespanol",
-    "colombianrock"
+    {
+      "genreName": "rock en espanol",
+      "positioning": {
+        "top": 5172,
+        "left": 739
+      },
+      "style": {
+        "color": "#b6800d",
+        "fontSize": "115%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1687c34f87c13a2c8f76e7608e065218527fa295",
+        "title": "e.g. Maldita Vecindad Y Los Hijos Del 5to. Patio \"Kumbala\"",
+        "trackId": "5EfHXTq8UPCFyPDvCNIKMm"
+      },
+      "elementId": "item65",
+      "href": "https://everynoise.com/engenremap-rockenespanol.html"
+    },
+    {
+      "genreName": "colombian rock",
+      "positioning": {
+        "top": 6493,
+        "left": 692
+      },
+      "style": {
+        "color": "#b67a1c",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/98d2d011aac201f7e430a4bda2a7ee8810658b1b",
+        "title": "e.g. 1280 Almas \"Tu Sonrisa\"",
+        "trackId": "0KBEpTAJPI8U23yP8wSuEo"
+      },
+      "elementId": "item1733",
+      "href": "https://everynoise.com/engenremap-colombianrock.html"
+    }
   ]
 }

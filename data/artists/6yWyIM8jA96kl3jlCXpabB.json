@@ -15,10 +15,62 @@
   },
   "elementId": "item3",
   "href": "https://everynoise.com/artistprofile.html?id=6yWyIM8jA96kl3jlCXpabB",
-  "id": "6yWyIM8jA96kl3jlCXpabB",
+  "spotifyId": "6yWyIM8jA96kl3jlCXpabB",
+  "itunesId": 203649145,
   "genres": [
-    "kizomba",
-    "kizombaantigas",
-    "kizombacaboverdiana"
+    {
+      "genreName": "kizomba",
+      "positioning": {
+        "top": 3497,
+        "left": 1015
+      },
+      "style": {
+        "color": "#af9314",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ce31344c84a98ed47749d03050553d21593c024c",
+        "title": "e.g. Denis Graça \"So Observo\"",
+        "trackId": "4DRvNUiiqMcAffIwUJ6iAl"
+      },
+      "elementId": "item1258",
+      "href": "https://everynoise.com/engenremap-kizomba.html"
+    },
+    {
+      "genreName": "kizomba antigas",
+      "positioning": {
+        "top": 3062,
+        "left": 1055
+      },
+      "style": {
+        "color": "#b88d1c",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3b9a163d55bd0f80f645a3bda41437aa8b2e7e39",
+        "title": "e.g. Beto Dias \"Sin Sabeba\"",
+        "trackId": "6p6whmNU5FPpZaVSi1qx0F"
+      },
+      "elementId": "item2902",
+      "href": "https://everynoise.com/engenremap-kizombaantigas.html"
+    },
+    {
+      "genreName": "kizomba cabo-verdiana",
+      "positioning": {
+        "top": 3001,
+        "left": 1026
+      },
+      "style": {
+        "color": "#b2930f",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/89a8f3e7ef0ac20b1b7a959c9d89685a52fab368",
+        "title": "e.g. Ricky Boy \"Pa Tudo Tempo\"",
+        "trackId": "6scrVC42nbvSOYaUvLcGhM"
+      },
+      "elementId": "item2991",
+      "href": "https://everynoise.com/engenremap-kizombacaboverdiana.html"
+    }
   ]
 }

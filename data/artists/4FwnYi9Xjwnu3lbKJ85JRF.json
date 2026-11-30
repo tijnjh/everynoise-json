@@ -15,10 +15,62 @@
   },
   "elementId": "item180",
   "href": "https://everynoise.com/artistprofile.html?id=4FwnYi9Xjwnu3lbKJ85JRF",
-  "id": "4FwnYi9Xjwnu3lbKJ85JRF",
+  "spotifyId": "4FwnYi9Xjwnu3lbKJ85JRF",
+  "itunesId": 1092940363,
   "genres": [
-    "synthwave",
-    "cyberpunk",
-    "nightrun"
+    {
+      "genreName": "synthwave",
+      "positioning": {
+        "top": 2450,
+        "left": 573
+      },
+      "style": {
+        "color": "#b491a3",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/18cfb6baa649686f000e3de0d1c7eea698a358a9",
+        "title": "e.g. Phaserland \"Kissing in Berlin\"",
+        "trackId": "1BfhVwH9qy1BYIT8Ernu9x"
+      },
+      "elementId": "item1048",
+      "href": "https://everynoise.com/engenremap-synthwave.html"
+    },
+    {
+      "genreName": "cyberpunk",
+      "positioning": {
+        "top": 3828,
+        "left": 447
+      },
+      "style": {
+        "color": "#b87788",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c580b6ee1692073de238ff753c2cb81fe23b2ea6",
+        "title": "e.g. Street Cleaner \"Nightlife\"",
+        "trackId": "3eOnpUxxM5FjSETY4fWXhd"
+      },
+      "elementId": "item1125",
+      "href": "https://everynoise.com/engenremap-cyberpunk.html"
+    },
+    {
+      "genreName": "nightrun",
+      "positioning": {
+        "top": 2747,
+        "left": 348
+      },
+      "style": {
+        "color": "#ca7933",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0e74fa6602edb0a42b7f2e408a33f5d7c1a66a25",
+        "title": "e.g. Cry of Dawn \"Tell Me\"",
+        "trackId": "45v7HJSnKKHYd0CxZJtI2x"
+      },
+      "elementId": "item1929",
+      "href": "https://everynoise.com/engenremap-nightrun.html"
+    }
   ]
 }

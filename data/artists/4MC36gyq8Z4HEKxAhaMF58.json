@@ -15,10 +15,62 @@
   },
   "elementId": "item95",
   "href": "https://everynoise.com/artistprofile.html?id=4MC36gyq8Z4HEKxAhaMF58",
-  "id": "4MC36gyq8Z4HEKxAhaMF58",
+  "spotifyId": "4MC36gyq8Z4HEKxAhaMF58",
+  "itunesId": null,
   "genres": [
-    "pinoyrock",
-    "pinoyindie",
-    "pinoyindierock"
+    {
+      "genreName": "pinoy rock",
+      "positioning": {
+        "top": 8371,
+        "left": 561
+      },
+      "style": {
+        "color": "#a87e22",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ac2fdfba6e69a72e0cbcc9025d19b3d47d92f546",
+        "title": "e.g. Typecast \"Will You Ever Learn\"",
+        "trackId": "34MNaUHeSuFZ0gVAxg3uXb"
+      },
+      "elementId": "item1051",
+      "href": "https://everynoise.com/engenremap-pinoyrock.html"
+    },
+    {
+      "genreName": "pinoy indie",
+      "positioning": {
+        "top": 9982,
+        "left": 711
+      },
+      "style": {
+        "color": "#7f9427",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/85079710577a0197c8fe501dc389d7386b46e64b",
+        "title": "e.g. Oh, Flamingo! \"Sigurado\"",
+        "trackId": "1F8cTgBNmRxk6sqTA4n9QT"
+      },
+      "elementId": "item1538",
+      "href": "https://everynoise.com/engenremap-pinoyindie.html"
+    },
+    {
+      "genreName": "pinoy indie rock",
+      "positioning": {
+        "top": 9478,
+        "left": 593
+      },
+      "style": {
+        "color": "#868967",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6ac4d01f69e2cdba865ec1b3620bce8bf5b00039",
+        "title": "e.g. spacedog spacecat \"Seeking a Friend\"",
+        "trackId": "1YHlp93kPLx5xkaaWWw0wu"
+      },
+      "elementId": "item2222",
+      "href": "https://everynoise.com/engenremap-pinoyindierock.html"
+    }
   ]
 }

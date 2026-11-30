@@ -15,9 +15,44 @@
   },
   "elementId": "item91",
   "href": "https://everynoise.com/artistprofile.html?id=2nWD5qpzn6rGaBz5gLZvfB",
-  "id": "2nWD5qpzn6rGaBz5gLZvfB",
+  "spotifyId": "2nWD5qpzn6rGaBz5gLZvfB",
+  "itunesId": null,
   "genres": [
-    "electronictrap",
-    "basstrap"
+    {
+      "genreName": "electronic trap",
+      "positioning": {
+        "top": 3519,
+        "left": 858
+      },
+      "style": {
+        "color": "#c58240",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/55bed6188a62980f91f4fe05595e4e543ca1d4f8",
+        "title": "e.g. UZ \"Fire\"",
+        "trackId": "1ZHrfrQ9eH6TKxEqdpJumL"
+      },
+      "elementId": "item508",
+      "href": "https://everynoise.com/engenremap-electronictrap.html"
+    },
+    {
+      "genreName": "bass trap",
+      "positioning": {
+        "top": 3557,
+        "left": 897
+      },
+      "style": {
+        "color": "#ba8846",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/74b4106696802dec62b011af493f40521f221830",
+        "title": "e.g. Fabian Mazur \"Arena\"",
+        "trackId": "1i0cgkisuJoGZOzdupqf1v"
+      },
+      "elementId": "item983",
+      "href": "https://everynoise.com/engenremap-basstrap.html"
+    }
   ]
 }

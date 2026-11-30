@@ -15,9 +15,44 @@
   },
   "elementId": "item98",
   "href": "https://everynoise.com/artistprofile.html?id=06q1JEvxIDhmuBnDj0V6qw",
-  "id": "06q1JEvxIDhmuBnDj0V6qw",
+  "spotifyId": "06q1JEvxIDhmuBnDj0V6qw",
+  "itunesId": null,
   "genres": [
-    "pixie",
-    "slayer"
+    {
+      "genreName": "pixie",
+      "positioning": {
+        "top": 4062,
+        "left": 370
+      },
+      "style": {
+        "color": "#c67409",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9fc458670f0269e07dfa659e1fb0362b9b7a734a",
+        "title": "e.g. Tonight Alive \"Little Lion Man\"",
+        "trackId": "6oyJip5XQHRqcsy6hOTqw3"
+      },
+      "elementId": "item384",
+      "href": "https://everynoise.com/engenremap-pixie.html"
+    },
+    {
+      "genreName": "slayer",
+      "positioning": {
+        "top": 4725,
+        "left": 232
+      },
+      "style": {
+        "color": "#d66321",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8e7eac205eb437de3cce28d05f490ac977e6af55",
+        "title": "e.g. Synlakross \"Dark Seed\"",
+        "trackId": "1E3zOBwEqZJrQdJOfgPJrf"
+      },
+      "elementId": "item1426",
+      "href": "https://everynoise.com/engenremap-slayer.html"
+    }
   ]
 }

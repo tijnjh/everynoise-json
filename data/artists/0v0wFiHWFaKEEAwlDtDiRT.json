@@ -15,9 +15,44 @@
   },
   "elementId": "item38",
   "href": "https://everynoise.com/artistprofile.html?id=0v0wFiHWFaKEEAwlDtDiRT",
-  "id": "0v0wFiHWFaKEEAwlDtDiRT",
+  "spotifyId": "0v0wFiHWFaKEEAwlDtDiRT",
+  "itunesId": null,
   "genres": [
-    "jazzblues",
-    "jazzdrums"
+    {
+      "genreName": "jazz blues",
+      "positioning": {
+        "top": 19341,
+        "left": 864
+      },
+      "style": {
+        "color": "#4f8f18",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/15686eb95a60c52f342967c2afbcf7f06f6deee1",
+        "title": "e.g. Joe Liggins \"Pink Champagne\"",
+        "trackId": "720ucZYHzfmoHxge37h8Pk"
+      },
+      "elementId": "item453",
+      "href": "https://everynoise.com/engenremap-jazzblues.html"
+    },
+    {
+      "genreName": "jazz drums",
+      "positioning": {
+        "top": 17909,
+        "left": 887
+      },
+      "style": {
+        "color": "#6e805f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bf3a45bb82830f8d0b885a32531b247691810d38",
+        "title": "e.g. Roy Haynes \"Reflection\"",
+        "trackId": "0FIv9GZQLChK9vUXxTC9CB"
+      },
+      "elementId": "item3230",
+      "href": "https://everynoise.com/engenremap-jazzdrums.html"
+    }
   ]
 }

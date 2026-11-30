@@ -15,9 +15,44 @@
   },
   "elementId": "item117",
   "href": "https://everynoise.com/artistprofile.html?id=6JYtJJDafQm9bjAm5zRxbz",
-  "id": "6JYtJJDafQm9bjAm5zRxbz",
+  "spotifyId": "6JYtJJDafQm9bjAm5zRxbz",
+  "itunesId": null,
   "genres": [
-    "environmental",
-    "ocean"
+    {
+      "genreName": "environmental",
+      "positioning": {
+        "top": 17154,
+        "left": 43
+      },
+      "style": {
+        "color": "#b000c8",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/97e27540c3030b12eb2a231dbaf186682ade7abd",
+        "title": "e.g. Forest FX \"Campfire Rain\"",
+        "trackId": "00dvgIjHF7R8OVfNTlEusF"
+      },
+      "elementId": "item445",
+      "href": "https://everynoise.com/engenremap-environmental.html"
+    },
+    {
+      "genreName": "ocean",
+      "positioning": {
+        "top": 17370,
+        "left": 10
+      },
+      "style": {
+        "color": "#a400c8",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/886160969faba60e3110c1b2b17d538ca94f383e",
+        "title": "e.g. Watertowers \"Waves on the Peninsula\"",
+        "trackId": "4rZmara2XLS46Lalxe1hCi"
+      },
+      "elementId": "item841",
+      "href": "https://everynoise.com/engenremap-ocean.html"
+    }
   ]
 }

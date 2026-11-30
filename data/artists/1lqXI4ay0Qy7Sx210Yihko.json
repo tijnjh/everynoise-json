@@ -15,9 +15,44 @@
   },
   "elementId": "item98",
   "href": "https://everynoise.com/artistprofile.html?id=1lqXI4ay0Qy7Sx210Yihko",
-  "id": "1lqXI4ay0Qy7Sx210Yihko",
+  "spotifyId": "1lqXI4ay0Qy7Sx210Yihko",
+  "itunesId": null,
   "genres": [
-    "scottishfolk",
-    "scottishfiddle"
+    {
+      "genreName": "scottish folk",
+      "positioning": {
+        "top": 16051,
+        "left": 490
+      },
+      "style": {
+        "color": "#62a238",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e205dc9dc0b1ccdb7003cb5070cebfbbf924d5b5",
+        "title": "e.g. Breabach \"Knees Up\"",
+        "trackId": "49RXdBY5e5w0iutd2OwloU"
+      },
+      "elementId": "item2618",
+      "href": "https://everynoise.com/engenremap-scottishfolk.html"
+    },
+    {
+      "genreName": "scottish fiddle",
+      "positioning": {
+        "top": 18147,
+        "left": 435
+      },
+      "style": {
+        "color": "#63a357",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b75da45bc44d2101b8a45f49cc2e221480fdd7fe",
+        "title": "e.g. Alasdair Fraser \"Traditional Gaelic Melody - Remastered\"",
+        "trackId": "403fajAAJutW4BiV1qvM9B"
+      },
+      "elementId": "item4924",
+      "href": "https://everynoise.com/engenremap-scottishfiddle.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item23",
   "href": "https://everynoise.com/artistprofile.html?id=3na9SRBxRRxmtYsElRG0pW",
-  "id": "3na9SRBxRRxmtYsElRG0pW",
+  "spotifyId": "3na9SRBxRRxmtYsElRG0pW",
+  "itunesId": null,
   "genres": [
-    "flinthiphop",
-    "dirtytexasrap"
+    {
+      "genreName": "flint hip hop",
+      "positioning": {
+        "top": 7422,
+        "left": 1058
+      },
+      "style": {
+        "color": "#a28f04",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/74d4a224a08bce550fc8b136b64cadb6865f3d51",
+        "title": "e.g. Rmc Mike \"Paranoid\"",
+        "trackId": "5cYYahSMiwR4IjR8oZJ5fZ"
+      },
+      "elementId": "item1966",
+      "href": "https://everynoise.com/engenremap-flinthiphop.html"
+    },
+    {
+      "genreName": "dirty texas rap",
+      "positioning": {
+        "top": 5631,
+        "left": 1110
+      },
+      "style": {
+        "color": "#a38308",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e37bdf1be24bcbd8a3061a90a182ba0bf8cb10f0",
+        "title": "e.g. 20-2-Life \"Inside Looking Out\"",
+        "trackId": "07szjcQooQymdwumE5glwx"
+      },
+      "elementId": "item4123",
+      "href": "https://everynoise.com/engenremap-dirtytexasrap.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item53",
   "href": "https://everynoise.com/artistprofile.html?id=088hJWSolrJNzoNBo2cyOd",
-  "id": "088hJWSolrJNzoNBo2cyOd",
+  "spotifyId": "088hJWSolrJNzoNBo2cyOd",
+  "itunesId": null,
   "genres": [
-    "finnishpop",
-    "suomirock"
+    {
+      "genreName": "finnish pop",
+      "positioning": {
+        "top": 5729,
+        "left": 670
+      },
+      "style": {
+        "color": "#a68807",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/848d042ad4698aaf51f82f8e9e8c47a89dcadbab",
+        "title": "e.g. Jannika B \"Paras osa\"",
+        "trackId": "6vKo37eHfd7O6uraCVtpiB"
+      },
+      "elementId": "item671",
+      "href": "https://everynoise.com/engenremap-finnishpop.html"
+    },
+    {
+      "genreName": "suomi rock",
+      "positioning": {
+        "top": 8934,
+        "left": 599
+      },
+      "style": {
+        "color": "#a97e10",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cbdf284169459662d42bdb6a244dcaed53fe7029",
+        "title": "e.g. Ismo Alanko \"Taiteilijaelämää\"",
+        "trackId": "5Jrw5bbvh56dZVDwQGs23d"
+      },
+      "elementId": "item940",
+      "href": "https://everynoise.com/engenremap-suomirock.html"
+    }
   ]
 }

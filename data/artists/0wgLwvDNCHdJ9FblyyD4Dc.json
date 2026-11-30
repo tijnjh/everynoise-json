@@ -15,9 +15,44 @@
   },
   "elementId": "item6",
   "href": "https://everynoise.com/artistprofile.html?id=0wgLwvDNCHdJ9FblyyD4Dc",
-  "id": "0wgLwvDNCHdJ9FblyyD4Dc",
+  "spotifyId": "0wgLwvDNCHdJ9FblyyD4Dc",
+  "itunesId": null,
   "genres": [
-    "germanpoprock",
-    "germanalternativerock"
+    {
+      "genreName": "german pop rock",
+      "positioning": {
+        "top": 5244,
+        "left": 524
+      },
+      "style": {
+        "color": "#ab850d",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/24362c450f2ef0e26327bcb32079f3b9d9a12c66",
+        "title": "e.g. Revolverheld \"Ich lass für dich das Licht an\"",
+        "trackId": "55VQvOY6dT63vHmYlWJDpG"
+      },
+      "elementId": "item1208",
+      "href": "https://everynoise.com/engenremap-germanpoprock.html"
+    },
+    {
+      "genreName": "german alternative rock",
+      "positioning": {
+        "top": 4922,
+        "left": 429
+      },
+      "style": {
+        "color": "#c67017",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d3517936f2fd89e1ab68ff1aa99b449d169aded8",
+        "title": "e.g. H-Blockx \"Countdown To Insanity\"",
+        "trackId": "2XNaKS5wO5rPdgpPYVKria"
+      },
+      "elementId": "item1452",
+      "href": "https://everynoise.com/engenremap-germanalternativerock.html"
+    }
   ]
 }

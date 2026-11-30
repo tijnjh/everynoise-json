@@ -15,9 +15,44 @@
   },
   "elementId": "item78",
   "href": "https://everynoise.com/artistprofile.html?id=7iqg3g3s0F0P2ZQfG2dqTA",
-  "id": "7iqg3g3s0F0P2ZQfG2dqTA",
+  "spotifyId": "7iqg3g3s0F0P2ZQfG2dqTA",
+  "itunesId": null,
   "genres": [
-    "ambientindustrial",
-    "ritualambient"
+    {
+      "genreName": "ambient industrial",
+      "positioning": {
+        "top": 14507,
+        "left": 212
+      },
+      "style": {
+        "color": "#726eb2",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c854b655a3a354df9c9f6b2bc9d5b0ca6be37955",
+        "title": "e.g. Nocturnal Emissions \"Sugar Can't Satisfy\"",
+        "trackId": "3hBNBKp0LlSMSZS9guuaaT"
+      },
+      "elementId": "item5102",
+      "href": "https://everynoise.com/engenremap-ambientindustrial.html"
+    },
+    {
+      "genreName": "ritual ambient",
+      "positioning": {
+        "top": 13881,
+        "left": 192
+      },
+      "style": {
+        "color": "#7675b3",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6e9ad067e8c738f897f6be1ed1fef9626e9f95b3",
+        "title": "e.g. Lustmord \"Entwined\"",
+        "trackId": "72ZO0CYg5BlPog6MszQcpC"
+      },
+      "elementId": "item5282",
+      "href": "https://everynoise.com/engenremap-ritualambient.html"
+    }
   ]
 }

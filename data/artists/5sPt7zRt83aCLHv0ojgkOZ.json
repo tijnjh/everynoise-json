@@ -15,10 +15,62 @@
   },
   "elementId": "item102",
   "href": "https://everynoise.com/artistprofile.html?id=5sPt7zRt83aCLHv0ojgkOZ",
-  "id": "5sPt7zRt83aCLHv0ojgkOZ",
+  "spotifyId": "5sPt7zRt83aCLHv0ojgkOZ",
+  "itunesId": null,
   "genres": [
-    "acousticpunk",
-    "ukdiypunk",
-    "yorkshirefolk"
+    {
+      "genreName": "acoustic punk",
+      "positioning": {
+        "top": 12621,
+        "left": 721
+      },
+      "style": {
+        "color": "#8f8607",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/418925b73f7f6ef0fe4b7e7c2291b7dc43f25988",
+        "title": "e.g. Not Half Bad \"Armchair Anarchism\"",
+        "trackId": "3p7v07Sm6ItF5GFYMsQdkZ"
+      },
+      "elementId": "item2032",
+      "href": "https://everynoise.com/engenremap-acousticpunk.html"
+    },
+    {
+      "genreName": "uk diy punk",
+      "positioning": {
+        "top": 8322,
+        "left": 294
+      },
+      "style": {
+        "color": "#dc571d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/657639a3119ffc85df36757e6d5c296315cdd6c1",
+        "title": "e.g. Pizzatramp \"My Back's Fucking Fucked\"",
+        "trackId": "793uBrMoSkk4gNC5ksEQ14"
+      },
+      "elementId": "item4618",
+      "href": "https://everynoise.com/engenremap-ukdiypunk.html"
+    },
+    {
+      "genreName": "yorkshire folk",
+      "positioning": {
+        "top": 17241,
+        "left": 729
+      },
+      "style": {
+        "color": "#50a020",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7ffbd6c341fca7e7d9642f82dfbb42adafd1b81c",
+        "title": "e.g. The Watersons \"Country Life\"",
+        "trackId": "2keizhE9fm9uVzuxyIoYXE"
+      },
+      "elementId": "item4949",
+      "href": "https://everynoise.com/engenremap-yorkshirefolk.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item28",
   "href": "https://everynoise.com/artistprofile.html?id=3a46ZhZi0Oxx2dKM3FWtXn",
-  "id": "3a46ZhZi0Oxx2dKM3FWtXn",
+  "spotifyId": "3a46ZhZi0Oxx2dKM3FWtXn",
+  "itunesId": null,
   "genres": [
-    "panpipe",
-    "tribute"
+    {
+      "genreName": "panpipe",
+      "positioning": {
+        "top": 13010,
+        "left": 556
+      },
+      "style": {
+        "color": "#67a26f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/aa45a1c31ca588b6449c3bd080e0a38efa7b472a",
+        "title": "e.g. Orchestra Panpipes Gold \"Take My Breath Away\"",
+        "trackId": "1GhlhNeMNAFdUfAFj7NHXQ"
+      },
+      "elementId": "item3918",
+      "href": "https://everynoise.com/engenremap-panpipe.html"
+    },
+    {
+      "genreName": "tribute",
+      "positioning": {
+        "top": 9106,
+        "left": 721
+      },
+      "style": {
+        "color": "#7f9870",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/699ce77f0553a4a5d4a27b7ed0f14d1319ee26a6",
+        "title": "e.g. The Beatles Revival Band \"And I Love Her - live\"",
+        "trackId": "5uMfIhhgl9zhB8ca1VjRAg"
+      },
+      "elementId": "item4633",
+      "href": "https://everynoise.com/engenremap-tribute.html"
+    }
   ]
 }

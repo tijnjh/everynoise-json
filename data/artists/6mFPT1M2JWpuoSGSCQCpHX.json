@@ -15,10 +15,62 @@
   },
   "elementId": "item32",
   "href": "https://everynoise.com/artistprofile.html?id=6mFPT1M2JWpuoSGSCQCpHX",
-  "id": "6mFPT1M2JWpuoSGSCQCpHX",
+  "spotifyId": "6mFPT1M2JWpuoSGSCQCpHX",
+  "itunesId": null,
   "genres": [
-    "italianprogressiverock",
-    "synthprog",
-    "italianmodernprog"
+    {
+      "genreName": "italian progressive rock",
+      "positioning": {
+        "top": 13676,
+        "left": 420
+      },
+      "style": {
+        "color": "#898748",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/37afba02946e328f1bcf507ee34db8ecfc2d36b5",
+        "title": "e.g. Latte E Miele \"Menestrello\"",
+        "trackId": "4j4JFpQ7dHBQyYt1cF1fws"
+      },
+      "elementId": "item2773",
+      "href": "https://everynoise.com/engenremap-italianprogressiverock.html"
+    },
+    {
+      "genreName": "synth prog",
+      "positioning": {
+        "top": 12734,
+        "left": 429
+      },
+      "style": {
+        "color": "#898467",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5f45f241f0b9671a37570002cb65aae7f2e9e69b",
+        "title": "e.g. Neuschwanstein \"Loafer Jack\"",
+        "trackId": "4XLBJiWoGg6BZhQsVAVHRp"
+      },
+      "elementId": "item3486",
+      "href": "https://everynoise.com/engenremap-synthprog.html"
+    },
+    {
+      "genreName": "italian modern prog",
+      "positioning": {
+        "top": 11660,
+        "left": 258
+      },
+      "style": {
+        "color": "#828f54",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/61cb42e04329e9c9359e28cb527033c74476b526",
+        "title": "e.g. Il Cerchio D'Oro \"Pangea\"",
+        "trackId": "6FwFfliLFhv4njUQ27ClKm"
+      },
+      "elementId": "item5752",
+      "href": "https://everynoise.com/engenremap-italianmodernprog.html"
+    }
   ]
 }

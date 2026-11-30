@@ -15,9 +15,44 @@
   },
   "elementId": "item17",
   "href": "https://everynoise.com/artistprofile.html?id=2f7l8CBj9S5ZW92kw2M2pb",
-  "id": "2f7l8CBj9S5ZW92kw2M2pb",
+  "spotifyId": "2f7l8CBj9S5ZW92kw2M2pb",
+  "itunesId": null,
   "genres": [
-    "moderncello",
-    "classicalcello"
+    {
+      "genreName": "modern cello",
+      "positioning": {
+        "top": 17797,
+        "left": 272
+      },
+      "style": {
+        "color": "#3e9fac",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ec95d97a2707e3851a0ec2adb41ec70b603a65c7",
+        "title": "e.g. Julia Kent \"Sailing\"",
+        "trackId": "7hu77bBh7cXP1EkcwoepGO"
+      },
+      "elementId": "item3160",
+      "href": "https://everynoise.com/engenremap-moderncello.html"
+    },
+    {
+      "genreName": "classical cello",
+      "positioning": {
+        "top": 21864,
+        "left": 302
+      },
+      "style": {
+        "color": "#21a5b4",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bb2870e03e47d9c75aa4893bab4237f84ed79d37",
+        "title": "e.g. Lynn Harrell \"Orfeo ed Euridice, Wq. 30 / Act 2: Dance of the Blessed Spirits (Melody in B minor)\"",
+        "trackId": "1xKqK9hrIRN0rnHbRfmbv5"
+      },
+      "elementId": "item3757",
+      "href": "https://everynoise.com/engenremap-classicalcello.html"
+    }
   ]
 }

@@ -15,10 +15,62 @@
   },
   "elementId": "item81",
   "href": "https://everynoise.com/artistprofile.html?id=1g8HCTiMwBtFtpRR9JXAZR",
-  "id": "1g8HCTiMwBtFtpRR9JXAZR",
+  "spotifyId": "1g8HCTiMwBtFtpRR9JXAZR",
+  "itunesId": 304929223,
   "genres": [
-    "jrock",
-    "classicjrock",
-    "japanesedreampop"
+    {
+      "genreName": "j-rock",
+      "positioning": {
+        "top": 6062,
+        "left": 404
+      },
+      "style": {
+        "color": "#c66e17",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5324f9b2323a3b870768c91249d4ef0e195fc9dd",
+        "title": "e.g. Fujifabric \"若者のすべて\"",
+        "trackId": "5dH4asCl80Mvbsoz6zJVyZ"
+      },
+      "elementId": "item163",
+      "href": "https://everynoise.com/engenremap-jrock.html"
+    },
+    {
+      "genreName": "classic j-rock",
+      "positioning": {
+        "top": 7249,
+        "left": 530
+      },
+      "style": {
+        "color": "#b7721b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/447fc7658a5c61ee1b752fc132b2ae431212deba",
+        "title": "e.g. RC Succession \"雨あがりの夜空に\"",
+        "trackId": "7MrERMGxt39g2iKjafDJ7l"
+      },
+      "elementId": "item1927",
+      "href": "https://everynoise.com/engenremap-classicjrock.html"
+    },
+    {
+      "genreName": "japanese dream pop",
+      "positioning": {
+        "top": 8681,
+        "left": 429
+      },
+      "style": {
+        "color": "#9b8862",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/37c802ddcbdefdfbff16db94d49e83cd1528af71",
+        "title": "e.g. Plastic Girl In Closet \"ERROR\"",
+        "trackId": "5C7qOiBXr8KFGx9xRxX6CX"
+      },
+      "elementId": "item3297",
+      "href": "https://everynoise.com/engenremap-japanesedreampop.html"
+    }
   ]
 }

@@ -15,11 +15,80 @@
   },
   "elementId": "item12",
   "href": "https://everynoise.com/artistprofile.html?id=5wPxorJlp9dg5u4l3L3ITD",
-  "id": "5wPxorJlp9dg5u4l3L3ITD",
+  "spotifyId": "5wPxorJlp9dg5u4l3L3ITD",
+  "itunesId": null,
   "genres": [
-    "rockalternatiffrancais",
-    "frenchpunk",
-    "neometal",
-    "frenchgaragerock"
+    {
+      "genreName": "rock alternatif francais",
+      "positioning": {
+        "top": 7829,
+        "left": 339
+      },
+      "style": {
+        "color": "#bd703e",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/04309c3480e34a20bf9996ed43f446df5f04a4ef",
+        "title": "e.g. Johnny Mafia \"I'm Sentimental\"",
+        "trackId": "7eaOWJOTFwff0m6nW2eTwl"
+      },
+      "elementId": "item3040",
+      "href": "https://everynoise.com/engenremap-rockalternatiffrancais.html"
+    },
+    {
+      "genreName": "french punk",
+      "positioning": {
+        "top": 6591,
+        "left": 400
+      },
+      "style": {
+        "color": "#d95b17",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/31b1f996e4676a136ce46b3a8f129aa4bd035734",
+        "title": "e.g. Guerilla Poubelle \"Demain il pleut\"",
+        "trackId": "2h1aovvKPbIupnb8DQLPy6"
+      },
+      "elementId": "item3051",
+      "href": "https://everynoise.com/engenremap-frenchpunk.html"
+    },
+    {
+      "genreName": "neo metal",
+      "positioning": {
+        "top": 5322,
+        "left": 362
+      },
+      "style": {
+        "color": "#db5d29",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b7310c53dfd74f385e54e6815a514d9123cb399b",
+        "title": "e.g. Pleymo \"New Wave\"",
+        "trackId": "4AzGCoOKMsFx1ulnXNvtPm"
+      },
+      "elementId": "item3326",
+      "href": "https://everynoise.com/engenremap-neometal.html"
+    },
+    {
+      "genreName": "french garage rock",
+      "positioning": {
+        "top": 7842,
+        "left": 323
+      },
+      "style": {
+        "color": "#cb654e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/79b5ab2309cc93d6b9493ff6f190482e7c99df33",
+        "title": "e.g. Th Da Freak \"Serie A\"",
+        "trackId": "79XDTCqnEDBEeDWXzUKC6f"
+      },
+      "elementId": "item3833",
+      "href": "https://everynoise.com/engenremap-frenchgaragerock.html"
+    }
   ]
 }

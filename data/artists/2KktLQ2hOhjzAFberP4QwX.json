@@ -15,9 +15,44 @@
   },
   "elementId": "item126",
   "href": "https://everynoise.com/artistprofile.html?id=2KktLQ2hOhjzAFberP4QwX",
-  "id": "2KktLQ2hOhjzAFberP4QwX",
+  "spotifyId": "2KktLQ2hOhjzAFberP4QwX",
+  "itunesId": null,
   "genres": [
-    "moroccanpop",
-    "classicmoroccanpop"
+    {
+      "genreName": "moroccan pop",
+      "positioning": {
+        "top": 8186,
+        "left": 837
+      },
+      "style": {
+        "color": "#ba7d0b",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/883f3b339b7353d9918c379babcaba11f044ee50",
+        "title": "e.g. Ihab Amir \"Mallina\"",
+        "trackId": "1hAwxGDmy4cSkI6qOTsRfA"
+      },
+      "elementId": "item928",
+      "href": "https://everynoise.com/engenremap-moroccanpop.html"
+    },
+    {
+      "genreName": "classic moroccan pop",
+      "positioning": {
+        "top": 13933,
+        "left": 832
+      },
+      "style": {
+        "color": "#a87a1d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/59898001985d9a9a56fc199f8e5fe1e02ac64ba5",
+        "title": "e.g. Naïma Samih \"Yaka jarhi\"",
+        "trackId": "7xFpUu6v6DsqpuTfgxkn57"
+      },
+      "elementId": "item4185",
+      "href": "https://everynoise.com/engenremap-classicmoroccanpop.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item64",
   "href": "https://everynoise.com/artistprofile.html?id=4LvGOFqqALoB7aQ30bODrJ",
-  "id": "4LvGOFqqALoB7aQ30bODrJ",
+  "spotifyId": "4LvGOFqqALoB7aQ30bODrJ",
+  "itunesId": null,
   "genres": [
-    "grandrapidsindie",
-    "doomgaze"
+    {
+      "genreName": "grand rapids indie",
+      "positioning": {
+        "top": 11418,
+        "left": 503
+      },
+      "style": {
+        "color": "#a57e2d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1219d742d0a607f930abe49ec803ef0dfc5863d0",
+        "title": "e.g. The Crane Wives \"The Moon Will Sing\"",
+        "trackId": "4c0tJe2ENJwrZbn9Bap2qs"
+      },
+      "elementId": "item2351",
+      "href": "https://everynoise.com/engenremap-grandrapidsindie.html"
+    },
+    {
+      "genreName": "doomgaze",
+      "positioning": {
+        "top": 10042,
+        "left": 88
+      },
+      "style": {
+        "color": "#8b80ab",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7ad9cc8c7c2c76569e0ea2c09d117cbbe27bae8e",
+        "title": "e.g. Holy Fawn \"Dark Stone\"",
+        "trackId": "4WVb36fxYnEHVKDKiMRZHw"
+      },
+      "elementId": "item2649",
+      "href": "https://everynoise.com/engenremap-doomgaze.html"
+    }
   ]
 }

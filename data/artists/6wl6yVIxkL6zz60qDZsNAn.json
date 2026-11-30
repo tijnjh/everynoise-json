@@ -15,9 +15,44 @@
   },
   "elementId": "item123",
   "href": "https://everynoise.com/artistprofile.html?id=6wl6yVIxkL6zz60qDZsNAn",
-  "id": "6wl6yVIxkL6zz60qDZsNAn",
+  "spotifyId": "6wl6yVIxkL6zz60qDZsNAn",
+  "itunesId": 53601850,
   "genres": [
-    "instrumentalworship",
-    "musicaevangelicainstrumental"
+    {
+      "genreName": "instrumental worship",
+      "positioning": {
+        "top": 17475,
+        "left": 659
+      },
+      "style": {
+        "color": "#30acb9",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/aba387f24c9d85ae29b0eef0cb72089675f69e82",
+        "title": "e.g. Janice Faber \"Oh How He Loves You And Me\"",
+        "trackId": "64IL41oRaf672Nox5Os89U"
+      },
+      "elementId": "item709",
+      "href": "https://everynoise.com/engenremap-instrumentalworship.html"
+    },
+    {
+      "genreName": "musica evangelica instrumental",
+      "positioning": {
+        "top": 14860,
+        "left": 372
+      },
+      "style": {
+        "color": "#54aa94",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d37c407b1b9b0d570b476ef59cb2296ff99ad579",
+        "title": "e.g. Silvio Depieri \"Um Grande Amigo\"",
+        "trackId": "73iEf1KzXuRwoX1zYoRHtg"
+      },
+      "elementId": "item3609",
+      "href": "https://everynoise.com/engenremap-musicaevangelicainstrumental.html"
+    }
   ]
 }

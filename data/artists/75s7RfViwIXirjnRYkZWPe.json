@@ -15,9 +15,44 @@
   },
   "elementId": "item57",
   "href": "https://everynoise.com/artistprofile.html?id=75s7RfViwIXirjnRYkZWPe",
-  "id": "75s7RfViwIXirjnRYkZWPe",
+  "spotifyId": "75s7RfViwIXirjnRYkZWPe",
+  "itunesId": null,
   "genres": [
-    "protopunk",
-    "pubrock"
+    {
+      "genreName": "protopunk",
+      "positioning": {
+        "top": 12276,
+        "left": 492
+      },
+      "style": {
+        "color": "#af6b27",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/68ef9b6372ef87e18db0f76354a4d252df7c02a1",
+        "title": "e.g. MC5 \"Kick Out the Jams\"",
+        "trackId": "1cLfXnBwTFuRngRZfQeLof"
+      },
+      "elementId": "item647",
+      "href": "https://everynoise.com/engenremap-protopunk.html"
+    },
+    {
+      "genreName": "pub rock",
+      "positioning": {
+        "top": 9390,
+        "left": 563
+      },
+      "style": {
+        "color": "#b76c1d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/086ccde158b4818e27086fe34551ca1d71d86aca",
+        "title": "e.g. Graham Parker \"Almost Thanksgiving Day\"",
+        "trackId": "6HoTkT5bN1U5uvyPG6l9U2"
+      },
+      "elementId": "item2014",
+      "href": "https://everynoise.com/engenremap-pubrock.html"
+    }
   ]
 }

@@ -15,10 +15,62 @@
   },
   "elementId": "item99",
   "href": "https://everynoise.com/artistprofile.html?id=0JVbYQsgLAgLkcHfmg4lxv",
-  "id": "0JVbYQsgLAgLkcHfmg4lxv",
+  "spotifyId": "0JVbYQsgLAgLkcHfmg4lxv",
+  "itunesId": null,
   "genres": [
-    "dutchindie",
-    "chamberpsych",
-    "dutchindierock"
+    {
+      "genreName": "dutch indie",
+      "positioning": {
+        "top": 11031,
+        "left": 547
+      },
+      "style": {
+        "color": "#928825",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/39179debe2740f6e86a711cc7c18935dc45d9bf1",
+        "title": "e.g. Spinvis \"Voor Ik Vergeet\"",
+        "trackId": "5lQozZo5ESEJ1g2cWjetba"
+      },
+      "elementId": "item1243",
+      "href": "https://everynoise.com/engenremap-dutchindie.html"
+    },
+    {
+      "genreName": "chamber psych",
+      "positioning": {
+        "top": 10048,
+        "left": 515
+      },
+      "style": {
+        "color": "#8c8d56",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4fdea4bf38cc00b7f70a5723094ec031f964f09f",
+        "title": "e.g. Jane Weaver \"The Revolution of Super Visions\"",
+        "trackId": "63QQBvV5qzxQ4jIPg4stP4"
+      },
+      "elementId": "item2110",
+      "href": "https://everynoise.com/engenremap-chamberpsych.html"
+    },
+    {
+      "genreName": "dutch indie rock",
+      "positioning": {
+        "top": 8444,
+        "left": 441
+      },
+      "style": {
+        "color": "#a68031",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0a33ec07290cc7cb75d5c77effeac0cfffceccd5",
+        "title": "e.g. Korfbal \"Attak\"",
+        "trackId": "0C7fSeXhtRaar1iNLLte8m"
+      },
+      "elementId": "item3017",
+      "href": "https://everynoise.com/engenremap-dutchindierock.html"
+    }
   ]
 }

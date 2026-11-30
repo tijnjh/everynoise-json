@@ -15,9 +15,44 @@
   },
   "elementId": "item81",
   "href": "https://everynoise.com/artistprofile.html?id=56qrzp61GEif1i0UjqkHrz",
-  "id": "56qrzp61GEif1i0UjqkHrz",
+  "spotifyId": "56qrzp61GEif1i0UjqkHrz",
+  "itunesId": 400354738,
   "genres": [
-    "contemporaryjazz",
-    "jazzchileno"
+    {
+      "genreName": "contemporary jazz",
+      "positioning": {
+        "top": 17315,
+        "left": 642
+      },
+      "style": {
+        "color": "#58969b",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/66b5a0b90a8ca545cd398628caf30b5b72830a56",
+        "title": "e.g. Aaron Parks \"Doors Open\"",
+        "trackId": "5Bbz9Zy8xRLCzd2AjsXU4R"
+      },
+      "elementId": "item1526",
+      "href": "https://everynoise.com/engenremap-contemporaryjazz.html"
+    },
+    {
+      "genreName": "jazz chileno",
+      "positioning": {
+        "top": 16301,
+        "left": 756
+      },
+      "style": {
+        "color": "#748f7c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9b7e3adebb9d9611606361bc34339d1ff9d0a4e6",
+        "title": "e.g. Nicolás Vera \"Abril\"",
+        "trackId": "2blRcvMPseeUi84dY7Pwvz"
+      },
+      "elementId": "item5419",
+      "href": "https://everynoise.com/engenremap-jazzchileno.html"
+    }
   ]
 }

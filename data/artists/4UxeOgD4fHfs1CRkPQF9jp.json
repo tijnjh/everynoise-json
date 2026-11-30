@@ -15,9 +15,44 @@
   },
   "elementId": "item80",
   "href": "https://everynoise.com/artistprofile.html?id=4UxeOgD4fHfs1CRkPQF9jp",
-  "id": "4UxeOgD4fHfs1CRkPQF9jp",
+  "spotifyId": "4UxeOgD4fHfs1CRkPQF9jp",
+  "itunesId": null,
   "genres": [
-    "mallsoft",
-    "brokentransmission"
+    {
+      "genreName": "mallsoft",
+      "positioning": {
+        "top": 9807,
+        "left": 578
+      },
+      "style": {
+        "color": "#8e81ab",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/34a4dcc9effb9899c0bc6e87b388b08ec7fe0b46",
+        "title": "e.g. Xenon Masters \"Caramel\"",
+        "trackId": "4GUg2voSd5WrDu9Akgwx9p"
+      },
+      "elementId": "item2824",
+      "href": "https://everynoise.com/engenremap-mallsoft.html"
+    },
+    {
+      "genreName": "broken transmission",
+      "positioning": {
+        "top": 11894,
+        "left": 484
+      },
+      "style": {
+        "color": "#9279a8",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fb0cfd973ac831e37c20cd81e83d5bfb7fa28ae5",
+        "title": "e.g. 猫 シ Corp. \"SECRETS OF MY AGE\"",
+        "trackId": "7v1tCi9eKKrmuXSzdWBAnU"
+      },
+      "elementId": "item3583",
+      "href": "https://everynoise.com/engenremap-brokentransmission.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item95",
   "href": "https://everynoise.com/artistprofile.html?id=10Mmz2UngxRjkZmz0a1H32",
-  "id": "10Mmz2UngxRjkZmz0a1H32",
+  "spotifyId": "10Mmz2UngxRjkZmz0a1H32",
+  "itunesId": null,
   "genres": [
-    "djent",
-    "progmetal"
+    {
+      "genreName": "djent",
+      "positioning": {
+        "top": 5602,
+        "left": 232
+      },
+      "style": {
+        "color": "#da5c68",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5841015c4b3b3c246af99d1082f8e31c9e525838",
+        "title": "e.g. Uneven Structure \"Delusions of Grandeur\"",
+        "trackId": "1MWkY3WaCq0QppyfBqTEeH"
+      },
+      "elementId": "item1077",
+      "href": "https://everynoise.com/engenremap-djent.html"
+    },
+    {
+      "genreName": "prog metal",
+      "positioning": {
+        "top": 7432,
+        "left": 268
+      },
+      "style": {
+        "color": "#b67b23",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2cd2f43c23f6ee7e91bdf8c06d0b4cb94359b2ef",
+        "title": "e.g. Kingcrow \"The Moth\"",
+        "trackId": "6dAKCFOiGSkkaDTQtI2n6F"
+      },
+      "elementId": "item1108",
+      "href": "https://everynoise.com/engenremap-progmetal.html"
+    }
   ]
 }

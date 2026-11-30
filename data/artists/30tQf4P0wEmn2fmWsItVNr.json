@@ -15,9 +15,44 @@
   },
   "elementId": "item153",
   "href": "https://everynoise.com/artistprofile.html?id=30tQf4P0wEmn2fmWsItVNr",
-  "id": "30tQf4P0wEmn2fmWsItVNr",
+  "spotifyId": "30tQf4P0wEmn2fmWsItVNr",
+  "itunesId": 944588730,
   "genres": [
-    "chileanrock",
-    "chileanmetal"
+    {
+      "genreName": "chilean rock",
+      "positioning": {
+        "top": 9468,
+        "left": 741
+      },
+      "style": {
+        "color": "#9f8214",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/10b9fe41861ae4e48d1473422041d2754ecb95c0",
+        "title": "e.g. Javiera & Los Imposibles \"Compromiso\"",
+        "trackId": "2gzyjld8IfmojwVxyRWOib"
+      },
+      "elementId": "item614",
+      "href": "https://everynoise.com/engenremap-chileanrock.html"
+    },
+    {
+      "genreName": "chilean metal",
+      "positioning": {
+        "top": 9896,
+        "left": 251
+      },
+      "style": {
+        "color": "#d35756",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5c64bdb0e969623cc750e94ec8eebf2c07e3680d",
+        "title": "e.g. Undercroft \"Carros De Fuegg\"",
+        "trackId": "2l8dOkZk5Bth3E3keO3ymH"
+      },
+      "elementId": "item4855",
+      "href": "https://everynoise.com/engenremap-chileanmetal.html"
+    }
   ]
 }

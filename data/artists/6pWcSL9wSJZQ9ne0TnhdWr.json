@@ -15,9 +15,44 @@
   },
   "elementId": "item1",
   "href": "https://everynoise.com/artistprofile.html?id=6pWcSL9wSJZQ9ne0TnhdWr",
-  "id": "6pWcSL9wSJZQ9ne0TnhdWr",
+  "spotifyId": "6pWcSL9wSJZQ9ne0TnhdWr",
+  "itunesId": 519186020,
   "genres": [
-    "gamingedm",
-    "nordichouse"
+    {
+      "genreName": "gaming edm",
+      "positioning": {
+        "top": 3273,
+        "left": 670
+      },
+      "style": {
+        "color": "#bf8849",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ed6d3c21646d88b23ece1465aae99c9570ef79c1",
+        "title": "e.g. Disfigure \"Blank\"",
+        "trackId": "7ucAyhKPjKsLrP14q4mcyo"
+      },
+      "elementId": "item734",
+      "href": "https://everynoise.com/engenremap-gamingedm.html"
+    },
+    {
+      "genreName": "nordic house",
+      "positioning": {
+        "top": 2278,
+        "left": 864
+      },
+      "style": {
+        "color": "#c68119",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cf26eb690f9528b84950673312dd0512616af139",
+        "title": "e.g. Mikkel Christiansen \"Limited Edition 2016 (feat. Morgan Sulele)\"",
+        "trackId": "7I4fjgXiX1MkkaUdZzPYhj"
+      },
+      "elementId": "item1675",
+      "href": "https://everynoise.com/engenremap-nordichouse.html"
+    }
   ]
 }

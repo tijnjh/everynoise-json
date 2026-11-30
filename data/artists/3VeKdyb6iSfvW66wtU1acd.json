@@ -15,9 +15,44 @@
   },
   "elementId": "item178",
   "href": "https://everynoise.com/artistprofile.html?id=3VeKdyb6iSfvW66wtU1acd",
-  "id": "3VeKdyb6iSfvW66wtU1acd",
+  "spotifyId": "3VeKdyb6iSfvW66wtU1acd",
+  "itunesId": null,
   "genres": [
-    "germanindie",
-    "germanshoegaze"
+    {
+      "genreName": "german indie",
+      "positioning": {
+        "top": 8087,
+        "left": 703
+      },
+      "style": {
+        "color": "#9a8627",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/eae3ed34d540ce647c238fda91453a714c1ad8db",
+        "title": "e.g. Gisbert Zu Knyphausen \"Dreh dich nicht um\"",
+        "trackId": "2c9NNuOGFS3L9QOs0RdB9M"
+      },
+      "elementId": "item955",
+      "href": "https://everynoise.com/engenremap-germanindie.html"
+    },
+    {
+      "genreName": "german shoegaze",
+      "positioning": {
+        "top": 7928,
+        "left": 225
+      },
+      "style": {
+        "color": "#a67d72",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0b25296ea59fb0bd4b4111cfbaa80e1a847aeefb",
+        "title": "e.g. Seasurfer \"Too Wild\"",
+        "trackId": "67L1qsWV7lvbqzgNlHm6V9"
+      },
+      "elementId": "item5555",
+      "href": "https://everynoise.com/engenremap-germanshoegaze.html"
+    }
   ]
 }

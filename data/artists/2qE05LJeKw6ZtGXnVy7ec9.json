@@ -15,9 +15,44 @@
   },
   "elementId": "item24",
   "href": "https://everynoise.com/artistprofile.html?id=2qE05LJeKw6ZtGXnVy7ec9",
-  "id": "2qE05LJeKw6ZtGXnVy7ec9",
+  "spotifyId": "2qE05LJeKw6ZtGXnVy7ec9",
+  "itunesId": null,
   "genres": [
-    "concepcionindie",
-    "punkchileno"
+    {
+      "genreName": "concepcion indie",
+      "positioning": {
+        "top": 8861,
+        "left": 404
+      },
+      "style": {
+        "color": "#b87d1a",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1326666756ed272491e1c55d0e4a4c7ad5a51240",
+        "title": "e.g. Niño Cohete \"El Bosque\"",
+        "trackId": "0FN8k6UEPL90YR4DI3neeZ"
+      },
+      "elementId": "item1668",
+      "href": "https://everynoise.com/engenremap-concepcionindie.html"
+    },
+    {
+      "genreName": "punk chileno",
+      "positioning": {
+        "top": 9267,
+        "left": 344
+      },
+      "style": {
+        "color": "#dd5c1c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0555288a82c996138d2d9a053f2159dd5ef52993",
+        "title": "e.g. Machuca \"Corazon Desilusionado\"",
+        "trackId": "7tuACuijPSvfCR78bRY5Lh"
+      },
+      "elementId": "item3310",
+      "href": "https://everynoise.com/engenremap-punkchileno.html"
+    }
   ]
 }

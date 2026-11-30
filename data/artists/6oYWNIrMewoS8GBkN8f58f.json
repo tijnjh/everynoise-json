@@ -15,9 +15,44 @@
   },
   "elementId": "item3",
   "href": "https://everynoise.com/artistprofile.html?id=6oYWNIrMewoS8GBkN8f58f",
-  "id": "6oYWNIrMewoS8GBkN8f58f",
+  "spotifyId": "6oYWNIrMewoS8GBkN8f58f",
+  "itunesId": null,
   "genres": [
-    "rockinopposition",
-    "belgianexperimental"
+    {
+      "genreName": "rock in opposition",
+      "positioning": {
+        "top": 14131,
+        "left": 486
+      },
+      "style": {
+        "color": "#808068",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e46064428ad755065a0b767ff22c7f8c9ee92c36",
+        "title": "e.g. Univers Zero \"L'étrange mixture du docteur Schwartz\"",
+        "trackId": "2rhSNd1egB4elissvBVSrq"
+      },
+      "elementId": "item5802",
+      "href": "https://everynoise.com/engenremap-rockinopposition.html"
+    },
+    {
+      "genreName": "belgian experimental",
+      "positioning": {
+        "top": 15082,
+        "left": 464
+      },
+      "style": {
+        "color": "#638da2",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9c8c3f223e26094b14802bda99d2f3a025d5266b",
+        "title": "e.g. Ben Bertrand \"The Nixe of John Cage's River\"",
+        "trackId": "6oq6jkurHXr3q9RhAeEkQ7"
+      },
+      "elementId": "item5851",
+      "href": "https://everynoise.com/engenremap-belgianexperimental.html"
+    }
   ]
 }

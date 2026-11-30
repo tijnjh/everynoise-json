@@ -15,9 +15,44 @@
   },
   "elementId": "item121",
   "href": "https://everynoise.com/artistprofile.html?id=3MJRWTdsDJVdO9gbeqEqL6",
-  "id": "3MJRWTdsDJVdO9gbeqEqL6",
+  "spotifyId": "3MJRWTdsDJVdO9gbeqEqL6",
+  "itunesId": null,
   "genres": [
-    "hardalternative",
-    "rapmetalcore"
+    {
+      "genreName": "hard alternative",
+      "positioning": {
+        "top": 4325,
+        "left": 242
+      },
+      "style": {
+        "color": "#d4690f",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5f10ea79a3d00794fde43009e7cd5f87ef73f922",
+        "title": "e.g. Burning Borders \"Disposable\"",
+        "trackId": "24J13WD6IdmVlqMQCpauWc"
+      },
+      "elementId": "item2712",
+      "href": "https://everynoise.com/engenremap-hardalternative.html"
+    },
+    {
+      "genreName": "rap metalcore",
+      "positioning": {
+        "top": 5677,
+        "left": 533
+      },
+      "style": {
+        "color": "#cc6919",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2d62c9183d2cffbbc71ebd2a835aa34e74529fd5",
+        "title": "e.g. Calm Chaos \"Freeride\"",
+        "trackId": "1T6ffxXJMbkSaAQWaw8MSh"
+      },
+      "elementId": "item4063",
+      "href": "https://everynoise.com/engenremap-rapmetalcore.html"
+    }
   ]
 }

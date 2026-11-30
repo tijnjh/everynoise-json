@@ -15,9 +15,44 @@
   },
   "elementId": "item32",
   "href": "https://everynoise.com/artistprofile.html?id=1lMgQc3nFV58j7HoBvi2ei",
-  "id": "1lMgQc3nFV58j7HoBvi2ei",
+  "spotifyId": "1lMgQc3nFV58j7HoBvi2ei",
+  "itunesId": null,
   "genres": [
-    "fotbollslatar",
-    "swedishundergroundrap"
+    {
+      "genreName": "fotbollslatar",
+      "positioning": {
+        "top": 8766,
+        "left": 788
+      },
+      "style": {
+        "color": "#a5800c",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bb94eebd5d99019ad14285d992378dc72949cb67",
+        "title": "e.g. De Vet Du \"SUPA\"",
+        "trackId": "4gORd3Ws62ueWU2tQ2Fe16"
+      },
+      "elementId": "item1657",
+      "href": "https://everynoise.com/engenremap-fotbollslatar.html"
+    },
+    {
+      "genreName": "swedish underground rap",
+      "positioning": {
+        "top": 11216,
+        "left": 1041
+      },
+      "style": {
+        "color": "#ad7e19",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/358e8f81f41a291da91a5025ec5e3d0f486fdcac",
+        "title": "e.g. Martin Zamora \"Skål Loser - Remix\"",
+        "trackId": "3dlkYYFqXA0JLUXlgrPcug"
+      },
+      "elementId": "item4600",
+      "href": "https://everynoise.com/engenremap-swedishundergroundrap.html"
+    }
   ]
 }

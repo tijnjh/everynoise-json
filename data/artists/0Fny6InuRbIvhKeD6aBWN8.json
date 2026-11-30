@@ -15,9 +15,44 @@
   },
   "elementId": "item45",
   "href": "https://everynoise.com/artistprofile.html?id=0Fny6InuRbIvhKeD6aBWN8",
-  "id": "0Fny6InuRbIvhKeD6aBWN8",
+  "spotifyId": "0Fny6InuRbIvhKeD6aBWN8",
+  "itunesId": null,
   "genres": [
-    "griot",
-    "ngoni"
+    {
+      "genreName": "griot",
+      "positioning": {
+        "top": 12227,
+        "left": 1002
+      },
+      "style": {
+        "color": "#9b8a2b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/afe276bf195782c43b93a40f0602dcf4647c6dc9",
+        "title": "e.g. Kassé-Mady Diabaté \"Kiriké\"",
+        "trackId": "5K5TnuDvCWDcbG73DHQ9Ne"
+      },
+      "elementId": "item3368",
+      "href": "https://everynoise.com/engenremap-griot.html"
+    },
+    {
+      "genreName": "ngoni",
+      "positioning": {
+        "top": 13745,
+        "left": 1023
+      },
+      "style": {
+        "color": "#8d8f35",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5a7a26c358bddb184ffef0d524655a3a1111969d",
+        "title": "e.g. Abou Diarra \"Koya Blues\"",
+        "trackId": "1h6fyYyKfPTu4QCvPOz3pB"
+      },
+      "elementId": "item5098",
+      "href": "https://everynoise.com/engenremap-ngoni.html"
+    }
   ]
 }

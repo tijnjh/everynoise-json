@@ -15,10 +15,62 @@
   },
   "elementId": "item222",
   "href": "https://everynoise.com/artistprofile.html?id=5gQKnWm19KVhmoOPVoiupK",
-  "id": "5gQKnWm19KVhmoOPVoiupK",
+  "spotifyId": "5gQKnWm19KVhmoOPVoiupK",
+  "itunesId": null,
   "genres": [
-    "technicaldeathmetal",
-    "technicalbrutaldeathmetal",
-    "arkansasmetal"
+    {
+      "genreName": "technical death metal",
+      "positioning": {
+        "top": 10403,
+        "left": 154
+      },
+      "style": {
+        "color": "#e93c89",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/dfdaa465487d0747e806e26d6b3879622890a56e",
+        "title": "e.g. Spawn of Possession \"Apparition\"",
+        "trackId": "54WcgqfWNZFIgk75tL4c1a"
+      },
+      "elementId": "item1509",
+      "href": "https://everynoise.com/engenremap-technicaldeathmetal.html"
+    },
+    {
+      "genreName": "technical brutal death metal",
+      "positioning": {
+        "top": 8185,
+        "left": 169
+      },
+      "style": {
+        "color": "#e84396",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0a3e191fce07ba7f313f3691d1a5233ae51f17e9",
+        "title": "e.g. Dysmorphic \"Bathos\"",
+        "trackId": "0noMXFUZq8ahal4dXPe9OQ"
+      },
+      "elementId": "item4178",
+      "href": "https://everynoise.com/engenremap-technicalbrutaldeathmetal.html"
+    },
+    {
+      "genreName": "arkansas metal",
+      "positioning": {
+        "top": 9684,
+        "left": 196
+      },
+      "style": {
+        "color": "#cc5b56",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a556657339c2ed3e4e71eed08c084d34422a2e29",
+        "title": "e.g. Pallbearer \"I Saw the End\"",
+        "trackId": "2SV69wiCCKzoFLDs6NWM5N"
+      },
+      "elementId": "item5487",
+      "href": "https://everynoise.com/engenremap-arkansasmetal.html"
+    }
   ]
 }

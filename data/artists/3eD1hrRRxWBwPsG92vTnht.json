@@ -15,10 +15,62 @@
   },
   "elementId": "item30",
   "href": "https://everynoise.com/artistprofile.html?id=3eD1hrRRxWBwPsG92vTnht",
-  "id": "3eD1hrRRxWBwPsG92vTnht",
+  "spotifyId": "3eD1hrRRxWBwPsG92vTnht",
+  "itunesId": null,
   "genres": [
-    "glitch",
-    "abstract",
-    "finnishexperimental"
+    {
+      "genreName": "glitch",
+      "positioning": {
+        "top": 10664,
+        "left": 646
+      },
+      "style": {
+        "color": "#7f829d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/dce521b6eeb19252ae7c0127956cefc83184d7fa",
+        "title": "e.g. Frank Bretschneider \"A soft throbbing of time\"",
+        "trackId": "1IRR93lVJMvpGYSeGSyIAl"
+      },
+      "elementId": "item1987",
+      "href": "https://everynoise.com/engenremap-glitch.html"
+    },
+    {
+      "genreName": "abstract",
+      "positioning": {
+        "top": 9908,
+        "left": 663
+      },
+      "style": {
+        "color": "#7a88b3",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f0063fa63d78324e26636a2d8e75e4469299488c",
+        "title": "e.g. Squarepusher \"Beep Street\"",
+        "trackId": "6jqs2IgCLtSWwdip7QbUTp"
+      },
+      "elementId": "item2362",
+      "href": "https://everynoise.com/engenremap-abstract.html"
+    },
+    {
+      "genreName": "finnish experimental",
+      "positioning": {
+        "top": 11343,
+        "left": 588
+      },
+      "style": {
+        "color": "#6f93b1",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e20612d25e702760c2243d3e5bc7665a98b2b17c",
+        "title": "e.g. Pan Sonic \"Lähetys / Transmission - Mixed\"",
+        "trackId": "2bsjrsR0x8wYdv65fmiLsy"
+      },
+      "elementId": "item5310",
+      "href": "https://everynoise.com/engenremap-finnishexperimental.html"
+    }
   ]
 }

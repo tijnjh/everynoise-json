@@ -15,9 +15,44 @@
   },
   "elementId": "item17",
   "href": "https://everynoise.com/artistprofile.html?id=16I4mArXWmesDxxkVtCZRn",
-  "id": "16I4mArXWmesDxxkVtCZRn",
+  "spotifyId": "16I4mArXWmesDxxkVtCZRn",
+  "itunesId": null,
   "genres": [
-    "newbeat",
-    "dortmundindie"
+    {
+      "genreName": "new beat",
+      "positioning": {
+        "top": 2194,
+        "left": 883
+      },
+      "style": {
+        "color": "#c2746d",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/30e05d5adcbfd1ce27cc8c7ca5d27d572a79b5d5",
+        "title": "e.g. A Split Second \"Flesh\"",
+        "trackId": "2s0lndhJ7f1Sg1oChArGmD"
+      },
+      "elementId": "item1462",
+      "href": "https://everynoise.com/engenremap-newbeat.html"
+    },
+    {
+      "genreName": "dortmund indie",
+      "positioning": {
+        "top": 4964,
+        "left": 501
+      },
+      "style": {
+        "color": "#bd7422",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/daf48e13178afc02390c0e0d922dad41dc90301a",
+        "title": "e.g. Phillip Boa And The Voodooclub \"Bay Rum\"",
+        "trackId": "2fR3nc9Uo7pqeGzZpCfPIf"
+      },
+      "elementId": "item5292",
+      "href": "https://everynoise.com/engenremap-dortmundindie.html"
+    }
   ]
 }

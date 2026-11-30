@@ -15,9 +15,44 @@
   },
   "elementId": "item160",
   "href": "https://everynoise.com/artistprofile.html?id=4UMwkNoeeM0z06OaDFaIZx",
-  "id": "4UMwkNoeeM0z06OaDFaIZx",
+  "spotifyId": "4UMwkNoeeM0z06OaDFaIZx",
+  "itunesId": null,
   "genres": [
-    "muziekvoorkinderen",
-    "christelijk"
+    {
+      "genreName": "muziek voor kinderen",
+      "positioning": {
+        "top": 12587,
+        "left": 1043
+      },
+      "style": {
+        "color": "#749120",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d5e0c08a20feba3482fdd7b0bc947d6e48961002",
+        "title": "e.g. De Gouden Nachtegaaltjes \"M'n Opa\"",
+        "trackId": "2fHJaKocnL2cSLOKdJ2tW4"
+      },
+      "elementId": "item990",
+      "href": "https://everynoise.com/engenremap-muziekvoorkinderen.html"
+    },
+    {
+      "genreName": "christelijk",
+      "positioning": {
+        "top": 14080,
+        "left": 412
+      },
+      "style": {
+        "color": "#5f9843",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a5206ef840028a40c0b45dbe073ea9392445cddb",
+        "title": "e.g. Elise Mannah \"Op U Alleen, Mijn Licht, Mijn Kracht\"",
+        "trackId": "2NNqaepbO8Yb506Cnl3xt7"
+      },
+      "elementId": "item2183",
+      "href": "https://everynoise.com/engenremap-christelijk.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item41",
   "href": "https://everynoise.com/artistprofile.html?id=3chQixmxhv9UmwQc8aBApA",
-  "id": "3chQixmxhv9UmwQc8aBApA",
+  "spotifyId": "3chQixmxhv9UmwQc8aBApA",
+  "itunesId": null,
   "genres": [
-    "lofistudy",
-    "lofibeats"
+    {
+      "genreName": "lo-fi study",
+      "positioning": {
+        "top": 11717,
+        "left": 921
+      },
+      "style": {
+        "color": "#56a6cb",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5aa666ed1ef2e775957c6c2c4d2d5fca13d20968",
+        "title": "e.g. Claudia Lessing \"El Tiempo Corre\"",
+        "trackId": "1L2QXvcjvrnXeEW6Lx15Yp"
+      },
+      "elementId": "item376",
+      "href": "https://everynoise.com/engenremap-lofistudy.html"
+    },
+    {
+      "genreName": "lo-fi beats",
+      "positioning": {
+        "top": 13442,
+        "left": 1023
+      },
+      "style": {
+        "color": "#5a99ac",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b342b90b694ad3f312cb127c3890ddd00f432fcc",
+        "title": "e.g. eiji \"Ocean Drive\"",
+        "trackId": "1Ky2FrFTzEmoi8zg1B4Vjg"
+      },
+      "elementId": "item393",
+      "href": "https://everynoise.com/engenremap-lofibeats.html"
+    }
   ]
 }

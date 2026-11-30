@@ -15,9 +15,44 @@
   },
   "elementId": "item12",
   "href": "https://everynoise.com/artistprofile.html?id=49B28qQNcHP8DaNoCDIg0N",
-  "id": "49B28qQNcHP8DaNoCDIg0N",
+  "spotifyId": "49B28qQNcHP8DaNoCDIg0N",
+  "itunesId": 1161627775,
   "genres": [
-    "rockinopposition",
-    "frenchexperimentalrock"
+    {
+      "genreName": "rock in opposition",
+      "positioning": {
+        "top": 14131,
+        "left": 486
+      },
+      "style": {
+        "color": "#808068",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e46064428ad755065a0b767ff22c7f8c9ee92c36",
+        "title": "e.g. Univers Zero \"L'étrange mixture du docteur Schwartz\"",
+        "trackId": "2rhSNd1egB4elissvBVSrq"
+      },
+      "elementId": "item5802",
+      "href": "https://everynoise.com/engenremap-rockinopposition.html"
+    },
+    {
+      "genreName": "french experimental rock",
+      "positioning": {
+        "top": 12326,
+        "left": 486
+      },
+      "style": {
+        "color": "#9b7d69",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9cfb7a775ac1d963524ea77068d74ae723ab684c",
+        "title": "e.g. Diabologum \"365 jours ouvrables\"",
+        "trackId": "6fTpKaifOtbqIG1mKQQLbQ"
+      },
+      "elementId": "item5823",
+      "href": "https://everynoise.com/engenremap-frenchexperimentalrock.html"
+    }
   ]
 }

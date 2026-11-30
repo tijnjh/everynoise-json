@@ -15,9 +15,44 @@
   },
   "elementId": "item88",
   "href": "https://everynoise.com/artistprofile.html?id=7iewfCTmoH3ze5qYiN5L07",
-  "id": "7iewfCTmoH3ze5qYiN5L07",
+  "spotifyId": "7iewfCTmoH3ze5qYiN5L07",
+  "itunesId": null,
   "genres": [
-    "arrocha",
-    "ravefunk"
+    {
+      "genreName": "arrocha",
+      "positioning": {
+        "top": 8462,
+        "left": 961
+      },
+      "style": {
+        "color": "#bb8d00",
+        "fontSize": "116%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/125d70024c88bb1bf45666f6396dc21a181c416e",
+        "title": "e.g. Israel & Rodolffo \"Seu Brilho Sumiu - Ao Vivo\"",
+        "trackId": "3PH1nUysW7ybo3Yu8sqlPN"
+      },
+      "elementId": "item50",
+      "href": "https://everynoise.com/engenremap-arrocha.html"
+    },
+    {
+      "genreName": "rave funk",
+      "positioning": {
+        "top": 6941,
+        "left": 1337
+      },
+      "style": {
+        "color": "#b3800c",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/26b32ea9d0e1b43be5dc9a5c5473fb9f09c3344b",
+        "title": "e.g. DJ DN \"Só Tapão Nervoso Vs Toma Catucada Violenta\"",
+        "trackId": "2BEGTomoM88uGMOzRmZirl"
+      },
+      "elementId": "item913",
+      "href": "https://everynoise.com/engenremap-ravefunk.html"
+    }
   ]
 }

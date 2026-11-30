@@ -15,9 +15,44 @@
   },
   "elementId": "item74",
   "href": "https://everynoise.com/artistprofile.html?id=7x5qwQc4SSvYXv4zwxZQIB",
-  "id": "7x5qwQc4SSvYXv4zwxZQIB",
+  "spotifyId": "7x5qwQc4SSvYXv4zwxZQIB",
+  "itunesId": null,
   "genres": [
-    "cybermetal",
-    "industrialblackmetal"
+    {
+      "genreName": "cyber metal",
+      "positioning": {
+        "top": 2878,
+        "left": 216
+      },
+      "style": {
+        "color": "#e75747",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d7ac1613356dd328bfb551a086b10108ec8b58c1",
+        "title": "e.g. Sybreed \"Doomsday Party\"",
+        "trackId": "6VvmZqYbfJlO9RhKt3KfTF"
+      },
+      "elementId": "item3329",
+      "href": "https://everynoise.com/engenremap-cybermetal.html"
+    },
+    {
+      "genreName": "industrial black metal",
+      "positioning": {
+        "top": 6517,
+        "left": 133
+      },
+      "style": {
+        "color": "#d34582",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ac46055589ed767cf30cffd560f2bd5d46b27f60",
+        "title": "e.g. Dødheimsgard \"Tankespinnerens Smerte\"",
+        "trackId": "30MySJq9LgkwyqOuMVCyvR"
+      },
+      "elementId": "item4981",
+      "href": "https://everynoise.com/engenremap-industrialblackmetal.html"
+    }
   ]
 }

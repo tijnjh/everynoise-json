@@ -15,9 +15,44 @@
   },
   "elementId": "item54",
   "href": "https://everynoise.com/artistprofile.html?id=5IHkB1o1qNXwLPe55WWTEH",
-  "id": "5IHkB1o1qNXwLPe55WWTEH",
+  "spotifyId": "5IHkB1o1qNXwLPe55WWTEH",
+  "itunesId": null,
   "genres": [
-    "swedishmetal",
-    "swedishhardrock"
+    {
+      "genreName": "swedish metal",
+      "positioning": {
+        "top": 7891,
+        "left": 156
+      },
+      "style": {
+        "color": "#d9515e",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b50626139688fb2d89577134403b88f96607c41d",
+        "title": "e.g. Necrophobic \"Black Moon Rising\"",
+        "trackId": "07joZaONeftWMUyrXi7F7a"
+      },
+      "elementId": "item731",
+      "href": "https://everynoise.com/engenremap-swedishmetal.html"
+    },
+    {
+      "genreName": "swedish hard rock",
+      "positioning": {
+        "top": 6394,
+        "left": 234
+      },
+      "style": {
+        "color": "#d95d1d",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/21ad4b125847294ef24a1a53445a668c89e63410",
+        "title": "e.g. Pretty Wild \"Meant for Trouble\"",
+        "trackId": "5oQWCllafSb5ujg2ocHQZZ"
+      },
+      "elementId": "item1479",
+      "href": "https://everynoise.com/engenremap-swedishhardrock.html"
+    }
   ]
 }

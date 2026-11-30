@@ -15,10 +15,62 @@
   },
   "elementId": "item150",
   "href": "https://everynoise.com/artistprofile.html?id=1avAVvUyTYVWjXOZzCGND4",
-  "id": "1avAVvUyTYVWjXOZzCGND4",
+  "spotifyId": "1avAVvUyTYVWjXOZzCGND4",
+  "itunesId": null,
   "genres": [
-    "stonermetal",
-    "norwegianmetal",
-    "norwegiandoommetal"
+    {
+      "genreName": "stoner metal",
+      "positioning": {
+        "top": 11173,
+        "left": 234
+      },
+      "style": {
+        "color": "#c36963",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6e603f4447af04fd67c4bd91a72ab39118f8f2fb",
+        "title": "e.g. Goatsnake \"Innocent\"",
+        "trackId": "3fzDxRXvN39hxFyGosiUiT"
+      },
+      "elementId": "item859",
+      "href": "https://everynoise.com/engenremap-stonermetal.html"
+    },
+    {
+      "genreName": "norwegian metal",
+      "positioning": {
+        "top": 9206,
+        "left": 108
+      },
+      "style": {
+        "color": "#d24e68",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/50bc43cf873d384592b6cfb40ba7b367611d4355",
+        "title": "e.g. Kampfar \"Urkraft\"",
+        "trackId": "43RLF0GrpxKwXwGTg3u5ad"
+      },
+      "elementId": "item1994",
+      "href": "https://everynoise.com/engenremap-norwegianmetal.html"
+    },
+    {
+      "genreName": "norwegian doom metal",
+      "positioning": {
+        "top": 10269,
+        "left": 192
+      },
+      "style": {
+        "color": "#b2745b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/492691eaccc7d44f4c737c279c4a321e8c4f69a3",
+        "title": "e.g. Dunbarrow \"The Wanderer\"",
+        "trackId": "3WcICqDYH1yrsOg8lMJAc7"
+      },
+      "elementId": "item4802",
+      "href": "https://everynoise.com/engenremap-norwegiandoommetal.html"
+    }
   ]
 }

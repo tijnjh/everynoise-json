@@ -15,9 +15,44 @@
   },
   "elementId": "item84",
   "href": "https://everynoise.com/artistprofile.html?id=5CNgBVZXUEEGqyzgjUAgDj",
-  "id": "5CNgBVZXUEEGqyzgjUAgDj",
+  "spotifyId": "5CNgBVZXUEEGqyzgjUAgDj",
+  "itunesId": null,
   "genres": [
-    "finnishhiphop",
-    "suomirock"
+    {
+      "genreName": "finnish hip hop",
+      "positioning": {
+        "top": 5935,
+        "left": 1021
+      },
+      "style": {
+        "color": "#af8408",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a6fd31894c8c2fef07afb03b64c72629de438902",
+        "title": "e.g. Heikki Kuula \"Kaksi karamellia\"",
+        "trackId": "3ets2aXsDgNkbZFz8EnplX"
+      },
+      "elementId": "item685",
+      "href": "https://everynoise.com/engenremap-finnishhiphop.html"
+    },
+    {
+      "genreName": "suomi rock",
+      "positioning": {
+        "top": 8934,
+        "left": 599
+      },
+      "style": {
+        "color": "#a97e10",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cbdf284169459662d42bdb6a244dcaed53fe7029",
+        "title": "e.g. Ismo Alanko \"Taiteilijaelämää\"",
+        "trackId": "5Jrw5bbvh56dZVDwQGs23d"
+      },
+      "elementId": "item940",
+      "href": "https://everynoise.com/engenremap-suomirock.html"
+    }
   ]
 }

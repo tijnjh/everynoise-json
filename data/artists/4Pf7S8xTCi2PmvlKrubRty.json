@@ -15,9 +15,44 @@
   },
   "elementId": "item96",
   "href": "https://everynoise.com/artistprofile.html?id=4Pf7S8xTCi2PmvlKrubRty",
-  "id": "4Pf7S8xTCi2PmvlKrubRty",
+  "spotifyId": "4Pf7S8xTCi2PmvlKrubRty",
+  "itunesId": null,
   "genres": [
-    "chineseindie",
-    "hongkongindie"
+    {
+      "genreName": "chinese indie",
+      "positioning": {
+        "top": 10907,
+        "left": 530
+      },
+      "style": {
+        "color": "#84901a",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/351018fa875b16cc7a377726c753c60fb53b73fa",
+        "title": "e.g. 黃小楨 \"just like you\"",
+        "trackId": "41Rk18JqD8CbBcWM8VH0kk"
+      },
+      "elementId": "item1608",
+      "href": "https://everynoise.com/engenremap-chineseindie.html"
+    },
+    {
+      "genreName": "hong kong indie",
+      "positioning": {
+        "top": 10170,
+        "left": 556
+      },
+      "style": {
+        "color": "#8d8a20",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/654e858d535ede873ecfd194d9b585a9fbad6d4c",
+        "title": "e.g. The Hertz \"末日快車\"",
+        "trackId": "2WTRgaLFAuv8yNJYXV5FYN"
+      },
+      "elementId": "item2372",
+      "href": "https://everynoise.com/engenremap-hongkongindie.html"
+    }
   ]
 }

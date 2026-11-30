@@ -15,9 +15,44 @@
   },
   "elementId": "item101",
   "href": "https://everynoise.com/artistprofile.html?id=6y7nw9hM8VY8CQWQPd9581",
-  "id": "6y7nw9hM8VY8CQWQPd9581",
+  "spotifyId": "6y7nw9hM8VY8CQWQPd9581",
+  "itunesId": null,
   "genres": [
-    "japanesealternativerock",
-    "japaneseindiefolk"
+    {
+      "genreName": "japanese alternative rock",
+      "positioning": {
+        "top": 6419,
+        "left": 441
+      },
+      "style": {
+        "color": "#bb751a",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6c43ee7110819f76113513a3042b045b852e6127",
+        "title": "e.g. SUNNY CAR WASH \"キルミー\"",
+        "trackId": "47YvNiZ5V1aLycRz7FrFrj"
+      },
+      "elementId": "item710",
+      "href": "https://everynoise.com/engenremap-japanesealternativerock.html"
+    },
+    {
+      "genreName": "japanese indie folk",
+      "positioning": {
+        "top": 14761,
+        "left": 633
+      },
+      "style": {
+        "color": "#6c9733",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f7679035a7dfb61713c8a939d1ed4ce596e02cd1",
+        "title": "e.g. 冬にわかれて \"揺れる\"",
+        "trackId": "6Qrv1J7o7k6KVufrehH9RY"
+      },
+      "elementId": "item3496",
+      "href": "https://everynoise.com/engenremap-japaneseindiefolk.html"
+    }
   ]
 }

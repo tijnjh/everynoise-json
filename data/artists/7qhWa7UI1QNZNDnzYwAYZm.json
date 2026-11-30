@@ -15,9 +15,44 @@
   },
   "elementId": "item36",
   "href": "https://everynoise.com/artistprofile.html?id=7qhWa7UI1QNZNDnzYwAYZm",
-  "id": "7qhWa7UI1QNZNDnzYwAYZm",
+  "spotifyId": "7qhWa7UI1QNZNDnzYwAYZm",
+  "itunesId": null,
   "genres": [
-    "australianindie",
-    "vaporsoul"
+    {
+      "genreName": "australian indie",
+      "positioning": {
+        "top": 7335,
+        "left": 533
+      },
+      "style": {
+        "color": "#a6851b",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2a7e3619d9d59d98b4d3fa4103a2db4ce69946fe",
+        "title": "e.g. San Cisco \"Awkward - EP Version\"",
+        "trackId": "6Zkl0z6XpRKOASu1KkvS0l"
+      },
+      "elementId": "item545",
+      "href": "https://everynoise.com/engenremap-australianindie.html"
+    },
+    {
+      "genreName": "vapor soul",
+      "positioning": {
+        "top": 6556,
+        "left": 772
+      },
+      "style": {
+        "color": "#94932d",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/51a944a14aee64518a511c8aa5f3fc26eb706dad",
+        "title": "e.g. mAsis \"Make Me Higher\"",
+        "trackId": "3E26vTRQEnQ02cnPEJpOJ1"
+      },
+      "elementId": "item874",
+      "href": "https://everynoise.com/engenremap-vaporsoul.html"
+    }
   ]
 }

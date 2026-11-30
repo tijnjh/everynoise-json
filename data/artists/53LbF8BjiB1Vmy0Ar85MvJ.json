@@ -15,9 +15,44 @@
   },
   "elementId": "item124",
   "href": "https://everynoise.com/artistprofile.html?id=53LbF8BjiB1Vmy0Ar85MvJ",
-  "id": "53LbF8BjiB1Vmy0Ar85MvJ",
+  "spotifyId": "53LbF8BjiB1Vmy0Ar85MvJ",
+  "itunesId": null,
   "genres": [
-    "germanmetal",
-    "symphonicpowermetal"
+    {
+      "genreName": "german metal",
+      "positioning": {
+        "top": 5890,
+        "left": 249
+      },
+      "style": {
+        "color": "#d95926",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f6857a2ec6f8e6d5950c8a93e956b04cc653e6a2",
+        "title": "e.g. Iron Savior \"Heavy Metal Never Dies\"",
+        "trackId": "4mJmi9z3o1B6k2vry39Ufh"
+      },
+      "elementId": "item397",
+      "href": "https://everynoise.com/engenremap-germanmetal.html"
+    },
+    {
+      "genreName": "symphonic power metal",
+      "positioning": {
+        "top": 4413,
+        "left": 185
+      },
+      "style": {
+        "color": "#d86219",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a8a6c6c19ced2727ec425a04d3fc1eaeb0c9ee39",
+        "title": "e.g. Thornbridge \"Theatrical Masterpiece\"",
+        "trackId": "6l1Ijsf6clOeSAcmtqrmqn"
+      },
+      "elementId": "item2323",
+      "href": "https://everynoise.com/engenremap-symphonicpowermetal.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item322",
   "href": "https://everynoise.com/artistprofile.html?id=0yOQXemDZA6UEBoIwUCDVq",
-  "id": "0yOQXemDZA6UEBoIwUCDVq",
+  "spotifyId": "0yOQXemDZA6UEBoIwUCDVq",
+  "itunesId": null,
   "genres": [
-    "otacore",
-    "vocaloid"
+    {
+      "genreName": "otacore",
+      "positioning": {
+        "top": 7261,
+        "left": 607
+      },
+      "style": {
+        "color": "#a48251",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/68f4a36446bd960ce5460109650ba4990d4e9dee",
+        "title": "e.g. PegasYs \"Hinterland (Rabbit Hole)\"",
+        "trackId": "1tNeldRcnAZt6oQnXju0qA"
+      },
+      "elementId": "item229",
+      "href": "https://everynoise.com/engenremap-otacore.html"
+    },
+    {
+      "genreName": "vocaloid",
+      "positioning": {
+        "top": 3127,
+        "left": 510
+      },
+      "style": {
+        "color": "#ce761d",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6a64fa22f4b15d17fea53c0e1e931e43ea3302fe",
+        "title": "e.g. UtataP \"こちら、幸福安心委員会です。\"",
+        "trackId": "3yphjYSP0G3gvCPQnuEDXu"
+      },
+      "elementId": "item541",
+      "href": "https://everynoise.com/engenremap-vocaloid.html"
+    }
   ]
 }

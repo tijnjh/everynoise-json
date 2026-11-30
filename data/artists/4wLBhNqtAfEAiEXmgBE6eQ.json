@@ -15,9 +15,44 @@
   },
   "elementId": "item206",
   "href": "https://everynoise.com/artistprofile.html?id=4wLBhNqtAfEAiEXmgBE6eQ",
-  "id": "4wLBhNqtAfEAiEXmgBE6eQ",
+  "spotifyId": "4wLBhNqtAfEAiEXmgBE6eQ",
+  "itunesId": null,
   "genres": [
-    "classicalcello",
-    "koreanclassicalperformance"
+    {
+      "genreName": "classical cello",
+      "positioning": {
+        "top": 21864,
+        "left": 302
+      },
+      "style": {
+        "color": "#21a5b4",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bb2870e03e47d9c75aa4893bab4237f84ed79d37",
+        "title": "e.g. Lynn Harrell \"Orfeo ed Euridice, Wq. 30 / Act 2: Dance of the Blessed Spirits (Melody in B minor)\"",
+        "trackId": "1xKqK9hrIRN0rnHbRfmbv5"
+      },
+      "elementId": "item3757",
+      "href": "https://everynoise.com/engenremap-classicalcello.html"
+    },
+    {
+      "genreName": "korean classical performance",
+      "positioning": {
+        "top": 21340,
+        "left": 344
+      },
+      "style": {
+        "color": "#2ca4a1",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/52c7d1530837026d66b4727df34449ec9b94a9dc",
+        "title": "e.g. Kyung Wha Chung \"Vivaldi: The Four Seasons, Violin Concerto in G Minor, Op. 8 No. 2, RV 315 \"Summer\": III. Presto\"",
+        "trackId": "4wgS4pen0Kej9PafGhUhMJ"
+      },
+      "elementId": "item5680",
+      "href": "https://everynoise.com/engenremap-koreanclassicalperformance.html"
+    }
   ]
 }

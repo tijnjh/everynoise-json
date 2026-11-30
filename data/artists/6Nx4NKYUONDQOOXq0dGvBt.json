@@ -15,9 +15,44 @@
   },
   "elementId": "item92",
   "href": "https://everynoise.com/artistprofile.html?id=6Nx4NKYUONDQOOXq0dGvBt",
-  "id": "6Nx4NKYUONDQOOXq0dGvBt",
+  "spotifyId": "6Nx4NKYUONDQOOXq0dGvBt",
+  "itunesId": 79818050,
   "genres": [
-    "laboratorio",
-    "hurdygurdy"
+    {
+      "genreName": "laboratorio",
+      "positioning": {
+        "top": 18206,
+        "left": 437
+      },
+      "style": {
+        "color": "#4b8f86",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/40536d269299fb7020fcd01b7fad8f4774448676",
+        "title": "e.g. Pauline Oliveros \"Sound Patterns\"",
+        "trackId": "4A7U5MG1gtnEciBG9MxNP5"
+      },
+      "elementId": "item1714",
+      "href": "https://everynoise.com/engenremap-laboratorio.html"
+    },
+    {
+      "genreName": "hurdy-gurdy",
+      "positioning": {
+        "top": 9884,
+        "left": 350
+      },
+      "style": {
+        "color": "#a97936",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f790c20f998ee11d4b6e5a3a9daf4d0abdebce10",
+        "title": "e.g. Faun \"Tanz mit mir\"",
+        "trackId": "3zodQoSA9p2jwSlFrYkzHF"
+      },
+      "elementId": "item2068",
+      "href": "https://everynoise.com/engenremap-hurdygurdy.html"
+    }
   ]
 }

@@ -15,10 +15,62 @@
   },
   "elementId": "item18",
   "href": "https://everynoise.com/artistprofile.html?id=3YeRGjR8sa1PHjTUMjqsQg",
-  "id": "3YeRGjR8sa1PHjTUMjqsQg",
+  "spotifyId": "3YeRGjR8sa1PHjTUMjqsQg",
+  "itunesId": 210764,
   "genres": [
-    "cowboywestern",
-    "westernswing",
-    "traditionalcountry"
+    {
+      "genreName": "cowboy western",
+      "positioning": {
+        "top": 17241,
+        "left": 860
+      },
+      "style": {
+        "color": "#5c8f0f",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d6049c0a06d4853a6c7c863c0a10d5d7c1ce8598",
+        "title": "e.g. Tex Ritter \"Rye Whiskey\"",
+        "trackId": "6qLqK9ThIBanu5f9ZrNAce"
+      },
+      "elementId": "item1697",
+      "href": "https://everynoise.com/engenremap-cowboywestern.html"
+    },
+    {
+      "genreName": "western swing",
+      "positioning": {
+        "top": 17278,
+        "left": 911
+      },
+      "style": {
+        "color": "#5d8f14",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a0122b69f9302121300460ee814cbc6d04878981",
+        "title": "e.g. Bob Wills & His Texas Playboys \"Bubbles In My Beer\"",
+        "trackId": "1F3mSC4XyYA7h7xlo85bjt"
+      },
+      "elementId": "item1939",
+      "href": "https://everynoise.com/engenremap-westernswing.html"
+    },
+    {
+      "genreName": "traditional country",
+      "positioning": {
+        "top": 17926,
+        "left": 901
+      },
+      "style": {
+        "color": "#539411",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e65d9d027f74707829b248443bc657a716b232ef",
+        "title": "e.g. Roy Acuff \"Wabash Cannonball\"",
+        "trackId": "5RKPe1oN9lGayUCKn00fYi"
+      },
+      "elementId": "item1961",
+      "href": "https://everynoise.com/engenremap-traditionalcountry.html"
+    }
   ]
 }

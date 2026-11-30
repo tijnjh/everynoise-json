@@ -15,9 +15,44 @@
   },
   "elementId": "item49",
   "href": "https://everynoise.com/artistprofile.html?id=1ltCBnbvKhD8ArxEvXyGhv",
-  "id": "1ltCBnbvKhD8ArxEvXyGhv",
+  "spotifyId": "1ltCBnbvKhD8ArxEvXyGhv",
+  "itunesId": 129709908,
   "genres": [
-    "sludgecore",
-    "belgianpostrock"
+    {
+      "genreName": "sludgecore",
+      "positioning": {
+        "top": 10831,
+        "left": 95
+      },
+      "style": {
+        "color": "#d24f88",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/51ddd3ba75a2273584d4afe07350e828b0a8c3e3",
+        "title": "e.g. Cult Leader \"to: Achlys\"",
+        "trackId": "4SuMs8JHla5ClmNU8ZIfNV"
+      },
+      "elementId": "item5052",
+      "href": "https://everynoise.com/engenremap-sludgecore.html"
+    },
+    {
+      "genreName": "belgian post-rock",
+      "positioning": {
+        "top": 10724,
+        "left": 327
+      },
+      "style": {
+        "color": "#858fa4",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1edbd30d980f840337bcdce156c7edc83c1056d1",
+        "title": "e.g. MIAVA \"Every Heart Is A Beating Piece Of Shit\"",
+        "trackId": "7mtJeiA4HQiWoTY2OtoxFZ"
+      },
+      "elementId": "item5297",
+      "href": "https://everynoise.com/engenremap-belgianpostrock.html"
+    }
   ]
 }

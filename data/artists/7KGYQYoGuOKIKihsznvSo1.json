@@ -15,9 +15,44 @@
   },
   "elementId": "item68",
   "href": "https://everynoise.com/artistprofile.html?id=7KGYQYoGuOKIKihsznvSo1",
-  "id": "7KGYQYoGuOKIKihsznvSo1",
+  "spotifyId": "7KGYQYoGuOKIKihsznvSo1",
+  "itunesId": null,
   "genres": [
-    "indiesurf",
-    "southafricanpunk"
+    {
+      "genreName": "indie surf",
+      "positioning": {
+        "top": 7002,
+        "left": 366
+      },
+      "style": {
+        "color": "#bf7743",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/90e4e6d4d9d5e3b6cc4e9ca5f63284bb20fd0892",
+        "title": "e.g. Wavves \"Nine Is God\"",
+        "trackId": "5ZGM626be3ItMW4UPjfqdY"
+      },
+      "elementId": "item641",
+      "href": "https://everynoise.com/engenremap-indiesurf.html"
+    },
+    {
+      "genreName": "south african punk",
+      "positioning": {
+        "top": 6049,
+        "left": 724
+      },
+      "style": {
+        "color": "#bb6e29",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1a9f80fa81b7f4ed47fa7b41f04d962fff423bd7",
+        "title": "e.g. Fokofpolisiekar \"Komma\"",
+        "trackId": "5gmJIhLDw9h3FqJ3KD4rdl"
+      },
+      "elementId": "item5338",
+      "href": "https://everynoise.com/engenremap-southafricanpunk.html"
+    }
   ]
 }

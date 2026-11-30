@@ -15,9 +15,44 @@
   },
   "elementId": "item154",
   "href": "https://everynoise.com/artistprofile.html?id=1jbOpkj5Bt01FBJPLaM8BA",
-  "id": "1jbOpkj5Bt01FBJPLaM8BA",
+  "spotifyId": "1jbOpkj5Bt01FBJPLaM8BA",
+  "itunesId": null,
   "genres": [
-    "ukrainianrock",
-    "ukrainianfolk"
+    {
+      "genreName": "ukrainian rock",
+      "positioning": {
+        "top": 6302,
+        "left": 703
+      },
+      "style": {
+        "color": "#a78419",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9ca8bb4df0f3b130482e825fd23cd84e6f2f5b9a",
+        "title": "e.g. Motor'Rolla \"Восьмий колір\"",
+        "trackId": "5grohwSCKaYj35Ea8LjpUT"
+      },
+      "elementId": "item1360",
+      "href": "https://everynoise.com/engenremap-ukrainianrock.html"
+    },
+    {
+      "genreName": "ukrainian folk",
+      "positioning": {
+        "top": 8411,
+        "left": 808
+      },
+      "style": {
+        "color": "#a58215",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c366983c635883fb5367b39243b8826688120be7",
+        "title": "e.g. Rushnychok (Рушничок) \"Chaban - Чабан\"",
+        "trackId": "64XoXM1eLetvkNqcYvf4Tx"
+      },
+      "elementId": "item4476",
+      "href": "https://everynoise.com/engenremap-ukrainianfolk.html"
+    }
   ]
 }

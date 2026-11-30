@@ -15,9 +15,44 @@
   },
   "elementId": "item16",
   "href": "https://everynoise.com/artistprofile.html?id=2VdipgeLjyieUlVu1Uea3g",
-  "id": "2VdipgeLjyieUlVu1Uea3g",
+  "spotifyId": "2VdipgeLjyieUlVu1Uea3g",
+  "itunesId": null,
   "genres": [
-    "chinesemetal",
-    "chinesepunk"
+    {
+      "genreName": "chinese metal",
+      "positioning": {
+        "top": 5063,
+        "left": 287
+      },
+      "style": {
+        "color": "#c8695c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/38a3538a05ec8f832f9aadf25b9ba69bff7883cf",
+        "title": "e.g. 雪沉乐队 \"乌木\"",
+        "trackId": "6JzcLZCj5TVmRgTKWZwY4l"
+      },
+      "elementId": "item5416",
+      "href": "https://everynoise.com/engenremap-chinesemetal.html"
+    },
+    {
+      "genreName": "chinese punk",
+      "positioning": {
+        "top": 6780,
+        "left": 414
+      },
+      "style": {
+        "color": "#d3601c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/87738d95c2b0de3733aa4508bc3ec2279f208e36",
+        "title": "e.g. Brain Failure \"COMING DOWN TO BEIJING\"",
+        "trackId": "789aHlFkZv8t82EwrNeiiE"
+      },
+      "elementId": "item5811",
+      "href": "https://everynoise.com/engenremap-chinesepunk.html"
+    }
   ]
 }

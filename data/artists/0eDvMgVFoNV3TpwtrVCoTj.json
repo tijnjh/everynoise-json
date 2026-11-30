@@ -15,9 +15,44 @@
   },
   "elementId": "item28",
   "href": "https://everynoise.com/artistprofile.html?id=0eDvMgVFoNV3TpwtrVCoTj",
-  "id": "0eDvMgVFoNV3TpwtrVCoTj",
+  "spotifyId": "0eDvMgVFoNV3TpwtrVCoTj",
+  "itunesId": 1450601383,
   "genres": [
-    "rap",
-    "brooklyndrill"
+    {
+      "genreName": "rap",
+      "positioning": {
+        "top": 5866,
+        "left": 1068
+      },
+      "style": {
+        "color": "#a78a03",
+        "fontSize": "144%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6a8b8a604866070283a65bc021cb51330555e9c7",
+        "title": "e.g. Gucci Mane \"Wake Up in the Sky\"",
+        "trackId": "2G1tXoGBaEMJ7FKGnkf6ud"
+      },
+      "elementId": "item2",
+      "href": "https://everynoise.com/engenremap-rap.html"
+    },
+    {
+      "genreName": "brooklyn drill",
+      "positioning": {
+        "top": 8076,
+        "left": 1130
+      },
+      "style": {
+        "color": "#a28d05",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/706f70ffcadb018b2f45707ffc33b1df2702571c",
+        "title": "e.g. Leeky G Bando \"Black Panther\"",
+        "trackId": "3bQ94i2VQNwRNpsP4jaEe6"
+      },
+      "elementId": "item270",
+      "href": "https://everynoise.com/engenremap-brooklyndrill.html"
+    }
   ]
 }

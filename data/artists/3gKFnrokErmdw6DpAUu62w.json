@@ -15,9 +15,44 @@
   },
   "elementId": "item28",
   "href": "https://everynoise.com/artistprofile.html?id=3gKFnrokErmdw6DpAUu62w",
-  "id": "3gKFnrokErmdw6DpAUu62w",
+  "spotifyId": "3gKFnrokErmdw6DpAUu62w",
+  "itunesId": null,
   "genres": [
-    "sarod",
-    "shehnai"
+    {
+      "genreName": "sarod",
+      "positioning": {
+        "top": 19375,
+        "left": 837
+      },
+      "style": {
+        "color": "#728d9a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/629588f0ac3e6bf15e935d73662d6a8160d46bcf",
+        "title": "e.g. Alam Khan \"Zilla Kafi\"",
+        "trackId": "7AXJAMNvxKlnighNeFlhBq"
+      },
+      "elementId": "item5315",
+      "href": "https://everynoise.com/engenremap-sarod.html"
+    },
+    {
+      "genreName": "shehnai",
+      "positioning": {
+        "top": 18907,
+        "left": 512
+      },
+      "style": {
+        "color": "#8b7e9e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8b0a1977909925fe6dfcb01459f37522bc6e2005",
+        "title": "e.g. Bismillah Khan \"Mangal Dhun\"",
+        "trackId": "4F63B9uYPog4ozpfoeV0ix"
+      },
+      "elementId": "item5844",
+      "href": "https://everynoise.com/engenremap-shehnai.html"
+    }
   ]
 }

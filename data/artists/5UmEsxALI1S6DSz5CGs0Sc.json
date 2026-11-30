@@ -15,9 +15,44 @@
   },
   "elementId": "item59",
   "href": "https://everynoise.com/artistprofile.html?id=5UmEsxALI1S6DSz5CGs0Sc",
-  "id": "5UmEsxALI1S6DSz5CGs0Sc",
+  "spotifyId": "5UmEsxALI1S6DSz5CGs0Sc",
+  "itunesId": null,
   "genres": [
-    "russianpop",
-    "russianaltpop"
+    {
+      "genreName": "russian pop",
+      "positioning": {
+        "top": 3632,
+        "left": 847
+      },
+      "style": {
+        "color": "#ba8308",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e9e94096a21faab92eab886e8b06dda16aed694e",
+        "title": "e.g. Elena Temnikova \"Импульсы города\"",
+        "trackId": "62nHtpBeYC0LVKLGkq1UyK"
+      },
+      "elementId": "item433",
+      "href": "https://everynoise.com/engenremap-russianpop.html"
+    },
+    {
+      "genreName": "russian alt pop",
+      "positioning": {
+        "top": 6843,
+        "left": 799
+      },
+      "style": {
+        "color": "#9b8d1c",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/417eeb0d6abbd1b2b8c6c4e8f86a2fd6cdfc4b9f",
+        "title": "e.g. Siuzanna \"На границе\"",
+        "trackId": "6yTVRw87aaNHc88rPKQyoo"
+      },
+      "elementId": "item799",
+      "href": "https://everynoise.com/engenremap-russianaltpop.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item44",
   "href": "https://everynoise.com/artistprofile.html?id=7Jfor6Kn416bIaffLWodxx",
-  "id": "7Jfor6Kn416bIaffLWodxx",
+  "spotifyId": "7Jfor6Kn416bIaffLWodxx",
+  "itunesId": null,
   "genres": [
-    "medieval",
-    "musicaantigua"
+    {
+      "genreName": "medieval",
+      "positioning": {
+        "top": 21316,
+        "left": 306
+      },
+      "style": {
+        "color": "#21a64f",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/387189fbcffa8104beff8e5f3f47c0543285be41",
+        "title": "e.g. Guillaume de Machaut \"Douce dame jolie\"",
+        "trackId": "16EFosNh2wJGWP6KotAsK8"
+      },
+      "elementId": "item2900",
+      "href": "https://everynoise.com/engenremap-medieval.html"
+    },
+    {
+      "genreName": "musica antigua",
+      "positioning": {
+        "top": 20439,
+        "left": 515
+      },
+      "style": {
+        "color": "#2aa460",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8895875cfdb887fbe3573e3976daeca8fe099f02",
+        "title": "e.g. Jordi Savall \"Mozart : Requiem K. 626 - Lacrimosa\"",
+        "trackId": "3hj6jHDmZfoQdukMi6bWF6"
+      },
+      "elementId": "item4590",
+      "href": "https://everynoise.com/engenremap-musicaantigua.html"
+    }
   ]
 }

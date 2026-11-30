@@ -15,9 +15,44 @@
   },
   "elementId": "item100",
   "href": "https://everynoise.com/artistprofile.html?id=2ncBhrvD34emDwq1uGd1L5",
-  "id": "2ncBhrvD34emDwq1uGd1L5",
+  "spotifyId": "2ncBhrvD34emDwq1uGd1L5",
+  "itunesId": 536589937,
   "genres": [
-    "vaporpop",
-    "danishindiepop"
+    {
+      "genreName": "vapor pop",
+      "positioning": {
+        "top": 6605,
+        "left": 639
+      },
+      "style": {
+        "color": "#969127",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c6b4004311cce47de37c598f53fdad43103fe71d",
+        "title": "e.g. Vaults \"One Last Night\"",
+        "trackId": "157wQAD7Lvxvz3J0R3ixYk"
+      },
+      "elementId": "item1447",
+      "href": "https://everynoise.com/engenremap-vaporpop.html"
+    },
+    {
+      "genreName": "danish indie pop",
+      "positioning": {
+        "top": 11982,
+        "left": 510
+      },
+      "style": {
+        "color": "#80943d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9d3236c10480d4aeee0a6a26b730dbd04079214a",
+        "title": "e.g. Ganger \"Elsker Dig For Evigt\"",
+        "trackId": "0ycWQ3FmjUcSvA8uMiYzR8"
+      },
+      "elementId": "item2788",
+      "href": "https://everynoise.com/engenremap-danishindiepop.html"
+    }
   ]
 }

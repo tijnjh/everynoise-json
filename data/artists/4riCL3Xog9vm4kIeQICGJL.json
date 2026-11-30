@@ -15,11 +15,80 @@
   },
   "elementId": "item89",
   "href": "https://everynoise.com/artistprofile.html?id=4riCL3Xog9vm4kIeQICGJL",
-  "id": "4riCL3Xog9vm4kIeQICGJL",
+  "spotifyId": "4riCL3Xog9vm4kIeQICGJL",
+  "itunesId": null,
   "genres": [
-    "fado",
-    "portugueserock",
-    "musicaportuguesacontemporanea",
-    "musicadeintervencao"
+    {
+      "genreName": "fado",
+      "positioning": {
+        "top": 17797,
+        "left": 726
+      },
+      "style": {
+        "color": "#589e13",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/908d5103de6e77db69c17c0c6112002a1d724fed",
+        "title": "e.g. Maria Da Fé \"Divino Fado\"",
+        "trackId": "5WNZmij2ac5Z6YQu8blvC5"
+      },
+      "elementId": "item1799",
+      "href": "https://everynoise.com/engenremap-fado.html"
+    },
+    {
+      "genreName": "portuguese rock",
+      "positioning": {
+        "top": 10831,
+        "left": 609
+      },
+      "style": {
+        "color": "#948829",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/19c08a489b3c7b2d4772d3fd2efef1fb0e4bfb9a",
+        "title": "e.g. Virgem Suta \"Linhas Cruzadas\"",
+        "trackId": "6njZmuLFs2DVQva2t8lm2K"
+      },
+      "elementId": "item1932",
+      "href": "https://everynoise.com/engenremap-portugueserock.html"
+    },
+    {
+      "genreName": "musica portuguesa contemporanea",
+      "positioning": {
+        "top": 14427,
+        "left": 716
+      },
+      "style": {
+        "color": "#699b1d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3f90e1bac403a31ef4d6433c1efd170bc4b47461",
+        "title": "e.g. Samuel Uria \"É preciso que eu diminua\"",
+        "trackId": "0qp0pu2i48yORGfKI9KbCK"
+      },
+      "elementId": "item3746",
+      "href": "https://everynoise.com/engenremap-musicaportuguesacontemporanea.html"
+    },
+    {
+      "genreName": "musica de intervencao",
+      "positioning": {
+        "top": 16026,
+        "left": 758
+      },
+      "style": {
+        "color": "#69960e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cb904584e28563987841b29050303259b3e85ee0",
+        "title": "e.g. Vitorino \"Queda do império\"",
+        "trackId": "6jnAuVYq24jwNMG9VmtiLn"
+      },
+      "elementId": "item4691",
+      "href": "https://everynoise.com/engenremap-musicadeintervencao.html"
+    }
   ]
 }

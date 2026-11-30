@@ -15,9 +15,44 @@
   },
   "elementId": "item105",
   "href": "https://everynoise.com/artistprofile.html?id=2pYVvgVFUvwXBN6ne7UuCe",
-  "id": "2pYVvgVFUvwXBN6ne7UuCe",
+  "spotifyId": "2pYVvgVFUvwXBN6ne7UuCe",
+  "itunesId": null,
   "genres": [
-    "rocknacional",
-    "synthprog"
+    {
+      "genreName": "rock nacional",
+      "positioning": {
+        "top": 15196,
+        "left": 718
+      },
+      "style": {
+        "color": "#768d2e",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b6d38fbaa3bc9cf9fd33d936e182edc955cb29ef",
+        "title": "e.g. Manal \"Jugo de Tomate\"",
+        "trackId": "0agzpJR3jRbfLKhG5nWxx3"
+      },
+      "elementId": "item1118",
+      "href": "https://everynoise.com/engenremap-rocknacional.html"
+    },
+    {
+      "genreName": "synth prog",
+      "positioning": {
+        "top": 12734,
+        "left": 429
+      },
+      "style": {
+        "color": "#898467",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5f45f241f0b9671a37570002cb65aae7f2e9e69b",
+        "title": "e.g. Neuschwanstein \"Loafer Jack\"",
+        "trackId": "4XLBJiWoGg6BZhQsVAVHRp"
+      },
+      "elementId": "item3486",
+      "href": "https://everynoise.com/engenremap-synthprog.html"
+    }
   ]
 }

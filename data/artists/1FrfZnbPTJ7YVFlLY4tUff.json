@@ -15,9 +15,44 @@
   },
   "elementId": "item83",
   "href": "https://everynoise.com/artistprofile.html?id=1FrfZnbPTJ7YVFlLY4tUff",
-  "id": "1FrfZnbPTJ7YVFlLY4tUff",
+  "spotifyId": "1FrfZnbPTJ7YVFlLY4tUff",
+  "itunesId": null,
   "genres": [
-    "finnishdoommetal",
-    "gothicdoom"
+    {
+      "genreName": "finnish doom metal",
+      "positioning": {
+        "top": 9969,
+        "left": 124
+      },
+      "style": {
+        "color": "#b17470",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c965339fc81b314fa8ab983cbf3e7516300f3442",
+        "title": "e.g. Red Moon Architect \"Dethrone the darkness\"",
+        "trackId": "2WDWSa9NosWxgZaFsys4m5"
+      },
+      "elementId": "item4530",
+      "href": "https://everynoise.com/engenremap-finnishdoommetal.html"
+    },
+    {
+      "genreName": "gothic doom",
+      "positioning": {
+        "top": 8503,
+        "left": 253
+      },
+      "style": {
+        "color": "#ad8064",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/71826cf23dd3086099cf94ad44689bff3e39874a",
+        "title": "e.g. Clouds \"If These Walls Could Speak\"",
+        "trackId": "0FIAHDPSdiyxzNyzeKbmau"
+      },
+      "elementId": "item5325",
+      "href": "https://everynoise.com/engenremap-gothicdoom.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item111",
   "href": "https://everynoise.com/artistprofile.html?id=5548ZKagvv4aAAx5LkhapT",
-  "id": "5548ZKagvv4aAAx5LkhapT",
+  "spotifyId": "5548ZKagvv4aAAx5LkhapT",
+  "itunesId": 278493372,
   "genres": [
-    "minnesotahiphop",
-    "twincitiesindie"
+    {
+      "genreName": "minnesota hip hop",
+      "positioning": {
+        "top": 5756,
+        "left": 1021
+      },
+      "style": {
+        "color": "#ad840f",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c6412638eb7beea9bae2e829ac8b0b41a1ab149c",
+        "title": "e.g. Mike Mictlan \"Prizefight\"",
+        "trackId": "4FHoAoa0eRAewFLNaZLmRP"
+      },
+      "elementId": "item813",
+      "href": "https://everynoise.com/engenremap-minnesotahiphop.html"
+    },
+    {
+      "genreName": "twin cities indie",
+      "positioning": {
+        "top": 9739,
+        "left": 519
+      },
+      "style": {
+        "color": "#a17d22",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b0382fe9c8800b3ad398f370f26ce53283766be5",
+        "title": "e.g. Dan Israel \"Take off Again\"",
+        "trackId": "5zfzaQExc8Z5HwnZ01ZAUn"
+      },
+      "elementId": "item6210",
+      "href": "https://everynoise.com/engenremap-twincitiesindie.html"
+    }
   ]
 }

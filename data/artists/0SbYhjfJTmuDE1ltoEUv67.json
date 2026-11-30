@@ -15,9 +15,44 @@
   },
   "elementId": "item18",
   "href": "https://everynoise.com/artistprofile.html?id=0SbYhjfJTmuDE1ltoEUv67",
-  "id": "0SbYhjfJTmuDE1ltoEUv67",
+  "spotifyId": "0SbYhjfJTmuDE1ltoEUv67",
+  "itunesId": null,
   "genres": [
-    "indierockitaliano",
-    "indieveneto"
+    {
+      "genreName": "indie rock italiano",
+      "positioning": {
+        "top": 7136,
+        "left": 508
+      },
+      "style": {
+        "color": "#b37d33",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/725060abcfaa3aeace9b18b820373eb3803204e0",
+        "title": "e.g. Fine Before You Came \"Capire settembre\"",
+        "trackId": "0wvzyQ7HcNz6ISipO3kNxm"
+      },
+      "elementId": "item526",
+      "href": "https://everynoise.com/engenremap-indierockitaliano.html"
+    },
+    {
+      "genreName": "indie veneto",
+      "positioning": {
+        "top": 6444,
+        "left": 524
+      },
+      "style": {
+        "color": "#b77938",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0144e1f295b5a265c275372a5d19b7cf02d6a9ac",
+        "title": "e.g. Pitura Freska \"Pin Floi\"",
+        "trackId": "6LIPLUPC8VXraKlJi9G5ni"
+      },
+      "elementId": "item4169",
+      "href": "https://everynoise.com/engenremap-indieveneto.html"
+    }
   ]
 }

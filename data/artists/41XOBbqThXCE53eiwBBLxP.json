@@ -15,9 +15,44 @@
   },
   "elementId": "item25",
   "href": "https://everynoise.com/artistprofile.html?id=41XOBbqThXCE53eiwBBLxP",
-  "id": "41XOBbqThXCE53eiwBBLxP",
+  "spotifyId": "41XOBbqThXCE53eiwBBLxP",
+  "itunesId": null,
   "genres": [
-    "africanpercussion",
-    "ghanaiantraditional"
+    {
+      "genreName": "african percussion",
+      "positioning": {
+        "top": 17400,
+        "left": 763
+      },
+      "style": {
+        "color": "#4c9fb2",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/57ca44919433aeb1ac0c0ab58ad1c3c3146d0280",
+        "title": "e.g. Koungbanan Conde Ensemble \"Kassa\"",
+        "trackId": "2TGKSbYXuEqulfA1ENlGnW"
+      },
+      "elementId": "item4438",
+      "href": "https://everynoise.com/engenremap-africanpercussion.html"
+    },
+    {
+      "genreName": "ghanaian traditional",
+      "positioning": {
+        "top": 14227,
+        "left": 1182
+      },
+      "style": {
+        "color": "#877959",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/123ed1cd6af0dbf98d9e3b37ac38a877a96b8ee8",
+        "title": "e.g. Israel Maweta \"Norvi Nye\"",
+        "trackId": "50lJsbYj0SZc5pYwwAVjRA"
+      },
+      "elementId": "item6110",
+      "href": "https://everynoise.com/engenremap-ghanaiantraditional.html"
+    }
   ]
 }

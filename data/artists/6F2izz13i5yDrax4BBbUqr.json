@@ -15,9 +15,44 @@
   },
   "elementId": "item150",
   "href": "https://everynoise.com/artistprofile.html?id=6F2izz13i5yDrax4BBbUqr",
-  "id": "6F2izz13i5yDrax4BBbUqr",
+  "spotifyId": "6F2izz13i5yDrax4BBbUqr",
+  "itunesId": 789686018,
   "genres": [
-    "darkelectro",
-    "oldschoolebm"
+    {
+      "genreName": "dark electro",
+      "positioning": {
+        "top": 1300,
+        "left": 683
+      },
+      "style": {
+        "color": "#d07b55",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/02af8886fa44d9fd1cc6bc4249421fde6b640f07",
+        "title": "e.g. Elektrostaub \"Funeral of Love\"",
+        "trackId": "7GsdW3XxSwzxySkqY5Vj3V"
+      },
+      "elementId": "item4403",
+      "href": "https://everynoise.com/engenremap-darkelectro.html"
+    },
+    {
+      "genreName": "old school ebm",
+      "positioning": {
+        "top": 1417,
+        "left": 1045
+      },
+      "style": {
+        "color": "#d07269",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1f0853c1d455251149340f6584ba3df254d97397",
+        "title": "e.g. Darkmen \"Bodytalk (Sm Mix)\"",
+        "trackId": "4LtARa4qhFmqONHDpCvTHG"
+      },
+      "elementId": "item4913",
+      "href": "https://everynoise.com/engenremap-oldschoolebm.html"
+    }
   ]
 }

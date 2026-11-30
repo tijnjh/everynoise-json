@@ -15,9 +15,44 @@
   },
   "elementId": "item13",
   "href": "https://everynoise.com/artistprofile.html?id=1h9MPFKFUMiWJewgZEeScp",
-  "id": "1h9MPFKFUMiWJewgZEeScp",
+  "spotifyId": "1h9MPFKFUMiWJewgZEeScp",
+  "itunesId": 1349292965,
   "genres": [
-    "pianocover",
-    "japaneseinstrumental"
+    {
+      "genreName": "piano cover",
+      "positioning": {
+        "top": 19492,
+        "left": 724
+      },
+      "style": {
+        "color": "#18b1ea",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8db90e87edbea228ba88d9c33f406e48019a654f",
+        "title": "e.g. Mary Lou Stephens \"I'm Yours\"",
+        "trackId": "2OW93KcFnwdMBvfdDs2ZU1"
+      },
+      "elementId": "item626",
+      "href": "https://everynoise.com/engenremap-pianocover.html"
+    },
+    {
+      "genreName": "japanese instrumental",
+      "positioning": {
+        "top": 16051,
+        "left": 839
+      },
+      "style": {
+        "color": "#43accb",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3019a9e5582b8a248e5c5351baa1c06b9db05725",
+        "title": "e.g. arachang \"Inspirational Japanese Piano\"",
+        "trackId": "6t4lUxK2AQ0AvycEHbO84m"
+      },
+      "elementId": "item1900",
+      "href": "https://everynoise.com/engenremap-japaneseinstrumental.html"
+    }
   ]
 }

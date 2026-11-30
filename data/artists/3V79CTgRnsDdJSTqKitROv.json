@@ -15,12 +15,98 @@
   },
   "elementId": "item23",
   "href": "https://everynoise.com/artistprofile.html?id=3V79CTgRnsDdJSTqKitROv",
-  "id": "3V79CTgRnsDdJSTqKitROv",
+  "spotifyId": "3V79CTgRnsDdJSTqKitROv",
+  "itunesId": 475970248,
   "genres": [
-    "orchestralsoundtrack",
-    "videogamemusic",
-    "japanesevgm",
-    "japaneseclassical",
-    "chiptune"
+    {
+      "genreName": "orchestral soundtrack",
+      "positioning": {
+        "top": 17224,
+        "left": 247
+      },
+      "style": {
+        "color": "#3f9bbd",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e8ec3e571c1898f6959896f0e081d8e4e7108dc7",
+        "title": "e.g. John Powell \"Test Drive - From How To Train Your Dragon Music From The Motion Picture\"",
+        "trackId": "2QTDuJIGKUjR7E2Q6KupIh"
+      },
+      "elementId": "item215",
+      "href": "https://everynoise.com/engenremap-orchestralsoundtrack.html"
+    },
+    {
+      "genreName": "video game music",
+      "positioning": {
+        "top": 12423,
+        "left": 272
+      },
+      "style": {
+        "color": "#5f91c7",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2ee4bde1aba818882e17f66eab4f158b463faaff",
+        "title": "e.g. Inon Zur \"Fallout 4 Main Theme\"",
+        "trackId": "11wKe8bZjcb3npZX6aAcXi"
+      },
+      "elementId": "item410",
+      "href": "https://everynoise.com/engenremap-videogamemusic.html"
+    },
+    {
+      "genreName": "japanese vgm",
+      "positioning": {
+        "top": 11056,
+        "left": 427
+      },
+      "style": {
+        "color": "#788db5",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/efb1f6939f8dca92a8f2f41907b90b497a76591e",
+        "title": "e.g. Masashi Hamauzu \"Blinded By Light\"",
+        "trackId": "0WIAZIziAzAC52iyuZELn1"
+      },
+      "elementId": "item516",
+      "href": "https://everynoise.com/engenremap-japanesevgm.html"
+    },
+    {
+      "genreName": "japanese classical",
+      "positioning": {
+        "top": 18615,
+        "left": 384
+      },
+      "style": {
+        "color": "#379cac",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c51a8678fd6a800a315612c8250bb1ba3658c93b",
+        "title": "e.g. Akira Miyoshi \"吹奏楽のための 《クロス・バイ マーチ》\"",
+        "trackId": "2HwTkrhrya7atYkwhH42Dv"
+      },
+      "elementId": "item1116",
+      "href": "https://everynoise.com/engenremap-japaneseclassical.html"
+    },
+    {
+      "genreName": "chiptune",
+      "positioning": {
+        "top": 4939,
+        "left": 591
+      },
+      "style": {
+        "color": "#a187a9",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a62e5d837fa8c3e3e97d79db47ad8820bfc9e36b",
+        "title": "e.g. Dubmood \"The Scene Is Dead (MASTER BOOT RECORD Remix)\"",
+        "trackId": "4WxmlI6IjRJJYcfRHU25BB"
+      },
+      "elementId": "item1568",
+      "href": "https://everynoise.com/engenremap-chiptune.html"
+    }
   ]
 }

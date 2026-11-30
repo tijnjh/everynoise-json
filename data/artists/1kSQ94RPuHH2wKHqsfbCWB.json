@@ -15,9 +15,44 @@
   },
   "elementId": "item54",
   "href": "https://everynoise.com/artistprofile.html?id=1kSQ94RPuHH2wKHqsfbCWB",
-  "id": "1kSQ94RPuHH2wKHqsfbCWB",
+  "spotifyId": "1kSQ94RPuHH2wKHqsfbCWB",
+  "itunesId": null,
   "genres": [
-    "gruperasinmortales",
-    "huapango"
+    {
+      "genreName": "gruperas inmortales",
+      "positioning": {
+        "top": 12400,
+        "left": 990
+      },
+      "style": {
+        "color": "#a19105",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8662223b1d26db0381a08ea0a63711a431dfbbeb",
+        "title": "e.g. Grupo Pegasso del Pollo Estevan \"Perdona Y Olvida\"",
+        "trackId": "3gnbjinMNNEryQrmeoL3fT"
+      },
+      "elementId": "item236",
+      "href": "https://everynoise.com/engenremap-gruperasinmortales.html"
+    },
+    {
+      "genreName": "huapango",
+      "positioning": {
+        "top": 10894,
+        "left": 1112
+      },
+      "style": {
+        "color": "#af8925",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1f619e2096edf7c033e94358b66dcb9882eda7f7",
+        "title": "e.g. Conjunto Linares \"Los Tecolotes\"",
+        "trackId": "0eatJoJ4OYQes97Dpym5Tk"
+      },
+      "elementId": "item2422",
+      "href": "https://everynoise.com/engenremap-huapango.html"
+    }
   ]
 }

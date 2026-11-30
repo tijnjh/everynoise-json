@@ -15,9 +15,44 @@
   },
   "elementId": "item7",
   "href": "https://everynoise.com/artistprofile.html?id=4PwjDBGzIsGiK0UYpnv802",
-  "id": "4PwjDBGzIsGiK0UYpnv802",
+  "spotifyId": "4PwjDBGzIsGiK0UYpnv802",
+  "itunesId": 265855510,
   "genres": [
-    "concertband",
-    "marchingband"
+    {
+      "genreName": "concert band",
+      "positioning": {
+        "top": 21048,
+        "left": 368
+      },
+      "style": {
+        "color": "#3790ba",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c9c6449eac5260f148e50e06a4adc2c00a237624",
+        "title": "e.g. Samuel R. Hazo \"Arabesque\"",
+        "trackId": "6TpVExgvbQ89BEC7KEOAFh"
+      },
+      "elementId": "item3934",
+      "href": "https://everynoise.com/engenremap-concertband.html"
+    },
+    {
+      "genreName": "marching band",
+      "positioning": {
+        "top": 17224,
+        "left": 609
+      },
+      "style": {
+        "color": "#5d7aac",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/adadd4d8e0f86d656a65087f18acae6f556f488e",
+        "title": "e.g. United States Air Force Band \"The Stars & Stripes Forever: The Stars and Stripes Forever\"",
+        "trackId": "0gofLly4gIXVihch0rrMpk"
+      },
+      "elementId": "item4482",
+      "href": "https://everynoise.com/engenremap-marchingband.html"
+    }
   ]
 }

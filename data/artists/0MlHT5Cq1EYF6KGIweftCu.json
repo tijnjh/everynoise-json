@@ -15,9 +15,44 @@
   },
   "elementId": "item95",
   "href": "https://everynoise.com/artistprofile.html?id=0MlHT5Cq1EYF6KGIweftCu",
-  "id": "0MlHT5Cq1EYF6KGIweftCu",
+  "spotifyId": "0MlHT5Cq1EYF6KGIweftCu",
+  "itunesId": null,
   "genres": [
-    "scottishrock",
-    "scottishindiefolk"
+    {
+      "genreName": "scottish rock",
+      "positioning": {
+        "top": 7878,
+        "left": 406
+      },
+      "style": {
+        "color": "#ae7a25",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4c4e9445462a39692536aa21df72daef1d0a71d4",
+        "title": "e.g. Frightened Rabbit \"The Woodpile\"",
+        "trackId": "5Zt5q2j5OEdcR3HtwxivZQ"
+      },
+      "elementId": "item711",
+      "href": "https://everynoise.com/engenremap-scottishrock.html"
+    },
+    {
+      "genreName": "scottish indie folk",
+      "positioning": {
+        "top": 14525,
+        "left": 427
+      },
+      "style": {
+        "color": "#609d26",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c195eeea35459ef1b3eb0e3b73ebe7bab28794f8",
+        "title": "e.g. Kris Drever \"The Call and the Answer - Remastered\"",
+        "trackId": "3vvF32yh0fW8pikrbzTL9P"
+      },
+      "elementId": "item4858",
+      "href": "https://everynoise.com/engenremap-scottishindiefolk.html"
+    }
   ]
 }

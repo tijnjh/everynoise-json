@@ -15,9 +15,44 @@
   },
   "elementId": "item19",
   "href": "https://everynoise.com/artistprofile.html?id=5CpFtVVsjdSCfz1vKTPTb9",
-  "id": "5CpFtVVsjdSCfz1vKTPTb9",
+  "spotifyId": "5CpFtVVsjdSCfz1vKTPTb9",
+  "itunesId": null,
   "genres": [
-    "kora",
-    "griot"
+    {
+      "genreName": "kora",
+      "positioning": {
+        "top": 16160,
+        "left": 949
+      },
+      "style": {
+        "color": "#71986d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d2c11359c29596b91d3da68d1f1874cca254c801",
+        "title": "e.g. Ablaye Cissoko \"Evolution\"",
+        "trackId": "3l7RB2XC5yQlQtxIGEG9c7"
+      },
+      "elementId": "item3170",
+      "href": "https://everynoise.com/engenremap-kora.html"
+    },
+    {
+      "genreName": "griot",
+      "positioning": {
+        "top": 12227,
+        "left": 1002
+      },
+      "style": {
+        "color": "#9b8a2b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/afe276bf195782c43b93a40f0602dcf4647c6dc9",
+        "title": "e.g. Kassé-Mady Diabaté \"Kiriké\"",
+        "trackId": "5K5TnuDvCWDcbG73DHQ9Ne"
+      },
+      "elementId": "item3368",
+      "href": "https://everynoise.com/engenremap-griot.html"
+    }
   ]
 }

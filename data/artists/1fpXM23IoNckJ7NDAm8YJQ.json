@@ -15,9 +15,44 @@
   },
   "elementId": "item4",
   "href": "https://everynoise.com/artistprofile.html?id=1fpXM23IoNckJ7NDAm8YJQ",
-  "id": "1fpXM23IoNckJ7NDAm8YJQ",
+  "spotifyId": "1fpXM23IoNckJ7NDAm8YJQ",
+  "itunesId": null,
   "genres": [
-    "palmdesertscene",
-    "acousticrock"
+    {
+      "genreName": "palm desert scene",
+      "positioning": {
+        "top": 11031,
+        "left": 358
+      },
+      "style": {
+        "color": "#b96e50",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/52bf257985025b7669a75c8489118718e1d0ce0c",
+        "title": "e.g. Fatso Jetson \"Pleasure Bent\"",
+        "trackId": "4FB7iBhvmiMlujomohiGJ1"
+      },
+      "elementId": "item1193",
+      "href": "https://everynoise.com/engenremap-palmdesertscene.html"
+    },
+    {
+      "genreName": "acoustic rock",
+      "positioning": {
+        "top": 13700,
+        "left": 624
+      },
+      "style": {
+        "color": "#8b8b41",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fd7b36550ae408d09076675fb4e0096d51254706",
+        "title": "e.g. Scorpios \"Lifer\"",
+        "trackId": "0ubdyjIX6nWhNl8IEBGkA0"
+      },
+      "elementId": "item1804",
+      "href": "https://everynoise.com/engenremap-acousticrock.html"
+    }
   ]
 }

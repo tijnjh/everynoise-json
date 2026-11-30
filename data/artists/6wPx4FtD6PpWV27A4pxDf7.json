@@ -15,10 +15,62 @@
   },
   "elementId": "item49",
   "href": "https://everynoise.com/artistprofile.html?id=6wPx4FtD6PpWV27A4pxDf7",
-  "id": "6wPx4FtD6PpWV27A4pxDf7",
+  "spotifyId": "6wPx4FtD6PpWV27A4pxDf7",
+  "itunesId": 1498548461,
   "genres": [
-    "folkblackmetal",
-    "chinesemetal",
-    "chineseblackmetal"
+    {
+      "genreName": "folk black metal",
+      "positioning": {
+        "top": 8515,
+        "left": 115
+      },
+      "style": {
+        "color": "#cb5c70",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f4f8199c4ab56d539c28dea7e80f8493da50de74",
+        "title": "e.g. Myrkgrav \"De To Spellemenn\"",
+        "trackId": "54gvgvMHPrKuIICtBmIT9v"
+      },
+      "elementId": "item4013",
+      "href": "https://everynoise.com/engenremap-folkblackmetal.html"
+    },
+    {
+      "genreName": "chinese metal",
+      "positioning": {
+        "top": 5063,
+        "left": 287
+      },
+      "style": {
+        "color": "#c8695c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/38a3538a05ec8f832f9aadf25b9ba69bff7883cf",
+        "title": "e.g. 雪沉乐队 \"乌木\"",
+        "trackId": "6JzcLZCj5TVmRgTKWZwY4l"
+      },
+      "elementId": "item5416",
+      "href": "https://everynoise.com/engenremap-chinesemetal.html"
+    },
+    {
+      "genreName": "chinese black metal",
+      "positioning": {
+        "top": 8370,
+        "left": 111
+      },
+      "style": {
+        "color": "#c35c8f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a1d1e05b7255902b9b49e4bba33e70df1f813c64",
+        "title": "e.g. Zuriaake \"River Metempsychosis\"",
+        "trackId": "7vtabxcmilhraaD96SjPPB"
+      },
+      "elementId": "item6119",
+      "href": "https://everynoise.com/engenremap-chineseblackmetal.html"
+    }
   ]
 }

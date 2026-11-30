@@ -15,9 +15,44 @@
   },
   "elementId": "item88",
   "href": "https://everynoise.com/artistprofile.html?id=6qZYWZp8N68KGaTTTV8IKu",
-  "id": "6qZYWZp8N68KGaTTTV8IKu",
+  "spotifyId": "6qZYWZp8N68KGaTTTV8IKu",
+  "itunesId": 1397783776,
   "genres": [
-    "slovakpop",
-    "detskepesnicky"
+    {
+      "genreName": "slovak pop",
+      "positioning": {
+        "top": 10288,
+        "left": 633
+      },
+      "style": {
+        "color": "#9c8610",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ae02bb412e8485619925f4b8cce00111d9394d32",
+        "title": "e.g. Jana Kirschner \"Modra\"",
+        "trackId": "6WfhZNzOioBmDUq4xb5kvz"
+      },
+      "elementId": "item2017",
+      "href": "https://everynoise.com/engenremap-slovakpop.html"
+    },
+    {
+      "genreName": "detske pesnicky",
+      "positioning": {
+        "top": 12648,
+        "left": 1041
+      },
+      "style": {
+        "color": "#7d950d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/026b758a369def241733b091d1c2cf2c8d6ae16a",
+        "title": "e.g. Paci Pac \"Ťapy ťap\"",
+        "trackId": "1kPaBQY4qNPRsCchIV2HEN"
+      },
+      "elementId": "item4041",
+      "href": "https://everynoise.com/engenremap-detskepesnicky.html"
+    }
   ]
 }

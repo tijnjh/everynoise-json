@@ -15,9 +15,44 @@
   },
   "elementId": "item53",
   "href": "https://everynoise.com/artistprofile.html?id=4Hd0rNhaixhFLrjZ2WRCCM",
-  "id": "4Hd0rNhaixhFLrjZ2WRCCM",
+  "spotifyId": "4Hd0rNhaixhFLrjZ2WRCCM",
+  "itunesId": null,
   "genres": [
-    "etherpop",
-    "swedishsingersongwriter"
+    {
+      "genreName": "etherpop",
+      "positioning": {
+        "top": 10398,
+        "left": 512
+      },
+      "style": {
+        "color": "#829239",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0dc5e0eb19be75c6015e5f1fb3db15a6fd115fc5",
+        "title": "e.g. Bat For Lashes \"Daniel\"",
+        "trackId": "5VvsZvy1mwx4teyvI7O9rs"
+      },
+      "elementId": "item610",
+      "href": "https://everynoise.com/engenremap-etherpop.html"
+    },
+    {
+      "genreName": "swedish singer-songwriter",
+      "positioning": {
+        "top": 14365,
+        "left": 563
+      },
+      "style": {
+        "color": "#6f9828",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cffd42bc15158b32760f40fd628e6c972b667a62",
+        "title": "e.g. Frida Hyvönen \"Terribly Dark\"",
+        "trackId": "5CUWXQ0aRksf6zqpgy7TrV"
+      },
+      "elementId": "item1059",
+      "href": "https://everynoise.com/engenremap-swedishsingersongwriter.html"
+    }
   ]
 }

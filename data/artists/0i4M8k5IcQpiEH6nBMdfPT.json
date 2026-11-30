@@ -15,9 +15,44 @@
   },
   "elementId": "item98",
   "href": "https://everynoise.com/artistprofile.html?id=0i4M8k5IcQpiEH6nBMdfPT",
-  "id": "0i4M8k5IcQpiEH6nBMdfPT",
+  "spotifyId": "0i4M8k5IcQpiEH6nBMdfPT",
+  "itunesId": null,
   "genres": [
-    "indiepop",
-    "vancouverindie"
+    {
+      "genreName": "indie pop",
+      "positioning": {
+        "top": 11292,
+        "left": 573
+      },
+      "style": {
+        "color": "#81931e",
+        "fontSize": "112%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/24014ce72466a645baf03cee71fb065bfffef740",
+        "title": "e.g. Phoebe Bridgers \"Motion Sickness\"",
+        "trackId": "5xo8RrjJ9CVNrtRg2S3B1R"
+      },
+      "elementId": "item92",
+      "href": "https://everynoise.com/engenremap-indiepop.html"
+    },
+    {
+      "genreName": "vancouver indie",
+      "positioning": {
+        "top": 10374,
+        "left": 473
+      },
+      "style": {
+        "color": "#9c8331",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3bd265945183461bed93c8a3affb28e89d7fdc16",
+        "title": "e.g. The Zolas \"Ancient Mars\"",
+        "trackId": "07AG7Pg08JSUKIJEWuh20r"
+      },
+      "elementId": "item968",
+      "href": "https://everynoise.com/engenremap-vancouverindie.html"
+    }
   ]
 }

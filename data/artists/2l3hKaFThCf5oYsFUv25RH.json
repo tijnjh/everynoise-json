@@ -15,9 +15,44 @@
   },
   "elementId": "item81",
   "href": "https://everynoise.com/artistprofile.html?id=2l3hKaFThCf5oYsFUv25RH",
-  "id": "2l3hKaFThCf5oYsFUv25RH",
+  "spotifyId": "2l3hKaFThCf5oYsFUv25RH",
+  "itunesId": null,
   "genres": [
-    "slaphouse",
-    "brazilianhouse"
+    {
+      "genreName": "slap house",
+      "positioning": {
+        "top": 2352,
+        "left": 868
+      },
+      "style": {
+        "color": "#cc8232",
+        "fontSize": "113%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2c4b983548830cd246d4a10a451a1c1f2fb25efa",
+        "title": "e.g. VINAI \"Rise Up (feat. Vamero)\"",
+        "trackId": "46lyJh9GYmWsHez3EsvmAx"
+      },
+      "elementId": "item90",
+      "href": "https://everynoise.com/engenremap-slaphouse.html"
+    },
+    {
+      "genreName": "brazilian house",
+      "positioning": {
+        "top": 1269,
+        "left": 1178
+      },
+      "style": {
+        "color": "#bd8d84",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f5827fb663e25538c082bbf1886004dad5ff5b96",
+        "title": "e.g. Future Class \"Nothing Change\"",
+        "trackId": "4c3KyAgVtSjsWlhCegDHBy"
+      },
+      "elementId": "item2440",
+      "href": "https://everynoise.com/engenremap-brazilianhouse.html"
+    }
   ]
 }

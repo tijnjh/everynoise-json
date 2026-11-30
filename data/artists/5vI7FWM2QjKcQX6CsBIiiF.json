@@ -15,9 +15,44 @@
   },
   "elementId": "item51",
   "href": "https://everynoise.com/artistprofile.html?id=5vI7FWM2QjKcQX6CsBIiiF",
-  "id": "5vI7FWM2QjKcQX6CsBIiiF",
+  "spotifyId": "5vI7FWM2QjKcQX6CsBIiiF",
+  "itunesId": null,
   "genres": [
-    "norwegiancontemporaryjazz",
-    "norwegianexperimental"
+    {
+      "genreName": "norwegian contemporary jazz",
+      "positioning": {
+        "top": 15998,
+        "left": 636
+      },
+      "style": {
+        "color": "#57958c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5e56ecd980cf168f024232fbf2c68ccea7921a96",
+        "title": "e.g. Ellen Andrea Wang \"Strange Flower\"",
+        "trackId": "5yXxlQuUaPjIrHe3e6QKrb"
+      },
+      "elementId": "item4436",
+      "href": "https://everynoise.com/engenremap-norwegiancontemporaryjazz.html"
+    },
+    {
+      "genreName": "norwegian experimental",
+      "positioning": {
+        "top": 13922,
+        "left": 350
+      },
+      "style": {
+        "color": "#70818d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7603a7d219941ff8267966ffbdedd012ca1eaaa0",
+        "title": "e.g. Deathprod \"Dead People's Things\"",
+        "trackId": "26slB6pfz5F8T723pMq32K"
+      },
+      "elementId": "item4894",
+      "href": "https://everynoise.com/engenremap-norwegianexperimental.html"
+    }
   ]
 }

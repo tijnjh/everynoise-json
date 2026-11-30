@@ -15,9 +15,44 @@
   },
   "elementId": "item107",
   "href": "https://everynoise.com/artistprofile.html?id=24kYt2MnqryNuu4eiHTapf",
-  "id": "24kYt2MnqryNuu4eiHTapf",
+  "spotifyId": "24kYt2MnqryNuu4eiHTapf",
+  "itunesId": null,
   "genres": [
-    "hardgroove",
-    "hypnotictechno"
+    {
+      "genreName": "hardgroove",
+      "positioning": {
+        "top": 801,
+        "left": 1240
+      },
+      "style": {
+        "color": "#d383d9",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b80f2fc56c584117fb0a13cc0d1c75c0930f92a0",
+        "title": "e.g. Nicolas Vogler \"Warehouse Jazz\"",
+        "trackId": "7qp2NFrzqmarNPDK6YvMMI"
+      },
+      "elementId": "item3708",
+      "href": "https://everynoise.com/engenremap-hardgroove.html"
+    },
+    {
+      "genreName": "hypnotic techno",
+      "positioning": {
+        "top": 2131,
+        "left": 1011
+      },
+      "style": {
+        "color": "#ab94db",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/320d17f05c12d5e125a4f716bdb59211d79957d0",
+        "title": "e.g. Kontinum \"Tardigrades - Original Mix\"",
+        "trackId": "4b50mQ2JktGe4gQDDO8D9t"
+      },
+      "elementId": "item5076",
+      "href": "https://everynoise.com/engenremap-hypnotictechno.html"
+    }
   ]
 }

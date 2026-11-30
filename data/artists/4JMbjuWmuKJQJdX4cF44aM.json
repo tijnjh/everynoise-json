@@ -15,10 +15,62 @@
   },
   "elementId": "item55",
   "href": "https://everynoise.com/artistprofile.html?id=4JMbjuWmuKJQJdX4cF44aM",
-  "id": "4JMbjuWmuKJQJdX4cF44aM",
+  "spotifyId": "4JMbjuWmuKJQJdX4cF44aM",
+  "itunesId": null,
   "genres": [
-    "dabke",
-    "palestinianpop",
-    "palestiniantraditional"
+    {
+      "genreName": "dabke",
+      "positioning": {
+        "top": 11808,
+        "left": 724
+      },
+      "style": {
+        "color": "#9e7d0b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a71c7220ccd3a0cdf1a6ed86ee53ef24cff594d2",
+        "title": "e.g. Wafeek Habib \"Tlobni Aal Mout\"",
+        "trackId": "2VO9468hC449sfIsQlm4d2"
+      },
+      "elementId": "item1962",
+      "href": "https://everynoise.com/engenremap-dabke.html"
+    },
+    {
+      "genreName": "palestinian pop",
+      "positioning": {
+        "top": 11919,
+        "left": 804
+      },
+      "style": {
+        "color": "#85911c",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d4d6f96bada267ed4688f1974d3a3f8fdc1254e5",
+        "title": "e.g. Sanaa Moussa \"Wea'youneha\"",
+        "trackId": "318ECWWGoxEqUIxg16ZBhJ"
+      },
+      "elementId": "item3015",
+      "href": "https://everynoise.com/engenremap-palestinianpop.html"
+    },
+    {
+      "genreName": "palestinian traditional",
+      "positioning": {
+        "top": 15734,
+        "left": 683
+      },
+      "style": {
+        "color": "#67955f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bf1ad7d01bc9b890a2261818fcc9b2eb04af395e",
+        "title": "e.g. El-Funoun Palestinian Popular Dance Troupe \"Don't Leave!\"",
+        "trackId": "6c3l1o7nNXzSWcNpdzTMNk"
+      },
+      "elementId": "item4468",
+      "href": "https://everynoise.com/engenremap-palestiniantraditional.html"
+    }
   ]
 }

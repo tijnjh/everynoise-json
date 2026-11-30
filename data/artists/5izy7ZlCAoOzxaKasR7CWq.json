@@ -15,9 +15,44 @@
   },
   "elementId": "item9",
   "href": "https://everynoise.com/artistprofile.html?id=5izy7ZlCAoOzxaKasR7CWq",
-  "id": "5izy7ZlCAoOzxaKasR7CWq",
+  "spotifyId": "5izy7ZlCAoOzxaKasR7CWq",
+  "itunesId": null,
   "genres": [
-    "traditionalsoul",
-    "gospelsoul"
+    {
+      "genreName": "traditional soul",
+      "positioning": {
+        "top": 12609,
+        "left": 810
+      },
+      "style": {
+        "color": "#977f19",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b6e7370ef3b795de9580ccadd8a1573ca1a92879",
+        "title": "e.g. Kool Blues \"Can We Try Love Again\"",
+        "trackId": "7lz29t0U7BwhFxiKKTSDwG"
+      },
+      "elementId": "item2950",
+      "href": "https://everynoise.com/engenremap-traditionalsoul.html"
+    },
+    {
+      "genreName": "gospel soul",
+      "positioning": {
+        "top": 15110,
+        "left": 667
+      },
+      "style": {
+        "color": "#827c0b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a4d045daed55de5739d8a2e1d400a781bbbfd316",
+        "title": "e.g. Pastor T.L. Barrett and the Youth for Christ Choir \"Nobody Knows\"",
+        "trackId": "2TM24qZOOgsmA94g6Ovy48"
+      },
+      "elementId": "item4628",
+      "href": "https://everynoise.com/engenremap-gospelsoul.html"
+    }
   ]
 }

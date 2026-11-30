@@ -15,9 +15,44 @@
   },
   "elementId": "item188",
   "href": "https://everynoise.com/artistprofile.html?id=6rX8AFY10dsJkJsv23Z9Um",
-  "id": "6rX8AFY10dsJkJsv23Z9Um",
+  "spotifyId": "6rX8AFY10dsJkJsv23Z9Um",
+  "itunesId": null,
   "genres": [
-    "alternativemetal",
-    "progressivemetal"
+    {
+      "genreName": "alternative metal",
+      "positioning": {
+        "top": 6864,
+        "left": 306
+      },
+      "style": {
+        "color": "#d65c23",
+        "fontSize": "124%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5efe16cd96fbb2c320332c1ba8f120909db22d21",
+        "title": "e.g. Drowning Pool \"Bodies\"",
+        "trackId": "7CpbhqKUedOIrcvc94p60Y"
+      },
+      "elementId": "item18",
+      "href": "https://everynoise.com/engenremap-alternativemetal.html"
+    },
+    {
+      "genreName": "progressive metal",
+      "positioning": {
+        "top": 7878,
+        "left": 247
+      },
+      "style": {
+        "color": "#b67433",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/406f6564097438e1b5a6a54760ba4e3c0e97da72",
+        "title": "e.g. Pain of Salvation \"Undertow\"",
+        "trackId": "3ihYW3baWXEULD5ecp5ggn"
+      },
+      "elementId": "item605",
+      "href": "https://everynoise.com/engenremap-progressivemetal.html"
+    }
   ]
 }

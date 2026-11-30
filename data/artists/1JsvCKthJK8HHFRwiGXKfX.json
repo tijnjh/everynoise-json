@@ -15,10 +15,62 @@
   },
   "elementId": "item106",
   "href": "https://everynoise.com/artistprofile.html?id=1JsvCKthJK8HHFRwiGXKfX",
-  "id": "1JsvCKthJK8HHFRwiGXKfX",
+  "spotifyId": "1JsvCKthJK8HHFRwiGXKfX",
+  "itunesId": 5610180,
   "genres": [
-    "bostonrock",
-    "bostonpunk",
-    "drillandbass"
+    {
+      "genreName": "boston rock",
+      "positioning": {
+        "top": 10662,
+        "left": 398
+      },
+      "style": {
+        "color": "#ae7225",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/eca7033266b0585faf8ced3f7ad1c9cd34f637b4",
+        "title": "e.g. The Breeders \"Cannonball\"",
+        "trackId": "1KdwPeY1WRWQGHCmRJTveb"
+      },
+      "elementId": "item910",
+      "href": "https://everynoise.com/engenremap-bostonrock.html"
+    },
+    {
+      "genreName": "boston punk",
+      "positioning": {
+        "top": 10020,
+        "left": 277
+      },
+      "style": {
+        "color": "#e55115",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4b43f61b337dc6e1ae6ba11071ff96784e16d56d",
+        "title": "e.g. The Ducky Boys \"Stand By Me\"",
+        "trackId": "122GbZkfIkFiL0VRZJd2xb"
+      },
+      "elementId": "item2288",
+      "href": "https://everynoise.com/engenremap-bostonpunk.html"
+    },
+    {
+      "genreName": "drill and bass",
+      "positioning": {
+        "top": 5289,
+        "left": 810
+      },
+      "style": {
+        "color": "#b177a1",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/85e920fc0e7ebb7cd6b37e07eeca96ebde863c54",
+        "title": "e.g. µ-Ziq \"Brace Yourself Jason\"",
+        "trackId": "4Z8jptUDjJDuxBf0pSOvSi"
+      },
+      "elementId": "item2852",
+      "href": "https://everynoise.com/engenremap-drillandbass.html"
+    }
   ]
 }

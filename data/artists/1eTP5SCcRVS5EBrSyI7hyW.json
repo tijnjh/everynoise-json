@@ -15,9 +15,44 @@
   },
   "elementId": "item41",
   "href": "https://everynoise.com/artistprofile.html?id=1eTP5SCcRVS5EBrSyI7hyW",
-  "id": "1eTP5SCcRVS5EBrSyI7hyW",
+  "spotifyId": "1eTP5SCcRVS5EBrSyI7hyW",
+  "itunesId": 1234345388,
   "genres": [
-    "italianlibrarymusic",
-    "italianexperimental"
+    {
+      "genreName": "italian library music",
+      "positioning": {
+        "top": 14069,
+        "left": 615
+      },
+      "style": {
+        "color": "#6e9aa4",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/11f9ef192a3fc7cbdb6468879432c503185849dc",
+        "title": "e.g. Giuliano Sorgini \"Curiosità\"",
+        "trackId": "17tJb1wHHddKSf0tBl3bcn"
+      },
+      "elementId": "item3641",
+      "href": "https://everynoise.com/engenremap-italianlibrarymusic.html"
+    },
+    {
+      "genreName": "italian experimental",
+      "positioning": {
+        "top": 13059,
+        "left": 360
+      },
+      "style": {
+        "color": "#7381af",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0b37490734a14dd5cbde895e2b0d406fb352d7e2",
+        "title": "e.g. Caterina Barbieri \"SOTRS\"",
+        "trackId": "2FlB3fJcGaohJORO93cNWv"
+      },
+      "elementId": "item5131",
+      "href": "https://everynoise.com/engenremap-italianexperimental.html"
+    }
   ]
 }

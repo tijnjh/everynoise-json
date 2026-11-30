@@ -15,9 +15,44 @@
   },
   "elementId": "item55",
   "href": "https://everynoise.com/artistprofile.html?id=4yLZt8Itn8ob9SsZTlaetU",
-  "id": "4yLZt8Itn8ob9SsZTlaetU",
+  "spotifyId": "4yLZt8Itn8ob9SsZTlaetU",
+  "itunesId": null,
   "genres": [
-    "mbira",
-    "zimgospel"
+    {
+      "genreName": "mbira",
+      "positioning": {
+        "top": 12475,
+        "left": 975
+      },
+      "style": {
+        "color": "#979020",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/20b4b102b32aedfad9fbc0e7294ca972f707d865",
+        "title": "e.g. Matemai Mbira Group \"Shanda Ugarike (Work Hard)\"",
+        "trackId": "6soCYfeYp9cAkCGbh93AS6"
+      },
+      "elementId": "item4165",
+      "href": "https://everynoise.com/engenremap-mbira.html"
+    },
+    {
+      "genreName": "zim gospel",
+      "positioning": {
+        "top": 10135,
+        "left": 674
+      },
+      "style": {
+        "color": "#a38804",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8515e756bbe1308f22f9df329efa140acba4d266",
+        "title": "e.g. Rev T T Chivaviro \"Kana Wakayambuka\"",
+        "trackId": "1NoDkRu53HeHP9fWz4K8Cx"
+      },
+      "elementId": "item4537",
+      "href": "https://everynoise.com/engenremap-zimgospel.html"
+    }
   ]
 }

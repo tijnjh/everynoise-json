@@ -15,9 +15,44 @@
   },
   "elementId": "item135",
   "href": "https://everynoise.com/artistprofile.html?id=3W9xTXJMvAdlG3nf1IYXgE",
-  "id": "3W9xTXJMvAdlG3nf1IYXgE",
+  "spotifyId": "3W9xTXJMvAdlG3nf1IYXgE",
+  "itunesId": null,
   "genres": [
-    "swamppop",
-    "swampblues"
+    {
+      "genreName": "swamp pop",
+      "positioning": {
+        "top": 13801,
+        "left": 804
+      },
+      "style": {
+        "color": "#828c20",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3e0141fca63eeb9d744ca255dde2334bb7760b93",
+        "title": "e.g. Warren Storm \"(The Freeze) If You Don't Want Me To\"",
+        "trackId": "42EHTksKWCzRCot9aUrcs8"
+      },
+      "elementId": "item3143",
+      "href": "https://everynoise.com/engenremap-swamppop.html"
+    },
+    {
+      "genreName": "swamp blues",
+      "positioning": {
+        "top": 14119,
+        "left": 917
+      },
+      "style": {
+        "color": "#898023",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b46f946af49a756ae41b3befc2c31748f238f533",
+        "title": "e.g. Lonesome Sundown \"Dealin' From The Bottom Of The Deck\"",
+        "trackId": "5yRCLefUWt03ck8vPWS803"
+      },
+      "elementId": "item3267",
+      "href": "https://everynoise.com/engenremap-swampblues.html"
+    }
   ]
 }

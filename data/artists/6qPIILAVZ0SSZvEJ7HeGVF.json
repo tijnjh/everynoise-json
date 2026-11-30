@@ -15,11 +15,80 @@
   },
   "elementId": "item34",
   "href": "https://everynoise.com/artistprofile.html?id=6qPIILAVZ0SSZvEJ7HeGVF",
-  "id": "6qPIILAVZ0SSZvEJ7HeGVF",
+  "spotifyId": "6qPIILAVZ0SSZvEJ7HeGVF",
+  "itunesId": null,
   "genres": [
-    "newjerseyhardcore",
-    "newjerseypunk",
-    "hardcore",
-    "beatdown"
+    {
+      "genreName": "new jersey hardcore",
+      "positioning": {
+        "top": 10868,
+        "left": 304
+      },
+      "style": {
+        "color": "#d85523",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e6c230f8c0fd63bae02b456958fac037a2b4376e",
+        "title": "e.g. Floorpunch \"Intro / Changes\"",
+        "trackId": "27GXSDl8uDYZWaOoAqucPy"
+      },
+      "elementId": "item1506",
+      "href": "https://everynoise.com/engenremap-newjerseyhardcore.html"
+    },
+    {
+      "genreName": "new jersey punk",
+      "positioning": {
+        "top": 10196,
+        "left": 296
+      },
+      "style": {
+        "color": "#d75520",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4427300714c7df4c0e0407eb1b418b37c9d83bdf",
+        "title": "e.g. The Ergs! \"Hey Jealousy\"",
+        "trackId": "1zVuOp3i19QqXmKDFey7i2"
+      },
+      "elementId": "item1673",
+      "href": "https://everynoise.com/engenremap-newjerseypunk.html"
+    },
+    {
+      "genreName": "hardcore",
+      "positioning": {
+        "top": 10415,
+        "left": 321
+      },
+      "style": {
+        "color": "#e64c27",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3cd3b82459d53d1453688bdeb1cdc714c956227f",
+        "title": "e.g. Warzone \"Always - A Friend For Life\"",
+        "trackId": "4eKXxBigaMftkFQQphl1eO"
+      },
+      "elementId": "item2033",
+      "href": "https://everynoise.com/engenremap-hardcore.html"
+    },
+    {
+      "genreName": "beatdown",
+      "positioning": {
+        "top": 9971,
+        "left": 331
+      },
+      "style": {
+        "color": "#e4532b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f30f7836acfbb4e5621acea2e3ce465d6d1afe7b",
+        "title": "e.g. Circle of Death \"Circle of Death\"",
+        "trackId": "7CABuFaezrc46OzkpUnxPC"
+      },
+      "elementId": "item3421",
+      "href": "https://everynoise.com/engenremap-beatdown.html"
+    }
   ]
 }

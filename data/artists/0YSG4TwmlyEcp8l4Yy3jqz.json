@@ -15,9 +15,44 @@
   },
   "elementId": "item107",
   "href": "https://everynoise.com/artistprofile.html?id=0YSG4TwmlyEcp8l4Yy3jqz",
-  "id": "0YSG4TwmlyEcp8l4Yy3jqz",
+  "spotifyId": "0YSG4TwmlyEcp8l4Yy3jqz",
+  "itunesId": null,
   "genres": [
-    "tweepop",
-    "grandrapidsindie"
+    {
+      "genreName": "twee pop",
+      "positioning": {
+        "top": 9847,
+        "left": 479
+      },
+      "style": {
+        "color": "#99862f",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2a630abb716afd3aa77e7c04177b62713852b3ff",
+        "title": "e.g. Heavenly \"P.U.N.K. Girl\"",
+        "trackId": "4IiXEeH2j5FAVfCncumgXw"
+      },
+      "elementId": "item2317",
+      "href": "https://everynoise.com/engenremap-tweepop.html"
+    },
+    {
+      "genreName": "grand rapids indie",
+      "positioning": {
+        "top": 11418,
+        "left": 503
+      },
+      "style": {
+        "color": "#a57e2d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1219d742d0a607f930abe49ec803ef0dfc5863d0",
+        "title": "e.g. The Crane Wives \"The Moon Will Sing\"",
+        "trackId": "4c0tJe2ENJwrZbn9Bap2qs"
+      },
+      "elementId": "item2351",
+      "href": "https://everynoise.com/engenremap-grandrapidsindie.html"
+    }
   ]
 }

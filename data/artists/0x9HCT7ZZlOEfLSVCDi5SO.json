@@ -15,11 +15,80 @@
   },
   "elementId": "item81",
   "href": "https://everynoise.com/artistprofile.html?id=0x9HCT7ZZlOEfLSVCDi5SO",
-  "id": "0x9HCT7ZZlOEfLSVCDi5SO",
+  "spotifyId": "0x9HCT7ZZlOEfLSVCDi5SO",
+  "itunesId": 1227770048,
   "genres": [
-    "neopsychedelic",
-    "rockalternatiffrancais",
-    "frenchgaragerock",
-    "frenchstonerrock"
+    {
+      "genreName": "neo-psychedelic",
+      "positioning": {
+        "top": 10600,
+        "left": 388
+      },
+      "style": {
+        "color": "#ab7c65",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a4fcfe4364bafc341fbfb186123b69b0eb1b9049",
+        "title": "e.g. Wooden Shjips \"Staring At The Sun\"",
+        "trackId": "0Ku9zP02uHYS4HH6jNLxV0"
+      },
+      "elementId": "item366",
+      "href": "https://everynoise.com/engenremap-neopsychedelic.html"
+    },
+    {
+      "genreName": "rock alternatif francais",
+      "positioning": {
+        "top": 7829,
+        "left": 339
+      },
+      "style": {
+        "color": "#bd703e",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/04309c3480e34a20bf9996ed43f446df5f04a4ef",
+        "title": "e.g. Johnny Mafia \"I'm Sentimental\"",
+        "trackId": "7eaOWJOTFwff0m6nW2eTwl"
+      },
+      "elementId": "item3040",
+      "href": "https://everynoise.com/engenremap-rockalternatiffrancais.html"
+    },
+    {
+      "genreName": "french garage rock",
+      "positioning": {
+        "top": 7842,
+        "left": 323
+      },
+      "style": {
+        "color": "#cb654e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/79b5ab2309cc93d6b9493ff6f190482e7c99df33",
+        "title": "e.g. Th Da Freak \"Serie A\"",
+        "trackId": "79XDTCqnEDBEeDWXzUKC6f"
+      },
+      "elementId": "item3833",
+      "href": "https://everynoise.com/engenremap-frenchgaragerock.html"
+    },
+    {
+      "genreName": "french stoner rock",
+      "positioning": {
+        "top": 10354,
+        "left": 220
+      },
+      "style": {
+        "color": "#b87268",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/eaf910822ae4c13197bc1d59542ee5100ecdb2b7",
+        "title": "e.g. Stone From the Sky \"Le Squinfus\"",
+        "trackId": "39Rcz81y7E41a7WObG37kn"
+      },
+      "elementId": "item5071",
+      "href": "https://everynoise.com/engenremap-frenchstonerrock.html"
+    }
   ]
 }

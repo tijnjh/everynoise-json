@@ -15,9 +15,44 @@
   },
   "elementId": "item45",
   "href": "https://everynoise.com/artistprofile.html?id=552yzuE2nKodpsQrrqaAaW",
-  "id": "552yzuE2nKodpsQrrqaAaW",
+  "spotifyId": "552yzuE2nKodpsQrrqaAaW",
+  "itunesId": null,
   "genres": [
-    "blackthrash",
-    "czechmetal"
+    {
+      "genreName": "black thrash",
+      "positioning": {
+        "top": 10018,
+        "left": 129
+      },
+      "style": {
+        "color": "#e43773",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2efe88664fd76358e3bc43e051fdd7a103135c56",
+        "title": "e.g. Deathhammer \"Warriors of Evil\"",
+        "trackId": "6jwaOZS3PhZk4SNxII4Uof"
+      },
+      "elementId": "item2650",
+      "href": "https://everynoise.com/engenremap-blackthrash.html"
+    },
+    {
+      "genreName": "czech metal",
+      "positioning": {
+        "top": 6382,
+        "left": 264
+      },
+      "style": {
+        "color": "#de593b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/083e6e0b45183415514dbcca2ddf7e9ce99a5fa6",
+        "title": "e.g. Debustrol \"Svět co zatočí s tebou\"",
+        "trackId": "3HrmIAy8BSK0SZ7QrcXZeg"
+      },
+      "elementId": "item3431",
+      "href": "https://everynoise.com/engenremap-czechmetal.html"
+    }
   ]
 }

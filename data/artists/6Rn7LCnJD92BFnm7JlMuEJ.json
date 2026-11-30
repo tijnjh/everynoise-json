@@ -15,10 +15,62 @@
   },
   "elementId": "item16",
   "href": "https://everynoise.com/artistprofile.html?id=6Rn7LCnJD92BFnm7JlMuEJ",
-  "id": "6Rn7LCnJD92BFnm7JlMuEJ",
+  "spotifyId": "6Rn7LCnJD92BFnm7JlMuEJ",
+  "itunesId": null,
   "genres": [
-    "dutchjazz",
-    "jazzorchestra",
-    "modernbigband"
+    {
+      "genreName": "dutch jazz",
+      "positioning": {
+        "top": 17154,
+        "left": 697
+      },
+      "style": {
+        "color": "#5a947d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/58dff04c6bc06ef6f77ab34cf3f618240f97980b",
+        "title": "e.g. Benjamin Herman \"A Place I Don’t Know\"",
+        "trackId": "6r5NsGB9lBN4YXT9NXWHDP"
+      },
+      "elementId": "item4233",
+      "href": "https://everynoise.com/engenremap-dutchjazz.html"
+    },
+    {
+      "genreName": "jazz orchestra",
+      "positioning": {
+        "top": 17651,
+        "left": 563
+      },
+      "style": {
+        "color": "#648367",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/908be4ba764330e365a39346fb04020319c2c80c",
+        "title": "e.g. Gordon Goodwin's Big Phat Band \"Sing Sang Sung\"",
+        "trackId": "4gb74G69RVuBBn8I9RViqh"
+      },
+      "elementId": "item4510",
+      "href": "https://everynoise.com/engenremap-jazzorchestra.html"
+    },
+    {
+      "genreName": "modern big band",
+      "positioning": {
+        "top": 15572,
+        "left": 700
+      },
+      "style": {
+        "color": "#51945d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d5d710780fb8befc712d68c96b332234df427502",
+        "title": "e.g. Alan Baylock Jazz Orchestra \"Torque\"",
+        "trackId": "1gfi4nhZ4SFmh0U9mFrmsi"
+      },
+      "elementId": "item4626",
+      "href": "https://everynoise.com/engenremap-modernbigband.html"
+    }
   ]
 }

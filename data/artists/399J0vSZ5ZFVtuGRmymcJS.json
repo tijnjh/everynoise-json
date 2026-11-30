@@ -15,9 +15,44 @@
   },
   "elementId": "item206",
   "href": "https://everynoise.com/artistprofile.html?id=399J0vSZ5ZFVtuGRmymcJS",
-  "id": "399J0vSZ5ZFVtuGRmymcJS",
+  "spotifyId": "399J0vSZ5ZFVtuGRmymcJS",
+  "itunesId": null,
   "genres": [
-    "hungarianrock",
-    "classichungarianrock"
+    {
+      "genreName": "hungarian rock",
+      "positioning": {
+        "top": 5938,
+        "left": 486
+      },
+      "style": {
+        "color": "#c56f1d",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1b877a584eb1b7e60eeda8ce2523c92233b6ec34",
+        "title": "e.g. Fish! \"Ne Is Figyelj Rám\"",
+        "trackId": "64c5fPDTH8tXThIoayvX4M"
+      },
+      "elementId": "item1721",
+      "href": "https://everynoise.com/engenremap-hungarianrock.html"
+    },
+    {
+      "genreName": "classic hungarian rock",
+      "positioning": {
+        "top": 10982,
+        "left": 506
+      },
+      "style": {
+        "color": "#a77716",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/749684a002f9c26a61ddca6a8d6b8de8d9c15d1b",
+        "title": "e.g. V'Moto Rock \"Tűzvarázsló\"",
+        "trackId": "3VUNCsPqA7k24BCU9VL1ga"
+      },
+      "elementId": "item3425",
+      "href": "https://everynoise.com/engenremap-classichungarianrock.html"
+    }
   ]
 }

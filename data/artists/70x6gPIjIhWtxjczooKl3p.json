@@ -15,9 +15,44 @@
   },
   "elementId": "item110",
   "href": "https://everynoise.com/artistprofile.html?id=70x6gPIjIhWtxjczooKl3p",
-  "id": "70x6gPIjIhWtxjczooKl3p",
+  "spotifyId": "70x6gPIjIhWtxjczooKl3p",
+  "itunesId": 73441500,
   "genres": [
-    "jpop",
-    "jreggae"
+    {
+      "genreName": "j-pop",
+      "positioning": {
+        "top": 5268,
+        "left": 519
+      },
+      "style": {
+        "color": "#bb7b15",
+        "fontSize": "115%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/32272361f0a4765efd6f50ee68873065bd447998",
+        "title": "e.g. Sukima Switch \"奏(かなで)\"",
+        "trackId": "5RbMlPFL4gVyEHW2lEOuzG"
+      },
+      "elementId": "item57",
+      "href": "https://everynoise.com/engenremap-jpop.html"
+    },
+    {
+      "genreName": "j-reggae",
+      "positioning": {
+        "top": 5212,
+        "left": 996
+      },
+      "style": {
+        "color": "#c0830e",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/24bf9b913b2172a1bf633d28a60f3d1e30692677",
+        "title": "e.g. Boxer Kid \"ネズミの詩\"",
+        "trackId": "3MeWdASN6KmNcq2sWdQLcw"
+      },
+      "elementId": "item2034",
+      "href": "https://everynoise.com/engenremap-jreggae.html"
+    }
   ]
 }

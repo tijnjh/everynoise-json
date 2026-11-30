@@ -15,9 +15,44 @@
   },
   "elementId": "item123",
   "href": "https://everynoise.com/artistprofile.html?id=1bdGvyKpEWvY2DYWcTfyTj",
-  "id": "1bdGvyKpEWvY2DYWcTfyTj",
+  "spotifyId": "1bdGvyKpEWvY2DYWcTfyTj",
+  "itunesId": 442741432,
   "genres": [
-    "fallenangel",
-    "maltesemetal"
+    {
+      "genreName": "fallen angel",
+      "positioning": {
+        "top": 5639,
+        "left": 218
+      },
+      "style": {
+        "color": "#c7721f",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2df99daeea1879545fce3fef01c7a67f352d9ff0",
+        "title": "e.g. Elegy Of Madness \"Hybrid Love\"",
+        "trackId": "6QpCH8AdgXnMOdAFYyF9m2"
+      },
+      "elementId": "item2884",
+      "href": "https://everynoise.com/engenremap-fallenangel.html"
+    },
+    {
+      "genreName": "maltese metal",
+      "positioning": {
+        "top": 8638,
+        "left": 97
+      },
+      "style": {
+        "color": "#de486a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/70096480f3b8270f0a067fc0d71e0fdd4b76261c",
+        "title": "e.g. Forsaken \"Serpent Bride\"",
+        "trackId": "66FyMkPP1kxHG4MmF5GkoP"
+      },
+      "elementId": "item6129",
+      "href": "https://everynoise.com/engenremap-maltesemetal.html"
+    }
   ]
 }

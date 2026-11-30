@@ -15,9 +15,44 @@
   },
   "elementId": "item219",
   "href": "https://everynoise.com/artistprofile.html?id=3UOooFmP4gSx8I5fnj7dni",
-  "id": "3UOooFmP4gSx8I5fnj7dni",
+  "spotifyId": "3UOooFmP4gSx8I5fnj7dni",
+  "itunesId": null,
   "genres": [
-    "rain",
-    "colornoise"
+    {
+      "genreName": "rain",
+      "positioning": {
+        "top": 16949,
+        "left": 45
+      },
+      "style": {
+        "color": "#a900c3",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/78526a03bdf71e1293c825f8f65b9bc54560d971",
+        "title": "e.g. The Wet \"Starting to rain\"",
+        "trackId": "7dkQRyEnWGmki1fGtkvGAW"
+      },
+      "elementId": "item197",
+      "href": "https://everynoise.com/engenremap-rain.html"
+    },
+    {
+      "genreName": "color noise",
+      "positioning": {
+        "top": 17417,
+        "left": 40
+      },
+      "style": {
+        "color": "#7b10cd",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/af36902389ef0d15dd744083a3d3c71d15a54d50",
+        "title": "e.g. Pinkage \"Green Drip-Drops\"",
+        "trackId": "3iENay7nImYp3v7e3Jn9lL"
+      },
+      "elementId": "item273",
+      "href": "https://everynoise.com/engenremap-colornoise.html"
+    }
   ]
 }

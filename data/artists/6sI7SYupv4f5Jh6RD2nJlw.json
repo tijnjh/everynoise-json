@@ -15,10 +15,62 @@
   },
   "elementId": "item5",
   "href": "https://everynoise.com/artistprofile.html?id=6sI7SYupv4f5Jh6RD2nJlw",
-  "id": "6sI7SYupv4f5Jh6RD2nJlw",
+  "spotifyId": "6sI7SYupv4f5Jh6RD2nJlw",
+  "itunesId": null,
   "genres": [
-    "childrensfolk",
-    "kindierock",
-    "canadianchildrensmusic"
+    {
+      "genreName": "children's folk",
+      "positioning": {
+        "top": 13844,
+        "left": 1032
+      },
+      "style": {
+        "color": "#62940a",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f9b50fc0d88f0b0ffadb82ecbf516adc271dae74",
+        "title": "e.g. Frances England \"Honey\"",
+        "trackId": "5lLdRp4GpGKAvltZCZ7KRZ"
+      },
+      "elementId": "item1455",
+      "href": "https://everynoise.com/engenremap-childrensfolk.html"
+    },
+    {
+      "genreName": "kindie rock",
+      "positioning": {
+        "top": 12784,
+        "left": 990
+      },
+      "style": {
+        "color": "#858b05",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9856ca7d6f5ff9df07da367d2aa42ec3c316768e",
+        "title": "e.g. Brady Rymer and the Little Band That Could \"Jump Up (It's a Good Day)\"",
+        "trackId": "79bdAri3mWjJPmCV5DetHs"
+      },
+      "elementId": "item1919",
+      "href": "https://everynoise.com/engenremap-kindierock.html"
+    },
+    {
+      "genreName": "canadian children's music",
+      "positioning": {
+        "top": 14107,
+        "left": 1062
+      },
+      "style": {
+        "color": "#6a8e06",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/989982b1fc482cdd1b18a323cd618831bbcc315b",
+        "title": "e.g. Raffi \"Baby Beluga\"",
+        "trackId": "7zQFM7bHcyMh4QQFdBkjrE"
+      },
+      "elementId": "item1956",
+      "href": "https://everynoise.com/engenremap-canadianchildrensmusic.html"
+    }
   ]
 }

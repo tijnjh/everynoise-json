@@ -15,9 +15,44 @@
   },
   "elementId": "item22",
   "href": "https://everynoise.com/artistprofile.html?id=7aFxKbiPGJHNrcrGuKW5X9",
-  "id": "7aFxKbiPGJHNrcrGuKW5X9",
+  "spotifyId": "7aFxKbiPGJHNrcrGuKW5X9",
+  "itunesId": null,
   "genres": [
-    "frankfurtelectronic",
-    "deepsoulhouse"
+    {
+      "genreName": "frankfurt electronic",
+      "positioning": {
+        "top": 789,
+        "left": 1235
+      },
+      "style": {
+        "color": "#ba8ac0",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/64b32002801401861cd2240adfb4542298a500b2",
+        "title": "e.g. Butch \"I Want You\"",
+        "trackId": "5UM6P3y6794GYNOzZvj2zh"
+      },
+      "elementId": "item2792",
+      "href": "https://everynoise.com/engenremap-frankfurtelectronic.html"
+    },
+    {
+      "genreName": "deep soul house",
+      "positioning": {
+        "top": 1404,
+        "left": 1221
+      },
+      "style": {
+        "color": "#ad87a8",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cc02466d73438dd8e61d683103d801139491aece",
+        "title": "e.g. Genius Of Time \"Houston We Have a Problem\"",
+        "trackId": "3MXmUXRFXn4ydAVrYPV0N2"
+      },
+      "elementId": "item4072",
+      "href": "https://everynoise.com/engenremap-deepsoulhouse.html"
+    }
   ]
 }

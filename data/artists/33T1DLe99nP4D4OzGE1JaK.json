@@ -15,10 +15,62 @@
   },
   "elementId": "item56",
   "href": "https://everynoise.com/artistprofile.html?id=33T1DLe99nP4D4OzGE1JaK",
-  "id": "33T1DLe99nP4D4OzGE1JaK",
+  "spotifyId": "33T1DLe99nP4D4OzGE1JaK",
+  "itunesId": null,
   "genres": [
-    "scifimetal",
-    "cosmicdeathmetal",
-    "experimentalblackmetal"
+    {
+      "genreName": "sci-fi metal",
+      "positioning": {
+        "top": 7112,
+        "left": 152
+      },
+      "style": {
+        "color": "#c96061",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/83b15323ddf007b9c2ebdbe445f2baaa551f3382",
+        "title": "e.g. The Zenith Passage \"Algorithmic Salvation\"",
+        "trackId": "2F5CzgmsnW9tKZY4bQZSnr"
+      },
+      "elementId": "item3591",
+      "href": "https://everynoise.com/engenremap-scifimetal.html"
+    },
+    {
+      "genreName": "cosmic death metal",
+      "positioning": {
+        "top": 10502,
+        "left": 138
+      },
+      "style": {
+        "color": "#e63fab",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4baecc798801c14dee061b04111bfd164c903824",
+        "title": "e.g. Cosmic Putrefaction \"The Acrimonious Darkness\"",
+        "trackId": "2Vam79C7arxbwrpwKMqXh5"
+      },
+      "elementId": "item3750",
+      "href": "https://everynoise.com/engenremap-cosmicdeathmetal.html"
+    },
+    {
+      "genreName": "experimental black metal",
+      "positioning": {
+        "top": 11465,
+        "left": 127
+      },
+      "style": {
+        "color": "#bb528c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8f904c63b9fb6261a94593554c6993ca7452f2d9",
+        "title": "e.g. Bethlehem \"Kalt' Ritt in leicht faltiger Leere\"",
+        "trackId": "4KMpQQokJpH6RNxL5c61vC"
+      },
+      "elementId": "item5021",
+      "href": "https://everynoise.com/engenremap-experimentalblackmetal.html"
+    }
   ]
 }

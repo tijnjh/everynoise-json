@@ -15,9 +15,44 @@
   },
   "elementId": "item87",
   "href": "https://everynoise.com/artistprofile.html?id=2gDTs4lBE7HQClIk5lEsj3",
-  "id": "2gDTs4lBE7HQClIk5lEsj3",
+  "spotifyId": "2gDTs4lBE7HQClIk5lEsj3",
+  "itunesId": null,
   "genres": [
-    "brazilianmetal",
-    "rockcampineiro"
+    {
+      "genreName": "brazilian metal",
+      "positioning": {
+        "top": 8705,
+        "left": 244
+      },
+      "style": {
+        "color": "#e04e38",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c4c9cd256d1406a746cac9fd6baa36352a0e5628",
+        "title": "e.g. Korzus \"Truth\"",
+        "trackId": "4xeHISkMQjd0Rb91lBwXGV"
+      },
+      "elementId": "item1916",
+      "href": "https://everynoise.com/engenremap-brazilianmetal.html"
+    },
+    {
+      "genreName": "rock campineiro",
+      "positioning": {
+        "top": 8571,
+        "left": 443
+      },
+      "style": {
+        "color": "#cc6528",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/aeeeb68797541cc459028b872c4838b70a9dd474",
+        "title": "e.g. Francisco, el Hombre \"Triste, Louca ou Má\"",
+        "trackId": "5wMrWkvLD4TnTFwclqgjo6"
+      },
+      "elementId": "item4726",
+      "href": "https://everynoise.com/engenremap-rockcampineiro.html"
+    }
   ]
 }

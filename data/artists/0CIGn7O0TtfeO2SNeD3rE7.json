@@ -15,9 +15,44 @@
   },
   "elementId": "item7",
   "href": "https://everynoise.com/artistprofile.html?id=0CIGn7O0TtfeO2SNeD3rE7",
-  "id": "0CIGn7O0TtfeO2SNeD3rE7",
+  "spotifyId": "0CIGn7O0TtfeO2SNeD3rE7",
+  "itunesId": null,
   "genres": [
-    "frenchshoegaze",
-    "americanshoegaze"
+    {
+      "genreName": "french shoegaze",
+      "positioning": {
+        "top": 8309,
+        "left": 185
+      },
+      "style": {
+        "color": "#9b8883",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7c997a5e0eaa8fd472cd5420740930f29dba1683",
+        "title": "e.g. Bryan's Magic Tears \"Ghetto Blaster\"",
+        "trackId": "4ZTGfdpt0uJCXPogKP74fK"
+      },
+      "elementId": "item1299",
+      "href": "https://everynoise.com/engenremap-frenchshoegaze.html"
+    },
+    {
+      "genreName": "american shoegaze",
+      "positioning": {
+        "top": 8394,
+        "left": 147
+      },
+      "style": {
+        "color": "#ad749c",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5daf1c2476d9a1efac233cfcd8b4bf0734272ca7",
+        "title": "e.g. trauma ray \"Relay\"",
+        "trackId": "3vuG06ETVyqQlxW2wbBVjg"
+      },
+      "elementId": "item1364",
+      "href": "https://everynoise.com/engenremap-americanshoegaze.html"
+    }
   ]
 }

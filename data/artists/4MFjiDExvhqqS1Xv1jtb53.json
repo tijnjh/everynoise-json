@@ -15,9 +15,44 @@
   },
   "elementId": "item123",
   "href": "https://everynoise.com/artistprofile.html?id=4MFjiDExvhqqS1Xv1jtb53",
-  "id": "4MFjiDExvhqqS1Xv1jtb53",
+  "spotifyId": "4MFjiDExvhqqS1Xv1jtb53",
+  "itunesId": null,
   "genres": [
-    "nouvellechansonfrancaise",
-    "classicfrenchpop"
+    {
+      "genreName": "nouvelle chanson francaise",
+      "positioning": {
+        "top": 11280,
+        "left": 758
+      },
+      "style": {
+        "color": "#80931e",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8798183e12852f74771390bd9c3a9c505311ab68",
+        "title": "e.g. Jeanne Cherhal \"Brandt Rhapsodie (Bonus)\"",
+        "trackId": "7qu5ioF2pG4H4PRUVXGvSy"
+      },
+      "elementId": "item587",
+      "href": "https://everynoise.com/engenremap-nouvellechansonfrancaise.html"
+    },
+    {
+      "genreName": "classic french pop",
+      "positioning": {
+        "top": 10979,
+        "left": 741
+      },
+      "style": {
+        "color": "#968508",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8ab9025b2120658847166562dd7442f60a3df626",
+        "title": "e.g. Thierry Pastor \"Le coup de folie\"",
+        "trackId": "7nWMVmzfodNQ5Ezj29yJ3S"
+      },
+      "elementId": "item1504",
+      "href": "https://everynoise.com/engenremap-classicfrenchpop.html"
+    }
   ]
 }

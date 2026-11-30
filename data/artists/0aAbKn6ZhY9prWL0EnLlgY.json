@@ -15,9 +15,44 @@
   },
   "elementId": "item106",
   "href": "https://everynoise.com/artistprofile.html?id=0aAbKn6ZhY9prWL0EnLlgY",
-  "id": "0aAbKn6ZhY9prWL0EnLlgY",
+  "spotifyId": "0aAbKn6ZhY9prWL0EnLlgY",
+  "itunesId": null,
   "genres": [
-    "orgcore",
-    "powerpoppunk"
+    {
+      "genreName": "orgcore",
+      "positioning": {
+        "top": 8432,
+        "left": 285
+      },
+      "style": {
+        "color": "#e05319",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/22a1709b599d9f96fe27cc9aaa9696de8cdef7f0",
+        "title": "e.g. American Steel \"Hurtlin'\"",
+        "trackId": "5cI6WyRCDItkzHGn5WOZn8"
+      },
+      "elementId": "item1914",
+      "href": "https://everynoise.com/engenremap-orgcore.html"
+    },
+    {
+      "genreName": "power-pop punk",
+      "positioning": {
+        "top": 7212,
+        "left": 304
+      },
+      "style": {
+        "color": "#e1551a",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/83615d33f41b94e8077917504117c45e6a224823",
+        "title": "e.g. Teen Idols \"20 Below\"",
+        "trackId": "6VrrptphVOl9DFHL5vAKN0"
+      },
+      "elementId": "item2639",
+      "href": "https://everynoise.com/engenremap-powerpoppunk.html"
+    }
   ]
 }

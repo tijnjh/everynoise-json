@@ -15,9 +15,44 @@
   },
   "elementId": "item39",
   "href": "https://everynoise.com/artistprofile.html?id=6smduqXQTpYLxA6MKAJ7pw",
-  "id": "6smduqXQTpYLxA6MKAJ7pw",
+  "spotifyId": "6smduqXQTpYLxA6MKAJ7pw",
+  "itunesId": null,
   "genres": [
-    "jazztrombone",
-    "germanjazz"
+    {
+      "genreName": "jazz trombone",
+      "positioning": {
+        "top": 19428,
+        "left": 858
+      },
+      "style": {
+        "color": "#568470",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/685ddc9feeb44ba686a56e8293dd4851368ff39b",
+        "title": "e.g. Frank Rosolino \"Autumn Leaves\"",
+        "trackId": "2Es56C4pQg3pDyVoh6Ujkq"
+      },
+      "elementId": "item2708",
+      "href": "https://everynoise.com/engenremap-jazztrombone.html"
+    },
+    {
+      "genreName": "german jazz",
+      "positioning": {
+        "top": 17692,
+        "left": 724
+      },
+      "style": {
+        "color": "#539798",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1fc84f3f3cf9564d680c1a6a1f76299e9cc705cf",
+        "title": "e.g. Michael Wollny \"Velvet Gloves & Spit\"",
+        "trackId": "5AbvIJTlfp52S6b9WipNBC"
+      },
+      "elementId": "item2730",
+      "href": "https://everynoise.com/engenremap-germanjazz.html"
+    }
   ]
 }

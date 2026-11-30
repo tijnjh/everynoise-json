@@ -15,9 +15,44 @@
   },
   "elementId": "item30",
   "href": "https://everynoise.com/artistprofile.html?id=02vistZdkSNdRJdDbtBJrx",
-  "id": "02vistZdkSNdRJdDbtBJrx",
+  "spotifyId": "02vistZdkSNdRJdDbtBJrx",
+  "itunesId": null,
   "genres": [
-    "horrorpunk",
-    "glampunk"
+    {
+      "genreName": "horror punk",
+      "positioning": {
+        "top": 8407,
+        "left": 298
+      },
+      "style": {
+        "color": "#d6551a",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/09f11f4c08ddcf986bef4d06e5f8a858ff1183fc",
+        "title": "e.g. Argyle Goolsby \"Mister Babadook\"",
+        "trackId": "7ifRspA2feHDTe8dToJ9cK"
+      },
+      "elementId": "item1498",
+      "href": "https://everynoise.com/engenremap-horrorpunk.html"
+    },
+    {
+      "genreName": "glam punk",
+      "positioning": {
+        "top": 8454,
+        "left": 274
+      },
+      "style": {
+        "color": "#d75319",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/683212513907c3623026c3280cf98acca3da5f04",
+        "title": "e.g. Demolition 23 \"Nothin's Alright\"",
+        "trackId": "4PygpdjZd6PGhpjx1Gidf9"
+      },
+      "elementId": "item1935",
+      "href": "https://everynoise.com/engenremap-glampunk.html"
+    }
   ]
 }

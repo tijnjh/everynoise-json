@@ -15,9 +15,44 @@
   },
   "elementId": "item17",
   "href": "https://everynoise.com/artistprofile.html?id=4y9jfNxvPUpWH59c8AQJQ8",
-  "id": "4y9jfNxvPUpWH59c8AQJQ8",
+  "spotifyId": "4y9jfNxvPUpWH59c8AQJQ8",
+  "itunesId": null,
   "genres": [
-    "frenchpostrock",
-    "frenchexperimentalrock"
+    {
+      "genreName": "french post-rock",
+      "positioning": {
+        "top": 9749,
+        "left": 255
+      },
+      "style": {
+        "color": "#8f8cb3",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/84d1953b904953ad4042cb56783378034eaceaee",
+        "title": "e.g. Lost in Kiev \"Insomnia\"",
+        "trackId": "1di7h244SmoeqEEGNfpIxO"
+      },
+      "elementId": "item5284",
+      "href": "https://everynoise.com/engenremap-frenchpostrock.html"
+    },
+    {
+      "genreName": "french experimental rock",
+      "positioning": {
+        "top": 12326,
+        "left": 486
+      },
+      "style": {
+        "color": "#9b7d69",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9cfb7a775ac1d963524ea77068d74ae723ab684c",
+        "title": "e.g. Diabologum \"365 jours ouvrables\"",
+        "trackId": "6fTpKaifOtbqIG1mKQQLbQ"
+      },
+      "elementId": "item5823",
+      "href": "https://everynoise.com/engenremap-frenchexperimentalrock.html"
+    }
   ]
 }

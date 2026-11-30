@@ -15,9 +15,44 @@
   },
   "elementId": "item81",
   "href": "https://everynoise.com/artistprofile.html?id=0ghRTkV2iiiNnfQPOSPe9R",
-  "id": "0ghRTkV2iiiNnfQPOSPe9R",
+  "spotifyId": "0ghRTkV2iiiNnfQPOSPe9R",
+  "itunesId": null,
   "genres": [
-    "melodicdeathmetal",
-    "frenchdeathmetal"
+    {
+      "genreName": "melodic death metal",
+      "positioning": {
+        "top": 6051,
+        "left": 138
+      },
+      "style": {
+        "color": "#e4505c",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7d741b24134624be65f8ff0aac13d2a997909ef7",
+        "title": "e.g. Mors Principium Est \"Reclaim the Sun\"",
+        "trackId": "6gkIo1NdnBsHm0S4pCp3Mw"
+      },
+      "elementId": "item895",
+      "href": "https://everynoise.com/engenremap-melodicdeathmetal.html"
+    },
+    {
+      "genreName": "french death metal",
+      "positioning": {
+        "top": 8491,
+        "left": 167
+      },
+      "style": {
+        "color": "#e04c74",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7c153b1c254c73fe348016ce9b56c5f18a1b8f19",
+        "title": "e.g. Gojira \"Stranded\"",
+        "trackId": "60fUDmIWuKhngaeBIVhqIV"
+      },
+      "elementId": "item2234",
+      "href": "https://everynoise.com/engenremap-frenchdeathmetal.html"
+    }
   ]
 }

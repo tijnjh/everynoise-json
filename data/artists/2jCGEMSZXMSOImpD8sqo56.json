@@ -15,12 +15,98 @@
   },
   "elementId": "item88",
   "href": "https://everynoise.com/artistprofile.html?id=2jCGEMSZXMSOImpD8sqo56",
-  "id": "2jCGEMSZXMSOImpD8sqo56",
+  "spotifyId": "2jCGEMSZXMSOImpD8sqo56",
+  "itunesId": null,
   "genres": [
-    "classical",
-    "earlyromanticera",
-    "italianromanticism",
-    "italianopera",
-    "opera"
+    {
+      "genreName": "classical",
+      "positioning": {
+        "top": 21730,
+        "left": 380
+      },
+      "style": {
+        "color": "#24a193",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/13025c200f29b51f981e9821274b18090cd7d2d0",
+        "title": "e.g. Richard Strauss \"Morgen, Op. 27 No. 4 (Arr. Reger for Piano)\"",
+        "trackId": "1YHB1xwXPgCkuGjQ0prNdb"
+      },
+      "elementId": "item151",
+      "href": "https://everynoise.com/engenremap-classical.html"
+    },
+    {
+      "genreName": "early romantic era",
+      "positioning": {
+        "top": 22061,
+        "left": 447
+      },
+      "style": {
+        "color": "#1ea3b1",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/37074c58cdada3f06e28ab5b86f5e5908c444196",
+        "title": "e.g. Sigismond Thalberg \"Les Soirees de Pausilippe, Hommage a Rossini: 24 Pensees Musicales, Op. 75: IX. Andantino In D Major\"",
+        "trackId": "6zPGLvArxD15tW4zJFwbqI"
+      },
+      "elementId": "item563",
+      "href": "https://everynoise.com/engenremap-earlyromanticera.html"
+    },
+    {
+      "genreName": "italian romanticism",
+      "positioning": {
+        "top": 22180,
+        "left": 341
+      },
+      "style": {
+        "color": "#2e9738",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/abf6abbe3424d87aafa1efadf207531c1bd2b788",
+        "title": "e.g. Gioachino Rossini \"Il barbiere di Siviglia: Overture (Sinfonia)\"",
+        "trackId": "1chTrqszWQEOP4RsNuOZf7"
+      },
+      "elementId": "item1477",
+      "href": "https://everynoise.com/engenremap-italianromanticism.html"
+    },
+    {
+      "genreName": "italian opera",
+      "positioning": {
+        "top": 22122,
+        "left": 333
+      },
+      "style": {
+        "color": "#2e972e",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e3ba7a8f01561375c2f5b440bfbac71b27397ae5",
+        "title": "e.g. Gaetano Donizetti \"L'elisir d'amore / Act II: \"Una furtiva lagrima\"\"",
+        "trackId": "7DKv6FjD4xxeT4ZmEdec9W"
+      },
+      "elementId": "item1589",
+      "href": "https://everynoise.com/engenremap-italianopera.html"
+    },
+    {
+      "genreName": "opera",
+      "positioning": {
+        "top": 22268,
+        "left": 315
+      },
+      "style": {
+        "color": "#329824",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9c719490a3fc20ea39b937ccb995b2f2be12d38d",
+        "title": "e.g. Joyce DiDonato \"Handel: Rinaldo, HWV 7, Act 2: \"Lascia ch'io pianga\" (Almirena)\"",
+        "trackId": "2Sbb5o2R6zci4L0xEQhsvK"
+      },
+      "elementId": "item2615",
+      "href": "https://everynoise.com/engenremap-opera.html"
+    }
   ]
 }

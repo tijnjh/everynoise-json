@@ -15,10 +15,62 @@
   },
   "elementId": "item32",
   "href": "https://everynoise.com/artistprofile.html?id=1nLQWXXs7ZauI4SC6rUFPV",
-  "id": "1nLQWXXs7ZauI4SC6rUFPV",
+  "spotifyId": "1nLQWXXs7ZauI4SC6rUFPV",
+  "itunesId": 675919606,
   "genres": [
-    "azontobeats",
-    "ndombolo",
-    "musiqueurbainekinshasa"
+    {
+      "genreName": "azontobeats",
+      "positioning": {
+        "top": 8714,
+        "left": 1026
+      },
+      "style": {
+        "color": "#be8606",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/468985d9238cf7154010b470eae25c6a0ba82ba5",
+        "title": "e.g. Serge Beynaud \"C'est dosé\"",
+        "trackId": "0UWLz61FiuLAEcpLebbvZB"
+      },
+      "elementId": "item352",
+      "href": "https://everynoise.com/engenremap-azontobeats.html"
+    },
+    {
+      "genreName": "ndombolo",
+      "positioning": {
+        "top": 11129,
+        "left": 868
+      },
+      "style": {
+        "color": "#c28014",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1bd388bdddd7fd1df48e6a852981b7aeb49b3022",
+        "title": "e.g. Wenge BCBG Les Anges Adorables \"Omba\"",
+        "trackId": "2qSeCSS35TOBtjkvpJiS9b"
+      },
+      "elementId": "item2355",
+      "href": "https://everynoise.com/engenremap-ndombolo.html"
+    },
+    {
+      "genreName": "musique urbaine kinshasa",
+      "positioning": {
+        "top": 12338,
+        "left": 990
+      },
+      "style": {
+        "color": "#ba8a06",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/50875c35412c55ae4c3e314dd4698fcef086b8c4",
+        "title": "e.g. GAZ FABILOUSS \"Caler Son\"",
+        "trackId": "25pSrJeOvKV8XriNxi73dI"
+      },
+      "elementId": "item2689",
+      "href": "https://everynoise.com/engenremap-musiqueurbainekinshasa.html"
+    }
   ]
 }

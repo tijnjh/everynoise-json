@@ -15,9 +15,44 @@
   },
   "elementId": "item22",
   "href": "https://everynoise.com/artistprofile.html?id=6r1OIJXsdVTkhH6ueDzOew",
-  "id": "6r1OIJXsdVTkhH6ueDzOew",
+  "spotifyId": "6r1OIJXsdVTkhH6ueDzOew",
+  "itunesId": null,
   "genres": [
-    "trapcarioca",
-    "grimebrasileiro"
+    {
+      "genreName": "trap carioca",
+      "positioning": {
+        "top": 6754,
+        "left": 1117
+      },
+      "style": {
+        "color": "#8f9b06",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ebba4780ace2c4e8921fb4487e38ca01517d8f2d",
+        "title": "e.g. Flacko \"COSTA QUENTE\"",
+        "trackId": "2yHnXbTET5KS5gtrgSMvNN"
+      },
+      "elementId": "item1167",
+      "href": "https://everynoise.com/engenremap-trapcarioca.html"
+    },
+    {
+      "genreName": "grime brasileiro",
+      "positioning": {
+        "top": 10333,
+        "left": 1068
+      },
+      "style": {
+        "color": "#a08b15",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6bbf03be7fcd224920b2b9bc55edef2def130a48",
+        "title": "e.g. SD9 \"40°.40, Pt. I\"",
+        "trackId": "2WmSlxpP3pauTMuWyQVd6C"
+      },
+      "elementId": "item1777",
+      "href": "https://everynoise.com/engenremap-grimebrasileiro.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item10",
   "href": "https://everynoise.com/artistprofile.html?id=6e0fDFs6QyTDvTcTDLFq9O",
-  "id": "6e0fDFs6QyTDvTcTDLFq9O",
+  "spotifyId": "6e0fDFs6QyTDvTcTDLFq9O",
+  "itunesId": null,
   "genres": [
-    "nordicshoegaze",
-    "finnishpsychedelicrock"
+    {
+      "genreName": "nordic shoegaze",
+      "positioning": {
+        "top": 7100,
+        "left": 221
+      },
+      "style": {
+        "color": "#af8072",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f3052303088e4f9800eabc1d622b8a8c9856affb",
+        "title": "e.g. The Radio Dept. \"Pulling Our Weight\"",
+        "trackId": "5JfibYpOT2Rtw6a0iWHiNm"
+      },
+      "elementId": "item4300",
+      "href": "https://everynoise.com/engenremap-nordicshoegaze.html"
+    },
+    {
+      "genreName": "finnish psychedelic rock",
+      "positioning": {
+        "top": 11514,
+        "left": 238
+      },
+      "style": {
+        "color": "#a9797e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/680f945d946b56c1a65bf535a32fb3420802cdfa",
+        "title": "e.g. Death Hawks \"Black Acid\"",
+        "trackId": "79wFxHIwLa9mzaheh7hpHE"
+      },
+      "elementId": "item5425",
+      "href": "https://everynoise.com/engenremap-finnishpsychedelicrock.html"
+    }
   ]
 }

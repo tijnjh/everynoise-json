@@ -15,10 +15,62 @@
   },
   "elementId": "item4",
   "href": "https://everynoise.com/artistprofile.html?id=7cTXfwpe9peK0UE1bZyIWZ",
-  "id": "7cTXfwpe9peK0UE1bZyIWZ",
+  "spotifyId": "7cTXfwpe9peK0UE1bZyIWZ",
+  "itunesId": 1264976426,
   "genres": [
-    "childrensmusic",
-    "cartoon",
-    "dongyo"
+    {
+      "genreName": "children's music",
+      "positioning": {
+        "top": 12524,
+        "left": 1066
+      },
+      "style": {
+        "color": "#78920f",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e164782566f1fc73e8b9bf658ad0ae83b2a4a4ea",
+        "title": "e.g. Grover \"Old MacDonald Had a Farm\"",
+        "trackId": "6w9nu3LpQlk1l55WTW4jRh"
+      },
+      "elementId": "item274",
+      "href": "https://everynoise.com/engenremap-childrensmusic.html"
+    },
+    {
+      "genreName": "cartoon",
+      "positioning": {
+        "top": 11665,
+        "left": 1203
+      },
+      "style": {
+        "color": "#7d8006",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/435ddf6013e10fc525cbc99f5ae74d3657a778b7",
+        "title": "e.g. Secunda Wood \"Spa Science (From Gabby's Dollhouse)\"",
+        "trackId": "7MSOKqfPJr8jrCC9CV1RJJ"
+      },
+      "elementId": "item659",
+      "href": "https://everynoise.com/engenremap-cartoon.html"
+    },
+    {
+      "genreName": "dong-yo",
+      "positioning": {
+        "top": 11667,
+        "left": 1051
+      },
+      "style": {
+        "color": "#8f9116",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/457787153065d966391e97875bcaa2dabe5fd2a9",
+        "title": "e.g. 팡팡동요 \"개구리 왕눈이\"",
+        "trackId": "4855M6EqzcnyWp9bc4gSxZ"
+      },
+      "elementId": "item1738",
+      "href": "https://everynoise.com/engenremap-dongyo.html"
+    }
   ]
 }

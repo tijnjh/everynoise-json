@@ -15,12 +15,98 @@
   },
   "elementId": "item75",
   "href": "https://everynoise.com/artistprofile.html?id=3HZQm7muBa4Ho0p8K9X82M",
-  "id": "3HZQm7muBa4Ho0p8K9X82M",
+  "spotifyId": "3HZQm7muBa4Ho0p8K9X82M",
+  "itunesId": 355816993,
   "genres": [
-    "doommetal",
-    "australianmetal",
-    "progressivedoom",
-    "deathdoom",
-    "funeraldoom"
+    {
+      "genreName": "doom metal",
+      "positioning": {
+        "top": 10892,
+        "left": 149
+      },
+      "style": {
+        "color": "#b57160",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7ec66692fc92606d6f29ed6d679022accddc713b",
+        "title": "e.g. Cathedral \"Hopkins (Witchfinder General)\"",
+        "trackId": "77cgeHw3mJPfKjivt1HRk1"
+      },
+      "elementId": "item1883",
+      "href": "https://everynoise.com/engenremap-doommetal.html"
+    },
+    {
+      "genreName": "australian metal",
+      "positioning": {
+        "top": 8037,
+        "left": 176
+      },
+      "style": {
+        "color": "#d7505c",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b704a28539e46b7e321802ee3e0f8ccae676f0dd",
+        "title": "e.g. Psycroptic \"Ob(Servant)\"",
+        "trackId": "5kiTQa4zZbzWpinynTou1X"
+      },
+      "elementId": "item2951",
+      "href": "https://everynoise.com/engenremap-australianmetal.html"
+    },
+    {
+      "genreName": "progressive doom",
+      "positioning": {
+        "top": 9525,
+        "left": 158
+      },
+      "style": {
+        "color": "#b27558",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ffa3e027e2278b725671296393dd189be8acb511",
+        "title": "e.g. Anathema \"One Last Goodbye - Remastered\"",
+        "trackId": "0jQxDAN0CBuIdAqbR4OnzV"
+      },
+      "elementId": "item3401",
+      "href": "https://everynoise.com/engenremap-progressivedoom.html"
+    },
+    {
+      "genreName": "death doom",
+      "positioning": {
+        "top": 10551,
+        "left": 74
+      },
+      "style": {
+        "color": "#c15ea3",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/522f14d6c674470bd6b9d6370cd2778f384bd3e4",
+        "title": "e.g. Mortiferum \"Eternal Procession\"",
+        "trackId": "6sWQO7NNedv8IHKUNZo6TO"
+      },
+      "elementId": "item4776",
+      "href": "https://everynoise.com/engenremap-deathdoom.html"
+    },
+    {
+      "genreName": "funeral doom",
+      "positioning": {
+        "top": 11357,
+        "left": 50
+      },
+      "style": {
+        "color": "#8882b0",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b4d49070405fa7391579f1c881c6a1635c003af4",
+        "title": "e.g. Mournful Congregation \"The Indwelling Ascent\"",
+        "trackId": "05hK5CVkjtvdsb5A5EZrYQ"
+      },
+      "elementId": "item4977",
+      "href": "https://everynoise.com/engenremap-funeraldoom.html"
+    }
   ]
 }

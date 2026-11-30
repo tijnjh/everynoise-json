@@ -15,9 +15,44 @@
   },
   "elementId": "item33",
   "href": "https://everynoise.com/artistprofile.html?id=4DZ5WAz204QjKXcZVPAARX",
-  "id": "4DZ5WAz204QjKXcZVPAARX",
+  "spotifyId": "4DZ5WAz204QjKXcZVPAARX",
+  "itunesId": null,
   "genres": [
-    "turkcedrill",
-    "turkcetrapmetal"
+    {
+      "genreName": "turkce drill",
+      "positioning": {
+        "top": 5009,
+        "left": 1032
+      },
+      "style": {
+        "color": "#999718",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d9e3fbc77d24aae1b5c53221a21dc32e5b769c6a",
+        "title": "e.g. Organize \"Yolunda \"pavyon\"\"",
+        "trackId": "0i0kO2WYXFNkyB6aTJbPGo"
+      },
+      "elementId": "item616",
+      "href": "https://everynoise.com/engenremap-turkcedrill.html"
+    },
+    {
+      "genreName": "turkce trap metal",
+      "positioning": {
+        "top": 4775,
+        "left": 834
+      },
+      "style": {
+        "color": "#aa8818",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/63199ec0e345e01a17a9aeb38ea950db5ed2a289",
+        "title": "e.g. 7ER0 \"Benim İşim\"",
+        "trackId": "7EPD8wThuMzi2SJCXkjpCx"
+      },
+      "elementId": "item2821",
+      "href": "https://everynoise.com/engenremap-turkcetrapmetal.html"
+    }
   ]
 }

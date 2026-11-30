@@ -15,10 +15,62 @@
   },
   "elementId": "item23",
   "href": "https://everynoise.com/artistprofile.html?id=0nzBNRk3mkMY4cPCntReI6",
-  "id": "0nzBNRk3mkMY4cPCntReI6",
+  "spotifyId": "0nzBNRk3mkMY4cPCntReI6",
+  "itunesId": null,
   "genres": [
-    "italodisco",
-    "newitalodisco",
-    "spacesynth"
+    {
+      "genreName": "italo disco",
+      "positioning": {
+        "top": 2054,
+        "left": 977
+      },
+      "style": {
+        "color": "#ba823f",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/29cb5b8e51042c8c0704fcc7b41b456410404fab",
+        "title": "e.g. Miko Mission \"How old are you\"",
+        "trackId": "6hJHHOcgca3bZJsqPtg2og"
+      },
+      "elementId": "item1141",
+      "href": "https://everynoise.com/engenremap-italodisco.html"
+    },
+    {
+      "genreName": "new italo disco",
+      "positioning": {
+        "top": 906,
+        "left": 895
+      },
+      "style": {
+        "color": "#cb8540",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/074f26723d4224f3ccc58c4c4d3077fafe793467",
+        "title": "e.g. Birizdo I Am \"Nobody\"",
+        "trackId": "4P5mWIzAv5DxJUhpDwF2Mr"
+      },
+      "elementId": "item2155",
+      "href": "https://everynoise.com/engenremap-newitalodisco.html"
+    },
+    {
+      "genreName": "spacesynth",
+      "positioning": {
+        "top": 2635,
+        "left": 739
+      },
+      "style": {
+        "color": "#ab8b86",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d107c24196668cff50df7e197c18ffdadffe3d2c",
+        "title": "e.g. Galaxion \"Nekomimi's Song\"",
+        "trackId": "62NZgmz7fosqO1rPyTq4CU"
+      },
+      "elementId": "item4217",
+      "href": "https://everynoise.com/engenremap-spacesynth.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item16",
   "href": "https://everynoise.com/artistprofile.html?id=58JUcJgPMahuJHcVQM5CNL",
-  "id": "58JUcJgPMahuJHcVQM5CNL",
+  "spotifyId": "58JUcJgPMahuJHcVQM5CNL",
+  "itunesId": null,
   "genres": [
-    "darkdisco",
-    "electronicachilena"
+    {
+      "genreName": "dark disco",
+      "positioning": {
+        "top": 853,
+        "left": 1240
+      },
+      "style": {
+        "color": "#af91b6",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/425d3a2a722bb2f565a8bbf9a4d97aac4046308d",
+        "title": "e.g. Theus Mago \"Jingo\"",
+        "trackId": "5dFacG3guLAgW8rQAHqDCj"
+      },
+      "elementId": "item2429",
+      "href": "https://everynoise.com/engenremap-darkdisco.html"
+    },
+    {
+      "genreName": "electronica chilena",
+      "positioning": {
+        "top": 2847,
+        "left": 1090
+      },
+      "style": {
+        "color": "#a7899a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/54d2ca5854444bdf836c588b3ca34fe9ba2a82b7",
+        "title": "e.g. Alejandro Paz \"El House\"",
+        "trackId": "0KYk7CjvXEfYlrVUr1vwch"
+      },
+      "elementId": "item4139",
+      "href": "https://everynoise.com/engenremap-electronicachilena.html"
+    }
   ]
 }

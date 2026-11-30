@@ -15,10 +15,62 @@
   },
   "elementId": "item19",
   "href": "https://everynoise.com/artistprofile.html?id=7gAcNqHWOMnqnsTBjq7v0T",
-  "id": "7gAcNqHWOMnqnsTBjq7v0T",
+  "spotifyId": "7gAcNqHWOMnqnsTBjq7v0T",
+  "itunesId": null,
   "genres": [
-    "cancionmelodica",
-    "popromantico",
-    "yeye"
+    {
+      "genreName": "cancion melodica",
+      "positioning": {
+        "top": 16891,
+        "left": 607
+      },
+      "style": {
+        "color": "#6d9305",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/06d6db803f9abf09ef2869fa2af327905e1b6fd8",
+        "title": "e.g. Massiel \"Brindaremos por él\"",
+        "trackId": "3FVpM9dyJHgiTNYcp87dId"
+      },
+      "elementId": "item363",
+      "href": "https://everynoise.com/engenremap-cancionmelodica.html"
+    },
+    {
+      "genreName": "pop romantico",
+      "positioning": {
+        "top": 14143,
+        "left": 607
+      },
+      "style": {
+        "color": "#888c08",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/00e62b2058395d2ada2bdacfe155458fe15a8c5b",
+        "title": "e.g. Heleno \"La Chica de la Boutique\"",
+        "trackId": "3F1cgb9Na1wDhf5OtIpqMu"
+      },
+      "elementId": "item643",
+      "href": "https://everynoise.com/engenremap-popromantico.html"
+    },
+    {
+      "genreName": "ye ye",
+      "positioning": {
+        "top": 16686,
+        "left": 711
+      },
+      "style": {
+        "color": "#758b07",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c2481c1728af73551f2de1b3c7fceaa593e7b8f5",
+        "title": "e.g. Nicoletta \"Mamy Blue\"",
+        "trackId": "0DB1tWW1bAnixC5MaWuLHX"
+      },
+      "elementId": "item1070",
+      "href": "https://everynoise.com/engenremap-yeye.html"
+    }
   ]
 }

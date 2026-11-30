@@ -15,9 +15,44 @@
   },
   "elementId": "item78",
   "href": "https://everynoise.com/artistprofile.html?id=5PwNhjhYnwgj7GNUH8jj9p",
-  "id": "5PwNhjhYnwgj7GNUH8jj9p",
+  "spotifyId": "5PwNhjhYnwgj7GNUH8jj9p",
+  "itunesId": 187061266,
   "genres": [
-    "mandible",
-    "minimalsynth"
+    {
+      "genreName": "mandible",
+      "positioning": {
+        "top": 12480,
+        "left": 364
+      },
+      "style": {
+        "color": "#7286b8",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bec82e8a5fa34ffa262939d6701ae2190c5e1bfd",
+        "title": "e.g. Vladislav Delay \"Untitled Track\"",
+        "trackId": "4iLR3VSwca22jEErOGC9rT"
+      },
+      "elementId": "item3846",
+      "href": "https://everynoise.com/engenremap-mandible.html"
+    },
+    {
+      "genreName": "minimal synth",
+      "positioning": {
+        "top": 4208,
+        "left": 739
+      },
+      "style": {
+        "color": "#9e8aa6",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a2a7d1ed8fc4a9dc64792313a079729e317a424d",
+        "title": "e.g. Ortrotasce \"World Unrelated\"",
+        "trackId": "0MzEfBVrKL4pgTWqnpeBeC"
+      },
+      "elementId": "item5605",
+      "href": "https://everynoise.com/engenremap-minimalsynth.html"
+    }
   ]
 }

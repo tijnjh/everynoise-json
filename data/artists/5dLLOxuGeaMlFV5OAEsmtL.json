@@ -15,9 +15,44 @@
   },
   "elementId": "item100",
   "href": "https://everynoise.com/artistprofile.html?id=5dLLOxuGeaMlFV5OAEsmtL",
-  "id": "5dLLOxuGeaMlFV5OAEsmtL",
+  "spotifyId": "5dLLOxuGeaMlFV5OAEsmtL",
+  "itunesId": 15778745,
   "genres": [
-    "hardcorepunk",
-    "texaspunk"
+    {
+      "genreName": "hardcore punk",
+      "positioning": {
+        "top": 10687,
+        "left": 287
+      },
+      "style": {
+        "color": "#df452d",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/dabdf303a572a3ed0a43df6061a21d7416a3878a",
+        "title": "e.g. Gang Green \"Alcohol\"",
+        "trackId": "3VLCU9gSkSHgmgXaLQ4I8I"
+      },
+      "elementId": "item796",
+      "href": "https://everynoise.com/engenremap-hardcorepunk.html"
+    },
+    {
+      "genreName": "texas punk",
+      "positioning": {
+        "top": 9995,
+        "left": 335
+      },
+      "style": {
+        "color": "#d8532e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d3b665eeda1b206ab583328ff0fbf84587cab5b8",
+        "title": "e.g. Sniper 66 \"Annihilator\"",
+        "trackId": "6iuyJWITxQK57XgFeDVpbj"
+      },
+      "elementId": "item4116",
+      "href": "https://everynoise.com/engenremap-texaspunk.html"
+    }
   ]
 }

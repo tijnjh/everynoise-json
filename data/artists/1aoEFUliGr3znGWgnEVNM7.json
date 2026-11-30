@@ -15,9 +15,44 @@
   },
   "elementId": "item97",
   "href": "https://everynoise.com/artistprofile.html?id=1aoEFUliGr3znGWgnEVNM7",
-  "id": "1aoEFUliGr3znGWgnEVNM7",
+  "spotifyId": "1aoEFUliGr3znGWgnEVNM7",
+  "itunesId": null,
   "genres": [
-    "environmental",
-    "asmr"
+    {
+      "genreName": "environmental",
+      "positioning": {
+        "top": 17154,
+        "left": 43
+      },
+      "style": {
+        "color": "#b000c8",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/97e27540c3030b12eb2a231dbaf186682ade7abd",
+        "title": "e.g. Forest FX \"Campfire Rain\"",
+        "trackId": "00dvgIjHF7R8OVfNTlEusF"
+      },
+      "elementId": "item445",
+      "href": "https://everynoise.com/engenremap-environmental.html"
+    },
+    {
+      "genreName": "asmr",
+      "positioning": {
+        "top": 15546,
+        "left": 443
+      },
+      "style": {
+        "color": "#79009a",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7192d131a1692eda01c9f78edc936173e050a8c2",
+        "title": "e.g. Alexa ASMR \"Intense Crinkle Sounds for Sleep\"",
+        "trackId": "47kEl0e0BGd3Y1afqIPWIM"
+      },
+      "elementId": "item817",
+      "href": "https://everynoise.com/engenremap-asmr.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item105",
   "href": "https://everynoise.com/artistprofile.html?id=1LrwZBHqOs7YZianBDKVIz",
-  "id": "1LrwZBHqOs7YZianBDKVIz",
+  "spotifyId": "1LrwZBHqOs7YZianBDKVIz",
+  "itunesId": null,
   "genres": [
-    "dutchrock",
-    "dutchindie"
+    {
+      "genreName": "dutch rock",
+      "positioning": {
+        "top": 10313,
+        "left": 551
+      },
+      "style": {
+        "color": "#97850c",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/088ac9456f01716dfe85e0b0fbcf7811642ddaa7",
+        "title": "e.g. Van Dik Hout \"Stil In Mij\"",
+        "trackId": "3xOiF0xnt47PgOwprICudF"
+      },
+      "elementId": "item644",
+      "href": "https://everynoise.com/engenremap-dutchrock.html"
+    },
+    {
+      "genreName": "dutch indie",
+      "positioning": {
+        "top": 11031,
+        "left": 547
+      },
+      "style": {
+        "color": "#928825",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/39179debe2740f6e86a711cc7c18935dc45d9bf1",
+        "title": "e.g. Spinvis \"Voor Ik Vergeet\"",
+        "trackId": "5lQozZo5ESEJ1g2cWjetba"
+      },
+      "elementId": "item1243",
+      "href": "https://everynoise.com/engenremap-dutchindie.html"
+    }
   ]
 }

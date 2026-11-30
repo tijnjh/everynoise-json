@@ -15,9 +15,44 @@
   },
   "elementId": "item40",
   "href": "https://everynoise.com/artistprofile.html?id=2LtwY1FwTKv3Ox8h8oFGLa",
-  "id": "2LtwY1FwTKv3Ox8h8oFGLa",
+  "spotifyId": "2LtwY1FwTKv3Ox8h8oFGLa",
+  "itunesId": null,
   "genres": [
-    "electropopfrancais",
-    "raggajungle"
+    {
+      "genreName": "electro-pop francais",
+      "positioning": {
+        "top": 5588,
+        "left": 877
+      },
+      "style": {
+        "color": "#949535",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/00be3a1cf12bfb38563a8c8244248388f9990173",
+        "title": "e.g. The Pirouettes \"L'escalier\"",
+        "trackId": "5hzrMB6Z3ut3wGnm5e8vfy"
+      },
+      "elementId": "item1297",
+      "href": "https://everynoise.com/engenremap-electropopfrancais.html"
+    },
+    {
+      "genreName": "ragga jungle",
+      "positioning": {
+        "top": 2119,
+        "left": 1108
+      },
+      "style": {
+        "color": "#d3804b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/985a81628db362ec86712d04aec8dfdebd88e0dd",
+        "title": "e.g. Benny Page \"Walk Like A Junglist\"",
+        "trackId": "46vk0UBzLCn5vuMLXN9KBG"
+      },
+      "elementId": "item2174",
+      "href": "https://everynoise.com/engenremap-raggajungle.html"
+    }
   ]
 }

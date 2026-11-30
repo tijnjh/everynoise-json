@@ -15,9 +15,44 @@
   },
   "elementId": "item69",
   "href": "https://everynoise.com/artistprofile.html?id=6oi7ymFgpQ21Q4QJf2keDJ",
-  "id": "6oi7ymFgpQ21Q4QJf2keDJ",
+  "spotifyId": "6oi7ymFgpQ21Q4QJf2keDJ",
+  "itunesId": null,
   "genres": [
-    "euskalmusica",
-    "basquefolk"
+    {
+      "genreName": "euskal musica",
+      "positioning": {
+        "top": 12897,
+        "left": 556
+      },
+      "style": {
+        "color": "#829113",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/327a4b0ee83efc8a383ebed82c3eb1d5e3b6bc03",
+        "title": "e.g. Izaki Gardenak \"Amaieratik hasi\"",
+        "trackId": "77xpAdqm6lXB42a0JsjU6j"
+      },
+      "elementId": "item2612",
+      "href": "https://everynoise.com/engenremap-euskalmusica.html"
+    },
+    {
+      "genreName": "basque folk",
+      "positioning": {
+        "top": 15263,
+        "left": 781
+      },
+      "style": {
+        "color": "#699c21",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/152a96cadae135a17f40a9198149cafad27784ba",
+        "title": "e.g. Pier Paul Berzaitz \"Baratze bat\"",
+        "trackId": "4DOJwx8MZvR4N3wzC73uWO"
+      },
+      "elementId": "item4916",
+      "href": "https://everynoise.com/engenremap-basquefolk.html"
+    }
   ]
 }

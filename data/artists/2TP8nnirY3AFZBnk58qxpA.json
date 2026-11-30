@@ -15,9 +15,44 @@
   },
   "elementId": "item61",
   "href": "https://everynoise.com/artistprofile.html?id=2TP8nnirY3AFZBnk58qxpA",
-  "id": "2TP8nnirY3AFZBnk58qxpA",
+  "spotifyId": "2TP8nnirY3AFZBnk58qxpA",
+  "itunesId": null,
   "genres": [
-    "japanesemetalcore",
-    "japanesedeathmetal"
+    {
+      "genreName": "japanese metalcore",
+      "positioning": {
+        "top": 4771,
+        "left": 214
+      },
+      "style": {
+        "color": "#e84f26",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/361330df2cbe44057dc8ec787060bedc5a2d7fc3",
+        "title": "e.g. Foad \"Wheel of Life\"",
+        "trackId": "4RBjPhD7p6XHgyR9WyhFDj"
+      },
+      "elementId": "item1827",
+      "href": "https://everynoise.com/engenremap-japanesemetalcore.html"
+    },
+    {
+      "genreName": "japanese death metal",
+      "positioning": {
+        "top": 7522,
+        "left": 134
+      },
+      "style": {
+        "color": "#e9417a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1b775e77b443ec6e8dafe47bec869adb1e6c49f0",
+        "title": "e.g. THOUSAND EYES \"Betrayer\"",
+        "trackId": "3qxreRdZghI4Rb7Ry8KCJz"
+      },
+      "elementId": "item4750",
+      "href": "https://everynoise.com/engenremap-japanesedeathmetal.html"
+    }
   ]
 }

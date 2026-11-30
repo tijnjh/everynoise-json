@@ -15,9 +15,44 @@
   },
   "elementId": "item41",
   "href": "https://everynoise.com/artistprofile.html?id=6IA9bnUl4qnaVG7fLgESJU",
-  "id": "6IA9bnUl4qnaVG7fLgESJU",
+  "spotifyId": "6IA9bnUl4qnaVG7fLgESJU",
+  "itunesId": null,
   "genres": [
-    "skamexicano",
-    "jazzchileno"
+    {
+      "genreName": "ska mexicano",
+      "positioning": {
+        "top": 8236,
+        "left": 777
+      },
+      "style": {
+        "color": "#c67418",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/78bec3aa8d4491fc07d8281fd57f1a78dd6e2837",
+        "title": "e.g. Rambookiss \"Que Nada Nos Detenga\"",
+        "trackId": "0vCMiKQLbr03Y21u20dZHz"
+      },
+      "elementId": "item870",
+      "href": "https://everynoise.com/engenremap-skamexicano.html"
+    },
+    {
+      "genreName": "jazz chileno",
+      "positioning": {
+        "top": 16301,
+        "left": 756
+      },
+      "style": {
+        "color": "#748f7c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9b7e3adebb9d9611606361bc34339d1ff9d0a4e6",
+        "title": "e.g. Nicolás Vera \"Abril\"",
+        "trackId": "2blRcvMPseeUi84dY7Pwvz"
+      },
+      "elementId": "item5419",
+      "href": "https://everynoise.com/engenremap-jazzchileno.html"
+    }
   ]
 }

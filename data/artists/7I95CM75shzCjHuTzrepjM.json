@@ -15,9 +15,44 @@
   },
   "elementId": "item1",
   "href": "https://everynoise.com/artistprofile.html?id=7I95CM75shzCjHuTzrepjM",
-  "id": "7I95CM75shzCjHuTzrepjM",
+  "spotifyId": "7I95CM75shzCjHuTzrepjM",
+  "itunesId": 1118452716,
   "genres": [
-    "blackpunk",
-    "ukdiypunk"
+    {
+      "genreName": "black punk",
+      "positioning": {
+        "top": 8693,
+        "left": 396
+      },
+      "style": {
+        "color": "#cd5b2d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/df9bc47b301d93ce55d4b1d9e733dc305b43885c",
+        "title": "e.g. Pleasure Venom \"Hive\"",
+        "trackId": "44klNNmsylLmjcasFHLfOT"
+      },
+      "elementId": "item2959",
+      "href": "https://everynoise.com/engenremap-blackpunk.html"
+    },
+    {
+      "genreName": "uk diy punk",
+      "positioning": {
+        "top": 8322,
+        "left": 294
+      },
+      "style": {
+        "color": "#dc571d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/657639a3119ffc85df36757e6d5c296315cdd6c1",
+        "title": "e.g. Pizzatramp \"My Back's Fucking Fucked\"",
+        "trackId": "793uBrMoSkk4gNC5ksEQ14"
+      },
+      "elementId": "item4618",
+      "href": "https://everynoise.com/engenremap-ukdiypunk.html"
+    }
   ]
 }

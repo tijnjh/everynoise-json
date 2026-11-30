@@ -15,9 +15,44 @@
   },
   "elementId": "item66",
   "href": "https://everynoise.com/artistprofile.html?id=1PByAXvcWN91nfYuyatk3W",
-  "id": "1PByAXvcWN91nfYuyatk3W",
+  "spotifyId": "1PByAXvcWN91nfYuyatk3W",
+  "itunesId": null,
   "genres": [
-    "britishinvasion",
-    "merseybeat"
+    {
+      "genreName": "british invasion",
+      "positioning": {
+        "top": 12646,
+        "left": 642
+      },
+      "style": {
+        "color": "#987d20",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e9ef32f32f8ecd35001b0d4a9edcbf992330094e",
+        "title": "e.g. Billy J. Kramer \"Bad to Me\"",
+        "trackId": "5fSMV4bZ7qaSIdvUMlxDpR"
+      },
+      "elementId": "item184",
+      "href": "https://everynoise.com/engenremap-britishinvasion.html"
+    },
+    {
+      "genreName": "merseybeat",
+      "positioning": {
+        "top": 14847,
+        "left": 636
+      },
+      "style": {
+        "color": "#82840a",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e866ac247960d2e75abc4d644371f4c7ede6e229",
+        "title": "e.g. The Merseybeats \"I Think Of You\"",
+        "trackId": "65hu3hRDEi7kNWa9hDZJjY"
+      },
+      "elementId": "item284",
+      "href": "https://everynoise.com/engenremap-merseybeat.html"
+    }
   ]
 }

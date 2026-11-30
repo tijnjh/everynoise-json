@@ -15,9 +15,44 @@
   },
   "elementId": "item217",
   "href": "https://everynoise.com/artistprofile.html?id=4k7b3DWqBnYpobDWbNWLdM",
-  "id": "4k7b3DWqBnYpobDWbNWLdM",
+  "spotifyId": "4k7b3DWqBnYpobDWbNWLdM",
+  "itunesId": null,
   "genres": [
-    "newwavepop",
-    "newromantic"
+    {
+      "genreName": "new wave pop",
+      "positioning": {
+        "top": 5552,
+        "left": 705
+      },
+      "style": {
+        "color": "#ab7d14",
+        "fontSize": "115%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/14bab659cdd73644ed4dbe48409c370fd1b587a9",
+        "title": "e.g. Belinda Carlisle \"Heaven Is A Place On Earth - Promo 7\" Edit\"",
+        "trackId": "3EvpaRZkKWxsgDIO2zMH7g"
+      },
+      "elementId": "item61",
+      "href": "https://everynoise.com/engenremap-newwavepop.html"
+    },
+    {
+      "genreName": "new romantic",
+      "positioning": {
+        "top": 4646,
+        "left": 689
+      },
+      "style": {
+        "color": "#b3791c",
+        "fontSize": "113%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e17625c0d5ffe9165cec52e953f6175c7b1b5420",
+        "title": "e.g. Thompson Twins \"Hold Me Now\"",
+        "trackId": "43h4FonpCeaaURpFpiQsf9"
+      },
+      "elementId": "item87",
+      "href": "https://everynoise.com/engenremap-newromantic.html"
+    }
   ]
 }

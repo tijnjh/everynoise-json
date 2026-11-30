@@ -15,9 +15,44 @@
   },
   "elementId": "item43",
   "href": "https://everynoise.com/artistprofile.html?id=5ahSHu8Ulm48wkQalpmjb5",
-  "id": "5ahSHu8Ulm48wkQalpmjb5",
+  "spotifyId": "5ahSHu8Ulm48wkQalpmjb5",
+  "itunesId": null,
   "genres": [
-    "mexicanrockandroll",
-    "mexicanclassicrock"
+    {
+      "genreName": "mexican rock-and-roll",
+      "positioning": {
+        "top": 14749,
+        "left": 790
+      },
+      "style": {
+        "color": "#828e09",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/19cb27ebb3b7df384dbc78d0ceec695ba8b09873",
+        "title": "e.g. Los Johnny Jets \"Es Lupe (Hang on Sloopy)\"",
+        "trackId": "2f1peFe1ZsooujEetXrmPn"
+      },
+      "elementId": "item753",
+      "href": "https://everynoise.com/engenremap-mexicanrockandroll.html"
+    },
+    {
+      "genreName": "mexican classic rock",
+      "positioning": {
+        "top": 12807,
+        "left": 615
+      },
+      "style": {
+        "color": "#a97252",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/21887954e00ac09f28f06e048a3dc9ab3805e49c",
+        "title": "e.g. Nahuatl \"El Hongo\"",
+        "trackId": "11nP4a0rGP0UWyFWUpI70r"
+      },
+      "elementId": "item1328",
+      "href": "https://everynoise.com/engenremap-mexicanclassicrock.html"
+    }
   ]
 }

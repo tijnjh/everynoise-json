@@ -15,9 +15,44 @@
   },
   "elementId": "item19",
   "href": "https://everynoise.com/artistprofile.html?id=5TyGuNQ9ibfEiRE3Oyn3kk",
-  "id": "5TyGuNQ9ibfEiRE3Oyn3kk",
+  "spotifyId": "5TyGuNQ9ibfEiRE3Oyn3kk",
+  "itunesId": null,
   "genres": [
-    "finnishmetalcore",
-    "finnishhardcore"
+    {
+      "genreName": "finnish metalcore",
+      "positioning": {
+        "top": 2951,
+        "left": 179
+      },
+      "style": {
+        "color": "#e95732",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bb42a7ec4a93408e202b74e16052b694ca6a8b06",
+        "title": "e.g. Horizon Ignited \"Equal In Death\"",
+        "trackId": "0ZOnc8pcsky8MZtduXjDvy"
+      },
+      "elementId": "item4662",
+      "href": "https://everynoise.com/engenremap-finnishmetalcore.html"
+    },
+    {
+      "genreName": "finnish hardcore",
+      "positioning": {
+        "top": 10746,
+        "left": 249
+      },
+      "style": {
+        "color": "#e3472b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/15e83322acdb4bcc086fe7fc05942b707aa76259",
+        "title": "e.g. Aivolävistys \"Sätkynukkehuorat\"",
+        "trackId": "2H3uRYe1JYkcnrmGkUwsdQ"
+      },
+      "elementId": "item5328",
+      "href": "https://everynoise.com/engenremap-finnishhardcore.html"
+    }
   ]
 }

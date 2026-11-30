@@ -15,9 +15,44 @@
   },
   "elementId": "item121",
   "href": "https://everynoise.com/artistprofile.html?id=1KBB5t7pNUa4HbuUzx2SQ8",
-  "id": "1KBB5t7pNUa4HbuUzx2SQ8",
+  "spotifyId": "1KBB5t7pNUa4HbuUzx2SQ8",
+  "itunesId": null,
   "genres": [
-    "alternativeemo",
-    "melodichardcore"
+    {
+      "genreName": "alternative emo",
+      "positioning": {
+        "top": 6815,
+        "left": 317
+      },
+      "style": {
+        "color": "#c36e16",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6680e9ef0adc855ad00a0795926d38bbe86c28e3",
+        "title": "e.g. You Blew It! \"Match & Tinder\"",
+        "trackId": "1M5F0iablulCzXqiFSyRHI"
+      },
+      "elementId": "item575",
+      "href": "https://everynoise.com/engenremap-alternativeemo.html"
+    },
+    {
+      "genreName": "melodic hardcore",
+      "positioning": {
+        "top": 8693,
+        "left": 245
+      },
+      "style": {
+        "color": "#e74e15",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a013b987d3c93c8a6073acb358d47d07b0c5b0ce",
+        "title": "e.g. Strike Anywhere \"I'm Your Opposite Number\"",
+        "trackId": "4eFitXM5sj5S708388O7D3"
+      },
+      "elementId": "item2006",
+      "href": "https://everynoise.com/engenremap-melodichardcore.html"
+    }
   ]
 }

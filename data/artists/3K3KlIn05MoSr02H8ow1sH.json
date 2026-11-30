@@ -15,9 +15,44 @@
   },
   "elementId": "item85",
   "href": "https://everynoise.com/artistprofile.html?id=3K3KlIn05MoSr02H8ow1sH",
-  "id": "3K3KlIn05MoSr02H8ow1sH",
+  "spotifyId": "3K3KlIn05MoSr02H8ow1sH",
+  "itunesId": 362628341,
   "genres": [
-    "spanishnewwave",
-    "spanishpostpunk"
+    {
+      "genreName": "spanish new wave",
+      "positioning": {
+        "top": 6195,
+        "left": 618
+      },
+      "style": {
+        "color": "#bf7514",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/711afb883860695137a7de0df19aad3bb67b9a69",
+        "title": "e.g. Pistones \"El Pistolero\"",
+        "trackId": "5d0M8iFSNn4fonHyRT8yeq"
+      },
+      "elementId": "item806",
+      "href": "https://everynoise.com/engenremap-spanishnewwave.html"
+    },
+    {
+      "genreName": "spanish post-punk",
+      "positioning": {
+        "top": 6162,
+        "left": 341
+      },
+      "style": {
+        "color": "#c07254",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8aa723740c3f95c0dabebf1f3834c9470fb9ce24",
+        "title": "e.g. Antiguo Régimen \"Anoche Escupí Azul\"",
+        "trackId": "2EcmA4qCZ7PW0xTVSxsgga"
+      },
+      "elementId": "item3234",
+      "href": "https://everynoise.com/engenremap-spanishpostpunk.html"
+    }
   ]
 }

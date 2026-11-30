@@ -15,9 +15,44 @@
   },
   "elementId": "item142",
   "href": "https://everynoise.com/artistprofile.html?id=2zUkzaEkNhJWhwPJRrCLcK",
-  "id": "2zUkzaEkNhJWhwPJRrCLcK",
+  "spotifyId": "2zUkzaEkNhJWhwPJRrCLcK",
+  "itunesId": null,
   "genres": [
-    "kayokyoku",
-    "idolkayo"
+    {
+      "genreName": "kayokyoku",
+      "positioning": {
+        "top": 12240,
+        "left": 588
+      },
+      "style": {
+        "color": "#848f0b",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7ff6aaeb593acd36db4b03acbdd7746ac1ab11cf",
+        "title": "e.g. Hitomi Ishikawa \"まちぶせ\"",
+        "trackId": "08vpJLMyKhYe5RZa5TVgRe"
+      },
+      "elementId": "item1291",
+      "href": "https://everynoise.com/engenremap-kayokyoku.html"
+    },
+    {
+      "genreName": "idol kayo",
+      "positioning": {
+        "top": 7014,
+        "left": 736
+      },
+      "style": {
+        "color": "#a1860f",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/60096f1b2e0d61f38e4e7f49860edf7189c18463",
+        "title": "e.g. Iyo Matsumoto \"センチメンタル・ジャーニー\"",
+        "trackId": "6028CJWqOazuIkCT1StSmg"
+      },
+      "elementId": "item1604",
+      "href": "https://everynoise.com/engenremap-idolkayo.html"
+    }
   ]
 }

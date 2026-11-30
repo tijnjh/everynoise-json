@@ -15,9 +15,44 @@
   },
   "elementId": "item212",
   "href": "https://everynoise.com/artistprofile.html?id=4V1QUEgJ1ntLjgzZHQLD3Q",
-  "id": "4V1QUEgJ1ntLjgzZHQLD3Q",
+  "spotifyId": "4V1QUEgJ1ntLjgzZHQLD3Q",
+  "itunesId": null,
   "genres": [
-    "organichouse",
-    "deepprogressivehouse"
+    {
+      "genreName": "organic house",
+      "positioning": {
+        "top": 697,
+        "left": 1332
+      },
+      "style": {
+        "color": "#ab98c6",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f43c85173f066a0962467bc8d86a9fc867b85813",
+        "title": "e.g. Nhii \"Feather - Iorie & Madmotormiquel Remix\"",
+        "trackId": "5cPkKWedtNGlXW4sUdAgvz"
+      },
+      "elementId": "item1330",
+      "href": "https://everynoise.com/engenremap-organichouse.html"
+    },
+    {
+      "genreName": "deep progressive house",
+      "positioning": {
+        "top": 351,
+        "left": 1240
+      },
+      "style": {
+        "color": "#b998d6",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/906106a0896e6e66dcfe53dd0164e3377087465c",
+        "title": "e.g. Ewan Rill \"10 Targets\"",
+        "trackId": "5NUcDaruWLp3eYlQO485ry"
+      },
+      "elementId": "item4024",
+      "href": "https://everynoise.com/engenremap-deepprogressivehouse.html"
+    }
   ]
 }

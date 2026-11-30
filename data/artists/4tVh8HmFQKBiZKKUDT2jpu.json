@@ -15,9 +15,44 @@
   },
   "elementId": "item53",
   "href": "https://everynoise.com/artistprofile.html?id=4tVh8HmFQKBiZKKUDT2jpu",
-  "id": "4tVh8HmFQKBiZKKUDT2jpu",
+  "spotifyId": "4tVh8HmFQKBiZKKUDT2jpu",
+  "itunesId": null,
   "genres": [
-    "choro",
-    "brazilianclassicalpiano"
+    {
+      "genreName": "choro",
+      "positioning": {
+        "top": 18235,
+        "left": 901
+      },
+      "style": {
+        "color": "#5e9f91",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6fde1a384a4ad9c26e1d4267e231dd051f2e7b93",
+        "title": "e.g. Benedito Lacerda \"Um A Zero\"",
+        "trackId": "7hcGLZfZ9AW25kYaxeg1wa"
+      },
+      "elementId": "item3198",
+      "href": "https://everynoise.com/engenremap-choro.html"
+    },
+    {
+      "genreName": "brazilian classical piano",
+      "positioning": {
+        "top": 22326,
+        "left": 689
+      },
+      "style": {
+        "color": "#23a6dc",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f20dc20ec44690c964394096e435d4cd42b82929",
+        "title": "e.g. Nelson Freire \"Nocturne No. 1 in B flat minor, Op. 9 No. 1\"",
+        "trackId": "7vIJwiFD2FKiulXzCDMvc4"
+      },
+      "elementId": "item6085",
+      "href": "https://everynoise.com/engenremap-brazilianclassicalpiano.html"
+    }
   ]
 }

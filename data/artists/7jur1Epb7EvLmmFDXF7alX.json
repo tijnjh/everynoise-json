@@ -15,9 +15,44 @@
   },
   "elementId": "item16",
   "href": "https://everynoise.com/artistprofile.html?id=7jur1Epb7EvLmmFDXF7alX",
-  "id": "7jur1Epb7EvLmmFDXF7alX",
+  "spotifyId": "7jur1Epb7EvLmmFDXF7alX",
+  "itunesId": null,
   "genres": [
-    "asburyparkindie",
-    "duluthindie"
+    {
+      "genreName": "asbury park indie",
+      "positioning": {
+        "top": 10501,
+        "left": 512
+      },
+      "style": {
+        "color": "#a07d20",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/af6ccb61397eed55b7f2a021a8b3eb93daa27ec0",
+        "title": "e.g. Little Hag \"Tetris\"",
+        "trackId": "2U5iGpjELasQ0uepZtFAnx"
+      },
+      "elementId": "item2009",
+      "href": "https://everynoise.com/engenremap-asburyparkindie.html"
+    },
+    {
+      "genreName": "duluth indie",
+      "positioning": {
+        "top": 14032,
+        "left": 499
+      },
+      "style": {
+        "color": "#808b2e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d5618ab1ad5b24767b1b9fb6178255555ddd8026",
+        "title": "e.g. Trampled by Turtles \"Ain't No Use in Tryin'\"",
+        "trackId": "7rYGZmhNJhsmVLjPidM1q8"
+      },
+      "elementId": "item3110",
+      "href": "https://everynoise.com/engenremap-duluthindie.html"
+    }
   ]
 }

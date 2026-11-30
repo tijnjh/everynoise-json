@@ -15,9 +15,44 @@
   },
   "elementId": "item94",
   "href": "https://everynoise.com/artistprofile.html?id=7qEPjcxWZSljANdItNYv4z",
-  "id": "7qEPjcxWZSljANdItNYv4z",
+  "spotifyId": "7qEPjcxWZSljANdItNYv4z",
+  "itunesId": 6087006,
   "genres": [
-    "bostonrock",
-    "tweeindiepop"
+    {
+      "genreName": "boston rock",
+      "positioning": {
+        "top": 10662,
+        "left": 398
+      },
+      "style": {
+        "color": "#ae7225",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/eca7033266b0585faf8ced3f7ad1c9cd34f637b4",
+        "title": "e.g. The Breeders \"Cannonball\"",
+        "trackId": "1KdwPeY1WRWQGHCmRJTveb"
+      },
+      "elementId": "item910",
+      "href": "https://everynoise.com/engenremap-bostonrock.html"
+    },
+    {
+      "genreName": "twee indie pop",
+      "positioning": {
+        "top": 10489,
+        "left": 479
+      },
+      "style": {
+        "color": "#988b36",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/69c0010d6e6c2d8cc0c44103a57ca551c94adbf3",
+        "title": "e.g. Holiday Flyer \"Happy Hour Friends\"",
+        "trackId": "2m8u1FOwVYwrNJPjkOIsQY"
+      },
+      "elementId": "item6190",
+      "href": "https://everynoise.com/engenremap-tweeindiepop.html"
+    }
   ]
 }

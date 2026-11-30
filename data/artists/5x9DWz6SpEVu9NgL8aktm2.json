@@ -15,9 +15,44 @@
   },
   "elementId": "item60",
   "href": "https://everynoise.com/artistprofile.html?id=5x9DWz6SpEVu9NgL8aktm2",
-  "id": "5x9DWz6SpEVu9NgL8aktm2",
+  "spotifyId": "5x9DWz6SpEVu9NgL8aktm2",
+  "itunesId": 6786160,
   "genres": [
-    "britishblues",
-    "canadianblues"
+    {
+      "genreName": "british blues",
+      "positioning": {
+        "top": 12154,
+        "left": 586
+      },
+      "style": {
+        "color": "#a27824",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7158555616ff08c18b474500d258817bde01c08b",
+        "title": "e.g. Savoy Brown \"Hellbound Train\"",
+        "trackId": "3IPpgcViKQ2E81XgMnT3yw"
+      },
+      "elementId": "item795",
+      "href": "https://everynoise.com/engenremap-britishblues.html"
+    },
+    {
+      "genreName": "canadian blues",
+      "positioning": {
+        "top": 12737,
+        "left": 724
+      },
+      "style": {
+        "color": "#977f0e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0198805eb216d53199db6bc4c921bfcfb5f45be2",
+        "title": "e.g. Colin James \"Five Long Years\"",
+        "trackId": "1sNOVFmkLNcvBNILbgXQK3"
+      },
+      "elementId": "item3509",
+      "href": "https://everynoise.com/engenremap-canadianblues.html"
+    }
   ]
 }

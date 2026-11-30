@@ -15,9 +15,44 @@
   },
   "elementId": "item54",
   "href": "https://everynoise.com/artistprofile.html?id=6AQtbBS3kOZrK6whx93lfz",
-  "id": "6AQtbBS3kOZrK6whx93lfz",
+  "spotifyId": "6AQtbBS3kOZrK6whx93lfz",
+  "itunesId": null,
   "genres": [
-    "detroithouse",
-    "deepfunkhouse"
+    {
+      "genreName": "detroit house",
+      "positioning": {
+        "top": 1048,
+        "left": 1266
+      },
+      "style": {
+        "color": "#b188a6",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6f4fe54b05846f8f78e9cb3ea0d19112818a16af",
+        "title": "e.g. Delano Smith \"A Message For the DJ - Jimpster Red Light Remix\"",
+        "trackId": "6IpWhdNOksYp84IaGFhS77"
+      },
+      "elementId": "item3442",
+      "href": "https://everynoise.com/engenremap-detroithouse.html"
+    },
+    {
+      "genreName": "deep funk house",
+      "positioning": {
+        "top": 424,
+        "left": 1389
+      },
+      "style": {
+        "color": "#bc82a5",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/718ca9d68f75abf2b8c4bf454c903a59a0703820",
+        "title": "e.g. Stacy Kidd \"Music For You - MF\"",
+        "trackId": "4ysf1sA54FlCE6StBWFVGn"
+      },
+      "elementId": "item4421",
+      "href": "https://everynoise.com/engenremap-deepfunkhouse.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item39",
   "href": "https://everynoise.com/artistprofile.html?id=0yvP2m9wtOa2qw6FqbaikP",
-  "id": "0yvP2m9wtOa2qw6FqbaikP",
+  "spotifyId": "0yvP2m9wtOa2qw6FqbaikP",
+  "itunesId": null,
   "genres": [
-    "swissmetal",
-    "technicalbrutaldeathmetal"
+    {
+      "genreName": "swiss metal",
+      "positioning": {
+        "top": 6185,
+        "left": 203
+      },
+      "style": {
+        "color": "#d9554b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/479059fd22756ef4aa4994fa0ebccd1ae92dec91",
+        "title": "e.g. Comaniac \"Desolation Manifest\"",
+        "trackId": "4nr3X7JLDZ0LXw5xFQZ0Ub"
+      },
+      "elementId": "item2696",
+      "href": "https://everynoise.com/engenremap-swissmetal.html"
+    },
+    {
+      "genreName": "technical brutal death metal",
+      "positioning": {
+        "top": 8185,
+        "left": 169
+      },
+      "style": {
+        "color": "#e84396",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0a3e191fce07ba7f313f3691d1a5233ae51f17e9",
+        "title": "e.g. Dysmorphic \"Bathos\"",
+        "trackId": "0noMXFUZq8ahal4dXPe9OQ"
+      },
+      "elementId": "item4178",
+      "href": "https://everynoise.com/engenremap-technicalbrutaldeathmetal.html"
+    }
   ]
 }

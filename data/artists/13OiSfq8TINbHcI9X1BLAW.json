@@ -15,9 +15,44 @@
   },
   "elementId": "item84",
   "href": "https://everynoise.com/artistprofile.html?id=13OiSfq8TINbHcI9X1BLAW",
-  "id": "13OiSfq8TINbHcI9X1BLAW",
+  "spotifyId": "13OiSfq8TINbHcI9X1BLAW",
+  "itunesId": null,
   "genres": [
-    "smoothsaxophone",
-    "deepsmoothjazz"
+    {
+      "genreName": "smooth saxophone",
+      "positioning": {
+        "top": 10220,
+        "left": 790
+      },
+      "style": {
+        "color": "#779973",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/53fe8ed2029afc2e2ce2a272725c9cce60e9417e",
+        "title": "e.g. Steve Cole \"Where the Night Begins\"",
+        "trackId": "1XWvnO1jAnW8izUOczEdZu"
+      },
+      "elementId": "item1359",
+      "href": "https://everynoise.com/engenremap-smoothsaxophone.html"
+    },
+    {
+      "genreName": "deep smooth jazz",
+      "positioning": {
+        "top": 8088,
+        "left": 941
+      },
+      "style": {
+        "color": "#929481",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/af7ad2c55441aef76845a9499613598391b0a2ed",
+        "title": "e.g. Nate Harasim \"Love's Taken Over\"",
+        "trackId": "1rP7abCi6jOI1ZU7CmNKAo"
+      },
+      "elementId": "item2593",
+      "href": "https://everynoise.com/engenremap-deepsmoothjazz.html"
+    }
   ]
 }

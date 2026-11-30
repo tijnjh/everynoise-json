@@ -15,10 +15,62 @@
   },
   "elementId": "item47",
   "href": "https://everynoise.com/artistprofile.html?id=5goS0v24Fc1ydjCKQRwtjM",
-  "id": "5goS0v24Fc1ydjCKQRwtjM",
+  "spotifyId": "5goS0v24Fc1ydjCKQRwtjM",
+  "itunesId": null,
   "genres": [
-    "classical",
-    "lateromanticera",
-    "operetta"
+    {
+      "genreName": "classical",
+      "positioning": {
+        "top": 21730,
+        "left": 380
+      },
+      "style": {
+        "color": "#24a193",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/13025c200f29b51f981e9821274b18090cd7d2d0",
+        "title": "e.g. Richard Strauss \"Morgen, Op. 27 No. 4 (Arr. Reger for Piano)\"",
+        "trackId": "1YHB1xwXPgCkuGjQ0prNdb"
+      },
+      "elementId": "item151",
+      "href": "https://everynoise.com/engenremap-classical.html"
+    },
+    {
+      "genreName": "late romantic era",
+      "positioning": {
+        "top": 22024,
+        "left": 325
+      },
+      "style": {
+        "color": "#269a8d",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c9e05bb351dfdbe1544172ea1911c1951be48a24",
+        "title": "e.g. Alexander Borodin \"Prince Igor (Knyaz Igor): Act II: Polovtsian Dances - Ulyetay na kril'yahk vyetra (Fly away on the wings of the wind) (version for chorus)\"",
+        "trackId": "4Dcm4KMuDz0l01weeSpD4J"
+      },
+      "elementId": "item512",
+      "href": "https://everynoise.com/engenremap-lateromanticera.html"
+    },
+    {
+      "genreName": "operetta",
+      "positioning": {
+        "top": 21486,
+        "left": 524
+      },
+      "style": {
+        "color": "#369154",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/52693bcf22847d1ef1f1044891316550f7e40feb",
+        "title": "e.g. Paul Lincke \"Berliner Luft\"",
+        "trackId": "4YbiqmFbX4myggbLZ8qK5q"
+      },
+      "elementId": "item2956",
+      "href": "https://everynoise.com/engenremap-operetta.html"
+    }
   ]
 }

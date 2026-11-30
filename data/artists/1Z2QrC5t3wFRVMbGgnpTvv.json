@@ -15,9 +15,44 @@
   },
   "elementId": "item53",
   "href": "https://everynoise.com/artistprofile.html?id=1Z2QrC5t3wFRVMbGgnpTvv",
-  "id": "1Z2QrC5t3wFRVMbGgnpTvv",
+  "spotifyId": "1Z2QrC5t3wFRVMbGgnpTvv",
+  "itunesId": 263364979,
   "genres": [
-    "belgiancontemporaryclassical",
-    "belgianexperimental"
+    {
+      "genreName": "belgian contemporary classical",
+      "positioning": {
+        "top": 21194,
+        "left": 456
+      },
+      "style": {
+        "color": "#2da3ad",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f0981d31ceda9815cd3e38917c4e3cd3f81d7973",
+        "title": "e.g. Wim Mertens \"Struggle for Pleasure\"",
+        "trackId": "4Jrbh5nbZdUIhRyoJ3aDVf"
+      },
+      "elementId": "item5112",
+      "href": "https://everynoise.com/engenremap-belgiancontemporaryclassical.html"
+    },
+    {
+      "genreName": "belgian experimental",
+      "positioning": {
+        "top": 15082,
+        "left": 464
+      },
+      "style": {
+        "color": "#638da2",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9c8c3f223e26094b14802bda99d2f3a025d5266b",
+        "title": "e.g. Ben Bertrand \"The Nixe of John Cage's River\"",
+        "trackId": "6oq6jkurHXr3q9RhAeEkQ7"
+      },
+      "elementId": "item5851",
+      "href": "https://everynoise.com/engenremap-belgianexperimental.html"
+    }
   ]
 }

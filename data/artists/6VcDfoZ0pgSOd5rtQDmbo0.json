@@ -15,9 +15,44 @@
   },
   "elementId": "item110",
   "href": "https://everynoise.com/artistprofile.html?id=6VcDfoZ0pgSOd5rtQDmbo0",
-  "id": "6VcDfoZ0pgSOd5rtQDmbo0",
+  "spotifyId": "6VcDfoZ0pgSOd5rtQDmbo0",
+  "itunesId": null,
   "genres": [
-    "hopebeat",
-    "indieelectropop"
+    {
+      "genreName": "hopebeat",
+      "positioning": {
+        "top": 4793,
+        "left": 515
+      },
+      "style": {
+        "color": "#aa870b",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b11e45100cc1a7726e44c1703b3f5f68e7b8cae3",
+        "title": "e.g. NEWCOAST \"Tear Us Apart\"",
+        "trackId": "2KlzdVVwp3tjiBYFOaV0Mo"
+      },
+      "elementId": "item1060",
+      "href": "https://everynoise.com/engenremap-hopebeat.html"
+    },
+    {
+      "genreName": "indie electropop",
+      "positioning": {
+        "top": 7470,
+        "left": 724
+      },
+      "style": {
+        "color": "#919416",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b325493288cfa60ec03f9e80d39b8de17251fbe5",
+        "title": "e.g. Glades \"Do Right\"",
+        "trackId": "0c37uJwj7mpovCAuFY5ofQ"
+      },
+      "elementId": "item1179",
+      "href": "https://everynoise.com/engenremap-indieelectropop.html"
+    }
   ]
 }

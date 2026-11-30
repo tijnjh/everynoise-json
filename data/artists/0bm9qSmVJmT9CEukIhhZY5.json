@@ -15,9 +15,44 @@
   },
   "elementId": "item116",
   "href": "https://everynoise.com/artistprofile.html?id=0bm9qSmVJmT9CEukIhhZY5",
-  "id": "0bm9qSmVJmT9CEukIhhZY5",
+  "spotifyId": "0bm9qSmVJmT9CEukIhhZY5",
+  "itunesId": null,
   "genres": [
-    "germanpop",
-    "swisspop"
+    {
+      "genreName": "german pop",
+      "positioning": {
+        "top": 6804,
+        "left": 795
+      },
+      "style": {
+        "color": "#a4850b",
+        "fontSize": "111%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6b4c397203176cc18b0b8939996c37bfc55c75a1",
+        "title": "e.g. Juli \"Perfekte Welle\"",
+        "trackId": "2LV5joNDrsyuXEh4FBARVK"
+      },
+      "elementId": "item128",
+      "href": "https://everynoise.com/engenremap-germanpop.html"
+    },
+    {
+      "genreName": "swiss pop",
+      "positioning": {
+        "top": 4583,
+        "left": 802
+      },
+      "style": {
+        "color": "#af862e",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/89c637542e866829aa063294f67a5c6daaa3c1d7",
+        "title": "e.g. jan SEVEN dettwyler \"Kurz auf Stop\"",
+        "trackId": "2yOJY26UYeoTLEjEr7dlBU"
+      },
+      "elementId": "item1999",
+      "href": "https://everynoise.com/engenremap-swisspop.html"
+    }
   ]
 }

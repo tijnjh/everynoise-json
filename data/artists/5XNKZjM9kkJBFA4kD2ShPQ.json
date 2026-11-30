@@ -15,9 +15,44 @@
   },
   "elementId": "item159",
   "href": "https://everynoise.com/artistprofile.html?id=5XNKZjM9kkJBFA4kD2ShPQ",
-  "id": "5XNKZjM9kkJBFA4kD2ShPQ",
+  "spotifyId": "5XNKZjM9kkJBFA4kD2ShPQ",
+  "itunesId": null,
   "genres": [
-    "ukdoommetal",
-    "scottishmetal"
+    {
+      "genreName": "uk doom metal",
+      "positioning": {
+        "top": 11563,
+        "left": 172
+      },
+      "style": {
+        "color": "#b26d65",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7e6c349684540bd20f9b9812a32542f7218ea904",
+        "title": "e.g. Slomatics \"Seven Echoes\"",
+        "trackId": "3wgxqqklJjngKStA5K3nls"
+      },
+      "elementId": "item1089",
+      "href": "https://everynoise.com/engenremap-ukdoommetal.html"
+    },
+    {
+      "genreName": "scottish metal",
+      "positioning": {
+        "top": 6173,
+        "left": 203
+      },
+      "style": {
+        "color": "#de5448",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/99501090b3d54b8223e3306e1079f7f46017cb36",
+        "title": "e.g. Bleed From Within \"The End of All We Know\"",
+        "trackId": "68ae1LwQdpHhYwPrz7rTdl"
+      },
+      "elementId": "item2548",
+      "href": "https://everynoise.com/engenremap-scottishmetal.html"
+    }
   ]
 }

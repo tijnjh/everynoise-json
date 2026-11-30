@@ -15,9 +15,44 @@
   },
   "elementId": "item88",
   "href": "https://everynoise.com/artistprofile.html?id=3DsBCZBaFuPS8NqDEJRqy2",
-  "id": "3DsBCZBaFuPS8NqDEJRqy2",
+  "spotifyId": "3DsBCZBaFuPS8NqDEJRqy2",
+  "itunesId": null,
   "genres": [
-    "comedy",
-    "australiancomedy"
+    {
+      "genreName": "comedy",
+      "positioning": {
+        "top": 19638,
+        "left": 1004
+      },
+      "style": {
+        "color": "#a24304",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/12efa223973566a01345d3b8159082d5cfb0978a",
+        "title": "e.g. Patton Oswalt \"The Parking Ticket\"",
+        "trackId": "4JaUEaiwj4IQgBwabo5fa1"
+      },
+      "elementId": "item1639",
+      "href": "https://everynoise.com/engenremap-comedy.html"
+    },
+    {
+      "genreName": "australian comedy",
+      "positioning": {
+        "top": 15693,
+        "left": 990
+      },
+      "style": {
+        "color": "#a0630c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c746f212eb1bdc676e376f07d69339048455081b",
+        "title": "e.g. Carl Barron \"Burps and Farts (Jfl 2000)\"",
+        "trackId": "0snTPp0nuRRb0Z0D2EVWfJ"
+      },
+      "elementId": "item4373",
+      "href": "https://everynoise.com/engenremap-australiancomedy.html"
+    }
   ]
 }

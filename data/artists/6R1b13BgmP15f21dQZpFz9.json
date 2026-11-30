@@ -15,9 +15,44 @@
   },
   "elementId": "item98",
   "href": "https://everynoise.com/artistprofile.html?id=6R1b13BgmP15f21dQZpFz9",
-  "id": "6R1b13BgmP15f21dQZpFz9",
+  "spotifyId": "6R1b13BgmP15f21dQZpFz9",
+  "itunesId": null,
   "genres": [
-    "lofiindie",
-    "crankwave"
+    {
+      "genreName": "lo-fi indie",
+      "positioning": {
+        "top": 13701,
+        "left": 501
+      },
+      "style": {
+        "color": "#768e76",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/dd8f04fca96a2c2d748776f5c96eb48e09a5ff2f",
+        "title": "e.g. The Loners With Parentheses \"#2\"",
+        "trackId": "7zHDZ31DUFnCO6FdfWxkbf"
+      },
+      "elementId": "item387",
+      "href": "https://everynoise.com/engenremap-lofiindie.html"
+    },
+    {
+      "genreName": "crank wave",
+      "positioning": {
+        "top": 7423,
+        "left": 466
+      },
+      "style": {
+        "color": "#ba7449",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ed29cf8b3c43e352168516177322c98fc035c04c",
+        "title": "e.g. Squid \"Swing (In A Dream)\"",
+        "trackId": "3L7aQYaKfELkdsoMUAv8zN"
+      },
+      "elementId": "item1035",
+      "href": "https://everynoise.com/engenremap-crankwave.html"
+    }
   ]
 }

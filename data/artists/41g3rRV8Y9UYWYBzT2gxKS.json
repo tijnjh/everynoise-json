@@ -15,9 +15,44 @@
   },
   "elementId": "item109",
   "href": "https://everynoise.com/artistprofile.html?id=41g3rRV8Y9UYWYBzT2gxKS",
-  "id": "41g3rRV8Y9UYWYBzT2gxKS",
+  "spotifyId": "41g3rRV8Y9UYWYBzT2gxKS",
+  "itunesId": null,
   "genres": [
-    "bulgarianrock",
-    "bulgarianfolk"
+    {
+      "genreName": "bulgarian rock",
+      "positioning": {
+        "top": 8601,
+        "left": 642
+      },
+      "style": {
+        "color": "#a88018",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7f4a91d41a3a55702db0fc82a94062dfe018c7fa",
+        "title": "e.g. Poduene Blues Band \"Den Sled Den\"",
+        "trackId": "7MNhfZfDBe3P3Bp63rgZpT"
+      },
+      "elementId": "item3961",
+      "href": "https://everynoise.com/engenremap-bulgarianrock.html"
+    },
+    {
+      "genreName": "bulgarian folk",
+      "positioning": {
+        "top": 18644,
+        "left": 362
+      },
+      "style": {
+        "color": "#699539",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e1eafe260e9641fadf0d3033d80daf9d21b61421",
+        "title": "e.g. Philip Koutev Ensemble \"Polegnala E Tudora - Tudora Has Lied Down\"",
+        "trackId": "7AZUIuctnjZucItLDfYpvo"
+      },
+      "elementId": "item5451",
+      "href": "https://everynoise.com/engenremap-bulgarianfolk.html"
+    }
   ]
 }

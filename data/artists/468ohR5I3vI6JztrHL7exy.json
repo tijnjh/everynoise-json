@@ -15,9 +15,44 @@
   },
   "elementId": "item62",
   "href": "https://everynoise.com/artistprofile.html?id=468ohR5I3vI6JztrHL7exy",
-  "id": "468ohR5I3vI6JztrHL7exy",
+  "spotifyId": "468ohR5I3vI6JztrHL7exy",
+  "itunesId": null,
   "genres": [
-    "triphop",
-    "electrojazz"
+    {
+      "genreName": "trip hop",
+      "positioning": {
+        "top": 4530,
+        "left": 868
+      },
+      "style": {
+        "color": "#9f876f",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/139744ebfb0f9be242465e337fab2d16b7992cb3",
+        "title": "e.g. The Herbaliser \"The Sensual Woman\"",
+        "trackId": "31U21fwH5izi4fVA2f1HKa"
+      },
+      "elementId": "item342",
+      "href": "https://everynoise.com/engenremap-triphop.html"
+    },
+    {
+      "genreName": "electro jazz",
+      "positioning": {
+        "top": 4670,
+        "left": 971
+      },
+      "style": {
+        "color": "#9c8d78",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d517c7a72e3ba070bc74af01b7df30305f0ca3b3",
+        "title": "e.g. Michael Robinson \"The Bonny Light Horseman\"",
+        "trackId": "42RwmNjC12ZIadqRQJHQcG"
+      },
+      "elementId": "item1776",
+      "href": "https://everynoise.com/engenremap-electrojazz.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item60",
   "href": "https://everynoise.com/artistprofile.html?id=2FR2Kdb15B5imzhlTvxqET",
-  "id": "2FR2Kdb15B5imzhlTvxqET",
+  "spotifyId": "2FR2Kdb15B5imzhlTvxqET",
+  "itunesId": null,
   "genres": [
-    "cologneelectronic",
-    "germanelectronica"
+    {
+      "genreName": "cologne electronic",
+      "positioning": {
+        "top": 2481,
+        "left": 1099
+      },
+      "style": {
+        "color": "#9692bd",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8a2204cc2e81fadc2510785dfe93b9b971cfa141",
+        "title": "e.g. The Modernist \"The Price Of Love\"",
+        "trackId": "7bGQ2aD3YLO2iKhBxGcAtI"
+      },
+      "elementId": "item4264",
+      "href": "https://everynoise.com/engenremap-cologneelectronic.html"
+    },
+    {
+      "genreName": "german electronica",
+      "positioning": {
+        "top": 4714,
+        "left": 943
+      },
+      "style": {
+        "color": "#8a91ac",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/754ab3a06d2be316e74cbc69a278c5ec7fcd408f",
+        "title": "e.g. Tarwater \"Be Late\"",
+        "trackId": "79fbAlohlJ3dGOnqi1Xe6F"
+      },
+      "elementId": "item4320",
+      "href": "https://everynoise.com/engenremap-germanelectronica.html"
+    }
   ]
 }

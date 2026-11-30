@@ -15,9 +15,44 @@
   },
   "elementId": "item16",
   "href": "https://everynoise.com/artistprofile.html?id=3BBhJ4tssZm6vSQQ5xPDC1",
-  "id": "3BBhJ4tssZm6vSQQ5xPDC1",
+  "spotifyId": "3BBhJ4tssZm6vSQQ5xPDC1",
+  "itunesId": null,
   "genres": [
-    "chileanrock",
-    "cumbiachilena"
+    {
+      "genreName": "chilean rock",
+      "positioning": {
+        "top": 9468,
+        "left": 741
+      },
+      "style": {
+        "color": "#9f8214",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/10b9fe41861ae4e48d1473422041d2754ecb95c0",
+        "title": "e.g. Javiera & Los Imposibles \"Compromiso\"",
+        "trackId": "2gzyjld8IfmojwVxyRWOib"
+      },
+      "elementId": "item614",
+      "href": "https://everynoise.com/engenremap-chileanrock.html"
+    },
+    {
+      "genreName": "cumbia chilena",
+      "positioning": {
+        "top": 7298,
+        "left": 927
+      },
+      "style": {
+        "color": "#bc8504",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/035e617243ce6cd43a2e9d7ad958f6a579cee305",
+        "title": "e.g. Garras de Amor \"Báilalo\"",
+        "trackId": "6alTFoL40Dus2VxxlDDuIP"
+      },
+      "elementId": "item771",
+      "href": "https://everynoise.com/engenremap-cumbiachilena.html"
+    }
   ]
 }

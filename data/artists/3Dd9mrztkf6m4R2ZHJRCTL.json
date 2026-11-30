@@ -15,9 +15,44 @@
   },
   "elementId": "item87",
   "href": "https://everynoise.com/artistprofile.html?id=3Dd9mrztkf6m4R2ZHJRCTL",
-  "id": "3Dd9mrztkf6m4R2ZHJRCTL",
+  "spotifyId": "3Dd9mrztkf6m4R2ZHJRCTL",
+  "itunesId": null,
   "genres": [
-    "daytonindie",
-    "ohioindie"
+    {
+      "genreName": "dayton indie",
+      "positioning": {
+        "top": 10843,
+        "left": 366
+      },
+      "style": {
+        "color": "#b37329",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/04363078489f8e402e3367afdcc6952a1ae6ac25",
+        "title": "e.g. The Boxcar Suite \"Turndt Awn\"",
+        "trackId": "57DlGWg9rIXZNMpIcJMlVz"
+      },
+      "elementId": "item2814",
+      "href": "https://everynoise.com/engenremap-daytonindie.html"
+    },
+    {
+      "genreName": "ohio indie",
+      "positioning": {
+        "top": 11380,
+        "left": 398
+      },
+      "style": {
+        "color": "#a07c2d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/255e0299651c5d25b66c94efae4277d5036c7d5a",
+        "title": "e.g. The Vindys \"Classic\"",
+        "trackId": "5ihZAqYbBpNSXS8jX3ioax"
+      },
+      "elementId": "item3362",
+      "href": "https://everynoise.com/engenremap-ohioindie.html"
+    }
   ]
 }

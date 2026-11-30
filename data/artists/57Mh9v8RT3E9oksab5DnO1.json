@@ -15,9 +15,44 @@
   },
   "elementId": "item52",
   "href": "https://everynoise.com/artistprofile.html?id=57Mh9v8RT3E9oksab5DnO1",
-  "id": "57Mh9v8RT3E9oksab5DnO1",
+  "spotifyId": "57Mh9v8RT3E9oksab5DnO1",
+  "itunesId": null,
   "genres": [
-    "latinclassical",
-    "mexicanclassical"
+    {
+      "genreName": "latin classical",
+      "positioning": {
+        "top": 20953,
+        "left": 748
+      },
+      "style": {
+        "color": "#3d9c7f",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5ab39045cf6947669f008767ede5cefdcdd5cc70",
+        "title": "e.g. Camargo Guarnieri \"Dansa brasileira\"",
+        "trackId": "1cLcL6WQY5wN92sHHGVZUu"
+      },
+      "elementId": "item1576",
+      "href": "https://everynoise.com/engenremap-latinclassical.html"
+    },
+    {
+      "genreName": "mexican classical",
+      "positioning": {
+        "top": 21816,
+        "left": 568
+      },
+      "style": {
+        "color": "#22a6a4",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b41bf51e627d0ae3c5cb45aa3e9975b7cd1d57b2",
+        "title": "e.g. José Pablo Moncayo \"Huapango (1941)\"",
+        "trackId": "2eCnXbag0z8mKcWjc4GmVs"
+      },
+      "elementId": "item4865",
+      "href": "https://everynoise.com/engenremap-mexicanclassical.html"
+    }
   ]
 }

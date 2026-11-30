@@ -15,9 +15,44 @@
   },
   "elementId": "item86",
   "href": "https://everynoise.com/artistprofile.html?id=2Lgyk37aJufoDDSoU4S5nO",
-  "id": "2Lgyk37aJufoDDSoU4S5nO",
+  "spotifyId": "2Lgyk37aJufoDDSoU4S5nO",
+  "itunesId": null,
   "genres": [
-    "memphishiphop",
-    "houstonrap"
+    {
+      "genreName": "memphis hip hop",
+      "positioning": {
+        "top": 3882,
+        "left": 1141
+      },
+      "style": {
+        "color": "#a29005",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fa0b03f966fef8984c484d2bf06c86f8c43b74d7",
+        "title": "e.g. Gangsta Blac \"Powder\"",
+        "trackId": "4bX8llPsbMtRZhcOoK7n9U"
+      },
+      "elementId": "item201",
+      "href": "https://everynoise.com/engenremap-memphishiphop.html"
+    },
+    {
+      "genreName": "houston rap",
+      "positioning": {
+        "top": 6993,
+        "left": 1090
+      },
+      "style": {
+        "color": "#9e8707",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/312d01ac5eab7def4514d06c9762f12663cfa57b",
+        "title": "e.g. Propain \"Rodeo\"",
+        "trackId": "0UL9ZE2UOkdtPT0Jzu6rJi"
+      },
+      "elementId": "item735",
+      "href": "https://everynoise.com/engenremap-houstonrap.html"
+    }
   ]
 }

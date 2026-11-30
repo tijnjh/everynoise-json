@@ -15,10 +15,62 @@
   },
   "elementId": "item129",
   "href": "https://everynoise.com/artistprofile.html?id=65T5r0RCfJBz5z0gdEkgRp",
-  "id": "65T5r0RCfJBz5z0gdEkgRp",
+  "spotifyId": "65T5r0RCfJBz5z0gdEkgRp",
+  "itunesId": null,
   "genres": [
-    "classicalperformance",
-    "harp",
-    "classicalharp"
+    {
+      "genreName": "classical performance",
+      "positioning": {
+        "top": 21596,
+        "left": 362
+      },
+      "style": {
+        "color": "#279a7d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e64ae1b6e789c754036bfd2db6630fe93250b688",
+        "title": "e.g. René Jacobs \"Le Nozze di Figaro, K. 492: Sinfonia\"",
+        "trackId": "4rjnWmrSRqXVkFWdKMG3pV"
+      },
+      "elementId": "item2340",
+      "href": "https://everynoise.com/engenremap-classicalperformance.html"
+    },
+    {
+      "genreName": "harp",
+      "positioning": {
+        "top": 19930,
+        "left": 694
+      },
+      "style": {
+        "color": "#36a8a6",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f115787e459f3febca2a39e3bed15e2ce7326647",
+        "title": "e.g. Marcel Grandjany \"Fantaisie sur un Thème de Haydn, Op. 31\"",
+        "trackId": "3rlLnvERdXNazSgb0rIH4l"
+      },
+      "elementId": "item3365",
+      "href": "https://everynoise.com/engenremap-harp.html"
+    },
+    {
+      "genreName": "classical harp",
+      "positioning": {
+        "top": 21596,
+        "left": 639
+      },
+      "style": {
+        "color": "#1eaeb0",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bbdd7c1eda3119c7353a5eeed574ef673c29f54e",
+        "title": "e.g. Judy Loman \"Ave Maria\"",
+        "trackId": "38qcJNBvek8zT8xoOi0oZ4"
+      },
+      "elementId": "item4313",
+      "href": "https://everynoise.com/engenremap-classicalharp.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item66",
   "href": "https://everynoise.com/artistprofile.html?id=6zDFhpdu4WUVVGTz0JSLMh",
-  "id": "6zDFhpdu4WUVVGTz0JSLMh",
+  "spotifyId": "6zDFhpdu4WUVVGTz0JSLMh",
+  "itunesId": null,
   "genres": [
-    "acousticpop",
-    "othindie"
+    {
+      "genreName": "acoustic pop",
+      "positioning": {
+        "top": 12574,
+        "left": 581
+      },
+      "style": {
+        "color": "#76980c",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/09c4463827e7a7caded93593c834f4dc67428522",
+        "title": "e.g. Peter Bradley Adams \"My Arms Were Always Around You\"",
+        "trackId": "53iFMaNUXn6Oj8hUIKSO5a"
+      },
+      "elementId": "item360",
+      "href": "https://everynoise.com/engenremap-acousticpop.html"
+    },
+    {
+      "genreName": "oth indie",
+      "positioning": {
+        "top": 10452,
+        "left": 506
+      },
+      "style": {
+        "color": "#8a8f19",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/587775b46e7b65cc163b4aadeeda398ab5057e7c",
+        "title": "e.g. La Rocca \"Non Believer\"",
+        "trackId": "6iiPDGDvprZlFuZ6Rjd8DN"
+      },
+      "elementId": "item4031",
+      "href": "https://everynoise.com/engenremap-othindie.html"
+    }
   ]
 }

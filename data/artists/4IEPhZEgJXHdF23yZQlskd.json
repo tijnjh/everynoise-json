@@ -15,9 +15,44 @@
   },
   "elementId": "item82",
   "href": "https://everynoise.com/artistprofile.html?id=4IEPhZEgJXHdF23yZQlskd",
-  "id": "4IEPhZEgJXHdF23yZQlskd",
+  "spotifyId": "4IEPhZEgJXHdF23yZQlskd",
+  "itunesId": null,
   "genres": [
-    "raplatina",
-    "ecuadorianpop"
+    {
+      "genreName": "rap latina",
+      "positioning": {
+        "top": 5401,
+        "left": 1148
+      },
+      "style": {
+        "color": "#ad8f06",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b58e83d7ff00c1f727481d953d9edc5ae0e7ab56",
+        "title": "e.g. Sara Hebe \"Tuve que quemar\"",
+        "trackId": "0FT8y5P1ju2dsFMaM3XtMd"
+      },
+      "elementId": "item336",
+      "href": "https://everynoise.com/engenremap-raplatina.html"
+    },
+    {
+      "genreName": "ecuadorian pop",
+      "positioning": {
+        "top": 8372,
+        "left": 975
+      },
+      "style": {
+        "color": "#a38c06",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ffa2409884a641befd6f29c4c5d03de971cefbfa",
+        "title": "e.g. Jorge Luis Del Hierro \"Prisionero\"",
+        "trackId": "0qo8ZKyyBPHoro6iTMjJL5"
+      },
+      "elementId": "item1797",
+      "href": "https://everynoise.com/engenremap-ecuadorianpop.html"
+    }
   ]
 }

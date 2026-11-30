@@ -15,9 +15,44 @@
   },
   "elementId": "item66",
   "href": "https://everynoise.com/artistprofile.html?id=1ecBsZGhyW0HqxgE2HLJPZ",
-  "id": "1ecBsZGhyW0HqxgE2HLJPZ",
+  "spotifyId": "1ecBsZGhyW0HqxgE2HLJPZ",
+  "itunesId": null,
   "genres": [
-    "writing",
-    "germanliterature"
+    {
+      "genreName": "writing",
+      "positioning": {
+        "top": 16540,
+        "left": 1372
+      },
+      "style": {
+        "color": "#487000",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/20a5bff3fd52fa506f57a7473c0411fe3fbf92ee",
+        "title": "e.g. Arthur Conan Doyle \"Chapter 1.1 - Skandál v Čechách\"",
+        "trackId": "1c3k8RKGjBDlA79xwt4CnF"
+      },
+      "elementId": "item661",
+      "href": "https://everynoise.com/engenremap-writing.html"
+    },
+    {
+      "genreName": "german literature",
+      "positioning": {
+        "top": 16365,
+        "left": 1365
+      },
+      "style": {
+        "color": "#447200",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e4fd043160a15a35436ce790da266d36215f0058",
+        "title": "e.g. Friedrich Schiller \"Kapitel 1 - Kabale und Liebe\"",
+        "trackId": "5Jl83IIJXNffVk2pLeIX1H"
+      },
+      "elementId": "item3377",
+      "href": "https://everynoise.com/engenremap-germanliterature.html"
+    }
   ]
 }

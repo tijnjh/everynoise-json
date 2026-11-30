@@ -15,11 +15,80 @@
   },
   "elementId": "item148",
   "href": "https://everynoise.com/artistprofile.html?id=1VNniaVBiVVqSwjUEcNJfd",
-  "id": "1VNniaVBiVVqSwjUEcNJfd",
+  "spotifyId": "1VNniaVBiVVqSwjUEcNJfd",
+  "itunesId": null,
   "genres": [
-    "salsa",
-    "modernsalsa",
-    "salsacolombiana",
-    "salsaurbana"
+    {
+      "genreName": "salsa",
+      "positioning": {
+        "top": 13887,
+        "left": 1049
+      },
+      "style": {
+        "color": "#a68616",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ccc6a1cc99620938ba32a8432b93c2bdd2e8d1d9",
+        "title": "e.g. Lalo Rodriguez \"Ven Devórame Otra Vez\"",
+        "trackId": "2HbmLkHkkI15eES8kpWRuI"
+      },
+      "elementId": "item196",
+      "href": "https://everynoise.com/engenremap-salsa.html"
+    },
+    {
+      "genreName": "modern salsa",
+      "positioning": {
+        "top": 12462,
+        "left": 1013
+      },
+      "style": {
+        "color": "#c78602",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4a6983d2688f3222a809774e3368ff7bc1c1d953",
+        "title": "e.g. El Noro y Primera Clase \"La Preferencia\"",
+        "trackId": "2qzE1R69r7RatHTEj5zRR9"
+      },
+      "elementId": "item660",
+      "href": "https://everynoise.com/engenremap-modernsalsa.html"
+    },
+    {
+      "genreName": "salsa colombiana",
+      "positioning": {
+        "top": 9443,
+        "left": 1125
+      },
+      "style": {
+        "color": "#be8f07",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e78937785523c93857401dcc23a022a28dd73d6c",
+        "title": "e.g. Mariano Civico \"Te Voy a Hacer Feliz\"",
+        "trackId": "4jBkRRscUmbKtUbngf2WQf"
+      },
+      "elementId": "item778",
+      "href": "https://everynoise.com/engenremap-salsacolombiana.html"
+    },
+    {
+      "genreName": "salsa urbana",
+      "positioning": {
+        "top": 8665,
+        "left": 1045
+      },
+      "style": {
+        "color": "#cd8509",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c15399e32d343de293820cb90c29ce49d780c342",
+        "title": "e.g. Angel Huellas \"Perdoname\"",
+        "trackId": "7M86oUN8i1SF22nmqKgMVw"
+      },
+      "elementId": "item3083",
+      "href": "https://everynoise.com/engenremap-salsaurbana.html"
+    }
   ]
 }

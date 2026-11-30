@@ -15,9 +15,44 @@
   },
   "elementId": "item32",
   "href": "https://everynoise.com/artistprofile.html?id=3PPyk65VMt3d8vb3t2rfFc",
-  "id": "3PPyk65VMt3d8vb3t2rfFc",
+  "spotifyId": "3PPyk65VMt3d8vb3t2rfFc",
+  "itunesId": null,
   "genres": [
-    "spanishfolk",
-    "folcloreextremeno"
+    {
+      "genreName": "spanish folk",
+      "positioning": {
+        "top": 14648,
+        "left": 618
+      },
+      "style": {
+        "color": "#799222",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a799333c848ec416cda8fd6f68810e261af284a4",
+        "title": "e.g. Leilia \"Verde - Gaio\"",
+        "trackId": "5nDZo301OsXJGhH45Qiu59"
+      },
+      "elementId": "item3376",
+      "href": "https://everynoise.com/engenremap-spanishfolk.html"
+    },
+    {
+      "genreName": "folclore extremeno",
+      "positioning": {
+        "top": 13652,
+        "left": 885
+      },
+      "style": {
+        "color": "#888614",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a0568a67b6bd254ce4d2b0491000eedb72cb07d1",
+        "title": "e.g. Raíces Extremeñas \"Virgen de Guadalupe\"",
+        "trackId": "2WGjHYsabPNiybwXgh12So"
+      },
+      "elementId": "item5940",
+      "href": "https://everynoise.com/engenremap-folcloreextremeno.html"
+    }
   ]
 }

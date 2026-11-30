@@ -15,9 +15,44 @@
   },
   "elementId": "item38",
   "href": "https://everynoise.com/artistprofile.html?id=399v6JtgcGfqqvqzpPgfIS",
-  "id": "399v6JtgcGfqqvqzpPgfIS",
+  "spotifyId": "399v6JtgcGfqqvqzpPgfIS",
+  "itunesId": null,
   "genres": [
-    "electronicaargentina",
-    "mexicanelectronic"
+    {
+      "genreName": "electronica argentina",
+      "positioning": {
+        "top": 5933,
+        "left": 744
+      },
+      "style": {
+        "color": "#9e8d39",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4bdfda44c31ed9eeb211ea58633fc2b3cc0c0a61",
+        "title": "e.g. LUPE \"Hablarme\"",
+        "trackId": "0UFEtH48ChOsYpLN7Q3pIN"
+      },
+      "elementId": "item921",
+      "href": "https://everynoise.com/engenremap-electronicaargentina.html"
+    },
+    {
+      "genreName": "mexican electronic",
+      "positioning": {
+        "top": 3569,
+        "left": 1009
+      },
+      "style": {
+        "color": "#9f8c91",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/011e8a3d0dcf0843bd513f47e9959bddf391c239",
+        "title": "e.g. Wakal \"The Time\"",
+        "trackId": "668arPGt7dr1I1FQP8NvUv"
+      },
+      "elementId": "item5994",
+      "href": "https://everynoise.com/engenremap-mexicanelectronic.html"
+    }
   ]
 }

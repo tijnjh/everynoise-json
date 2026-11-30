@@ -15,10 +15,62 @@
   },
   "elementId": "item28",
   "href": "https://everynoise.com/artistprofile.html?id=3MDJ79txY73BUpAR7RnJEk",
-  "id": "3MDJ79txY73BUpAR7RnJEk",
+  "spotifyId": "3MDJ79txY73BUpAR7RnJEk",
+  "itunesId": null,
   "genres": [
-    "brazilianrock",
-    "brazilianreggae",
-    "musicajuizforana"
+    {
+      "genreName": "brazilian rock",
+      "positioning": {
+        "top": 7956,
+        "left": 596
+      },
+      "style": {
+        "color": "#b7790b",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/16e478ed3dd84061a7882efd75b79ffa8e1d6b83",
+        "title": "e.g. menores atos \"À Distância\"",
+        "trackId": "67BLxClTNYBMrzdqKe3Rqr"
+      },
+      "elementId": "item255",
+      "href": "https://everynoise.com/engenremap-brazilianrock.html"
+    },
+    {
+      "genreName": "brazilian reggae",
+      "positioning": {
+        "top": 8740,
+        "left": 1009
+      },
+      "style": {
+        "color": "#a38907",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/817bc1e6fca2a56d2a9e348cc452bc5b15bc6c64",
+        "title": "e.g. Leoes De Israel \"Etnia\"",
+        "trackId": "3AKgCXmGKMGoynBDRZIHDU"
+      },
+      "elementId": "item404",
+      "href": "https://everynoise.com/engenremap-brazilianreggae.html"
+    },
+    {
+      "genreName": "musica juiz-forana",
+      "positioning": {
+        "top": 10763,
+        "left": 746
+      },
+      "style": {
+        "color": "#948a13",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4436505665d7536dff53d8607d6e428f4d790de3",
+        "title": "e.g. Tata Chama & as Inflamáveis \"A-Mar-É\"",
+        "trackId": "0g3QNcSopNyYSgjFNkCsHj"
+      },
+      "elementId": "item2498",
+      "href": "https://everynoise.com/engenremap-musicajuizforana.html"
+    }
   ]
 }

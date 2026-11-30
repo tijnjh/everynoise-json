@@ -15,9 +15,44 @@
   },
   "elementId": "item6",
   "href": "https://everynoise.com/artistprofile.html?id=0CqIczJp3WSHACxcOwq0Fw",
-  "id": "0CqIczJp3WSHACxcOwq0Fw",
+  "spotifyId": "0CqIczJp3WSHACxcOwq0Fw",
+  "itunesId": null,
   "genres": [
-    "japaneseinstrumental",
-    "chinesebgm"
+    {
+      "genreName": "japanese instrumental",
+      "positioning": {
+        "top": 16051,
+        "left": 839
+      },
+      "style": {
+        "color": "#43accb",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3019a9e5582b8a248e5c5351baa1c06b9db05725",
+        "title": "e.g. arachang \"Inspirational Japanese Piano\"",
+        "trackId": "6t4lUxK2AQ0AvycEHbO84m"
+      },
+      "elementId": "item1900",
+      "href": "https://everynoise.com/engenremap-japaneseinstrumental.html"
+    },
+    {
+      "genreName": "chinese bgm",
+      "positioning": {
+        "top": 17008,
+        "left": 746
+      },
+      "style": {
+        "color": "#38a1ba",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/dd245efbb2848727f1cf1ef2374964fbea213bdb",
+        "title": "e.g. 轻松音乐 \"玫瑰的少年 -小提琴\"",
+        "trackId": "4sop68H7ocDod4s6TQ73xv"
+      },
+      "elementId": "item1971",
+      "href": "https://everynoise.com/engenremap-chinesebgm.html"
+    }
   ]
 }

@@ -15,10 +15,62 @@
   },
   "elementId": "item77",
   "href": "https://everynoise.com/artistprofile.html?id=2weMnYqCmtNUrSLAJq5dD8",
-  "id": "2weMnYqCmtNUrSLAJq5dD8",
+  "spotifyId": "2weMnYqCmtNUrSLAJq5dD8",
+  "itunesId": null,
   "genres": [
-    "metropopolis",
-    "brooklynindie",
-    "shimmerpop"
+    {
+      "genreName": "metropopolis",
+      "positioning": {
+        "top": 5410,
+        "left": 535
+      },
+      "style": {
+        "color": "#a78926",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/60c0795cc706877dc802903376c2d3a2ac370644",
+        "title": "e.g. MS MR \"Hurricane\"",
+        "trackId": "4YLrDf8qrpEfGo8Btndj08"
+      },
+      "elementId": "item147",
+      "href": "https://everynoise.com/engenremap-metropopolis.html"
+    },
+    {
+      "genreName": "brooklyn indie",
+      "positioning": {
+        "top": 8546,
+        "left": 447
+      },
+      "style": {
+        "color": "#a5803f",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/19c90988b5e3a3d7a53c27a6dc7434c1d46e17f0",
+        "title": "e.g. DIIV \"Doused\"",
+        "trackId": "30uvCVEYqgktyLfDcI76Hx"
+      },
+      "elementId": "item292",
+      "href": "https://everynoise.com/engenremap-brooklynindie.html"
+    },
+    {
+      "genreName": "shimmer pop",
+      "positioning": {
+        "top": 5231,
+        "left": 573
+      },
+      "style": {
+        "color": "#a9862b",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3f7dd00abe1ba0d6feeee3ff3756ddf56290df77",
+        "title": "e.g. St. Lucia \"Dancing On Glass\"",
+        "trackId": "0aersVHlGGXcHeRvHtuaSt"
+      },
+      "elementId": "item424",
+      "href": "https://everynoise.com/engenremap-shimmerpop.html"
+    }
   ]
 }

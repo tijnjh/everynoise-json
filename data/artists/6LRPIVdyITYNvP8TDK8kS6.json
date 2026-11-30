@@ -15,9 +15,44 @@
   },
   "elementId": "item20",
   "href": "https://everynoise.com/artistprofile.html?id=6LRPIVdyITYNvP8TDK8kS6",
-  "id": "6LRPIVdyITYNvP8TDK8kS6",
+  "spotifyId": "6LRPIVdyITYNvP8TDK8kS6",
+  "itunesId": 1237830234,
   "genres": [
-    "nuevatrovachilena",
-    "musicanublensina"
+    {
+      "genreName": "nueva trova chilena",
+      "positioning": {
+        "top": 15839,
+        "left": 806
+      },
+      "style": {
+        "color": "#669d0e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f1518c9e9eec434132420fb2f3b4435a7e6f39bb",
+        "title": "e.g. Nano Stern \"Carnavalito del Ciempiés\"",
+        "trackId": "3LM1vsxyUxNvfYbFiJYTGK"
+      },
+      "elementId": "item3302",
+      "href": "https://everynoise.com/engenremap-nuevatrovachilena.html"
+    },
+    {
+      "genreName": "musica nublensina",
+      "positioning": {
+        "top": 16540,
+        "left": 1040
+      },
+      "style": {
+        "color": "#649816",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a73a0b78d5d6dd78170779e4c249e4839b26ceb4",
+        "title": "e.g. Victor Jara \"El Cigarrito - 2001 Digital Remaster\"",
+        "trackId": "6YRoYR5IShPHP83B17ffTu"
+      },
+      "elementId": "item3807",
+      "href": "https://everynoise.com/engenremap-musicanublensina.html"
+    }
   ]
 }

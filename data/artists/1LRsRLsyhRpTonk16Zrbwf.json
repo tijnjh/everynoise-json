@@ -15,9 +15,44 @@
   },
   "elementId": "item56",
   "href": "https://everynoise.com/artistprofile.html?id=1LRsRLsyhRpTonk16Zrbwf",
-  "id": "1LRsRLsyhRpTonk16Zrbwf",
+  "spotifyId": "1LRsRLsyhRpTonk16Zrbwf",
+  "itunesId": null,
   "genres": [
-    "boombapbrasileiro",
-    "rapparanaense"
+    {
+      "genreName": "boom bap brasileiro",
+      "positioning": {
+        "top": 10686,
+        "left": 1082
+      },
+      "style": {
+        "color": "#a78114",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3e873466b203e5b6710a60c26312448b00b460bf",
+        "title": "e.g. Matéria Prima \"Me Sinto Triste\"",
+        "trackId": "2WDnJzMRHKrkiwliuIMsfH"
+      },
+      "elementId": "item1140",
+      "href": "https://everynoise.com/engenremap-boombapbrasileiro.html"
+    },
+    {
+      "genreName": "rap paranaense",
+      "positioning": {
+        "top": 9492,
+        "left": 1025
+      },
+      "style": {
+        "color": "#94920b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c4759da5db25cba767b9fd27b98b2d0d7a599525",
+        "title": "e.g. Aka Rasta \"Romântico 2\"",
+        "trackId": "6OPqR2PJZpPlWVZ4IOyljf"
+      },
+      "elementId": "item3109",
+      "href": "https://everynoise.com/engenremap-rapparanaense.html"
+    }
   ]
 }

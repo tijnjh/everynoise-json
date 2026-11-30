@@ -15,9 +15,44 @@
   },
   "elementId": "item33",
   "href": "https://everynoise.com/artistprofile.html?id=49bzHstZaMj1toXRy4cU14",
-  "id": "49bzHstZaMj1toXRy4cU14",
+  "spotifyId": "49bzHstZaMj1toXRy4cU14",
+  "itunesId": null,
   "genres": [
-    "symfonickyorchestr",
-    "slovakfolk"
+    {
+      "genreName": "symfonicky orchestr",
+      "positioning": {
+        "top": 18966,
+        "left": 187
+      },
+      "style": {
+        "color": "#429aa4",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/81efa2e0a5a862c8eaa7da44b748df0e4905650f",
+        "title": "e.g. Slovak Philharmonic \"Lohengrin: Prelude\"",
+        "trackId": "5NQ41wfi4Pykv4eDTlAoIs"
+      },
+      "elementId": "item3056",
+      "href": "https://everynoise.com/engenremap-symfonickyorchestr.html"
+    },
+    {
+      "genreName": "slovak folk",
+      "positioning": {
+        "top": 15312,
+        "left": 630
+      },
+      "style": {
+        "color": "#7a960b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/eb8ba177817d3cc11887e911af608881690faac2",
+        "title": "e.g. Ľudová hudba Skorušiná \"Tri z Podpoľania\"",
+        "trackId": "4QqlG8GFUwBuVnP9O1hMC3"
+      },
+      "elementId": "item4374",
+      "href": "https://everynoise.com/engenremap-slovakfolk.html"
+    }
   ]
 }

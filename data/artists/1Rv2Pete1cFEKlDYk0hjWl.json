@@ -15,9 +15,44 @@
   },
   "elementId": "item98",
   "href": "https://everynoise.com/artistprofile.html?id=1Rv2Pete1cFEKlDYk0hjWl",
-  "id": "1Rv2Pete1cFEKlDYk0hjWl",
+  "spotifyId": "1Rv2Pete1cFEKlDYk0hjWl",
+  "itunesId": null,
   "genres": [
-    "canadianelectronic",
-    "experimentaltechno"
+    {
+      "genreName": "canadian electronic",
+      "positioning": {
+        "top": 2177,
+        "left": 986
+      },
+      "style": {
+        "color": "#bf846d",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/16a85b6dfa325f9e56d90784fef549e3cd02d04c",
+        "title": "e.g. Zeds Dead \"One Three Nine\"",
+        "trackId": "5WsSAyixmdLYcl3FRMjZM1"
+      },
+      "elementId": "item851",
+      "href": "https://everynoise.com/engenremap-canadianelectronic.html"
+    },
+    {
+      "genreName": "experimental techno",
+      "positioning": {
+        "top": 2651,
+        "left": 979
+      },
+      "style": {
+        "color": "#b388c4",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/47def3a9b0e063b0df8cd37d422610ddc47dd06e",
+        "title": "e.g. Forest Drive West \"Creation Dub\"",
+        "trackId": "3jWZXDktZVgDelnDJx9DtO"
+      },
+      "elementId": "item4463",
+      "href": "https://everynoise.com/engenremap-experimentaltechno.html"
+    }
   ]
 }

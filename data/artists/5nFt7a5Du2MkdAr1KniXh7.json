@@ -15,9 +15,44 @@
   },
   "elementId": "item110",
   "href": "https://everynoise.com/artistprofile.html?id=5nFt7a5Du2MkdAr1KniXh7",
-  "id": "5nFt7a5Du2MkdAr1KniXh7",
+  "spotifyId": "5nFt7a5Du2MkdAr1KniXh7",
+  "itunesId": null,
   "genres": [
-    "dutchhouse",
-    "skyroom"
+    {
+      "genreName": "dutch house",
+      "positioning": {
+        "top": 2339,
+        "left": 832
+      },
+      "style": {
+        "color": "#d27a52",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f81e2e8a2bb25f1c8eedd11622ca9cfdb8eb9cd4",
+        "title": "e.g. Blasterjaxx \"Narco\"",
+        "trackId": "4TuNI3WEMyLQAKRMJmcQdA"
+      },
+      "elementId": "item216",
+      "href": "https://everynoise.com/engenremap-dutchhouse.html"
+    },
+    {
+      "genreName": "sky room",
+      "positioning": {
+        "top": 2192,
+        "left": 718
+      },
+      "style": {
+        "color": "#db7952",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/71317f596f154a2898a8d43e9694d5878beffcfb",
+        "title": "e.g. Suyano \"Playing In The Sun\"",
+        "trackId": "16I6fumcDWxLqAyasbDwfs"
+      },
+      "elementId": "item958",
+      "href": "https://everynoise.com/engenremap-skyroom.html"
+    }
   ]
 }

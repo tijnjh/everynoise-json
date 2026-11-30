@@ -15,9 +15,44 @@
   },
   "elementId": "item105",
   "href": "https://everynoise.com/artistprofile.html?id=4QlI67Mg3LbNH3VBcExNr4",
-  "id": "4QlI67Mg3LbNH3VBcExNr4",
+  "spotifyId": "4QlI67Mg3LbNH3VBcExNr4",
+  "itunesId": 192503096,
   "genres": [
-    "jamband",
-    "jazzorgan"
+    {
+      "genreName": "jam band",
+      "positioning": {
+        "top": 12961,
+        "left": 677
+      },
+      "style": {
+        "color": "#9c7d3a",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/200e9d6f400bb3bbd51f880d78a7705b38ffbac6",
+        "title": "e.g. moe. \"In A Big Country\"",
+        "trackId": "11WtZDdbNlLxLyMo9xozCb"
+      },
+      "elementId": "item566",
+      "href": "https://everynoise.com/engenremap-jamband.html"
+    },
+    {
+      "genreName": "jazz organ",
+      "positioning": {
+        "top": 16306,
+        "left": 870
+      },
+      "style": {
+        "color": "#778a83",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e3e38d7381670a7950b42ec17676fa392f42fd03",
+        "title": "e.g. Joey DeFrancesco \"Speak Softly Love\"",
+        "trackId": "59R3027volp4oRuROXZUji"
+      },
+      "elementId": "item3433",
+      "href": "https://everynoise.com/engenremap-jazzorgan.html"
+    }
   ]
 }

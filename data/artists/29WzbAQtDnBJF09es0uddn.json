@@ -15,11 +15,80 @@
   },
   "elementId": "item33",
   "href": "https://everynoise.com/artistprofile.html?id=29WzbAQtDnBJF09es0uddn",
-  "id": "29WzbAQtDnBJF09es0uddn",
+  "spotifyId": "29WzbAQtDnBJF09es0uddn",
+  "itunesId": null,
   "genres": [
-    "soul",
-    "neosoul",
-    "britishsoul",
-    "popsoul"
+    {
+      "genreName": "soul",
+      "positioning": {
+        "top": 16511,
+        "left": 832
+      },
+      "style": {
+        "color": "#698716",
+        "fontSize": "114%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b7d1edc8d69475f33a6025d4746bb02b04df4adc",
+        "title": "e.g. Curtis Mayfield \"Move On Up\"",
+        "trackId": "2cK7SJ2O3CqDRHeixvFKgh"
+      },
+      "elementId": "item68",
+      "href": "https://everynoise.com/engenremap-soul.html"
+    },
+    {
+      "genreName": "neo soul",
+      "positioning": {
+        "top": 13763,
+        "left": 772
+      },
+      "style": {
+        "color": "#7c8a0d",
+        "fontSize": "111%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/426cd317745626f2b0f3acd09f32bc986363084e",
+        "title": "e.g. Angie Stone \"Wish I Didn't Miss You\"",
+        "trackId": "3tZm76otWH20xzJC7icHCk"
+      },
+      "elementId": "item108",
+      "href": "https://everynoise.com/engenremap-neosoul.html"
+    },
+    {
+      "genreName": "british soul",
+      "positioning": {
+        "top": 6791,
+        "left": 847
+      },
+      "style": {
+        "color": "#998a0f",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7c85f376ca9618554d26d16c4768431da5ce20af",
+        "title": "e.g. GABRIELLE \"Out Of Reach\"",
+        "trackId": "0HKD13PLq2WicViBBhSrOl"
+      },
+      "elementId": "item171",
+      "href": "https://everynoise.com/engenremap-britishsoul.html"
+    },
+    {
+      "genreName": "pop soul",
+      "positioning": {
+        "top": 9831,
+        "left": 799
+      },
+      "style": {
+        "color": "#87910c",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3970f8df24bee0f6bbed7357e000d1b14e044628",
+        "title": "e.g. Emily King \"Distance\"",
+        "trackId": "1IlBPaXuM7Fl6tiH9CPQlQ"
+      },
+      "elementId": "item212",
+      "href": "https://everynoise.com/engenremap-popsoul.html"
+    }
   ]
 }

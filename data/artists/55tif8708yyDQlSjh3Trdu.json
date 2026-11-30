@@ -15,9 +15,44 @@
   },
   "elementId": "item98",
   "href": "https://everynoise.com/artistprofile.html?id=55tif8708yyDQlSjh3Trdu",
-  "id": "55tif8708yyDQlSjh3Trdu",
+  "spotifyId": "55tif8708yyDQlSjh3Trdu",
+  "itunesId": null,
   "genres": [
-    "permanentwave",
-    "pianorock"
+    {
+      "genreName": "permanent wave",
+      "positioning": {
+        "top": 8984,
+        "left": 488
+      },
+      "style": {
+        "color": "#ab791f",
+        "fontSize": "124%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/03da0b85c9fa2fb5e621e97d4fb145a17aaf7ef1",
+        "title": "e.g. Pixies \"Where Is My Mind? - Remastered\"",
+        "trackId": "7wCmS9TTVUcIhRalDYFgPy"
+      },
+      "elementId": "item16",
+      "href": "https://everynoise.com/engenremap-permanentwave.html"
+    },
+    {
+      "genreName": "piano rock",
+      "positioning": {
+        "top": 12549,
+        "left": 588
+      },
+      "style": {
+        "color": "#9a820c",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/12219c6fd17e96b5196e2ec083d825ee8d13b8e3",
+        "title": "e.g. Jack's Mannequin \"Dark Blue - 2015 Remastered\"",
+        "trackId": "3tZwKujD64Ad6vlDVxZOrg"
+      },
+      "elementId": "item139",
+      "href": "https://everynoise.com/engenremap-pianorock.html"
+    }
   ]
 }

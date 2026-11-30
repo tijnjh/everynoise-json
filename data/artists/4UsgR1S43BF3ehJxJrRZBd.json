@@ -15,9 +15,44 @@
   },
   "elementId": "item68",
   "href": "https://everynoise.com/artistprofile.html?id=4UsgR1S43BF3ehJxJrRZBd",
-  "id": "4UsgR1S43BF3ehJxJrRZBd",
+  "spotifyId": "4UsgR1S43BF3ehJxJrRZBd",
+  "itunesId": null,
   "genres": [
-    "spacerock",
-    "retrometal"
+    {
+      "genreName": "space rock",
+      "positioning": {
+        "top": 11308,
+        "left": 339
+      },
+      "style": {
+        "color": "#a37482",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c3cd8499a48a9aa96fd2e110fd17d1466c7257dd",
+        "title": "e.g. Causa Sui \"Fichelscher Sun\"",
+        "trackId": "4jtD1uTTYq35r56erCd469"
+      },
+      "elementId": "item2882",
+      "href": "https://everynoise.com/engenremap-spacerock.html"
+    },
+    {
+      "genreName": "retro metal",
+      "positioning": {
+        "top": 11027,
+        "left": 234
+      },
+      "style": {
+        "color": "#c66d4e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5ec723be482a6865fb46b69ac31347f2eb2c1c92",
+        "title": "e.g. Rainbows Are Free \"The Botanist\"",
+        "trackId": "4Oy1tuqfiD7prUyIhqOrU0"
+      },
+      "elementId": "item3190",
+      "href": "https://everynoise.com/engenremap-retrometal.html"
+    }
   ]
 }

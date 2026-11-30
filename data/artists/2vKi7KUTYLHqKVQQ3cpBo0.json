@@ -15,10 +15,62 @@
   },
   "elementId": "item25",
   "href": "https://everynoise.com/artistprofile.html?id=2vKi7KUTYLHqKVQQ3cpBo0",
-  "id": "2vKi7KUTYLHqKVQQ3cpBo0",
+  "spotifyId": "2vKi7KUTYLHqKVQQ3cpBo0",
+  "itunesId": 290036972,
   "genres": [
-    "symphonicdeathmetal",
-    "finnishdoommetal",
-    "funeraldoom"
+    {
+      "genreName": "symphonic death metal",
+      "positioning": {
+        "top": 6260,
+        "left": 138
+      },
+      "style": {
+        "color": "#d75a65",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2ef2033513fc3393b39412ca3c27b503c8187eca",
+        "title": "e.g. Shade Empire \"Anti-Life Saviour\"",
+        "trackId": "6ZLvGsqHR5C5K230eFXDkb"
+      },
+      "elementId": "item3024",
+      "href": "https://everynoise.com/engenremap-symphonicdeathmetal.html"
+    },
+    {
+      "genreName": "finnish doom metal",
+      "positioning": {
+        "top": 9969,
+        "left": 124
+      },
+      "style": {
+        "color": "#b17470",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c965339fc81b314fa8ab983cbf3e7516300f3442",
+        "title": "e.g. Red Moon Architect \"Dethrone the darkness\"",
+        "trackId": "2WDWSa9NosWxgZaFsys4m5"
+      },
+      "elementId": "item4530",
+      "href": "https://everynoise.com/engenremap-finnishdoommetal.html"
+    },
+    {
+      "genreName": "funeral doom",
+      "positioning": {
+        "top": 11357,
+        "left": 50
+      },
+      "style": {
+        "color": "#8882b0",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b4d49070405fa7391579f1c881c6a1635c003af4",
+        "title": "e.g. Mournful Congregation \"The Indwelling Ascent\"",
+        "trackId": "05hK5CVkjtvdsb5A5EZrYQ"
+      },
+      "elementId": "item4977",
+      "href": "https://everynoise.com/engenremap-funeraldoom.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item82",
   "href": "https://everynoise.com/artistprofile.html?id=2KBcqZsPHSmTNVHrW5zkTE",
-  "id": "2KBcqZsPHSmTNVHrW5zkTE",
+  "spotifyId": "2KBcqZsPHSmTNVHrW5zkTE",
+  "itunesId": null,
   "genres": [
-    "gospel",
-    "contemporarygospel"
+    {
+      "genreName": "gospel",
+      "positioning": {
+        "top": 14512,
+        "left": 537
+      },
+      "style": {
+        "color": "#828306",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/41fd64b70921bcba131296234e20870d2e5c24bf",
+        "title": "e.g. Kurt Carr & The Kurt Carr Singers \"In the Sanctuary - Live\"",
+        "trackId": "7hZRgQiZEKf1e8KTEVIkQN"
+      },
+      "elementId": "item847",
+      "href": "https://everynoise.com/engenremap-gospel.html"
+    },
+    {
+      "genreName": "contemporary gospel",
+      "positioning": {
+        "top": 11722,
+        "left": 670
+      },
+      "style": {
+        "color": "#9f7b04",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0d6c8b175b99096ee6ce3033f3fa2323d80dde53",
+        "title": "e.g. Maurice Yancey and One Accord \"It’s in the House\"",
+        "trackId": "1KBs0dXMhEz0CVQASyZbmG"
+      },
+      "elementId": "item2662",
+      "href": "https://everynoise.com/engenremap-contemporarygospel.html"
+    }
   ]
 }

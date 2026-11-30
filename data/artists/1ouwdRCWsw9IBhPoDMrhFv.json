@@ -15,9 +15,44 @@
   },
   "elementId": "item70",
   "href": "https://everynoise.com/artistprofile.html?id=1ouwdRCWsw9IBhPoDMrhFv",
-  "id": "1ouwdRCWsw9IBhPoDMrhFv",
+  "spotifyId": "1ouwdRCWsw9IBhPoDMrhFv",
+  "itunesId": null,
   "genres": [
-    "jazzsaxophone",
-    "swedishjazz"
+    {
+      "genreName": "jazz saxophone",
+      "positioning": {
+        "top": 18790,
+        "left": 868
+      },
+      "style": {
+        "color": "#588f5e",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0b8bbc608840e1ba6853a854d6f7c3c62cb0c608",
+        "title": "e.g. Sonny Stitt \"Alone Together\"",
+        "trackId": "7lApnj6eswDJvT8mqGrut6"
+      },
+      "elementId": "item927",
+      "href": "https://everynoise.com/engenremap-jazzsaxophone.html"
+    },
+    {
+      "genreName": "swedish jazz",
+      "positioning": {
+        "top": 17926,
+        "left": 721
+      },
+      "style": {
+        "color": "#4f9a62",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a1a7acbbbdb7399646f5a00c3e5d7c5ec03d173b",
+        "title": "e.g. Esbjörn Svensson Trio \"Where We Used To Live\"",
+        "trackId": "0Y6WjYBWld3reWsTMT8FTd"
+      },
+      "elementId": "item1974",
+      "href": "https://everynoise.com/engenremap-swedishjazz.html"
+    }
   ]
 }

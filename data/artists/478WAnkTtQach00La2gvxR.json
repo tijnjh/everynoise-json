@@ -15,9 +15,44 @@
   },
   "elementId": "item78",
   "href": "https://everynoise.com/artistprofile.html?id=478WAnkTtQach00La2gvxR",
-  "id": "478WAnkTtQach00La2gvxR",
+  "spotifyId": "478WAnkTtQach00La2gvxR",
+  "itunesId": null,
   "genres": [
-    "jazzfunk",
-    "jazzfusion"
+    {
+      "genreName": "jazz funk",
+      "positioning": {
+        "top": 14649,
+        "left": 909
+      },
+      "style": {
+        "color": "#7e875f",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c0c9c74aca5a35f802d3967519cb20b247ad0657",
+        "title": "e.g. Lonnie Liston Smith \"Expansions\"",
+        "trackId": "1DoWUjcc5sqpRioFPioogU"
+      },
+      "elementId": "item690",
+      "href": "https://everynoise.com/engenremap-jazzfunk.html"
+    },
+    {
+      "genreName": "jazz fusion",
+      "positioning": {
+        "top": 16752,
+        "left": 746
+      },
+      "style": {
+        "color": "#678c5d",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/698dba358765406d233768cfe749d73a29ae9ca6",
+        "title": "e.g. Return To Forever \"Where Have I Known You Before\"",
+        "trackId": "3sfkTYFCbRhJaIaO0Or0Za"
+      },
+      "elementId": "item1111",
+      "href": "https://everynoise.com/engenremap-jazzfusion.html"
+    }
   ]
 }

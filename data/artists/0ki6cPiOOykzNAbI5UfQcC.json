@@ -15,9 +15,44 @@
   },
   "elementId": "item127",
   "href": "https://everynoise.com/artistprofile.html?id=0ki6cPiOOykzNAbI5UfQcC",
-  "id": "0ki6cPiOOykzNAbI5UfQcC",
+  "spotifyId": "0ki6cPiOOykzNAbI5UfQcC",
+  "itunesId": null,
   "genres": [
-    "vaporwave",
-    "deconstructedclub"
+    {
+      "genreName": "vaporwave",
+      "positioning": {
+        "top": 7461,
+        "left": 571
+      },
+      "style": {
+        "color": "#9885a0",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a6d292481ef04f263c5d2444f2cb33b45de42714",
+        "title": "e.g. 회사AUTO \"Cryochamber\"",
+        "trackId": "46m7msCYVfxKUyI0VoxZ2C"
+      },
+      "elementId": "item1457",
+      "href": "https://everynoise.com/engenremap-vaporwave.html"
+    },
+    {
+      "genreName": "deconstructed club",
+      "positioning": {
+        "top": 8702,
+        "left": 596
+      },
+      "style": {
+        "color": "#9d8285",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/698ca2a78d701c6cf4bd598d417e5ec844f2dcab",
+        "title": "e.g. Toxe \"Be By The Sea\"",
+        "trackId": "0WcayInNTtGrt4DWIb45KF"
+      },
+      "elementId": "item2055",
+      "href": "https://everynoise.com/engenremap-deconstructedclub.html"
+    }
   ]
 }

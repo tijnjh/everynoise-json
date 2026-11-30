@@ -15,9 +15,44 @@
   },
   "elementId": "item92",
   "href": "https://everynoise.com/artistprofile.html?id=3BythCqQUrrBe8AMUR5Fr3",
-  "id": "3BythCqQUrrBe8AMUR5Fr3",
+  "spotifyId": "3BythCqQUrrBe8AMUR5Fr3",
+  "itunesId": null,
   "genres": [
-    "gamelan",
-    "gong"
+    {
+      "genreName": "gamelan",
+      "positioning": {
+        "top": 14676,
+        "left": 858
+      },
+      "style": {
+        "color": "#68a397",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b297f67defb38f9ef9518a2f92d80a63c5985cd7",
+        "title": "e.g. Karawitan Condhong Raos \"Ldr. Balabak\"",
+        "trackId": "3qFlocNLj9kSVH6wqI45bt"
+      },
+      "elementId": "item4267",
+      "href": "https://everynoise.com/engenremap-gamelan.html"
+    },
+    {
+      "genreName": "gong",
+      "positioning": {
+        "top": 18147,
+        "left": 826
+      },
+      "style": {
+        "color": "#75939c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/29ea2fd8c32382ce177c4818e1c4cfdb1b9a0af7",
+        "title": "e.g. Gong Gunung Sari \"Galang Kangin\"",
+        "trackId": "6cstGFtvr32MNiv15foFlF"
+      },
+      "elementId": "item5932",
+      "href": "https://everynoise.com/engenremap-gong.html"
+    }
   ]
 }

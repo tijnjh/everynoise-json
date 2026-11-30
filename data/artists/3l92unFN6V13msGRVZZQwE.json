@@ -15,9 +15,44 @@
   },
   "elementId": "item364",
   "href": "https://everynoise.com/artistprofile.html?id=3l92unFN6V13msGRVZZQwE",
-  "id": "3l92unFN6V13msGRVZZQwE",
+  "spotifyId": "3l92unFN6V13msGRVZZQwE",
+  "itunesId": null,
   "genres": [
-    "backgroundpiano",
-    "focus"
+    {
+      "genreName": "background piano",
+      "positioning": {
+        "top": 21730,
+        "left": 499
+      },
+      "style": {
+        "color": "#13a9e7",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9783181e73bf5669de7bae78381a7cd9ce255184",
+        "title": "e.g. Domi Nova \"Night Clouds\"",
+        "trackId": "0OpqhQTV2qBimQyFhQAuDF"
+      },
+      "elementId": "item454",
+      "href": "https://everynoise.com/engenremap-backgroundpiano.html"
+    },
+    {
+      "genreName": "focus",
+      "positioning": {
+        "top": 18556,
+        "left": 398
+      },
+      "style": {
+        "color": "#2daada",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2bc4e626b6ba72728b3e679a9a160418c931a5d9",
+        "title": "e.g. Vincent & A Secret \"Nature Is An Art\"",
+        "trackId": "7GhSkLNtwxi99odUd1FkLu"
+      },
+      "elementId": "item1062",
+      "href": "https://everynoise.com/engenremap-focus.html"
+    }
   ]
 }

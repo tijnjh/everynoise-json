@@ -15,11 +15,80 @@
   },
   "elementId": "item122",
   "href": "https://everynoise.com/artistprofile.html?id=2LtwexwyQFLpqbaJlC5YKE",
-  "id": "2LtwexwyQFLpqbaJlC5YKE",
+  "spotifyId": "2LtwexwyQFLpqbaJlC5YKE",
+  "itunesId": null,
   "genres": [
-    "contemporaryclassical",
-    "swissexperimental",
-    "swisscontemporaryclassical",
-    "wandelweiser"
+    {
+      "genreName": "contemporary classical",
+      "positioning": {
+        "top": 21803,
+        "left": 329
+      },
+      "style": {
+        "color": "#1d9e96",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bffd59b41d8743374db2f2e44ca756d0ef02ce74",
+        "title": "e.g. Sofia Gubaidulina \"String Quartet No. 2\"",
+        "trackId": "0SmH4R3Crc2MjeKXZRWszq"
+      },
+      "elementId": "item1655",
+      "href": "https://everynoise.com/engenremap-contemporaryclassical.html"
+    },
+    {
+      "genreName": "swiss experimental",
+      "positioning": {
+        "top": 12523,
+        "left": 810
+      },
+      "style": {
+        "color": "#7f7b93",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d318a618d37b1b1f407cf4897a9983ade4923c2c",
+        "title": "e.g. Aïsha Devi \"Immortelle\"",
+        "trackId": "0nPHfpThJ2eugV71lcUgN1"
+      },
+      "elementId": "item5739",
+      "href": "https://everynoise.com/engenremap-swissexperimental.html"
+    },
+    {
+      "genreName": "swiss contemporary classical",
+      "positioning": {
+        "top": 21461,
+        "left": 348
+      },
+      "style": {
+        "color": "#1f9674",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/30ce12b032e2a2bcaadbf6b97dd1750c1fef4d48",
+        "title": "e.g. Michael Jarrell \"Émergences-Résurgences: I. —\"",
+        "trackId": "5RuEzhoKAlYo4Cmc5Kp0k9"
+      },
+      "elementId": "item6219",
+      "href": "https://everynoise.com/engenremap-swisscontemporaryclassical.html"
+    },
+    {
+      "genreName": "wandelweiser",
+      "positioning": {
+        "top": 20355,
+        "left": 317
+      },
+      "style": {
+        "color": "#0e9d8e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/db18caed4e9bd34c711dba5d83471d97af3987a7",
+        "title": "e.g. Jürg Frey \"Extended Circular Music No. 1\"",
+        "trackId": "3ihd0xJwz5Tatd8z7RVyKS"
+      },
+      "elementId": "item6264",
+      "href": "https://everynoise.com/engenremap-wandelweiser.html"
+    }
   ]
 }

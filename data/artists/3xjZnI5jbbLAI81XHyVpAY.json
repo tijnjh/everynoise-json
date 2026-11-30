@@ -15,9 +15,44 @@
   },
   "elementId": "item84",
   "href": "https://everynoise.com/artistprofile.html?id=3xjZnI5jbbLAI81XHyVpAY",
-  "id": "3xjZnI5jbbLAI81XHyVpAY",
+  "spotifyId": "3xjZnI5jbbLAI81XHyVpAY",
+  "itunesId": null,
   "genres": [
-    "acousticpunk",
-    "powerpoppunk"
+    {
+      "genreName": "acoustic punk",
+      "positioning": {
+        "top": 12621,
+        "left": 721
+      },
+      "style": {
+        "color": "#8f8607",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/418925b73f7f6ef0fe4b7e7c2291b7dc43f25988",
+        "title": "e.g. Not Half Bad \"Armchair Anarchism\"",
+        "trackId": "3p7v07Sm6ItF5GFYMsQdkZ"
+      },
+      "elementId": "item2032",
+      "href": "https://everynoise.com/engenremap-acousticpunk.html"
+    },
+    {
+      "genreName": "power-pop punk",
+      "positioning": {
+        "top": 7212,
+        "left": 304
+      },
+      "style": {
+        "color": "#e1551a",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/83615d33f41b94e8077917504117c45e6a224823",
+        "title": "e.g. Teen Idols \"20 Below\"",
+        "trackId": "6VrrptphVOl9DFHL5vAKN0"
+      },
+      "elementId": "item2639",
+      "href": "https://everynoise.com/engenremap-powerpoppunk.html"
+    }
   ]
 }

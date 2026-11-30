@@ -15,9 +15,44 @@
   },
   "elementId": "item207",
   "href": "https://everynoise.com/artistprofile.html?id=5LgPoZGQ3w6YmtNLw0BVmL",
-  "id": "5LgPoZGQ3w6YmtNLw0BVmL",
+  "spotifyId": "5LgPoZGQ3w6YmtNLw0BVmL",
+  "itunesId": null,
   "genres": [
-    "metalcore",
-    "gymcore"
+    {
+      "genreName": "metalcore",
+      "positioning": {
+        "top": 5143,
+        "left": 207
+      },
+      "style": {
+        "color": "#e65121",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8e092b34292c9e65ebb185de3e118d15bfd39093",
+        "title": "e.g. Kingdom Of Giants \"Wasted Space\"",
+        "trackId": "2swqb0ij8Xpksi4A7tqE6i"
+      },
+      "elementId": "item172",
+      "href": "https://everynoise.com/engenremap-metalcore.html"
+    },
+    {
+      "genreName": "gymcore",
+      "positioning": {
+        "top": 3594,
+        "left": 244
+      },
+      "style": {
+        "color": "#d26a19",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8fe21a3c1bd48adc19a6b0cf70c62ed449e9394c",
+        "title": "e.g. Silent Season \"Stars\"",
+        "trackId": "0b0JgA26HUtX2xz5SXO1lU"
+      },
+      "elementId": "item1061",
+      "href": "https://everynoise.com/engenremap-gymcore.html"
+    }
   ]
 }

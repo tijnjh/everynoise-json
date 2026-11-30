@@ -15,9 +15,44 @@
   },
   "elementId": "item31",
   "href": "https://everynoise.com/artistprofile.html?id=3Gocx0waYCfV2wx0d5nKzs",
-  "id": "3Gocx0waYCfV2wx0d5nKzs",
+  "spotifyId": "3Gocx0waYCfV2wx0d5nKzs",
+  "itunesId": null,
   "genres": [
-    "russianmetal",
-    "russianthrashmetal"
+    {
+      "genreName": "russian metal",
+      "positioning": {
+        "top": 6149,
+        "left": 249
+      },
+      "style": {
+        "color": "#d16931",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b0280f682d6d9fcf264495bf850dce4f6ecf763f",
+        "title": "e.g. Артерия \"Один на один\"",
+        "trackId": "0QB5TnQBaEVLu7GGeCactC"
+      },
+      "elementId": "item1978",
+      "href": "https://everynoise.com/engenremap-russianmetal.html"
+    },
+    {
+      "genreName": "russian thrash metal",
+      "positioning": {
+        "top": 5039,
+        "left": 313
+      },
+      "style": {
+        "color": "#e4522d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/26d3a93d075d1b7547a3f70061e5bc2799d939a6",
+        "title": "e.g. Коррозия Металла \"В шторме викинг и меч\"",
+        "trackId": "4aRgKeZALYOpihfRBYE2sg"
+      },
+      "elementId": "item5829",
+      "href": "https://everynoise.com/engenremap-russianthrashmetal.html"
+    }
   ]
 }

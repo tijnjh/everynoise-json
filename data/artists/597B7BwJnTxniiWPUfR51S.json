@@ -15,9 +15,44 @@
   },
   "elementId": "item76",
   "href": "https://everynoise.com/artistprofile.html?id=597B7BwJnTxniiWPUfR51S",
-  "id": "597B7BwJnTxniiWPUfR51S",
+  "spotifyId": "597B7BwJnTxniiWPUfR51S",
+  "itunesId": null,
   "genres": [
-    "finnishheavymetal",
-    "finnishdoommetal"
+    {
+      "genreName": "finnish heavy metal",
+      "positioning": {
+        "top": 4646,
+        "left": 227
+      },
+      "style": {
+        "color": "#d86329",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/82d3aff95d9d699a22a44b4dcd935f7aa1512cee",
+        "title": "e.g. Stam1na \"Vereen piirretty viiva\"",
+        "trackId": "1Gx9WNMMRQaDlfTs44OPmQ"
+      },
+      "elementId": "item1985",
+      "href": "https://everynoise.com/engenremap-finnishheavymetal.html"
+    },
+    {
+      "genreName": "finnish doom metal",
+      "positioning": {
+        "top": 9969,
+        "left": 124
+      },
+      "style": {
+        "color": "#b17470",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c965339fc81b314fa8ab983cbf3e7516300f3442",
+        "title": "e.g. Red Moon Architect \"Dethrone the darkness\"",
+        "trackId": "2WDWSa9NosWxgZaFsys4m5"
+      },
+      "elementId": "item4530",
+      "href": "https://everynoise.com/engenremap-finnishdoommetal.html"
+    }
   ]
 }

@@ -15,10 +15,62 @@
   },
   "elementId": "item33",
   "href": "https://everynoise.com/artistprofile.html?id=0mL6LBSQ4bHe6hWq90KzHL",
-  "id": "0mL6LBSQ4bHe6hWq90KzHL",
+  "spotifyId": "0mL6LBSQ4bHe6hWq90KzHL",
+  "itunesId": null,
   "genres": [
-    "crankwave",
-    "artpunk",
-    "melbournepunk"
+    {
+      "genreName": "crank wave",
+      "positioning": {
+        "top": 7423,
+        "left": 466
+      },
+      "style": {
+        "color": "#ba7449",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ed29cf8b3c43e352168516177322c98fc035c04c",
+        "title": "e.g. Squid \"Swing (In A Dream)\"",
+        "trackId": "3L7aQYaKfELkdsoMUAv8zN"
+      },
+      "elementId": "item1035",
+      "href": "https://everynoise.com/engenremap-crankwave.html"
+    },
+    {
+      "genreName": "art punk",
+      "positioning": {
+        "top": 10239,
+        "left": 542
+      },
+      "style": {
+        "color": "#b9643b",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/29dd9c281ae1abf5f78f17d7cb9579a78e8c55a2",
+        "title": "e.g. Wire \"Mannequin - 2006 Remastered Version\"",
+        "trackId": "5LEwYNnwG1RSVseSmMZQpo"
+      },
+      "elementId": "item1073",
+      "href": "https://everynoise.com/engenremap-artpunk.html"
+    },
+    {
+      "genreName": "melbourne punk",
+      "positioning": {
+        "top": 9144,
+        "left": 335
+      },
+      "style": {
+        "color": "#ce5f39",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/15ce93cc3fa56fc87004d9fc5eb9a00d2ca27e77",
+        "title": "e.g. Dr Sure's Unusual Practice \"Outside Looking In\"",
+        "trackId": "4mycO9gJUqe67Lxd1lnaDx"
+      },
+      "elementId": "item3652",
+      "href": "https://everynoise.com/engenremap-melbournepunk.html"
+    }
   ]
 }

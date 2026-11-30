@@ -15,9 +15,44 @@
   },
   "elementId": "item55",
   "href": "https://everynoise.com/artistprofile.html?id=1tptREOJ7wVtievKgqaYhv",
-  "id": "1tptREOJ7wVtievKgqaYhv",
+  "spotifyId": "1tptREOJ7wVtievKgqaYhv",
+  "itunesId": null,
   "genres": [
-    "greekblackmetal",
-    "blacknoise"
+    {
+      "genreName": "greek black metal",
+      "positioning": {
+        "top": 8626,
+        "left": 81
+      },
+      "style": {
+        "color": "#d74880",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2240f6150858457f3ad748a1441cc015d31ca567",
+        "title": "e.g. Acherontas \"Lucifer Breath of Fire\"",
+        "trackId": "7lzvGV0ivw99EdvRxUIKWU"
+      },
+      "elementId": "item4559",
+      "href": "https://everynoise.com/engenremap-greekblackmetal.html"
+    },
+    {
+      "genreName": "black noise",
+      "positioning": {
+        "top": 12274,
+        "left": 27
+      },
+      "style": {
+        "color": "#b71faa",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bae94460590b8c50f6cad3152c3aaf5e9f94fd93",
+        "title": "e.g. Enbilulugugal \"Return to Hellrokken Goatsex\"",
+        "trackId": "1tfgo3kKXCOSuOJSiybXjL"
+      },
+      "elementId": "item5826",
+      "href": "https://everynoise.com/engenremap-blacknoise.html"
+    }
   ]
 }

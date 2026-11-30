@@ -15,9 +15,44 @@
   },
   "elementId": "item156",
   "href": "https://everynoise.com/artistprofile.html?id=5mY8i4sWjrQCjZOI4APqVH",
-  "id": "5mY8i4sWjrQCjZOI4APqVH",
+  "spotifyId": "5mY8i4sWjrQCjZOI4APqVH",
+  "itunesId": null,
   "genres": [
-    "technicaldeathmetal",
-    "symphonicdeathmetal"
+    {
+      "genreName": "technical death metal",
+      "positioning": {
+        "top": 10403,
+        "left": 154
+      },
+      "style": {
+        "color": "#e93c89",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/dfdaa465487d0747e806e26d6b3879622890a56e",
+        "title": "e.g. Spawn of Possession \"Apparition\"",
+        "trackId": "54WcgqfWNZFIgk75tL4c1a"
+      },
+      "elementId": "item1509",
+      "href": "https://everynoise.com/engenremap-technicaldeathmetal.html"
+    },
+    {
+      "genreName": "symphonic death metal",
+      "positioning": {
+        "top": 6260,
+        "left": 138
+      },
+      "style": {
+        "color": "#d75a65",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2ef2033513fc3393b39412ca3c27b503c8187eca",
+        "title": "e.g. Shade Empire \"Anti-Life Saviour\"",
+        "trackId": "6ZLvGsqHR5C5K230eFXDkb"
+      },
+      "elementId": "item3024",
+      "href": "https://everynoise.com/engenremap-symphonicdeathmetal.html"
+    }
   ]
 }

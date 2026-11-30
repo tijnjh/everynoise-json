@@ -15,9 +15,44 @@
   },
   "elementId": "item63",
   "href": "https://everynoise.com/artistprofile.html?id=2U79lRbZXWgTbtiDWHRj8a",
-  "id": "2U79lRbZXWgTbtiDWHRj8a",
+  "spotifyId": "2U79lRbZXWgTbtiDWHRj8a",
+  "itunesId": null,
   "genres": [
-    "polishpostpunk",
-    "polishnoiserock"
+    {
+      "genreName": "polish post-punk",
+      "positioning": {
+        "top": 7643,
+        "left": 526
+      },
+      "style": {
+        "color": "#b37731",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3cddff6b7c5c037e178af06ea26988bf3f081134",
+        "title": "e.g. Klaus Mitffoch \"Jezu jak się cieszę\"",
+        "trackId": "1rD0BmlixRov9u1zPGFpZu"
+      },
+      "elementId": "item2797",
+      "href": "https://everynoise.com/engenremap-polishpostpunk.html"
+    },
+    {
+      "genreName": "polish noise rock",
+      "positioning": {
+        "top": 11076,
+        "left": 283
+      },
+      "style": {
+        "color": "#af7077",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a9ca77a8231b14840bfc441f8bc0ccdc79cd0756",
+        "title": "e.g. Zespół Sztylety \"Blask\"",
+        "trackId": "4ReALWxMeoI75nymiXnPUi"
+      },
+      "elementId": "item5951",
+      "href": "https://everynoise.com/engenremap-polishnoiserock.html"
+    }
   ]
 }

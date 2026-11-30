@@ -15,9 +15,44 @@
   },
   "elementId": "item6",
   "href": "https://everynoise.com/artistprofile.html?id=7ftlSYcmPae1pZ0q7eaGo6",
-  "id": "7ftlSYcmPae1pZ0q7eaGo6",
+  "spotifyId": "7ftlSYcmPae1pZ0q7eaGo6",
+  "itunesId": null,
   "genres": [
-    "danseband",
-    "tronderskmusikk"
+    {
+      "genreName": "danseband",
+      "positioning": {
+        "top": 7906,
+        "left": 636
+      },
+      "style": {
+        "color": "#a58a06",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/edda9cfaf3fb14ed6556ba20b2af1f4f2c3b57fe",
+        "title": "e.g. Holmsve \"Linedancebølgen går\"",
+        "trackId": "3VYGF6ytimECDLbzW2SXos"
+      },
+      "elementId": "item2628",
+      "href": "https://everynoise.com/engenremap-danseband.html"
+    },
+    {
+      "genreName": "trondersk musikk",
+      "positioning": {
+        "top": 8436,
+        "left": 604
+      },
+      "style": {
+        "color": "#9e8807",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ac5709fcace49f12caccd130248cb359c2e361a4",
+        "title": "e.g. Sie Gubba \"Fjellrypa\"",
+        "trackId": "6QuPjdfyg00PzmuyHu3NHd"
+      },
+      "elementId": "item3090",
+      "href": "https://everynoise.com/engenremap-tronderskmusikk.html"
+    }
   ]
 }

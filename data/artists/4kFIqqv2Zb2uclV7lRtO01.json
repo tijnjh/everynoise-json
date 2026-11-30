@@ -15,9 +15,44 @@
   },
   "elementId": "item158",
   "href": "https://everynoise.com/artistprofile.html?id=4kFIqqv2Zb2uclV7lRtO01",
-  "id": "4kFIqqv2Zb2uclV7lRtO01",
+  "spotifyId": "4kFIqqv2Zb2uclV7lRtO01",
+  "itunesId": null,
   "genres": [
-    "industrialmetal",
-    "raprock"
+    {
+      "genreName": "industrial metal",
+      "positioning": {
+        "top": 2657,
+        "left": 447
+      },
+      "style": {
+        "color": "#d6624d",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/38a15a5372657e385d7481dcfd28a37f7ca666c7",
+        "title": "e.g. Orgy \"Blue Monday\"",
+        "trackId": "5267gVdYWrLoz6ClOhlqmE"
+      },
+      "elementId": "item290",
+      "href": "https://everynoise.com/engenremap-industrialmetal.html"
+    },
+    {
+      "genreName": "rap rock",
+      "positioning": {
+        "top": 4632,
+        "left": 804
+      },
+      "style": {
+        "color": "#ca6912",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1fe67a55e303b9b5ba380d0bd8b4b63dbf85c230",
+        "title": "e.g. Crazy Town \"Butterfly\"",
+        "trackId": "6GQ3WTaNHMFlVmN4burGat"
+      },
+      "elementId": "item346",
+      "href": "https://everynoise.com/engenremap-raprock.html"
+    }
   ]
 }

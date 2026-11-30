@@ -15,9 +15,44 @@
   },
   "elementId": "item131",
   "href": "https://everynoise.com/artistprofile.html?id=3d9VXtMVf6WQ4Ge5BGWSlH",
-  "id": "3d9VXtMVf6WQ4Ge5BGWSlH",
+  "spotifyId": "3d9VXtMVf6WQ4Ge5BGWSlH",
+  "itunesId": 1014897333,
   "genres": [
-    "soundart",
-    "experimentalpoetry"
+    {
+      "genreName": "sound art",
+      "positioning": {
+        "top": 16803,
+        "left": 220
+      },
+      "style": {
+        "color": "#5078b5",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/de9033c13238bb254902a6ef5e0f170b65f74c03",
+        "title": "e.g. William Basinski \"Melancholia II\"",
+        "trackId": "243SYVzBHECQf3paZxeHGd"
+      },
+      "elementId": "item3400",
+      "href": "https://everynoise.com/engenremap-soundart.html"
+    },
+    {
+      "genreName": "experimental poetry",
+      "positioning": {
+        "top": 17358,
+        "left": 947
+      },
+      "style": {
+        "color": "#45702d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4dae0bb0570ae4746d22266d7af09a0af5a716a2",
+        "title": "e.g. Soundwalk Collective \"Blessed Are The Lovers\"",
+        "trackId": "4r4nxAUZjc0yqscVMYqeSA"
+      },
+      "elementId": "item6093",
+      "href": "https://everynoise.com/engenremap-experimentalpoetry.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item3",
   "href": "https://everynoise.com/artistprofile.html?id=7cLpOMioHNlfhx7hInzeRQ",
-  "id": "7cLpOMioHNlfhx7hInzeRQ",
+  "spotifyId": "7cLpOMioHNlfhx7hInzeRQ",
+  "itunesId": null,
   "genres": [
-    "bergamoindie",
-    "rbitaliano"
+    {
+      "genreName": "bergamo indie",
+      "positioning": {
+        "top": 7780,
+        "left": 528
+      },
+      "style": {
+        "color": "#af7f29",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2946bf49329e8a430a329c9275d58e3d8fae84a4",
+        "title": "e.g. Verdena \"Valvonauta\"",
+        "trackId": "0GMnES4HiZpPOAham6DiH9"
+      },
+      "elementId": "item1551",
+      "href": "https://everynoise.com/engenremap-bergamoindie.html"
+    },
+    {
+      "genreName": "r&b italiano",
+      "positioning": {
+        "top": 8564,
+        "left": 828
+      },
+      "style": {
+        "color": "#9c8e0c",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b3405cce6d5f7adc52e271eed33b6d836cb2bd84",
+        "title": "e.g. IRBIS 37 \"Bacio\"",
+        "trackId": "3zdVa9wy2Cq4dNUwQkSNne"
+      },
+      "elementId": "item2095",
+      "href": "https://everynoise.com/engenremap-rbitaliano.html"
+    }
   ]
 }

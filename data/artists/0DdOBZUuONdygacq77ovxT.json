@@ -15,9 +15,44 @@
   },
   "elementId": "item11",
   "href": "https://everynoise.com/artistprofile.html?id=0DdOBZUuONdygacq77ovxT",
-  "id": "0DdOBZUuONdygacq77ovxT",
+  "spotifyId": "0DdOBZUuONdygacq77ovxT",
+  "itunesId": null,
   "genres": [
-    "classicnzpop",
-    "waiatamaori"
+    {
+      "genreName": "classic nz pop",
+      "positioning": {
+        "top": 11169,
+        "left": 694
+      },
+      "style": {
+        "color": "#8d8614",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9b1e7629d6fecd838f58be5763dfe82a6221087c",
+        "title": "e.g. Sharon O'Neill \"Maxine\"",
+        "trackId": "7mnqWolYBbA1V2SfHVRhtU"
+      },
+      "elementId": "item2591",
+      "href": "https://everynoise.com/engenremap-classicnzpop.html"
+    },
+    {
+      "genreName": "waiata maori",
+      "positioning": {
+        "top": 11845,
+        "left": 770
+      },
+      "style": {
+        "color": "#78900f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/280e80be2e065dfbfa40c9a95c42fa0bbb7267fc",
+        "title": "e.g. Pere Wihongi \"Te Matatini Ki Te Ao\"",
+        "trackId": "2FDP440DvFJ0zbuCAqa6Ew"
+      },
+      "elementId": "item3360",
+      "href": "https://everynoise.com/engenremap-waiatamaori.html"
+    }
   ]
 }

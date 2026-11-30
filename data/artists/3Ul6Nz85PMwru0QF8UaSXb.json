@@ -15,9 +15,44 @@
   },
   "elementId": "item120",
   "href": "https://everynoise.com/artistprofile.html?id=3Ul6Nz85PMwru0QF8UaSXb",
-  "id": "3Ul6Nz85PMwru0QF8UaSXb",
+  "spotifyId": "3Ul6Nz85PMwru0QF8UaSXb",
+  "itunesId": null,
   "genres": [
-    "czechrock",
-    "classicczechpop"
+    {
+      "genreName": "czech rock",
+      "positioning": {
+        "top": 9856,
+        "left": 573
+      },
+      "style": {
+        "color": "#aa7a10",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7125724b4d260322a87993956f0f55e3efd25e8c",
+        "title": "e.g. Vitacit \"Dragon\"",
+        "trackId": "4Q9JQC7KZl1UIwIu8msEaf"
+      },
+      "elementId": "item1026",
+      "href": "https://everynoise.com/engenremap-czechrock.html"
+    },
+    {
+      "genreName": "classic czech pop",
+      "positioning": {
+        "top": 13850,
+        "left": 624
+      },
+      "style": {
+        "color": "#868909",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d09a0a23df4a5c27a05b135bf808f24c4f0f201e",
+        "title": "e.g. Milan Drobný \"Píseň Pro Kočku\"",
+        "trackId": "31itjeqjGrXYl2y3r4oqk6"
+      },
+      "elementId": "item2063",
+      "href": "https://everynoise.com/engenremap-classicczechpop.html"
+    }
   ]
 }

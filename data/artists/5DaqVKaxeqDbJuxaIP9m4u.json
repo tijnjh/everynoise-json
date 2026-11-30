@@ -15,9 +15,44 @@
   },
   "elementId": "item45",
   "href": "https://everynoise.com/artistprofile.html?id=5DaqVKaxeqDbJuxaIP9m4u",
-  "id": "5DaqVKaxeqDbJuxaIP9m4u",
+  "spotifyId": "5DaqVKaxeqDbJuxaIP9m4u",
+  "itunesId": 1585656239,
   "genres": [
-    "agronejo",
-    "sertanejopop"
+    {
+      "genreName": "agronejo",
+      "positioning": {
+        "top": 8501,
+        "left": 847
+      },
+      "style": {
+        "color": "#c78400",
+        "fontSize": "113%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ecec95d36df4a884d48cf9a9bf3435105c36dde1",
+        "title": "e.g. Léo & Raphael \"Yellowstone - Ao Vivo\"",
+        "trackId": "1wLLfgiwkQgevlyOyOFo17"
+      },
+      "elementId": "item75",
+      "href": "https://everynoise.com/engenremap-agronejo.html"
+    },
+    {
+      "genreName": "sertanejo pop",
+      "positioning": {
+        "top": 8728,
+        "left": 834
+      },
+      "style": {
+        "color": "#c28501",
+        "fontSize": "111%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4cfaf79de15d0de9728980520e3fc1e80f486d5c",
+        "title": "e.g. Gustavo Moura & Rafael \"Digitando\"",
+        "trackId": "3MfyQPVkRPwfdPwSgYAtKz"
+      },
+      "elementId": "item131",
+      "href": "https://everynoise.com/engenremap-sertanejopop.html"
+    }
   ]
 }

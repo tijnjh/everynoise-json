@@ -15,9 +15,44 @@
   },
   "elementId": "item110",
   "href": "https://everynoise.com/artistprofile.html?id=0trBqRcZ4lXqh8FERL5ZMa",
-  "id": "0trBqRcZ4lXqh8FERL5ZMa",
+  "spotifyId": "0trBqRcZ4lXqh8FERL5ZMa",
+  "itunesId": null,
   "genres": [
-    "metropopolis",
-    "shimmerpop"
+    {
+      "genreName": "metropopolis",
+      "positioning": {
+        "top": 5410,
+        "left": 535
+      },
+      "style": {
+        "color": "#a78926",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/60c0795cc706877dc802903376c2d3a2ac370644",
+        "title": "e.g. MS MR \"Hurricane\"",
+        "trackId": "4YLrDf8qrpEfGo8Btndj08"
+      },
+      "elementId": "item147",
+      "href": "https://everynoise.com/engenremap-metropopolis.html"
+    },
+    {
+      "genreName": "shimmer pop",
+      "positioning": {
+        "top": 5231,
+        "left": 573
+      },
+      "style": {
+        "color": "#a9862b",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3f7dd00abe1ba0d6feeee3ff3756ddf56290df77",
+        "title": "e.g. St. Lucia \"Dancing On Glass\"",
+        "trackId": "0aersVHlGGXcHeRvHtuaSt"
+      },
+      "elementId": "item424",
+      "href": "https://everynoise.com/engenremap-shimmerpop.html"
+    }
   ]
 }

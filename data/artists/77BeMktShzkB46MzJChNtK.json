@@ -15,10 +15,62 @@
   },
   "elementId": "item22",
   "href": "https://everynoise.com/artistprofile.html?id=77BeMktShzkB46MzJChNtK",
-  "id": "77BeMktShzkB46MzJChNtK",
+  "spotifyId": "77BeMktShzkB46MzJChNtK",
+  "itunesId": null,
   "genres": [
-    "galicianfolk",
-    "galicianjazz",
-    "gaita"
+    {
+      "genreName": "galician folk",
+      "positioning": {
+        "top": 13183,
+        "left": 441
+      },
+      "style": {
+        "color": "#7d943a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7c383ad8921dc28b7faecf62ea9b1c42e881c0d6",
+        "title": "e.g. SonDeSeu \"Amence no camiño - alborada de Pontecaldela\"",
+        "trackId": "1XGSJyN6kKOhPTYZ3lArMr"
+      },
+      "elementId": "item4388",
+      "href": "https://everynoise.com/engenremap-galicianfolk.html"
+    },
+    {
+      "genreName": "galician jazz",
+      "positioning": {
+        "top": 16219,
+        "left": 663
+      },
+      "style": {
+        "color": "#5c9a81",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b8e5af555697b2f9a36baf2f789c218ae727e24e",
+        "title": "e.g. Sumrrá \"Johannesbourg\"",
+        "trackId": "6HfQkFCdrqjy6cZhSA1Uiu"
+      },
+      "elementId": "item4995",
+      "href": "https://everynoise.com/engenremap-galicianjazz.html"
+    },
+    {
+      "genreName": "gaita",
+      "positioning": {
+        "top": 11718,
+        "left": 275
+      },
+      "style": {
+        "color": "#8e8d63",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/da5a58e5cd2ac7b8b0cf176a886a21695a585c00",
+        "title": "e.g. Susana Seivane \"Sabelina\"",
+        "trackId": "5DuoNhVeMZJc2Ts6n1ogqW"
+      },
+      "elementId": "item5301",
+      "href": "https://everynoise.com/engenremap-gaita.html"
+    }
   ]
 }

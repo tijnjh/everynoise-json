@@ -15,9 +15,44 @@
   },
   "elementId": "item54",
   "href": "https://everynoise.com/artistprofile.html?id=2DcHNJku5JIOkw8M1GkQjW",
-  "id": "2DcHNJku5JIOkw8M1GkQjW",
+  "spotifyId": "2DcHNJku5JIOkw8M1GkQjW",
+  "itunesId": null,
   "genres": [
-    "balkanhiphop",
-    "montenegrinpop"
+    {
+      "genreName": "balkan hip hop",
+      "positioning": {
+        "top": 9152,
+        "left": 1071
+      },
+      "style": {
+        "color": "#ba7b0c",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5ab6edce851cd0b0aef8cd4bf1bef51163ce9be7",
+        "title": "e.g. Bad Copy \"Esi mi dobar\"",
+        "trackId": "1bNZVeCadxcKyHVcnOxXYR"
+      },
+      "elementId": "item1695",
+      "href": "https://everynoise.com/engenremap-balkanhiphop.html"
+    },
+    {
+      "genreName": "montenegrin pop",
+      "positioning": {
+        "top": 6421,
+        "left": 806
+      },
+      "style": {
+        "color": "#b77c09",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ee788cc39caf1cffa785cf75a266e6a8f9a35506",
+        "title": "e.g. Goga Sekulić \"Tvoje Oci\"",
+        "trackId": "4XN2SootqwgC9WbtZeLczn"
+      },
+      "elementId": "item3440",
+      "href": "https://everynoise.com/engenremap-montenegrinpop.html"
+    }
   ]
 }

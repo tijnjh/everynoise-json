@@ -15,9 +15,44 @@
   },
   "elementId": "item193",
   "href": "https://everynoise.com/artistprofile.html?id=1BvyGRrehtERIWjXKsgzWo",
-  "id": "1BvyGRrehtERIWjXKsgzWo",
+  "spotifyId": "1BvyGRrehtERIWjXKsgzWo",
+  "itunesId": null,
   "genres": [
-    "turkishpop",
-    "arabesk"
+    {
+      "genreName": "turkish pop",
+      "positioning": {
+        "top": 7681,
+        "left": 744
+      },
+      "style": {
+        "color": "#a2880b",
+        "fontSize": "112%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0402af5596e6ca5b7a9dbedc81b0621e2fbd13d4",
+        "title": "e.g. Burcu Güneş \"Anıları Yak\"",
+        "trackId": "46f5m73YzI227nseI9LquF"
+      },
+      "elementId": "item100",
+      "href": "https://everynoise.com/engenremap-turkishpop.html"
+    },
+    {
+      "genreName": "arabesk",
+      "positioning": {
+        "top": 13775,
+        "left": 612
+      },
+      "style": {
+        "color": "#968609",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7af01e68dc66e93c20f76dbd1b5983e368a426a1",
+        "title": "e.g. Gökhan Güney \"El Değmesin\"",
+        "trackId": "2Lomdp5fE4paKZVSIHugpN"
+      },
+      "elementId": "item505",
+      "href": "https://everynoise.com/engenremap-arabesk.html"
+    }
   ]
 }

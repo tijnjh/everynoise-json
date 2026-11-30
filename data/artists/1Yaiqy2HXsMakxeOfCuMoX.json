@@ -15,9 +15,44 @@
   },
   "elementId": "item2",
   "href": "https://everynoise.com/artistprofile.html?id=1Yaiqy2HXsMakxeOfCuMoX",
-  "id": "1Yaiqy2HXsMakxeOfCuMoX",
+  "spotifyId": "1Yaiqy2HXsMakxeOfCuMoX",
+  "itunesId": null,
   "genres": [
-    "modernuplift",
-    "grungepop"
+    {
+      "genreName": "modern uplift",
+      "positioning": {
+        "top": 5097,
+        "left": 414
+      },
+      "style": {
+        "color": "#bb800b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fe5334d35bf984472b339e6d7ef1df96b2ab683f",
+        "title": "e.g. Standard Candle \"Do You Remember\"",
+        "trackId": "62uKeSojngzVVRVmMuJh9E"
+      },
+      "elementId": "item3033",
+      "href": "https://everynoise.com/engenremap-modernuplift.html"
+    },
+    {
+      "genreName": "grunge pop",
+      "positioning": {
+        "top": 5202,
+        "left": 321
+      },
+      "style": {
+        "color": "#c27315",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5ad815dd7c1671a97011b08cfd7122ee1fddf5c5",
+        "title": "e.g. July For Kings \"Normal Life\"",
+        "trackId": "44ZLikA0Gf6uqKyJE04dSj"
+      },
+      "elementId": "item4435",
+      "href": "https://everynoise.com/engenremap-grungepop.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item134",
   "href": "https://everynoise.com/artistprofile.html?id=6zKkaqMGGmaKLUSLTcsrls",
-  "id": "6zKkaqMGGmaKLUSLTcsrls",
+  "spotifyId": "6zKkaqMGGmaKLUSLTcsrls",
+  "itunesId": null,
   "genres": [
-    "heartlandrock",
-    "alternativecountry"
+    {
+      "genreName": "heartland rock",
+      "positioning": {
+        "top": 11956,
+        "left": 540
+      },
+      "style": {
+        "color": "#a17a10",
+        "fontSize": "114%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b03b592db51b8b06e0b04b538630912849195a14",
+        "title": "e.g. John Mellencamp \"Jack & Diane\"",
+        "trackId": "43btz2xjMKpcmjkuRsvxyg"
+      },
+      "elementId": "item73",
+      "href": "https://everynoise.com/engenremap-heartlandrock.html"
+    },
+    {
+      "genreName": "alternative country",
+      "positioning": {
+        "top": 13454,
+        "left": 542
+      },
+      "style": {
+        "color": "#818d1a",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/262e8c745ee4b8296c04c197e56b43c7c1761847",
+        "title": "e.g. The Bottle Rockets \"Indianapolis\"",
+        "trackId": "4dCFpIPmSWi2fDQvcdp9dK"
+      },
+      "elementId": "item810",
+      "href": "https://everynoise.com/engenremap-alternativecountry.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item123",
   "href": "https://everynoise.com/artistprofile.html?id=1PCvniP4VKBLmZt06IKTX0",
-  "id": "1PCvniP4VKBLmZt06IKTX0",
+  "spotifyId": "1PCvniP4VKBLmZt06IKTX0",
+  "itunesId": 1107171656,
   "genres": [
-    "contemporaryclassical",
-    "chineseclassical"
+    {
+      "genreName": "contemporary classical",
+      "positioning": {
+        "top": 21803,
+        "left": 329
+      },
+      "style": {
+        "color": "#1d9e96",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bffd59b41d8743374db2f2e44ca756d0ef02ce74",
+        "title": "e.g. Sofia Gubaidulina \"String Quartet No. 2\"",
+        "trackId": "0SmH4R3Crc2MjeKXZRWszq"
+      },
+      "elementId": "item1655",
+      "href": "https://everynoise.com/engenremap-contemporaryclassical.html"
+    },
+    {
+      "genreName": "chinese classical",
+      "positioning": {
+        "top": 21291,
+        "left": 329
+      },
+      "style": {
+        "color": "#26988f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f32b69434bf19c76c23d3bc791bd87679f07707c",
+        "title": "e.g. Tan Dun \"For the World\"",
+        "trackId": "0FAR6JGruGI1m4vpz7qhC7"
+      },
+      "elementId": "item5525",
+      "href": "https://everynoise.com/engenremap-chineseclassical.html"
+    }
   ]
 }

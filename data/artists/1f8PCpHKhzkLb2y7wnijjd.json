@@ -15,9 +15,44 @@
   },
   "elementId": "item56",
   "href": "https://everynoise.com/artistprofile.html?id=1f8PCpHKhzkLb2y7wnijjd",
-  "id": "1f8PCpHKhzkLb2y7wnijjd",
+  "spotifyId": "1f8PCpHKhzkLb2y7wnijjd",
+  "itunesId": null,
   "genres": [
-    "chansonquebecois",
-    "noelquebecois"
+    {
+      "genreName": "chanson quebecois",
+      "positioning": {
+        "top": 14414,
+        "left": 633
+      },
+      "style": {
+        "color": "#808f08",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/64def099aa81479e09efbf17732f028110eb3905",
+        "title": "e.g. Dany Aubé \"Ma casquette\"",
+        "trackId": "0pij2Rz3Funn33ZCvtzfkD"
+      },
+      "elementId": "item2556",
+      "href": "https://everynoise.com/engenremap-chansonquebecois.html"
+    },
+    {
+      "genreName": "noel quebecois",
+      "positioning": {
+        "top": 14685,
+        "left": 533
+      },
+      "style": {
+        "color": "#78910e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e69934599c5fa85a4a6a78660d3947ea40887389",
+        "title": "e.g. Johanne Blouin \"L'enfant au tambour\"",
+        "trackId": "4jtna43xiyQKSghOBwh0l8"
+      },
+      "elementId": "item4717",
+      "href": "https://everynoise.com/engenremap-noelquebecois.html"
+    }
   ]
 }

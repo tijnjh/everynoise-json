@@ -15,9 +15,44 @@
   },
   "elementId": "item11",
   "href": "https://everynoise.com/artistprofile.html?id=7oQ6zxSp4eQjvVkk9rGIDV",
-  "id": "7oQ6zxSp4eQjvVkk9rGIDV",
+  "spotifyId": "7oQ6zxSp4eQjvVkk9rGIDV",
+  "itunesId": null,
   "genres": [
-    "japaneseteenpop",
-    "modernjrock"
+    {
+      "genreName": "japanese teen pop",
+      "positioning": {
+        "top": 5406,
+        "left": 718
+      },
+      "style": {
+        "color": "#b28408",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5044bb36b2e18a75a64effb1e2004c0ed42f734b",
+        "title": "e.g. マルシィ \"ラブソング\"",
+        "trackId": "5ezanQZbxISkNLgQUW08Cs"
+      },
+      "elementId": "item234",
+      "href": "https://everynoise.com/engenremap-japaneseteenpop.html"
+    },
+    {
+      "genreName": "modern j-rock",
+      "positioning": {
+        "top": 5063,
+        "left": 386
+      },
+      "style": {
+        "color": "#c77104",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1aec8c245bc8c6e79c28cc7501a482d9f5aafa3a",
+        "title": "e.g. Blue Mash \"春のまま\"",
+        "trackId": "3B2JxxWYdQ6ZnRhpWlDO1a"
+      },
+      "elementId": "item978",
+      "href": "https://everynoise.com/engenremap-modernjrock.html"
+    }
   ]
 }

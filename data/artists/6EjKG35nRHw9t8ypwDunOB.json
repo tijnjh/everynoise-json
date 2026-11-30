@@ -15,9 +15,44 @@
   },
   "elementId": "item11",
   "href": "https://everynoise.com/artistprofile.html?id=6EjKG35nRHw9t8ypwDunOB",
-  "id": "6EjKG35nRHw9t8ypwDunOB",
+  "spotifyId": "6EjKG35nRHw9t8ypwDunOB",
+  "itunesId": 253774824,
   "genres": [
-    "breakcore",
-    "cybergrind"
+    {
+      "genreName": "breakcore",
+      "positioning": {
+        "top": 4237,
+        "left": 783
+      },
+      "style": {
+        "color": "#c96792",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c8cf98befeca6f8584324f5ad74bf9fa2286de9b",
+        "title": "e.g. Ladyscraper \"My Gums Bleed For This Type Of Shit\"",
+        "trackId": "5taH4EtIKoVksnO8zomhrk"
+      },
+      "elementId": "item3209",
+      "href": "https://everynoise.com/engenremap-breakcore.html"
+    },
+    {
+      "genreName": "cybergrind",
+      "positioning": {
+        "top": 8742,
+        "left": 236
+      },
+      "style": {
+        "color": "#ce4780",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/91492482cecb2895e79033bd39594dd36fa1390d",
+        "title": "e.g. Drumcorps \"The Importance of Stealth\"",
+        "trackId": "2SxsAmAQkxIKPfHEF8IxKZ"
+      },
+      "elementId": "item4434",
+      "href": "https://everynoise.com/engenremap-cybergrind.html"
+    }
   ]
 }

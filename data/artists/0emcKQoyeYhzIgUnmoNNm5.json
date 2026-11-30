@@ -15,9 +15,44 @@
   },
   "elementId": "item9",
   "href": "https://everynoise.com/artistprofile.html?id=0emcKQoyeYhzIgUnmoNNm5",
-  "id": "0emcKQoyeYhzIgUnmoNNm5",
+  "spotifyId": "0emcKQoyeYhzIgUnmoNNm5",
+  "itunesId": null,
   "genres": [
-    "slovenianelectronic",
-    "slovenianhiphop"
+    {
+      "genreName": "slovenian electronic",
+      "positioning": {
+        "top": 1953,
+        "left": 1177
+      },
+      "style": {
+        "color": "#c084ae",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6f5adba2b0d01e490bfb9db3818c24f6322146f2",
+        "title": "e.g. Gramatik \"Muy Tranquilo\"",
+        "trackId": "6O7qFEXmLQcOsV37wrgJDz"
+      },
+      "elementId": "item3312",
+      "href": "https://everynoise.com/engenremap-slovenianelectronic.html"
+    },
+    {
+      "genreName": "slovenian hip hop",
+      "positioning": {
+        "top": 11303,
+        "left": 1079
+      },
+      "style": {
+        "color": "#a68211",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b31b5800a1b87cda0d7642a993516eeefe7ae612",
+        "title": "e.g. Mrigo \"Fonkdat\"",
+        "trackId": "216nGkGKAtWCMhipoOeoRB"
+      },
+      "elementId": "item5011",
+      "href": "https://everynoise.com/engenremap-slovenianhiphop.html"
+    }
   ]
 }

@@ -15,10 +15,62 @@
   },
   "elementId": "item115",
   "href": "https://everynoise.com/artistprofile.html?id=0o9WWL7JAXnjjvUNyPwWTF",
-  "id": "0o9WWL7JAXnjjvUNyPwWTF",
+  "spotifyId": "0o9WWL7JAXnjjvUNyPwWTF",
+  "itunesId": null,
   "genres": [
-    "jazzpiano",
-    "ecmstylejazz",
-    "britishjazz"
+    {
+      "genreName": "jazz piano",
+      "positioning": {
+        "top": 19737,
+        "left": 973
+      },
+      "style": {
+        "color": "#4d918d",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fd91e3f81c61a3f1710fa441d62036bde5d6a8b1",
+        "title": "e.g. Cedar Walton \"Blues For Myself\"",
+        "trackId": "5adplcKfzKt11qY8KvL4Dd"
+      },
+      "elementId": "item985",
+      "href": "https://everynoise.com/engenremap-jazzpiano.html"
+    },
+    {
+      "genreName": "ecm-style jazz",
+      "positioning": {
+        "top": 18995,
+        "left": 593
+      },
+      "style": {
+        "color": "#3f9a9d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/825a66bbc4981b589c6a54d72730eb4efb3d3047",
+        "title": "e.g. Ralph Towner \"Father Time\"",
+        "trackId": "4GuzBvxkGq1MHaeYVWO7dL"
+      },
+      "elementId": "item1859",
+      "href": "https://everynoise.com/engenremap-ecmstylejazz.html"
+    },
+    {
+      "genreName": "british jazz",
+      "positioning": {
+        "top": 16540,
+        "left": 736
+      },
+      "style": {
+        "color": "#6d8b7a",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4ffa7e0b768e1ab5d17d078df367f74f199f3a49",
+        "title": "e.g. Ezra Collective \"What Am I to Do?\"",
+        "trackId": "7CLzqUggnD6KW5q8GG95ja"
+      },
+      "elementId": "item2172",
+      "href": "https://everynoise.com/engenremap-britishjazz.html"
+    }
   ]
 }

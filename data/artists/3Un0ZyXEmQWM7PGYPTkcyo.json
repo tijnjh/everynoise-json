@@ -15,9 +15,44 @@
   },
   "elementId": "item41",
   "href": "https://everynoise.com/artistprofile.html?id=3Un0ZyXEmQWM7PGYPTkcyo",
-  "id": "3Un0ZyXEmQWM7PGYPTkcyo",
+  "spotifyId": "3Un0ZyXEmQWM7PGYPTkcyo",
+  "itunesId": 152553884,
   "genres": [
-    "canzonedautore",
-    "italianfolk"
+    {
+      "genreName": "canzone d'autore",
+      "positioning": {
+        "top": 15299,
+        "left": 633
+      },
+      "style": {
+        "color": "#729009",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/43722c585e7d786e07d87996146fca1713b5a730",
+        "title": "e.g. Ivan Graziani \"Firenze - Canzone triste\"",
+        "trackId": "3amvYLhoSybydugR5Vr9oL"
+      },
+      "elementId": "item1037",
+      "href": "https://everynoise.com/engenremap-canzonedautore.html"
+    },
+    {
+      "genreName": "italian folk",
+      "positioning": {
+        "top": 14465,
+        "left": 748
+      },
+      "style": {
+        "color": "#769119",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ee11f747c3583aeda56e8da3cb47dbedccc2a295",
+        "title": "e.g. I Cantori Di Carpino \"Povero Cuoro Mio\"",
+        "trackId": "570g7Y5PGiA6yfhnvuzM70"
+      },
+      "elementId": "item4048",
+      "href": "https://everynoise.com/engenremap-italianfolk.html"
+    }
   ]
 }

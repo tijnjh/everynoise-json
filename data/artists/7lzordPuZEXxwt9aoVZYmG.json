@@ -15,16 +15,170 @@
   },
   "elementId": "item107",
   "href": "https://everynoise.com/artistprofile.html?id=7lzordPuZEXxwt9aoVZYmG",
-  "id": "7lzordPuZEXxwt9aoVZYmG",
+  "spotifyId": "7lzordPuZEXxwt9aoVZYmG",
+  "itunesId": 550949,
   "genres": [
-    "rock",
-    "classicrock",
-    "albumrock",
-    "softrock",
-    "hardrock",
-    "newwavepop",
-    "newromantic",
-    "newwave",
-    "dancerock"
+    {
+      "genreName": "rock",
+      "positioning": {
+        "top": 11552,
+        "left": 563
+      },
+      "style": {
+        "color": "#ac7119",
+        "fontSize": "141%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c5efbed38649f0676181dc6bb6e3c8644925726e",
+        "title": "e.g. Black Sabbath \"Paranoid - 2012 - Remaster\"",
+        "trackId": "1Y373MqadDRtclJNdnUXVc"
+      },
+      "elementId": "item3",
+      "href": "https://everynoise.com/engenremap-rock.html"
+    },
+    {
+      "genreName": "classic rock",
+      "positioning": {
+        "top": 13282,
+        "left": 646
+      },
+      "style": {
+        "color": "#9a7917",
+        "fontSize": "125%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6c1f5377ae30c65577835dce021c23bcf198591f",
+        "title": "e.g. Steppenwolf \"Born To Be Wild\"",
+        "trackId": "63OFKbMaZSDZ4wtesuuq6f"
+      },
+      "elementId": "item14",
+      "href": "https://everynoise.com/engenremap-classicrock.html"
+    },
+    {
+      "genreName": "album rock",
+      "positioning": {
+        "top": 10880,
+        "left": 490
+      },
+      "style": {
+        "color": "#ae7119",
+        "fontSize": "121%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4e8704349932ecb754e3c03cdf3b1563309627a0",
+        "title": "e.g. Boston \"More Than a Feeling\"",
+        "trackId": "1QEEqeFIZktqIpPI4jSVSF"
+      },
+      "elementId": "item25",
+      "href": "https://everynoise.com/engenremap-albumrock.html"
+    },
+    {
+      "genreName": "soft rock",
+      "positioning": {
+        "top": 10613,
+        "left": 630
+      },
+      "style": {
+        "color": "#97800f",
+        "fontSize": "121%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0408c4e5f1d51b6b605429205342fde6930d96ea",
+        "title": "e.g. Kenny Loggins \"Footloose\"",
+        "trackId": "4O4Z8VFczL8MxIOmqVWc1b"
+      },
+      "elementId": "item26",
+      "href": "https://everynoise.com/engenremap-softrock.html"
+    },
+    {
+      "genreName": "hard rock",
+      "positioning": {
+        "top": 10110,
+        "left": 368
+      },
+      "style": {
+        "color": "#c26220",
+        "fontSize": "120%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ad97ce828e504498e211b6525c5ccee86642786b",
+        "title": "e.g. Blue Öyster Cult \"(Don't Fear) The Reaper\"",
+        "trackId": "5QTxFnGygVM4jFQiBovmRo"
+      },
+      "elementId": "item30",
+      "href": "https://everynoise.com/engenremap-hardrock.html"
+    },
+    {
+      "genreName": "new wave pop",
+      "positioning": {
+        "top": 5552,
+        "left": 705
+      },
+      "style": {
+        "color": "#ab7d14",
+        "fontSize": "115%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/14bab659cdd73644ed4dbe48409c370fd1b587a9",
+        "title": "e.g. Belinda Carlisle \"Heaven Is A Place On Earth - Promo 7\" Edit\"",
+        "trackId": "3EvpaRZkKWxsgDIO2zMH7g"
+      },
+      "elementId": "item61",
+      "href": "https://everynoise.com/engenremap-newwavepop.html"
+    },
+    {
+      "genreName": "new romantic",
+      "positioning": {
+        "top": 4646,
+        "left": 689
+      },
+      "style": {
+        "color": "#b3791c",
+        "fontSize": "113%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e17625c0d5ffe9165cec52e953f6175c7b1b5420",
+        "title": "e.g. Thompson Twins \"Hold Me Now\"",
+        "trackId": "43h4FonpCeaaURpFpiQsf9"
+      },
+      "elementId": "item87",
+      "href": "https://everynoise.com/engenremap-newromantic.html"
+    },
+    {
+      "genreName": "new wave",
+      "positioning": {
+        "top": 5140,
+        "left": 607
+      },
+      "style": {
+        "color": "#b87421",
+        "fontSize": "113%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/37e6049e5c604a5a0b0c0c5ef68208f72e0fed38",
+        "title": "e.g. The Human League \"Don't You Want Me\"",
+        "trackId": "3L7RtEcu1Hw3OXrpnthngx"
+      },
+      "elementId": "item88",
+      "href": "https://everynoise.com/engenremap-newwave.html"
+    },
+    {
+      "genreName": "dance rock",
+      "positioning": {
+        "top": 2878,
+        "left": 705
+      },
+      "style": {
+        "color": "#c47228",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fa7015e65bf8da36eb49ef1fa02d247dbca2b293",
+        "title": "e.g. Frankie Goes To Hollywood \"Relax\"",
+        "trackId": "2K22nUTdyr48JDwI5t906t"
+      },
+      "elementId": "item162",
+      "href": "https://everynoise.com/engenremap-dancerock.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item1",
   "href": "https://everynoise.com/artistprofile.html?id=5bQZCiENsgmW4SvUOc86qI",
-  "id": "5bQZCiENsgmW4SvUOc86qI",
+  "spotifyId": "5bQZCiENsgmW4SvUOc86qI",
+  "itunesId": 55229572,
   "genres": [
-    "poezjaspiewana",
-    "sungpoetry"
+    {
+      "genreName": "poezja spiewana",
+      "positioning": {
+        "top": 15046,
+        "left": 779
+      },
+      "style": {
+        "color": "#6f9409",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/50369de252b49790d4c52728a936dd7252850f74",
+        "title": "e.g. Czerwony Tulipan \"Jedyne co mam\"",
+        "trackId": "5WWK07aVRFrnOhcYw3jOHl"
+      },
+      "elementId": "item2286",
+      "href": "https://everynoise.com/engenremap-poezjaspiewana.html"
+    },
+    {
+      "genreName": "sung poetry",
+      "positioning": {
+        "top": 15374,
+        "left": 751
+      },
+      "style": {
+        "color": "#6f930b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/634ce1a46a03fe4eab06cc5d54ded504feaeef69",
+        "title": "e.g. Wojciech Młynarski \"Nie ma jak u mamy\"",
+        "trackId": "7p40ClatdXb2ZG1o29ODP2"
+      },
+      "elementId": "item2400",
+      "href": "https://everynoise.com/engenremap-sungpoetry.html"
+    }
   ]
 }

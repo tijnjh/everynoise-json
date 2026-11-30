@@ -15,9 +15,44 @@
   },
   "elementId": "item13",
   "href": "https://everynoise.com/artistprofile.html?id=3ksxqQoPGgPNJOgUgJbYGm",
-  "id": "3ksxqQoPGgPNJOgUgJbYGm",
+  "spotifyId": "3ksxqQoPGgPNJOgUgJbYGm",
+  "itunesId": 950189241,
   "genres": [
-    "pakistanifolk",
-    "balochipop"
+    {
+      "genreName": "pakistani folk",
+      "positioning": {
+        "top": 15021,
+        "left": 777
+      },
+      "style": {
+        "color": "#a17911",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/270dbd77939ad806293166d28bdb39fe75188dd2",
+        "title": "e.g. Reshma \"Lambi Judaai\"",
+        "trackId": "6ZTtgpoGvCMWqzk8iSDobh"
+      },
+      "elementId": "item2274",
+      "href": "https://everynoise.com/engenremap-pakistanifolk.html"
+    },
+    {
+      "genreName": "balochi pop",
+      "positioning": {
+        "top": 10885,
+        "left": 891
+      },
+      "style": {
+        "color": "#b47b14",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bf8a051ebae78ff08366bfced4eacae0eff1f7e7",
+        "title": "e.g. Khair Jan Baqri \"Hor O Jamroon\"",
+        "trackId": "3YNt2VM7R1yaCo02qpdv0s"
+      },
+      "elementId": "item2741",
+      "href": "https://everynoise.com/engenremap-balochipop.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item59",
   "href": "https://everynoise.com/artistprofile.html?id=7hRz8FjwWxUytPTQjdd7ap",
-  "id": "7hRz8FjwWxUytPTQjdd7ap",
+  "spotifyId": "7hRz8FjwWxUytPTQjdd7ap",
+  "itunesId": null,
   "genres": [
-    "danishpunk",
-    "danishhardcore"
+    {
+      "genreName": "danish punk",
+      "positioning": {
+        "top": 8923,
+        "left": 335
+      },
+      "style": {
+        "color": "#d65932",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1788f4971acd5a6ca9211b96e2fd04acc524fd5a",
+        "title": "e.g. Sods \"Pathetic - 2011 Remaster\"",
+        "trackId": "0T2ys5LB2l1BiJqRVvpi3m"
+      },
+      "elementId": "item4804",
+      "href": "https://everynoise.com/engenremap-danishpunk.html"
+    },
+    {
+      "genreName": "danish hardcore",
+      "positioning": {
+        "top": 8909,
+        "left": 145
+      },
+      "style": {
+        "color": "#ea426f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/583db00728362948906090d8f6f5a055b3d5b898",
+        "title": "e.g. ROT AWAY \"Swing the Hammer\"",
+        "trackId": "2lZ2WmfOEDoQgDNFnLgd3E"
+      },
+      "elementId": "item5690",
+      "href": "https://everynoise.com/engenremap-danishhardcore.html"
+    }
   ]
 }

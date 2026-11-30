@@ -15,9 +15,44 @@
   },
   "elementId": "item99",
   "href": "https://everynoise.com/artistprofile.html?id=1bckAUy416uCiTgQKkLRFk",
-  "id": "1bckAUy416uCiTgQKkLRFk",
+  "spotifyId": "1bckAUy416uCiTgQKkLRFk",
+  "itunesId": null,
   "genres": [
-    "chaotichardcore",
-    "crustpunk"
+    {
+      "genreName": "chaotic hardcore",
+      "positioning": {
+        "top": 10929,
+        "left": 152
+      },
+      "style": {
+        "color": "#df4557",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1e5d900a7f72e050f7de34e90b1c6ad6dd4ecb83",
+        "title": "e.g. Baptists \"Betterment\"",
+        "trackId": "7j4hdUnDlhZno5LKfnaMd1"
+      },
+      "elementId": "item2277",
+      "href": "https://everynoise.com/engenremap-chaotichardcore.html"
+    },
+    {
+      "genreName": "crust punk",
+      "positioning": {
+        "top": 10575,
+        "left": 198
+      },
+      "style": {
+        "color": "#e23564",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/26fb8d778d90c0273a0d12d11041bf317af47f37",
+        "title": "e.g. Anti Cimex \"Braincell Battle\"",
+        "trackId": "2f3on8xxpoS808cLkdVG0E"
+      },
+      "elementId": "item2955",
+      "href": "https://everynoise.com/engenremap-crustpunk.html"
+    }
   ]
 }

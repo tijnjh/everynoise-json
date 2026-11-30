@@ -15,9 +15,44 @@
   },
   "elementId": "item44",
   "href": "https://everynoise.com/artistprofile.html?id=6YPT2x7Z3CGpXNmaytIV0l",
-  "id": "6YPT2x7Z3CGpXNmaytIV0l",
+  "spotifyId": "6YPT2x7Z3CGpXNmaytIV0l",
+  "itunesId": null,
   "genres": [
-    "lullaby",
-    "musicainfantil"
+    {
+      "genreName": "lullaby",
+      "positioning": {
+        "top": 17797,
+        "left": 462
+      },
+      "style": {
+        "color": "#2994ae",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f3915ec4f5404b6c93dfd1a8c2ef0de283ea3330",
+        "title": "e.g. Zee Zee Sleeps \"Mummy Love You\"",
+        "trackId": "3dzk98kSoXR4eZTDeK0YrP"
+      },
+      "elementId": "item425",
+      "href": "https://everynoise.com/engenremap-lullaby.html"
+    },
+    {
+      "genreName": "musica infantil",
+      "positioning": {
+        "top": 13628,
+        "left": 986
+      },
+      "style": {
+        "color": "#6b983c",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/34c790c311d996597600794613d39148c8e7d90c",
+        "title": "e.g. Grandes Pequeninos \"Xixi, Cocô e Pum\"",
+        "trackId": "082aX9jXVG10mkWfpWIGtz"
+      },
+      "elementId": "item664",
+      "href": "https://everynoise.com/engenremap-musicainfantil.html"
+    }
   ]
 }

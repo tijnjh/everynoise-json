@@ -15,9 +15,44 @@
   },
   "elementId": "item22",
   "href": "https://everynoise.com/artistprofile.html?id=0jjlRKSnt9k3PpgJplbiLE",
-  "id": "0jjlRKSnt9k3PpgJplbiLE",
+  "spotifyId": "0jjlRKSnt9k3PpgJplbiLE",
+  "itunesId": null,
   "genres": [
-    "flamencofusion",
-    "rumbacatalana"
+    {
+      "genreName": "flamenco fusion",
+      "positioning": {
+        "top": 9619,
+        "left": 963
+      },
+      "style": {
+        "color": "#b77c09",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/50173200b34958ff12ac6da3ea669daf0b808225",
+        "title": "e.g. Tomasito \"La Cacerola\"",
+        "trackId": "5t5yyAUH3sTENIETbjxu1F"
+      },
+      "elementId": "item1950",
+      "href": "https://everynoise.com/engenremap-flamencofusion.html"
+    },
+    {
+      "genreName": "rumba catalana",
+      "positioning": {
+        "top": 12673,
+        "left": 1017
+      },
+      "style": {
+        "color": "#c1720c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e368d88518b492730c0e26178ae72fd5df6350f1",
+        "title": "e.g. Ai Ai Ai \"Dimanche Aux Goudes (Remix Ai Ai Ai)\"",
+        "trackId": "22H9rZ6G4f7JKvXJtR5W00"
+      },
+      "elementId": "item3229",
+      "href": "https://everynoise.com/engenremap-rumbacatalana.html"
+    }
   ]
 }

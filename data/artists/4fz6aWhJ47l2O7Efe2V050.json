@@ -15,9 +15,44 @@
   },
   "elementId": "item29",
   "href": "https://everynoise.com/artistprofile.html?id=4fz6aWhJ47l2O7Efe2V050",
-  "id": "4fz6aWhJ47l2O7Efe2V050",
+  "spotifyId": "4fz6aWhJ47l2O7Efe2V050",
+  "itunesId": null,
   "genres": [
-    "turkishjazz",
-    "turkishinstrumental"
+    {
+      "genreName": "turkish jazz",
+      "positioning": {
+        "top": 15208,
+        "left": 650
+      },
+      "style": {
+        "color": "#659650",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c2a93d9790458a32a9b28cbe100a1e7583f9cba0",
+        "title": "e.g. Birsen Tezer \"Sanki Rüya\"",
+        "trackId": "694a4ZvjAz7B1RKGEZFMrU"
+      },
+      "elementId": "item1287",
+      "href": "https://everynoise.com/engenremap-turkishjazz.html"
+    },
+    {
+      "genreName": "turkish instrumental",
+      "positioning": {
+        "top": 14700,
+        "left": 554
+      },
+      "style": {
+        "color": "#749981",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b03198ec1171eb7668b3c65bbd437c7120de1c69",
+        "title": "e.g. Tolga Sunter \"Dilek Taşı\"",
+        "trackId": "2w894u0meEcy2wT6xe8hzg"
+      },
+      "elementId": "item1501",
+      "href": "https://everynoise.com/engenremap-turkishinstrumental.html"
+    }
   ]
 }

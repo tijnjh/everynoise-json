@@ -15,9 +15,44 @@
   },
   "elementId": "item105",
   "href": "https://everynoise.com/artistprofile.html?id=48CgnD2huxGsAJMIjuAQNk",
-  "id": "48CgnD2huxGsAJMIjuAQNk",
+  "spotifyId": "48CgnD2huxGsAJMIjuAQNk",
+  "itunesId": null,
   "genres": [
-    "classiccolombianpop",
-    "folklorecuyano"
+    {
+      "genreName": "classic colombian pop",
+      "positioning": {
+        "top": 13794,
+        "left": 1126
+      },
+      "style": {
+        "color": "#85960c",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b2125b1b36c7b405cecb1fb20366eec385d0467e",
+        "title": "e.g. Los medicos \"El Aguacate\"",
+        "trackId": "5wbykas8g2Kn3SGUklWTAe"
+      },
+      "elementId": "item1113",
+      "href": "https://everynoise.com/engenremap-classiccolombianpop.html"
+    },
+    {
+      "genreName": "folklore cuyano",
+      "positioning": {
+        "top": 16423,
+        "left": 1011
+      },
+      "style": {
+        "color": "#6e9739",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cd0362aa3cba814eb3bcfcfdae91fda4a5a77eb9",
+        "title": "e.g. Lisandro Bertín \"Soy primero su amigo\"",
+        "trackId": "5Og9M2ctyzRl6uNQ0Efn9w"
+      },
+      "elementId": "item4466",
+      "href": "https://everynoise.com/engenremap-folklorecuyano.html"
+    }
   ]
 }

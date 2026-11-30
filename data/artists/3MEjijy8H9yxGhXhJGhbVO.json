@@ -15,9 +15,44 @@
   },
   "elementId": "item104",
   "href": "https://everynoise.com/artistprofile.html?id=3MEjijy8H9yxGhXhJGhbVO",
-  "id": "3MEjijy8H9yxGhXhJGhbVO",
+  "spotifyId": "3MEjijy8H9yxGhXhJGhbVO",
+  "itunesId": null,
   "genres": [
-    "grupera",
-    "tejano"
+    {
+      "genreName": "grupera",
+      "positioning": {
+        "top": 9816,
+        "left": 921
+      },
+      "style": {
+        "color": "#9a9105",
+        "fontSize": "111%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/716615ade6dbed7c583bcf3df77ea7dc05aec60a",
+        "title": "e.g. Viento Y Sol \"Par De Anillos\"",
+        "trackId": "6ag94zXSjx4qrI20daNxwQ"
+      },
+      "elementId": "item116",
+      "href": "https://everynoise.com/engenremap-grupera.html"
+    },
+    {
+      "genreName": "tejano",
+      "positioning": {
+        "top": 8990,
+        "left": 1007
+      },
+      "style": {
+        "color": "#a38d08",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e1e5a0acd60c9d37112368dbe467c99171054300",
+        "title": "e.g. Shelly Lares \"Ganas De Besarte\"",
+        "trackId": "7yDSq1YW5P3LkvtPbeWuyG"
+      },
+      "elementId": "item354",
+      "href": "https://everynoise.com/engenremap-tejano.html"
+    }
   ]
 }

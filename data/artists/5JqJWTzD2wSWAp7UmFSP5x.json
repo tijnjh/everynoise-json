@@ -15,11 +15,80 @@
   },
   "elementId": "item101",
   "href": "https://everynoise.com/artistprofile.html?id=5JqJWTzD2wSWAp7UmFSP5x",
-  "id": "5JqJWTzD2wSWAp7UmFSP5x",
+  "spotifyId": "5JqJWTzD2wSWAp7UmFSP5x",
+  "itunesId": null,
   "genres": [
-    "folkpop",
-    "michiganindie",
-    "collegeacappella",
-    "michiganfolk"
+    {
+      "genreName": "folk-pop",
+      "positioning": {
+        "top": 11056,
+        "left": 583
+      },
+      "style": {
+        "color": "#88910a",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/91913c54e76ab68663419c0710d9fba7e2e9c82e",
+        "title": "e.g. The Head And The Heart \"Rivers and Roads\"",
+        "trackId": "3z7kvwJVRfA4HCOfm9ngog"
+      },
+      "elementId": "item188",
+      "href": "https://everynoise.com/engenremap-folkpop.html"
+    },
+    {
+      "genreName": "michigan indie",
+      "positioning": {
+        "top": 12860,
+        "left": 559
+      },
+      "style": {
+        "color": "#8a8722",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/28c15c65f22c540e077b62608757c490cf85f56c",
+        "title": "e.g. May Erlewine \"Days Go By\"",
+        "trackId": "5NgXLG5PSZ3ANr25I6cDJu"
+      },
+      "elementId": "item2308",
+      "href": "https://everynoise.com/engenremap-michiganindie.html"
+    },
+    {
+      "genreName": "college a cappella",
+      "positioning": {
+        "top": 13959,
+        "left": 528
+      },
+      "style": {
+        "color": "#7b9104",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1f3269639a08136c6428a7484c7ed8631989f50d",
+        "title": "e.g. Tufts Jackson Jills \"Misery Business\"",
+        "trackId": "5UbxvYtAW2UkIi5TZHxN9y"
+      },
+      "elementId": "item3477",
+      "href": "https://everynoise.com/engenremap-collegeacappella.html"
+    },
+    {
+      "genreName": "michigan folk",
+      "positioning": {
+        "top": 14515,
+        "left": 724
+      },
+      "style": {
+        "color": "#6e9717",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b97b1776168edc2523feb87aa2aae0775ac51051",
+        "title": "e.g. Rachael Davis \"Sweetwater Sea\"",
+        "trackId": "4mmQvZyjUSFI95kmNLMzho"
+      },
+      "elementId": "item4680",
+      "href": "https://everynoise.com/engenremap-michiganfolk.html"
+    }
   ]
 }

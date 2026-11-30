@@ -15,9 +15,44 @@
   },
   "elementId": "item77",
   "href": "https://everynoise.com/artistprofile.html?id=0YvIESzkrRsg7YR3FUA1PM",
-  "id": "0YvIESzkrRsg7YR3FUA1PM",
+  "spotifyId": "0YvIESzkrRsg7YR3FUA1PM",
+  "itunesId": null,
   "genres": [
-    "nordicambient",
-    "danishexperimental"
+    {
+      "genreName": "nordic ambient",
+      "positioning": {
+        "top": 15371,
+        "left": 234
+      },
+      "style": {
+        "color": "#5195cb",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f0ed18b4f8e70e9052b0f0d6dd3e9f306c401018",
+        "title": "e.g. Biosphere \"Poa Alpina\"",
+        "trackId": "4K4kedXFAuW6gn8iwgGFTw"
+      },
+      "elementId": "item4130",
+      "href": "https://everynoise.com/engenremap-nordicambient.html"
+    },
+    {
+      "genreName": "danish experimental",
+      "positioning": {
+        "top": 13812,
+        "left": 410
+      },
+      "style": {
+        "color": "#6f88a4",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cdf8a9b0d1fefa5de548a5a872515eea619b7e73",
+        "title": "e.g. Croatian Amor \"LA Hills Burn At The Peak Of Winter\"",
+        "trackId": "3FlYQ4cpdpT1JObsSy0zy3"
+      },
+      "elementId": "item4928",
+      "href": "https://everynoise.com/engenremap-danishexperimental.html"
+    }
   ]
 }

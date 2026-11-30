@@ -15,9 +15,44 @@
   },
   "elementId": "item43",
   "href": "https://everynoise.com/artistprofile.html?id=0Jzbm3ifxDNLxxS8M4BS51",
-  "id": "0Jzbm3ifxDNLxxS8M4BS51",
+  "spotifyId": "0Jzbm3ifxDNLxxS8M4BS51",
+  "itunesId": null,
   "genres": [
-    "canadianpop",
-    "lebanesepop"
+    {
+      "genreName": "canadian pop",
+      "positioning": {
+        "top": 9390,
+        "left": 646
+      },
+      "style": {
+        "color": "#988a05",
+        "fontSize": "122%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/be044054206fc8cfabbcf3689f5cbbba32aabf76",
+        "title": "e.g. Shawn Desman \"Electric\"",
+        "trackId": "1O7h8bA4FHqZEi2y9xCDtK"
+      },
+      "elementId": "item22",
+      "href": "https://everynoise.com/engenremap-canadianpop.html"
+    },
+    {
+      "genreName": "lebanese pop",
+      "positioning": {
+        "top": 10738,
+        "left": 721
+      },
+      "style": {
+        "color": "#a1810a",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a2f3b204d7b547b64481b7a1f10b664bca590472",
+        "title": "e.g. Assi El Hallani \"لبنانى\"",
+        "trackId": "3NN8CnCJkKX1efxvfEvaZi"
+      },
+      "elementId": "item1084",
+      "href": "https://everynoise.com/engenremap-lebanesepop.html"
+    }
   ]
 }

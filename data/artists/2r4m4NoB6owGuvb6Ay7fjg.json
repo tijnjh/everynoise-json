@@ -15,9 +15,44 @@
   },
   "elementId": "item55",
   "href": "https://everynoise.com/artistprofile.html?id=2r4m4NoB6owGuvb6Ay7fjg",
-  "id": "2r4m4NoB6owGuvb6Ay7fjg",
+  "spotifyId": "2r4m4NoB6owGuvb6Ay7fjg",
+  "itunesId": null,
   "genres": [
-    "hurdygurdy",
-    "folkmusik"
+    {
+      "genreName": "hurdy-gurdy",
+      "positioning": {
+        "top": 9884,
+        "left": 350
+      },
+      "style": {
+        "color": "#a97936",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f790c20f998ee11d4b6e5a3a9daf4d0abdebce10",
+        "title": "e.g. Faun \"Tanz mit mir\"",
+        "trackId": "3zodQoSA9p2jwSlFrYkzHF"
+      },
+      "elementId": "item2068",
+      "href": "https://everynoise.com/engenremap-hurdygurdy.html"
+    },
+    {
+      "genreName": "folkmusik",
+      "positioning": {
+        "top": 17358,
+        "left": 561
+      },
+      "style": {
+        "color": "#579f33",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8ef825c47435f77515e20b62719825a436ec195c",
+        "title": "e.g. Per Gudmundson \"Hökpers Vals\"",
+        "trackId": "211ajaDf6My6nRhPTFmlwy"
+      },
+      "elementId": "item3014",
+      "href": "https://everynoise.com/engenremap-folkmusik.html"
+    }
   ]
 }

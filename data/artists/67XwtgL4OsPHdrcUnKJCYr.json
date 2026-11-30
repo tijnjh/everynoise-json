@@ -15,9 +15,44 @@
   },
   "elementId": "item60",
   "href": "https://everynoise.com/artistprofile.html?id=67XwtgL4OsPHdrcUnKJCYr",
-  "id": "67XwtgL4OsPHdrcUnKJCYr",
+  "spotifyId": "67XwtgL4OsPHdrcUnKJCYr",
+  "itunesId": null,
   "genres": [
-    "eastcoastreggae",
-    "rhodeislandindie"
+    {
+      "genreName": "east coast reggae",
+      "positioning": {
+        "top": 7950,
+        "left": 1004
+      },
+      "style": {
+        "color": "#a38d13",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4d025318a311816a77776454b37d6b7fee1117fd",
+        "title": "e.g. Sun-Dried Vibes \"Rewind This\"",
+        "trackId": "16tAHBJochJnjZsNSvBpTo"
+      },
+      "elementId": "item1759",
+      "href": "https://everynoise.com/engenremap-eastcoastreggae.html"
+    },
+    {
+      "genreName": "rhode island indie",
+      "positioning": {
+        "top": 10868,
+        "left": 460
+      },
+      "style": {
+        "color": "#ab7443",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/415b2839b42226da3bc91b2ea358d2ba76708cd9",
+        "title": "e.g. Brown Bird \"Fingers To The Bone\"",
+        "trackId": "5g3vDbjW1S08XRb2AZ1rkV"
+      },
+      "elementId": "item3249",
+      "href": "https://everynoise.com/engenremap-rhodeislandindie.html"
+    }
   ]
 }

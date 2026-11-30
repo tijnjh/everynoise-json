@@ -15,9 +15,44 @@
   },
   "elementId": "item105",
   "href": "https://everynoise.com/artistprofile.html?id=5A06yKTdJBBGxahuRWK9DL",
-  "id": "5A06yKTdJBBGxahuRWK9DL",
+  "spotifyId": "5A06yKTdJBBGxahuRWK9DL",
+  "itunesId": null,
   "genres": [
-    "classicthaipop",
-    "thaiinstrumental"
+    {
+      "genreName": "classic thai pop",
+      "positioning": {
+        "top": 8399,
+        "left": 744
+      },
+      "style": {
+        "color": "#84940a",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1d8f5f93c7dd0cd335320df424f240c0b9da0546",
+        "title": "e.g. Wan Thitima \"เรามีเรา\"",
+        "trackId": "7Ka8s2TXM1duYln3pblNpA"
+      },
+      "elementId": "item1838",
+      "href": "https://everynoise.com/engenremap-classicthaipop.html"
+    },
+    {
+      "genreName": "thai instrumental",
+      "positioning": {
+        "top": 16991,
+        "left": 705
+      },
+      "style": {
+        "color": "#53a662",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a5ffa7b5ce4a2ca5884e05ee367a6a758213dab9",
+        "title": "e.g. สมานย์ น้อยนิตย์ \"อรุณไขแสง\"",
+        "trackId": "7kPBWtUH6Z4zh9IiclNG83"
+      },
+      "elementId": "item4398",
+      "href": "https://everynoise.com/engenremap-thaiinstrumental.html"
+    }
   ]
 }

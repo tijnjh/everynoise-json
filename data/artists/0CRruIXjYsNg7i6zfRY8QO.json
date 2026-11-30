@@ -15,9 +15,44 @@
   },
   "elementId": "item100",
   "href": "https://everynoise.com/artistprofile.html?id=0CRruIXjYsNg7i6zfRY8QO",
-  "id": "0CRruIXjYsNg7i6zfRY8QO",
+  "spotifyId": "0CRruIXjYsNg7i6zfRY8QO",
+  "itunesId": 515164730,
   "genres": [
-    "retrometal",
-    "umeaindie"
+    {
+      "genreName": "retro metal",
+      "positioning": {
+        "top": 11027,
+        "left": 234
+      },
+      "style": {
+        "color": "#c66d4e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5ec723be482a6865fb46b69ac31347f2eb2c1c92",
+        "title": "e.g. Rainbows Are Free \"The Botanist\"",
+        "trackId": "4Oy1tuqfiD7prUyIhqOrU0"
+      },
+      "elementId": "item3190",
+      "href": "https://everynoise.com/engenremap-retrometal.html"
+    },
+    {
+      "genreName": "umea indie",
+      "positioning": {
+        "top": 9218,
+        "left": 362
+      },
+      "style": {
+        "color": "#a97d30",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3aa3844e0616bb92b453000fd187e8200a616940",
+        "title": "e.g. Honungsvägen \"Istid\"",
+        "trackId": "466sCpPXWh5a5xmN6P7YO8"
+      },
+      "elementId": "item5685",
+      "href": "https://everynoise.com/engenremap-umeaindie.html"
+    }
   ]
 }

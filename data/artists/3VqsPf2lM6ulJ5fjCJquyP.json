@@ -15,9 +15,44 @@
   },
   "elementId": "item89",
   "href": "https://everynoise.com/artistprofile.html?id=3VqsPf2lM6ulJ5fjCJquyP",
-  "id": "3VqsPf2lM6ulJ5fjCJquyP",
+  "spotifyId": "3VqsPf2lM6ulJ5fjCJquyP",
+  "itunesId": null,
   "genres": [
-    "yachtrock",
-    "southernrock"
+    {
+      "genreName": "yacht rock",
+      "positioning": {
+        "top": 10904,
+        "left": 746
+      },
+      "style": {
+        "color": "#8d8418",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/881049d7c8b8c47468326b0b1a4c57e70ff28944",
+        "title": "e.g. Ambrosia \"Biggest Part of Me\"",
+        "trackId": "6JHXiRD1QjMK1N6AQEnL04"
+      },
+      "elementId": "item155",
+      "href": "https://everynoise.com/engenremap-yachtrock.html"
+    },
+    {
+      "genreName": "southern rock",
+      "positioning": {
+        "top": 12031,
+        "left": 547
+      },
+      "style": {
+        "color": "#ae741d",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cce2af85a8eb18fb3799d6e0329b6365e02e1585",
+        "title": "e.g. Rossington Collins Band \"Don't Misunderstand Me\"",
+        "trackId": "7uODrkf1XnlIGMyUSCLbLU"
+      },
+      "elementId": "item301",
+      "href": "https://everynoise.com/engenremap-southernrock.html"
+    }
   ]
 }

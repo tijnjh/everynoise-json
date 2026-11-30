@@ -15,9 +15,44 @@
   },
   "elementId": "item126",
   "href": "https://everynoise.com/artistprofile.html?id=0b3fYxnG6tlR0zLtBJd8DF",
-  "id": "0b3fYxnG6tlR0zLtBJd8DF",
+  "spotifyId": "0b3fYxnG6tlR0zLtBJd8DF",
+  "itunesId": 151201682,
   "genres": [
-    "hiphop",
-    "alternativehiphop"
+    {
+      "genreName": "hip hop",
+      "positioning": {
+        "top": 6854,
+        "left": 1086
+      },
+      "style": {
+        "color": "#ac7f08",
+        "fontSize": "135%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f27225424bca80900ee9a32f4a494c900a012200",
+        "title": "e.g. Nas \"N.Y. State of Mind\"",
+        "trackId": "0trHOzAhNpGCsGBEu7dOJo"
+      },
+      "elementId": "item5",
+      "href": "https://everynoise.com/engenremap-hiphop.html"
+    },
+    {
+      "genreName": "alternative hip hop",
+      "positioning": {
+        "top": 11265,
+        "left": 977
+      },
+      "style": {
+        "color": "#b17722",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e509ca2df41771f01e4f5ca6fad82ba6827d5423",
+        "title": "e.g. Jaylib \"The Official\"",
+        "trackId": "4hKn3UprlDFgjOZ1CtufBr"
+      },
+      "elementId": "item210",
+      "href": "https://everynoise.com/engenremap-alternativehiphop.html"
+    }
   ]
 }

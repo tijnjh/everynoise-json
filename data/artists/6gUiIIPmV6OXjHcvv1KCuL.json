@@ -15,9 +15,44 @@
   },
   "elementId": "item103",
   "href": "https://everynoise.com/artistprofile.html?id=6gUiIIPmV6OXjHcvv1KCuL",
-  "id": "6gUiIIPmV6OXjHcvv1KCuL",
+  "spotifyId": "6gUiIIPmV6OXjHcvv1KCuL",
+  "itunesId": null,
   "genres": [
-    "indiepop",
-    "bayareaindie"
+    {
+      "genreName": "indie pop",
+      "positioning": {
+        "top": 11292,
+        "left": 573
+      },
+      "style": {
+        "color": "#81931e",
+        "fontSize": "112%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/24014ce72466a645baf03cee71fb065bfffef740",
+        "title": "e.g. Phoebe Bridgers \"Motion Sickness\"",
+        "trackId": "5xo8RrjJ9CVNrtRg2S3B1R"
+      },
+      "elementId": "item92",
+      "href": "https://everynoise.com/engenremap-indiepop.html"
+    },
+    {
+      "genreName": "bay area indie",
+      "positioning": {
+        "top": 11502,
+        "left": 484
+      },
+      "style": {
+        "color": "#a17f3a",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6a2aab5e4da1103bbc03aaa541a4313b3949eaeb",
+        "title": "e.g. Ty Segall \"My Lady's On Fire\"",
+        "trackId": "5EbTamOuKNYlEsOUGc51kE"
+      },
+      "elementId": "item1709",
+      "href": "https://everynoise.com/engenremap-bayareaindie.html"
+    }
   ]
 }

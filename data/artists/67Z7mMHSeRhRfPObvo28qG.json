@@ -15,9 +15,44 @@
   },
   "elementId": "item88",
   "href": "https://everynoise.com/artistprofile.html?id=67Z7mMHSeRhRfPObvo28qG",
-  "id": "67Z7mMHSeRhRfPObvo28qG",
+  "spotifyId": "67Z7mMHSeRhRfPObvo28qG",
+  "itunesId": null,
   "genres": [
-    "manele",
-    "muzicamoldoveneasca"
+    {
+      "genreName": "manele",
+      "positioning": {
+        "top": 4559,
+        "left": 1137
+      },
+      "style": {
+        "color": "#bf8807",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a5a669332f13995eb593c216a8abb01a57f44793",
+        "title": "e.g. Jean de la Craiova \"Viata De Golan\"",
+        "trackId": "5n6C37GsZ32r72o7FzZTyI"
+      },
+      "elementId": "item1001",
+      "href": "https://everynoise.com/engenremap-manele.html"
+    },
+    {
+      "genreName": "muzica moldoveneasca",
+      "positioning": {
+        "top": 6324,
+        "left": 949
+      },
+      "style": {
+        "color": "#b3810e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/aec76d459c01e2faa3c2c74bf1025ef017ace747",
+        "title": "e.g. Natalia Olaru \"Jaga Jaga\"",
+        "trackId": "2bZDASkDK1r2viYGoIxdDm"
+      },
+      "elementId": "item4672",
+      "href": "https://everynoise.com/engenremap-muzicamoldoveneasca.html"
+    }
   ]
 }

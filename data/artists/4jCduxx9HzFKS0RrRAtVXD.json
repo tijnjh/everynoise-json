@@ -15,11 +15,80 @@
   },
   "elementId": "item81",
   "href": "https://everynoise.com/artistprofile.html?id=4jCduxx9HzFKS0RrRAtVXD",
-  "id": "4jCduxx9HzFKS0RrRAtVXD",
+  "spotifyId": "4jCduxx9HzFKS0RrRAtVXD",
+  "itunesId": null,
   "genres": [
-    "ranchera",
-    "cancionmelodica",
-    "popromantico",
-    "mexicanrockandroll"
+    {
+      "genreName": "ranchera",
+      "positioning": {
+        "top": 14637,
+        "left": 834
+      },
+      "style": {
+        "color": "#769507",
+        "fontSize": "115%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c854bfb4703a1edc834234811c4d89119b6ae116",
+        "title": "e.g. Lucha Villa \"No Discutamos\"",
+        "trackId": "1kEWmwBPNkG1LtMb1H0xtZ"
+      },
+      "elementId": "item60",
+      "href": "https://everynoise.com/engenremap-ranchera.html"
+    },
+    {
+      "genreName": "cancion melodica",
+      "positioning": {
+        "top": 16891,
+        "left": 607
+      },
+      "style": {
+        "color": "#6d9305",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/06d6db803f9abf09ef2869fa2af327905e1b6fd8",
+        "title": "e.g. Massiel \"Brindaremos por él\"",
+        "trackId": "3FVpM9dyJHgiTNYcp87dId"
+      },
+      "elementId": "item363",
+      "href": "https://everynoise.com/engenremap-cancionmelodica.html"
+    },
+    {
+      "genreName": "pop romantico",
+      "positioning": {
+        "top": 14143,
+        "left": 607
+      },
+      "style": {
+        "color": "#888c08",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/00e62b2058395d2ada2bdacfe155458fe15a8c5b",
+        "title": "e.g. Heleno \"La Chica de la Boutique\"",
+        "trackId": "3F1cgb9Na1wDhf5OtIpqMu"
+      },
+      "elementId": "item643",
+      "href": "https://everynoise.com/engenremap-popromantico.html"
+    },
+    {
+      "genreName": "mexican rock-and-roll",
+      "positioning": {
+        "top": 14749,
+        "left": 790
+      },
+      "style": {
+        "color": "#828e09",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/19cb27ebb3b7df384dbc78d0ceec695ba8b09873",
+        "title": "e.g. Los Johnny Jets \"Es Lupe (Hang on Sloopy)\"",
+        "trackId": "2f1peFe1ZsooujEetXrmPn"
+      },
+      "elementId": "item753",
+      "href": "https://everynoise.com/engenremap-mexicanrockandroll.html"
+    }
   ]
 }

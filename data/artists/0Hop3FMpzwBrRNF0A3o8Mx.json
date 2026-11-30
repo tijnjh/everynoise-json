@@ -15,9 +15,44 @@
   },
   "elementId": "item79",
   "href": "https://everynoise.com/artistprofile.html?id=0Hop3FMpzwBrRNF0A3o8Mx",
-  "id": "0Hop3FMpzwBrRNF0A3o8Mx",
+  "spotifyId": "0Hop3FMpzwBrRNF0A3o8Mx",
+  "itunesId": null,
   "genres": [
-    "pianorock",
-    "austindie"
+    {
+      "genreName": "piano rock",
+      "positioning": {
+        "top": 12549,
+        "left": 588
+      },
+      "style": {
+        "color": "#9a820c",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/12219c6fd17e96b5196e2ec083d825ee8d13b8e3",
+        "title": "e.g. Jack's Mannequin \"Dark Blue - 2015 Remastered\"",
+        "trackId": "3tZwKujD64Ad6vlDVxZOrg"
+      },
+      "elementId": "item139",
+      "href": "https://everynoise.com/engenremap-pianorock.html"
+    },
+    {
+      "genreName": "austindie",
+      "positioning": {
+        "top": 9500,
+        "left": 495
+      },
+      "style": {
+        "color": "#a28135",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f9630de79a5edc59b26238f75726ae184e169627",
+        "title": "e.g. Spoon \"The Underdog\"",
+        "trackId": "3G3EvGRQUgyhn5icKOiiFP"
+      },
+      "elementId": "item1310",
+      "href": "https://everynoise.com/engenremap-austindie.html"
+    }
   ]
 }

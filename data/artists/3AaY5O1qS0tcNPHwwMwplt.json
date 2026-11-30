@@ -15,9 +15,44 @@
   },
   "elementId": "item38",
   "href": "https://everynoise.com/artistprofile.html?id=3AaY5O1qS0tcNPHwwMwplt",
-  "id": "3AaY5O1qS0tcNPHwwMwplt",
+  "spotifyId": "3AaY5O1qS0tcNPHwwMwplt",
+  "itunesId": null,
   "genres": [
-    "jazzguitar",
-    "pastoral"
+    {
+      "genreName": "jazz guitar",
+      "positioning": {
+        "top": 18644,
+        "left": 1009
+      },
+      "style": {
+        "color": "#52978b",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f5d819b6688ed2884408aec2b5e53ff37b75b3f4",
+        "title": "e.g. George Van Eps \"Cheek To Cheek\"",
+        "trackId": "2LVOU6LzhwTwEnwsGWEy7B"
+      },
+      "elementId": "item1105",
+      "href": "https://everynoise.com/engenremap-jazzguitar.html"
+    },
+    {
+      "genreName": "pastoral",
+      "positioning": {
+        "top": 17074,
+        "left": 394
+      },
+      "style": {
+        "color": "#509da1",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f2a6edab6ab20aa50aacc60859e20a5af3a96286",
+        "title": "e.g. North Americans \"Stanley\"",
+        "trackId": "3oEygw3VoOhoqPn6EoCw9n"
+      },
+      "elementId": "item1803",
+      "href": "https://everynoise.com/engenremap-pastoral.html"
+    }
   ]
 }

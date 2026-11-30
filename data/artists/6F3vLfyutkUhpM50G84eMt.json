@@ -15,9 +15,44 @@
   },
   "elementId": "item9",
   "href": "https://everynoise.com/artistprofile.html?id=6F3vLfyutkUhpM50G84eMt",
-  "id": "6F3vLfyutkUhpM50G84eMt",
+  "spotifyId": "6F3vLfyutkUhpM50G84eMt",
+  "itunesId": null,
   "genres": [
-    "scottishrock",
-    "deepgroovehouse"
+    {
+      "genreName": "scottish rock",
+      "positioning": {
+        "top": 7878,
+        "left": 406
+      },
+      "style": {
+        "color": "#ae7a25",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4c4e9445462a39692536aa21df72daef1d0a71d4",
+        "title": "e.g. Frightened Rabbit \"The Woodpile\"",
+        "trackId": "5Zt5q2j5OEdcR3HtwxivZQ"
+      },
+      "elementId": "item711",
+      "href": "https://everynoise.com/engenremap-scottishrock.html"
+    },
+    {
+      "genreName": "deep groove house",
+      "positioning": {
+        "top": 1453,
+        "left": 1150
+      },
+      "style": {
+        "color": "#cc815c",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9be6a01ff285653dd5da07f513aef0087d028fdf",
+        "title": "e.g. Ryan Blyth \"Show Me\"",
+        "trackId": "2RzLCfWMkXVWWquwf9wY4K"
+      },
+      "elementId": "item838",
+      "href": "https://everynoise.com/engenremap-deepgroovehouse.html"
+    }
   ]
 }

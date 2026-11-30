@@ -15,9 +15,44 @@
   },
   "elementId": "item21",
   "href": "https://everynoise.com/artistprofile.html?id=3gTdasIk6zVQicwh8PYnAv",
-  "id": "3gTdasIk6zVQicwh8PYnAv",
+  "spotifyId": "3gTdasIk6zVQicwh8PYnAv",
+  "itunesId": null,
   "genres": [
-    "dutchcabaret",
-    "streektaal"
+    {
+      "genreName": "dutch cabaret",
+      "positioning": {
+        "top": 16436,
+        "left": 909
+      },
+      "style": {
+        "color": "#757604",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c615f69bc8eff35e9981fcb81151712ff0ef4fab",
+        "title": "e.g. Wilko Terwijn \"Bos En Lommer\"",
+        "trackId": "4oajzDsrzN1rImkPeWQXu2"
+      },
+      "elementId": "item1718",
+      "href": "https://everynoise.com/engenremap-dutchcabaret.html"
+    },
+    {
+      "genreName": "streektaal",
+      "positioning": {
+        "top": 12166,
+        "left": 663
+      },
+      "style": {
+        "color": "#968106",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/03e6c495b904d1ddacc5c56723ef04f7540167bc",
+        "title": "e.g. Normaal \"Oerend Hard\"",
+        "trackId": "3d8KtuxdO6kba5qzRcbqlk"
+      },
+      "elementId": "item2766",
+      "href": "https://everynoise.com/engenremap-streektaal.html"
+    }
   ]
 }

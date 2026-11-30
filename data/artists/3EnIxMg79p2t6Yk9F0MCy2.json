@@ -15,9 +15,44 @@
   },
   "elementId": "item32",
   "href": "https://everynoise.com/artistprofile.html?id=3EnIxMg79p2t6Yk9F0MCy2",
-  "id": "3EnIxMg79p2t6Yk9F0MCy2",
+  "spotifyId": "3EnIxMg79p2t6Yk9F0MCy2",
+  "itunesId": 79420932,
   "genres": [
-    "edmontonindie",
-    "dancepunk"
+    {
+      "genreName": "edmonton indie",
+      "positioning": {
+        "top": 9465,
+        "left": 554
+      },
+      "style": {
+        "color": "#97862a",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ed3c14456957606eab7464734c0784d102e7f7e4",
+        "title": "e.g. Scenic Route to Alaska \"Love Keeps\"",
+        "trackId": "23IJVlSoWA8WDFGcpeya6H"
+      },
+      "elementId": "item564",
+      "href": "https://everynoise.com/engenremap-edmontonindie.html"
+    },
+    {
+      "genreName": "dance-punk",
+      "positioning": {
+        "top": 3565,
+        "left": 639
+      },
+      "style": {
+        "color": "#c17640",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/704b4ddb7afe9346a76723d741b75d5fb41ae10a",
+        "title": "e.g. The Rapture \"Echoes\"",
+        "trackId": "7wg5h9uqPvRngy5WUQKlAs"
+      },
+      "elementId": "item631",
+      "href": "https://everynoise.com/engenremap-dancepunk.html"
+    }
   ]
 }

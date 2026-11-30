@@ -15,9 +15,44 @@
   },
   "elementId": "item180",
   "href": "https://everynoise.com/artistprofile.html?id=1YXg2Chm7UfZAUAkjJEpqK",
-  "id": "1YXg2Chm7UfZAUAkjJEpqK",
+  "spotifyId": "1YXg2Chm7UfZAUAkjJEpqK",
+  "itunesId": null,
   "genres": [
-    "trap",
-    "memphishiphop"
+    {
+      "genreName": "trap",
+      "positioning": {
+        "top": 5478,
+        "left": 1064
+      },
+      "style": {
+        "color": "#a38f02",
+        "fontSize": "124%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1e15f2d4ac12c4f851604da51d13eccc5db47cef",
+        "title": "e.g. Rich Homie Quan \"Flex (Ooh, Ooh, Ooh)\"",
+        "trackId": "4T0ScSPdQKmGvruK7pavNP"
+      },
+      "elementId": "item17",
+      "href": "https://everynoise.com/engenremap-trap.html"
+    },
+    {
+      "genreName": "memphis hip hop",
+      "positioning": {
+        "top": 3882,
+        "left": 1141
+      },
+      "style": {
+        "color": "#a29005",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fa0b03f966fef8984c484d2bf06c86f8c43b74d7",
+        "title": "e.g. Gangsta Blac \"Powder\"",
+        "trackId": "4bX8llPsbMtRZhcOoK7n9U"
+      },
+      "elementId": "item201",
+      "href": "https://everynoise.com/engenremap-memphishiphop.html"
+    }
   ]
 }

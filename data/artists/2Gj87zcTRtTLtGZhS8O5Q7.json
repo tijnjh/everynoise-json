@@ -15,9 +15,44 @@
   },
   "elementId": "item303",
   "href": "https://everynoise.com/artistprofile.html?id=2Gj87zcTRtTLtGZhS8O5Q7",
-  "id": "2Gj87zcTRtTLtGZhS8O5Q7",
+  "spotifyId": "2Gj87zcTRtTLtGZhS8O5Q7",
+  "itunesId": 568671,
   "genres": [
-    "norteno",
-    "mexicantraditional"
+    {
+      "genreName": "norteno",
+      "positioning": {
+        "top": 12859,
+        "left": 1021
+      },
+      "style": {
+        "color": "#988e03",
+        "fontSize": "122%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5de4dbcb2385cecb5cb6f73d8f85438f956ff897",
+        "title": "e.g. Los Huracanes del Norte \"El Gato De Chihuahua\"",
+        "trackId": "1PKoT3dROitNnZQch89TgT"
+      },
+      "elementId": "item23",
+      "href": "https://everynoise.com/engenremap-norteno.html"
+    },
+    {
+      "genreName": "mexican traditional",
+      "positioning": {
+        "top": 15070,
+        "left": 947
+      },
+      "style": {
+        "color": "#779310",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/599ada7e7cfecac100cc0d35c5f4e14dd5f81f1b",
+        "title": "e.g. El Palomo Y El Gorrion \"Ingratos Ojos Mios\"",
+        "trackId": "3FjRafiedw6oeuRwMT0MKF"
+      },
+      "elementId": "item4088",
+      "href": "https://everynoise.com/engenremap-mexicantraditional.html"
+    }
   ]
 }

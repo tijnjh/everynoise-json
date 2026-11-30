@@ -15,9 +15,44 @@
   },
   "elementId": "item142",
   "href": "https://everynoise.com/artistprofile.html?id=0FPE4CVRqciLRHr2LyMziq",
-  "id": "0FPE4CVRqciLRHr2LyMziq",
+  "spotifyId": "0FPE4CVRqciLRHr2LyMziq",
+  "itunesId": null,
   "genres": [
-    "turkishalternative",
-    "turkishpsych"
+    {
+      "genreName": "turkish alternative",
+      "positioning": {
+        "top": 9081,
+        "left": 549
+      },
+      "style": {
+        "color": "#9b861c",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6421603f01a115882a70b8400550aff329d13498",
+        "title": "e.g. Objektif \"Mutlu Ölüm\"",
+        "trackId": "2LWy8PYtociUOn9gR8xJ34"
+      },
+      "elementId": "item1010",
+      "href": "https://everynoise.com/engenremap-turkishalternative.html"
+    },
+    {
+      "genreName": "turkish psych",
+      "positioning": {
+        "top": 14241,
+        "left": 659
+      },
+      "style": {
+        "color": "#8d8523",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/74f69159e122c895ea0facb070996dd205221f40",
+        "title": "e.g. Selçuk Alagöz \"Malabadi Köprüsü\"",
+        "trackId": "06kKzXzzIuE6uteIJ2PFHB"
+      },
+      "elementId": "item1276",
+      "href": "https://everynoise.com/engenremap-turkishpsych.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item10",
   "href": "https://everynoise.com/artistprofile.html?id=3zGGhKGLorCRgcXc22gYDX",
-  "id": "3zGGhKGLorCRgcXc22gYDX",
+  "spotifyId": "3zGGhKGLorCRgcXc22gYDX",
+  "itunesId": null,
   "genres": [
-    "taiwanrock",
-    "chinesemetalcore"
+    {
+      "genreName": "taiwan rock",
+      "positioning": {
+        "top": 5627,
+        "left": 410
+      },
+      "style": {
+        "color": "#b6791c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e046669c9db4b7ee8d8a63761988c95bd03ac9e8",
+        "title": "e.g. SADOG \"我是海浪\"",
+        "trackId": "7DkN63ZK2OmsoXUDiR1XDI"
+      },
+      "elementId": "item3447",
+      "href": "https://everynoise.com/engenremap-taiwanrock.html"
+    },
+    {
+      "genreName": "chinese metalcore",
+      "positioning": {
+        "top": 3565,
+        "left": 247
+      },
+      "style": {
+        "color": "#e05829",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fcaa61223406ef32e4cfc830913f058149fe245d",
+        "title": "e.g. Instinct of Sight \"定格\"",
+        "trackId": "6h3dKpvznGDDhmr0WiO2AY"
+      },
+      "elementId": "item4971",
+      "href": "https://everynoise.com/engenremap-chinesemetalcore.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item77",
   "href": "https://everynoise.com/artistprofile.html?id=1Bg2lZo0gm2q7NXh8vJAwK",
-  "id": "1Bg2lZo0gm2q7NXh8vJAwK",
+  "spotifyId": "1Bg2lZo0gm2q7NXh8vJAwK",
+  "itunesId": null,
   "genres": [
-    "arabelectronic",
-    "melodictechno"
+    {
+      "genreName": "arab electronic",
+      "positioning": {
+        "top": 2015,
+        "left": 1126
+      },
+      "style": {
+        "color": "#ac91a1",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a727a6c97d4602c1205206480f6de952c3e838e0",
+        "title": "e.g. Recham \"Yasameen\"",
+        "trackId": "47bVE60Uy0ocuG1przWZh4"
+      },
+      "elementId": "item1612",
+      "href": "https://everynoise.com/engenremap-arabelectronic.html"
+    },
+    {
+      "genreName": "melodic techno",
+      "positioning": {
+        "top": 714,
+        "left": 1263
+      },
+      "style": {
+        "color": "#af9ace",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3c44003e61d08199d5801bec82fc5790da473288",
+        "title": "e.g. SOEL \"Meliora\"",
+        "trackId": "09f3RAJTRpOwdwTad4RO0z"
+      },
+      "elementId": "item1770",
+      "href": "https://everynoise.com/engenremap-melodictechno.html"
+    }
   ]
 }

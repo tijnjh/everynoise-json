@@ -15,10 +15,62 @@
   },
   "elementId": "item14",
   "href": "https://everynoise.com/artistprofile.html?id=7CcCaAFz7j2igNmrHpieIb",
-  "id": "7CcCaAFz7j2igNmrHpieIb",
+  "spotifyId": "7CcCaAFz7j2igNmrHpieIb",
+  "itunesId": 375236402,
   "genres": [
-    "latintalentshow",
-    "nuevofolkloremexicano",
-    "cdmxindie"
+    {
+      "genreName": "latin talent show",
+      "positioning": {
+        "top": 9231,
+        "left": 760
+      },
+      "style": {
+        "color": "#939402",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2b931017efc5853adca78fa580899d723ab76db3",
+        "title": "e.g. Dave Zulueta \"Alfonsina Y El Mar - Operación Triunfo 2018\"",
+        "trackId": "39PYO5IKlZhRzCkCSRJorM"
+      },
+      "elementId": "item814",
+      "href": "https://everynoise.com/engenremap-latintalentshow.html"
+    },
+    {
+      "genreName": "nuevo folklore mexicano",
+      "positioning": {
+        "top": 13850,
+        "left": 799
+      },
+      "style": {
+        "color": "#78950d",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c92d91aded3fcd1d1ed4499a8bd49be9d2abc908",
+        "title": "e.g. Sonex \"Café\"",
+        "trackId": "1bBmF5nqaoyKKFXPT60pUg"
+      },
+      "elementId": "item1726",
+      "href": "https://everynoise.com/engenremap-nuevofolkloremexicano.html"
+    },
+    {
+      "genreName": "cdmx indie",
+      "positioning": {
+        "top": 6766,
+        "left": 554
+      },
+      "style": {
+        "color": "#a18835",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/783e19ef4164f579c460680ab18f1a6a83761a33",
+        "title": "e.g. Communión \"Soltando Fantasmas\"",
+        "trackId": "7bHJgY6FJUlFEi9jv9WDDP"
+      },
+      "elementId": "item2617",
+      "href": "https://everynoise.com/engenremap-cdmxindie.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item24",
   "href": "https://everynoise.com/artistprofile.html?id=4HeAHwQRkrFWYxhUp07dqa",
-  "id": "4HeAHwQRkrFWYxhUp07dqa",
+  "spotifyId": "4HeAHwQRkrFWYxhUp07dqa",
+  "itunesId": 275340609,
   "genres": [
-    "germancountry",
-    "zillertal"
+    {
+      "genreName": "german country",
+      "positioning": {
+        "top": 9871,
+        "left": 797
+      },
+      "style": {
+        "color": "#9d821b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c58e1ec083288ff4f0a1f7a28b72896dc22c6f27",
+        "title": "e.g. Truck Stop \"Take It Easy, altes Haus\"",
+        "trackId": "2e2slZgDbTQOTQfv86s5r5"
+      },
+      "elementId": "item3035",
+      "href": "https://everynoise.com/engenremap-germancountry.html"
+    },
+    {
+      "genreName": "zillertal",
+      "positioning": {
+        "top": 8397,
+        "left": 868
+      },
+      "style": {
+        "color": "#b48523",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0a3d073bc540efba9dab8a94f667a2660954149c",
+        "title": "e.g. Brugger Buam \"I hab an Regenbogen g'sehn\"",
+        "trackId": "2ZDmz5FB8WdIb0Gpnz5h8H"
+      },
+      "elementId": "item3184",
+      "href": "https://everynoise.com/engenremap-zillertal.html"
+    }
   ]
 }

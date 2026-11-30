@@ -15,9 +15,44 @@
   },
   "elementId": "item23",
   "href": "https://everynoise.com/artistprofile.html?id=3a1J2OdHndgQbupsyu0kBX",
-  "id": "3a1J2OdHndgQbupsyu0kBX",
+  "spotifyId": "3a1J2OdHndgQbupsyu0kBX",
+  "itunesId": 1387967870,
   "genres": [
-    "frenchshoegaze",
-    "doomgaze"
+    {
+      "genreName": "french shoegaze",
+      "positioning": {
+        "top": 8309,
+        "left": 185
+      },
+      "style": {
+        "color": "#9b8883",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7c997a5e0eaa8fd472cd5420740930f29dba1683",
+        "title": "e.g. Bryan's Magic Tears \"Ghetto Blaster\"",
+        "trackId": "4ZTGfdpt0uJCXPogKP74fK"
+      },
+      "elementId": "item1299",
+      "href": "https://everynoise.com/engenremap-frenchshoegaze.html"
+    },
+    {
+      "genreName": "doomgaze",
+      "positioning": {
+        "top": 10042,
+        "left": 88
+      },
+      "style": {
+        "color": "#8b80ab",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7ad9cc8c7c2c76569e0ea2c09d117cbbe27bae8e",
+        "title": "e.g. Holy Fawn \"Dark Stone\"",
+        "trackId": "4WVb36fxYnEHVKDKiMRZHw"
+      },
+      "elementId": "item2649",
+      "href": "https://everynoise.com/engenremap-doomgaze.html"
+    }
   ]
 }

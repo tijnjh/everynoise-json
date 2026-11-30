@@ -15,10 +15,62 @@
   },
   "elementId": "item15",
   "href": "https://everynoise.com/artistprofile.html?id=5r7vi7uSNPBEWN3z4EWlRO",
-  "id": "5r7vi7uSNPBEWN3z4EWlRO",
+  "spotifyId": "5r7vi7uSNPBEWN3z4EWlRO",
+  "itunesId": null,
   "genres": [
-    "georgianpop",
-    "georgianfolk",
-    "caucasianfolk"
+    {
+      "genreName": "georgian pop",
+      "positioning": {
+        "top": 12092,
+        "left": 683
+      },
+      "style": {
+        "color": "#839126",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/136070d9413ab4967df3ab97f312e55f3e142d6e",
+        "title": "e.g. Nini Badurashvili \"Gazapkhulia\"",
+        "trackId": "5qGnBVS26sappKtnXlye1V"
+      },
+      "elementId": "item4456",
+      "href": "https://everynoise.com/engenremap-georgianpop.html"
+    },
+    {
+      "genreName": "georgian folk",
+      "positioning": {
+        "top": 20451,
+        "left": 312
+      },
+      "style": {
+        "color": "#469f29",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/971ea28e109795c6f2929d21e8d8b5f452e221fa",
+        "title": "e.g. Niaz Diasamidze \"Ai Mtazeda\"",
+        "trackId": "2oPTAEgD5eAlcCrvMk2HQ0"
+      },
+      "elementId": "item4950",
+      "href": "https://everynoise.com/engenremap-georgianfolk.html"
+    },
+    {
+      "genreName": "caucasian folk",
+      "positioning": {
+        "top": 20517,
+        "left": 325
+      },
+      "style": {
+        "color": "#459f43",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/620bb9c4f8730b74ec5713628aebe486c76eadc6",
+        "title": "e.g. Lela Tataraidze \"Tskhrajer chavshale\"",
+        "trackId": "7mpWdvDqim1pah3WVGYqJG"
+      },
+      "elementId": "item5828",
+      "href": "https://everynoise.com/engenremap-caucasianfolk.html"
+    }
   ]
 }

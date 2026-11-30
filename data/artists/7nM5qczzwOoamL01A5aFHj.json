@@ -15,9 +15,44 @@
   },
   "elementId": "item49",
   "href": "https://everynoise.com/artistprofile.html?id=7nM5qczzwOoamL01A5aFHj",
-  "id": "7nM5qczzwOoamL01A5aFHj",
+  "spotifyId": "7nM5qczzwOoamL01A5aFHj",
+  "itunesId": null,
   "genres": [
-    "atmosphericpostmetal",
-    "britishpostrock"
+    {
+      "genreName": "atmospheric post-metal",
+      "positioning": {
+        "top": 10806,
+        "left": 167
+      },
+      "style": {
+        "color": "#a972a6",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/01ac8d204ebe7a49a2de1316b4befe868f2a92ad",
+        "title": "e.g. ISIS \"So Did We\"",
+        "trackId": "4o4xa9HE2kvHrcLVSKCtn4"
+      },
+      "elementId": "item3611",
+      "href": "https://everynoise.com/engenremap-atmosphericpostmetal.html"
+    },
+    {
+      "genreName": "british post-rock",
+      "positioning": {
+        "top": 11404,
+        "left": 275
+      },
+      "style": {
+        "color": "#7d91b5",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/941a2f1852d4c550697a15bdff97c0cc0c4559e0",
+        "title": "e.g. Maybeshewill \"He Films The Clouds Pt. 2\"",
+        "trackId": "07nYZZQT49i7yAIs3k3tOe"
+      },
+      "elementId": "item3687",
+      "href": "https://everynoise.com/engenremap-britishpostrock.html"
+    }
   ]
 }

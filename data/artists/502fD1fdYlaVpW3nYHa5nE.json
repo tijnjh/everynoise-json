@@ -15,9 +15,44 @@
   },
   "elementId": "item21",
   "href": "https://everynoise.com/artistprofile.html?id=502fD1fdYlaVpW3nYHa5nE",
-  "id": "502fD1fdYlaVpW3nYHa5nE",
+  "spotifyId": "502fD1fdYlaVpW3nYHa5nE",
+  "itunesId": null,
   "genres": [
-    "macedonianpop",
-    "macedonianfolk"
+    {
+      "genreName": "macedonian pop",
+      "positioning": {
+        "top": 7423,
+        "left": 650
+      },
+      "style": {
+        "color": "#a9840b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8dd3232a47091eb3e04b86921517e2fdb14110ff",
+        "title": "e.g. Jovan Jovanov \"Itno Mi Trebas\"",
+        "trackId": "0n84o7IBHQrJQP4sEq225T"
+      },
+      "elementId": "item3859",
+      "href": "https://everynoise.com/engenremap-macedonianpop.html"
+    },
+    {
+      "genreName": "macedonian folk",
+      "positioning": {
+        "top": 12872,
+        "left": 517
+      },
+      "style": {
+        "color": "#a08829",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/446a08040def52617560f922c9f45ae52f0a89f3",
+        "title": "e.g. Selimova - Zelceski \"Makedonsko Devojce\"",
+        "trackId": "7cIx1qKVxTpbaRW2VOaHU6"
+      },
+      "elementId": "item5143",
+      "href": "https://everynoise.com/engenremap-macedonianfolk.html"
+    }
   ]
 }

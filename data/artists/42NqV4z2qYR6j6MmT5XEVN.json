@@ -15,10 +15,62 @@
   },
   "elementId": "item14",
   "href": "https://everynoise.com/artistprofile.html?id=42NqV4z2qYR6j6MmT5XEVN",
-  "id": "42NqV4z2qYR6j6MmT5XEVN",
+  "spotifyId": "42NqV4z2qYR6j6MmT5XEVN",
+  "itunesId": 117448858,
   "genres": [
-    "brassensemble",
-    "britishbrassband",
-    "classicaltuba"
+    {
+      "genreName": "brass ensemble",
+      "positioning": {
+        "top": 20748,
+        "left": 492
+      },
+      "style": {
+        "color": "#3997bf",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/72f95b60ba770eab130960aa1c17aaa4735edd3e",
+        "title": "e.g. The Philip Jones Brass Ensemble \"Entry of the Gladiators (Arr. for Brass Ensemble)\"",
+        "trackId": "2x0iD3KWQJq42iizPCMg3e"
+      },
+      "elementId": "item4817",
+      "href": "https://everynoise.com/engenremap-brassensemble.html"
+    },
+    {
+      "genreName": "british brass band",
+      "positioning": {
+        "top": 21242,
+        "left": 400
+      },
+      "style": {
+        "color": "#3990c9",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fea4bd160e782139378784dce8e4d708120e6777",
+        "title": "e.g. Brighouse And Rastrick Brass Band \"The Floral Dance\"",
+        "trackId": "1QfaXzeHGPavaO5GOV8HDu"
+      },
+      "elementId": "item5200",
+      "href": "https://everynoise.com/engenremap-britishbrassband.html"
+    },
+    {
+      "genreName": "classical tuba",
+      "positioning": {
+        "top": 21474,
+        "left": 501
+      },
+      "style": {
+        "color": "#20a3d6",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/50062d9130e36af77cf736034a94b175887c1b59",
+        "title": "e.g. David Zerkel \"Tuba Suite: I. Allegro maestoso\"",
+        "trackId": "5I4ibmQxoRHcabsfmAPXdO"
+      },
+      "elementId": "item6034",
+      "href": "https://everynoise.com/engenremap-classicaltuba.html"
+    }
   ]
 }

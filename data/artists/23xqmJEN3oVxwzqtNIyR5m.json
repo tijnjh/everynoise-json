@@ -15,9 +15,44 @@
   },
   "elementId": "item1",
   "href": "https://everynoise.com/artistprofile.html?id=23xqmJEN3oVxwzqtNIyR5m",
-  "id": "23xqmJEN3oVxwzqtNIyR5m",
+  "spotifyId": "23xqmJEN3oVxwzqtNIyR5m",
+  "itunesId": 1043301610,
   "genres": [
-    "germansingersongwriter",
-    "cologneindie"
+    {
+      "genreName": "german singer-songwriter",
+      "positioning": {
+        "top": 11092,
+        "left": 772
+      },
+      "style": {
+        "color": "#819309",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0d28535b76c9808d243bc5522005a1a001b2a7ea",
+        "title": "e.g. Enno Bunger \"Euphorie\"",
+        "trackId": "3NooYIdadgRDKyksTZLezs"
+      },
+      "elementId": "item1214",
+      "href": "https://everynoise.com/engenremap-germansingersongwriter.html"
+    },
+    {
+      "genreName": "cologne indie",
+      "positioning": {
+        "top": 6803,
+        "left": 586
+      },
+      "style": {
+        "color": "#a98231",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b88f5c5fd8c57612e8fe9d3f4e939edabd258e1a",
+        "title": "e.g. AnnenMayKantereit \"Tom's Diner\"",
+        "trackId": "0oA9wBGDY4uyILLg4GymWP"
+      },
+      "elementId": "item1683",
+      "href": "https://everynoise.com/engenremap-cologneindie.html"
+    }
   ]
 }

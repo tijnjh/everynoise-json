@@ -15,9 +15,44 @@
   },
   "elementId": "item50",
   "href": "https://everynoise.com/artistprofile.html?id=2Rb1B8z26AAYwGbBLAsCyH",
-  "id": "2Rb1B8z26AAYwGbBLAsCyH",
+  "spotifyId": "2Rb1B8z26AAYwGbBLAsCyH",
+  "itunesId": null,
   "genres": [
-    "alaskaindie",
-    "dreamgaze"
+    {
+      "genreName": "alaska indie",
+      "positioning": {
+        "top": 12069,
+        "left": 588
+      },
+      "style": {
+        "color": "#878c26",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1fa9d9e27a5063569c9d6be320b73e98cee1f842",
+        "title": "e.g. Medium Build \"Never Learned To Dance\"",
+        "trackId": "6Q91XsqLpcBOK71BsCNl3U"
+      },
+      "elementId": "item2408",
+      "href": "https://everynoise.com/engenremap-alaskaindie.html"
+    },
+    {
+      "genreName": "dreamgaze",
+      "positioning": {
+        "top": 7261,
+        "left": 188
+      },
+      "style": {
+        "color": "#a97e8c",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/220f6eb459288b0d3afc0bcafd7c23b52a02c957",
+        "title": "e.g. Airiel \"In Your Room\"",
+        "trackId": "52nOQthLtPXV8b3SmG87ep"
+      },
+      "elementId": "item2529",
+      "href": "https://everynoise.com/engenremap-dreamgaze.html"
+    }
   ]
 }

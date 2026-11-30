@@ -15,9 +15,44 @@
   },
   "elementId": "item5",
   "href": "https://everynoise.com/artistprofile.html?id=1eYd7ZK9XCjgUKaCvFH3yw",
-  "id": "1eYd7ZK9XCjgUKaCvFH3yw",
+  "spotifyId": "1eYd7ZK9XCjgUKaCvFH3yw",
+  "itunesId": 1513190456,
   "genres": [
-    "chinesetraditional",
-    "chinesesoundtrack"
+    {
+      "genreName": "chinese traditional",
+      "positioning": {
+        "top": 19345,
+        "left": 181
+      },
+      "style": {
+        "color": "#27a1b7",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fae68aa5880aa717ae489853f8830b1b2a911cbe",
+        "title": "e.g. Xiang Sihua \"The Lofty Mountain And Running Water\"",
+        "trackId": "1igZdImTTMlFTk69hQRrVI"
+      },
+      "elementId": "item3098",
+      "href": "https://everynoise.com/engenremap-chinesetraditional.html"
+    },
+    {
+      "genreName": "chinese soundtrack",
+      "positioning": {
+        "top": 15313,
+        "left": 342
+      },
+      "style": {
+        "color": "#409eb1",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5600fe8c7746d425d33713108e4b59eb36ec899d",
+        "title": "e.g. 洪川 \"执迷不悔（纯音乐）\"",
+        "trackId": "57Tf35eeMeTbIqytEG6oQk"
+      },
+      "elementId": "item3804",
+      "href": "https://everynoise.com/engenremap-chinesesoundtrack.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item6",
   "href": "https://everynoise.com/artistprofile.html?id=3EdNJeTXrsR5jbmICchj3R",
-  "id": "3EdNJeTXrsR5jbmICchj3R",
+  "spotifyId": "3EdNJeTXrsR5jbmICchj3R",
+  "itunesId": null,
   "genres": [
-    "aggressivephonk",
-    "animephonk"
+    {
+      "genreName": "aggressive phonk",
+      "positioning": {
+        "top": 2625,
+        "left": 883
+      },
+      "style": {
+        "color": "#ce807d",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5a8166c14ecf01a56a69af7e306090203fb3cbab",
+        "title": "e.g. KILLAHPHONK \"FATE\"",
+        "trackId": "0BwgkS9xF9QAtF7t6fBK1I"
+      },
+      "elementId": "item1301",
+      "href": "https://everynoise.com/engenremap-aggressivephonk.html"
+    },
+    {
+      "genreName": "anime phonk",
+      "positioning": {
+        "top": 3001,
+        "left": 903
+      },
+      "style": {
+        "color": "#b3937d",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/228f01dc8722cc9386cce6413719281f1b2d40f2",
+        "title": "e.g. BXNKXI \"MANGEKYO SHARINGAN\"",
+        "trackId": "6Imtha9NKDUchtIp94cqZY"
+      },
+      "elementId": "item1627",
+      "href": "https://everynoise.com/engenremap-animephonk.html"
+    }
   ]
 }

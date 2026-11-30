@@ -15,9 +15,44 @@
   },
   "elementId": "item78",
   "href": "https://everynoise.com/artistprofile.html?id=2lv7Pc98cRruUNZzLo5gU0",
-  "id": "2lv7Pc98cRruUNZzLo5gU0",
+  "spotifyId": "2lv7Pc98cRruUNZzLo5gU0",
+  "itunesId": null,
   "genres": [
-    "violao",
-    "violaoclassico"
+    {
+      "genreName": "violao",
+      "positioning": {
+        "top": 18026,
+        "left": 899
+      },
+      "style": {
+        "color": "#549d60",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9d816b508d67ad6b8c74605cb784b0cbe365940a",
+        "title": "e.g. Marco Pereira \"Sons de Carrilhões\"",
+        "trackId": "6S7LRtGJhZ60R0M1ltcWmy"
+      },
+      "elementId": "item1204",
+      "href": "https://everynoise.com/engenremap-violao.html"
+    },
+    {
+      "genreName": "violao classico",
+      "positioning": {
+        "top": 20018,
+        "left": 1005
+      },
+      "style": {
+        "color": "#42a8b5",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/60e9285a5f600a92fe65ef5c238e4440e3fb0ecf",
+        "title": "e.g. Paulo Bellinati \"Concerto Caboclo: II. Moda di viola. Adagio\"",
+        "trackId": "4VsyoFBLxmoVzxhRBWLSVK"
+      },
+      "elementId": "item3816",
+      "href": "https://everynoise.com/engenremap-violaoclassico.html"
+    }
   ]
 }

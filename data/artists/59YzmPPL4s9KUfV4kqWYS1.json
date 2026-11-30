@@ -15,10 +15,62 @@
   },
   "elementId": "item85",
   "href": "https://everynoise.com/artistprofile.html?id=59YzmPPL4s9KUfV4kqWYS1",
-  "id": "59YzmPPL4s9KUfV4kqWYS1",
+  "spotifyId": "59YzmPPL4s9KUfV4kqWYS1",
+  "itunesId": null,
   "genres": [
-    "symphonicmetal",
-    "slayer",
-    "melodicmetal"
+    {
+      "genreName": "symphonic metal",
+      "positioning": {
+        "top": 6100,
+        "left": 192
+      },
+      "style": {
+        "color": "#ce662b",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/775dd0346e770ded19dc7228efd9c2e3552e5e08",
+        "title": "e.g. Edenbridge \"Higher\"",
+        "trackId": "5nc1VsBQKLMX7ozuTlwaj5"
+      },
+      "elementId": "item504",
+      "href": "https://everynoise.com/engenremap-symphonicmetal.html"
+    },
+    {
+      "genreName": "slayer",
+      "positioning": {
+        "top": 4725,
+        "left": 232
+      },
+      "style": {
+        "color": "#d66321",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8e7eac205eb437de3cce28d05f490ac977e6af55",
+        "title": "e.g. Synlakross \"Dark Seed\"",
+        "trackId": "1E3zOBwEqZJrQdJOfgPJrf"
+      },
+      "elementId": "item1426",
+      "href": "https://everynoise.com/engenremap-slayer.html"
+    },
+    {
+      "genreName": "melodic metal",
+      "positioning": {
+        "top": 4562,
+        "left": 187
+      },
+      "style": {
+        "color": "#db5e17",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f648aa7336ad4684af910a5d59baed2c4babf339",
+        "title": "e.g. Veonity \"Altar of Power\"",
+        "trackId": "0VwzxtkLcWVsFwdLSHfHfX"
+      },
+      "elementId": "item1503",
+      "href": "https://everynoise.com/engenremap-melodicmetal.html"
+    }
   ]
 }

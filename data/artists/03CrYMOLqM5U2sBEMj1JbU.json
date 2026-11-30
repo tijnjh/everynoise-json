@@ -15,10 +15,62 @@
   },
   "elementId": "item105",
   "href": "https://everynoise.com/artistprofile.html?id=03CrYMOLqM5U2sBEMj1JbU",
-  "id": "03CrYMOLqM5U2sBEMj1JbU",
+  "spotifyId": "03CrYMOLqM5U2sBEMj1JbU",
+  "itunesId": null,
   "genres": [
-    "chaotichardcore",
-    "kentuckypunk",
-    "sasscore"
+    {
+      "genreName": "chaotic hardcore",
+      "positioning": {
+        "top": 10929,
+        "left": 152
+      },
+      "style": {
+        "color": "#df4557",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1e5d900a7f72e050f7de34e90b1c6ad6dd4ecb83",
+        "title": "e.g. Baptists \"Betterment\"",
+        "trackId": "7j4hdUnDlhZno5LKfnaMd1"
+      },
+      "elementId": "item2277",
+      "href": "https://everynoise.com/engenremap-chaotichardcore.html"
+    },
+    {
+      "genreName": "kentucky punk",
+      "positioning": {
+        "top": 10110,
+        "left": 255
+      },
+      "style": {
+        "color": "#e24b38",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/93a752d6db9a913b0999ca5649552175dac135eb",
+        "title": "e.g. Knocked Loose \"Deep in the Willow\"",
+        "trackId": "7KbfKTMX3wbQW5OJvIGRdg"
+      },
+      "elementId": "item3149",
+      "href": "https://everynoise.com/engenremap-kentuckypunk.html"
+    },
+    {
+      "genreName": "sasscore",
+      "positioning": {
+        "top": 11039,
+        "left": 264
+      },
+      "style": {
+        "color": "#db3e5a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9071b74f439a4159a60c9560154f4c5be2002aad",
+        "title": "e.g. me and him call it us \"Sarsaparilla\"",
+        "trackId": "5tk9jPrH27ns8BWc4mJBLi"
+      },
+      "elementId": "item4342",
+      "href": "https://everynoise.com/engenremap-sasscore.html"
+    }
   ]
 }

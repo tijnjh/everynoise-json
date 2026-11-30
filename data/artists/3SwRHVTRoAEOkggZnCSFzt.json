@@ -15,10 +15,62 @@
   },
   "elementId": "item27",
   "href": "https://everynoise.com/artistprofile.html?id=3SwRHVTRoAEOkggZnCSFzt",
-  "id": "3SwRHVTRoAEOkggZnCSFzt",
+  "spotifyId": "3SwRHVTRoAEOkggZnCSFzt",
+  "itunesId": null,
   "genres": [
-    "dronemetal",
-    "gaiandoom",
-    "postdoommetal"
+    {
+      "genreName": "drone metal",
+      "positioning": {
+        "top": 11661,
+        "left": 120
+      },
+      "style": {
+        "color": "#a66bad",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a0e2a665b11c5fe106842c9e784a4f018d0e0dc4",
+        "title": "e.g. Earth \"Omens And Portents 1: The Driver\"",
+        "trackId": "6XGLiFTNkatlSjGimT0tGU"
+      },
+      "elementId": "item2292",
+      "href": "https://everynoise.com/engenremap-dronemetal.html"
+    },
+    {
+      "genreName": "gaian doom",
+      "positioning": {
+        "top": 11612,
+        "left": 163
+      },
+      "style": {
+        "color": "#a47768",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5de22cdecf333d4678e4d3e713d62ba80c0e0514",
+        "title": "e.g. SubRosa \"Borrowed Time, Borrowed Eyes\"",
+        "trackId": "0L0oz4yFk5hMmo52qAUQRF"
+      },
+      "elementId": "item2458",
+      "href": "https://everynoise.com/engenremap-gaiandoom.html"
+    },
+    {
+      "genreName": "post-doom metal",
+      "positioning": {
+        "top": 11490,
+        "left": 127
+      },
+      "style": {
+        "color": "#c35993",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3621f441cbb5058373fb3a7d9614632f85d67eae",
+        "title": "e.g. Sumac \"Image of Control (II)\"",
+        "trackId": "309iQkCKxZMYsaHajSuah9"
+      },
+      "elementId": "item2919",
+      "href": "https://everynoise.com/engenremap-postdoommetal.html"
+    }
   ]
 }

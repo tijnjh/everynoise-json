@@ -15,9 +15,44 @@
   },
   "elementId": "item7",
   "href": "https://everynoise.com/artistprofile.html?id=1kFkbv2dAcRNsc3sSHNyku",
-  "id": "1kFkbv2dAcRNsc3sSHNyku",
+  "spotifyId": "1kFkbv2dAcRNsc3sSHNyku",
+  "itunesId": 320450672,
   "genres": [
-    "maineindie",
-    "modernpsychedelicfolk"
+    {
+      "genreName": "maine indie",
+      "positioning": {
+        "top": 12685,
+        "left": 521
+      },
+      "style": {
+        "color": "#8e892a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f16765d8d529d7fc3a785ab8591aee86236c83f5",
+        "title": "e.g. Lady Lamb \"Dear Arkansas Daughter\"",
+        "trackId": "4vrLJML3DDi4kzSslXBUfo"
+      },
+      "elementId": "item3468",
+      "href": "https://everynoise.com/engenremap-maineindie.html"
+    },
+    {
+      "genreName": "modern psychedelic folk",
+      "positioning": {
+        "top": 14093,
+        "left": 414
+      },
+      "style": {
+        "color": "#729364",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/39893c165a8b96a5cff5170cd68ebd45ec0c33b1",
+        "title": "e.g. Cut Worms \"Ballad of the Texas King\"",
+        "trackId": "3Lm2Em6yWbpOVEX8WDJ92j"
+      },
+      "elementId": "item3803",
+      "href": "https://everynoise.com/engenremap-modernpsychedelicfolk.html"
+    }
   ]
 }

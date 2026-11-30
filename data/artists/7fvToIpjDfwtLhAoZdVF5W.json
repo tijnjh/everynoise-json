@@ -15,9 +15,44 @@
   },
   "elementId": "item10",
   "href": "https://everynoise.com/artistprofile.html?id=7fvToIpjDfwtLhAoZdVF5W",
-  "id": "7fvToIpjDfwtLhAoZdVF5W",
+  "spotifyId": "7fvToIpjDfwtLhAoZdVF5W",
+  "itunesId": null,
   "genres": [
-    "deathgrass",
-    "psychobilly"
+    {
+      "genreName": "deathgrass",
+      "positioning": {
+        "top": 12500,
+        "left": 549
+      },
+      "style": {
+        "color": "#b66d1c",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8c4b434a3cd991a4513cb449cb2c1320d81472a1",
+        "title": "e.g. Filthy Still \"Everyone's Sinnin' but Me\"",
+        "trackId": "6avorRD8J6bRhI13xfQ4br"
+      },
+      "elementId": "item1847",
+      "href": "https://everynoise.com/engenremap-deathgrass.html"
+    },
+    {
+      "genreName": "psychobilly",
+      "positioning": {
+        "top": 9206,
+        "left": 429
+      },
+      "style": {
+        "color": "#db5324",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c39f248d83d9615d5fdddf783efbe95d38618c48",
+        "title": "e.g. The Quakes \"Paint it black\"",
+        "trackId": "331SBcTVAaP8zeQ7zX1wBw"
+      },
+      "elementId": "item2064",
+      "href": "https://everynoise.com/engenremap-psychobilly.html"
+    }
   ]
 }

@@ -15,10 +15,62 @@
   },
   "elementId": "item14",
   "href": "https://everynoise.com/artistprofile.html?id=6AjCPcn7DKLntjmAL4zpL2",
-  "id": "6AjCPcn7DKLntjmAL4zpL2",
+  "spotifyId": "6AjCPcn7DKLntjmAL4zpL2",
+  "itunesId": 1537905703,
   "genres": [
-    "bulgarianpop",
-    "bulgariantrap",
-    "bulgarianhiphop"
+    {
+      "genreName": "bulgarian pop",
+      "positioning": {
+        "top": 4633,
+        "left": 899
+      },
+      "style": {
+        "color": "#b6860c",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/873b564abd3d47e35a6c41764e16b1b85c95d0b9",
+        "title": "e.g. Yanitsa \"Vartelezhkata\"",
+        "trackId": "3nVOYCyx1tmmOrNO87SPoN"
+      },
+      "elementId": "item1348",
+      "href": "https://everynoise.com/engenremap-bulgarianpop.html"
+    },
+    {
+      "genreName": "bulgarian trap",
+      "positioning": {
+        "top": 3025,
+        "left": 1221
+      },
+      "style": {
+        "color": "#9b9409",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0b368ec1dc94827a9280054c6a1ee2cabc116c7d",
+        "title": "e.g. Bliznacite \"INTRO - Remix\"",
+        "trackId": "7qbqkigw0idiZ3mKDS4u3x"
+      },
+      "elementId": "item2767",
+      "href": "https://everynoise.com/engenremap-bulgariantrap.html"
+    },
+    {
+      "genreName": "bulgarian hip hop",
+      "positioning": {
+        "top": 4442,
+        "left": 1125
+      },
+      "style": {
+        "color": "#a48c14",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9a33f54d1750a6c026f25576d338222d8f8f5e2c",
+        "title": "e.g. Tr1ckmusic \"Падат Бучки От Носът Ми\"",
+        "trackId": "17WituWdZsKEmnAJVLeoFO"
+      },
+      "elementId": "item2827",
+      "href": "https://everynoise.com/engenremap-bulgarianhiphop.html"
+    }
   ]
 }

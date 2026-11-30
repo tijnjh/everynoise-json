@@ -15,10 +15,62 @@
   },
   "elementId": "item101",
   "href": "https://everynoise.com/artistprofile.html?id=1UNwSduHxa3uFtj2Lx0dEU",
-  "id": "1UNwSduHxa3uFtj2Lx0dEU",
+  "spotifyId": "1UNwSduHxa3uFtj2Lx0dEU",
+  "itunesId": null,
   "genres": [
-    "russianrock",
-    "russianpunk",
-    "russianalternativerock"
+    {
+      "genreName": "russian rock",
+      "positioning": {
+        "top": 8726,
+        "left": 683
+      },
+      "style": {
+        "color": "#a97914",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b39af4442806bfd470acceafa83d69db5ced31b8",
+        "title": "e.g. Krematorij \"Маленькая девочка\"",
+        "trackId": "0XJ5a6k1plnnTXvhYCEDzI"
+      },
+      "elementId": "item964",
+      "href": "https://everynoise.com/engenremap-russianrock.html"
+    },
+    {
+      "genreName": "russian punk",
+      "positioning": {
+        "top": 6866,
+        "left": 540
+      },
+      "style": {
+        "color": "#c26e14",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d9fe6b3be1d03e363925b331509d52df26b3e45c",
+        "title": "e.g. НАИВ \"Часики\"",
+        "trackId": "1cLvUOtNSkQkXA7Avly67L"
+      },
+      "elementId": "item1433",
+      "href": "https://everynoise.com/engenremap-russianpunk.html"
+    },
+    {
+      "genreName": "russian alternative rock",
+      "positioning": {
+        "top": 7792,
+        "left": 479
+      },
+      "style": {
+        "color": "#b27522",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3a53712b56aa8f052777e611b2c3eb3c86de218b",
+        "title": "e.g. Animal Jazz \"Чувства\"",
+        "trackId": "2r1ObHripAsIgOZ0rRwJBy"
+      },
+      "elementId": "item2716",
+      "href": "https://everynoise.com/engenremap-russianalternativerock.html"
+    }
   ]
 }

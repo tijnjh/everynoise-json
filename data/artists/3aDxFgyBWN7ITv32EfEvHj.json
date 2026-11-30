@@ -15,9 +15,44 @@
   },
   "elementId": "item32",
   "href": "https://everynoise.com/artistprofile.html?id=3aDxFgyBWN7ITv32EfEvHj",
-  "id": "3aDxFgyBWN7ITv32EfEvHj",
+  "spotifyId": "3aDxFgyBWN7ITv32EfEvHj",
+  "itunesId": null,
   "genres": [
-    "okinawanpop",
-    "japanesedancepop"
+    {
+      "genreName": "okinawan pop",
+      "positioning": {
+        "top": 5845,
+        "left": 576
+      },
+      "style": {
+        "color": "#b67e17",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0c1fbf79c5a0bbaf67f5d678e2318b75b6b4ab2f",
+        "title": "e.g. BEGIN \"島人ぬ宝\"",
+        "trackId": "41nBBliSNmH1Qv9HSjHF9l"
+      },
+      "elementId": "item1375",
+      "href": "https://everynoise.com/engenremap-okinawanpop.html"
+    },
+    {
+      "genreName": "japanese dance pop",
+      "positioning": {
+        "top": 3273,
+        "left": 795
+      },
+      "style": {
+        "color": "#c1822a",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7b257143f508da7803f131d2b7cc3299a40275a7",
+        "title": "e.g. Hiroomi Tosaka \"BLUE SAPPHIRE\"",
+        "trackId": "7hi6jXqicGD6MIb5H8Ktwk"
+      },
+      "elementId": "item2350",
+      "href": "https://everynoise.com/engenremap-japanesedancepop.html"
+    }
   ]
 }

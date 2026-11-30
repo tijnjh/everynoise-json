@@ -15,9 +15,44 @@
   },
   "elementId": "item1",
   "href": "https://everynoise.com/artistprofile.html?id=7fAKtXSdNInWAIf0jVUz65",
-  "id": "7fAKtXSdNInWAIf0jVUz65",
+  "spotifyId": "7fAKtXSdNInWAIf0jVUz65",
+  "itunesId": 6487686,
   "genres": [
-    "mpb",
-    "jovemguarda"
+    {
+      "genreName": "mpb",
+      "positioning": {
+        "top": 14082,
+        "left": 806
+      },
+      "style": {
+        "color": "#848c14",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0ba092ccda5e2e6237cd15a9eadac6936bb0263b",
+        "title": "e.g. Ney Matogrosso \"Poema\"",
+        "trackId": "7qvL8BbYdxvhOinapMiEeF"
+      },
+      "elementId": "item156",
+      "href": "https://everynoise.com/engenremap-mpb.html"
+    },
+    {
+      "genreName": "jovem guarda",
+      "positioning": {
+        "top": 12486,
+        "left": 667
+      },
+      "style": {
+        "color": "#8b8e0e",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/80cf34271e1fbab0f83c72bda1d5b8285f38f15a",
+        "title": "e.g. Os Vips \"A volta\"",
+        "trackId": "3ruFZOz4FEIeRHQsMjUSNR"
+      },
+      "elementId": "item1316",
+      "href": "https://everynoise.com/engenremap-jovemguarda.html"
+    }
   ]
 }

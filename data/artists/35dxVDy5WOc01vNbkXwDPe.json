@@ -15,9 +15,44 @@
   },
   "elementId": "item246",
   "href": "https://everynoise.com/artistprofile.html?id=35dxVDy5WOc01vNbkXwDPe",
-  "id": "35dxVDy5WOc01vNbkXwDPe",
+  "spotifyId": "35dxVDy5WOc01vNbkXwDPe",
+  "itunesId": null,
   "genres": [
-    "arabpop",
-    "syrianpop"
+    {
+      "genreName": "arab pop",
+      "positioning": {
+        "top": 9599,
+        "left": 746
+      },
+      "style": {
+        "color": "#a48108",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3dc6f08b070c42fb3bc6a769fbbd324452c0cc62",
+        "title": "e.g. Ramy Ayach \"قصة حب - نسخة شرقي\"",
+        "trackId": "6ojYumgu8f7i15xshyg6Bj"
+      },
+      "elementId": "item403",
+      "href": "https://everynoise.com/engenremap-arabpop.html"
+    },
+    {
+      "genreName": "syrian pop",
+      "positioning": {
+        "top": 13309,
+        "left": 636
+      },
+      "style": {
+        "color": "#94850f",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4834ae90ecff276dd13d0ae489f962f97ad64d6f",
+        "title": "e.g. Hossam Jneed \"بفرح فيكي\"",
+        "trackId": "2WueRuscWNLCRybIdD5Qml"
+      },
+      "elementId": "item2160",
+      "href": "https://everynoise.com/engenremap-syrianpop.html"
+    }
   ]
 }

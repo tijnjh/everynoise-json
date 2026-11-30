@@ -15,9 +15,44 @@
   },
   "elementId": "item40",
   "href": "https://everynoise.com/artistprofile.html?id=4rZiWpeei9haABjskoplL9",
-  "id": "4rZiWpeei9haABjskoplL9",
+  "spotifyId": "4rZiWpeei9haABjskoplL9",
+  "itunesId": null,
   "genres": [
-    "electrodub",
-    "ukdub"
+    {
+      "genreName": "electro dub",
+      "positioning": {
+        "top": 2701,
+        "left": 1023
+      },
+      "style": {
+        "color": "#a49171",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cb9bc6fefd1013305941e111510b230124078b8d",
+        "title": "e.g. Brainless Sound System \"The Brainless Experience\"",
+        "trackId": "6lnjuVgjXobCFCS9kkiVxh"
+      },
+      "elementId": "item2515",
+      "href": "https://everynoise.com/engenremap-electrodub.html"
+    },
+    {
+      "genreName": "uk dub",
+      "positioning": {
+        "top": 2631,
+        "left": 1217
+      },
+      "style": {
+        "color": "#929666",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cdf1d577ea96fb2188cbcf43c297da492dd92cbf",
+        "title": "e.g. Murray Man \"Come Ina the Dancehall\"",
+        "trackId": "2HCnnyS8M0i6VJJNFWqGCS"
+      },
+      "elementId": "item2982",
+      "href": "https://everynoise.com/engenremap-ukdub.html"
+    }
   ]
 }

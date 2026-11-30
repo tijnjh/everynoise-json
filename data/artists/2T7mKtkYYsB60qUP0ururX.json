@@ -15,9 +15,44 @@
   },
   "elementId": "item81",
   "href": "https://everynoise.com/artistprofile.html?id=2T7mKtkYYsB60qUP0ururX",
-  "id": "2T7mKtkYYsB60qUP0ururX",
+  "spotifyId": "2T7mKtkYYsB60qUP0ururX",
+  "itunesId": 299256938,
   "genres": [
-    "choral",
-    "classicalorgan"
+    {
+      "genreName": "choral",
+      "positioning": {
+        "top": 21864,
+        "left": 147
+      },
+      "style": {
+        "color": "#219f4d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e233d69c5322017aebc4ddcde71260446b41e6d5",
+        "title": "e.g. Stile Antico \"Retire My Soul\"",
+        "trackId": "3Exm7AbsGA7TLRvTjSrnxI"
+      },
+      "elementId": "item2944",
+      "href": "https://everynoise.com/engenremap-choral.html"
+    },
+    {
+      "genreName": "classical organ",
+      "positioning": {
+        "top": 19901,
+        "left": 52
+      },
+      "style": {
+        "color": "#1aa0ba",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1f4221b1da72147e5a412993633dd553c053c5a8",
+        "title": "e.g. Olivier Latry \"Fauré: Pelléas et Mélisande, Op. 80: III. Sicilienne (Arr. Robilliard)\"",
+        "trackId": "7saXrRRQh1AZbqDToa2ien"
+      },
+      "elementId": "item5032",
+      "href": "https://everynoise.com/engenremap-classicalorgan.html"
+    }
   ]
 }

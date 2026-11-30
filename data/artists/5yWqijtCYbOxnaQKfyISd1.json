@@ -15,9 +15,44 @@
   },
   "elementId": "item22",
   "href": "https://everynoise.com/artistprofile.html?id=5yWqijtCYbOxnaQKfyISd1",
-  "id": "5yWqijtCYbOxnaQKfyISd1",
+  "spotifyId": "5yWqijtCYbOxnaQKfyISd1",
+  "itunesId": 572805138,
   "genres": [
-    "argentinemetal",
-    "folkmetallatinoamericano"
+    {
+      "genreName": "argentine metal",
+      "positioning": {
+        "top": 7780,
+        "left": 264
+      },
+      "style": {
+        "color": "#e1572e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9d58ff0b56a81456942da80f370c3c15840d8c7f",
+        "title": "e.g. Güemes \"Traidores de Mierda\"",
+        "trackId": "0Aex6mlMf0iyfp5jmeMQ1i"
+      },
+      "elementId": "item3929",
+      "href": "https://everynoise.com/engenremap-argentinemetal.html"
+    },
+    {
+      "genreName": "folk metal latinoamericano",
+      "positioning": {
+        "top": 8776,
+        "left": 242
+      },
+      "style": {
+        "color": "#ce6734",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c44004e8752188db56b664035f317e669cc67bad",
+        "title": "e.g. Cemican \"Itlach In Mictlantecuhtli\"",
+        "trackId": "34GRaNwJWPza6cDVimRI4F"
+      },
+      "elementId": "item5242",
+      "href": "https://everynoise.com/engenremap-folkmetallatinoamericano.html"
+    }
   ]
 }

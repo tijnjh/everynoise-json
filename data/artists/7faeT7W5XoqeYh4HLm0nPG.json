@@ -15,9 +15,44 @@
   },
   "elementId": "item23",
   "href": "https://everynoise.com/artistprofile.html?id=7faeT7W5XoqeYh4HLm0nPG",
-  "id": "7faeT7W5XoqeYh4HLm0nPG",
+  "spotifyId": "7faeT7W5XoqeYh4HLm0nPG",
+  "itunesId": null,
   "genres": [
-    "macedonianrock",
-    "macedonianmetal"
+    {
+      "genreName": "macedonian rock",
+      "positioning": {
+        "top": 8763,
+        "left": 537
+      },
+      "style": {
+        "color": "#b17a41",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8b9f984edf01dcf2fe15aac41e81c28c1839b6c6",
+        "title": "e.g. ARHANGEL \"Ladno Oruzje\"",
+        "trackId": "37BRcSV6gJeGSIraPr8oRr"
+      },
+      "elementId": "item5777",
+      "href": "https://everynoise.com/engenremap-macedonianrock.html"
+    },
+    {
+      "genreName": "macedonian metal",
+      "positioning": {
+        "top": 8346,
+        "left": 242
+      },
+      "style": {
+        "color": "#d76053",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/eddf4e844bdefcfe0a501da06c24b9444799f472",
+        "title": "e.g. Shock Troopers \"Obezglaven, sekoj na patot\"",
+        "trackId": "1jutP3sg88trAdu6IYmu72"
+      },
+      "elementId": "item6253",
+      "href": "https://everynoise.com/engenremap-macedonianmetal.html"
+    }
   ]
 }

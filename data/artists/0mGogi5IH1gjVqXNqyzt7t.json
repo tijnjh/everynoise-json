@@ -15,9 +15,44 @@
   },
   "elementId": "item101",
   "href": "https://everynoise.com/artistprofile.html?id=0mGogi5IH1gjVqXNqyzt7t",
-  "id": "0mGogi5IH1gjVqXNqyzt7t",
+  "spotifyId": "0mGogi5IH1gjVqXNqyzt7t",
+  "itunesId": null,
   "genres": [
-    "oxfordindie",
-    "ukdiypunk"
+    {
+      "genreName": "oxford indie",
+      "positioning": {
+        "top": 8124,
+        "left": 437
+      },
+      "style": {
+        "color": "#a5823b",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/38827a35cd181ecc43dcaf2696de1f947a472c87",
+        "title": "e.g. Foals \"My Number\"",
+        "trackId": "04caEZhAsQKnWqKsMwk9ud"
+      },
+      "elementId": "item465",
+      "href": "https://everynoise.com/engenremap-oxfordindie.html"
+    },
+    {
+      "genreName": "uk diy punk",
+      "positioning": {
+        "top": 8322,
+        "left": 294
+      },
+      "style": {
+        "color": "#dc571d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/657639a3119ffc85df36757e6d5c296315cdd6c1",
+        "title": "e.g. Pizzatramp \"My Back's Fucking Fucked\"",
+        "trackId": "793uBrMoSkk4gNC5ksEQ14"
+      },
+      "elementId": "item4618",
+      "href": "https://everynoise.com/engenremap-ukdiypunk.html"
+    }
   ]
 }

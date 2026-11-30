@@ -15,9 +15,44 @@
   },
   "elementId": "item12",
   "href": "https://everynoise.com/artistprofile.html?id=7CVgowEHt62WkE5bnnu5JB",
-  "id": "7CVgowEHt62WkE5bnnu5JB",
+  "spotifyId": "7CVgowEHt62WkE5bnnu5JB",
+  "itunesId": null,
   "genres": [
-    "folkloreboliviano",
-    "tinku"
+    {
+      "genreName": "folklore boliviano",
+      "positioning": {
+        "top": 13323,
+        "left": 897
+      },
+      "style": {
+        "color": "#9a8810",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7e089b8638a8d289c53b6ddcc46e6d4784cac78d",
+        "title": "e.g. Enriqueta Ulloa \"Morir Cantando\"",
+        "trackId": "5rzsRSaPppS0DklXtUQZ5a"
+      },
+      "elementId": "item2490",
+      "href": "https://everynoise.com/engenremap-folkloreboliviano.html"
+    },
+    {
+      "genreName": "tinku",
+      "positioning": {
+        "top": 11894,
+        "left": 866
+      },
+      "style": {
+        "color": "#ac800c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8bbe39ec1d0f5e2b1c459e2d3dbcfd44699975c7",
+        "title": "e.g. Los Kjarkas \"Negrita\"",
+        "trackId": "2O041Z4dOB1Ne804OsxWka"
+      },
+      "elementId": "item3403",
+      "href": "https://everynoise.com/engenremap-tinku.html"
+    }
   ]
 }

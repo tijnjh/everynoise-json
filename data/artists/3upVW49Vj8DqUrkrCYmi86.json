@@ -15,9 +15,44 @@
   },
   "elementId": "item39",
   "href": "https://everynoise.com/artistprofile.html?id=3upVW49Vj8DqUrkrCYmi86",
-  "id": "3upVW49Vj8DqUrkrCYmi86",
+  "spotifyId": "3upVW49Vj8DqUrkrCYmi86",
+  "itunesId": 257235854,
   "genres": [
-    "levenslied",
-    "voetbal"
+    {
+      "genreName": "levenslied",
+      "positioning": {
+        "top": 7027,
+        "left": 700
+      },
+      "style": {
+        "color": "#af8007",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a1aa8bccd488801cf38be83bc5f1eea3a0da3408",
+        "title": "e.g. Rob Van Daal \"Ik Ga Leven - Goldfinger Remix\"",
+        "trackId": "5JlHAWbchjU1EwdVfUa7mn"
+      },
+      "elementId": "item962",
+      "href": "https://everynoise.com/engenremap-levenslied.html"
+    },
+    {
+      "genreName": "voetbal",
+      "positioning": {
+        "top": 9439,
+        "left": 556
+      },
+      "style": {
+        "color": "#b07414",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9993d72165b5aafef148428174ad3a1c48b8113f",
+        "title": "e.g. Feyenoord Forever \"Tu, Tu, Tu, Feyenoord Kampioen\"",
+        "trackId": "0WvHuSTLspWzbCawLDWkfW"
+      },
+      "elementId": "item3532",
+      "href": "https://everynoise.com/engenremap-voetbal.html"
+    }
   ]
 }

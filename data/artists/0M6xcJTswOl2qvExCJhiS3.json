@@ -15,13 +15,116 @@
   },
   "elementId": "item48",
   "href": "https://everynoise.com/artistprofile.html?id=0M6xcJTswOl2qvExCJhiS3",
-  "id": "0M6xcJTswOl2qvExCJhiS3",
+  "spotifyId": "0M6xcJTswOl2qvExCJhiS3",
+  "itunesId": 3567849,
   "genres": [
-    "compositionalambient",
-    "contemporaryclassical",
-    "classicalperformance",
-    "21stcenturyclassical",
-    "stringquartet",
-    "modernstringquartet"
+    {
+      "genreName": "compositional ambient",
+      "positioning": {
+        "top": 20317,
+        "left": 366
+      },
+      "style": {
+        "color": "#29a5be",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cdf16706e57a63373e0969bf6b1de5a0cfa47550",
+        "title": "e.g. Jóhann Jóhannsson \"A Model of the Universe\"",
+        "trackId": "5ay0cvjtVAbMLOe8gTadFh"
+      },
+      "elementId": "item314",
+      "href": "https://everynoise.com/engenremap-compositionalambient.html"
+    },
+    {
+      "genreName": "contemporary classical",
+      "positioning": {
+        "top": 21803,
+        "left": 329
+      },
+      "style": {
+        "color": "#1d9e96",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bffd59b41d8743374db2f2e44ca756d0ef02ce74",
+        "title": "e.g. Sofia Gubaidulina \"String Quartet No. 2\"",
+        "trackId": "0SmH4R3Crc2MjeKXZRWszq"
+      },
+      "elementId": "item1655",
+      "href": "https://everynoise.com/engenremap-contemporaryclassical.html"
+    },
+    {
+      "genreName": "classical performance",
+      "positioning": {
+        "top": 21596,
+        "left": 362
+      },
+      "style": {
+        "color": "#279a7d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e64ae1b6e789c754036bfd2db6630fe93250b688",
+        "title": "e.g. René Jacobs \"Le Nozze di Figaro, K. 492: Sinfonia\"",
+        "trackId": "4rjnWmrSRqXVkFWdKMG3pV"
+      },
+      "elementId": "item2340",
+      "href": "https://everynoise.com/engenremap-classicalperformance.html"
+    },
+    {
+      "genreName": "21st century classical",
+      "positioning": {
+        "top": 21303,
+        "left": 272
+      },
+      "style": {
+        "color": "#219b79",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8bdd921b862a94ac918984e3eb71710d036b2e0f",
+        "title": "e.g. Thomas Adès \"Arcadiana, Op. 12: VI. O Albion\"",
+        "trackId": "5qU2ayuH27qR9pN8YzzOo4"
+      },
+      "elementId": "item2382",
+      "href": "https://everynoise.com/engenremap-21stcenturyclassical.html"
+    },
+    {
+      "genreName": "string quartet",
+      "positioning": {
+        "top": 21693,
+        "left": 350
+      },
+      "style": {
+        "color": "#20a77a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/979c5899005f4e035ca1cc7392c28d90634c2298",
+        "title": "e.g. Emerson String Quartet \"String Quartet in D minor, Op. 56 \"Voces intimae\": 1. Andante - Allegro molto moderato\"",
+        "trackId": "3w8AONFPWYKTuSymGGLwbP"
+      },
+      "elementId": "item4901",
+      "href": "https://everynoise.com/engenremap-stringquartet.html"
+    },
+    {
+      "genreName": "modern string quartet",
+      "positioning": {
+        "top": 20556,
+        "left": 331
+      },
+      "style": {
+        "color": "#2aa576",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c317181ceca621478e88a8f86eb703e562cba381",
+        "title": "e.g. Kronos Quartet \"Vladimir Martynov: The Beatitudes\"",
+        "trackId": "35bfCo1peMNIjrsrMPm7Aw"
+      },
+      "elementId": "item5116",
+      "href": "https://everynoise.com/engenremap-modernstringquartet.html"
+    }
   ]
 }

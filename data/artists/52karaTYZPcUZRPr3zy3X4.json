@@ -15,9 +15,44 @@
   },
   "elementId": "item174",
   "href": "https://everynoise.com/artistprofile.html?id=52karaTYZPcUZRPr3zy3X4",
-  "id": "52karaTYZPcUZRPr3zy3X4",
+  "spotifyId": "52karaTYZPcUZRPr3zy3X4",
+  "itunesId": null,
   "genres": [
-    "hiphop",
-    "hardcorehiphop"
+    {
+      "genreName": "hip hop",
+      "positioning": {
+        "top": 6854,
+        "left": 1086
+      },
+      "style": {
+        "color": "#ac7f08",
+        "fontSize": "135%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f27225424bca80900ee9a32f4a494c900a012200",
+        "title": "e.g. Nas \"N.Y. State of Mind\"",
+        "trackId": "0trHOzAhNpGCsGBEu7dOJo"
+      },
+      "elementId": "item5",
+      "href": "https://everynoise.com/engenremap-hiphop.html"
+    },
+    {
+      "genreName": "hardcore hip hop",
+      "positioning": {
+        "top": 10245,
+        "left": 1086
+      },
+      "style": {
+        "color": "#b37309",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8062e443b38b4722016771eefe939c5b4de62c34",
+        "title": "e.g. Raekwon \"Ice Cream (feat. Ghostface Killah, Method Man & Cappadonna)\"",
+        "trackId": "6SI4JD7iyQ0rrudhCNtMv0"
+      },
+      "elementId": "item249",
+      "href": "https://everynoise.com/engenremap-hardcorehiphop.html"
+    }
   ]
 }

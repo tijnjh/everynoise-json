@@ -15,9 +15,44 @@
   },
   "elementId": "item72",
   "href": "https://everynoise.com/artistprofile.html?id=0FynTHaiDNEwk4WNnUi9Mp",
-  "id": "0FynTHaiDNEwk4WNnUi9Mp",
+  "spotifyId": "0FynTHaiDNEwk4WNnUi9Mp",
+  "itunesId": null,
   "genres": [
-    "melodicblackmetal",
-    "frenchblackmetal"
+    {
+      "genreName": "melodic black metal",
+      "positioning": {
+        "top": 9254,
+        "left": 94
+      },
+      "style": {
+        "color": "#d74c80",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/caeface8432ca695db00871ae3b3f334f0a6d3f4",
+        "title": "e.g. Naglfar \"Téras\"",
+        "trackId": "1hDfbbmpitji3eK0MFXLoa"
+      },
+      "elementId": "item3478",
+      "href": "https://everynoise.com/engenremap-melodicblackmetal.html"
+    },
+    {
+      "genreName": "french black metal",
+      "positioning": {
+        "top": 10477,
+        "left": 43
+      },
+      "style": {
+        "color": "#cd4491",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/20a43920a85529e5ead1949c1edd2d7d6bb9bfcd",
+        "title": "e.g. Aorlhac \"Au travers de nos cris\"",
+        "trackId": "1LtlkepWPnQFXdf31wKdmY"
+      },
+      "elementId": "item3907",
+      "href": "https://everynoise.com/engenremap-frenchblackmetal.html"
+    }
   ]
 }

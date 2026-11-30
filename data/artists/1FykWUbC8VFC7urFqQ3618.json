@@ -15,9 +15,44 @@
   },
   "elementId": "item100",
   "href": "https://everynoise.com/artistprofile.html?id=1FykWUbC8VFC7urFqQ3618",
-  "id": "1FykWUbC8VFC7urFqQ3618",
+  "spotifyId": "1FykWUbC8VFC7urFqQ3618",
+  "itunesId": null,
   "genres": [
-    "gospelrb",
-    "praise"
+    {
+      "genreName": "gospel r&b",
+      "positioning": {
+        "top": 10056,
+        "left": 694
+      },
+      "style": {
+        "color": "#958607",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/985f1fc115d4671ab2f3f15422bfbed261b62282",
+        "title": "e.g. Alexis Spight \"Imagine Me\"",
+        "trackId": "3YKEAKFs6FBjAAolCIFOsv"
+      },
+      "elementId": "item1515",
+      "href": "https://everynoise.com/engenremap-gospelrb.html"
+    },
+    {
+      "genreName": "praise",
+      "positioning": {
+        "top": 12166,
+        "left": 583
+      },
+      "style": {
+        "color": "#9e7706",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ae8788fe65bc04caca143ed80ee65d7f1ad188e1",
+        "title": "e.g. Judith Christie McAllister \"Like The Dew\"",
+        "trackId": "1cR5wh3u2mfqubVya2sjnr"
+      },
+      "elementId": "item2101",
+      "href": "https://everynoise.com/engenremap-praise.html"
+    }
   ]
 }

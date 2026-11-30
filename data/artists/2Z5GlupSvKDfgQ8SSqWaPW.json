@@ -15,9 +15,44 @@
   },
   "elementId": "item130",
   "href": "https://everynoise.com/artistprofile.html?id=2Z5GlupSvKDfgQ8SSqWaPW",
-  "id": "2Z5GlupSvKDfgQ8SSqWaPW",
+  "spotifyId": "2Z5GlupSvKDfgQ8SSqWaPW",
+  "itunesId": 21899985,
   "genres": [
-    "jazzguitar",
-    "scottishjazz"
+    {
+      "genreName": "jazz guitar",
+      "positioning": {
+        "top": 18644,
+        "left": 1009
+      },
+      "style": {
+        "color": "#52978b",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f5d819b6688ed2884408aec2b5e53ff37b75b3f4",
+        "title": "e.g. George Van Eps \"Cheek To Cheek\"",
+        "trackId": "2LVOU6LzhwTwEnwsGWEy7B"
+      },
+      "elementId": "item1105",
+      "href": "https://everynoise.com/engenremap-jazzguitar.html"
+    },
+    {
+      "genreName": "scottish jazz",
+      "positioning": {
+        "top": 18072,
+        "left": 815
+      },
+      "style": {
+        "color": "#55947e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fef35d19ca6f57c4546070efda2d854380744f38",
+        "title": "e.g. Matt Carmichael \"Cononbridge\"",
+        "trackId": "6AcH1igUiRu0wXJnCIq5qk"
+      },
+      "elementId": "item5050",
+      "href": "https://everynoise.com/engenremap-scottishjazz.html"
+    }
   ]
 }

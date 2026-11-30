@@ -15,9 +15,44 @@
   },
   "elementId": "item77",
   "href": "https://everynoise.com/artistprofile.html?id=6eas1NblWrY95XvCm0V3zC",
-  "id": "6eas1NblWrY95XvCm0V3zC",
+  "spotifyId": "6eas1NblWrY95XvCm0V3zC",
+  "itunesId": null,
   "genres": [
-    "tango",
-    "bandoneon"
+    {
+      "genreName": "tango",
+      "positioning": {
+        "top": 20397,
+        "left": 913
+      },
+      "style": {
+        "color": "#4f9551",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/43f69ec21cc16f9b59bb1af8cf8924d1c1cae537",
+        "title": "e.g. Sexteto Mayor \"Remolino\"",
+        "trackId": "48OjE2RNkrqVOLhiWcWdny"
+      },
+      "elementId": "item2067",
+      "href": "https://everynoise.com/engenremap-tango.html"
+    },
+    {
+      "genreName": "bandoneon",
+      "positioning": {
+        "top": 20222,
+        "left": 621
+      },
+      "style": {
+        "color": "#4d9a6f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5c54b4a11b9f8dce78b5bd08416efb179d8a8455",
+        "title": "e.g. Leopoldo Federico \"Responso\"",
+        "trackId": "7vBkXx83Ui48fX6G6y3h29"
+      },
+      "elementId": "item3579",
+      "href": "https://everynoise.com/engenremap-bandoneon.html"
+    }
   ]
 }

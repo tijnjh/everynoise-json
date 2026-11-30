@@ -15,10 +15,62 @@
   },
   "elementId": "item43",
   "href": "https://everynoise.com/artistprofile.html?id=3nuhBdXXO0mnjugdrDxkmt",
-  "id": "3nuhBdXXO0mnjugdrDxkmt",
+  "spotifyId": "3nuhBdXXO0mnjugdrDxkmt",
+  "itunesId": null,
   "genres": [
-    "metropopolis",
-    "norwegianpop",
-    "tronderskmusikk"
+    {
+      "genreName": "metropopolis",
+      "positioning": {
+        "top": 5410,
+        "left": 535
+      },
+      "style": {
+        "color": "#a78926",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/60c0795cc706877dc802903376c2d3a2ac370644",
+        "title": "e.g. MS MR \"Hurricane\"",
+        "trackId": "4YLrDf8qrpEfGo8Btndj08"
+      },
+      "elementId": "item147",
+      "href": "https://everynoise.com/engenremap-metropopolis.html"
+    },
+    {
+      "genreName": "norwegian pop",
+      "positioning": {
+        "top": 8802,
+        "left": 624
+      },
+      "style": {
+        "color": "#8e9112",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e786a574eb5ba9cf3cf84a88b6024d19584b55eb",
+        "title": "e.g. Sondre Justad \"Ikke som de andre\"",
+        "trackId": "3lYlbSVfxrSDE7FwO5fzzI"
+      },
+      "elementId": "item502",
+      "href": "https://everynoise.com/engenremap-norwegianpop.html"
+    },
+    {
+      "genreName": "trondersk musikk",
+      "positioning": {
+        "top": 8436,
+        "left": 604
+      },
+      "style": {
+        "color": "#9e8807",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ac5709fcace49f12caccd130248cb359c2e361a4",
+        "title": "e.g. Sie Gubba \"Fjellrypa\"",
+        "trackId": "6QuPjdfyg00PzmuyHu3NHd"
+      },
+      "elementId": "item3090",
+      "href": "https://everynoise.com/engenremap-tronderskmusikk.html"
+    }
   ]
 }

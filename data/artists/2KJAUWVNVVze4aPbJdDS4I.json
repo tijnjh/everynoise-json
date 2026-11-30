@@ -15,9 +15,44 @@
   },
   "elementId": "item32",
   "href": "https://everynoise.com/artistprofile.html?id=2KJAUWVNVVze4aPbJdDS4I",
-  "id": "2KJAUWVNVVze4aPbJdDS4I",
+  "spotifyId": "2KJAUWVNVVze4aPbJdDS4I",
+  "itunesId": null,
   "genres": [
-    "electrofox",
-    "darkpostpunk"
+    {
+      "genreName": "electrofox",
+      "positioning": {
+        "top": 2265,
+        "left": 877
+      },
+      "style": {
+        "color": "#b68662",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b0c50b6ea47305fd64f02454b0fd3158435f8666",
+        "title": "e.g. Yuksek \"Cadenza - Edit\"",
+        "trackId": "2eurAydCrpvsrW2nwaKDez"
+      },
+      "elementId": "item1661",
+      "href": "https://everynoise.com/engenremap-electrofox.html"
+    },
+    {
+      "genreName": "dark post-punk",
+      "positioning": {
+        "top": 2440,
+        "left": 408
+      },
+      "style": {
+        "color": "#c27d8a",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7ea74a9b0c5ea930936c5751114fd823af70b3fd",
+        "title": "e.g. Undertheskin \"Drown\"",
+        "trackId": "3AFKSIXELjQGDLOeNeBoDi"
+      },
+      "elementId": "item1881",
+      "href": "https://everynoise.com/engenremap-darkpostpunk.html"
+    }
   ]
 }

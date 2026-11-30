@@ -15,9 +15,44 @@
   },
   "elementId": "item60",
   "href": "https://everynoise.com/artistprofile.html?id=2dqtBtTSq5NdsycqQlKvVN",
-  "id": "2dqtBtTSq5NdsycqQlKvVN",
+  "spotifyId": "2dqtBtTSq5NdsycqQlKvVN",
+  "itunesId": null,
   "genres": [
-    "classicprogressivehouse",
-    "frankfurtelectronic"
+    {
+      "genreName": "classic progressive house",
+      "positioning": {
+        "top": 1851,
+        "left": 992
+      },
+      "style": {
+        "color": "#c36eb5",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a6f3294089899cc97242f9460aaaea669566214e",
+        "title": "e.g. Bedrock \"Beautiful Strange - ambient mix\"",
+        "trackId": "1QDtdzdsz2f0cCh4PYMJGX"
+      },
+      "elementId": "item2645",
+      "href": "https://everynoise.com/engenremap-classicprogressivehouse.html"
+    },
+    {
+      "genreName": "frankfurt electronic",
+      "positioning": {
+        "top": 789,
+        "left": 1235
+      },
+      "style": {
+        "color": "#ba8ac0",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/64b32002801401861cd2240adfb4542298a500b2",
+        "title": "e.g. Butch \"I Want You\"",
+        "trackId": "5UM6P3y6794GYNOzZvj2zh"
+      },
+      "elementId": "item2792",
+      "href": "https://everynoise.com/engenremap-frankfurtelectronic.html"
+    }
   ]
 }

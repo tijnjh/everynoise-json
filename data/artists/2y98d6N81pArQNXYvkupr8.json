@@ -15,9 +15,44 @@
   },
   "elementId": "item120",
   "href": "https://everynoise.com/artistprofile.html?id=2y98d6N81pArQNXYvkupr8",
-  "id": "2y98d6N81pArQNXYvkupr8",
+  "spotifyId": "2y98d6N81pArQNXYvkupr8",
+  "itunesId": null,
   "genres": [
-    "metropopolis",
-    "gravewave"
+    {
+      "genreName": "metropopolis",
+      "positioning": {
+        "top": 5410,
+        "left": 535
+      },
+      "style": {
+        "color": "#a78926",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/60c0795cc706877dc802903376c2d3a2ac370644",
+        "title": "e.g. MS MR \"Hurricane\"",
+        "trackId": "4YLrDf8qrpEfGo8Btndj08"
+      },
+      "elementId": "item147",
+      "href": "https://everynoise.com/engenremap-metropopolis.html"
+    },
+    {
+      "genreName": "grave wave",
+      "positioning": {
+        "top": 5085,
+        "left": 479
+      },
+      "style": {
+        "color": "#ac807e",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c2c16e4ed14bbc4e83ea2063630a5e8d88cd90f4",
+        "title": "e.g. Led Er Est \"Port Isabel\"",
+        "trackId": "3n0Yv23kbggAdVdcLnoKpv"
+      },
+      "elementId": "item1205",
+      "href": "https://everynoise.com/engenremap-gravewave.html"
+    }
   ]
 }

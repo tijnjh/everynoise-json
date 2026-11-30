@@ -15,9 +15,44 @@
   },
   "elementId": "item40",
   "href": "https://everynoise.com/artistprofile.html?id=3l63SIizPxEaOIUK9CzWOW",
-  "id": "3l63SIizPxEaOIUK9CzWOW",
+  "spotifyId": "3l63SIizPxEaOIUK9CzWOW",
+  "itunesId": null,
   "genres": [
-    "melodicgroovemetal",
-    "braziliangroovemetal"
+    {
+      "genreName": "melodic groove metal",
+      "positioning": {
+        "top": 4783,
+        "left": 183
+      },
+      "style": {
+        "color": "#ee4827",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e145be335d133181eac890e7688a4d7690997422",
+        "title": "e.g. Soilwork \"Distortion Sleep\"",
+        "trackId": "3yPQrLnNIthn4I5wQ51X26"
+      },
+      "elementId": "item2445",
+      "href": "https://everynoise.com/engenremap-melodicgroovemetal.html"
+    },
+    {
+      "genreName": "brazilian groove metal",
+      "positioning": {
+        "top": 10208,
+        "left": 312
+      },
+      "style": {
+        "color": "#e24838",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6872c1cff7bdfa31df19ff6cad7c7f0e8e28b899",
+        "title": "e.g. Sepultura \"Roots Bloody Roots\"",
+        "trackId": "6ursmCnbc9oDRGa2yHKkoZ"
+      },
+      "elementId": "item2805",
+      "href": "https://everynoise.com/engenremap-braziliangroovemetal.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item45",
   "href": "https://everynoise.com/artistprofile.html?id=6dyxkRwYuTw6ezj1tjC2rY",
-  "id": "6dyxkRwYuTw6ezj1tjC2rY",
+  "spotifyId": "6dyxkRwYuTw6ezj1tjC2rY",
+  "itunesId": null,
   "genres": [
-    "funkmetal",
-    "comicmetal"
+    {
+      "genreName": "funk metal",
+      "positioning": {
+        "top": 7273,
+        "left": 499
+      },
+      "style": {
+        "color": "#ca651d",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5a7418b48e2ce653e9f2fd5c68b74973d1ff18bf",
+        "title": "e.g. Faith No More \"Epic\"",
+        "trackId": "4ReyTz0y3TGkX48wO3Llot"
+      },
+      "elementId": "item192",
+      "href": "https://everynoise.com/engenremap-funkmetal.html"
+    },
+    {
+      "genreName": "comic metal",
+      "positioning": {
+        "top": 5951,
+        "left": 435
+      },
+      "style": {
+        "color": "#cf5e20",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/36db9dc87c5ae52f91425406b6408650c8ea2fb7",
+        "title": "e.g. Alestorm \"Drink\"",
+        "trackId": "732EU1uX5FJmF9sG2AOfNq"
+      },
+      "elementId": "item941",
+      "href": "https://everynoise.com/engenremap-comicmetal.html"
+    }
   ]
 }

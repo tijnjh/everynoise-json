@@ -15,9 +15,44 @@
   },
   "elementId": "item37",
   "href": "https://everynoise.com/artistprofile.html?id=3Nzai6Pe5noXPC8JsYtO57",
-  "id": "3Nzai6Pe5noXPC8JsYtO57",
+  "spotifyId": "3Nzai6Pe5noXPC8JsYtO57",
+  "itunesId": null,
   "genres": [
-    "jazzorgan",
-    "boogiewoogie"
+    {
+      "genreName": "jazz organ",
+      "positioning": {
+        "top": 16306,
+        "left": 870
+      },
+      "style": {
+        "color": "#778a83",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e3e38d7381670a7950b42ec17676fa392f42fd03",
+        "title": "e.g. Joey DeFrancesco \"Speak Softly Love\"",
+        "trackId": "59R3027volp4oRuROXZUji"
+      },
+      "elementId": "item3433",
+      "href": "https://everynoise.com/engenremap-jazzorgan.html"
+    },
+    {
+      "genreName": "boogie-woogie",
+      "positioning": {
+        "top": 18352,
+        "left": 1007
+      },
+      "style": {
+        "color": "#6a8b88",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f86c5a8a492a3c7d61016a3b540746fafc7e63f0",
+        "title": "e.g. Albert Ammons \"Boogie Woogie Prayer\"",
+        "trackId": "5DETB3BsCmTaxsdU2xSYEx"
+      },
+      "elementId": "item4112",
+      "href": "https://everynoise.com/engenremap-boogiewoogie.html"
+    }
   ]
 }

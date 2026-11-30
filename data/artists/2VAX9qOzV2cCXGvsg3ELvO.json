@@ -15,10 +15,62 @@
   },
   "elementId": "item116",
   "href": "https://everynoise.com/artistprofile.html?id=2VAX9qOzV2cCXGvsg3ELvO",
-  "id": "2VAX9qOzV2cCXGvsg3ELvO",
+  "spotifyId": "2VAX9qOzV2cCXGvsg3ELvO",
+  "itunesId": null,
   "genres": [
-    "ukdoommetal",
-    "psychedelicdoom",
-    "edinburghmetal"
+    {
+      "genreName": "uk doom metal",
+      "positioning": {
+        "top": 11563,
+        "left": 172
+      },
+      "style": {
+        "color": "#b26d65",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7e6c349684540bd20f9b9812a32542f7218ea904",
+        "title": "e.g. Slomatics \"Seven Echoes\"",
+        "trackId": "3wgxqqklJjngKStA5K3nls"
+      },
+      "elementId": "item1089",
+      "href": "https://everynoise.com/engenremap-ukdoommetal.html"
+    },
+    {
+      "genreName": "psychedelic doom",
+      "positioning": {
+        "top": 10990,
+        "left": 214
+      },
+      "style": {
+        "color": "#bd7366",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/536caaba0c8fa5cd530a2a82a8c7c112b4042ae4",
+        "title": "e.g. Mothership \"High Strangeness\"",
+        "trackId": "7BwH9joPpvHIVyFnghQ5h1"
+      },
+      "elementId": "item2496",
+      "href": "https://everynoise.com/engenremap-psychedelicdoom.html"
+    },
+    {
+      "genreName": "edinburgh metal",
+      "positioning": {
+        "top": 9352,
+        "left": 178
+      },
+      "style": {
+        "color": "#d5576d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9f7361b225fee282f4238294bbe2686851f7eecd",
+        "title": "e.g. Dog Tired \"Eyes of the Divine\"",
+        "trackId": "3Y8OGYaOUoI2eTst1ISLmD"
+      },
+      "elementId": "item5764",
+      "href": "https://everynoise.com/engenremap-edinburghmetal.html"
+    }
   ]
 }

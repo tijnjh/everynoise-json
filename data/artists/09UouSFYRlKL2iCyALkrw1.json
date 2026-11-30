@@ -15,9 +15,44 @@
   },
   "elementId": "item112",
   "href": "https://everynoise.com/artistprofile.html?id=09UouSFYRlKL2iCyALkrw1",
-  "id": "09UouSFYRlKL2iCyALkrw1",
+  "spotifyId": "09UouSFYRlKL2iCyALkrw1",
+  "itunesId": null,
   "genres": [
-    "nwocr",
-    "northamptonshireindie"
+    {
+      "genreName": "nwocr",
+      "positioning": {
+        "top": 5406,
+        "left": 287
+      },
+      "style": {
+        "color": "#d36911",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/02b4d5c9cfdfffb217a1b516327a12a262082987",
+        "title": "e.g. Collateral \"Mr. Big Shot\"",
+        "trackId": "6yl9wuOxl9EjF1ApxTziUe"
+      },
+      "elementId": "item3008",
+      "href": "https://everynoise.com/engenremap-nwocr.html"
+    },
+    {
+      "genreName": "northamptonshire indie",
+      "positioning": {
+        "top": 6001,
+        "left": 443
+      },
+      "style": {
+        "color": "#a98349",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/eecf3fedc26cbffede6bc8787504b71469bba49d",
+        "title": "e.g. Sarpa Salpa \"Simple Pleasures\"",
+        "trackId": "7sgDg2fLn55ACzk7vNTbzg"
+      },
+      "elementId": "item5721",
+      "href": "https://everynoise.com/engenremap-northamptonshireindie.html"
+    }
   ]
 }

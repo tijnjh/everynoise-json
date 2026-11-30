@@ -15,9 +15,44 @@
   },
   "elementId": "item45",
   "href": "https://everynoise.com/artistprofile.html?id=4GtwNNLjNvaR52aoltG2AA",
-  "id": "4GtwNNLjNvaR52aoltG2AA",
+  "spotifyId": "4GtwNNLjNvaR52aoltG2AA",
+  "itunesId": 115679850,
   "genres": [
-    "dansband",
-    "varmlandrock"
+    {
+      "genreName": "dansband",
+      "positioning": {
+        "top": 7436,
+        "left": 601
+      },
+      "style": {
+        "color": "#ae830a",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/15fd7753c19eaef4ca5706195592c7ebca0abd94",
+        "title": "e.g. Wahlströms \"Blå, blå ögon\"",
+        "trackId": "63jO09WYTrstlhTjqmKPgL"
+      },
+      "elementId": "item1289",
+      "href": "https://everynoise.com/engenremap-dansband.html"
+    },
+    {
+      "genreName": "varmland rock",
+      "positioning": {
+        "top": 7285,
+        "left": 396
+      },
+      "style": {
+        "color": "#bd7217",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9f581a6fa1eef5059b65b72dd72a2401437fc044",
+        "title": "e.g. Sven-Ingvars \"Två mörka ögon\"",
+        "trackId": "2hbEANVMzwrOparPvTy8iW"
+      },
+      "elementId": "item3604",
+      "href": "https://everynoise.com/engenremap-varmlandrock.html"
+    }
   ]
 }

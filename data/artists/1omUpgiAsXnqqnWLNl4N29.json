@@ -15,9 +15,44 @@
   },
   "elementId": "item103",
   "href": "https://everynoise.com/artistprofile.html?id=1omUpgiAsXnqqnWLNl4N29",
-  "id": "1omUpgiAsXnqqnWLNl4N29",
+  "spotifyId": "1omUpgiAsXnqqnWLNl4N29",
+  "itunesId": null,
   "genres": [
-    "classicfinnishpop",
-    "humppa"
+    {
+      "genreName": "classic finnish pop",
+      "positioning": {
+        "top": 14439,
+        "left": 716
+      },
+      "style": {
+        "color": "#7a8f06",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6064684d529e353c7080a6c398b7a0ea7d47f1ba",
+        "title": "e.g. Lea Laven \"Ei oo, ei tuu\"",
+        "trackId": "2rnQKCqbOgTTNaLKLtml5x"
+      },
+      "elementId": "item2164",
+      "href": "https://everynoise.com/engenremap-classicfinnishpop.html"
+    },
+    {
+      "genreName": "humppa",
+      "positioning": {
+        "top": 13022,
+        "left": 864
+      },
+      "style": {
+        "color": "#8f8005",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2a46ea2607320ea2c56a655d438e8ace8d0bf3bd",
+        "title": "e.g. Eija Sinikka \"Ihan neekeri\"",
+        "trackId": "31xQZ1JVJtO5RkY78D56PB"
+      },
+      "elementId": "item4405",
+      "href": "https://everynoise.com/engenremap-humppa.html"
+    }
   ]
 }

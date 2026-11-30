@@ -15,9 +15,44 @@
   },
   "elementId": "item4",
   "href": "https://everynoise.com/artistprofile.html?id=0Xi59sEw38vRvwleSAVqoo",
-  "id": "0Xi59sEw38vRvwleSAVqoo",
+  "spotifyId": "0Xi59sEw38vRvwleSAVqoo",
+  "itunesId": 208369,
   "genres": [
-    "nashvillesound",
-    "cowboywestern"
+    {
+      "genreName": "nashville sound",
+      "positioning": {
+        "top": 16394,
+        "left": 774
+      },
+      "style": {
+        "color": "#609417",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e02121c18cea7884d32fc8e9c63b1ff163054ad8",
+        "title": "e.g. Ferlin Husky \"Wings Of A Dove\"",
+        "trackId": "7HnhPu7mOMIpouuosKBdg6"
+      },
+      "elementId": "item713",
+      "href": "https://everynoise.com/engenremap-nashvillesound.html"
+    },
+    {
+      "genreName": "cowboy western",
+      "positioning": {
+        "top": 17241,
+        "left": 860
+      },
+      "style": {
+        "color": "#5c8f0f",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d6049c0a06d4853a6c7c863c0a10d5d7c1ce8598",
+        "title": "e.g. Tex Ritter \"Rye Whiskey\"",
+        "trackId": "6qLqK9ThIBanu5f9ZrNAce"
+      },
+      "elementId": "item1697",
+      "href": "https://everynoise.com/engenremap-cowboywestern.html"
+    }
   ]
 }

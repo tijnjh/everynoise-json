@@ -15,10 +15,62 @@
   },
   "elementId": "item71",
   "href": "https://everynoise.com/artistprofile.html?id=5psccYjSTbvey4GWul62EB",
-  "id": "5psccYjSTbvey4GWul62EB",
+  "spotifyId": "5psccYjSTbvey4GWul62EB",
+  "itunesId": null,
   "genres": [
-    "electra",
-    "swedishelectronic",
-    "swedishtechno"
+    {
+      "genreName": "electra",
+      "positioning": {
+        "top": 5202,
+        "left": 885
+      },
+      "style": {
+        "color": "#999192",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3094334e7322da567442f5e3e4a42c360a18eb8b",
+        "title": "e.g. Laurel Halo \"Atlas\"",
+        "trackId": "2fRj10zHMEuzwNCGOirFmb"
+      },
+      "elementId": "item628",
+      "href": "https://everynoise.com/engenremap-electra.html"
+    },
+    {
+      "genreName": "swedish electronic",
+      "positioning": {
+        "top": 1306,
+        "left": 1191
+      },
+      "style": {
+        "color": "#b28fc5",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e8fd3bb7b7ab677483a945e148989cdfb5829e65",
+        "title": "e.g. Axel Boman \"Hello\"",
+        "trackId": "73z0nxgDAKFdbjtOOPzRf8"
+      },
+      "elementId": "item2859",
+      "href": "https://everynoise.com/engenremap-swedishelectronic.html"
+    },
+    {
+      "genreName": "swedish techno",
+      "positioning": {
+        "top": 1208,
+        "left": 1209
+      },
+      "style": {
+        "color": "#b58fce",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/db45843c890d30b1a3952422f17a2b9c30db2907",
+        "title": "e.g. Evigt Mörker \"Högre\"",
+        "trackId": "5crYdphAyKR16HS1xWQmTa"
+      },
+      "elementId": "item4122",
+      "href": "https://everynoise.com/engenremap-swedishtechno.html"
+    }
   ]
 }

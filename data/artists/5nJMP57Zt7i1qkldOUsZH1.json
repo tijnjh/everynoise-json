@@ -15,9 +15,44 @@
   },
   "elementId": "item123",
   "href": "https://everynoise.com/artistprofile.html?id=5nJMP57Zt7i1qkldOUsZH1",
-  "id": "5nJMP57Zt7i1qkldOUsZH1",
+  "spotifyId": "5nJMP57Zt7i1qkldOUsZH1",
+  "itunesId": null,
   "genres": [
-    "swedishmetal",
-    "blackthrash"
+    {
+      "genreName": "swedish metal",
+      "positioning": {
+        "top": 7891,
+        "left": 156
+      },
+      "style": {
+        "color": "#d9515e",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b50626139688fb2d89577134403b88f96607c41d",
+        "title": "e.g. Necrophobic \"Black Moon Rising\"",
+        "trackId": "07joZaONeftWMUyrXi7F7a"
+      },
+      "elementId": "item731",
+      "href": "https://everynoise.com/engenremap-swedishmetal.html"
+    },
+    {
+      "genreName": "black thrash",
+      "positioning": {
+        "top": 10018,
+        "left": 129
+      },
+      "style": {
+        "color": "#e43773",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2efe88664fd76358e3bc43e051fdd7a103135c56",
+        "title": "e.g. Deathhammer \"Warriors of Evil\"",
+        "trackId": "6jwaOZS3PhZk4SNxII4Uof"
+      },
+      "elementId": "item2650",
+      "href": "https://everynoise.com/engenremap-blackthrash.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item5",
   "href": "https://everynoise.com/artistprofile.html?id=7bPs6jf983f0bjRAt1yxDM",
-  "id": "7bPs6jf983f0bjRAt1yxDM",
+  "spotifyId": "7bPs6jf983f0bjRAt1yxDM",
+  "itunesId": 67896299,
   "genres": [
-    "indiefolk",
-    "indiequebecois"
+    {
+      "genreName": "indie folk",
+      "positioning": {
+        "top": 14512,
+        "left": 593
+      },
+      "style": {
+        "color": "#689921",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3d04dae43ab370eb9042255a155e7a84381a3f8a",
+        "title": "e.g. Gregory Alan Isakov \"Big Black Car\"",
+        "trackId": "3Kj2EWpIBnvETsYq4cq0IH"
+      },
+      "elementId": "item149",
+      "href": "https://everynoise.com/engenremap-indiefolk.html"
+    },
+    {
+      "genreName": "indie quebecois",
+      "positioning": {
+        "top": 11381,
+        "left": 593
+      },
+      "style": {
+        "color": "#858f26",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/14088ae72905a6910814ede2f9c36ccfb6574d7c",
+        "title": "e.g. Philippe B \"Explosion\"",
+        "trackId": "0JKO9jlTWf5yzIMSyiS78i"
+      },
+      "elementId": "item994",
+      "href": "https://everynoise.com/engenremap-indiequebecois.html"
+    }
   ]
 }

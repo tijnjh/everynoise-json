@@ -15,9 +15,44 @@
   },
   "elementId": "item29",
   "href": "https://everynoise.com/artistprofile.html?id=7IQKf4nl8Q9DLA1g14yKiO",
-  "id": "7IQKf4nl8Q9DLA1g14yKiO",
+  "spotifyId": "7IQKf4nl8Q9DLA1g14yKiO",
+  "itunesId": null,
   "genres": [
-    "reggaemexicano",
-    "musicaindigenamexicana"
+    {
+      "genreName": "reggae mexicano",
+      "positioning": {
+        "top": 5162,
+        "left": 1062
+      },
+      "style": {
+        "color": "#a78c1e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c18b8b7ebf2faceba6d0fe345100e88edf00a41f",
+        "title": "e.g. Rastrillos \"La Musica\"",
+        "trackId": "1UWRoVKwatWvKCMFfn6Z6P"
+      },
+      "elementId": "item4141",
+      "href": "https://everynoise.com/engenremap-reggaemexicano.html"
+    },
+    {
+      "genreName": "musica indigena mexicana",
+      "positioning": {
+        "top": 13161,
+        "left": 1015
+      },
+      "style": {
+        "color": "#819628",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fd8a69e2af53f4c33423499d49a54351a2d920e3",
+        "title": "e.g. Los Folkloristas \"Danza de los Viejitos (Danza)\"",
+        "trackId": "6Mck8kESmnb4bh6anpqGSp"
+      },
+      "elementId": "item4411",
+      "href": "https://everynoise.com/engenremap-musicaindigenamexicana.html"
+    }
   ]
 }

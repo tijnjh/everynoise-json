@@ -15,10 +15,62 @@
   },
   "elementId": "item1",
   "href": "https://everynoise.com/artistprofile.html?id=6PUZZX4GCzeFS0GaDWxVwz",
-  "id": "6PUZZX4GCzeFS0GaDWxVwz",
+  "spotifyId": "6PUZZX4GCzeFS0GaDWxVwz",
+  "itunesId": 335438840,
   "genres": [
-    "rif",
-    "nasheed",
-    "sholawat"
+    {
+      "genreName": "rif",
+      "positioning": {
+        "top": 6029,
+        "left": 856
+      },
+      "style": {
+        "color": "#c07707",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/22f9d4cf56ca21f27fc3576b2667828b5eb3bd0f",
+        "title": "e.g. Hamid Oussama \"Jit Jit Ayamas\"",
+        "trackId": "5X0RVEZhD14KhBvnvs0LNZ"
+      },
+      "elementId": "item902",
+      "href": "https://everynoise.com/engenremap-rif.html"
+    },
+    {
+      "genreName": "nasheed",
+      "positioning": {
+        "top": 15809,
+        "left": 686
+      },
+      "style": {
+        "color": "#6f9409",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c31001da908ea49efc11fc625b6dd74267fd4029",
+        "title": "e.g. Nazeel Azami \"Ya Ummi\"",
+        "trackId": "151v4JOYgaXbszMMMb1yCh"
+      },
+      "elementId": "item1029",
+      "href": "https://everynoise.com/engenremap-nasheed.html"
+    },
+    {
+      "genreName": "sholawat",
+      "positioning": {
+        "top": 10701,
+        "left": 683
+      },
+      "style": {
+        "color": "#879a0a",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fa3cce502d3ada3b3a6dec343b34e3d577485820",
+        "title": "e.g. Wafiq Azizah \"Deen Assalam\"",
+        "trackId": "6JM3gAMxaNiWp24A94j4Rn"
+      },
+      "elementId": "item1233",
+      "href": "https://everynoise.com/engenremap-sholawat.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item71",
   "href": "https://everynoise.com/artistprofile.html?id=2fNGnQQYcumc2TuIcpzT5R",
-  "id": "2fNGnQQYcumc2TuIcpzT5R",
+  "spotifyId": "2fNGnQQYcumc2TuIcpzT5R",
+  "itunesId": null,
   "genres": [
-    "turbofolk",
-    "montenegrinpop"
+    {
+      "genreName": "turbo folk",
+      "positioning": {
+        "top": 6531,
+        "left": 751
+      },
+      "style": {
+        "color": "#bb7d02",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/86949af4e9d5b2b9118a487eb576b3bbcd66db90",
+        "title": "e.g. Mia Borisavljevic \"Lepota Balkanska\"",
+        "trackId": "6kkoCrUlNYqDcHzHiHUR1w"
+      },
+      "elementId": "item459",
+      "href": "https://everynoise.com/engenremap-turbofolk.html"
+    },
+    {
+      "genreName": "montenegrin pop",
+      "positioning": {
+        "top": 6421,
+        "left": 806
+      },
+      "style": {
+        "color": "#b77c09",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ee788cc39caf1cffa785cf75a266e6a8f9a35506",
+        "title": "e.g. Goga Sekulić \"Tvoje Oci\"",
+        "trackId": "4XN2SootqwgC9WbtZeLczn"
+      },
+      "elementId": "item3440",
+      "href": "https://everynoise.com/engenremap-montenegrinpop.html"
+    }
   ]
 }

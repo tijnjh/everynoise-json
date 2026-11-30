@@ -15,10 +15,62 @@
   },
   "elementId": "item108",
   "href": "https://everynoise.com/artistprofile.html?id=1tqhsYv8yBBdwANFNzHtcr",
-  "id": "1tqhsYv8yBBdwANFNzHtcr",
+  "spotifyId": "1tqhsYv8yBBdwANFNzHtcr",
+  "itunesId": null,
   "genres": [
-    "poprap",
-    "indiepoprap",
-    "comedyrap"
+    {
+      "genreName": "pop rap",
+      "positioning": {
+        "top": 5285,
+        "left": 1043
+      },
+      "style": {
+        "color": "#ac8803",
+        "fontSize": "128%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d34545f442d5a3861c61afd164d7927b00c06531",
+        "title": "e.g. Soulja Boy \"Kiss Me Thru The Phone\"",
+        "trackId": "2q4rjDy9WhaN3o9MvDbO21"
+      },
+      "elementId": "item9",
+      "href": "https://everynoise.com/engenremap-poprap.html"
+    },
+    {
+      "genreName": "indie pop rap",
+      "positioning": {
+        "top": 6955,
+        "left": 990
+      },
+      "style": {
+        "color": "#a88a05",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7978d938e16b0508bc2cdf6d591784a3dea18569",
+        "title": "e.g. Huey Mack \"Call Me When You're Lonely\"",
+        "trackId": "1GjFzQNsLzYUoGYjUMon0L"
+      },
+      "elementId": "item372",
+      "href": "https://everynoise.com/engenremap-indiepoprap.html"
+    },
+    {
+      "genreName": "comedy rap",
+      "positioning": {
+        "top": 7228,
+        "left": 1135
+      },
+      "style": {
+        "color": "#9a7b0c",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f81d737dc34409653a189478eedc09138b0a62e8",
+        "title": "e.g. Jon Lajoie \"Everyday Normal Guy 2\"",
+        "trackId": "2hhFpD32iXUd4GaCu6T4wn"
+      },
+      "elementId": "item1617",
+      "href": "https://everynoise.com/engenremap-comedyrap.html"
+    }
   ]
 }

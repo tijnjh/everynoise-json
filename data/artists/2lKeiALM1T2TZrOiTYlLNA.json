@@ -15,9 +15,44 @@
   },
   "elementId": "item92",
   "href": "https://everynoise.com/artistprofile.html?id=2lKeiALM1T2TZrOiTYlLNA",
-  "id": "2lKeiALM1T2TZrOiTYlLNA",
+  "spotifyId": "2lKeiALM1T2TZrOiTYlLNA",
+  "itunesId": null,
   "genres": [
-    "ukpop",
-    "indieanthemfolk"
+    {
+      "genreName": "uk pop",
+      "positioning": {
+        "top": 8311,
+        "left": 760
+      },
+      "style": {
+        "color": "#989104",
+        "fontSize": "119%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/28f56f19466d4fd09f4e791e0f40bd694c5c6cf9",
+        "title": "e.g. Griff \"Vertigo\"",
+        "trackId": "7KQejvX8GC4qMjB8vWSp2p"
+      },
+      "elementId": "item33",
+      "href": "https://everynoise.com/engenremap-ukpop.html"
+    },
+    {
+      "genreName": "indie anthem-folk",
+      "positioning": {
+        "top": 13626,
+        "left": 542
+      },
+      "style": {
+        "color": "#6d9b12",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e8fa13df443d5d8dcbcef790ad22aa4be99c54fe",
+        "title": "e.g. Harrison Storm \"Be Slow\"",
+        "trackId": "3j2SaDGyzZhiifh5g5tmNw"
+      },
+      "elementId": "item348",
+      "href": "https://everynoise.com/engenremap-indieanthemfolk.html"
+    }
   ]
 }

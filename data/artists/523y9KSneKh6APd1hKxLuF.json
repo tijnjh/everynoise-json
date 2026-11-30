@@ -15,9 +15,44 @@
   },
   "elementId": "item2",
   "href": "https://everynoise.com/artistprofile.html?id=523y9KSneKh6APd1hKxLuF",
-  "id": "523y9KSneKh6APd1hKxLuF",
+  "spotifyId": "523y9KSneKh6APd1hKxLuF",
+  "itunesId": 1400676576,
   "genres": [
-    "southafricanhouse",
-    "bolobeduhouse"
+    {
+      "genreName": "south african house",
+      "positioning": {
+        "top": 1416,
+        "left": 1242
+      },
+      "style": {
+        "color": "#a39474",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e121527bcf05ca7c6cb60f8c8cff8ec20d4d211f",
+        "title": "e.g. House Victimz \"Amen for 8 years prayer\"",
+        "trackId": "0ftA73FDoU70sss4OWaK5c"
+      },
+      "elementId": "item1517",
+      "href": "https://everynoise.com/engenremap-southafricanhouse.html"
+    },
+    {
+      "genreName": "bolobedu house",
+      "positioning": {
+        "top": 2425,
+        "left": 1194
+      },
+      "style": {
+        "color": "#a89513",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ca7c5e575f45d8308925a79fee6736ea40245427",
+        "title": "e.g. Prince Benza \"Ngwago (feat. Makhadzi)\"",
+        "trackId": "2FywjOMtbUrrJNRapZIoUe"
+      },
+      "elementId": "item2565",
+      "href": "https://everynoise.com/engenremap-bolobeduhouse.html"
+    }
   ]
 }

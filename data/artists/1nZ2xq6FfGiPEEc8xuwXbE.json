@@ -15,9 +15,44 @@
   },
   "elementId": "item52",
   "href": "https://everynoise.com/artistprofile.html?id=1nZ2xq6FfGiPEEc8xuwXbE",
-  "id": "1nZ2xq6FfGiPEEc8xuwXbE",
+  "spotifyId": "1nZ2xq6FfGiPEEc8xuwXbE",
+  "itunesId": null,
   "genres": [
-    "germanopera",
-    "austriancontemporaryclassical"
+    {
+      "genreName": "german opera",
+      "positioning": {
+        "top": 22098,
+        "left": 283
+      },
+      "style": {
+        "color": "#318f3d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4656b90ee64b65d6375d82200a2450a380a97222",
+        "title": "e.g. Leo Fall \"Der fidele Bauer: Jeder tragt sein Pinkerl\"",
+        "trackId": "3TwSjtSotoaftrCCqUUOaq"
+      },
+      "elementId": "item3379",
+      "href": "https://everynoise.com/engenremap-germanopera.html"
+    },
+    {
+      "genreName": "austrian contemporary classical",
+      "positioning": {
+        "top": 20176,
+        "left": 386
+      },
+      "style": {
+        "color": "#2e8962",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5a1060c2cc3803260b8c86feffcb29453b07b169",
+        "title": "e.g. Beat Furrer \"Enigma (Excerpts): No. 6, —\"",
+        "trackId": "1JJJGhPCemJzMO5x3skMBs"
+      },
+      "elementId": "item6211",
+      "href": "https://everynoise.com/engenremap-austriancontemporaryclassical.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item18",
   "href": "https://everynoise.com/artistprofile.html?id=3DqQ0Gng5Pxo82woR7aclV",
-  "id": "3DqQ0Gng5Pxo82woR7aclV",
+  "spotifyId": "3DqQ0Gng5Pxo82woR7aclV",
+  "itunesId": null,
   "genres": [
-    "psalmen",
-    "hengellisetlaulut"
+    {
+      "genreName": "psalmen",
+      "positioning": {
+        "top": 20894,
+        "left": 118
+      },
+      "style": {
+        "color": "#3098a2",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/61113cf5911d6a2d26bd069f1e177b3d373438b9",
+        "title": "e.g. 4e Rijssense Mannenzang \"Eens als de bazuinen klinken\"",
+        "trackId": "7ISYa9lfBdjpFRnpxgGN2k"
+      },
+      "elementId": "item3773",
+      "href": "https://everynoise.com/engenremap-psalmen.html"
+    },
+    {
+      "genreName": "hengelliset laulut",
+      "positioning": {
+        "top": 21559,
+        "left": 187
+      },
+      "style": {
+        "color": "#26a562",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e14564b62471257164bbaa1c8111871f8b1b07e5",
+        "title": "e.g. Anna-Mari Linna \"Siionin laulu 244: Niin monta kysymystä\"",
+        "trackId": "6l3FkTnnG1CXxC6YpG2Dye"
+      },
+      "elementId": "item4288",
+      "href": "https://everynoise.com/engenremap-hengellisetlaulut.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item90",
   "href": "https://everynoise.com/artistprofile.html?id=0bOobuL7VGpBU8Rl4gi2g1",
-  "id": "0bOobuL7VGpBU8Rl4gi2g1",
+  "spotifyId": "0bOobuL7VGpBU8Rl4gi2g1",
+  "itunesId": null,
   "genres": [
-    "raptunisien",
-    "tunisianpop"
+    {
+      "genreName": "rap tunisien",
+      "positioning": {
+        "top": 10432,
+        "left": 1055
+      },
+      "style": {
+        "color": "#999107",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/be9a7c9fa84cef887b8fea47ca77359c87495c89",
+        "title": "e.g. Ta9chira \"7amra ka7la\"",
+        "trackId": "7LlTfu1SyKqU1I4Zwscvo1"
+      },
+      "elementId": "item1727",
+      "href": "https://everynoise.com/engenremap-raptunisien.html"
+    },
+    {
+      "genreName": "tunisian pop",
+      "positioning": {
+        "top": 8037,
+        "left": 793
+      },
+      "style": {
+        "color": "#af7e08",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fc6cf3af052c60a113f4ca3cad1e0cf1cde1d239",
+        "title": "e.g. Cheb Bachir \"Sabeba - الصبابة\"",
+        "trackId": "39BsyJeLe68OfBaNHtJBWT"
+      },
+      "elementId": "item3012",
+      "href": "https://everynoise.com/engenremap-tunisianpop.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item49",
   "href": "https://everynoise.com/artistprofile.html?id=3jY4iYgecDJ4k9stowXNDC",
-  "id": "3jY4iYgecDJ4k9stowXNDC",
+  "spotifyId": "3jY4iYgecDJ4k9stowXNDC",
+  "itunesId": 402168285,
   "genres": [
-    "sambarock",
-    "rapbaixadafluminense"
+    {
+      "genreName": "samba-rock",
+      "positioning": {
+        "top": 11105,
+        "left": 905
+      },
+      "style": {
+        "color": "#a77d0d",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/842a23b5895863ebbda54ed7dfc9394bd9a82633",
+        "title": "e.g. Trio Mocoto \"Não Adianta\"",
+        "trackId": "7rud54XCjLv3AQbaUAtxU1"
+      },
+      "elementId": "item1644",
+      "href": "https://everynoise.com/engenremap-sambarock.html"
+    },
+    {
+      "genreName": "rap baixada fluminense",
+      "positioning": {
+        "top": 12191,
+        "left": 998
+      },
+      "style": {
+        "color": "#908e15",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a29192fae3adc6c06a16d95193ef87158a99049d",
+        "title": "e.g. BIN \"Saturno\"",
+        "trackId": "68cPbG7hJnwDW9nPX1uQcX"
+      },
+      "elementId": "item2084",
+      "href": "https://everynoise.com/engenremap-rapbaixadafluminense.html"
+    }
   ]
 }

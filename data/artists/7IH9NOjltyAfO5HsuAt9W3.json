@@ -15,9 +15,44 @@
   },
   "elementId": "item11",
   "href": "https://everynoise.com/artistprofile.html?id=7IH9NOjltyAfO5HsuAt9W3",
-  "id": "7IH9NOjltyAfO5HsuAt9W3",
+  "spotifyId": "7IH9NOjltyAfO5HsuAt9W3",
+  "itunesId": null,
   "genres": [
-    "boleromexicano",
-    "guitarramexicana"
+    {
+      "genreName": "bolero mexicano",
+      "positioning": {
+        "top": 18381,
+        "left": 864
+      },
+      "style": {
+        "color": "#5a960c",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ab48c386318dd2651fe38a11e040e3f92b4fd885",
+        "title": "e.g. Los Fantasmas \"Pagina Blanca\"",
+        "trackId": "4QDMOJChtxXm5yjNTOgtxO"
+      },
+      "elementId": "item967",
+      "href": "https://everynoise.com/engenremap-boleromexicano.html"
+    },
+    {
+      "genreName": "guitarra mexicana",
+      "positioning": {
+        "top": 16406,
+        "left": 1099
+      },
+      "style": {
+        "color": "#31aeb5",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/31bdc9f8e974d8ed6ef4e27b98a7266c82138835",
+        "title": "e.g. Ramon Dona-Dio \"Guadalajara\"",
+        "trackId": "57dWY6ZFcJ0WMnrPKehhj8"
+      },
+      "elementId": "item2622",
+      "href": "https://everynoise.com/engenremap-guitarramexicana.html"
+    }
   ]
 }

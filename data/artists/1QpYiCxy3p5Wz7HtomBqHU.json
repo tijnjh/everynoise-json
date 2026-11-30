@@ -15,9 +15,44 @@
   },
   "elementId": "item140",
   "href": "https://everynoise.com/artistprofile.html?id=1QpYiCxy3p5Wz7HtomBqHU",
-  "id": "1QpYiCxy3p5Wz7HtomBqHU",
+  "spotifyId": "1QpYiCxy3p5Wz7HtomBqHU",
+  "itunesId": null,
   "genres": [
-    "metalcore",
-    "germanposthardcore"
+    {
+      "genreName": "metalcore",
+      "positioning": {
+        "top": 5143,
+        "left": 207
+      },
+      "style": {
+        "color": "#e65121",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8e092b34292c9e65ebb185de3e118d15bfd39093",
+        "title": "e.g. Kingdom Of Giants \"Wasted Space\"",
+        "trackId": "2swqb0ij8Xpksi4A7tqE6i"
+      },
+      "elementId": "item172",
+      "href": "https://everynoise.com/engenremap-metalcore.html"
+    },
+    {
+      "genreName": "german post-hardcore",
+      "positioning": {
+        "top": 4354,
+        "left": 232
+      },
+      "style": {
+        "color": "#d46222",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/56e4f72526daba402b0ddee429b0840d71fadeed",
+        "title": "e.g. Annisokay \"STFU\"",
+        "trackId": "0X6WHH6WvXFTMmwWrsFeob"
+      },
+      "elementId": "item2690",
+      "href": "https://everynoise.com/engenremap-germanposthardcore.html"
+    }
   ]
 }

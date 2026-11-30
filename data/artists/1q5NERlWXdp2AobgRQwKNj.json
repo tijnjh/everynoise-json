@@ -15,9 +15,44 @@
   },
   "elementId": "item152",
   "href": "https://everynoise.com/artistprofile.html?id=1q5NERlWXdp2AobgRQwKNj",
-  "id": "1q5NERlWXdp2AobgRQwKNj",
+  "spotifyId": "1q5NERlWXdp2AobgRQwKNj",
+  "itunesId": 258445747,
   "genres": [
-    "nederpop",
-    "indorock"
+    {
+      "genreName": "nederpop",
+      "positioning": {
+        "top": 12338,
+        "left": 615
+      },
+      "style": {
+        "color": "#868713",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/25242b870979fd70243b80448294fc4b5f85b5fe",
+        "title": "e.g. Earth & Fire \"Weekend\"",
+        "trackId": "5COEZEGmgolCyrMZPvWviH"
+      },
+      "elementId": "item1188",
+      "href": "https://everynoise.com/engenremap-nederpop.html"
+    },
+    {
+      "genreName": "indorock",
+      "positioning": {
+        "top": 11230,
+        "left": 708
+      },
+      "style": {
+        "color": "#998941",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1482473c200c05adbd84cfa86d530df6d7ac5f1f",
+        "title": "e.g. Ricky & The Rhythm Strings \"How's My Ex Treating You\"",
+        "trackId": "00ijN0m75CWN2IwHpI2C5w"
+      },
+      "elementId": "item4150",
+      "href": "https://everynoise.com/engenremap-indorock.html"
+    }
   ]
 }

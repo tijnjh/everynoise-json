@@ -15,9 +15,44 @@
   },
   "elementId": "item27",
   "href": "https://everynoise.com/artistprofile.html?id=2KzeDWrE00WnczjeC0wiUo",
-  "id": "2KzeDWrE00WnczjeC0wiUo",
+  "spotifyId": "2KzeDWrE00WnczjeC0wiUo",
+  "itunesId": null,
   "genres": [
-    "deathrash",
-    "blackdeath"
+    {
+      "genreName": "deathrash",
+      "positioning": {
+        "top": 9512,
+        "left": 205
+      },
+      "style": {
+        "color": "#ea3e54",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/993c1c4134727fed2ce73a4cbdde6efec37b91ae",
+        "title": "e.g. Demolition Hammer \"Infectious Hospital Waste\"",
+        "trackId": "1JtlCg0HnOiwTlIEVoHk62"
+      },
+      "elementId": "item2393",
+      "href": "https://everynoise.com/engenremap-deathrash.html"
+    },
+    {
+      "genreName": "black death",
+      "positioning": {
+        "top": 11748,
+        "left": 87
+      },
+      "style": {
+        "color": "#dc3587",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/23f03e8f4f148ee74448770e24335b3b1d21dd45",
+        "title": "e.g. Diocletian \"Wretched Sons\"",
+        "trackId": "1rbPdy3TmvQYHEtqZKDGHZ"
+      },
+      "elementId": "item4651",
+      "href": "https://everynoise.com/engenremap-blackdeath.html"
+    }
   ]
 }

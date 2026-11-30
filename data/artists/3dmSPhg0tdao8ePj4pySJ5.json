@@ -15,10 +15,62 @@
   },
   "elementId": "item113",
   "href": "https://everynoise.com/artistprofile.html?id=3dmSPhg0tdao8ePj4pySJ5",
-  "id": "3dmSPhg0tdao8ePj4pySJ5",
+  "spotifyId": "3dmSPhg0tdao8ePj4pySJ5",
+  "itunesId": null,
   "genres": [
-    "chamberpop",
-    "melancholia",
-    "nottinghamindie"
+    {
+      "genreName": "chamber pop",
+      "positioning": {
+        "top": 13108,
+        "left": 473
+      },
+      "style": {
+        "color": "#7e8e39",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/59a07330c2c27ce938c105a5f72a8460825f3663",
+        "title": "e.g. Fleet Foxes \"White Winter Hymnal\"",
+        "trackId": "4XTuSMs47SIg35KxhNIUGe"
+      },
+      "elementId": "item160",
+      "href": "https://everynoise.com/engenremap-chamberpop.html"
+    },
+    {
+      "genreName": "melancholia",
+      "positioning": {
+        "top": 13589,
+        "left": 469
+      },
+      "style": {
+        "color": "#729133",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/48a0c49f1b9535c993aa10f214ebff14a3ceaef9",
+        "title": "e.g. Low \"Lullaby\"",
+        "trackId": "1De66xUavye2fNqhCwtgyo"
+      },
+      "elementId": "item211",
+      "href": "https://everynoise.com/engenremap-melancholia.html"
+    },
+    {
+      "genreName": "nottingham indie",
+      "positioning": {
+        "top": 10724,
+        "left": 458
+      },
+      "style": {
+        "color": "#968739",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/94f932f8508f34d6b7f43f552d84f49a74898a24",
+        "title": "e.g. Do Nothing \"Handshakes\"",
+        "trackId": "25lJGQuHWeFhYt7ffpF2xz"
+      },
+      "elementId": "item1924",
+      "href": "https://everynoise.com/engenremap-nottinghamindie.html"
+    }
   ]
 }

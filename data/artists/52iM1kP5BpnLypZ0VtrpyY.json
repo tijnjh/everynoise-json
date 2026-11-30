@@ -15,10 +15,62 @@
   },
   "elementId": "item109",
   "href": "https://everynoise.com/artistprofile.html?id=52iM1kP5BpnLypZ0VtrpyY",
-  "id": "52iM1kP5BpnLypZ0VtrpyY",
+  "spotifyId": "52iM1kP5BpnLypZ0VtrpyY",
+  "itunesId": 1198538282,
   "genres": [
-    "afrobeats",
-    "ghanaianpop",
-    "ghanaianhiphop"
+    {
+      "genreName": "afrobeats",
+      "positioning": {
+        "top": 8601,
+        "left": 1066
+      },
+      "style": {
+        "color": "#b88806",
+        "fontSize": "112%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d9b97825d2fd155ef58cc5d3693b6e3b09ca8b42",
+        "title": "e.g. Ice Prince \"KOLO (feat. Oxlade)\"",
+        "trackId": "1UM3RVanAaakxcx9GkfNTL"
+      },
+      "elementId": "item105",
+      "href": "https://everynoise.com/engenremap-afrobeats.html"
+    },
+    {
+      "genreName": "ghanaian pop",
+      "positioning": {
+        "top": 8527,
+        "left": 1114
+      },
+      "style": {
+        "color": "#ad8d09",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f6feaca4a559c1f3995a24fbf32dba5744fc02b8",
+        "title": "e.g. Tulenkey \"Kom\"",
+        "trackId": "5cnW4vF3zPUfNGNR2dzDVf"
+      },
+      "elementId": "item1142",
+      "href": "https://everynoise.com/engenremap-ghanaianpop.html"
+    },
+    {
+      "genreName": "ghanaian hip hop",
+      "positioning": {
+        "top": 8201,
+        "left": 1123
+      },
+      "style": {
+        "color": "#b48705",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/80f6f4e351b706ecf4abe8e4f2633b59f85e22a7",
+        "title": "e.g. B4bonah \"Gbɛnzɛ\"",
+        "trackId": "3NUuC18u7pSnEnh3kTORwI"
+      },
+      "elementId": "item1246",
+      "href": "https://everynoise.com/engenremap-ghanaianhiphop.html"
+    }
   ]
 }

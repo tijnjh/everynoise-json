@@ -15,9 +15,44 @@
   },
   "elementId": "item129",
   "href": "https://everynoise.com/artistprofile.html?id=4CtYeaOw7yGHOKMcVJxubz",
-  "id": "4CtYeaOw7yGHOKMcVJxubz",
+  "spotifyId": "4CtYeaOw7yGHOKMcVJxubz",
+  "itunesId": null,
   "genres": [
-    "italianbaroque",
-    "englishbaroque"
+    {
+      "genreName": "italian baroque",
+      "positioning": {
+        "top": 20251,
+        "left": 400
+      },
+      "style": {
+        "color": "#29a65e",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/dc4786132d38af1c50df671ccce3ce440927f764",
+        "title": "e.g. Dario Castello \"Castello : Sonata IV\"",
+        "trackId": "5hZwlXh2bsIJHMGjdFGM7V"
+      },
+      "elementId": "item1094",
+      "href": "https://everynoise.com/engenremap-italianbaroque.html"
+    },
+    {
+      "genreName": "english baroque",
+      "positioning": {
+        "top": 20727,
+        "left": 402
+      },
+      "style": {
+        "color": "#29a15d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d4e9d7b0ea401dba6e0c9a5d908ebb8a63d75dd0",
+        "title": "e.g. Matthew Locke \"Fantasy For 2 Trebles And Bass (From \"The Broken Consort\")\"",
+        "trackId": "2RoSHqaRXA1wIhaB6JiNCw"
+      },
+      "elementId": "item1874",
+      "href": "https://everynoise.com/engenremap-englishbaroque.html"
+    }
   ]
 }

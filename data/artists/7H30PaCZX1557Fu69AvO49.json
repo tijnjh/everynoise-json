@@ -15,9 +15,44 @@
   },
   "elementId": "item23",
   "href": "https://everynoise.com/artistprofile.html?id=7H30PaCZX1557Fu69AvO49",
-  "id": "7H30PaCZX1557Fu69AvO49",
+  "spotifyId": "7H30PaCZX1557Fu69AvO49",
+  "itunesId": 1355087183,
   "genres": [
-    "braziliangroovemetal",
-    "metalcatarinense"
+    {
+      "genreName": "brazilian groove metal",
+      "positioning": {
+        "top": 10208,
+        "left": 312
+      },
+      "style": {
+        "color": "#e24838",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6872c1cff7bdfa31df19ff6cad7c7f0e8e28b899",
+        "title": "e.g. Sepultura \"Roots Bloody Roots\"",
+        "trackId": "6ursmCnbc9oDRGa2yHKkoZ"
+      },
+      "elementId": "item2805",
+      "href": "https://everynoise.com/engenremap-braziliangroovemetal.html"
+    },
+    {
+      "genreName": "metal catarinense",
+      "positioning": {
+        "top": 7371,
+        "left": 218
+      },
+      "style": {
+        "color": "#de4e56",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7aa1b5fb1fc6e938b1108678f081979ec3c4bcaa",
+        "title": "e.g. As the Palaces Burn \"Obbey\"",
+        "trackId": "23NdDx78GBfVLAsAt9ZiKp"
+      },
+      "elementId": "item6072",
+      "href": "https://everynoise.com/engenremap-metalcatarinense.html"
+    }
   ]
 }

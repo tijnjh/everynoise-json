@@ -15,9 +15,44 @@
   },
   "elementId": "item65",
   "href": "https://everynoise.com/artistprofile.html?id=5BVJff3EllnD2V8kbzMsrR",
-  "id": "5BVJff3EllnD2V8kbzMsrR",
+  "spotifyId": "5BVJff3EllnD2V8kbzMsrR",
+  "itunesId": null,
   "genres": [
-    "kurdishfolk",
-    "persiantraditional"
+    {
+      "genreName": "kurdish folk",
+      "positioning": {
+        "top": 15085,
+        "left": 713
+      },
+      "style": {
+        "color": "#858c13",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6d630b9643ff8cb2b3fcaddae59222e041092299",
+        "title": "e.g. Farqin \"Bahoz\"",
+        "trackId": "7xAmAKG4PTgySwfMdOHkSh"
+      },
+      "elementId": "item2483",
+      "href": "https://everynoise.com/engenremap-kurdishfolk.html"
+    },
+    {
+      "genreName": "persian traditional",
+      "positioning": {
+        "top": 19942,
+        "left": 573
+      },
+      "style": {
+        "color": "#4aa06f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/81c0076c25f07e287c2538afd229e2166c7cae49",
+        "title": "e.g. Jalil Shahnaz \"Bayat Raje\"",
+        "trackId": "2cEMGVZD0Hsr0dgu92kUtr"
+      },
+      "elementId": "item3673",
+      "href": "https://everynoise.com/engenremap-persiantraditional.html"
+    }
   ]
 }

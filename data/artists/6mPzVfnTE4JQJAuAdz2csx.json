@@ -15,10 +15,62 @@
   },
   "elementId": "item34",
   "href": "https://everynoise.com/artistprofile.html?id=6mPzVfnTE4JQJAuAdz2csx",
-  "id": "6mPzVfnTE4JQJAuAdz2csx",
+  "spotifyId": "6mPzVfnTE4JQJAuAdz2csx",
+  "itunesId": null,
   "genres": [
-    "drillandbass",
-    "breakcore",
-    "mashcore"
+    {
+      "genreName": "drill and bass",
+      "positioning": {
+        "top": 5289,
+        "left": 810
+      },
+      "style": {
+        "color": "#b177a1",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/85e920fc0e7ebb7cd6b37e07eeca96ebde863c54",
+        "title": "e.g. µ-Ziq \"Brace Yourself Jason\"",
+        "trackId": "4Z8jptUDjJDuxBf0pSOvSi"
+      },
+      "elementId": "item2852",
+      "href": "https://everynoise.com/engenremap-drillandbass.html"
+    },
+    {
+      "genreName": "breakcore",
+      "positioning": {
+        "top": 4237,
+        "left": 783
+      },
+      "style": {
+        "color": "#c96792",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c8cf98befeca6f8584324f5ad74bf9fa2286de9b",
+        "title": "e.g. Ladyscraper \"My Gums Bleed For This Type Of Shit\"",
+        "trackId": "5taH4EtIKoVksnO8zomhrk"
+      },
+      "elementId": "item3209",
+      "href": "https://everynoise.com/engenremap-breakcore.html"
+    },
+    {
+      "genreName": "mashcore",
+      "positioning": {
+        "top": 3390,
+        "left": 646
+      },
+      "style": {
+        "color": "#d76476",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c3547dec1f0964a59135d280e2a028ad3a4c5e13",
+        "title": "e.g. Shoebill \"improvised mashcore\"",
+        "trackId": "67eouqMP5Y40ZqmzeZPswm"
+      },
+      "elementId": "item3592",
+      "href": "https://everynoise.com/engenremap-mashcore.html"
+    }
   ]
 }

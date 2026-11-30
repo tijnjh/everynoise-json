@@ -15,9 +15,44 @@
   },
   "elementId": "item211",
   "href": "https://everynoise.com/artistprofile.html?id=3qcl8ck0RTpenPbFmZa2p5",
-  "id": "3qcl8ck0RTpenPbFmZa2p5",
+  "spotifyId": "3qcl8ck0RTpenPbFmZa2p5",
+  "itunesId": null,
   "genres": [
-    "urbanolatino",
-    "reggaetonflow"
+    {
+      "genreName": "urbano latino",
+      "positioning": {
+        "top": 3456,
+        "left": 1170
+      },
+      "style": {
+        "color": "#bd9002",
+        "fontSize": "136%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/486bdd86843f0ac2f401859e84ba9b5472d115cb",
+        "title": "e.g. Darell \"Lollipop\"",
+        "trackId": "3cDyocF0Ibdfs1SFQk5cLZ"
+      },
+      "elementId": "item4",
+      "href": "https://everynoise.com/engenremap-urbanolatino.html"
+    },
+    {
+      "genreName": "reggaeton flow",
+      "positioning": {
+        "top": 4909,
+        "left": 1144
+      },
+      "style": {
+        "color": "#b69108",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/eeeec701e3156ea86afc34cd912ae01a09f01fe5",
+        "title": "e.g. Sammy & Falsetto \"Yo Sé Que Tú Quieres\"",
+        "trackId": "4Aao0TQ5SvTitMxZb9oY7F"
+      },
+      "elementId": "item182",
+      "href": "https://everynoise.com/engenremap-reggaetonflow.html"
+    }
   ]
 }

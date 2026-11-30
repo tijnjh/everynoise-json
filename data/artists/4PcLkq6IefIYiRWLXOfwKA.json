@@ -15,10 +15,62 @@
   },
   "elementId": "item58",
   "href": "https://everynoise.com/artistprofile.html?id=4PcLkq6IefIYiRWLXOfwKA",
-  "id": "4PcLkq6IefIYiRWLXOfwKA",
+  "spotifyId": "4PcLkq6IefIYiRWLXOfwKA",
+  "itunesId": 506721,
   "genres": [
-    "classiccountrypop",
-    "nashvillesound",
-    "countrygospel"
+    {
+      "genreName": "classic country pop",
+      "positioning": {
+        "top": 15448,
+        "left": 772
+      },
+      "style": {
+        "color": "#67910b",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/918a64c4ba003f7f57a3df6ca37d781dded15b92",
+        "title": "e.g. Donna Fargo \"The Happiest Girl In The Whole U.S.A.\"",
+        "trackId": "60ut42dYikYXfCZQcvVXYV"
+      },
+      "elementId": "item377",
+      "href": "https://everynoise.com/engenremap-classiccountrypop.html"
+    },
+    {
+      "genreName": "nashville sound",
+      "positioning": {
+        "top": 16394,
+        "left": 774
+      },
+      "style": {
+        "color": "#609417",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e02121c18cea7884d32fc8e9c63b1ff163054ad8",
+        "title": "e.g. Ferlin Husky \"Wings Of A Dove\"",
+        "trackId": "7HnhPu7mOMIpouuosKBdg6"
+      },
+      "elementId": "item713",
+      "href": "https://everynoise.com/engenremap-nashvillesound.html"
+    },
+    {
+      "genreName": "country gospel",
+      "positioning": {
+        "top": 17329,
+        "left": 893
+      },
+      "style": {
+        "color": "#5a9410",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2de2e4f31487ded6459da89d8e816f98b62007c3",
+        "title": "e.g. The Carter Family \"Will the Circle Be Unbroken\"",
+        "trackId": "0QpactOWKs6d2vbTdDyVsS"
+      },
+      "elementId": "item1788",
+      "href": "https://everynoise.com/engenremap-countrygospel.html"
+    }
   ]
 }

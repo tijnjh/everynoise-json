@@ -15,9 +15,44 @@
   },
   "elementId": "item24",
   "href": "https://everynoise.com/artistprofile.html?id=3Wck9gduUI2hvWwHwVxJ1O",
-  "id": "3Wck9gduUI2hvWwHwVxJ1O",
+  "spotifyId": "3Wck9gduUI2hvWwHwVxJ1O",
+  "itunesId": null,
   "genres": [
-    "gruperoromantico",
-    "tierracaliente"
+    {
+      "genreName": "grupero romantico",
+      "positioning": {
+        "top": 8677,
+        "left": 891
+      },
+      "style": {
+        "color": "#a19405",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2f6a50b3825bdc92ae1274044e627177e74c6244",
+        "title": "e.g. Grupo Catrin \"Los Dias De Lluvia\"",
+        "trackId": "4uW8D0kyN1QrgcM3zTJkTn"
+      },
+      "elementId": "item790",
+      "href": "https://everynoise.com/engenremap-gruperoromantico.html"
+    },
+    {
+      "genreName": "tierra caliente",
+      "positioning": {
+        "top": 13084,
+        "left": 1004
+      },
+      "style": {
+        "color": "#9f8b01",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/acad82fbdc33a8b95632d522619aa4765d7c7e8a",
+        "title": "e.g. Principez De Tuzantla \"La Ultima Copa\"",
+        "trackId": "1ayYCul1JRvWG1AhUzFFGU"
+      },
+      "elementId": "item989",
+      "href": "https://everynoise.com/engenremap-tierracaliente.html"
+    }
   ]
 }

@@ -15,10 +15,62 @@
   },
   "elementId": "item82",
   "href": "https://everynoise.com/artistprofile.html?id=290nCNEce1y6rfoJiO2rK7",
-  "id": "290nCNEce1y6rfoJiO2rK7",
+  "spotifyId": "290nCNEce1y6rfoJiO2rK7",
+  "itunesId": null,
   "genres": [
-    "ukhiphop",
-    "ukalternativehiphop",
-    "afroswing"
+    {
+      "genreName": "uk hip hop",
+      "positioning": {
+        "top": 10672,
+        "left": 1053
+      },
+      "style": {
+        "color": "#ae850e",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f337aef4bda66c39b5405c5b67a968bc40d2e4e0",
+        "title": "e.g. Sneakbo \"Love Is A Gamble (feat. Kida Kudz)\"",
+        "trackId": "6CTrCqvZzjFj7PqEZM0Vjd"
+      },
+      "elementId": "item174",
+      "href": "https://everynoise.com/engenremap-ukhiphop.html"
+    },
+    {
+      "genreName": "uk alternative hip hop",
+      "positioning": {
+        "top": 12166,
+        "left": 1051
+      },
+      "style": {
+        "color": "#9c8617",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e9542e1c30f3446c5e1af4bf801548f669e53a00",
+        "title": "e.g. Finn Foxell \"Cool Bless Safe\"",
+        "trackId": "6q6rs0RG7nqU3lZaVwcxSf"
+      },
+      "elementId": "item775",
+      "href": "https://everynoise.com/engenremap-ukalternativehiphop.html"
+    },
+    {
+      "genreName": "afroswing",
+      "positioning": {
+        "top": 11090,
+        "left": 1084
+      },
+      "style": {
+        "color": "#a39108",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3a1580e32d1a577428f64d1aeb5ea347f4f71d4b",
+        "title": "e.g. One Acen \"Vice Versa\"",
+        "trackId": "7fxEeYZRHYKOncVaQ8aDoy"
+      },
+      "elementId": "item787",
+      "href": "https://everynoise.com/engenremap-afroswing.html"
+    }
   ]
 }

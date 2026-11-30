@@ -15,9 +15,44 @@
   },
   "elementId": "item17",
   "href": "https://everynoise.com/artistprofile.html?id=161n5VNTH8MQ8hh5jgwewr",
-  "id": "161n5VNTH8MQ8hh5jgwewr",
+  "spotifyId": "161n5VNTH8MQ8hh5jgwewr",
+  "itunesId": null,
   "genres": [
-    "polishcontemporaryclassical",
-    "polishmodernjazz"
+    {
+      "genreName": "polish contemporary classical",
+      "positioning": {
+        "top": 21474,
+        "left": 277
+      },
+      "style": {
+        "color": "#219d8e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c538ab94dc8f6eafcba186a7b56ecfa357de4d3d",
+        "title": "e.g. Henryk Górecki \"Symphony No. 3, Op. 36: II. Lento e Largo - Tranquillissimo\"",
+        "trackId": "4iCn374fZg5UbGD1xFNo1m"
+      },
+      "elementId": "item4006",
+      "href": "https://everynoise.com/engenremap-polishcontemporaryclassical.html"
+    },
+    {
+      "genreName": "polish modern jazz",
+      "positioning": {
+        "top": 17329,
+        "left": 596
+      },
+      "style": {
+        "color": "#5b96a2",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bf7322187cb1603b746e806f43da689c83d72ed5",
+        "title": "e.g. Marcin Wasilewski Trio \"Riders On The Storm\"",
+        "trackId": "6YDi1zFfIPb5DxYPLKPF3s"
+      },
+      "elementId": "item5062",
+      "href": "https://everynoise.com/engenremap-polishmodernjazz.html"
+    }
   ]
 }

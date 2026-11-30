@@ -15,9 +15,44 @@
   },
   "elementId": "item16",
   "href": "https://everynoise.com/artistprofile.html?id=3AUmmVu7wsx1EvUr1vlsk9",
-  "id": "3AUmmVu7wsx1EvUr1vlsk9",
+  "spotifyId": "3AUmmVu7wsx1EvUr1vlsk9",
+  "itunesId": null,
   "genres": [
-    "russianpostpunk",
-    "russianshoegaze"
+    {
+      "genreName": "russian post-punk",
+      "positioning": {
+        "top": 7411,
+        "left": 542
+      },
+      "style": {
+        "color": "#ac7b60",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5fe00b2967639bbfa3e81d52b6b7b983c2196b31",
+        "title": "e.g. культодиночества \"25\"",
+        "trackId": "41Wq7tJmekvLQOsWLTFc2q"
+      },
+      "elementId": "item1358",
+      "href": "https://everynoise.com/engenremap-russianpostpunk.html"
+    },
+    {
+      "genreName": "russian shoegaze",
+      "positioning": {
+        "top": 8110,
+        "left": 258
+      },
+      "style": {
+        "color": "#ac7c88",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d4c710dc10714253924ef30c66d989ef235de93a",
+        "title": "e.g. Автоспорт \"Песня о привязанности\"",
+        "trackId": "3hezVtcUqncXSpBbV4dTCQ"
+      },
+      "elementId": "item4255",
+      "href": "https://everynoise.com/engenremap-russianshoegaze.html"
+    }
   ]
 }

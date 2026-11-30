@@ -15,10 +15,62 @@
   },
   "elementId": "item15",
   "href": "https://everynoise.com/artistprofile.html?id=7cWnPCnFKYKg5W0JKaf118",
-  "id": "7cWnPCnFKYKg5W0JKaf118",
+  "spotifyId": "7cWnPCnFKYKg5W0JKaf118",
+  "itunesId": null,
   "genres": [
-    "neuedeutscheharte",
-    "medievalrock",
-    "darkwave"
+    {
+      "genreName": "neue deutsche harte",
+      "positioning": {
+        "top": 2878,
+        "left": 433
+      },
+      "style": {
+        "color": "#ce6a2b",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/831e45955d26b089e2fda48820f4e957d4c26b14",
+        "title": "e.g. Unzucht \"Nein\"",
+        "trackId": "4glfnQrRrsQZtPVimVJipA"
+      },
+      "elementId": "item528",
+      "href": "https://everynoise.com/engenremap-neuedeutscheharte.html"
+    },
+    {
+      "genreName": "medieval rock",
+      "positioning": {
+        "top": 5582,
+        "left": 435
+      },
+      "style": {
+        "color": "#c56d1c",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/84f91931325703bd63c3997cf7bce807b83da100",
+        "title": "e.g. Ignis Fatuu \"Spiel des Lebens\"",
+        "trackId": "3WKAp41p6HpTA0bdH3khKl"
+      },
+      "elementId": "item997",
+      "href": "https://everynoise.com/engenremap-medievalrock.html"
+    },
+    {
+      "genreName": "dark wave",
+      "positioning": {
+        "top": 4471,
+        "left": 443
+      },
+      "style": {
+        "color": "#b0795b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bcf700f2b13bd858937e2534b5dbacd9883dfec6",
+        "title": "e.g. Faith And The Muse \"Running Up That Hill\"",
+        "trackId": "2584zPT5AwhxX3LnvilyDi"
+      },
+      "elementId": "item1792",
+      "href": "https://everynoise.com/engenremap-darkwave.html"
+    }
   ]
 }

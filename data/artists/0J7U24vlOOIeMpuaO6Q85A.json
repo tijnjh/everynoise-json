@@ -15,9 +15,44 @@
   },
   "elementId": "item2",
   "href": "https://everynoise.com/artistprofile.html?id=0J7U24vlOOIeMpuaO6Q85A",
-  "id": "0J7U24vlOOIeMpuaO6Q85A",
+  "spotifyId": "0J7U24vlOOIeMpuaO6Q85A",
+  "itunesId": 516169807,
   "genres": [
-    "lapop",
-    "womensmusic"
+    {
+      "genreName": "la pop",
+      "positioning": {
+        "top": 7211,
+        "left": 760
+      },
+      "style": {
+        "color": "#969015",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/304ab0ffa5902c602b0c0bc9ff81a8fcb7e889d6",
+        "title": "e.g. XYLØ \"yes & no\"",
+        "trackId": "6UVZo6UKUZC1J2KPP3IIwQ"
+      },
+      "elementId": "item442",
+      "href": "https://everynoise.com/engenremap-lapop.html"
+    },
+    {
+      "genreName": "women's music",
+      "positioning": {
+        "top": 14478,
+        "left": 802
+      },
+      "style": {
+        "color": "#669507",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c163660874d25898b21f123b880a6314232c96d9",
+        "title": "e.g. Catie Curtis \"Patience\"",
+        "trackId": "3uE5hOz6EHFu6SkrpMVfSY"
+      },
+      "elementId": "item1021",
+      "href": "https://everynoise.com/engenremap-womensmusic.html"
+    }
   ]
 }

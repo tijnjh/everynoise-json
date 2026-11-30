@@ -15,9 +15,44 @@
   },
   "elementId": "item159",
   "href": "https://everynoise.com/artistprofile.html?id=5z7dWllkrl04Wn7g9JFlgM",
-  "id": "5z7dWllkrl04Wn7g9JFlgM",
+  "spotifyId": "5z7dWllkrl04Wn7g9JFlgM",
+  "itunesId": null,
   "genres": [
-    "jazzguitar",
-    "germanjazz"
+    {
+      "genreName": "jazz guitar",
+      "positioning": {
+        "top": 18644,
+        "left": 1009
+      },
+      "style": {
+        "color": "#52978b",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f5d819b6688ed2884408aec2b5e53ff37b75b3f4",
+        "title": "e.g. George Van Eps \"Cheek To Cheek\"",
+        "trackId": "2LVOU6LzhwTwEnwsGWEy7B"
+      },
+      "elementId": "item1105",
+      "href": "https://everynoise.com/engenremap-jazzguitar.html"
+    },
+    {
+      "genreName": "german jazz",
+      "positioning": {
+        "top": 17692,
+        "left": 724
+      },
+      "style": {
+        "color": "#539798",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1fc84f3f3cf9564d680c1a6a1f76299e9cc705cf",
+        "title": "e.g. Michael Wollny \"Velvet Gloves & Spit\"",
+        "trackId": "5AbvIJTlfp52S6b9WipNBC"
+      },
+      "elementId": "item2730",
+      "href": "https://everynoise.com/engenremap-germanjazz.html"
+    }
   ]
 }

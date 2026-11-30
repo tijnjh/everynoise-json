@@ -15,9 +15,44 @@
   },
   "elementId": "item101",
   "href": "https://everynoise.com/artistprofile.html?id=5FhcqamaRFfpZb4VHV47fu",
-  "id": "5FhcqamaRFfpZb4VHV47fu",
+  "spotifyId": "5FhcqamaRFfpZb4VHV47fu",
+  "itunesId": null,
   "genres": [
-    "povindie",
-    "japaneseelectropop"
+    {
+      "genreName": "pov: indie",
+      "positioning": {
+        "top": 7866,
+        "left": 615
+      },
+      "style": {
+        "color": "#9c8717",
+        "fontSize": "126%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/53c0dac3cd40e29fb0b9b6a22f03879a744f7105",
+        "title": "e.g. Cavetown \"Devil Town\"",
+        "trackId": "0vf2eBw2inhl8y61cYQMv2"
+      },
+      "elementId": "item11",
+      "href": "https://everynoise.com/engenremap-povindie.html"
+    },
+    {
+      "genreName": "japanese electropop",
+      "positioning": {
+        "top": 3419,
+        "left": 718
+      },
+      "style": {
+        "color": "#bd8139",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/84c7ce5df008d22b434618ee7e9008946b01f392",
+        "title": "e.g. tofubeats \"LONELY NIGHTS\"",
+        "trackId": "40It4gOs70ssV0IFMRuul1"
+      },
+      "elementId": "item897",
+      "href": "https://everynoise.com/engenremap-japaneseelectropop.html"
+    }
   ]
 }

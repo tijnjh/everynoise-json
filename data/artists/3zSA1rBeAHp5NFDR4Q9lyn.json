@@ -15,9 +15,44 @@
   },
   "elementId": "item70",
   "href": "https://everynoise.com/artistprofile.html?id=3zSA1rBeAHp5NFDR4Q9lyn",
-  "id": "3zSA1rBeAHp5NFDR4Q9lyn",
+  "spotifyId": "3zSA1rBeAHp5NFDR4Q9lyn",
+  "itunesId": null,
   "genres": [
-    "dutchindie",
-    "hammondorgan"
+    {
+      "genreName": "dutch indie",
+      "positioning": {
+        "top": 11031,
+        "left": 547
+      },
+      "style": {
+        "color": "#928825",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/39179debe2740f6e86a711cc7c18935dc45d9bf1",
+        "title": "e.g. Spinvis \"Voor Ik Vergeet\"",
+        "trackId": "5lQozZo5ESEJ1g2cWjetba"
+      },
+      "elementId": "item1243",
+      "href": "https://everynoise.com/engenremap-dutchindie.html"
+    },
+    {
+      "genreName": "hammond organ",
+      "positioning": {
+        "top": 14662,
+        "left": 893
+      },
+      "style": {
+        "color": "#82877a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/99f2f8044d9d2391d598619e6f2a7b83ed995805",
+        "title": "e.g. Jimmy Smith \"Midnight Special - Remastered 2007/Rudy Van Gelder Edition\"",
+        "trackId": "6oWhUfePc5h9r5pfw7wvPN"
+      },
+      "elementId": "item3125",
+      "href": "https://everynoise.com/engenremap-hammondorgan.html"
+    }
   ]
 }

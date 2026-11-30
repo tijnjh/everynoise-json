@@ -15,9 +15,44 @@
   },
   "elementId": "item97",
   "href": "https://everynoise.com/artistprofile.html?id=0fKC2GVwiE3INdqwVKnABP",
-  "id": "0fKC2GVwiE3INdqwVKnABP",
+  "spotifyId": "0fKC2GVwiE3INdqwVKnABP",
+  "itunesId": null,
   "genres": [
-    "punknroll",
-    "bostonpunk"
+    {
+      "genreName": "punk 'n' roll",
+      "positioning": {
+        "top": 8161,
+        "left": 221
+      },
+      "style": {
+        "color": "#e64c1b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/93fdb7e0b13018a5335b9f59ae1ee569257ca3d6",
+        "title": "e.g. The Turbo A.C.'s \"Puff of Smoke\"",
+        "trackId": "14Mvv0Ge6Jewsmws80v2DT"
+      },
+      "elementId": "item2268",
+      "href": "https://everynoise.com/engenremap-punknroll.html"
+    },
+    {
+      "genreName": "boston punk",
+      "positioning": {
+        "top": 10020,
+        "left": 277
+      },
+      "style": {
+        "color": "#e55115",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4b43f61b337dc6e1ae6ba11071ff96784e16d56d",
+        "title": "e.g. The Ducky Boys \"Stand By Me\"",
+        "trackId": "122GbZkfIkFiL0VRZJd2xb"
+      },
+      "elementId": "item2288",
+      "href": "https://everynoise.com/engenremap-bostonpunk.html"
+    }
   ]
 }

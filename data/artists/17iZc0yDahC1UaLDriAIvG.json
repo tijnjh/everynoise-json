@@ -15,9 +15,44 @@
   },
   "elementId": "item186",
   "href": "https://everynoise.com/artistprofile.html?id=17iZc0yDahC1UaLDriAIvG",
-  "id": "17iZc0yDahC1UaLDriAIvG",
+  "spotifyId": "17iZc0yDahC1UaLDriAIvG",
+  "itunesId": null,
   "genres": [
-    "psychedelicdoom",
-    "finnishpsychedelicrock"
+    {
+      "genreName": "psychedelic doom",
+      "positioning": {
+        "top": 10990,
+        "left": 214
+      },
+      "style": {
+        "color": "#bd7366",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/536caaba0c8fa5cd530a2a82a8c7c112b4042ae4",
+        "title": "e.g. Mothership \"High Strangeness\"",
+        "trackId": "7BwH9joPpvHIVyFnghQ5h1"
+      },
+      "elementId": "item2496",
+      "href": "https://everynoise.com/engenremap-psychedelicdoom.html"
+    },
+    {
+      "genreName": "finnish psychedelic rock",
+      "positioning": {
+        "top": 11514,
+        "left": 238
+      },
+      "style": {
+        "color": "#a9797e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/680f945d946b56c1a65bf535a32fb3420802cdfa",
+        "title": "e.g. Death Hawks \"Black Acid\"",
+        "trackId": "79wFxHIwLa9mzaheh7hpHE"
+      },
+      "elementId": "item5425",
+      "href": "https://everynoise.com/engenremap-finnishpsychedelicrock.html"
+    }
   ]
 }

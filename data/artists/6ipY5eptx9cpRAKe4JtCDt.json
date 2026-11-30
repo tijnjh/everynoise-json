@@ -15,9 +15,44 @@
   },
   "elementId": "item70",
   "href": "https://everynoise.com/artistprofile.html?id=6ipY5eptx9cpRAKe4JtCDt",
-  "id": "6ipY5eptx9cpRAKe4JtCDt",
+  "spotifyId": "6ipY5eptx9cpRAKe4JtCDt",
+  "itunesId": null,
   "genres": [
-    "tekno",
-    "acidtrance"
+    {
+      "genreName": "tekno",
+      "positioning": {
+        "top": 1198,
+        "left": 965
+      },
+      "style": {
+        "color": "#e1779b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e8564e34c70e362855f7f876e99e51171c8444bf",
+        "title": "e.g. Guigoo \"La Teuf du Farfadet\"",
+        "trackId": "5UD7lUztoHE12aTkwUWw7x"
+      },
+      "elementId": "item2801",
+      "href": "https://everynoise.com/engenremap-tekno.html"
+    },
+    {
+      "genreName": "acid trance",
+      "positioning": {
+        "top": 1676,
+        "left": 1009
+      },
+      "style": {
+        "color": "#bd84c0",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4fec2f3f5315fc68591872afaffbf88a103da21a",
+        "title": "e.g. Nostrum \"Brilliant - Radio Edit\"",
+        "trackId": "0grpXmJ9N9GQosDzTfZMdj"
+      },
+      "elementId": "item4062",
+      "href": "https://everynoise.com/engenremap-acidtrance.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item3",
   "href": "https://everynoise.com/artistprofile.html?id=39E15l8zeCDYpSZwFNX4G2",
-  "id": "39E15l8zeCDYpSZwFNX4G2",
+  "spotifyId": "39E15l8zeCDYpSZwFNX4G2",
+  "itunesId": 372781498,
   "genres": [
-    "laiko",
-    "greekpop"
+    {
+      "genreName": "laiko",
+      "positioning": {
+        "top": 12400,
+        "left": 772
+      },
+      "style": {
+        "color": "#948c04",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1fd1c8de8c08a8c90fdb4d908e17887a643ed8a5",
+        "title": "e.g. Peggy Zina \"Ime Kala\"",
+        "trackId": "3xXKrYAUTDFvI1wbqXpBAD"
+      },
+      "elementId": "item702",
+      "href": "https://everynoise.com/engenremap-laiko.html"
+    },
+    {
+      "genreName": "greek pop",
+      "positioning": {
+        "top": 7519,
+        "left": 741
+      },
+      "style": {
+        "color": "#af8603",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/56191c0af625985156d4bb7da7077c86b81af504",
+        "title": "e.g. Vasilis Dimas \"Ragizei I Kardia Mou\"",
+        "trackId": "0QroTHt0k9qWsbxyKB303O"
+      },
+      "elementId": "item729",
+      "href": "https://everynoise.com/engenremap-greekpop.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item68",
   "href": "https://everynoise.com/artistprofile.html?id=2sBoNA6K6BQKwRI92eLC8A",
-  "id": "2sBoNA6K6BQKwRI92eLC8A",
+  "spotifyId": "2sBoNA6K6BQKwRI92eLC8A",
+  "itunesId": null,
   "genres": [
-    "swedishdoommetal",
-    "corrosion"
+    {
+      "genreName": "swedish doom metal",
+      "positioning": {
+        "top": 9451,
+        "left": 169
+      },
+      "style": {
+        "color": "#b57750",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5bdcd9fff485e92695412131edd097c8dc8d321c",
+        "title": "e.g. Candlemass \"Solitude\"",
+        "trackId": "0v3WyEt2g04WFpfVwcnfXm"
+      },
+      "elementId": "item2907",
+      "href": "https://everynoise.com/engenremap-swedishdoommetal.html"
+    },
+    {
+      "genreName": "corrosion",
+      "positioning": {
+        "top": 3912,
+        "left": 287
+      },
+      "style": {
+        "color": "#bc7353",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b40b6dc430aab51bf24089063bf23e61bd2e4c94",
+        "title": "e.g. Still Patient? \"Anavryn II\"",
+        "trackId": "6mTKMeaInO8wTYyjaxM4nB"
+      },
+      "elementId": "item3095",
+      "href": "https://everynoise.com/engenremap-corrosion.html"
+    }
   ]
 }

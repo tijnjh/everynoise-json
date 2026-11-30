@@ -15,10 +15,62 @@
   },
   "elementId": "item161",
   "href": "https://everynoise.com/artistprofile.html?id=77PePiWlGlG80CJEgPah3B",
-  "id": "77PePiWlGlG80CJEgPah3B",
+  "spotifyId": "77PePiWlGlG80CJEgPah3B",
+  "itunesId": null,
   "genres": [
-    "russianrock",
-    "russianmetal",
-    "russianheavymetal"
+    {
+      "genreName": "russian rock",
+      "positioning": {
+        "top": 8726,
+        "left": 683
+      },
+      "style": {
+        "color": "#a97914",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b39af4442806bfd470acceafa83d69db5ced31b8",
+        "title": "e.g. Krematorij \"Маленькая девочка\"",
+        "trackId": "0XJ5a6k1plnnTXvhYCEDzI"
+      },
+      "elementId": "item964",
+      "href": "https://everynoise.com/engenremap-russianrock.html"
+    },
+    {
+      "genreName": "russian metal",
+      "positioning": {
+        "top": 6149,
+        "left": 249
+      },
+      "style": {
+        "color": "#d16931",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b0280f682d6d9fcf264495bf850dce4f6ecf763f",
+        "title": "e.g. Артерия \"Один на один\"",
+        "trackId": "0QB5TnQBaEVLu7GGeCactC"
+      },
+      "elementId": "item1978",
+      "href": "https://everynoise.com/engenremap-russianmetal.html"
+    },
+    {
+      "genreName": "russian heavy metal",
+      "positioning": {
+        "top": 6677,
+        "left": 289
+      },
+      "style": {
+        "color": "#d16813",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/826ceffbaaf2a77edc6a30f79307e1b0655d0c86",
+        "title": "e.g. Гран-Куражъ \"Адреналин\"",
+        "trackId": "0c5ylqDo3d5t0zwBygXPBS"
+      },
+      "elementId": "item4467",
+      "href": "https://everynoise.com/engenremap-russianheavymetal.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item133",
   "href": "https://everynoise.com/artistprofile.html?id=6vMDsKUbY5Rs1oG27dAUIi",
-  "id": "6vMDsKUbY5Rs1oG27dAUIi",
+  "spotifyId": "6vMDsKUbY5Rs1oG27dAUIi",
+  "itunesId": 779584,
   "genres": [
-    "britpop",
-    "oxfordindie"
+    {
+      "genreName": "britpop",
+      "positioning": {
+        "top": 6827,
+        "left": 374
+      },
+      "style": {
+        "color": "#b97620",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/965410f1ef2fedb9474077ae8c6f4de167493863",
+        "title": "e.g. The Bluetones \"Slight Return\"",
+        "trackId": "3SyPTIK2xO4UhlpmKPsnK6"
+      },
+      "elementId": "item288",
+      "href": "https://everynoise.com/engenremap-britpop.html"
+    },
+    {
+      "genreName": "oxford indie",
+      "positioning": {
+        "top": 8124,
+        "left": 437
+      },
+      "style": {
+        "color": "#a5823b",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/38827a35cd181ecc43dcaf2696de1f947a472c87",
+        "title": "e.g. Foals \"My Number\"",
+        "trackId": "04caEZhAsQKnWqKsMwk9ud"
+      },
+      "elementId": "item465",
+      "href": "https://everynoise.com/engenremap-oxfordindie.html"
+    }
   ]
 }

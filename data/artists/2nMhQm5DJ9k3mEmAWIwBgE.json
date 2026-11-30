@@ -15,10 +15,62 @@
   },
   "elementId": "item101",
   "href": "https://everynoise.com/artistprofile.html?id=2nMhQm5DJ9k3mEmAWIwBgE",
-  "id": "2nMhQm5DJ9k3mEmAWIwBgE",
+  "spotifyId": "2nMhQm5DJ9k3mEmAWIwBgE",
+  "itunesId": null,
   "genres": [
-    "greekmetal",
-    "technicalthrash",
-    "progressivethrash"
+    {
+      "genreName": "greek metal",
+      "positioning": {
+        "top": 6493,
+        "left": 212
+      },
+      "style": {
+        "color": "#d65d50",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b499387bad86b43f71326a4c4d4df2b690e295b2",
+        "title": "e.g. Varathron \"Flowers of My Youth\"",
+        "trackId": "3kwyBGSCfJuE5MNbPZqbph"
+      },
+      "elementId": "item2908",
+      "href": "https://everynoise.com/engenremap-greekmetal.html"
+    },
+    {
+      "genreName": "technical thrash",
+      "positioning": {
+        "top": 9376,
+        "left": 214
+      },
+      "style": {
+        "color": "#e04664",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/edf2baedaa7b70e2657cb74cf0dd0d1ecc9929c8",
+        "title": "e.g. Coroner \"Semtex Revolution\"",
+        "trackId": "6ZpcI3ZJtbbONbJ6LQm1XO"
+      },
+      "elementId": "item3177",
+      "href": "https://everynoise.com/engenremap-technicalthrash.html"
+    },
+    {
+      "genreName": "progressive thrash",
+      "positioning": {
+        "top": 7694,
+        "left": 231
+      },
+      "style": {
+        "color": "#d95c52",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d289cea201dbb379fac5588c721501c368e48fab",
+        "title": "e.g. Vektor \"Tetrastructural Minds\"",
+        "trackId": "7vuI7MKPrRX3vPbsft78qz"
+      },
+      "elementId": "item4505",
+      "href": "https://everynoise.com/engenremap-progressivethrash.html"
+    }
   ]
 }

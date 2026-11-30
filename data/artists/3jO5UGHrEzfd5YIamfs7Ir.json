@@ -15,10 +15,62 @@
   },
   "elementId": "item54",
   "href": "https://everynoise.com/artistprofile.html?id=3jO5UGHrEzfd5YIamfs7Ir",
-  "id": "3jO5UGHrEzfd5YIamfs7Ir",
+  "spotifyId": "3jO5UGHrEzfd5YIamfs7Ir",
+  "itunesId": null,
   "genres": [
-    "tropical",
-    "tejano",
-    "cumbia"
+    {
+      "genreName": "tropical",
+      "positioning": {
+        "top": 12948,
+        "left": 1066
+      },
+      "style": {
+        "color": "#b08805",
+        "fontSize": "111%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/19ec22ff7f245ccbf63467252bc04e0074ceefcc",
+        "title": "e.g. Jerry Rivera \"Amores Como el Nuestro\"",
+        "trackId": "3WLXf7K7mIGEBtFq41afce"
+      },
+      "elementId": "item132",
+      "href": "https://everynoise.com/engenremap-tropical.html"
+    },
+    {
+      "genreName": "tejano",
+      "positioning": {
+        "top": 8990,
+        "left": 1007
+      },
+      "style": {
+        "color": "#a38d08",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e1e5a0acd60c9d37112368dbe467c99171054300",
+        "title": "e.g. Shelly Lares \"Ganas De Besarte\"",
+        "trackId": "7yDSq1YW5P3LkvtPbeWuyG"
+      },
+      "elementId": "item354",
+      "href": "https://everynoise.com/engenremap-tejano.html"
+    },
+    {
+      "genreName": "cumbia",
+      "positioning": {
+        "top": 11440,
+        "left": 1141
+      },
+      "style": {
+        "color": "#a18c10",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ea4a02dd4edf39ca3e65af84a7bc4c630f367842",
+        "title": "e.g. Gabriel Romero \"La Subienda\"",
+        "trackId": "17drX2eiXycTkC7Fjj44wf"
+      },
+      "elementId": "item675",
+      "href": "https://everynoise.com/engenremap-cumbia.html"
+    }
   ]
 }

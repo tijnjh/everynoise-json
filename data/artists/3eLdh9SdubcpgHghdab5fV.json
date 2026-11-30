@@ -15,9 +15,44 @@
   },
   "elementId": "item141",
   "href": "https://everynoise.com/artistprofile.html?id=3eLdh9SdubcpgHghdab5fV",
-  "id": "3eLdh9SdubcpgHghdab5fV",
+  "spotifyId": "3eLdh9SdubcpgHghdab5fV",
+  "itunesId": null,
   "genres": [
-    "floathouse",
-    "japanesehouse"
+    {
+      "genreName": "float house",
+      "positioning": {
+        "top": 1768,
+        "left": 1148
+      },
+      "style": {
+        "color": "#ab8ebd",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/aee38fd9392fa212568de86985c235b28dc6e4e0",
+        "title": "e.g. Lauer \"Make It Stay (Gerd Janson Remix)\"",
+        "trackId": "3CDcPx2e1fWeZpLMmkMCdf"
+      },
+      "elementId": "item957",
+      "href": "https://everynoise.com/engenremap-floathouse.html"
+    },
+    {
+      "genreName": "japanese house",
+      "positioning": {
+        "top": 1885,
+        "left": 1171
+      },
+      "style": {
+        "color": "#ad8dba",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/63f391b2b464c41fc2991652ffee0714ba797ac5",
+        "title": "e.g. Shinichiro Yokota \"Right Here! Right Now!\"",
+        "trackId": "4n9lVLJfHKtu7ogdcTOUdZ"
+      },
+      "elementId": "item4552",
+      "href": "https://everynoise.com/engenremap-japanesehouse.html"
+    }
   ]
 }

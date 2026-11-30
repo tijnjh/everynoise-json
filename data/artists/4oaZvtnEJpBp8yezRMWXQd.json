@@ -15,9 +15,44 @@
   },
   "elementId": "item104",
   "href": "https://everynoise.com/artistprofile.html?id=4oaZvtnEJpBp8yezRMWXQd",
-  "id": "4oaZvtnEJpBp8yezRMWXQd",
+  "spotifyId": "4oaZvtnEJpBp8yezRMWXQd",
+  "itunesId": null,
   "genres": [
-    "bigband",
-    "vintagejazz"
+    {
+      "genreName": "big band",
+      "positioning": {
+        "top": 19608,
+        "left": 935
+      },
+      "style": {
+        "color": "#5a7f6c",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8fe76bb3ca0b93d16e4654b2c39b43b7c4b44b70",
+        "title": "e.g. Tommy Dorsey Orchestra \"Swanee River\"",
+        "trackId": "54mhWzphzXhNi5dNaIh8KY"
+      },
+      "elementId": "item1735",
+      "href": "https://everynoise.com/engenremap-bigband.html"
+    },
+    {
+      "genreName": "vintage jazz",
+      "positioning": {
+        "top": 20164,
+        "left": 1032
+      },
+      "style": {
+        "color": "#56847a",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/80f8c2ace00bb8b176a78707f0a4690e2d03e65d",
+        "title": "e.g. Aileen Stanley \"My Little Bimbo Down On the Bambo Isle (Recorded August 1920)\"",
+        "trackId": "0pQNrBhxJTO0JEA7JAIJUe"
+      },
+      "elementId": "item2284",
+      "href": "https://everynoise.com/engenremap-vintagejazz.html"
+    }
   ]
 }

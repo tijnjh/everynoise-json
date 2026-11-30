@@ -15,10 +15,62 @@
   },
   "elementId": "item56",
   "href": "https://everynoise.com/artistprofile.html?id=1Rwm8VtQEIJl33sl6V0Opv",
-  "id": "1Rwm8VtQEIJl33sl6V0Opv",
+  "spotifyId": "1Rwm8VtQEIJl33sl6V0Opv",
+  "itunesId": null,
   "genres": [
-    "japanesepoppunk",
-    "japaneseposthardcore",
-    "japanesemelodicpunk"
+    {
+      "genreName": "japanese pop punk",
+      "positioning": {
+        "top": 5827,
+        "left": 257
+      },
+      "style": {
+        "color": "#e55514",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a235ee6e9c959e75cc4700ae3b685135cced6788",
+        "title": "e.g. HOTSQUALL \"Laugh at life\"",
+        "trackId": "6yvvbqMXxUlcP39fI0oUZA"
+      },
+      "elementId": "item1688",
+      "href": "https://everynoise.com/engenremap-japanesepoppunk.html"
+    },
+    {
+      "genreName": "japanese post-hardcore",
+      "positioning": {
+        "top": 7236,
+        "left": 207
+      },
+      "style": {
+        "color": "#d85a35",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0ae30d83d169b28fb9ea895dde8dd3b1dba1e884",
+        "title": "e.g. CrowsAlive \"Neo Romancers\"",
+        "trackId": "2OvjYDcCYc9hKSwcDZa9mf"
+      },
+      "elementId": "item1808",
+      "href": "https://everynoise.com/engenremap-japaneseposthardcore.html"
+    },
+    {
+      "genreName": "japanese melodic punk",
+      "positioning": {
+        "top": 6345,
+        "left": 260
+      },
+      "style": {
+        "color": "#e95016",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bfa011471176166fa99e18f53ffb0184f0ffffa3",
+        "title": "e.g. Stompin' Bird \"WE DON'T CARE\"",
+        "trackId": "37xXeHl1ZYiHXezLpYTRhd"
+      },
+      "elementId": "item3879",
+      "href": "https://everynoise.com/engenremap-japanesemelodicpunk.html"
+    }
   ]
 }

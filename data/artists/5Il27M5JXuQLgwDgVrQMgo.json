@@ -15,9 +15,44 @@
   },
   "elementId": "item54",
   "href": "https://everynoise.com/artistprofile.html?id=5Il27M5JXuQLgwDgVrQMgo",
-  "id": "5Il27M5JXuQLgwDgVrQMgo",
+  "spotifyId": "5Il27M5JXuQLgwDgVrQMgo",
+  "itunesId": null,
   "genres": [
-    "discohouse",
-    "shibuyakei"
+    {
+      "genreName": "disco house",
+      "positioning": {
+        "top": 1121,
+        "left": 1112
+      },
+      "style": {
+        "color": "#cc795d",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9c99487aeafe63788bdf8a698aa872419e13d56e",
+        "title": "e.g. The Shapeshifters \"Lola's Theme - Radio Edit\"",
+        "trackId": "2SCP5oOX5OSp5RT83h2rs0"
+      },
+      "elementId": "item706",
+      "href": "https://everynoise.com/engenremap-discohouse.html"
+    },
+    {
+      "genreName": "shibuya-kei",
+      "positioning": {
+        "top": 5314,
+        "left": 770
+      },
+      "style": {
+        "color": "#ae7f44",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b343bd2d2672b0612d43c00da07848965f2a9ffb",
+        "title": "e.g. Flipper's Guitar \"恋とマシンガン -Young,Alive,in Love-\"",
+        "trackId": "2fF0kALSrXVJj1H1jJM69G"
+      },
+      "elementId": "item2231",
+      "href": "https://everynoise.com/engenremap-shibuyakei.html"
+    }
   ]
 }

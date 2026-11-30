@@ -15,9 +15,44 @@
   },
   "elementId": "item19",
   "href": "https://everynoise.com/artistprofile.html?id=7mAAXOXKHM2LybbQGfbzRX",
-  "id": "7mAAXOXKHM2LybbQGfbzRX",
+  "spotifyId": "7mAAXOXKHM2LybbQGfbzRX",
+  "itunesId": null,
   "genres": [
-    "blackdeath",
-    "blackspeedmetal"
+    {
+      "genreName": "black death",
+      "positioning": {
+        "top": 11748,
+        "left": 87
+      },
+      "style": {
+        "color": "#dc3587",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/23f03e8f4f148ee74448770e24335b3b1d21dd45",
+        "title": "e.g. Diocletian \"Wretched Sons\"",
+        "trackId": "1rbPdy3TmvQYHEtqZKDGHZ"
+      },
+      "elementId": "item4651",
+      "href": "https://everynoise.com/engenremap-blackdeath.html"
+    },
+    {
+      "genreName": "black speed metal",
+      "positioning": {
+        "top": 9537,
+        "left": 88
+      },
+      "style": {
+        "color": "#e8376b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3f9e44d380fa333a3e49209de3af7eecdd62c1d9",
+        "title": "e.g. Cruel Force \"At The Dawn Of The Axe\"",
+        "trackId": "26udhuBciwNpihaenJNTxt"
+      },
+      "elementId": "item4810",
+      "href": "https://everynoise.com/engenremap-blackspeedmetal.html"
+    }
   ]
 }

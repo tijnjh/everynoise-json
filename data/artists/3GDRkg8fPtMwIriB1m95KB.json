@@ -15,9 +15,44 @@
   },
   "elementId": "item16",
   "href": "https://everynoise.com/artistprofile.html?id=3GDRkg8fPtMwIriB1m95KB",
-  "id": "3GDRkg8fPtMwIriB1m95KB",
+  "spotifyId": "3GDRkg8fPtMwIriB1m95KB",
+  "itunesId": null,
   "genres": [
-    "gayageum",
-    "pansori"
+    {
+      "genreName": "gayageum",
+      "positioning": {
+        "top": 20018,
+        "left": 1196
+      },
+      "style": {
+        "color": "#2ea397",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/dee9bb5a4e620987ba32e4877a316fc0ff159982",
+        "title": "e.g. SooEun Kwak \"Drawing Water From a Well At Dawn (Feat. Gayageum Ensemble “La-on G”)\"",
+        "trackId": "2TVSy4XFPWhcQSZ4hMrp2l"
+      },
+      "elementId": "item5931",
+      "href": "https://everynoise.com/engenremap-gayageum.html"
+    },
+    {
+      "genreName": "pansori",
+      "positioning": {
+        "top": 18089,
+        "left": 1079
+      },
+      "style": {
+        "color": "#489211",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0b3949f9634d4b95310d2095d2efeb9decdd7115",
+        "title": "e.g. LEENALCHI \"Tiger is Coming\"",
+        "trackId": "0IbL4PgHQCShQ1xLrN6Thi"
+      },
+      "elementId": "item6083",
+      "href": "https://everynoise.com/engenremap-pansori.html"
+    }
   ]
 }

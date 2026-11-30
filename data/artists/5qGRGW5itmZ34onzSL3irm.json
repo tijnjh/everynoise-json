@@ -15,10 +15,62 @@
   },
   "elementId": "item101",
   "href": "https://everynoise.com/artistprofile.html?id=5qGRGW5itmZ34onzSL3irm",
-  "id": "5qGRGW5itmZ34onzSL3irm",
+  "spotifyId": "5qGRGW5itmZ34onzSL3irm",
+  "itunesId": null,
   "genres": [
-    "russianpunk",
-    "russianska",
-    "skajazz"
+    {
+      "genreName": "russian punk",
+      "positioning": {
+        "top": 6866,
+        "left": 540
+      },
+      "style": {
+        "color": "#c26e14",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d9fe6b3be1d03e363925b331509d52df26b3e45c",
+        "title": "e.g. НАИВ \"Часики\"",
+        "trackId": "1cLvUOtNSkQkXA7Avly67L"
+      },
+      "elementId": "item1433",
+      "href": "https://everynoise.com/engenremap-russianpunk.html"
+    },
+    {
+      "genreName": "russian ska",
+      "positioning": {
+        "top": 6692,
+        "left": 639
+      },
+      "style": {
+        "color": "#c66b1a",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d2392f0b99bdc1e580bf05a5973dca4036b5ead8",
+        "title": "e.g. Яйцы Fаберже \"Hools\"",
+        "trackId": "3AqY8F9YQ5WbQzKP2ntHSp"
+      },
+      "elementId": "item2555",
+      "href": "https://everynoise.com/engenremap-russianska.html"
+    },
+    {
+      "genreName": "ska jazz",
+      "positioning": {
+        "top": 11353,
+        "left": 1084
+      },
+      "style": {
+        "color": "#a0885c",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0c5d3031d750071909488801712b5711fd77fe32",
+        "title": "e.g. Bcn Ska-Jazz Orquestra \"Swingo\"",
+        "trackId": "2O8SbdG01UIoO1irDwel8X"
+      },
+      "elementId": "item2843",
+      "href": "https://everynoise.com/engenremap-skajazz.html"
+    }
   ]
 }

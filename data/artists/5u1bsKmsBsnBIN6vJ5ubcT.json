@@ -15,9 +15,44 @@
   },
   "elementId": "item67",
   "href": "https://everynoise.com/artistprofile.html?id=5u1bsKmsBsnBIN6vJ5ubcT",
-  "id": "5u1bsKmsBsnBIN6vJ5ubcT",
+  "spotifyId": "5u1bsKmsBsnBIN6vJ5ubcT",
+  "itunesId": null,
   "genres": [
-    "peruvianmetal",
-    "indietrujillano"
+    {
+      "genreName": "peruvian metal",
+      "positioning": {
+        "top": 7866,
+        "left": 229
+      },
+      "style": {
+        "color": "#d35e54",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fdd89379e92bbf3284f03aa9cb57e0d2bba9edb3",
+        "title": "e.g. M.A.S.A.C.R.E \"El Hechicero\"",
+        "trackId": "2FFETGeFXF0yyRI1VaxgiC"
+      },
+      "elementId": "item5220",
+      "href": "https://everynoise.com/engenremap-peruvianmetal.html"
+    },
+    {
+      "genreName": "indie trujillano",
+      "positioning": {
+        "top": 8787,
+        "left": 475
+      },
+      "style": {
+        "color": "#a9803e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/84841984c3a8cbeb8099b3a907e3f12d0951473d",
+        "title": "e.g. 16 bits \"Perdóname Yoshi\"",
+        "trackId": "0JaTxJwGV5jK8olrMPVbct"
+      },
+      "elementId": "item5552",
+      "href": "https://everynoise.com/engenremap-indietrujillano.html"
+    }
   ]
 }

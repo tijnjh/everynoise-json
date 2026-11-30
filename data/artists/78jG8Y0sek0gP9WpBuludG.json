@@ -15,9 +15,44 @@
   },
   "elementId": "item42",
   "href": "https://everynoise.com/artistprofile.html?id=78jG8Y0sek0gP9WpBuludG",
-  "id": "78jG8Y0sek0gP9WpBuludG",
+  "spotifyId": "78jG8Y0sek0gP9WpBuludG",
+  "itunesId": null,
   "genres": [
-    "westernswing",
-    "traditionalbluegrass"
+    {
+      "genreName": "western swing",
+      "positioning": {
+        "top": 17278,
+        "left": 911
+      },
+      "style": {
+        "color": "#5d8f14",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a0122b69f9302121300460ee814cbc6d04878981",
+        "title": "e.g. Bob Wills & His Texas Playboys \"Bubbles In My Beer\"",
+        "trackId": "1F3mSC4XyYA7h7xlo85bjt"
+      },
+      "elementId": "item1939",
+      "href": "https://everynoise.com/engenremap-westernswing.html"
+    },
+    {
+      "genreName": "traditional bluegrass",
+      "positioning": {
+        "top": 14033,
+        "left": 770
+      },
+      "style": {
+        "color": "#88903e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4410a685f781e71c6376c6fc30a2d692227e56c0",
+        "title": "e.g. The Bluegrass Cardinals \"Just A Little Talk With Jesus\"",
+        "trackId": "60BqTcNIvFFMNeql8WQ6mH"
+      },
+      "elementId": "item5040",
+      "href": "https://everynoise.com/engenremap-traditionalbluegrass.html"
+    }
   ]
 }

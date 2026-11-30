@@ -15,10 +15,62 @@
   },
   "elementId": "item24",
   "href": "https://everynoise.com/artistprofile.html?id=3Ww8GMbCDMAGwJJ2hd7z7z",
-  "id": "3Ww8GMbCDMAGwJJ2hd7z7z",
+  "spotifyId": "3Ww8GMbCDMAGwJJ2hd7z7z",
+  "itunesId": null,
   "genres": [
-    "pixel",
-    "indiegamesoundtrack",
-    "spectra"
+    {
+      "genreName": "pixel",
+      "positioning": {
+        "top": 7103,
+        "left": 860
+      },
+      "style": {
+        "color": "#8f8f77",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f0035907fef89569c5c272a045d27362f9178190",
+        "title": "e.g. Jay Breeze \"Starless Night\"",
+        "trackId": "4tKaIT5VBpjsCC7l09Cenx"
+      },
+      "elementId": "item225",
+      "href": "https://everynoise.com/engenremap-pixel.html"
+    },
+    {
+      "genreName": "indie game soundtrack",
+      "positioning": {
+        "top": 11944,
+        "left": 501
+      },
+      "style": {
+        "color": "#7494b8",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7701d44676c6db61592724db261d3be3cdb5b4c9",
+        "title": "e.g. Ben Prunty \"Open a Breach\"",
+        "trackId": "1QygXYhg0VVbSSCIJUTWvU"
+      },
+      "elementId": "item805",
+      "href": "https://everynoise.com/engenremap-indiegamesoundtrack.html"
+    },
+    {
+      "genreName": "spectra",
+      "positioning": {
+        "top": 14933,
+        "left": 354
+      },
+      "style": {
+        "color": "#5c9693",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/718f8568ab93306c010078e7372b9004a70b27e3",
+        "title": "e.g. Felicia Atkinson \"And All The Spirals Of The World\"",
+        "trackId": "1ki2FaOFSS26sS8jDuXrJz"
+      },
+      "elementId": "item1491",
+      "href": "https://everynoise.com/engenremap-spectra.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item27",
   "href": "https://everynoise.com/artistprofile.html?id=5nOUzOigkXTuQEvK16bd4x",
-  "id": "5nOUzOigkXTuQEvK16bd4x",
+  "spotifyId": "5nOUzOigkXTuQEvK16bd4x",
+  "itunesId": null,
   "genres": [
-    "pianissimo",
-    "relaxative"
+    {
+      "genreName": "pianissimo",
+      "positioning": {
+        "top": 19725,
+        "left": 751
+      },
+      "style": {
+        "color": "#13afe6",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bddbbd65a8a088398e830e6c40739d595ef0f6c4",
+        "title": "e.g. Eleonore Baumann \"Watching the Sunset\"",
+        "trackId": "7ukqqilHzOGgONHa0eRjCh"
+      },
+      "elementId": "item1290",
+      "href": "https://everynoise.com/engenremap-pianissimo.html"
+    },
+    {
+      "genreName": "relaxative",
+      "positioning": {
+        "top": 16715,
+        "left": 756
+      },
+      "style": {
+        "color": "#2babcc",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e92d79ea49f42bbb46574972f802ebd5ba81a219",
+        "title": "e.g. Ears Of Light \"When We Used To Know - Chill Mix\"",
+        "trackId": "6YOyJYhOr08eEmr25qa3T8"
+      },
+      "elementId": "item2021",
+      "href": "https://everynoise.com/engenremap-relaxative.html"
+    }
   ]
 }

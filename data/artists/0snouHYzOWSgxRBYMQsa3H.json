@@ -15,9 +15,44 @@
   },
   "elementId": "item6",
   "href": "https://everynoise.com/artistprofile.html?id=0snouHYzOWSgxRBYMQsa3H",
-  "id": "0snouHYzOWSgxRBYMQsa3H",
+  "spotifyId": "0snouHYzOWSgxRBYMQsa3H",
+  "itunesId": null,
   "genres": [
-    "driftphonk",
-    "ukrainianphonk"
+    {
+      "genreName": "drift phonk",
+      "positioning": {
+        "top": 2339,
+        "left": 939
+      },
+      "style": {
+        "color": "#bb9480",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e52056a3d33db0970f54c7e11279f249f22c240e",
+        "title": "e.g. JXXPSINNXR \"Live Forever\"",
+        "trackId": "6NeRtYhZp5M94MGKCsRpda"
+      },
+      "elementId": "item260",
+      "href": "https://everynoise.com/engenremap-driftphonk.html"
+    },
+    {
+      "genreName": "ukrainian phonk",
+      "positioning": {
+        "top": 2412,
+        "left": 937
+      },
+      "style": {
+        "color": "#bc8e88",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/340033c3da49d56378713737a0a27c81d6f43957",
+        "title": "e.g. SXMURA SXUL \"More Gas\"",
+        "trackId": "06xlRXybzCgRCjV1c5Qx7s"
+      },
+      "elementId": "item1862",
+      "href": "https://everynoise.com/engenremap-ukrainianphonk.html"
+    }
   ]
 }

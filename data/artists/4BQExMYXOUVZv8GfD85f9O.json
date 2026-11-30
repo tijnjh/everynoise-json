@@ -15,9 +15,44 @@
   },
   "elementId": "item53",
   "href": "https://everynoise.com/artistprofile.html?id=4BQExMYXOUVZv8GfD85f9O",
-  "id": "4BQExMYXOUVZv8GfD85f9O",
+  "spotifyId": "4BQExMYXOUVZv8GfD85f9O",
+  "itunesId": null,
   "genres": [
-    "blackenedscreamo",
-    "germanshoegaze"
+    {
+      "genreName": "blackened screamo",
+      "positioning": {
+        "top": 10391,
+        "left": 203
+      },
+      "style": {
+        "color": "#c25e7f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c73d9085fea374f86c6b93a27bd6b9ed58865830",
+        "title": "e.g. Respire \"To Our Dead Friends\"",
+        "trackId": "6FbOV9p0ZCJKzuynV7mhqU"
+      },
+      "elementId": "item4125",
+      "href": "https://everynoise.com/engenremap-blackenedscreamo.html"
+    },
+    {
+      "genreName": "german shoegaze",
+      "positioning": {
+        "top": 7928,
+        "left": 225
+      },
+      "style": {
+        "color": "#a67d72",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0b25296ea59fb0bd4b4111cfbaa80e1a847aeefb",
+        "title": "e.g. Seasurfer \"Too Wild\"",
+        "trackId": "67L1qsWV7lvbqzgNlHm6V9"
+      },
+      "elementId": "item5555",
+      "href": "https://everynoise.com/engenremap-germanshoegaze.html"
+    }
   ]
 }

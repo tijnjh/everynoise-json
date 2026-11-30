@@ -15,9 +15,44 @@
   },
   "elementId": "item26",
   "href": "https://everynoise.com/artistprofile.html?id=2V5MIbsUOaP4xLgeHpsGnE",
-  "id": "2V5MIbsUOaP4xLgeHpsGnE",
+  "spotifyId": "2V5MIbsUOaP4xLgeHpsGnE",
+  "itunesId": null,
   "genres": [
-    "turkishclassical",
-    "greekfolk"
+    {
+      "genreName": "turkish classical",
+      "positioning": {
+        "top": 19901,
+        "left": 447
+      },
+      "style": {
+        "color": "#49a472",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1a6e0ee8a75497b5b94358f71f4fec59dfc40ef1",
+        "title": "e.g. Ihsan Özgen \"Hicazkar Peşrevi\"",
+        "trackId": "4wMMqnw9FAJRIgWSIK1iYP"
+      },
+      "elementId": "item4723",
+      "href": "https://everynoise.com/engenremap-turkishclassical.html"
+    },
+    {
+      "genreName": "greek folk",
+      "positioning": {
+        "top": 15560,
+        "left": 741
+      },
+      "style": {
+        "color": "#689d58",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b8a766057441bcd5a0edb1dbd8028b85a1e2e734",
+        "title": "e.g. Christos Tsiamoulis \"Edo Ine O Kosmos (Here's the World)\"",
+        "trackId": "2yTxkx9nEpHHHucogTUT0I"
+      },
+      "elementId": "item4755",
+      "href": "https://everynoise.com/engenremap-greekfolk.html"
+    }
   ]
 }

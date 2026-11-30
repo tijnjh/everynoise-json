@@ -15,9 +15,44 @@
   },
   "elementId": "item17",
   "href": "https://everynoise.com/artistprofile.html?id=4xvB67czbtvemGVXGa81oK",
-  "id": "4xvB67czbtvemGVXGa81oK",
+  "spotifyId": "4xvB67czbtvemGVXGa81oK",
+  "itunesId": null,
   "genres": [
-    "spanishrock",
-    "rumbacatalana"
+    {
+      "genreName": "spanish rock",
+      "positioning": {
+        "top": 7556,
+        "left": 639
+      },
+      "style": {
+        "color": "#a8840b",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f4b7a980c526d552da9d1c6e192b053e3b011d87",
+        "title": "e.g. Pereza \"Princesas\"",
+        "trackId": "3hlWUNjAlbZ6nOjAbrivBv"
+      },
+      "elementId": "item420",
+      "href": "https://everynoise.com/engenremap-spanishrock.html"
+    },
+    {
+      "genreName": "rumba catalana",
+      "positioning": {
+        "top": 12673,
+        "left": 1017
+      },
+      "style": {
+        "color": "#c1720c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e368d88518b492730c0e26178ae72fd5df6350f1",
+        "title": "e.g. Ai Ai Ai \"Dimanche Aux Goudes (Remix Ai Ai Ai)\"",
+        "trackId": "22H9rZ6G4f7JKvXJtR5W00"
+      },
+      "elementId": "item3229",
+      "href": "https://everynoise.com/engenremap-rumbacatalana.html"
+    }
   ]
 }

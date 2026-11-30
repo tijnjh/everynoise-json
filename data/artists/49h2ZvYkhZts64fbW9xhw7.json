@@ -15,9 +15,44 @@
   },
   "elementId": "item17",
   "href": "https://everynoise.com/artistprofile.html?id=49h2ZvYkhZts64fbW9xhw7",
-  "id": "49h2ZvYkhZts64fbW9xhw7",
+  "spotifyId": "49h2ZvYkhZts64fbW9xhw7",
+  "itunesId": null,
   "genres": [
-    "librarymusic",
-    "italianlibrarymusic"
+    {
+      "genreName": "library music",
+      "positioning": {
+        "top": 15868,
+        "left": 667
+      },
+      "style": {
+        "color": "#609093",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9545fd0bfa68d16ab60f2a2bdecd624a9a61cb0e",
+        "title": "e.g. Syd Dale \"Solo Theme\"",
+        "trackId": "1SQmnvbrEF8Ff0Arr78YZp"
+      },
+      "elementId": "item3032",
+      "href": "https://everynoise.com/engenremap-librarymusic.html"
+    },
+    {
+      "genreName": "italian library music",
+      "positioning": {
+        "top": 14069,
+        "left": 615
+      },
+      "style": {
+        "color": "#6e9aa4",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/11f9ef192a3fc7cbdb6468879432c503185849dc",
+        "title": "e.g. Giuliano Sorgini \"Curiosità\"",
+        "trackId": "17tJb1wHHddKSf0tBl3bcn"
+      },
+      "elementId": "item3641",
+      "href": "https://everynoise.com/engenremap-italianlibrarymusic.html"
+    }
   ]
 }

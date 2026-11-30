@@ -15,9 +15,44 @@
   },
   "elementId": "item2",
   "href": "https://everynoise.com/artistprofile.html?id=5cEE1pTgDhFe8QuigmqxJF",
-  "id": "5cEE1pTgDhFe8QuigmqxJF",
+  "spotifyId": "5cEE1pTgDhFe8QuigmqxJF",
+  "itunesId": 1499912289,
   "genres": [
-    "modernbhajan",
-    "himachalipop"
+    {
+      "genreName": "modern bhajan",
+      "positioning": {
+        "top": 9443,
+        "left": 872
+      },
+      "style": {
+        "color": "#ab850a",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/02c897793413ac36eb5dddbf64185264697920ff",
+        "title": "e.g. Jeetu Sharma \"Har Har Shambhu Shiv Mahadeva\"",
+        "trackId": "0aA3jlllhKSEiXTmGPGSWz"
+      },
+      "elementId": "item600",
+      "href": "https://everynoise.com/engenremap-modernbhajan.html"
+    },
+    {
+      "genreName": "himachali pop",
+      "positioning": {
+        "top": 7851,
+        "left": 841
+      },
+      "style": {
+        "color": "#be7404",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e4621eb5e350fbaf1833ee58ceda8328d0bd7bac",
+        "title": "e.g. Inder Jeet \"Pakhli Mannu\"",
+        "trackId": "2c9rlOHoovdkmOlMmtWLKL"
+      },
+      "elementId": "item2000",
+      "href": "https://everynoise.com/engenremap-himachalipop.html"
+    }
   ]
 }

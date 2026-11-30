@@ -15,10 +15,62 @@
   },
   "elementId": "item9",
   "href": "https://everynoise.com/artistprofile.html?id=0pTxCwjrb9mfMx8fVgOT8X",
-  "id": "0pTxCwjrb9mfMx8fVgOT8X",
+  "spotifyId": "0pTxCwjrb9mfMx8fVgOT8X",
+  "itunesId": 2137219,
   "genres": [
-    "cumbia",
-    "cumbialagunera",
-    "musicacoahuilense"
+    {
+      "genreName": "cumbia",
+      "positioning": {
+        "top": 11440,
+        "left": 1141
+      },
+      "style": {
+        "color": "#a18c10",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ea4a02dd4edf39ca3e65af84a7bc4c630f367842",
+        "title": "e.g. Gabriel Romero \"La Subienda\"",
+        "trackId": "17drX2eiXycTkC7Fjj44wf"
+      },
+      "elementId": "item675",
+      "href": "https://everynoise.com/engenremap-cumbia.html"
+    },
+    {
+      "genreName": "cumbia lagunera",
+      "positioning": {
+        "top": 8001,
+        "left": 1126
+      },
+      "style": {
+        "color": "#b38b09",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/97f19b503a001d081392844617b2043a2b459018",
+        "title": "e.g. Furia Rebelde \"Osito Gominola\"",
+        "trackId": "1gHHKyZkiTJxcHic92fIij"
+      },
+      "elementId": "item1940",
+      "href": "https://everynoise.com/engenremap-cumbialagunera.html"
+    },
+    {
+      "genreName": "musica coahuilense",
+      "positioning": {
+        "top": 8939,
+        "left": 1108
+      },
+      "style": {
+        "color": "#b28d06",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fc96a1d07b61bedda8d9489a8d15877abad824e0",
+        "title": "e.g. Super Bandón Pobreza \"Luz y Agua\"",
+        "trackId": "0l3D32iEwV7CHBfB0yOSWn"
+      },
+      "elementId": "item2003",
+      "href": "https://everynoise.com/engenremap-musicacoahuilense.html"
+    }
   ]
 }

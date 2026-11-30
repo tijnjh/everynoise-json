@@ -15,9 +15,44 @@
   },
   "elementId": "item229",
   "href": "https://everynoise.com/artistprofile.html?id=1WBYViIkRNQRpmzTb2N3sP",
-  "id": "1WBYViIkRNQRpmzTb2N3sP",
+  "spotifyId": "1WBYViIkRNQRpmzTb2N3sP",
+  "itunesId": null,
   "genres": [
-    "mexicanindie",
-    "deeplatinalternative"
+    {
+      "genreName": "mexican indie",
+      "positioning": {
+        "top": 5523,
+        "left": 670
+      },
+      "style": {
+        "color": "#a5882e",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ae075d5afdff8c50314fe384267bc3861f256aa2",
+        "title": "e.g. Disco Ruido \"Go Twisters\"",
+        "trackId": "2ZaGShFCTU1PptY61nLzoT"
+      },
+      "elementId": "item499",
+      "href": "https://everynoise.com/engenremap-mexicanindie.html"
+    },
+    {
+      "genreName": "deep latin alternative",
+      "positioning": {
+        "top": 8298,
+        "left": 718
+      },
+      "style": {
+        "color": "#9d873b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2e04f7614ea68805b556030dc4c9f36045151bbb",
+        "title": "e.g. Prietto Viaja al Cosmos con Mariano \"Av Corrientes\"",
+        "trackId": "1aSDvMDslZNEC6GjZI14ge"
+      },
+      "elementId": "item3146",
+      "href": "https://everynoise.com/engenremap-deeplatinalternative.html"
+    }
   ]
 }

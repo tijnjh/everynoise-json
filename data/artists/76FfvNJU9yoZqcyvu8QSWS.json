@@ -15,10 +15,62 @@
   },
   "elementId": "item91",
   "href": "https://everynoise.com/artistprofile.html?id=76FfvNJU9yoZqcyvu8QSWS",
-  "id": "76FfvNJU9yoZqcyvu8QSWS",
+  "spotifyId": "76FfvNJU9yoZqcyvu8QSWS",
+  "itunesId": null,
   "genres": [
-    "grungegaze",
-    "indonesianindierock",
-    "indonesianshoegaze"
+    {
+      "genreName": "grungegaze",
+      "positioning": {
+        "top": 6530,
+        "left": 143
+      },
+      "style": {
+        "color": "#b9737b",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/28584f73b398e4af72bacc1fada4f3cfcf489cec",
+        "title": "e.g. Downward \"Your Way\"",
+        "trackId": "35vNfLChAWby8ybNdhARNK"
+      },
+      "elementId": "item1352",
+      "href": "https://everynoise.com/engenremap-grungegaze.html"
+    },
+    {
+      "genreName": "indonesian indie rock",
+      "positioning": {
+        "top": 5740,
+        "left": 308
+      },
+      "style": {
+        "color": "#bc7945",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fe1a7868e8c743f02389666aaaa2133e7993ac3e",
+        "title": "e.g. Texpack \"Gadog (Feat. Edo Wallad)\"",
+        "trackId": "5c3Ym8TiEBm4UiwRB0HMgg"
+      },
+      "elementId": "item2245",
+      "href": "https://everynoise.com/engenremap-indonesianindierock.html"
+    },
+    {
+      "genreName": "indonesian shoegaze",
+      "positioning": {
+        "top": 5765,
+        "left": 236
+      },
+      "style": {
+        "color": "#b97d7b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c2a2a4f2288ab6fc58bdb02adfc6c38db607b956",
+        "title": "e.g. Seaside \"Giggle and Blush\"",
+        "trackId": "7fc5qpKgtVdFBYXSn1SXGV"
+      },
+      "elementId": "item5180",
+      "href": "https://everynoise.com/engenremap-indonesianshoegaze.html"
+    }
   ]
 }

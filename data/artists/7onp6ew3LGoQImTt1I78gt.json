@@ -15,9 +15,44 @@
   },
   "elementId": "item28",
   "href": "https://everynoise.com/artistprofile.html?id=7onp6ew3LGoQImTt1I78gt",
-  "id": "7onp6ew3LGoQImTt1I78gt",
+  "spotifyId": "7onp6ew3LGoQImTt1I78gt",
+  "itunesId": null,
   "genres": [
-    "northernsoul",
-    "chicagosoul"
+    {
+      "genreName": "northern soul",
+      "positioning": {
+        "top": 12909,
+        "left": 746
+      },
+      "style": {
+        "color": "#917c0b",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b0316e1acba1fc49318cca666c05af45011cac05",
+        "title": "e.g. Dean Parrish \"I'm on My Way\"",
+        "trackId": "7sw0dqaBBobrSiQY5fUZQb"
+      },
+      "elementId": "item854",
+      "href": "https://everynoise.com/engenremap-northernsoul.html"
+    },
+    {
+      "genreName": "chicago soul",
+      "positioning": {
+        "top": 15134,
+        "left": 741
+      },
+      "style": {
+        "color": "#808107",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2e0ce38e1c0f9987dcd9c618d2dff82d66f02f83",
+        "title": "e.g. Gene Chandler \"Duke of Earl\"",
+        "trackId": "6Hy22YDN9HJMRlJP1LwnJy"
+      },
+      "elementId": "item1361",
+      "href": "https://everynoise.com/engenremap-chicagosoul.html"
+    }
   ]
 }

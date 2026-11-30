@@ -15,10 +15,62 @@
   },
   "elementId": "item27",
   "href": "https://everynoise.com/artistprofile.html?id=7pwjGKaqnfkvS7eQbHaqyH",
-  "id": "7pwjGKaqnfkvS7eQbHaqyH",
+  "spotifyId": "7pwjGKaqnfkvS7eQbHaqyH",
+  "itunesId": null,
   "genres": [
-    "glamrock",
-    "synthpop",
-    "zolo"
+    {
+      "genreName": "glam rock",
+      "positioning": {
+        "top": 11355,
+        "left": 528
+      },
+      "style": {
+        "color": "#ac711a",
+        "fontSize": "111%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/140ac147a161594b2af013c36f29ee52495df989",
+        "title": "e.g. T. Rex \"Get It On\"",
+        "trackId": "0LoQuiekvzqx7n8flgEKzF"
+      },
+      "elementId": "item133",
+      "href": "https://everynoise.com/engenremap-glamrock.html"
+    },
+    {
+      "genreName": "synthpop",
+      "positioning": {
+        "top": 3168,
+        "left": 741
+      },
+      "style": {
+        "color": "#b57929",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a3a5b270a25d4af63e81d324be86adeb536f5659",
+        "title": "e.g. Kajagoogoo \"Too Shy\"",
+        "trackId": "6WEBIVqiEsevfgJefTyuQQ"
+      },
+      "elementId": "item146",
+      "href": "https://everynoise.com/engenremap-synthpop.html"
+    },
+    {
+      "genreName": "zolo",
+      "positioning": {
+        "top": 10035,
+        "left": 627
+      },
+      "style": {
+        "color": "#9e7537",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4e03d4b45dfe606c1092b9377902c2e82a4ec67f",
+        "title": "e.g. Henry Cow \"Industry\"",
+        "trackId": "4d3BHp3dgUJa9JgLFzO32V"
+      },
+      "elementId": "item820",
+      "href": "https://everynoise.com/engenremap-zolo.html"
+    }
   ]
 }

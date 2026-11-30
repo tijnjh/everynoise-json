@@ -15,12 +15,98 @@
   },
   "elementId": "item169",
   "href": "https://everynoise.com/artistprofile.html?id=2OgQ0tvf2ldbdlm8sXyx3M",
-  "id": "2OgQ0tvf2ldbdlm8sXyx3M",
+  "spotifyId": "2OgQ0tvf2ldbdlm8sXyx3M",
+  "itunesId": null,
   "genres": [
-    "numetal",
-    "metalcore",
-    "melodicmetalcore",
-    "melodicthrash",
-    "newjerseyhardcore"
+    {
+      "genreName": "nu metal",
+      "positioning": {
+        "top": 5839,
+        "left": 335
+      },
+      "style": {
+        "color": "#d75e20",
+        "fontSize": "118%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/902dacc92715211e588270b1f4e62fd3681e218e",
+        "title": "e.g. Mudvayne \"Happy?\"",
+        "trackId": "0INUE1K7cEiE8VH63Rv5RJ"
+      },
+      "elementId": "item41",
+      "href": "https://everynoise.com/engenremap-numetal.html"
+    },
+    {
+      "genreName": "metalcore",
+      "positioning": {
+        "top": 5143,
+        "left": 207
+      },
+      "style": {
+        "color": "#e65121",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8e092b34292c9e65ebb185de3e118d15bfd39093",
+        "title": "e.g. Kingdom Of Giants \"Wasted Space\"",
+        "trackId": "2swqb0ij8Xpksi4A7tqE6i"
+      },
+      "elementId": "item172",
+      "href": "https://everynoise.com/engenremap-metalcore.html"
+    },
+    {
+      "genreName": "melodic metalcore",
+      "positioning": {
+        "top": 5715,
+        "left": 201
+      },
+      "style": {
+        "color": "#e94c2f",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/819ad3103bc07695733e8148d15a569a08041464",
+        "title": "e.g. Unearth \"My Will Be Done\"",
+        "trackId": "76u2aab2a33Ohs7dOKoUOa"
+      },
+      "elementId": "item208",
+      "href": "https://everynoise.com/engenremap-melodicmetalcore.html"
+    },
+    {
+      "genreName": "melodic thrash",
+      "positioning": {
+        "top": 7498,
+        "left": 231
+      },
+      "style": {
+        "color": "#e94c3c",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6bbda0d3a9267f88327cb2f3ca939165f69a8c71",
+        "title": "e.g. Kreator \"Satan Is Real\"",
+        "trackId": "14M68PdZSSMRzTBuJNuxO6"
+      },
+      "elementId": "item1212",
+      "href": "https://everynoise.com/engenremap-melodicthrash.html"
+    },
+    {
+      "genreName": "new jersey hardcore",
+      "positioning": {
+        "top": 10868,
+        "left": 304
+      },
+      "style": {
+        "color": "#d85523",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e6c230f8c0fd63bae02b456958fac037a2b4376e",
+        "title": "e.g. Floorpunch \"Intro / Changes\"",
+        "trackId": "27GXSDl8uDYZWaOoAqucPy"
+      },
+      "elementId": "item1506",
+      "href": "https://everynoise.com/engenremap-newjerseyhardcore.html"
+    }
   ]
 }

@@ -15,10 +15,62 @@
   },
   "elementId": "item135",
   "href": "https://everynoise.com/artistprofile.html?id=3Kzn359wexaprQlKBq9Gk3",
-  "id": "3Kzn359wexaprQlKBq9Gk3",
+  "spotifyId": "3Kzn359wexaprQlKBq9Gk3",
+  "itunesId": 379679159,
   "genres": [
-    "classicisraelipop",
-    "mizrahi",
-    "israelisingersongwriter"
+    {
+      "genreName": "classic israeli pop",
+      "positioning": {
+        "top": 13789,
+        "left": 686
+      },
+      "style": {
+        "color": "#808e0a",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/516ff01d77ba03fa82dad37631d8a110bac4845c",
+        "title": "e.g. Efraim Shamir \"ערב של יום בהיר\"",
+        "trackId": "2jMgv2F3fWC8FKRueqia6z"
+      },
+      "elementId": "item1529",
+      "href": "https://everynoise.com/engenremap-classicisraelipop.html"
+    },
+    {
+      "genreName": "mizrahi",
+      "positioning": {
+        "top": 8383,
+        "left": 612
+      },
+      "style": {
+        "color": "#a78704",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ddb334eacbbe97182257d9bdf62d7943d17fc52d",
+        "title": "e.g. Ron Shoval \"לפעמים\"",
+        "trackId": "3Oyo1ka336xz4JwMUKUISe"
+      },
+      "elementId": "item1691",
+      "href": "https://everynoise.com/engenremap-mizrahi.html"
+    },
+    {
+      "genreName": "israeli singer-songwriter",
+      "positioning": {
+        "top": 14009,
+        "left": 659
+      },
+      "style": {
+        "color": "#7b940b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/66b5766fedc880181c87bae04ed1ffb5c7460cf3",
+        "title": "e.g. Rona Kenan \"הריקוד המוזר של הלב\"",
+        "trackId": "5dkkASTwnkKsmRVzP5RXXE"
+      },
+      "elementId": "item2045",
+      "href": "https://everynoise.com/engenremap-israelisingersongwriter.html"
+    }
   ]
 }

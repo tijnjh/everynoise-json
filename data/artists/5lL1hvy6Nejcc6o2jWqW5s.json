@@ -15,9 +15,44 @@
   },
   "elementId": "item87",
   "href": "https://everynoise.com/artistprofile.html?id=5lL1hvy6Nejcc6o2jWqW5s",
-  "id": "5lL1hvy6Nejcc6o2jWqW5s",
+  "spotifyId": "5lL1hvy6Nejcc6o2jWqW5s",
+  "itunesId": null,
   "genres": [
-    "tzadik",
-    "modernelectroacoustic"
+    {
+      "genreName": "tzadik",
+      "positioning": {
+        "top": 18060,
+        "left": 521
+      },
+      "style": {
+        "color": "#4b8c84",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/506079c98361ec599da5216d6a77bc98a65826da",
+        "title": "e.g. Morton Feldman \"Rothko Chapel 5\"",
+        "trackId": "3ci95cJaK7fYZN3o9YBTXf"
+      },
+      "elementId": "item4387",
+      "href": "https://everynoise.com/engenremap-tzadik.html"
+    },
+    {
+      "genreName": "modern electroacoustic",
+      "positioning": {
+        "top": 16231,
+        "left": 247
+      },
+      "style": {
+        "color": "#5b88a8",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bad4375e67d646a62d68099f02d0f4a81686070d",
+        "title": "e.g. Oren Ambarchi \"Live Hubris Part 2\"",
+        "trackId": "5lWbhfJcggkOu2apCxwvUv"
+      },
+      "elementId": "item5524",
+      "href": "https://everynoise.com/engenremap-modernelectroacoustic.html"
+    }
   ]
 }

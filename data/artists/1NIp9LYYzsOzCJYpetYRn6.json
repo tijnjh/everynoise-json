@@ -15,9 +15,44 @@
   },
   "elementId": "item117",
   "href": "https://everynoise.com/artistprofile.html?id=1NIp9LYYzsOzCJYpetYRn6",
-  "id": "1NIp9LYYzsOzCJYpetYRn6",
+  "spotifyId": "1NIp9LYYzsOzCJYpetYRn6",
+  "itunesId": null,
   "genres": [
-    "metalmineiro",
-    "braziliandeathmetal"
+    {
+      "genreName": "metal mineiro",
+      "positioning": {
+        "top": 10515,
+        "left": 238
+      },
+      "style": {
+        "color": "#e04648",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8a045b95a4b986cfd56b34b3aeb12d79a13fe104",
+        "title": "e.g. Chakal \"May Not The Mankind Suffer\"",
+        "trackId": "24QH3CWWTeegBTh5K3Xx4A"
+      },
+      "elementId": "item2756",
+      "href": "https://everynoise.com/engenremap-metalmineiro.html"
+    },
+    {
+      "genreName": "brazilian death metal",
+      "positioning": {
+        "top": 10733,
+        "left": 165
+      },
+      "style": {
+        "color": "#e93967",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ed4dbeeb769027b4afb0147df0df57a1e21af257",
+        "title": "e.g. Funeratus \"Accept the Death\"",
+        "trackId": "5hKKI9omQWQoO767XnXN8L"
+      },
+      "elementId": "item4630",
+      "href": "https://everynoise.com/engenremap-braziliandeathmetal.html"
+    }
   ]
 }

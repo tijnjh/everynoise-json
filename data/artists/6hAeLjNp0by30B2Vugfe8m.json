@@ -15,10 +15,62 @@
   },
   "elementId": "item120",
   "href": "https://everynoise.com/artistprofile.html?id=6hAeLjNp0by30B2Vugfe8m",
-  "id": "6hAeLjNp0by30B2Vugfe8m",
+  "spotifyId": "6hAeLjNp0by30B2Vugfe8m",
+  "itunesId": null,
   "genres": [
-    "psychedelicdoom",
-    "swedishstonerrock",
-    "heavypsych"
+    {
+      "genreName": "psychedelic doom",
+      "positioning": {
+        "top": 10990,
+        "left": 214
+      },
+      "style": {
+        "color": "#bd7366",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/536caaba0c8fa5cd530a2a82a8c7c112b4042ae4",
+        "title": "e.g. Mothership \"High Strangeness\"",
+        "trackId": "7BwH9joPpvHIVyFnghQ5h1"
+      },
+      "elementId": "item2496",
+      "href": "https://everynoise.com/engenremap-psychedelicdoom.html"
+    },
+    {
+      "genreName": "swedish stoner rock",
+      "positioning": {
+        "top": 11332,
+        "left": 258
+      },
+      "style": {
+        "color": "#bd723f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/84393a9ca25d077a7e55ae9080c25704318a7107",
+        "title": "e.g. Horisont \"Electrical\"",
+        "trackId": "3CTIQzmsSsPqI22uwQGq7f"
+      },
+      "elementId": "item3417",
+      "href": "https://everynoise.com/engenremap-swedishstonerrock.html"
+    },
+    {
+      "genreName": "heavy psych",
+      "positioning": {
+        "top": 11429,
+        "left": 194
+      },
+      "style": {
+        "color": "#b8728a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f4224984f906b8c0f95110b13387698adda6347f",
+        "title": "e.g. Greenbeard \"Creatures of the Night\"",
+        "trackId": "5dLpnXL9SopclHbpqc7CqK"
+      },
+      "elementId": "item5017",
+      "href": "https://everynoise.com/engenremap-heavypsych.html"
+    }
   ]
 }

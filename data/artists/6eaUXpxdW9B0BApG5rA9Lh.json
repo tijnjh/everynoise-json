@@ -15,10 +15,62 @@
   },
   "elementId": "item34",
   "href": "https://everynoise.com/artistprofile.html?id=6eaUXpxdW9B0BApG5rA9Lh",
-  "id": "6eaUXpxdW9B0BApG5rA9Lh",
+  "spotifyId": "6eaUXpxdW9B0BApG5rA9Lh",
+  "itunesId": null,
   "genres": [
-    "nintendocore",
-    "bitpop",
-    "cybergrind"
+    {
+      "genreName": "nintendocore",
+      "positioning": {
+        "top": 6493,
+        "left": 323
+      },
+      "style": {
+        "color": "#ce6546",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6823124fa816ee9e0ecf6d64b4c729bfefc31c13",
+        "title": "e.g. Horse The Band \"Murder\"",
+        "trackId": "0BSEqyoDvHHl5M5H1BrmdA"
+      },
+      "elementId": "item1139",
+      "href": "https://everynoise.com/engenremap-nintendocore.html"
+    },
+    {
+      "genreName": "bitpop",
+      "positioning": {
+        "top": 3302,
+        "left": 633
+      },
+      "style": {
+        "color": "#b9826b",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e015ea09e3afbcde697903b5111178b808ed61e5",
+        "title": "e.g. Anamanaguchi \"Miku\"",
+        "trackId": "7aux5UvnlBDYlrlwoczifW"
+      },
+      "elementId": "item1171",
+      "href": "https://everynoise.com/engenremap-bitpop.html"
+    },
+    {
+      "genreName": "cybergrind",
+      "positioning": {
+        "top": 8742,
+        "left": 236
+      },
+      "style": {
+        "color": "#ce4780",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/91492482cecb2895e79033bd39594dd36fa1390d",
+        "title": "e.g. Drumcorps \"The Importance of Stealth\"",
+        "trackId": "2SxsAmAQkxIKPfHEF8IxKZ"
+      },
+      "elementId": "item4434",
+      "href": "https://everynoise.com/engenremap-cybergrind.html"
+    }
   ]
 }

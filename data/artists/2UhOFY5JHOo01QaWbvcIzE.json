@@ -15,10 +15,62 @@
   },
   "elementId": "item32",
   "href": "https://everynoise.com/artistprofile.html?id=2UhOFY5JHOo01QaWbvcIzE",
-  "id": "2UhOFY5JHOo01QaWbvcIzE",
+  "spotifyId": "2UhOFY5JHOo01QaWbvcIzE",
+  "itunesId": 115198758,
   "genres": [
-    "houstonrap",
-    "texaslatinrap",
-    "choppedandscrewed"
+    {
+      "genreName": "houston rap",
+      "positioning": {
+        "top": 6993,
+        "left": 1090
+      },
+      "style": {
+        "color": "#9e8707",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/312d01ac5eab7def4514d06c9762f12663cfa57b",
+        "title": "e.g. Propain \"Rodeo\"",
+        "trackId": "0UL9ZE2UOkdtPT0Jzu6rJi"
+      },
+      "elementId": "item735",
+      "href": "https://everynoise.com/engenremap-houstonrap.html"
+    },
+    {
+      "genreName": "texas latin rap",
+      "positioning": {
+        "top": 4658,
+        "left": 1070
+      },
+      "style": {
+        "color": "#a58705",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1d3948f1151134e9183a74abff7a0a7381c8351a",
+        "title": "e.g. Microwave Rollie \"Greedy Goat lll\"",
+        "trackId": "5zX9w0RTip3oTRXDU8BiR7"
+      },
+      "elementId": "item1047",
+      "href": "https://everynoise.com/engenremap-texaslatinrap.html"
+    },
+    {
+      "genreName": "chopped and screwed",
+      "positioning": {
+        "top": 6526,
+        "left": 1071
+      },
+      "style": {
+        "color": "#94890a",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fb2eb5f5b88c8b876c042ff697baffa618fe1e82",
+        "title": "e.g. Swishahouse \"Pop, Lock, And Drop It\"",
+        "trackId": "4hiIWta35E7QT2DzKu5Oln"
+      },
+      "elementId": "item2501",
+      "href": "https://everynoise.com/engenremap-choppedandscrewed.html"
+    }
   ]
 }

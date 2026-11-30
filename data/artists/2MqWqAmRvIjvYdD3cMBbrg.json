@@ -15,9 +15,44 @@
   },
   "elementId": "item126",
   "href": "https://everynoise.com/artistprofile.html?id=2MqWqAmRvIjvYdD3cMBbrg",
-  "id": "2MqWqAmRvIjvYdD3cMBbrg",
+  "spotifyId": "2MqWqAmRvIjvYdD3cMBbrg",
+  "itunesId": null,
   "genres": [
-    "wonky",
-    "purplesound"
+    {
+      "genreName": "wonky",
+      "positioning": {
+        "top": 6977,
+        "left": 790
+      },
+      "style": {
+        "color": "#9f8688",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f34a4fa0b14d8a22951877eb3b824521a9945878",
+        "title": "e.g. Daedelus \"Special Re: Quest\"",
+        "trackId": "0XUu9fFxmv9tLbELkssL8E"
+      },
+      "elementId": "item1063",
+      "href": "https://everynoise.com/engenremap-wonky.html"
+    },
+    {
+      "genreName": "purple sound",
+      "positioning": {
+        "top": 3054,
+        "left": 933
+      },
+      "style": {
+        "color": "#ae8b85",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/87e7b6625909b6651690cf74c78a22cf818da5de",
+        "title": "e.g. Joker \"Midnight - Bassnectar Remix\"",
+        "trackId": "6FOW4afZzzl8eqNKnvNTsV"
+      },
+      "elementId": "item4175",
+      "href": "https://everynoise.com/engenremap-purplesound.html"
+    }
   ]
 }

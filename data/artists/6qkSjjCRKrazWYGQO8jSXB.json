@@ -15,9 +15,44 @@
   },
   "elementId": "item51",
   "href": "https://everynoise.com/artistprofile.html?id=6qkSjjCRKrazWYGQO8jSXB",
-  "id": "6qkSjjCRKrazWYGQO8jSXB",
+  "spotifyId": "6qkSjjCRKrazWYGQO8jSXB",
+  "itunesId": null,
   "genres": [
-    "swisspop",
-    "swissexperimental"
+    {
+      "genreName": "swiss pop",
+      "positioning": {
+        "top": 4583,
+        "left": 802
+      },
+      "style": {
+        "color": "#af862e",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/89c637542e866829aa063294f67a5c6daaa3c1d7",
+        "title": "e.g. jan SEVEN dettwyler \"Kurz auf Stop\"",
+        "trackId": "2yOJY26UYeoTLEjEr7dlBU"
+      },
+      "elementId": "item1999",
+      "href": "https://everynoise.com/engenremap-swisspop.html"
+    },
+    {
+      "genreName": "swiss experimental",
+      "positioning": {
+        "top": 12523,
+        "left": 810
+      },
+      "style": {
+        "color": "#7f7b93",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d318a618d37b1b1f407cf4897a9983ade4923c2c",
+        "title": "e.g. Aïsha Devi \"Immortelle\"",
+        "trackId": "0nPHfpThJ2eugV71lcUgN1"
+      },
+      "elementId": "item5739",
+      "href": "https://everynoise.com/engenremap-swissexperimental.html"
+    }
   ]
 }

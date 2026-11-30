@@ -15,9 +15,44 @@
   },
   "elementId": "item257",
   "href": "https://everynoise.com/artistprofile.html?id=1NxGDY4oyGrCuTGsCDKddf",
-  "id": "1NxGDY4oyGrCuTGsCDKddf",
+  "spotifyId": "1NxGDY4oyGrCuTGsCDKddf",
+  "itunesId": null,
   "genres": [
-    "jazzsaxophone",
-    "scottishjazz"
+    {
+      "genreName": "jazz saxophone",
+      "positioning": {
+        "top": 18790,
+        "left": 868
+      },
+      "style": {
+        "color": "#588f5e",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0b8bbc608840e1ba6853a854d6f7c3c62cb0c608",
+        "title": "e.g. Sonny Stitt \"Alone Together\"",
+        "trackId": "7lApnj6eswDJvT8mqGrut6"
+      },
+      "elementId": "item927",
+      "href": "https://everynoise.com/engenremap-jazzsaxophone.html"
+    },
+    {
+      "genreName": "scottish jazz",
+      "positioning": {
+        "top": 18072,
+        "left": 815
+      },
+      "style": {
+        "color": "#55947e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fef35d19ca6f57c4546070efda2d854380744f38",
+        "title": "e.g. Matt Carmichael \"Cononbridge\"",
+        "trackId": "6AcH1igUiRu0wXJnCIq5qk"
+      },
+      "elementId": "item5050",
+      "href": "https://everynoise.com/engenremap-scottishjazz.html"
+    }
   ]
 }

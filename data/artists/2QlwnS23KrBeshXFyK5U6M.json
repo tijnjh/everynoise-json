@@ -15,10 +15,62 @@
   },
   "elementId": "item192",
   "href": "https://everynoise.com/artistprofile.html?id=2QlwnS23KrBeshXFyK5U6M",
-  "id": "2QlwnS23KrBeshXFyK5U6M",
+  "spotifyId": "2QlwnS23KrBeshXFyK5U6M",
+  "itunesId": null,
   "genres": [
-    "popdance",
-    "popedm",
-    "deeptropicalhouse"
+    {
+      "genreName": "pop dance",
+      "positioning": {
+        "top": 2608,
+        "left": 779
+      },
+      "style": {
+        "color": "#ca8136",
+        "fontSize": "121%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1164c378d1a70ec8cfa42a28dc108503e8f62768",
+        "title": "e.g. Alesso \"Words (feat. Zara Larsson)\"",
+        "trackId": "1bgKMxPQU7JIZEhNsM1vFs"
+      },
+      "elementId": "item27",
+      "href": "https://everynoise.com/engenremap-popdance.html"
+    },
+    {
+      "genreName": "pop edm",
+      "positioning": {
+        "top": 3390,
+        "left": 713
+      },
+      "style": {
+        "color": "#c18727",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0456afe2a4276b3aac6a0d0a67e2c5775dde1885",
+        "title": "e.g. The Him \"Always\"",
+        "trackId": "5poevcmYCOZ8uZQnUuOPxC"
+      },
+      "elementId": "item402",
+      "href": "https://everynoise.com/engenremap-popedm.html"
+    },
+    {
+      "genreName": "deep tropical house",
+      "positioning": {
+        "top": 2752,
+        "left": 967
+      },
+      "style": {
+        "color": "#b38f3e",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4d3060a47633205144c4e8dd9f6dfc5b02564ebd",
+        "title": "e.g. Nicolas Haelg \"Mind Games\"",
+        "trackId": "5wMgfgCLaIb3dZsL6koWj9"
+      },
+      "elementId": "item1028",
+      "href": "https://everynoise.com/engenremap-deeptropicalhouse.html"
+    }
   ]
 }

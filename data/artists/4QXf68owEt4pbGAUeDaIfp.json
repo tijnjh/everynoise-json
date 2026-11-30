@@ -15,9 +15,44 @@
   },
   "elementId": "item3",
   "href": "https://everynoise.com/artistprofile.html?id=4QXf68owEt4pbGAUeDaIfp",
-  "id": "4QXf68owEt4pbGAUeDaIfp",
+  "spotifyId": "4QXf68owEt4pbGAUeDaIfp",
+  "itunesId": null,
   "genres": [
-    "sambamoderno",
-    "rodadesamba"
+    {
+      "genreName": "samba moderno",
+      "positioning": {
+        "top": 12909,
+        "left": 881
+      },
+      "style": {
+        "color": "#a38402",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0df9c5e99f348554977e70ca6a6e11cf32b1fbda",
+        "title": "e.g. Inácio Rios \"Formando Par\"",
+        "trackId": "5ZePeL1ugBJfZgwfhLR9F2"
+      },
+      "elementId": "item1362",
+      "href": "https://everynoise.com/engenremap-sambamoderno.html"
+    },
+    {
+      "genreName": "roda de samba",
+      "positioning": {
+        "top": 12648,
+        "left": 858
+      },
+      "style": {
+        "color": "#9f8802",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f6460bc68c99c7c67e3fd2a687a83140e37a6f87",
+        "title": "e.g. Wilson Moreira \"Judia De Mim - Ao Vivo\"",
+        "trackId": "1CBqg3NfOP3XBtffD6zaJR"
+      },
+      "elementId": "item1798",
+      "href": "https://everynoise.com/engenremap-rodadesamba.html"
+    }
   ]
 }

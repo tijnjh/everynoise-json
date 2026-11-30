@@ -15,10 +15,62 @@
   },
   "elementId": "item59",
   "href": "https://everynoise.com/artistprofile.html?id=1GQtPAKV6rxUVS3omyRIc3",
-  "id": "1GQtPAKV6rxUVS3omyRIc3",
+  "spotifyId": "1GQtPAKV6rxUVS3omyRIc3",
+  "itunesId": null,
   "genres": [
-    "doomgaze",
-    "indiesalvadoreno",
-    "postrocklatinoamericano"
+    {
+      "genreName": "doomgaze",
+      "positioning": {
+        "top": 10042,
+        "left": 88
+      },
+      "style": {
+        "color": "#8b80ab",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7ad9cc8c7c2c76569e0ea2c09d117cbbe27bae8e",
+        "title": "e.g. Holy Fawn \"Dark Stone\"",
+        "trackId": "4WVb36fxYnEHVKDKiMRZHw"
+      },
+      "elementId": "item2649",
+      "href": "https://everynoise.com/engenremap-doomgaze.html"
+    },
+    {
+      "genreName": "indie salvadoreno",
+      "positioning": {
+        "top": 7223,
+        "left": 804
+      },
+      "style": {
+        "color": "#ad8322",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c329a48e12d1bab8d425dd451cfab75a116ce1f2",
+        "title": "e.g. Adrenalina \"Maldita\"",
+        "trackId": "2e1u7mzS69xop3HFu8Maei"
+      },
+      "elementId": "item4847",
+      "href": "https://everynoise.com/engenremap-indiesalvadoreno.html"
+    },
+    {
+      "genreName": "post-rock latinoamericano",
+      "positioning": {
+        "top": 10711,
+        "left": 287
+      },
+      "style": {
+        "color": "#968cb1",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7e027339f00a8b66663718f5275169c4b5c3f7a2",
+        "title": "e.g. Helices \"Crucemos los Puentes...\"",
+        "trackId": "0a8K9xaZzEmjoE7LemJUjE"
+      },
+      "elementId": "item6054",
+      "href": "https://everynoise.com/engenremap-postrocklatinoamericano.html"
+    }
   ]
 }

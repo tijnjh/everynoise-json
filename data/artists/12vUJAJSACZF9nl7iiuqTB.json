@@ -15,9 +15,44 @@
   },
   "elementId": "item121",
   "href": "https://everynoise.com/artistprofile.html?id=12vUJAJSACZF9nl7iiuqTB",
-  "id": "12vUJAJSACZF9nl7iiuqTB",
+  "spotifyId": "12vUJAJSACZF9nl7iiuqTB",
+  "itunesId": null,
   "genres": [
-    "danishhiphop",
-    "classicdanishpop"
+    {
+      "genreName": "danish hip hop",
+      "positioning": {
+        "top": 6602,
+        "left": 1062
+      },
+      "style": {
+        "color": "#ab850c",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cbdfa4c47e9d6c4f88d800582a86a79ececa0551",
+        "title": "e.g. MellemFingaMuzik \"JUNGLE\"",
+        "trackId": "0VWTSWZVask2dSMShSphvM"
+      },
+      "elementId": "item604",
+      "href": "https://everynoise.com/engenremap-danishhiphop.html"
+    },
+    {
+      "genreName": "classic danish pop",
+      "positioning": {
+        "top": 11555,
+        "left": 774
+      },
+      "style": {
+        "color": "#8a890b",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e6ba7c15a366b2e035eb71cda6593e41cd9bc132",
+        "title": "e.g. Teddy Edelmann \"Himmelhunden\"",
+        "trackId": "4o9FXLyDxILghCSs0b75uG"
+      },
+      "elementId": "item1494",
+      "href": "https://everynoise.com/engenremap-classicdanishpop.html"
+    }
   ]
 }

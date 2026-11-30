@@ -15,12 +15,98 @@
   },
   "elementId": "item26",
   "href": "https://everynoise.com/artistprofile.html?id=0Y5ldP4uHArYLgHdljfmAu",
-  "id": "0Y5ldP4uHArYLgHdljfmAu",
+  "spotifyId": "0Y5ldP4uHArYLgHdljfmAu",
+  "itunesId": 64779899,
   "genres": [
-    "runefolk",
-    "vikingfolk",
-    "hurdygurdy",
-    "nordicfolk",
-    "folkmusik"
+    {
+      "genreName": "rune folk",
+      "positioning": {
+        "top": 11392,
+        "left": 315
+      },
+      "style": {
+        "color": "#788f66",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bcd5f73d15edd613ab07518b159b5bd5e24164f8",
+        "title": "e.g. Hagalaz' Runedance \"The Dawning\"",
+        "trackId": "6XmOyhSg0cM62RycKuPJCr"
+      },
+      "elementId": "item1507",
+      "href": "https://everynoise.com/engenremap-runefolk.html"
+    },
+    {
+      "genreName": "viking folk",
+      "positioning": {
+        "top": 11355,
+        "left": 425
+      },
+      "style": {
+        "color": "#778f64",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/15e6b92e3e2885dd719b9a287dba13d869554d52",
+        "title": "e.g. Ursprung \"Kauna\"",
+        "trackId": "64Xu99c0KJQsUDiBvmPolT"
+      },
+      "elementId": "item1637",
+      "href": "https://everynoise.com/engenremap-vikingfolk.html"
+    },
+    {
+      "genreName": "hurdy-gurdy",
+      "positioning": {
+        "top": 9884,
+        "left": 350
+      },
+      "style": {
+        "color": "#a97936",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f790c20f998ee11d4b6e5a3a9daf4d0abdebce10",
+        "title": "e.g. Faun \"Tanz mit mir\"",
+        "trackId": "3zodQoSA9p2jwSlFrYkzHF"
+      },
+      "elementId": "item2068",
+      "href": "https://everynoise.com/engenremap-hurdygurdy.html"
+    },
+    {
+      "genreName": "nordic folk",
+      "positioning": {
+        "top": 15196,
+        "left": 469
+      },
+      "style": {
+        "color": "#629c40",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e9271e9f2b81bba62d234fece60114f9aba5c8e8",
+        "title": "e.g. Hedningarna \"Räven\"",
+        "trackId": "1tzL0ZN9RGFPROrFikLVZk"
+      },
+      "elementId": "item2754",
+      "href": "https://everynoise.com/engenremap-nordicfolk.html"
+    },
+    {
+      "genreName": "folkmusik",
+      "positioning": {
+        "top": 17358,
+        "left": 561
+      },
+      "style": {
+        "color": "#579f33",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8ef825c47435f77515e20b62719825a436ec195c",
+        "title": "e.g. Per Gudmundson \"Hökpers Vals\"",
+        "trackId": "211ajaDf6My6nRhPTFmlwy"
+      },
+      "elementId": "item3014",
+      "href": "https://everynoise.com/engenremap-folkmusik.html"
+    }
   ]
 }

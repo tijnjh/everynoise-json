@@ -15,10 +15,62 @@
   },
   "elementId": "item45",
   "href": "https://everynoise.com/artistprofile.html?id=2b0647Tg7I5io0LTaQFQrn",
-  "id": "2b0647Tg7I5io0LTaQFQrn",
+  "spotifyId": "2b0647Tg7I5io0LTaQFQrn",
+  "itunesId": null,
   "genres": [
-    "brazilianthrashmetal",
-    "christianthrashmetal",
-    "metalcristao"
+    {
+      "genreName": "brazilian thrash metal",
+      "positioning": {
+        "top": 10036,
+        "left": 268
+      },
+      "style": {
+        "color": "#ea413e",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/56520de853d7042a174ce23f7a80107c07bf6601",
+        "title": "e.g. Flageladör \"Nas Minhas Veias Corre Fogo\"",
+        "trackId": "62ScmRYVjE0sdaavz6ArdC"
+      },
+      "elementId": "item2659",
+      "href": "https://everynoise.com/engenremap-brazilianthrashmetal.html"
+    },
+    {
+      "genreName": "christian thrash metal",
+      "positioning": {
+        "top": 8668,
+        "left": 312
+      },
+      "style": {
+        "color": "#da5741",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/127a157120fcb008ca46732ffad7598090f0c72b",
+        "title": "e.g. Grave Forsaken \"Run for Your Life\"",
+        "trackId": "7ubEMBU23vhBGv6cTkJQIZ"
+      },
+      "elementId": "item5544",
+      "href": "https://everynoise.com/engenremap-christianthrashmetal.html"
+    },
+    {
+      "genreName": "metal cristao",
+      "positioning": {
+        "top": 8025,
+        "left": 225
+      },
+      "style": {
+        "color": "#d8533c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ee0e07ab00d2d922016231edbe55dab4c310b422",
+        "title": "e.g. Implement \"Pentecostal Insanity\"",
+        "trackId": "5FVPn1COdE3krnjhCVzDqy"
+      },
+      "elementId": "item6003",
+      "href": "https://everynoise.com/engenremap-metalcristao.html"
+    }
   ]
 }

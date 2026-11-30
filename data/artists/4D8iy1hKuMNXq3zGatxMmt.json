@@ -15,9 +15,44 @@
   },
   "elementId": "item40",
   "href": "https://everynoise.com/artistprofile.html?id=4D8iy1hKuMNXq3zGatxMmt",
-  "id": "4D8iy1hKuMNXq3zGatxMmt",
+  "spotifyId": "4D8iy1hKuMNXq3zGatxMmt",
+  "itunesId": null,
   "genres": [
-    "beatdown",
-    "newenglandhardcore"
+    {
+      "genreName": "beatdown",
+      "positioning": {
+        "top": 9971,
+        "left": 331
+      },
+      "style": {
+        "color": "#e4532b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f30f7836acfbb4e5621acea2e3ce465d6d1afe7b",
+        "title": "e.g. Circle of Death \"Circle of Death\"",
+        "trackId": "7CABuFaezrc46OzkpUnxPC"
+      },
+      "elementId": "item3421",
+      "href": "https://everynoise.com/engenremap-beatdown.html"
+    },
+    {
+      "genreName": "new england hardcore",
+      "positioning": {
+        "top": 10527,
+        "left": 220
+      },
+      "style": {
+        "color": "#e54642",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d11c38ca77bde90623751ddfdb0c3a8b67d14203",
+        "title": "e.g. Street Power \"Leech\"",
+        "trackId": "21xcGKZuN8jF4rzio4LrdM"
+      },
+      "elementId": "item5414",
+      "href": "https://everynoise.com/engenremap-newenglandhardcore.html"
+    }
   ]
 }

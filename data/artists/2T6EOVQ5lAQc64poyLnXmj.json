@@ -15,9 +15,44 @@
   },
   "elementId": "item143",
   "href": "https://everynoise.com/artistprofile.html?id=2T6EOVQ5lAQc64poyLnXmj",
-  "id": "2T6EOVQ5lAQc64poyLnXmj",
+  "spotifyId": "2T6EOVQ5lAQc64poyLnXmj",
+  "itunesId": null,
   "genres": [
-    "indiehiphop",
-    "brocktonhiphop"
+    {
+      "genreName": "indie hip hop",
+      "positioning": {
+        "top": 11107,
+        "left": 1032
+      },
+      "style": {
+        "color": "#978d07",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/10d771cbcb255a9ff256fb843f2f7699c3a01964",
+        "title": "e.g. femdot. \"94 Camry Music\"",
+        "trackId": "29BXvdSR0ucyQ4m6WwdHRh"
+      },
+      "elementId": "item595",
+      "href": "https://everynoise.com/engenremap-indiehiphop.html"
+    },
+    {
+      "genreName": "brockton hip hop",
+      "positioning": {
+        "top": 11980,
+        "left": 1023
+      },
+      "style": {
+        "color": "#8c9113",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4ef4c587f3664945436e576b53941dec848384f0",
+        "title": "e.g. Meech \"BOLD Willow Tree\"",
+        "trackId": "2GvYkRwBvJFcZWAebkfK2A"
+      },
+      "elementId": "item5307",
+      "href": "https://everynoise.com/engenremap-brocktonhiphop.html"
+    }
   ]
 }

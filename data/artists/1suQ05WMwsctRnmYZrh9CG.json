@@ -15,9 +15,44 @@
   },
   "elementId": "item92",
   "href": "https://everynoise.com/artistprofile.html?id=1suQ05WMwsctRnmYZrh9CG",
-  "id": "1suQ05WMwsctRnmYZrh9CG",
+  "spotifyId": "1suQ05WMwsctRnmYZrh9CG",
+  "itunesId": 78723639,
   "genres": [
-    "irishfolk",
-    "irishaccordion"
+    {
+      "genreName": "irish folk",
+      "positioning": {
+        "top": 17278,
+        "left": 756
+      },
+      "style": {
+        "color": "#5e961c",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/53722244dc40c8dd95aed37eded2a3c604b31b0c",
+        "title": "e.g. De Dannan \"The Wren's Nest\"",
+        "trackId": "5dW0XRu5qb8sU6XsuIYlGk"
+      },
+      "elementId": "item1592",
+      "href": "https://everynoise.com/engenremap-irishfolk.html"
+    },
+    {
+      "genreName": "irish accordion",
+      "positioning": {
+        "top": 15299,
+        "left": 760
+      },
+      "style": {
+        "color": "#7d9c49",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/efbd80e14b46f0eb36d0da57ea1631c766afdeb7",
+        "title": "e.g. Jackie Daly \"Ashoken Farewell\"",
+        "trackId": "13qVCPAVhUb4I7dY0BjckG"
+      },
+      "elementId": "item5211",
+      "href": "https://everynoise.com/engenremap-irishaccordion.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item84",
   "href": "https://everynoise.com/artistprofile.html?id=0IbEbzrygi9id1ye5pfHp5",
-  "id": "0IbEbzrygi9id1ye5pfHp5",
+  "spotifyId": "0IbEbzrygi9id1ye5pfHp5",
+  "itunesId": null,
   "genres": [
-    "organicambient",
-    "deepambient"
+    {
+      "genreName": "organic ambient",
+      "positioning": {
+        "top": 19487,
+        "left": 67
+      },
+      "style": {
+        "color": "#319edc",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f7ca89f86d78c72d9df6886daecb9c6607042612",
+        "title": "e.g. Stilhed \"Blis\"",
+        "trackId": "7pVau53NvKbQ02gKoDgxJi"
+      },
+      "elementId": "item2028",
+      "href": "https://everynoise.com/engenremap-organicambient.html"
+    },
+    {
+      "genreName": "deep ambient",
+      "positioning": {
+        "top": 17137,
+        "left": 117
+      },
+      "style": {
+        "color": "#4392d5",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f36c18981c404ecdc7553750486496e0f2144540",
+        "title": "e.g. Resonant Drift \"Deep Things\"",
+        "trackId": "7H9iV6iYAjKfnadSnryhNi"
+      },
+      "elementId": "item4286",
+      "href": "https://everynoise.com/engenremap-deepambient.html"
+    }
   ]
 }

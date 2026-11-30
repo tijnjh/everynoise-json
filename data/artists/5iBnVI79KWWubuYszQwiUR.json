@@ -15,9 +15,44 @@
   },
   "elementId": "item23",
   "href": "https://everynoise.com/artistprofile.html?id=5iBnVI79KWWubuYszQwiUR",
-  "id": "5iBnVI79KWWubuYszQwiUR",
+  "spotifyId": "5iBnVI79KWWubuYszQwiUR",
+  "itunesId": null,
   "genres": [
-    "technicalthrash",
-    "serbianmetal"
+    {
+      "genreName": "technical thrash",
+      "positioning": {
+        "top": 9376,
+        "left": 214
+      },
+      "style": {
+        "color": "#e04664",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/edf2baedaa7b70e2657cb74cf0dd0d1ecc9929c8",
+        "title": "e.g. Coroner \"Semtex Revolution\"",
+        "trackId": "6ZpcI3ZJtbbONbJ6LQm1XO"
+      },
+      "elementId": "item3177",
+      "href": "https://everynoise.com/engenremap-technicalthrash.html"
+    },
+    {
+      "genreName": "serbian metal",
+      "positioning": {
+        "top": 7755,
+        "left": 201
+      },
+      "style": {
+        "color": "#d9573e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/21dadb9e8f679371242bea72b2facecaef3b1e49",
+        "title": "e.g. Mortal Kombat \"Papučar\"",
+        "trackId": "2mAuvauSk7Bh39cil5j6N7"
+      },
+      "elementId": "item5824",
+      "href": "https://everynoise.com/engenremap-serbianmetal.html"
+    }
   ]
 }

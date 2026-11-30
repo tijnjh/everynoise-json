@@ -15,9 +15,44 @@
   },
   "elementId": "item144",
   "href": "https://everynoise.com/artistprofile.html?id=1A6wPlhGncRAkj3toHgRrp",
-  "id": "1A6wPlhGncRAkj3toHgRrp",
+  "spotifyId": "1A6wPlhGncRAkj3toHgRrp",
+  "itunesId": null,
   "genres": [
-    "torontoindie",
-    "canadianshoegaze"
+    {
+      "genreName": "toronto indie",
+      "positioning": {
+        "top": 9798,
+        "left": 443
+      },
+      "style": {
+        "color": "#998430",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d46b76a3887bc80ea67b6eeeb51c532405ba9f18",
+        "title": "e.g. The Beaches \"Blame Brett\"",
+        "trackId": "6twjuBZfRJIZnoHrghzWLk"
+      },
+      "elementId": "item987",
+      "href": "https://everynoise.com/engenremap-torontoindie.html"
+    },
+    {
+      "genreName": "canadian shoegaze",
+      "positioning": {
+        "top": 8407,
+        "left": 163
+      },
+      "style": {
+        "color": "#a47d84",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/575468d349d43d767a6d9b5648b41bb71b27053c",
+        "title": "e.g. No Joy \"Hare Tarot Lies\"",
+        "trackId": "5MPwtPihKgW44mnH80rpX1"
+      },
+      "elementId": "item5405",
+      "href": "https://everynoise.com/engenremap-canadianshoegaze.html"
+    }
   ]
 }

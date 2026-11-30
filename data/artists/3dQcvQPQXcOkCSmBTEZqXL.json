@@ -15,10 +15,62 @@
   },
   "elementId": "item27",
   "href": "https://everynoise.com/artistprofile.html?id=3dQcvQPQXcOkCSmBTEZqXL",
-  "id": "3dQcvQPQXcOkCSmBTEZqXL",
+  "spotifyId": "3dQcvQPQXcOkCSmBTEZqXL",
+  "itunesId": 24054665,
   "genres": [
-    "classicbelgianpop",
-    "vlaamsekinderliedje",
-    "vlaamsecabaret"
+    {
+      "genreName": "classic belgian pop",
+      "positioning": {
+        "top": 8638,
+        "left": 724
+      },
+      "style": {
+        "color": "#9d8707",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1426ae05f5fec7b7078ed026f7e6211e99b2e016",
+        "title": "e.g. Bart Van Den Bossche \"Ga Met Me Mee (Jij Bent De Zon)\"",
+        "trackId": "2x6dUEbXJQK4juw7mt3Pmi"
+      },
+      "elementId": "item1915",
+      "href": "https://everynoise.com/engenremap-classicbelgianpop.html"
+    },
+    {
+      "genreName": "vlaamse kinderliedje",
+      "positioning": {
+        "top": 11278,
+        "left": 1002
+      },
+      "style": {
+        "color": "#98840c",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c533fbad6ada5e7749c2fc7114b0f6113c72d93c",
+        "title": "e.g. Studio 100 \"Festival\"",
+        "trackId": "036aZkwaxB3xrK7gIypqpg"
+      },
+      "elementId": "item2307",
+      "href": "https://everynoise.com/engenremap-vlaamsekinderliedje.html"
+    },
+    {
+      "genreName": "vlaamse cabaret",
+      "positioning": {
+        "top": 15496,
+        "left": 998
+      },
+      "style": {
+        "color": "#857207",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9b3d8e5139f4164b492d4152136ba3368479d51f",
+        "title": "e.g. Gunter Lamoot \"Imitaties\"",
+        "trackId": "2FhjXXIPbD1d8UwryI5sCx"
+      },
+      "elementId": "item4325",
+      "href": "https://everynoise.com/engenremap-vlaamsecabaret.html"
+    }
   ]
 }

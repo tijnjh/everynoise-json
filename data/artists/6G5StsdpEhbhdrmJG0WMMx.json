@@ -15,9 +15,44 @@
   },
   "elementId": "item35",
   "href": "https://everynoise.com/artistprofile.html?id=6G5StsdpEhbhdrmJG0WMMx",
-  "id": "6G5StsdpEhbhdrmJG0WMMx",
+  "spotifyId": "6G5StsdpEhbhdrmJG0WMMx",
+  "itunesId": null,
   "genres": [
-    "norwegianrock",
-    "norwegianpunkrock"
+    {
+      "genreName": "norwegian rock",
+      "positioning": {
+        "top": 9786,
+        "left": 374
+      },
+      "style": {
+        "color": "#b57121",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4259b9ca04625bb3b8dcfb8703b61e13af10a30a",
+        "title": "e.g. Raga Rockers \"Noen å hate\"",
+        "trackId": "7BF9qnpZtRuQ0jxhEL327e"
+      },
+      "elementId": "item1857",
+      "href": "https://everynoise.com/engenremap-norwegianrock.html"
+    },
+    {
+      "genreName": "norwegian punk rock",
+      "positioning": {
+        "top": 7200,
+        "left": 253
+      },
+      "style": {
+        "color": "#e0541d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/03e1dcc820fe222ce21815bd4dedd9974e1985aa",
+        "title": "e.g. Laarhöne \"Skål for Ingenting\"",
+        "trackId": "2aYDnstuEWws2T5r85cbgp"
+      },
+      "elementId": "item3945",
+      "href": "https://everynoise.com/engenremap-norwegianpunkrock.html"
+    }
   ]
 }

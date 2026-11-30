@@ -15,9 +15,44 @@
   },
   "elementId": "item83",
   "href": "https://everynoise.com/artistprofile.html?id=1FuGXhS9KcNy6YF2PZqLj1",
-  "id": "1FuGXhS9KcNy6YF2PZqLj1",
+  "spotifyId": "1FuGXhS9KcNy6YF2PZqLj1",
+  "itunesId": 160611430,
   "genres": [
-    "enka",
-    "japanesefolk"
+    {
+      "genreName": "enka",
+      "positioning": {
+        "top": 14991,
+        "left": 427
+      },
+      "style": {
+        "color": "#6c9d10",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/67390eae89872149438901b8bca6ae778e8678b6",
+        "title": "e.g. Eisaku Okawa \"さざんかの宿\"",
+        "trackId": "0KDuoTEuIKKIjsB5ljqBpm"
+      },
+      "elementId": "item2369",
+      "href": "https://everynoise.com/engenremap-enka.html"
+    },
+    {
+      "genreName": "japanese folk",
+      "positioning": {
+        "top": 14749,
+        "left": 566
+      },
+      "style": {
+        "color": "#679611",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4361a634c9522da6a091c15e203eb2dec522c88d",
+        "title": "e.g. Norihiko Hashida And Shoebelts \"風\"",
+        "trackId": "2mI6RZlxVuwXa7lNOmmDiU"
+      },
+      "elementId": "item2424",
+      "href": "https://everynoise.com/engenremap-japanesefolk.html"
+    }
   ]
 }

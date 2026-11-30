@@ -15,9 +15,44 @@
   },
   "elementId": "item12",
   "href": "https://everynoise.com/artistprofile.html?id=4D2G48IdJKhcdZ5c1dqp5Z",
-  "id": "4D2G48IdJKhcdZ5c1dqp5Z",
+  "spotifyId": "4D2G48IdJKhcdZ5c1dqp5Z",
+  "itunesId": 325514394,
   "genres": [
-    "chiptune",
-    "swedishsynth"
+    {
+      "genreName": "chiptune",
+      "positioning": {
+        "top": 4939,
+        "left": 591
+      },
+      "style": {
+        "color": "#a187a9",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a62e5d837fa8c3e3e97d79db47ad8820bfc9e36b",
+        "title": "e.g. Dubmood \"The Scene Is Dead (MASTER BOOT RECORD Remix)\"",
+        "trackId": "4WxmlI6IjRJJYcfRHU25BB"
+      },
+      "elementId": "item1568",
+      "href": "https://everynoise.com/engenremap-chiptune.html"
+    },
+    {
+      "genreName": "swedish synth",
+      "positioning": {
+        "top": 2148,
+        "left": 777
+      },
+      "style": {
+        "color": "#bb865b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0e1db8322584dbfe4c7aada524283d24eb5c24c4",
+        "title": "e.g. Train To Spain \"My Spirit Is Free\"",
+        "trackId": "2tikUlxgcB4v7PYPgqU5aC"
+      },
+      "elementId": "item3050",
+      "href": "https://everynoise.com/engenremap-swedishsynth.html"
+    }
   ]
 }

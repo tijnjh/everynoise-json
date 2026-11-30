@@ -15,10 +15,62 @@
   },
   "elementId": "item68",
   "href": "https://everynoise.com/artistprofile.html?id=3WCgpX4P8qhtr38zmhf3bB",
-  "id": "3WCgpX4P8qhtr38zmhf3bB",
+  "spotifyId": "3WCgpX4P8qhtr38zmhf3bB",
+  "itunesId": null,
   "genres": [
-    "frenchmetal",
-    "atmosphericsludge",
-    "sludgecore"
+    {
+      "genreName": "french metal",
+      "positioning": {
+        "top": 7383,
+        "left": 212
+      },
+      "style": {
+        "color": "#d55957",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/281129bab48411d1fe385fda7617373063077e5f",
+        "title": "e.g. Blut Aus Nord \"Chorea Macchabeorum\"",
+        "trackId": "7m1qTSmWhE90fbB5lfGa0C"
+      },
+      "elementId": "item1943",
+      "href": "https://everynoise.com/engenremap-frenchmetal.html"
+    },
+    {
+      "genreName": "atmospheric sludge",
+      "positioning": {
+        "top": 10318,
+        "left": 203
+      },
+      "style": {
+        "color": "#b271a3",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/35a6aabc13649874b4684dd4c3d467b6e773d469",
+        "title": "e.g. Cult Of Luna \"Cold Burn\"",
+        "trackId": "5PicWccABB6u19lRuMgqid"
+      },
+      "elementId": "item4058",
+      "href": "https://everynoise.com/engenremap-atmosphericsludge.html"
+    },
+    {
+      "genreName": "sludgecore",
+      "positioning": {
+        "top": 10831,
+        "left": 95
+      },
+      "style": {
+        "color": "#d24f88",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/51ddd3ba75a2273584d4afe07350e828b0a8c3e3",
+        "title": "e.g. Cult Leader \"to: Achlys\"",
+        "trackId": "4SuMs8JHla5ClmNU8ZIfNV"
+      },
+      "elementId": "item5052",
+      "href": "https://everynoise.com/engenremap-sludgecore.html"
+    }
   ]
 }

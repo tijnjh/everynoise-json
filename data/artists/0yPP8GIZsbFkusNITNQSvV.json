@@ -15,9 +15,44 @@
   },
   "elementId": "item57",
   "href": "https://everynoise.com/artistprofile.html?id=0yPP8GIZsbFkusNITNQSvV",
-  "id": "0yPP8GIZsbFkusNITNQSvV",
+  "spotifyId": "0yPP8GIZsbFkusNITNQSvV",
+  "itunesId": null,
   "genres": [
-    "classicsoundtrack",
-    "spytrack"
+    {
+      "genreName": "classic soundtrack",
+      "positioning": {
+        "top": 18902,
+        "left": 300
+      },
+      "style": {
+        "color": "#45979e",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3824a8a05295f15095bc642ebcd99cf5dffe8655",
+        "title": "e.g. Alfred Newman \"Airport Love Theme #2\"",
+        "trackId": "4ts4qtl704shlLJb1jkffh"
+      },
+      "elementId": "item1093",
+      "href": "https://everynoise.com/engenremap-classicsoundtrack.html"
+    },
+    {
+      "genreName": "spytrack",
+      "positioning": {
+        "top": 12511,
+        "left": 756
+      },
+      "style": {
+        "color": "#718d9e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/23f8b92a3bc2a2b44533aa08757c14ef35dea15d",
+        "title": "e.g. Brian Bennett \"Solstice\"",
+        "trackId": "6zaXiO68HYdJZY8skqLjSG"
+      },
+      "elementId": "item3543",
+      "href": "https://everynoise.com/engenremap-spytrack.html"
+    }
   ]
 }

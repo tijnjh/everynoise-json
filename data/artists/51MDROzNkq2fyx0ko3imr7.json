@@ -15,9 +15,44 @@
   },
   "elementId": "item42",
   "href": "https://everynoise.com/artistprofile.html?id=51MDROzNkq2fyx0ko3imr7",
-  "id": "51MDROzNkq2fyx0ko3imr7",
+  "spotifyId": "51MDROzNkq2fyx0ko3imr7",
+  "itunesId": 250991573,
   "genres": [
-    "funeraldoom",
-    "lovecraftianmetal"
+    {
+      "genreName": "funeral doom",
+      "positioning": {
+        "top": 11357,
+        "left": 50
+      },
+      "style": {
+        "color": "#8882b0",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b4d49070405fa7391579f1c881c6a1635c003af4",
+        "title": "e.g. Mournful Congregation \"The Indwelling Ascent\"",
+        "trackId": "05hK5CVkjtvdsb5A5EZrYQ"
+      },
+      "elementId": "item4977",
+      "href": "https://everynoise.com/engenremap-funeraldoom.html"
+    },
+    {
+      "genreName": "lovecraftian metal",
+      "positioning": {
+        "top": 9094,
+        "left": 145
+      },
+      "style": {
+        "color": "#d35287",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/43858114a6dd131a9f65a1c2fc4cdae3aa3e4f29",
+        "title": "e.g. Sulphur Aeon \"Hammer From The Howling Void\"",
+        "trackId": "4UWMzooh5IDW1WzrMjq6dY"
+      },
+      "elementId": "item5094",
+      "href": "https://everynoise.com/engenremap-lovecraftianmetal.html"
+    }
   ]
 }

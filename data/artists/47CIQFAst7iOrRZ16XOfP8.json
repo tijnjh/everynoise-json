@@ -15,9 +15,44 @@
   },
   "elementId": "item7",
   "href": "https://everynoise.com/artistprofile.html?id=47CIQFAst7iOrRZ16XOfP8",
-  "id": "47CIQFAst7iOrRZ16XOfP8",
+  "spotifyId": "47CIQFAst7iOrRZ16XOfP8",
+  "itunesId": null,
   "genres": [
-    "idolkayo",
-    "technokayo"
+    {
+      "genreName": "idol kayo",
+      "positioning": {
+        "top": 7014,
+        "left": 736
+      },
+      "style": {
+        "color": "#a1860f",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/60096f1b2e0d61f38e4e7f49860edf7189c18463",
+        "title": "e.g. Iyo Matsumoto \"センチメンタル・ジャーニー\"",
+        "trackId": "6028CJWqOazuIkCT1StSmg"
+      },
+      "elementId": "item1604",
+      "href": "https://everynoise.com/engenremap-idolkayo.html"
+    },
+    {
+      "genreName": "techno kayo",
+      "positioning": {
+        "top": 7198,
+        "left": 772
+      },
+      "style": {
+        "color": "#9d8520",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/89241d44a3fca8b3f86c5ed6cb22e1fa963e3452",
+        "title": "e.g. 香坂みゆき \"ニュアンスしましょ\"",
+        "trackId": "5ZEcJ1EvQrk9YtWtAdPLxS"
+      },
+      "elementId": "item2083",
+      "href": "https://everynoise.com/engenremap-technokayo.html"
+    }
   ]
 }

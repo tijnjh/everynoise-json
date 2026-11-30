@@ -15,11 +15,80 @@
   },
   "elementId": "item8",
   "href": "https://everynoise.com/artistprofile.html?id=6wXjctGBzxkT0ghwfQ8FC0",
-  "id": "6wXjctGBzxkT0ghwfQ8FC0",
+  "spotifyId": "6wXjctGBzxkT0ghwfQ8FC0",
+  "itunesId": 273311795,
   "genres": [
-    "celticrock",
-    "celtic",
-    "irishfolk",
-    "irishpubsong"
+    {
+      "genreName": "celtic rock",
+      "positioning": {
+        "top": 10956,
+        "left": 439
+      },
+      "style": {
+        "color": "#a1811d",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ac2998ec85cf529f6ae6af384b756f92c9a4dbdc",
+        "title": "e.g. Young Dubliners \"Foggy Dew\"",
+        "trackId": "3P5xGbdRQxsCOAcrz9B6GN"
+      },
+      "elementId": "item592",
+      "href": "https://everynoise.com/engenremap-celticrock.html"
+    },
+    {
+      "genreName": "celtic",
+      "positioning": {
+        "top": 16102,
+        "left": 501
+      },
+      "style": {
+        "color": "#6a982a",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9978210220f11fdd2ab9f8240cd7892e267c67c3",
+        "title": "e.g. Altan \"The Gap of Dreams / Nia’s Jig / The Beekeeper\"",
+        "trackId": "5MH17KACijBOpJZ6VGVibO"
+      },
+      "elementId": "item1008",
+      "href": "https://everynoise.com/engenremap-celtic.html"
+    },
+    {
+      "genreName": "irish folk",
+      "positioning": {
+        "top": 17278,
+        "left": 756
+      },
+      "style": {
+        "color": "#5e961c",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/53722244dc40c8dd95aed37eded2a3c604b31b0c",
+        "title": "e.g. De Dannan \"The Wren's Nest\"",
+        "trackId": "5dW0XRu5qb8sU6XsuIYlGk"
+      },
+      "elementId": "item1592",
+      "href": "https://everynoise.com/engenremap-irishfolk.html"
+    },
+    {
+      "genreName": "irish pub song",
+      "positioning": {
+        "top": 16248,
+        "left": 795
+      },
+      "style": {
+        "color": "#668f0c",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fa03b1f67b6a13e969628fb2f8ca6adb07f677ce",
+        "title": "e.g. Cu Chulainn \"Ramblin' Rover\"",
+        "trackId": "3YVT63lARzxQxUAhSmenzc"
+      },
+      "elementId": "item2933",
+      "href": "https://everynoise.com/engenremap-irishpubsong.html"
+    }
   ]
 }

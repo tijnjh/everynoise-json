@@ -15,9 +15,44 @@
   },
   "elementId": "item56",
   "href": "https://everynoise.com/artistprofile.html?id=1oYpm126We2245DhIOkxvM",
-  "id": "1oYpm126We2245DhIOkxvM",
+  "spotifyId": "1oYpm126We2245DhIOkxvM",
+  "itunesId": null,
   "genres": [
-    "rappolitico",
-    "musicaindigenalatinoamericana"
+    {
+      "genreName": "rap politico",
+      "positioning": {
+        "top": 12413,
+        "left": 1045
+      },
+      "style": {
+        "color": "#b87b09",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/81ef61df4144c658bb60edb8abed72756fd3cae7",
+        "title": "e.g. Los Chikos del Maiz \"Paraísos Artificiales\"",
+        "trackId": "4NRhgNtobQUhWQM0kOez7a"
+      },
+      "elementId": "item717",
+      "href": "https://everynoise.com/engenremap-rappolitico.html"
+    },
+    {
+      "genreName": "musica indigena latinoamericana",
+      "positioning": {
+        "top": 13454,
+        "left": 913
+      },
+      "style": {
+        "color": "#8f8f0e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8d6283dda850d37e22edbe3cbad2a10f94d8c227",
+        "title": "e.g. Sara Curruchich \"Pueblos\"",
+        "trackId": "2ltzhhkOVknGFL1WPAxTP3"
+      },
+      "elementId": "item3208",
+      "href": "https://everynoise.com/engenremap-musicaindigenalatinoamericana.html"
+    }
   ]
 }

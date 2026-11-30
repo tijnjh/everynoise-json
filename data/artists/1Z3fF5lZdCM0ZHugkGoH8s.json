@@ -15,13 +15,116 @@
   },
   "elementId": "item119",
   "href": "https://everynoise.com/artistprofile.html?id=1Z3fF5lZdCM0ZHugkGoH8s",
-  "id": "1Z3fF5lZdCM0ZHugkGoH8s",
+  "spotifyId": "1Z3fF5lZdCM0ZHugkGoH8s",
+  "itunesId": 565269,
   "genres": [
-    "classical",
-    "compositionalambient",
-    "experimental",
-    "contemporaryclassical",
-    "americancontemporaryclassical",
-    "avantgarde"
+    {
+      "genreName": "classical",
+      "positioning": {
+        "top": 21730,
+        "left": 380
+      },
+      "style": {
+        "color": "#24a193",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/13025c200f29b51f981e9821274b18090cd7d2d0",
+        "title": "e.g. Richard Strauss \"Morgen, Op. 27 No. 4 (Arr. Reger for Piano)\"",
+        "trackId": "1YHB1xwXPgCkuGjQ0prNdb"
+      },
+      "elementId": "item151",
+      "href": "https://everynoise.com/engenremap-classical.html"
+    },
+    {
+      "genreName": "compositional ambient",
+      "positioning": {
+        "top": 20317,
+        "left": 366
+      },
+      "style": {
+        "color": "#29a5be",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cdf16706e57a63373e0969bf6b1de5a0cfa47550",
+        "title": "e.g. Jóhann Jóhannsson \"A Model of the Universe\"",
+        "trackId": "5ay0cvjtVAbMLOe8gTadFh"
+      },
+      "elementId": "item314",
+      "href": "https://everynoise.com/engenremap-compositionalambient.html"
+    },
+    {
+      "genreName": "experimental",
+      "positioning": {
+        "top": 14587,
+        "left": 519
+      },
+      "style": {
+        "color": "#7b7861",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6a2fe231a3cc654cb08c07b03c6526d863714f1d",
+        "title": "e.g. Faust \"Jennifer - 2006 Digital Remaster\"",
+        "trackId": "71WhsFMZI3JhEczyfbaq9d"
+      },
+      "elementId": "item1412",
+      "href": "https://everynoise.com/engenremap-experimental.html"
+    },
+    {
+      "genreName": "contemporary classical",
+      "positioning": {
+        "top": 21803,
+        "left": 329
+      },
+      "style": {
+        "color": "#1d9e96",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bffd59b41d8743374db2f2e44ca756d0ef02ce74",
+        "title": "e.g. Sofia Gubaidulina \"String Quartet No. 2\"",
+        "trackId": "0SmH4R3Crc2MjeKXZRWszq"
+      },
+      "elementId": "item1655",
+      "href": "https://everynoise.com/engenremap-contemporaryclassical.html"
+    },
+    {
+      "genreName": "american contemporary classical",
+      "positioning": {
+        "top": 21316,
+        "left": 384
+      },
+      "style": {
+        "color": "#1ea1a1",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a2aeaffc67625ec826307b8215ad569d085e35a6",
+        "title": "e.g. John Cage \"In a Landscape\"",
+        "trackId": "1qbrS9PKOzsack0g7LiBhh"
+      },
+      "elementId": "item2314",
+      "href": "https://everynoise.com/engenremap-americancontemporaryclassical.html"
+    },
+    {
+      "genreName": "avant-garde",
+      "positioning": {
+        "top": 21267,
+        "left": 356
+      },
+      "style": {
+        "color": "#219679",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/237d792ebcca1bf56620c7446693d0b3078041c5",
+        "title": "e.g. Iannis Xenakis \"Metastaseis\"",
+        "trackId": "1efDBHuz4k6Zei6chsAwfq"
+      },
+      "elementId": "item2853",
+      "href": "https://everynoise.com/engenremap-avantgarde.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item81",
   "href": "https://everynoise.com/artistprofile.html?id=19MrcJ1OoTkfdqcThcsnwb",
-  "id": "19MrcJ1OoTkfdqcThcsnwb",
+  "spotifyId": "19MrcJ1OoTkfdqcThcsnwb",
+  "itunesId": null,
   "genres": [
-    "edmontonindie",
-    "albertacountry"
+    {
+      "genreName": "edmonton indie",
+      "positioning": {
+        "top": 9465,
+        "left": 554
+      },
+      "style": {
+        "color": "#97862a",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ed3c14456957606eab7464734c0784d102e7f7e4",
+        "title": "e.g. Scenic Route to Alaska \"Love Keeps\"",
+        "trackId": "23IJVlSoWA8WDFGcpeya6H"
+      },
+      "elementId": "item564",
+      "href": "https://everynoise.com/engenremap-edmontonindie.html"
+    },
+    {
+      "genreName": "alberta country",
+      "positioning": {
+        "top": 6221,
+        "left": 554
+      },
+      "style": {
+        "color": "#a98901",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d2b9517025a5963eb6a24542c6fb45cb40b554cf",
+        "title": "e.g. Gord Bamford \"When Your Lips Are so Close\"",
+        "trackId": "3WWNOzVivmz66NJtyWMuXR"
+      },
+      "elementId": "item2470",
+      "href": "https://everynoise.com/engenremap-albertacountry.html"
+    }
   ]
 }

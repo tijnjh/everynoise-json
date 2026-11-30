@@ -15,9 +15,44 @@
   },
   "elementId": "item14",
   "href": "https://everynoise.com/artistprofile.html?id=677NtrMPiyPumrSUs8lBKk",
-  "id": "677NtrMPiyPumrSUs8lBKk",
+  "spotifyId": "677NtrMPiyPumrSUs8lBKk",
+  "itunesId": null,
   "genres": [
-    "italianjazz",
-    "neapolitanfunk"
+    {
+      "genreName": "italian jazz",
+      "positioning": {
+        "top": 18469,
+        "left": 729
+      },
+      "style": {
+        "color": "#4d9c80",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/632e6e5aaf97efa01c6fad522dce260585c6ec30",
+        "title": "e.g. Roberto Gatto \"Il cielo (feat. Max Gazzè)\"",
+        "trackId": "2oqkxndclVVZYsZvVrhZdC"
+      },
+      "elementId": "item2894",
+      "href": "https://everynoise.com/engenremap-italianjazz.html"
+    },
+    {
+      "genreName": "neapolitan funk",
+      "positioning": {
+        "top": 5400,
+        "left": 1013
+      },
+      "style": {
+        "color": "#a28156",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/42ade880ee11a0213277aa6ce4517c8784221119",
+        "title": "e.g. Rosa \"Sera a Posillipo\"",
+        "trackId": "0z2Hcipqu5NdpJxuYXV58B"
+      },
+      "elementId": "item3155",
+      "href": "https://everynoise.com/engenremap-neapolitanfunk.html"
+    }
   ]
 }

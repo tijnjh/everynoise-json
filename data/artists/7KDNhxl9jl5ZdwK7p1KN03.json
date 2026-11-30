@@ -15,9 +15,44 @@
   },
   "elementId": "item47",
   "href": "https://everynoise.com/artistprofile.html?id=7KDNhxl9jl5ZdwK7p1KN03",
-  "id": "7KDNhxl9jl5ZdwK7p1KN03",
+  "spotifyId": "7KDNhxl9jl5ZdwK7p1KN03",
+  "itunesId": null,
   "genres": [
-    "segamauricien",
-    "seggae"
+    {
+      "genreName": "sega mauricien",
+      "positioning": {
+        "top": 6830,
+        "left": 1021
+      },
+      "style": {
+        "color": "#b48411",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1614a77da11877f8c7154885927b788a48d5cbd2",
+        "title": "e.g. Sylvain Kaleecharan \"Fam la zeness\"",
+        "trackId": "3Z6IdAAiJQWNEgxtYuMSfe"
+      },
+      "elementId": "item3825",
+      "href": "https://everynoise.com/engenremap-segamauricien.html"
+    },
+    {
+      "genreName": "seggae",
+      "positioning": {
+        "top": 6249,
+        "left": 1144
+      },
+      "style": {
+        "color": "#a88819",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3254cbc9e38db5142ee1ccc2942b2e41a2ca9f48",
+        "title": "e.g. Ras Nininn \"Obzerve\"",
+        "trackId": "1M77Sx8a9zf40DQ6xPUD9y"
+      },
+      "elementId": "item5000",
+      "href": "https://everynoise.com/engenremap-seggae.html"
+    }
   ]
 }

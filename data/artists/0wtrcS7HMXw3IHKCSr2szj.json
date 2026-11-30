@@ -15,9 +15,44 @@
   },
   "elementId": "item76",
   "href": "https://everynoise.com/artistprofile.html?id=0wtrcS7HMXw3IHKCSr2szj",
-  "id": "0wtrcS7HMXw3IHKCSr2szj",
+  "spotifyId": "0wtrcS7HMXw3IHKCSr2szj",
+  "itunesId": null,
   "genres": [
-    "progressivebluegrass",
-    "bayareaindie"
+    {
+      "genreName": "progressive bluegrass",
+      "positioning": {
+        "top": 15349,
+        "left": 751
+      },
+      "style": {
+        "color": "#779436",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/09b9ed261aaad519d1d29283fcbb96f0cf5a104a",
+        "title": "e.g. Sam Bush \"Play By Your Own Rules\"",
+        "trackId": "1ckFSTIyJECBMf9PX0Ezhc"
+      },
+      "elementId": "item900",
+      "href": "https://everynoise.com/engenremap-progressivebluegrass.html"
+    },
+    {
+      "genreName": "bay area indie",
+      "positioning": {
+        "top": 11502,
+        "left": 484
+      },
+      "style": {
+        "color": "#a17f3a",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6a2aab5e4da1103bbc03aaa541a4313b3949eaeb",
+        "title": "e.g. Ty Segall \"My Lady's On Fire\"",
+        "trackId": "5EbTamOuKNYlEsOUGc51kE"
+      },
+      "elementId": "item1709",
+      "href": "https://everynoise.com/engenremap-bayareaindie.html"
+    }
   ]
 }

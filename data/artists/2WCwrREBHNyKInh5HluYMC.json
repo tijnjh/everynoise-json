@@ -15,9 +15,44 @@
   },
   "elementId": "item5",
   "href": "https://everynoise.com/artistprofile.html?id=2WCwrREBHNyKInh5HluYMC",
-  "id": "2WCwrREBHNyKInh5HluYMC",
+  "spotifyId": "2WCwrREBHNyKInh5HluYMC",
+  "itunesId": null,
   "genres": [
-    "northwestchinaindie",
-    "chinesepostpunk"
+    {
+      "genreName": "northwest china indie",
+      "positioning": {
+        "top": 9404,
+        "left": 581
+      },
+      "style": {
+        "color": "#8d8d30",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6bc118fb72c648e7d254484f47c695b4be2dbe39",
+        "title": "e.g. 野孩子乐队 \"眼望著北方\"",
+        "trackId": "3ZDFpBhWKitkBj1FO4qRzn"
+      },
+      "elementId": "item4758",
+      "href": "https://everynoise.com/engenremap-northwestchinaindie.html"
+    },
+    {
+      "genreName": "chinese post-punk",
+      "positioning": {
+        "top": 7436,
+        "left": 392
+      },
+      "style": {
+        "color": "#bb7670",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bafcebde35e971a5c5269127659aba87ed2a383c",
+        "title": "e.g. Birdstriking \"25\"",
+        "trackId": "0BtJF4stwyenDIFhZTaKC7"
+      },
+      "elementId": "item5509",
+      "href": "https://everynoise.com/engenremap-chinesepostpunk.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item24",
   "href": "https://everynoise.com/artistprofile.html?id=3zrnd5k4YhdtAJfYUwnuWI",
-  "id": "3zrnd5k4YhdtAJfYUwnuWI",
+  "spotifyId": "3zrnd5k4YhdtAJfYUwnuWI",
+  "itunesId": 253708126,
   "genres": [
-    "musiquepeule",
-    "maliantraditional"
+    {
+      "genreName": "musique peule",
+      "positioning": {
+        "top": 13896,
+        "left": 945
+      },
+      "style": {
+        "color": "#8e8824",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e5126102dfe143d35ed11e42a6c150b7c66fcebc",
+        "title": "e.g. Baaba Maal \"Traveller\"",
+        "trackId": "3JTUWqNUXbQrjKCj3QIHjx"
+      },
+      "elementId": "item5701",
+      "href": "https://everynoise.com/engenremap-musiquepeule.html"
+    },
+    {
+      "genreName": "malian traditional",
+      "positioning": {
+        "top": 16394,
+        "left": 1086
+      },
+      "style": {
+        "color": "#908651",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/22001604957d920344378e21e6a31b6e620745bd",
+        "title": "e.g. Abdoulaye Diabaté \"Chan-Chan\"",
+        "trackId": "6yNdiMgAmbPPVcmSlFVgej"
+      },
+      "elementId": "item6121",
+      "href": "https://everynoise.com/engenremap-maliantraditional.html"
+    }
   ]
 }

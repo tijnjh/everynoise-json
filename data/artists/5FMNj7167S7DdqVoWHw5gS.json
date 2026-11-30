@@ -15,9 +15,44 @@
   },
   "elementId": "item21",
   "href": "https://everynoise.com/artistprofile.html?id=5FMNj7167S7DdqVoWHw5gS",
-  "id": "5FMNj7167S7DdqVoWHw5gS",
+  "spotifyId": "5FMNj7167S7DdqVoWHw5gS",
+  "itunesId": null,
   "genres": [
-    "circus",
-    "bandorgan"
+    {
+      "genreName": "circus",
+      "positioning": {
+        "top": 14465,
+        "left": 677
+      },
+      "style": {
+        "color": "#788091",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ffb67be52ddc0cd4699004f5fdcb941435f2883a",
+        "title": "e.g. Sounds of the Circus \"Greatest Show On Earth\"",
+        "trackId": "1guXOWKPggei3eYVvzlk1R"
+      },
+      "elementId": "item4423",
+      "href": "https://everynoise.com/engenremap-circus.html"
+    },
+    {
+      "genreName": "band organ",
+      "positioning": {
+        "top": 16163,
+        "left": 542
+      },
+      "style": {
+        "color": "#609b86",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/096dd6ac9a6de63f8fe9164efad9e10e342b0b5f",
+        "title": "e.g. Paul Eakins \"King Cotton\"",
+        "trackId": "2RPa3KClI3VXof90hwlVEx"
+      },
+      "elementId": "item6013",
+      "href": "https://everynoise.com/engenremap-bandorgan.html"
+    }
   ]
 }

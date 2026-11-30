@@ -15,16 +15,170 @@
   },
   "elementId": "item159",
   "href": "https://everynoise.com/artistprofile.html?id=16bN8mhtDFdegWbg0z3s10",
-  "id": "16bN8mhtDFdegWbg0z3s10",
+  "spotifyId": "16bN8mhtDFdegWbg0z3s10",
+  "itunesId": 282971840,
   "genres": [
-    "alternativerock",
-    "punk",
-    "noisepop",
-    "powerpop",
-    "postpunk",
-    "posthardcore",
-    "hardcorepunk",
-    "noiserock",
-    "experimentalrock"
+    {
+      "genreName": "alternative rock",
+      "positioning": {
+        "top": 9647,
+        "left": 416
+      },
+      "style": {
+        "color": "#b86d33",
+        "fontSize": "118%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/eca519f0a85862d9510d57d59df557081d375e3a",
+        "title": "e.g. The White Stripes \"Seven Nation Army\"",
+        "trackId": "3dPQuX8Gs42Y7b454ybpMR"
+      },
+      "elementId": "item36",
+      "href": "https://everynoise.com/engenremap-alternativerock.html"
+    },
+    {
+      "genreName": "punk",
+      "positioning": {
+        "top": 8873,
+        "left": 350
+      },
+      "style": {
+        "color": "#d75421",
+        "fontSize": "111%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fca55654c7bbd62eaa1455a33b0dfaf8c9503d1c",
+        "title": "e.g. Dead Kennedys \"Holiday in Cambodia - Single Version\"",
+        "trackId": "6ZR7gzHIvcj4qvo5q4kqXN"
+      },
+      "elementId": "item114",
+      "href": "https://everynoise.com/engenremap-punk.html"
+    },
+    {
+      "genreName": "noise pop",
+      "positioning": {
+        "top": 10637,
+        "left": 337
+      },
+      "style": {
+        "color": "#ad725a",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3a8c27d8264a0a8de4ba68fd472e4bb490015214",
+        "title": "e.g. Deerhunter \"Revival\"",
+        "trackId": "2h1tUggJBTBYNbi2SqM4tK"
+      },
+      "elementId": "item434",
+      "href": "https://everynoise.com/engenremap-noisepop.html"
+    },
+    {
+      "genreName": "power pop",
+      "positioning": {
+        "top": 9439,
+        "left": 462
+      },
+      "style": {
+        "color": "#b37217",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/38b15169b018a91f5001c152333ca5d280b6c7be",
+        "title": "e.g. The Posies \"Dream All Day\"",
+        "trackId": "6NQ9hBc6yra6j9fMbnMTS7"
+      },
+      "elementId": "item552",
+      "href": "https://everynoise.com/engenremap-powerpop.html"
+    },
+    {
+      "genreName": "post-punk",
+      "positioning": {
+        "top": 9377,
+        "left": 492
+      },
+      "style": {
+        "color": "#bd6245",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1f7db8f69d217671837613469a39f2e9e17708c3",
+        "title": "e.g. Pere Ubu \"Non-Alignment Pact\"",
+        "trackId": "0rSECa18k7Gaok4eizJvuw"
+      },
+      "elementId": "item577",
+      "href": "https://everynoise.com/engenremap-postpunk.html"
+    },
+    {
+      "genreName": "post-hardcore",
+      "positioning": {
+        "top": 9660,
+        "left": 281
+      },
+      "style": {
+        "color": "#cc5e36",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/06bbdf3653d4656e6014cc5cc39b367d04deb104",
+        "title": "e.g. Drive Like Jehu \"Here Come The Rome Plows\"",
+        "trackId": "2CWA9x0ahUkluLg7hfeSdD"
+      },
+      "elementId": "item718",
+      "href": "https://everynoise.com/engenremap-posthardcore.html"
+    },
+    {
+      "genreName": "hardcore punk",
+      "positioning": {
+        "top": 10687,
+        "left": 287
+      },
+      "style": {
+        "color": "#df452d",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/dabdf303a572a3ed0a43df6061a21d7416a3878a",
+        "title": "e.g. Gang Green \"Alcohol\"",
+        "trackId": "3VLCU9gSkSHgmgXaLQ4I8I"
+      },
+      "elementId": "item796",
+      "href": "https://everynoise.com/engenremap-hardcorepunk.html"
+    },
+    {
+      "genreName": "noise rock",
+      "positioning": {
+        "top": 11002,
+        "left": 285
+      },
+      "style": {
+        "color": "#c05772",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/20fb571834b261ce0c7d236940cbf985c685db5c",
+        "title": "e.g. The Jesus Lizard \"Mouth Breather\"",
+        "trackId": "6YRslm9ng5QIwlqaU7BSHr"
+      },
+      "elementId": "item1231",
+      "href": "https://everynoise.com/engenremap-noiserock.html"
+    },
+    {
+      "genreName": "experimental rock",
+      "positioning": {
+        "top": 12599,
+        "left": 449
+      },
+      "style": {
+        "color": "#9b6b63",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cde35a4596e2408ef4580ef7bc15874813b9e786",
+        "title": "e.g. Suicide \"Surrender ('88 Version) (2023 Remaster)\"",
+        "trackId": "784ypNcE0CXkfUxUiu0U9n"
+      },
+      "elementId": "item1485",
+      "href": "https://everynoise.com/engenremap-experimentalrock.html"
+    }
   ]
 }

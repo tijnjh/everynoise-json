@@ -15,9 +15,44 @@
   },
   "elementId": "item10",
   "href": "https://everynoise.com/artistprofile.html?id=7xk2FyMhjJrRvT8MNuBrUi",
-  "id": "7xk2FyMhjJrRvT8MNuBrUi",
+  "spotifyId": "7xk2FyMhjJrRvT8MNuBrUi",
+  "itunesId": null,
   "genres": [
-    "brazilianmodernjazz",
-    "jazzcomposition"
+    {
+      "genreName": "brazilian modern jazz",
+      "positioning": {
+        "top": 16452,
+        "left": 830
+      },
+      "style": {
+        "color": "#669882",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e76fd905729d21514bbda1aae0ce1ed1ffb56d9e",
+        "title": "e.g. Léa Freire \"Samba do Arvore\"",
+        "trackId": "7aMzdg7Nb0VokERapRMINL"
+      },
+      "elementId": "item3763",
+      "href": "https://everynoise.com/engenremap-brazilianmodernjazz.html"
+    },
+    {
+      "genreName": "jazz composition",
+      "positioning": {
+        "top": 16552,
+        "left": 748
+      },
+      "style": {
+        "color": "#599a90",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7b00a12c216ce78e2a8445aa1550d181e20ca440",
+        "title": "e.g. Daniel Santiago \"Maracatu\"",
+        "trackId": "6FnIGu6Zq31ZF8alnECwX3"
+      },
+      "elementId": "item5927",
+      "href": "https://everynoise.com/engenremap-jazzcomposition.html"
+    }
   ]
 }

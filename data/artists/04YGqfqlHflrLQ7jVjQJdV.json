@@ -15,9 +15,44 @@
   },
   "elementId": "item38",
   "href": "https://everynoise.com/artistprofile.html?id=04YGqfqlHflrLQ7jVjQJdV",
-  "id": "04YGqfqlHflrLQ7jVjQJdV",
+  "spotifyId": "04YGqfqlHflrLQ7jVjQJdV",
+  "itunesId": 417978537,
   "genres": [
-    "eastcoastreggae",
-    "rochesternyindie"
+    {
+      "genreName": "east coast reggae",
+      "positioning": {
+        "top": 7950,
+        "left": 1004
+      },
+      "style": {
+        "color": "#a38d13",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4d025318a311816a77776454b37d6b7fee1117fd",
+        "title": "e.g. Sun-Dried Vibes \"Rewind This\"",
+        "trackId": "16tAHBJochJnjZsNSvBpTo"
+      },
+      "elementId": "item1759",
+      "href": "https://everynoise.com/engenremap-eastcoastreggae.html"
+    },
+    {
+      "genreName": "rochester ny indie",
+      "positioning": {
+        "top": 11107,
+        "left": 477
+      },
+      "style": {
+        "color": "#9f7d29",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6d5e34e93ca55169e06097862129e3a867ffab1b",
+        "title": "e.g. Joywave \"It's A Trip!\"",
+        "trackId": "6IY3cC281mz9q0bViUEldz"
+      },
+      "elementId": "item3623",
+      "href": "https://everynoise.com/engenremap-rochesternyindie.html"
+    }
   ]
 }

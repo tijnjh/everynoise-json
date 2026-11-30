@@ -15,11 +15,80 @@
   },
   "elementId": "item100",
   "href": "https://everynoise.com/artistprofile.html?id=2jw70GZXlAI8QzWeY2bgRc",
-  "id": "2jw70GZXlAI8QzWeY2bgRc",
+  "spotifyId": "2jw70GZXlAI8QzWeY2bgRc",
+  "itunesId": 1260160,
   "genres": [
-    "pop",
-    "dancepop",
-    "canadianpop",
-    "canadianlatin"
+    {
+      "genreName": "pop",
+      "positioning": {
+        "top": 4997,
+        "left": 783
+      },
+      "style": {
+        "color": "#ad8907",
+        "fontSize": "160%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/17fa164b977074dd1b1869bfb10b08cfd513e53b",
+        "title": "e.g. Demi Lovato \"Heart Attack\"",
+        "trackId": "1V6gIisPpYqgFeWbMLI0bA"
+      },
+      "elementId": "item1",
+      "href": "https://everynoise.com/engenremap-pop.html"
+    },
+    {
+      "genreName": "dance pop",
+      "positioning": {
+        "top": 3478,
+        "left": 862
+      },
+      "style": {
+        "color": "#b7840b",
+        "fontSize": "131%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6de2791f84c1d637a0e24734b6df3997cc742da4",
+        "title": "e.g. Britney Spears \"Toxic\"",
+        "trackId": "6I9VzXrHxO9rA9A5euc8Ak"
+      },
+      "elementId": "item8",
+      "href": "https://everynoise.com/engenremap-dancepop.html"
+    },
+    {
+      "genreName": "canadian pop",
+      "positioning": {
+        "top": 9390,
+        "left": 646
+      },
+      "style": {
+        "color": "#988a05",
+        "fontSize": "122%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/be044054206fc8cfabbcf3689f5cbbba32aabf76",
+        "title": "e.g. Shawn Desman \"Electric\"",
+        "trackId": "1O7h8bA4FHqZEi2y9xCDtK"
+      },
+      "elementId": "item22",
+      "href": "https://everynoise.com/engenremap-canadianpop.html"
+    },
+    {
+      "genreName": "canadian latin",
+      "positioning": {
+        "top": 4305,
+        "left": 990
+      },
+      "style": {
+        "color": "#b5810d",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/eea85766bf660bae4eab51468cc78bb2540e7edf",
+        "title": "e.g. Boogát \"Wow\"",
+        "trackId": "0z6ZIn5eEZWEzahWrVsK0k"
+      },
+      "elementId": "item1012",
+      "href": "https://everynoise.com/engenremap-canadianlatin.html"
+    }
   ]
 }

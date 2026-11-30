@@ -15,9 +15,44 @@
   },
   "elementId": "item10",
   "href": "https://everynoise.com/artistprofile.html?id=3SGLeWc7J5Ve0CinAOrb3a",
-  "id": "3SGLeWc7J5Ve0CinAOrb3a",
+  "spotifyId": "3SGLeWc7J5Ve0CinAOrb3a",
+  "itunesId": 905063238,
   "genres": [
-    "indiesurf",
-    "australiansurfrock"
+    {
+      "genreName": "indie surf",
+      "positioning": {
+        "top": 7002,
+        "left": 366
+      },
+      "style": {
+        "color": "#bf7743",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/90e4e6d4d9d5e3b6cc4e9ca5f63284bb20fd0892",
+        "title": "e.g. Wavves \"Nine Is God\"",
+        "trackId": "5ZGM626be3ItMW4UPjfqdY"
+      },
+      "elementId": "item641",
+      "href": "https://everynoise.com/engenremap-indiesurf.html"
+    },
+    {
+      "genreName": "australian surf rock",
+      "positioning": {
+        "top": 5431,
+        "left": 364
+      },
+      "style": {
+        "color": "#c3790e",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/dcd067ecdd68afc5f7c2e371545b9a48fd1268ff",
+        "title": "e.g. Old Mervs \"Out Of Luck\"",
+        "trackId": "3ITiZ7MiBhQ4yCYrWpHhVK"
+      },
+      "elementId": "item898",
+      "href": "https://everynoise.com/engenremap-australiansurfrock.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item22",
   "href": "https://everynoise.com/artistprofile.html?id=1NTljmDof9yJq0kaRsAucp",
-  "id": "1NTljmDof9yJq0kaRsAucp",
+  "spotifyId": "1NTljmDof9yJq0kaRsAucp",
+  "itunesId": null,
   "genres": [
-    "melbournebounceinternational",
-    "danishelectronic"
+    {
+      "genreName": "melbourne bounce international",
+      "positioning": {
+        "top": 1990,
+        "left": 996
+      },
+      "style": {
+        "color": "#d17a4f",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/15be7afe26255754dcf7a6e61a8a2e8a96cf88a7",
+        "title": "e.g. Krunk! \"With You (feat. Kelly Matejcic)\"",
+        "trackId": "0m31aM6veRDpdHXG7Cw3Wb"
+      },
+      "elementId": "item568",
+      "href": "https://everynoise.com/engenremap-melbournebounceinternational.html"
+    },
+    {
+      "genreName": "danish electronic",
+      "positioning": {
+        "top": 1863,
+        "left": 1026
+      },
+      "style": {
+        "color": "#bd8475",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5dba0d704dc36acbe60347b6bef82775f46f2f74",
+        "title": "e.g. Morten Hampenberg \"Easy\"",
+        "trackId": "5sDsJTZWHoXZfLgVXzW6fb"
+      },
+      "elementId": "item1542",
+      "href": "https://everynoise.com/engenremap-danishelectronic.html"
+    }
   ]
 }

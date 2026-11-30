@@ -15,9 +15,44 @@
   },
   "elementId": "item101",
   "href": "https://everynoise.com/artistprofile.html?id=3LzMP7QEmZU3rVB1NCI86H",
-  "id": "3LzMP7QEmZU3rVB1NCI86H",
+  "spotifyId": "3LzMP7QEmZU3rVB1NCI86H",
+  "itunesId": 1514650173,
   "genres": [
-    "brazilianstonerrock",
-    "rockpernambucano"
+    {
+      "genreName": "brazilian stoner rock",
+      "positioning": {
+        "top": 9033,
+        "left": 287
+      },
+      "style": {
+        "color": "#cb6653",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/45d9636db903ec65b933c194860f9d095b180887",
+        "title": "e.g. Necro \"Orbes\"",
+        "trackId": "3IOn58O2g35TadAdhdcJ8H"
+      },
+      "elementId": "item5643",
+      "href": "https://everynoise.com/engenremap-brazilianstonerrock.html"
+    },
+    {
+      "genreName": "rock pernambucano",
+      "positioning": {
+        "top": 9069,
+        "left": 429
+      },
+      "style": {
+        "color": "#bf6f21",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c5d8d04b03c93e42a1c944775aa5da1f615bbd05",
+        "title": "e.g. Ave Sangria \"Dois Navegantes\"",
+        "trackId": "3Ykp8Ruxy16BH4ALEFzxNU"
+      },
+      "elementId": "item5812",
+      "href": "https://everynoise.com/engenremap-rockpernambucano.html"
+    }
   ]
 }

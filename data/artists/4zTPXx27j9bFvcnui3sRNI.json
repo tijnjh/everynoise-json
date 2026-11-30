@@ -15,9 +15,44 @@
   },
   "elementId": "item2",
   "href": "https://everynoise.com/artistprofile.html?id=4zTPXx27j9bFvcnui3sRNI",
-  "id": "4zTPXx27j9bFvcnui3sRNI",
+  "spotifyId": "4zTPXx27j9bFvcnui3sRNI",
+  "itunesId": null,
   "genres": [
-    "ukrainiancontemporaryclassical",
-    "russiancontemporaryclassical"
+    {
+      "genreName": "ukrainian contemporary classical",
+      "positioning": {
+        "top": 17926,
+        "left": 445
+      },
+      "style": {
+        "color": "#3f9cba",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/434647493680e6f5b0bb94810e92dd5f0dec345d",
+        "title": "e.g. Valentin Silvestrov \"Five Pieces For Violin And Piano: I. Elegia (Andante Larghetto)\"",
+        "trackId": "1d1FNmfO3dFlH8873yNFX3"
+      },
+      "elementId": "item4011",
+      "href": "https://everynoise.com/engenremap-ukrainiancontemporaryclassical.html"
+    },
+    {
+      "genreName": "russian contemporary classical",
+      "positioning": {
+        "top": 21656,
+        "left": 335
+      },
+      "style": {
+        "color": "#229b8f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c317181ceca621478e88a8f86eb703e562cba381",
+        "title": "e.g. Vladimir Martynov \"Vladimir Martynov: The Beatitudes\"",
+        "trackId": "35bfCo1peMNIjrsrMPm7Aw"
+      },
+      "elementId": "item5289",
+      "href": "https://everynoise.com/engenremap-russiancontemporaryclassical.html"
+    }
   ]
 }

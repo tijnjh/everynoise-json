@@ -15,9 +15,44 @@
   },
   "elementId": "item84",
   "href": "https://everynoise.com/artistprofile.html?id=2kbIeDa2kFgEdtefeEDM21",
-  "id": "2kbIeDa2kFgEdtefeEDM21",
+  "spotifyId": "2kbIeDa2kFgEdtefeEDM21",
+  "itunesId": null,
   "genres": [
-    "britishcontemporaryclassical",
-    "irishcontemporaryclassical"
+    {
+      "genreName": "british contemporary classical",
+      "positioning": {
+        "top": 21425,
+        "left": 306
+      },
+      "style": {
+        "color": "#209e7d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/26e278189bdbc93a2472245102699efb546ac462",
+        "title": "e.g. James MacMillan \"O Radiant Dawn\"",
+        "trackId": "4c4QTolF01FqXRBY2ZmPga"
+      },
+      "elementId": "item3042",
+      "href": "https://everynoise.com/engenremap-britishcontemporaryclassical.html"
+    },
+    {
+      "genreName": "irish contemporary classical",
+      "positioning": {
+        "top": 19633,
+        "left": 368
+      },
+      "style": {
+        "color": "#30987c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3c01e1f2836854f5f9824cfa4fd6d31e28d1abe0",
+        "title": "e.g. Michael McGlynn \"Where All Roses Go\"",
+        "trackId": "7npTo4frjnKFXRS1QzipYP"
+      },
+      "elementId": "item5430",
+      "href": "https://everynoise.com/engenremap-irishcontemporaryclassical.html"
+    }
   ]
 }

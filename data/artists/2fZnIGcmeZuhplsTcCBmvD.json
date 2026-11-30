@@ -15,10 +15,62 @@
   },
   "elementId": "item12",
   "href": "https://everynoise.com/artistprofile.html?id=2fZnIGcmeZuhplsTcCBmvD",
-  "id": "2fZnIGcmeZuhplsTcCBmvD",
+  "spotifyId": "2fZnIGcmeZuhplsTcCBmvD",
+  "itunesId": null,
   "genres": [
-    "latinfunk",
-    "indietico",
-    "reggaetico"
+    {
+      "genreName": "latin funk",
+      "positioning": {
+        "top": 7459,
+        "left": 984
+      },
+      "style": {
+        "color": "#ad7c27",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/78e2c1a013641970b7983569edd6ed4435346588",
+        "title": "e.g. Papanegro \"Wokman\"",
+        "trackId": "0TPQWYK1iElqqSusi4tBSA"
+      },
+      "elementId": "item2007",
+      "href": "https://everynoise.com/engenremap-latinfunk.html"
+    },
+    {
+      "genreName": "indie tico",
+      "positioning": {
+        "top": 9193,
+        "left": 530
+      },
+      "style": {
+        "color": "#958a3e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/479a0f267c854788008fa28d4cd104c2b31b5440",
+        "title": "e.g. Hijos \"No Te Espero\"",
+        "trackId": "1U5tCXdI3zbqb8fWCacCc9"
+      },
+      "elementId": "item4572",
+      "href": "https://everynoise.com/engenremap-indietico.html"
+    },
+    {
+      "genreName": "reggae tico",
+      "positioning": {
+        "top": 6817,
+        "left": 1117
+      },
+      "style": {
+        "color": "#ab890e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5cfe7ccaeea4b0732198806b448e8b20223a7241",
+        "title": "e.g. Un Rojo Reggae Band \"Easy\"",
+        "trackId": "3v8VwQ1fjh2DmWUowQDcIB"
+      },
+      "elementId": "item4710",
+      "href": "https://everynoise.com/engenremap-reggaetico.html"
+    }
   ]
 }

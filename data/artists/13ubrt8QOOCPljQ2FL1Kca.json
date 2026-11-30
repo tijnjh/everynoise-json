@@ -15,11 +15,80 @@
   },
   "elementId": "item31",
   "href": "https://everynoise.com/artistprofile.html?id=13ubrt8QOOCPljQ2FL1Kca",
-  "id": "13ubrt8QOOCPljQ2FL1Kca",
+  "spotifyId": "13ubrt8QOOCPljQ2FL1Kca",
+  "itunesId": null,
   "genres": [
-    "rap",
-    "hiphop",
-    "trap",
-    "eastcoasthiphop"
+    {
+      "genreName": "rap",
+      "positioning": {
+        "top": 5866,
+        "left": 1068
+      },
+      "style": {
+        "color": "#a78a03",
+        "fontSize": "144%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6a8b8a604866070283a65bc021cb51330555e9c7",
+        "title": "e.g. Gucci Mane \"Wake Up in the Sky\"",
+        "trackId": "2G1tXoGBaEMJ7FKGnkf6ud"
+      },
+      "elementId": "item2",
+      "href": "https://everynoise.com/engenremap-rap.html"
+    },
+    {
+      "genreName": "hip hop",
+      "positioning": {
+        "top": 6854,
+        "left": 1086
+      },
+      "style": {
+        "color": "#ac7f08",
+        "fontSize": "135%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f27225424bca80900ee9a32f4a494c900a012200",
+        "title": "e.g. Nas \"N.Y. State of Mind\"",
+        "trackId": "0trHOzAhNpGCsGBEu7dOJo"
+      },
+      "elementId": "item5",
+      "href": "https://everynoise.com/engenremap-hiphop.html"
+    },
+    {
+      "genreName": "trap",
+      "positioning": {
+        "top": 5478,
+        "left": 1064
+      },
+      "style": {
+        "color": "#a38f02",
+        "fontSize": "124%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1e15f2d4ac12c4f851604da51d13eccc5db47cef",
+        "title": "e.g. Rich Homie Quan \"Flex (Ooh, Ooh, Ooh)\"",
+        "trackId": "4T0ScSPdQKmGvruK7pavNP"
+      },
+      "elementId": "item17",
+      "href": "https://everynoise.com/engenremap-trap.html"
+    },
+    {
+      "genreName": "east coast hip hop",
+      "positioning": {
+        "top": 7975,
+        "left": 1112
+      },
+      "style": {
+        "color": "#b4710e",
+        "fontSize": "112%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cea4658190b7d2e1ea6d960db419f18e65e9a2e7",
+        "title": "e.g. Kool G Rap \"Fast Life (with Nas)\"",
+        "trackId": "4TyOdHslAsrWZyXuStT2Ay"
+      },
+      "elementId": "item97",
+      "href": "https://everynoise.com/engenremap-eastcoasthiphop.html"
+    }
   ]
 }

@@ -15,12 +15,98 @@
   },
   "elementId": "item123",
   "href": "https://everynoise.com/artistprofile.html?id=4fHO1843WfhVrQkRKO555M",
-  "id": "4fHO1843WfhVrQkRKO555M",
+  "spotifyId": "4fHO1843WfhVrQkRKO555M",
+  "itunesId": null,
   "genres": [
-    "powermetal",
-    "symphonicmetal",
-    "melodicmetal",
-    "neoclassicalmetal",
-    "symphonicpowermetal"
+    {
+      "genreName": "power metal",
+      "positioning": {
+        "top": 5740,
+        "left": 203
+      },
+      "style": {
+        "color": "#d75e24",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0dc965881b0f62cb47a2d2620b2018860fb48226",
+        "title": "e.g. Edguy \"King of Fools\"",
+        "trackId": "4wEtmW6jIuPQ8NTYHbkOGm"
+      },
+      "elementId": "item375",
+      "href": "https://everynoise.com/engenremap-powermetal.html"
+    },
+    {
+      "genreName": "symphonic metal",
+      "positioning": {
+        "top": 6100,
+        "left": 192
+      },
+      "style": {
+        "color": "#ce662b",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/775dd0346e770ded19dc7228efd9c2e3552e5e08",
+        "title": "e.g. Edenbridge \"Higher\"",
+        "trackId": "5nc1VsBQKLMX7ozuTlwaj5"
+      },
+      "elementId": "item504",
+      "href": "https://everynoise.com/engenremap-symphonicmetal.html"
+    },
+    {
+      "genreName": "melodic metal",
+      "positioning": {
+        "top": 4562,
+        "left": 187
+      },
+      "style": {
+        "color": "#db5e17",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f648aa7336ad4684af910a5d59baed2c4babf339",
+        "title": "e.g. Veonity \"Altar of Power\"",
+        "trackId": "0VwzxtkLcWVsFwdLSHfHfX"
+      },
+      "elementId": "item1503",
+      "href": "https://everynoise.com/engenremap-melodicmetal.html"
+    },
+    {
+      "genreName": "neo classical metal",
+      "positioning": {
+        "top": 7608,
+        "left": 225
+      },
+      "style": {
+        "color": "#cc623c",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/76b89d7a0188361006ed828a3667a3b1976cd2cf",
+        "title": "e.g. Vinnie Moore \"The Maze\"",
+        "trackId": "4scAsdd1L0LONlyYdusyR0"
+      },
+      "elementId": "item1745",
+      "href": "https://everynoise.com/engenremap-neoclassicalmetal.html"
+    },
+    {
+      "genreName": "symphonic power metal",
+      "positioning": {
+        "top": 4413,
+        "left": 185
+      },
+      "style": {
+        "color": "#d86219",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a8a6c6c19ced2727ec425a04d3fc1eaeb0c9ee39",
+        "title": "e.g. Thornbridge \"Theatrical Masterpiece\"",
+        "trackId": "6l1Ijsf6clOeSAcmtqrmqn"
+      },
+      "elementId": "item2323",
+      "href": "https://everynoise.com/engenremap-symphonicpowermetal.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item50",
   "href": "https://everynoise.com/artistprofile.html?id=1rJkz5vopfGxTUGFNB3o4G",
-  "id": "1rJkz5vopfGxTUGFNB3o4G",
+  "spotifyId": "1rJkz5vopfGxTUGFNB3o4G",
+  "itunesId": null,
   "genres": [
-    "alternativehiphop",
-    "psychedelichiphop"
+    {
+      "genreName": "alternative hip hop",
+      "positioning": {
+        "top": 11265,
+        "left": 977
+      },
+      "style": {
+        "color": "#b17722",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e509ca2df41771f01e4f5ca6fad82ba6827d5423",
+        "title": "e.g. Jaylib \"The Official\"",
+        "trackId": "4hKn3UprlDFgjOZ1CtufBr"
+      },
+      "elementId": "item210",
+      "href": "https://everynoise.com/engenremap-alternativehiphop.html"
+    },
+    {
+      "genreName": "psychedelic hip hop",
+      "positioning": {
+        "top": 8989,
+        "left": 841
+      },
+      "style": {
+        "color": "#a37e38",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/20b7649ef7daa77fa4eac4c36dc60ac5b6df1e3b",
+        "title": "e.g. Madvillain \"All Caps\"",
+        "trackId": "21O0XXPEWPtePt5RMY93Ob"
+      },
+      "elementId": "item946",
+      "href": "https://everynoise.com/engenremap-psychedelichiphop.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item34",
   "href": "https://everynoise.com/artistprofile.html?id=3ZEVCSPdokOgNx4uaueOdi",
-  "id": "3ZEVCSPdokOgNx4uaueOdi",
+  "spotifyId": "3ZEVCSPdokOgNx4uaueOdi",
+  "itunesId": null,
   "genres": [
-    "celticpunk",
-    "warringtonindie"
+    {
+      "genreName": "celtic punk",
+      "positioning": {
+        "top": 7743,
+        "left": 346
+      },
+      "style": {
+        "color": "#d0690f",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/37d085dda329322cf473910b423f5b8be32ec3b7",
+        "title": "e.g. Brick Top Blaggers \"Walk the Plank Again\"",
+        "trackId": "6EiQJaVP4JLBDVhKTG8tZ3"
+      },
+      "elementId": "item1591",
+      "href": "https://everynoise.com/engenremap-celticpunk.html"
+    },
+    {
+      "genreName": "warrington indie",
+      "positioning": {
+        "top": 6050,
+        "left": 435
+      },
+      "style": {
+        "color": "#b47b2b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/990723c19da2bc91e5df496db5c336df67043459",
+        "title": "e.g. Viola Beach \"Boys That Sing\"",
+        "trackId": "3qSHdMdvk8s3ucYjc1yLTt"
+      },
+      "elementId": "item3834",
+      "href": "https://everynoise.com/engenremap-warringtonindie.html"
+    }
   ]
 }

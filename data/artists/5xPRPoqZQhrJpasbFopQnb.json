@@ -15,9 +15,44 @@
   },
   "elementId": "item47",
   "href": "https://everynoise.com/artistprofile.html?id=5xPRPoqZQhrJpasbFopQnb",
-  "id": "5xPRPoqZQhrJpasbFopQnb",
+  "spotifyId": "5xPRPoqZQhrJpasbFopQnb",
+  "itunesId": null,
   "genres": [
-    "indieemo",
-    "sasscore"
+    {
+      "genreName": "indie emo",
+      "positioning": {
+        "top": 8812,
+        "left": 497
+      },
+      "style": {
+        "color": "#bd704b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/dd07d30bcf17f694ade87641f277b2f743c88e08",
+        "title": "e.g. Nuzzle \"The Sorting That Evens Things Out\"",
+        "trackId": "1Z1O0hbJ8s7A5I3gDkooqY"
+      },
+      "elementId": "item3219",
+      "href": "https://everynoise.com/engenremap-indieemo.html"
+    },
+    {
+      "genreName": "sasscore",
+      "positioning": {
+        "top": 11039,
+        "left": 264
+      },
+      "style": {
+        "color": "#db3e5a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9071b74f439a4159a60c9560154f4c5be2002aad",
+        "title": "e.g. me and him call it us \"Sarsaparilla\"",
+        "trackId": "5tk9jPrH27ns8BWc4mJBLi"
+      },
+      "elementId": "item4342",
+      "href": "https://everynoise.com/engenremap-sasscore.html"
+    }
   ]
 }

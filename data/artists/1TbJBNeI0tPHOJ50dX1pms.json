@@ -15,10 +15,62 @@
   },
   "elementId": "item119",
   "href": "https://everynoise.com/artistprofile.html?id=1TbJBNeI0tPHOJ50dX1pms",
-  "id": "1TbJBNeI0tPHOJ50dX1pms",
+  "spotifyId": "1TbJBNeI0tPHOJ50dX1pms",
+  "itunesId": null,
   "genres": [
-    "yugoslavrock",
-    "slovenianpop",
-    "slovenianrock"
+    {
+      "genreName": "yugoslav rock",
+      "positioning": {
+        "top": 9377,
+        "left": 599
+      },
+      "style": {
+        "color": "#a77e0b",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e57e563200bede32d3fd08a78d3c6ee982ee51a1",
+        "title": "e.g. Elektricni Orgazam \"Igra Rok En Rol Cela Jugoslavija\"",
+        "trackId": "2ZtBqDaSrcV3iA03zhNLrn"
+      },
+      "elementId": "item1500",
+      "href": "https://everynoise.com/engenremap-yugoslavrock.html"
+    },
+    {
+      "genreName": "slovenian pop",
+      "positioning": {
+        "top": 8922,
+        "left": 642
+      },
+      "style": {
+        "color": "#a1860b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0c5a0477c3dd59f5d78dc3085781825410a64070",
+        "title": "e.g. Manca Špik \"Oba / špansko slovenska verzija\"",
+        "trackId": "1LArcvl1e1NxszKPbVq8my"
+      },
+      "elementId": "item3117",
+      "href": "https://everynoise.com/engenremap-slovenianpop.html"
+    },
+    {
+      "genreName": "slovenian rock",
+      "positioning": {
+        "top": 9795,
+        "left": 551
+      },
+      "style": {
+        "color": "#a37d1d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/919f1b6b8b8d724b2fc059bb60b5a02db5d1fd1f",
+        "title": "e.g. Zmelkoow \"Bit\"",
+        "trackId": "0DVRk7eIMBFV5u7ARo6V4C"
+      },
+      "elementId": "item3989",
+      "href": "https://everynoise.com/engenremap-slovenianrock.html"
+    }
   ]
 }

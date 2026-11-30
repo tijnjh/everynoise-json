@@ -15,9 +15,44 @@
   },
   "elementId": "item2",
   "href": "https://everynoise.com/artistprofile.html?id=42MRYPhQfcEXqb18dl5ERX",
-  "id": "42MRYPhQfcEXqb18dl5ERX",
+  "spotifyId": "42MRYPhQfcEXqb18dl5ERX",
+  "itunesId": 1570669469,
   "genres": [
-    "halloween",
-    "novelty"
+    {
+      "genreName": "halloween",
+      "positioning": {
+        "top": 13274,
+        "left": 321
+      },
+      "style": {
+        "color": "#547aab",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/21567a2d01bdb50b130d2751dfbef80165c22713",
+        "title": "e.g. Halloween Sound Effects \"Fangs Spectral\"",
+        "trackId": "0vRXT68R6w8YJAcoIf4IwS"
+      },
+      "elementId": "item1647",
+      "href": "https://everynoise.com/engenremap-halloween.html"
+    },
+    {
+      "genreName": "novelty",
+      "positioning": {
+        "top": 13733,
+        "left": 965
+      },
+      "style": {
+        "color": "#81810f",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8055fb2ddbc5cb2c18144c176b1a1e5cd157a3d5",
+        "title": "e.g. Sheb Wooley \"The Purple People Eater\"",
+        "trackId": "0WkZQPNC0c7yrsMX1arVAd"
+      },
+      "elementId": "item1977",
+      "href": "https://everynoise.com/engenremap-novelty.html"
+    }
   ]
 }

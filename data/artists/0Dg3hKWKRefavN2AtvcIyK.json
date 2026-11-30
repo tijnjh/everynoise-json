@@ -15,9 +15,44 @@
   },
   "elementId": "item108",
   "href": "https://everynoise.com/artistprofile.html?id=0Dg3hKWKRefavN2AtvcIyK",
-  "id": "0Dg3hKWKRefavN2AtvcIyK",
+  "spotifyId": "0Dg3hKWKRefavN2AtvcIyK",
+  "itunesId": null,
   "genres": [
-    "classiccitypop",
-    "classicanime"
+    {
+      "genreName": "classic city pop",
+      "positioning": {
+        "top": 7956,
+        "left": 734
+      },
+      "style": {
+        "color": "#9f8418",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f7292a164a3bf9d63efc5367d30c84dacb70137d",
+        "title": "e.g. Yu Hayami \"夏色のナンシー\"",
+        "trackId": "2sBR4bPZoFmvZzpz1O8NlJ"
+      },
+      "elementId": "item1132",
+      "href": "https://everynoise.com/engenremap-classiccitypop.html"
+    },
+    {
+      "genreName": "classic anime",
+      "positioning": {
+        "top": 7569,
+        "left": 563
+      },
+      "style": {
+        "color": "#a07d3c",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d3371562b574fa9883a5f0d5e6cb17894e636b14",
+        "title": "e.g. Akira Kushida \"究極の聖戦 (バトル)\"",
+        "trackId": "4FHSuTPZQFlV6SQ25dVo67"
+      },
+      "elementId": "item2872",
+      "href": "https://everynoise.com/engenremap-classicanime.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item17",
   "href": "https://everynoise.com/artistprofile.html?id=3M5mGP5MwwuD4JPRbE09Ai",
-  "id": "3M5mGP5MwwuD4JPRbE09Ai",
+  "spotifyId": "3M5mGP5MwwuD4JPRbE09Ai",
+  "itunesId": null,
   "genres": [
-    "bostonmetal",
-    "bostonhardcore"
+    {
+      "genreName": "boston metal",
+      "positioning": {
+        "top": 9303,
+        "left": 167
+      },
+      "style": {
+        "color": "#d75057",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a723deb644338717f2180129e45e3382c1131676",
+        "title": "e.g. Killswitch Engage \"My Curse\"",
+        "trackId": "6zKF4293k44ItKWJJgrhXv"
+      },
+      "elementId": "item2205",
+      "href": "https://everynoise.com/engenremap-bostonmetal.html"
+    },
+    {
+      "genreName": "boston hardcore",
+      "positioning": {
+        "top": 11259,
+        "left": 236
+      },
+      "style": {
+        "color": "#e4463b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5bd9eb059efef7ca14791e4355d7412c8c8a533f",
+        "title": "e.g. Righteous Jams \"Rage Of Discipline\"",
+        "trackId": "1JyOc1xM18KAiHUYBPUo3N"
+      },
+      "elementId": "item3646",
+      "href": "https://everynoise.com/engenremap-bostonhardcore.html"
+    }
   ]
 }

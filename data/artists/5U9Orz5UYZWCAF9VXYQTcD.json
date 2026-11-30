@@ -15,9 +15,44 @@
   },
   "elementId": "item144",
   "href": "https://everynoise.com/artistprofile.html?id=5U9Orz5UYZWCAF9VXYQTcD",
-  "id": "5U9Orz5UYZWCAF9VXYQTcD",
+  "spotifyId": "5U9Orz5UYZWCAF9VXYQTcD",
+  "itunesId": null,
   "genres": [
-    "chansonquebecois",
-    "musiqueacadienne"
+    {
+      "genreName": "chanson quebecois",
+      "positioning": {
+        "top": 14414,
+        "left": 633
+      },
+      "style": {
+        "color": "#808f08",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/64def099aa81479e09efbf17732f028110eb3905",
+        "title": "e.g. Dany Aubé \"Ma casquette\"",
+        "trackId": "0pij2Rz3Funn33ZCvtzfkD"
+      },
+      "elementId": "item2556",
+      "href": "https://everynoise.com/engenremap-chansonquebecois.html"
+    },
+    {
+      "genreName": "musique acadienne",
+      "positioning": {
+        "top": 10726,
+        "left": 680
+      },
+      "style": {
+        "color": "#9f8d0b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2ab38045a5907c7f6e2ed50c37eed226c7c80a53",
+        "title": "e.g. Acajun \"Le frolic\"",
+        "trackId": "4dxYJM1pmcJ3IZO3jHWitR"
+      },
+      "elementId": "item4329",
+      "href": "https://everynoise.com/engenremap-musiqueacadienne.html"
+    }
   ]
 }

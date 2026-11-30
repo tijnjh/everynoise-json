@@ -15,9 +15,44 @@
   },
   "elementId": "item76",
   "href": "https://everynoise.com/artistprofile.html?id=01ajPELbFvyZqvVqpdyyKH",
-  "id": "01ajPELbFvyZqvVqpdyyKH",
+  "spotifyId": "01ajPELbFvyZqvVqpdyyKH",
+  "itunesId": 172296965,
   "genres": [
-    "hamburgindie",
-    "dresdenindie"
+    {
+      "genreName": "hamburg indie",
+      "positioning": {
+        "top": 8087,
+        "left": 551
+      },
+      "style": {
+        "color": "#a3841b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/04de8dd2466e26d25dab8ead76585ed9ee0a9159",
+        "title": "e.g. Olli Schulz \"Einfach so\"",
+        "trackId": "4PcfTdEYAgoxrOw230Jq9C"
+      },
+      "elementId": "item3358",
+      "href": "https://everynoise.com/engenremap-hamburgindie.html"
+    },
+    {
+      "genreName": "dresden indie",
+      "positioning": {
+        "top": 10109,
+        "left": 486
+      },
+      "style": {
+        "color": "#9f8330",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4759236454c5adff095ec066910c7c80d9d9cd6d",
+        "title": "e.g. ÄTNA \"Flow - orbit Remix\"",
+        "trackId": "5MRZtv3Y05zBNbsnoaAi1f"
+      },
+      "elementId": "item4640",
+      "href": "https://everynoise.com/engenremap-dresdenindie.html"
+    }
   ]
 }

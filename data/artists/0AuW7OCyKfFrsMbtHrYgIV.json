@@ -15,11 +15,80 @@
   },
   "elementId": "item106",
   "href": "https://everynoise.com/artistprofile.html?id=0AuW7OCyKfFrsMbtHrYgIV",
-  "id": "0AuW7OCyKfFrsMbtHrYgIV",
+  "spotifyId": "0AuW7OCyKfFrsMbtHrYgIV",
+  "itunesId": 5166342,
   "genres": [
-    "hiphop",
-    "gangsterrap",
-    "westcoastrap",
-    "raprock"
+    {
+      "genreName": "hip hop",
+      "positioning": {
+        "top": 6854,
+        "left": 1086
+      },
+      "style": {
+        "color": "#ac7f08",
+        "fontSize": "135%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f27225424bca80900ee9a32f4a494c900a012200",
+        "title": "e.g. Nas \"N.Y. State of Mind\"",
+        "trackId": "0trHOzAhNpGCsGBEu7dOJo"
+      },
+      "elementId": "item5",
+      "href": "https://everynoise.com/engenremap-hiphop.html"
+    },
+    {
+      "genreName": "gangster rap",
+      "positioning": {
+        "top": 6148,
+        "left": 1103
+      },
+      "style": {
+        "color": "#b07d04",
+        "fontSize": "114%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b97f4269cab242c0dd5721c5ba1a515f538fcb59",
+        "title": "e.g. Scarface \"Smile\"",
+        "trackId": "6wvfISRCQBOEpIvhX6UsDj"
+      },
+      "elementId": "item67",
+      "href": "https://everynoise.com/engenremap-gangsterrap.html"
+    },
+    {
+      "genreName": "west coast rap",
+      "positioning": {
+        "top": 5478,
+        "left": 1159
+      },
+      "style": {
+        "color": "#ad7a07",
+        "fontSize": "111%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/36d6ea8f93e43ba531103e228d23fcc4db2851f0",
+        "title": "e.g. Dru Down \"Pimp Of The Year\"",
+        "trackId": "5f8KgDZ8aQKQii0U1qdRbC"
+      },
+      "elementId": "item117",
+      "href": "https://everynoise.com/engenremap-westcoastrap.html"
+    },
+    {
+      "genreName": "rap rock",
+      "positioning": {
+        "top": 4632,
+        "left": 804
+      },
+      "style": {
+        "color": "#ca6912",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1fe67a55e303b9b5ba380d0bd8b4b63dbf85c230",
+        "title": "e.g. Crazy Town \"Butterfly\"",
+        "trackId": "6GQ3WTaNHMFlVmN4burGat"
+      },
+      "elementId": "item346",
+      "href": "https://everynoise.com/engenremap-raprock.html"
+    }
   ]
 }

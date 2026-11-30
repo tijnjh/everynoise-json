@@ -15,9 +15,44 @@
   },
   "elementId": "item102",
   "href": "https://everynoise.com/artistprofile.html?id=625Na70HPVBRlNNDJlWcUm",
-  "id": "625Na70HPVBRlNNDJlWcUm",
+  "spotifyId": "625Na70HPVBRlNNDJlWcUm",
+  "itunesId": 968686662,
   "genres": [
-    "ukdoommetal",
-    "uknoiserock"
+    {
+      "genreName": "uk doom metal",
+      "positioning": {
+        "top": 11563,
+        "left": 172
+      },
+      "style": {
+        "color": "#b26d65",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7e6c349684540bd20f9b9812a32542f7218ea904",
+        "title": "e.g. Slomatics \"Seven Echoes\"",
+        "trackId": "3wgxqqklJjngKStA5K3nls"
+      },
+      "elementId": "item1089",
+      "href": "https://everynoise.com/engenremap-ukdoommetal.html"
+    },
+    {
+      "genreName": "uk noise rock",
+      "positioning": {
+        "top": 9995,
+        "left": 236
+      },
+      "style": {
+        "color": "#c85483",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d129a64c87087b7da38b43ba78dd197f9ebfa7fd",
+        "title": "e.g. USA Nails \"Feel Worse\"",
+        "trackId": "6LVlE83FazWk11sNVZ5NdX"
+      },
+      "elementId": "item4304",
+      "href": "https://everynoise.com/engenremap-uknoiserock.html"
+    }
   ]
 }

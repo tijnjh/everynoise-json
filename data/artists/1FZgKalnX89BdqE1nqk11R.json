@@ -15,9 +15,44 @@
   },
   "elementId": "item44",
   "href": "https://everynoise.com/artistprofile.html?id=1FZgKalnX89BdqE1nqk11R",
-  "id": "1FZgKalnX89BdqE1nqk11R",
+  "spotifyId": "1FZgKalnX89BdqE1nqk11R",
+  "itunesId": null,
   "genres": [
-    "africanreggae",
-    "musiquenigerienne"
+    {
+      "genreName": "african reggae",
+      "positioning": {
+        "top": 6437,
+        "left": 1115
+      },
+      "style": {
+        "color": "#a68807",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a869a9fdfb7f396aadd968b4fb73c338f9b9a965",
+        "title": "e.g. Serges Kassy \"John Bri\"",
+        "trackId": "1k00iz5es6EnZloGvPbSds"
+      },
+      "elementId": "item2396",
+      "href": "https://everynoise.com/engenremap-africanreggae.html"
+    },
+    {
+      "genreName": "musique nigerienne",
+      "positioning": {
+        "top": 11742,
+        "left": 915
+      },
+      "style": {
+        "color": "#a6872b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c710f8d945e596ba6fb08e8f061bd7c6f594cda5",
+        "title": "e.g. Les Filles de Illighadad \"Imigradan\"",
+        "trackId": "1Jy8kD72Pk84ICD44Funni"
+      },
+      "elementId": "item4699",
+      "href": "https://everynoise.com/engenremap-musiquenigerienne.html"
+    }
   ]
 }

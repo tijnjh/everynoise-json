@@ -15,9 +15,44 @@
   },
   "elementId": "item31",
   "href": "https://everynoise.com/artistprofile.html?id=66RS6KGZQOIXsKkExFDGi2",
-  "id": "66RS6KGZQOIXsKkExFDGi2",
+  "spotifyId": "66RS6KGZQOIXsKkExFDGi2",
+  "itunesId": null,
   "genres": [
-    "funkmexicano",
-    "tijuanaindie"
+    {
+      "genreName": "funk mexicano",
+      "positioning": {
+        "top": 4208,
+        "left": 909
+      },
+      "style": {
+        "color": "#ba7d55",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/35ea8864e67a74bd784debc6b4a21c86c09a5106",
+        "title": "e.g. Los Músicos De José \"Dirty Sunday\"",
+        "trackId": "6B3zM9GRGRx4o1NVd6nOqr"
+      },
+      "elementId": "item3392",
+      "href": "https://everynoise.com/engenremap-funkmexicano.html"
+    },
+    {
+      "genreName": "tijuana indie",
+      "positioning": {
+        "top": 9081,
+        "left": 414
+      },
+      "style": {
+        "color": "#ab7d49",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a1522d3114e3be55f34c59fb86b7eed6de65ad6c",
+        "title": "e.g. Ramona \"Tristes Ojos\"",
+        "trackId": "1MKQDYp54fNueGUOWNgRPq"
+      },
+      "elementId": "item4452",
+      "href": "https://everynoise.com/engenremap-tijuanaindie.html"
+    }
   ]
 }

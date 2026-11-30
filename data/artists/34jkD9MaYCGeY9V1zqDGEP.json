@@ -15,10 +15,62 @@
   },
   "elementId": "item99",
   "href": "https://everynoise.com/artistprofile.html?id=34jkD9MaYCGeY9V1zqDGEP",
-  "id": "34jkD9MaYCGeY9V1zqDGEP",
+  "spotifyId": "34jkD9MaYCGeY9V1zqDGEP",
+  "itunesId": 194101337,
   "genres": [
-    "hardcorehiphop",
-    "boombap",
-    "flickhop"
+    {
+      "genreName": "hardcore hip hop",
+      "positioning": {
+        "top": 10245,
+        "left": 1086
+      },
+      "style": {
+        "color": "#b37309",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8062e443b38b4722016771eefe939c5b4de62c34",
+        "title": "e.g. Raekwon \"Ice Cream (feat. Ghostface Killah, Method Man & Cappadonna)\"",
+        "trackId": "6SI4JD7iyQ0rrudhCNtMv0"
+      },
+      "elementId": "item249",
+      "href": "https://everynoise.com/engenremap-hardcorehiphop.html"
+    },
+    {
+      "genreName": "boom bap",
+      "positioning": {
+        "top": 11516,
+        "left": 858
+      },
+      "style": {
+        "color": "#b5750f",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1cd60503ca3f4dbf1398c589c453e6d2b78bba1e",
+        "title": "e.g. Daniel Son \"Frog Legs\"",
+        "trackId": "6m1LdOfps3vrWDV1BHO3D5"
+      },
+      "elementId": "item1044",
+      "href": "https://everynoise.com/engenremap-boombap.html"
+    },
+    {
+      "genreName": "flick hop",
+      "positioning": {
+        "top": 8285,
+        "left": 959
+      },
+      "style": {
+        "color": "#be731b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f05787f3e0a6d642ee6723dab9840466bb1099a9",
+        "title": "e.g. Lone Ninja \"Equilibrium\"",
+        "trackId": "4pyWl6hy21QBfCVSLRgoKU"
+      },
+      "elementId": "item3711",
+      "href": "https://everynoise.com/engenremap-flickhop.html"
+    }
   ]
 }

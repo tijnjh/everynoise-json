@@ -15,9 +15,44 @@
   },
   "elementId": "item32",
   "href": "https://everynoise.com/artistprofile.html?id=3xUZZvik6VW0qpX4gMPsJW",
-  "id": "3xUZZvik6VW0qpX4gMPsJW",
+  "spotifyId": "3xUZZvik6VW0qpX4gMPsJW",
+  "itunesId": null,
   "genres": [
-    "militaryband",
-    "militarycadence"
+    {
+      "genreName": "military band",
+      "positioning": {
+        "top": 19212,
+        "left": 549
+      },
+      "style": {
+        "color": "#5480b0",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f2da43f7f1d0ace9721d32a9790d4ec4d7f2c520",
+        "title": "e.g. The Band Of The Life Guards \"Post Horn Galop\"",
+        "trackId": "3Oi5ocG639Ko8HrtjU75sf"
+      },
+      "elementId": "item3884",
+      "href": "https://everynoise.com/engenremap-militaryband.html"
+    },
+    {
+      "genreName": "military cadence",
+      "positioning": {
+        "top": 2513,
+        "left": 1457
+      },
+      "style": {
+        "color": "#8695ac",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/551fe4fd2b5aa677cd008e4b363f68f2860f48ac",
+        "title": "e.g. The U.S. Army Airborne \"Here We Go\"",
+        "trackId": "3hvhMhSpMt1qHIgtVVEkOk"
+      },
+      "elementId": "item4566",
+      "href": "https://everynoise.com/engenremap-militarycadence.html"
+    }
   ]
 }

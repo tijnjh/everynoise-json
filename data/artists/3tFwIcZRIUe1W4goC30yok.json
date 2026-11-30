@@ -15,9 +15,44 @@
   },
   "elementId": "item17",
   "href": "https://everynoise.com/artistprofile.html?id=3tFwIcZRIUe1W4goC30yok",
-  "id": "3tFwIcZRIUe1W4goC30yok",
+  "spotifyId": "3tFwIcZRIUe1W4goC30yok",
+  "itunesId": null,
   "genres": [
-    "brazilianska",
-    "rockcuritibano"
+    {
+      "genreName": "brazilian ska",
+      "positioning": {
+        "top": 5566,
+        "left": 756
+      },
+      "style": {
+        "color": "#c47c19",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fe0517bab641f773e49ec0a3a2b48ddbb46a9173",
+        "title": "e.g. Sapo Banjo \"Carro de Som\"",
+        "trackId": "0BuXinWLsxcaXNCKfx0l2k"
+      },
+      "elementId": "item3567",
+      "href": "https://everynoise.com/engenremap-brazilianska.html"
+    },
+    {
+      "genreName": "rock curitibano",
+      "positioning": {
+        "top": 7532,
+        "left": 528
+      },
+      "style": {
+        "color": "#c17115",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8135f3883371d89da82c540cc40de81c5530667d",
+        "title": "e.g. Relespública \"Garoa e Solidão (Remaster)\"",
+        "trackId": "149IAVpZQemtNh9CjbbkOy"
+      },
+      "elementId": "item3827",
+      "href": "https://everynoise.com/engenremap-rockcuritibano.html"
+    }
   ]
 }

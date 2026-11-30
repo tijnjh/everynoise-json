@@ -15,9 +15,44 @@
   },
   "elementId": "item42",
   "href": "https://everynoise.com/artistprofile.html?id=4kpxozCsfHA1i3cOlwxn6y",
-  "id": "4kpxozCsfHA1i3cOlwxn6y",
+  "spotifyId": "4kpxozCsfHA1i3cOlwxn6y",
+  "itunesId": null,
   "genres": [
-    "charlottesvilleindie",
-    "deepneosynthpop"
+    {
+      "genreName": "charlottesville indie",
+      "positioning": {
+        "top": 11622,
+        "left": 526
+      },
+      "style": {
+        "color": "#868f22",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2fdd3a408154014504da9ab08b368a2751c39b5d",
+        "title": "e.g. Kate Bollinger \"Yards / Gardens\"",
+        "trackId": "3PphHkiVdhRaO1EWH6ZWqZ"
+      },
+      "elementId": "item3406",
+      "href": "https://everynoise.com/engenremap-charlottesvilleindie.html"
+    },
+    {
+      "genreName": "deep neo-synthpop",
+      "positioning": {
+        "top": 1388,
+        "left": 703
+      },
+      "style": {
+        "color": "#c38450",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/531d5c13193b5d4b2ea2d5ed18c975270a05e72f",
+        "title": "e.g. Supercraft \"My Secret Garden\"",
+        "trackId": "0iS0HH0Fq3mX9f4j28PyQw"
+      },
+      "elementId": "item6069",
+      "href": "https://everynoise.com/engenremap-deepneosynthpop.html"
+    }
   ]
 }

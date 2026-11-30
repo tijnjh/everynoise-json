@@ -15,10 +15,62 @@
   },
   "elementId": "item132",
   "href": "https://everynoise.com/artistprofile.html?id=7lTZRLYcjbgGHXCA1VCYDT",
-  "id": "7lTZRLYcjbgGHXCA1VCYDT",
+  "spotifyId": "7lTZRLYcjbgGHXCA1VCYDT",
+  "itunesId": null,
   "genres": [
-    "traditionalblues",
-    "chicagoblues",
-    "washboard"
+    {
+      "genreName": "traditional blues",
+      "positioning": {
+        "top": 18815,
+        "left": 1032
+      },
+      "style": {
+        "color": "#628823",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1ef7d8ce578d449dd20f111e5cbd1c82cb93aaaa",
+        "title": "e.g. Blind Lemon Jefferson \"Match Box Blues\"",
+        "trackId": "1c676ThK6tHWNmCZw4yWGN"
+      },
+      "elementId": "item933",
+      "href": "https://everynoise.com/engenremap-traditionalblues.html"
+    },
+    {
+      "genreName": "chicago blues",
+      "positioning": {
+        "top": 17504,
+        "left": 1004
+      },
+      "style": {
+        "color": "#77801d",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/dcea0a567337548eef0853a9b522fa218574fd75",
+        "title": "e.g. Big Walter Horton \"Lovin' My Baby\"",
+        "trackId": "0c0LdOWInTFYNhOtAuUyDe"
+      },
+      "elementId": "item1720",
+      "href": "https://everynoise.com/engenremap-chicagoblues.html"
+    },
+    {
+      "genreName": "washboard",
+      "positioning": {
+        "top": 17212,
+        "left": 1090
+      },
+      "style": {
+        "color": "#768454",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/01a89f5dfe70fb2dc44f50cea28fffd003067b73",
+        "title": "e.g. Tuba Skinny \"Jubilee Stomp\"",
+        "trackId": "3uokv9zn5IMwOTr8aw1TZo"
+      },
+      "elementId": "item4473",
+      "href": "https://everynoise.com/engenremap-washboard.html"
+    }
   ]
 }

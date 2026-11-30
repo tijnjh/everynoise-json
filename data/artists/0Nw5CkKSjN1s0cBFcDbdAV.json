@@ -15,9 +15,44 @@
   },
   "elementId": "item102",
   "href": "https://everynoise.com/artistprofile.html?id=0Nw5CkKSjN1s0cBFcDbdAV",
-  "id": "0Nw5CkKSjN1s0cBFcDbdAV",
+  "spotifyId": "0Nw5CkKSjN1s0cBFcDbdAV",
+  "itunesId": null,
   "genres": [
-    "spanishdeathmetal",
-    "metalgalego"
+    {
+      "genreName": "spanish death metal",
+      "positioning": {
+        "top": 8466,
+        "left": 190
+      },
+      "style": {
+        "color": "#e3478d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/876c244d7b4661ce4d5d146b06d00cfbe86f4c8c",
+        "title": "e.g. Avulsed \"Vile Evil Rotted Over\"",
+        "trackId": "377jxRDfy9Lk2eDxa8L1pW"
+      },
+      "elementId": "item5815",
+      "href": "https://everynoise.com/engenremap-spanishdeathmetal.html"
+    },
+    {
+      "genreName": "metal galego",
+      "positioning": {
+        "top": 6677,
+        "left": 194
+      },
+      "style": {
+        "color": "#e24f50",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9da630fc5e96165f45b279bdaa2c88e3603c7147",
+        "title": "e.g. Arrhythmia \"A Cea Dos Malditos\"",
+        "trackId": "64yZb5arED1QurZofyFJaD"
+      },
+      "elementId": "item5956",
+      "href": "https://everynoise.com/engenremap-metalgalego.html"
+    }
   ]
 }

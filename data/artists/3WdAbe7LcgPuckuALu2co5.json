@@ -15,9 +15,44 @@
   },
   "elementId": "item34",
   "href": "https://everynoise.com/artistprofile.html?id=3WdAbe7LcgPuckuALu2co5",
-  "id": "3WdAbe7LcgPuckuALu2co5",
+  "spotifyId": "3WdAbe7LcgPuckuALu2co5",
+  "itunesId": null,
   "genres": [
-    "folkblackmetal",
-    "italianblackmetal"
+    {
+      "genreName": "folk black metal",
+      "positioning": {
+        "top": 8515,
+        "left": 115
+      },
+      "style": {
+        "color": "#cb5c70",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f4f8199c4ab56d539c28dea7e80f8493da50de74",
+        "title": "e.g. Myrkgrav \"De To Spellemenn\"",
+        "trackId": "54gvgvMHPrKuIICtBmIT9v"
+      },
+      "elementId": "item4013",
+      "href": "https://everynoise.com/engenremap-folkblackmetal.html"
+    },
+    {
+      "genreName": "italian black metal",
+      "positioning": {
+        "top": 9130,
+        "left": 99
+      },
+      "style": {
+        "color": "#d04d80",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2345aebb773be09a517d2d5fdf81cf74d8ca4ef6",
+        "title": "e.g. Enisum \"Chiusella's Waters - Original Mix\"",
+        "trackId": "7dri9p0nK0WBupiaXSym0O"
+      },
+      "elementId": "item5161",
+      "href": "https://everynoise.com/engenremap-italianblackmetal.html"
+    }
   ]
 }

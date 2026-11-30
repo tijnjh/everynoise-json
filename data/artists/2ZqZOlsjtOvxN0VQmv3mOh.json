@@ -15,9 +15,44 @@
   },
   "elementId": "item32",
   "href": "https://everynoise.com/artistprofile.html?id=2ZqZOlsjtOvxN0VQmv3mOh",
-  "id": "2ZqZOlsjtOvxN0VQmv3mOh",
+  "spotifyId": "2ZqZOlsjtOvxN0VQmv3mOh",
+  "itunesId": 350905728,
   "genres": [
-    "canadianmetalcore",
-    "brutaldeathcore"
+    {
+      "genreName": "canadian metalcore",
+      "positioning": {
+        "top": 5126,
+        "left": 183
+      },
+      "style": {
+        "color": "#eb483c",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d131414caf342e2d4e932d64b02a284052883573",
+        "title": "e.g. Structures \"6\"",
+        "trackId": "7nkHTLoRFYbAF6PI4TUI6v"
+      },
+      "elementId": "item1911",
+      "href": "https://everynoise.com/engenremap-canadianmetalcore.html"
+    },
+    {
+      "genreName": "brutal deathcore",
+      "positioning": {
+        "top": 7408,
+        "left": 176
+      },
+      "style": {
+        "color": "#e64568",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4f7039aecc471a2dc3e12748d02035294f1a438b",
+        "title": "e.g. Aversions Crown \"Erebus\"",
+        "trackId": "0ymSV3rbBr6jfNl44twiOb"
+      },
+      "elementId": "item2641",
+      "href": "https://everynoise.com/engenremap-brutaldeathcore.html"
+    }
   ]
 }

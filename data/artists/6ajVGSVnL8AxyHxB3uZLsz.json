@@ -15,9 +15,44 @@
   },
   "elementId": "item56",
   "href": "https://everynoise.com/artistprofile.html?id=6ajVGSVnL8AxyHxB3uZLsz",
-  "id": "6ajVGSVnL8AxyHxB3uZLsz",
+  "spotifyId": "6ajVGSVnL8AxyHxB3uZLsz",
+  "itunesId": null,
   "genres": [
-    "icelandicclassical",
-    "icelandicexperimental"
+    {
+      "genreName": "icelandic classical",
+      "positioning": {
+        "top": 20088,
+        "left": 346
+      },
+      "style": {
+        "color": "#23a3ae",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/43bc57c08fb08e8797c407bba62a5e4b6f8d0613",
+        "title": "e.g. Ólafur Arnalds \"Reminiscence\"",
+        "trackId": "7tJi6GDPUK9PgIA44dLWtn"
+      },
+      "elementId": "item1518",
+      "href": "https://everynoise.com/engenremap-icelandicclassical.html"
+    },
+    {
+      "genreName": "icelandic experimental",
+      "positioning": {
+        "top": 13959,
+        "left": 325
+      },
+      "style": {
+        "color": "#5d9476",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6042bc07a17c0acfd02294261477597eb6b2e53c",
+        "title": "e.g. Hildur Guðnadóttir \"Call Me Joker\"",
+        "trackId": "257SoE95qEweGItCB9Q5rE"
+      },
+      "elementId": "item1574",
+      "href": "https://everynoise.com/engenremap-icelandicexperimental.html"
+    }
   ]
 }

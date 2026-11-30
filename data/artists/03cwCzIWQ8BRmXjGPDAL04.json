@@ -15,11 +15,80 @@
   },
   "elementId": "item19",
   "href": "https://everynoise.com/artistprofile.html?id=03cwCzIWQ8BRmXjGPDAL04",
-  "id": "03cwCzIWQ8BRmXjGPDAL04",
+  "spotifyId": "03cwCzIWQ8BRmXjGPDAL04",
+  "itunesId": null,
   "genres": [
-    "jazzblues",
-    "swing",
-    "harlemrenaissance",
-    "bigband"
+    {
+      "genreName": "jazz blues",
+      "positioning": {
+        "top": 19341,
+        "left": 864
+      },
+      "style": {
+        "color": "#4f8f18",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/15686eb95a60c52f342967c2afbcf7f06f6deee1",
+        "title": "e.g. Joe Liggins \"Pink Champagne\"",
+        "trackId": "720ucZYHzfmoHxge37h8Pk"
+      },
+      "elementId": "item453",
+      "href": "https://everynoise.com/engenremap-jazzblues.html"
+    },
+    {
+      "genreName": "swing",
+      "positioning": {
+        "top": 19842,
+        "left": 925
+      },
+      "style": {
+        "color": "#4e884f",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fd100903c46606aa6e9340df85ef87bdb8dd8eeb",
+        "title": "e.g. Benny Goodman \"Sing, Sing, Sing\"",
+        "trackId": "61znp1Iy11bdJ2YAbwaqw7"
+      },
+      "elementId": "item478",
+      "href": "https://everynoise.com/engenremap-swing.html"
+    },
+    {
+      "genreName": "harlem renaissance",
+      "positioning": {
+        "top": 20310,
+        "left": 975
+      },
+      "style": {
+        "color": "#478b4d",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f3d58ee1ae160241f660bb42c57033819980a16c",
+        "title": "e.g. Fats Waller \"Ain't Misbehavin'\"",
+        "trackId": "3BFRqZFLSrqtQr6cjHbAxU"
+      },
+      "elementId": "item1088",
+      "href": "https://everynoise.com/engenremap-harlemrenaissance.html"
+    },
+    {
+      "genreName": "big band",
+      "positioning": {
+        "top": 19608,
+        "left": 935
+      },
+      "style": {
+        "color": "#5a7f6c",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8fe76bb3ca0b93d16e4654b2c39b43b7c4b44b70",
+        "title": "e.g. Tommy Dorsey Orchestra \"Swanee River\"",
+        "trackId": "54mhWzphzXhNi5dNaIh8KY"
+      },
+      "elementId": "item1735",
+      "href": "https://everynoise.com/engenremap-bigband.html"
+    }
   ]
 }

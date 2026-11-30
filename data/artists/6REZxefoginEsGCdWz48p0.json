@@ -15,9 +15,44 @@
   },
   "elementId": "item49",
   "href": "https://everynoise.com/artistprofile.html?id=6REZxefoginEsGCdWz48p0",
-  "id": "6REZxefoginEsGCdWz48p0",
+  "spotifyId": "6REZxefoginEsGCdWz48p0",
+  "itunesId": null,
   "genres": [
-    "garagepunkblues",
-    "trashrock"
+    {
+      "genreName": "garage punk blues",
+      "positioning": {
+        "top": 13429,
+        "left": 547
+      },
+      "style": {
+        "color": "#b8623b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b3b54789156fcc14d282390b03a115ab1792973c",
+        "title": "e.g. Bob Log III \"Log Bomb\"",
+        "trackId": "6idZqzr7uz9h4ts04Tgt0h"
+      },
+      "elementId": "item3844",
+      "href": "https://everynoise.com/engenremap-garagepunkblues.html"
+    },
+    {
+      "genreName": "trash rock",
+      "positioning": {
+        "top": 9688,
+        "left": 327
+      },
+      "style": {
+        "color": "#da5a2d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f826e210efe6111f2b994cb445c35e90c133ffc4",
+        "title": "e.g. Las Aspiradoras \"Ni Rastro de Polvo\"",
+        "trackId": "62OjmFPzPgWizsKQ722M80"
+      },
+      "elementId": "item4616",
+      "href": "https://everynoise.com/engenremap-trashrock.html"
+    }
   ]
 }

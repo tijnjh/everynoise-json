@@ -15,9 +15,44 @@
   },
   "elementId": "item69",
   "href": "https://everynoise.com/artistprofile.html?id=47cwlbmfcqKZQsisqRfQz8",
-  "id": "47cwlbmfcqKZQsisqRfQz8",
+  "spotifyId": "47cwlbmfcqKZQsisqRfQz8",
+  "itunesId": null,
   "genres": [
-    "newrave",
-    "electrofox"
+    {
+      "genreName": "new rave",
+      "positioning": {
+        "top": 2688,
+        "left": 815
+      },
+      "style": {
+        "color": "#bc7d44",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/632037798d8c706947c37b51757671d363ceb7c7",
+        "title": "e.g. Klaxons \"Golden Skans\"",
+        "trackId": "6BqWhxll86CGGE6WxgdRqG"
+      },
+      "elementId": "item466",
+      "href": "https://everynoise.com/engenremap-newrave.html"
+    },
+    {
+      "genreName": "electrofox",
+      "positioning": {
+        "top": 2265,
+        "left": 877
+      },
+      "style": {
+        "color": "#b68662",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b0c50b6ea47305fd64f02454b0fd3158435f8666",
+        "title": "e.g. Yuksek \"Cadenza - Edit\"",
+        "trackId": "2eurAydCrpvsrW2nwaKDez"
+      },
+      "elementId": "item1661",
+      "href": "https://everynoise.com/engenremap-electrofox.html"
+    }
   ]
 }

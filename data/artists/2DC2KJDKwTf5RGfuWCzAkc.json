@@ -15,9 +15,44 @@
   },
   "elementId": "item46",
   "href": "https://everynoise.com/artistprofile.html?id=2DC2KJDKwTf5RGfuWCzAkc",
-  "id": "2DC2KJDKwTf5RGfuWCzAkc",
+  "spotifyId": "2DC2KJDKwTf5RGfuWCzAkc",
+  "itunesId": null,
   "genres": [
-    "canadianelectronic",
-    "deepdiscohouse"
+    {
+      "genreName": "canadian electronic",
+      "positioning": {
+        "top": 2177,
+        "left": 986
+      },
+      "style": {
+        "color": "#bf846d",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/16a85b6dfa325f9e56d90784fef549e3cd02d04c",
+        "title": "e.g. Zeds Dead \"One Three Nine\"",
+        "trackId": "5WsSAyixmdLYcl3FRMjZM1"
+      },
+      "elementId": "item851",
+      "href": "https://everynoise.com/engenremap-canadianelectronic.html"
+    },
+    {
+      "genreName": "deep disco house",
+      "positioning": {
+        "top": 621,
+        "left": 1340
+      },
+      "style": {
+        "color": "#af91b1",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/66a9a43deada4d0f1a88fddcbd600c206d0eea69",
+        "title": "e.g. Adana Twins \"Strange\"",
+        "trackId": "3d8PbKZmaZmDJxsO5hH3Qm"
+      },
+      "elementId": "item1180",
+      "href": "https://everynoise.com/engenremap-deepdiscohouse.html"
+    }
   ]
 }

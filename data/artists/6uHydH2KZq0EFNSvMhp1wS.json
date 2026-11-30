@@ -15,9 +15,44 @@
   },
   "elementId": "item34",
   "href": "https://everynoise.com/artistprofile.html?id=6uHydH2KZq0EFNSvMhp1wS",
-  "id": "6uHydH2KZq0EFNSvMhp1wS",
+  "spotifyId": "6uHydH2KZq0EFNSvMhp1wS",
+  "itunesId": null,
   "genres": [
-    "balticfolk",
-    "estonianfolk"
+    {
+      "genreName": "baltic folk",
+      "positioning": {
+        "top": 11418,
+        "left": 694
+      },
+      "style": {
+        "color": "#769648",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bcfc570189b57d7a80da9c9d2bdffd9bc747573b",
+        "title": "e.g. Laiksne \"Svātki Guoja\"",
+        "trackId": "1HG66WWcZpXFXiaAtRHThF"
+      },
+      "elementId": "item4879",
+      "href": "https://everynoise.com/engenremap-balticfolk.html"
+    },
+    {
+      "genreName": "estonian folk",
+      "positioning": {
+        "top": 13920,
+        "left": 670
+      },
+      "style": {
+        "color": "#719a2d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6d91f1e91b459f3431d3455ba42d04c31b9d9810",
+        "title": "e.g. Gjangsta \"Vat mina olen mees\"",
+        "trackId": "2tos7VCmMVnMXK6ycXGu8r"
+      },
+      "elementId": "item5065",
+      "href": "https://everynoise.com/engenremap-estonianfolk.html"
+    }
   ]
 }

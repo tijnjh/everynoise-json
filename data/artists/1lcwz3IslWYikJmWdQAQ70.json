@@ -15,9 +15,44 @@
   },
   "elementId": "item8",
   "href": "https://everynoise.com/artistprofile.html?id=1lcwz3IslWYikJmWdQAQ70",
-  "id": "1lcwz3IslWYikJmWdQAQ70",
+  "spotifyId": "1lcwz3IslWYikJmWdQAQ70",
+  "itunesId": 274567859,
   "genres": [
-    "muzikalyeladim",
-    "israeliclassical"
+    {
+      "genreName": "muzika l'yeladim",
+      "positioning": {
+        "top": 14871,
+        "left": 996
+      },
+      "style": {
+        "color": "#66930c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d5b41a06d3817dde848e326abd437fcbed63efb2",
+        "title": "e.g. Effi Ben Israel \"אני\"",
+        "trackId": "0dTDQ5a34LqYqqPgFPckO1"
+      },
+      "elementId": "item3694",
+      "href": "https://everynoise.com/engenremap-muzikalyeladim.html"
+    },
+    {
+      "genreName": "israeli classical",
+      "positioning": {
+        "top": 21559,
+        "left": 374
+      },
+      "style": {
+        "color": "#21a375",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/602dc31639759dd657a33471d9f3070020342b58",
+        "title": "e.g. Paul Ben-Haim \"Ben-Haïm: Berceuse sfaradite\"",
+        "trackId": "6aGVxbBj31WoRpl7FuJ2ak"
+      },
+      "elementId": "item5668",
+      "href": "https://everynoise.com/engenremap-israeliclassical.html"
+    }
   ]
 }

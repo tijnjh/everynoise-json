@@ -15,9 +15,44 @@
   },
   "elementId": "item192",
   "href": "https://everynoise.com/artistprofile.html?id=20Ire8k6z7JX4iCFunLxxA",
-  "id": "20Ire8k6z7JX4iCFunLxxA",
+  "spotifyId": "20Ire8k6z7JX4iCFunLxxA",
+  "itunesId": null,
   "genres": [
-    "taiwanpop",
-    "chinesehiphop"
+    {
+      "genreName": "taiwan pop",
+      "positioning": {
+        "top": 8815,
+        "left": 581
+      },
+      "style": {
+        "color": "#948b0e",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a8cb1bdc83782deb3844b6ba7c66c41d0e0906e6",
+        "title": "e.g. Quarterback \"當我們不在一起\"",
+        "trackId": "2IrxQL5LAsqdXNOkDP4sAP"
+      },
+      "elementId": "item551",
+      "href": "https://everynoise.com/engenremap-taiwanpop.html"
+    },
+    {
+      "genreName": "chinese hip hop",
+      "positioning": {
+        "top": 6967,
+        "left": 1007
+      },
+      "style": {
+        "color": "#ab880c",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2946346f85f5f860beab5c0e8cf8651f57cf1829",
+        "title": "e.g. 李佳隆 \"Room\"",
+        "trackId": "2y2pYNWONj7dodKJLsEI8U"
+      },
+      "elementId": "item1904",
+      "href": "https://everynoise.com/engenremap-chinesehiphop.html"
+    }
   ]
 }

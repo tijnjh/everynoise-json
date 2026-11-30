@@ -15,9 +15,44 @@
   },
   "elementId": "item119",
   "href": "https://everynoise.com/artistprofile.html?id=0u4ktVN1CFSgb75jfYyu6I",
-  "id": "0u4ktVN1CFSgb75jfYyu6I",
+  "spotifyId": "0u4ktVN1CFSgb75jfYyu6I",
+  "itunesId": null,
   "genres": [
-    "bluegrass",
-    "traditionalbluegrass"
+    {
+      "genreName": "bluegrass",
+      "positioning": {
+        "top": 15287,
+        "left": 834
+      },
+      "style": {
+        "color": "#729527",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c6aebdc93af4e622c9fac485c9ee4a4640c3ad40",
+        "title": "e.g. Del McCoury \"High On A Mountain\"",
+        "trackId": "2irrKhyx2kbg7BsWnpy4Jg"
+      },
+      "elementId": "item1487",
+      "href": "https://everynoise.com/engenremap-bluegrass.html"
+    },
+    {
+      "genreName": "traditional bluegrass",
+      "positioning": {
+        "top": 14033,
+        "left": 770
+      },
+      "style": {
+        "color": "#88903e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4410a685f781e71c6376c6fc30a2d692227e56c0",
+        "title": "e.g. The Bluegrass Cardinals \"Just A Little Talk With Jesus\"",
+        "trackId": "60BqTcNIvFFMNeql8WQ6mH"
+      },
+      "elementId": "item5040",
+      "href": "https://everynoise.com/engenremap-traditionalbluegrass.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item99",
   "href": "https://everynoise.com/artistprofile.html?id=32m4PdAul7TXrc95WZYrWL",
-  "id": "32m4PdAul7TXrc95WZYrWL",
+  "spotifyId": "32m4PdAul7TXrc95WZYrWL",
+  "itunesId": 803776837,
   "genres": [
-    "arabalternative",
-    "uaeindie"
+    {
+      "genreName": "arab alternative",
+      "positioning": {
+        "top": 10387,
+        "left": 739
+      },
+      "style": {
+        "color": "#84942b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/91ca539f44aed8ef4dbfcf4fdc67f65671af88a5",
+        "title": "e.g. El Far3i \"Tghayarti\"",
+        "trackId": "2UCflIlO6RFX1cIfuu2pmR"
+      },
+      "elementId": "item1769",
+      "href": "https://everynoise.com/engenremap-arabalternative.html"
+    },
+    {
+      "genreName": "uae indie",
+      "positioning": {
+        "top": 5999,
+        "left": 724
+      },
+      "style": {
+        "color": "#ab8433",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ffdc3ffec0e549fb2461d236ebc65868191f83b5",
+        "title": "e.g. Coat Of Arms \"Sabotage\"",
+        "trackId": "40tLJfk4S75x8R2OprJsiN"
+      },
+      "elementId": "item4942",
+      "href": "https://everynoise.com/engenremap-uaeindie.html"
+    }
   ]
 }

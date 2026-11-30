@@ -15,10 +15,62 @@
   },
   "elementId": "item34",
   "href": "https://everynoise.com/artistprofile.html?id=6I45uNgBW2URvWbQKqU5HY",
-  "id": "6I45uNgBW2URvWbQKqU5HY",
+  "spotifyId": "6I45uNgBW2URvWbQKqU5HY",
+  "itunesId": 151051466,
   "genres": [
-    "romanianhouse",
-    "classicromanianpop",
-    "muzicaetno"
+    {
+      "genreName": "romanian house",
+      "positioning": {
+        "top": 2067,
+        "left": 1023
+      },
+      "style": {
+        "color": "#c48621",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/720424a893f32783f4626e3f8df71f43c583b5fe",
+        "title": "e.g. Nick Kamarera \"Get a Life (Mama Yette) - Radio Edit\"",
+        "trackId": "5OXjbKv7BTBoDvV5xItTfx"
+      },
+      "elementId": "item1480",
+      "href": "https://everynoise.com/engenremap-romanianhouse.html"
+    },
+    {
+      "genreName": "classic romanian pop",
+      "positioning": {
+        "top": 2805,
+        "left": 984
+      },
+      "style": {
+        "color": "#bd8119",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/dd565ad9d5bdd3629c69d8cf346d8e63db99a84d",
+        "title": "e.g. Hi-Q \"Gasca Mea / My Gang\"",
+        "trackId": "5xYKGAoVUgwK7XII4Kjttc"
+      },
+      "elementId": "item3361",
+      "href": "https://everynoise.com/engenremap-classicromanianpop.html"
+    },
+    {
+      "genreName": "muzica etno",
+      "positioning": {
+        "top": 8690,
+        "left": 1084
+      },
+      "style": {
+        "color": "#ae8d04",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ef4ed13fb02a35c1e0d1fc5f6351d022527b8297",
+        "title": "e.g. Lena Miclăuș \"Spune-Mi Tu\"",
+        "trackId": "1deB5Pp6YJcmp0STNaI8eh"
+      },
+      "elementId": "item3542",
+      "href": "https://everynoise.com/engenremap-muzicaetno.html"
+    }
   ]
 }

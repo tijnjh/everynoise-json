@@ -15,9 +15,44 @@
   },
   "elementId": "item65",
   "href": "https://everynoise.com/artistprofile.html?id=528BH4IohTsILi45srw81Y",
-  "id": "528BH4IohTsILi45srw81Y",
+  "spotifyId": "528BH4IohTsILi45srw81Y",
+  "itunesId": null,
   "genres": [
-    "experimentalguitar",
-    "finnishmodernjazz"
+    {
+      "genreName": "experimental guitar",
+      "positioning": {
+        "top": 17271,
+        "left": 540
+      },
+      "style": {
+        "color": "#5c8ba9",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cd0a00181162eb89a364e7e39d9a9ff2efd622d8",
+        "title": "e.g. Loren Connors \"Now Who Are These Guys?\"",
+        "trackId": "6DBGn5MePqP07MppK1s8Vo"
+      },
+      "elementId": "item4111",
+      "href": "https://everynoise.com/engenremap-experimentalguitar.html"
+    },
+    {
+      "genreName": "finnish modern jazz",
+      "positioning": {
+        "top": 15584,
+        "left": 621
+      },
+      "style": {
+        "color": "#689484",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4443f84fed6d3c98b5b3ae6b8bfa3730166c7463",
+        "title": "e.g. Linda Fredriksson \"Nana – Tepalle\"",
+        "trackId": "0baSsNzqRY71wGqgODFL45"
+      },
+      "elementId": "item5149",
+      "href": "https://everynoise.com/engenremap-finnishmodernjazz.html"
+    }
   ]
 }

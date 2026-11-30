@@ -15,9 +15,44 @@
   },
   "elementId": "item123",
   "href": "https://everynoise.com/artistprofile.html?id=01l1TAB742J0NooCw5KfMd",
-  "id": "01l1TAB742J0NooCw5KfMd",
+  "spotifyId": "01l1TAB742J0NooCw5KfMd",
+  "itunesId": null,
   "genres": [
-    "hopebeat",
-    "bostonindie"
+    {
+      "genreName": "hopebeat",
+      "positioning": {
+        "top": 4793,
+        "left": 515
+      },
+      "style": {
+        "color": "#aa870b",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b11e45100cc1a7726e44c1703b3f5f68e7b8cae3",
+        "title": "e.g. NEWCOAST \"Tear Us Apart\"",
+        "trackId": "2KlzdVVwp3tjiBYFOaV0Mo"
+      },
+      "elementId": "item1060",
+      "href": "https://everynoise.com/engenremap-hopebeat.html"
+    },
+    {
+      "genreName": "boston indie",
+      "positioning": {
+        "top": 10907,
+        "left": 435
+      },
+      "style": {
+        "color": "#9b822f",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/766faf3442b882b6b3280068ff9faa1bb55f8fda",
+        "title": "e.g. Palehound \"Eye On The Bat\"",
+        "trackId": "7HRBGUCJQSjsPoYeB96OlM"
+      },
+      "elementId": "item1440",
+      "href": "https://everynoise.com/engenremap-bostonindie.html"
+    }
   ]
 }

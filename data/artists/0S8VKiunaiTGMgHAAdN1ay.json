@@ -15,9 +15,44 @@
   },
   "elementId": "item52",
   "href": "https://everynoise.com/artistprofile.html?id=0S8VKiunaiTGMgHAAdN1ay",
-  "id": "0S8VKiunaiTGMgHAAdN1ay",
+  "spotifyId": "0S8VKiunaiTGMgHAAdN1ay",
+  "itunesId": null,
   "genres": [
-    "gothicdoom",
-    "belarusianmetal"
+    {
+      "genreName": "gothic doom",
+      "positioning": {
+        "top": 8503,
+        "left": 253
+      },
+      "style": {
+        "color": "#ad8064",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/71826cf23dd3086099cf94ad44689bff3e39874a",
+        "title": "e.g. Clouds \"If These Walls Could Speak\"",
+        "trackId": "0FIAHDPSdiyxzNyzeKbmau"
+      },
+      "elementId": "item5325",
+      "href": "https://everynoise.com/engenremap-gothicdoom.html"
+    },
+    {
+      "genreName": "belarusian metal",
+      "positioning": {
+        "top": 6063,
+        "left": 160
+      },
+      "style": {
+        "color": "#d4597c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e01b76a71b5e8baa9c1a343e36abe3a1719b7aa4",
+        "title": "e.g. Gods Tower \"People in the Swamp (Belarusian Version)\"",
+        "trackId": "22fIVOjywu7qjcuf7DvxP7"
+      },
+      "elementId": "item5592",
+      "href": "https://everynoise.com/engenremap-belarusianmetal.html"
+    }
   ]
 }

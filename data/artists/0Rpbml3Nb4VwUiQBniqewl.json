@@ -15,9 +15,44 @@
   },
   "elementId": "item83",
   "href": "https://everynoise.com/artistprofile.html?id=0Rpbml3Nb4VwUiQBniqewl",
-  "id": "0Rpbml3Nb4VwUiQBniqewl",
+  "spotifyId": "0Rpbml3Nb4VwUiQBniqewl",
+  "itunesId": null,
   "genres": [
-    "classicfinnishrock",
-    "finnishnewwave"
+    {
+      "genreName": "classic finnish rock",
+      "positioning": {
+        "top": 12265,
+        "left": 686
+      },
+      "style": {
+        "color": "#988016",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f5584bb62e448fa2d14b6c74754efa2b7787ebed",
+        "title": "e.g. Blues Section \"Hey Hey Hey\"",
+        "trackId": "7tyq970eIOMQvLEyjD98w9"
+      },
+      "elementId": "item2914",
+      "href": "https://everynoise.com/engenremap-classicfinnishrock.html"
+    },
+    {
+      "genreName": "finnish new wave",
+      "positioning": {
+        "top": 9751,
+        "left": 540
+      },
+      "style": {
+        "color": "#c16e17",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6672d368743f959cce512fe013127855a436f090",
+        "title": "e.g. Ratsia \"Lontoon skidit - Single Edit\"",
+        "trackId": "3FlWowtEKNizsCmrh222O3"
+      },
+      "elementId": "item3869",
+      "href": "https://everynoise.com/engenremap-finnishnewwave.html"
+    }
   ]
 }

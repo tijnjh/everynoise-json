@@ -15,9 +15,44 @@
   },
   "elementId": "item58",
   "href": "https://everynoise.com/artistprofile.html?id=28j8lBWDdDSHSSt5oPlsX2",
-  "id": "28j8lBWDdDSHSSt5oPlsX2",
+  "spotifyId": "28j8lBWDdDSHSSt5oPlsX2",
+  "itunesId": 261545033,
   "genres": [
-    "edm",
-    "electrohouse"
+    {
+      "genreName": "edm",
+      "positioning": {
+        "top": 2647,
+        "left": 767
+      },
+      "style": {
+        "color": "#ca803d",
+        "fontSize": "121%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/89dff34e3b51bd0aaa6c3910debda6476fe66e4a",
+        "title": "e.g. Sebastian Ingrosso \"Reload - Radio Edit\"",
+        "trackId": "5jyUBKpmaH670zrXrE0wmO"
+      },
+      "elementId": "item29",
+      "href": "https://everynoise.com/engenremap-edm.html"
+    },
+    {
+      "genreName": "electro house",
+      "positioning": {
+        "top": 2180,
+        "left": 839
+      },
+      "style": {
+        "color": "#d07c4f",
+        "fontSize": "113%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/105556269db8065f39f5d17b348475f8bb19051b",
+        "title": "e.g. Laidback Luke \"Whistle (feat. Bertie Scott)\"",
+        "trackId": "6hEJvWfNOvTUhLuV1Or1of"
+      },
+      "elementId": "item77",
+      "href": "https://everynoise.com/engenremap-electrohouse.html"
+    }
   ]
 }

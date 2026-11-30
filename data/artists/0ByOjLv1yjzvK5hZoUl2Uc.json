@@ -15,9 +15,44 @@
   },
   "elementId": "item25",
   "href": "https://everynoise.com/artistprofile.html?id=0ByOjLv1yjzvK5hZoUl2Uc",
-  "id": "0ByOjLv1yjzvK5hZoUl2Uc",
+  "spotifyId": "0ByOjLv1yjzvK5hZoUl2Uc",
+  "itunesId": null,
   "genres": [
-    "israeliclassicalpiano",
-    "romanianclassicalpiano"
+    {
+      "genreName": "israeli classical piano",
+      "positioning": {
+        "top": 22122,
+        "left": 501
+      },
+      "style": {
+        "color": "#1ca6dc",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4ab1c15237630e4731617f9f682387401300f03e",
+        "title": "e.g. Daniel Barenboim \"Nocturne No. 2 in E-Flat Major, Op. 9 No. 2\"",
+        "trackId": "1VNvsvEsUpuUCbHpVop1vo"
+      },
+      "elementId": "item3780",
+      "href": "https://everynoise.com/engenremap-israeliclassicalpiano.html"
+    },
+    {
+      "genreName": "romanian classical piano",
+      "positioning": {
+        "top": 22387,
+        "left": 537
+      },
+      "style": {
+        "color": "#24a5d7",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/20671537a0f451b14d4949c41c1ac24f52eb708e",
+        "title": "e.g. Radu Lupu \"4 Impromptus, Op. 90, D.899: No. 4 in A Flat Major: Allegretto\"",
+        "trackId": "4acoaqSa5dno7qMFExRG2w"
+      },
+      "elementId": "item6172",
+      "href": "https://everynoise.com/engenremap-romanianclassicalpiano.html"
+    }
   ]
 }

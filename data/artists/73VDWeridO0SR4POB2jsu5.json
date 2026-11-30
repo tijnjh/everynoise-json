@@ -15,9 +15,44 @@
   },
   "elementId": "item56",
   "href": "https://everynoise.com/artistprofile.html?id=73VDWeridO0SR4POB2jsu5",
-  "id": "73VDWeridO0SR4POB2jsu5",
+  "spotifyId": "73VDWeridO0SR4POB2jsu5",
+  "itunesId": null,
   "genres": [
-    "tennesseemetal",
-    "streetpunk"
+    {
+      "genreName": "tennessee metal",
+      "positioning": {
+        "top": 9267,
+        "left": 196
+      },
+      "style": {
+        "color": "#d55366",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/377266d426c3911b03f7767b73cb7b8c1a387429",
+        "title": "e.g. Whitechapel \"The Saw Is the Law\"",
+        "trackId": "6rLEeo9rNT87t2xHry8xUl"
+      },
+      "elementId": "item3474",
+      "href": "https://everynoise.com/engenremap-tennesseemetal.html"
+    },
+    {
+      "genreName": "street punk",
+      "positioning": {
+        "top": 9279,
+        "left": 255
+      },
+      "style": {
+        "color": "#ed431f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3cf4ca308613c5eb07cc9eb3f1b802f201a598f5",
+        "title": "e.g. Chaotic Alliance \"Full Force Attack\"",
+        "trackId": "2Zz1SrP8Jmxv8cCgnzDW8Q"
+      },
+      "elementId": "item4703",
+      "href": "https://everynoise.com/engenremap-streetpunk.html"
+    }
   ]
 }

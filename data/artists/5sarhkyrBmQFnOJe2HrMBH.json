@@ -15,10 +15,62 @@
   },
   "elementId": "item6",
   "href": "https://everynoise.com/artistprofile.html?id=5sarhkyrBmQFnOJe2HrMBH",
-  "id": "5sarhkyrBmQFnOJe2HrMBH",
+  "spotifyId": "5sarhkyrBmQFnOJe2HrMBH",
+  "itunesId": null,
   "genres": [
-    "persiantraditional",
-    "persianneotraditional",
-    "orientalclassical"
+    {
+      "genreName": "persian traditional",
+      "positioning": {
+        "top": 19942,
+        "left": 573
+      },
+      "style": {
+        "color": "#4aa06f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/81c0076c25f07e287c2538afd229e2166c7cae49",
+        "title": "e.g. Jalil Shahnaz \"Bayat Raje\"",
+        "trackId": "2cEMGVZD0Hsr0dgu92kUtr"
+      },
+      "elementId": "item3673",
+      "href": "https://everynoise.com/engenremap-persiantraditional.html"
+    },
+    {
+      "genreName": "persian neo-traditional",
+      "positioning": {
+        "top": 18845,
+        "left": 540
+      },
+      "style": {
+        "color": "#4da197",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/56357952bd86119880f0fd253e0ae25b780ed179",
+        "title": "e.g. Ali Samadpour \"The Original Past Memories 2\"",
+        "trackId": "0x3JwTalRf9bObmtz6xtXJ"
+      },
+      "elementId": "item4841",
+      "href": "https://everynoise.com/engenremap-persianneotraditional.html"
+    },
+    {
+      "genreName": "oriental classical",
+      "positioning": {
+        "top": 21522,
+        "left": 348
+      },
+      "style": {
+        "color": "#23a090",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/738564db089f5feac2d316d79c0b2321171b93ed",
+        "title": "e.g. Muammer Sun \"Biz Atatürk Gençleriyiz\"",
+        "trackId": "4yIvSrNX9of8PIDw1Hq6vA"
+      },
+      "elementId": "item5045",
+      "href": "https://everynoise.com/engenremap-orientalclassical.html"
+    }
   ]
 }

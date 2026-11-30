@@ -15,9 +15,44 @@
   },
   "elementId": "item161",
   "href": "https://everynoise.com/artistprofile.html?id=3f5vjwUNkT5TxEnFxwJh8j",
-  "id": "3f5vjwUNkT5TxEnFxwJh8j",
+  "spotifyId": "3f5vjwUNkT5TxEnFxwJh8j",
+  "itunesId": null,
   "genres": [
-    "mexicanrock",
-    "mexicanindie"
+    {
+      "genreName": "mexican rock",
+      "positioning": {
+        "top": 5348,
+        "left": 636
+      },
+      "style": {
+        "color": "#b97d1c",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e45755421e33849a741dce2469f7e5817d8c682c",
+        "title": "e.g. Tijuana No! \"Pobre De Ti\"",
+        "trackId": "0j14D2Jp4i9zg9KKm9aSBk"
+      },
+      "elementId": "item185",
+      "href": "https://everynoise.com/engenremap-mexicanrock.html"
+    },
+    {
+      "genreName": "mexican indie",
+      "positioning": {
+        "top": 5523,
+        "left": 670
+      },
+      "style": {
+        "color": "#a5882e",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ae075d5afdff8c50314fe384267bc3861f256aa2",
+        "title": "e.g. Disco Ruido \"Go Twisters\"",
+        "trackId": "2ZaGShFCTU1PptY61nLzoT"
+      },
+      "elementId": "item499",
+      "href": "https://everynoise.com/engenremap-mexicanindie.html"
+    }
   ]
 }

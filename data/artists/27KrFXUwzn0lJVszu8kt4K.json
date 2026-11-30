@@ -15,9 +15,44 @@
   },
   "elementId": "item110",
   "href": "https://everynoise.com/artistprofile.html?id=27KrFXUwzn0lJVszu8kt4K",
-  "id": "27KrFXUwzn0lJVszu8kt4K",
+  "spotifyId": "27KrFXUwzn0lJVszu8kt4K",
+  "itunesId": null,
   "genres": [
-    "canadiansingersongwriter",
-    "contemporaryfolk"
+    {
+      "genreName": "canadian singer-songwriter",
+      "positioning": {
+        "top": 13750,
+        "left": 599
+      },
+      "style": {
+        "color": "#7a910f",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bd186b39fb5d9d15960c09962e6e00b20afd53f5",
+        "title": "e.g. Sarah Harmer \"Basement Apt.\"",
+        "trackId": "4l2ZwGfd6ugIZViw7dtV8K"
+      },
+      "elementId": "item473",
+      "href": "https://everynoise.com/engenremap-canadiansingersongwriter.html"
+    },
+    {
+      "genreName": "contemporary folk",
+      "positioning": {
+        "top": 15722,
+        "left": 779
+      },
+      "style": {
+        "color": "#569d10",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5ba16b297caa6cd43352dc95ab1da7ee2b8ae583",
+        "title": "e.g. James Keelaghan \"Cold Missouri Waters\"",
+        "trackId": "68kOFHG4vGIr4I9Eh10jET"
+      },
+      "elementId": "item4216",
+      "href": "https://everynoise.com/engenremap-contemporaryfolk.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item49",
   "href": "https://everynoise.com/artistprofile.html?id=2gJZDY6Eow1T1T4Cb9cVYm",
-  "id": "2gJZDY6Eow1T1T4Cb9cVYm",
+  "spotifyId": "2gJZDY6Eow1T1T4Cb9cVYm",
+  "itunesId": null,
   "genres": [
-    "neokraut",
-    "swedishpsychedelicrock"
+    {
+      "genreName": "neo-kraut",
+      "positioning": {
+        "top": 7385,
+        "left": 486
+      },
+      "style": {
+        "color": "#a184a9",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8fea1b8854719f8cfa12238868e5cfd1f5b70484",
+        "title": "e.g. Moon Duo \"Lost Heads\"",
+        "trackId": "6f8wIpMdNnL7CZ8zsfmh6v"
+      },
+      "elementId": "item3981",
+      "href": "https://everynoise.com/engenremap-neokraut.html"
+    },
+    {
+      "genreName": "swedish psychedelic rock",
+      "positioning": {
+        "top": 11429,
+        "left": 277
+      },
+      "style": {
+        "color": "#a87c68",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b9f75a83a4aed5732165db8037e5bcba28170011",
+        "title": "e.g. Den Stora Vilan \"Stockholmsnatt\"",
+        "trackId": "5liMOlwSpzoTsXb7TVHJtg"
+      },
+      "elementId": "item4268",
+      "href": "https://everynoise.com/engenremap-swedishpsychedelicrock.html"
+    }
   ]
 }

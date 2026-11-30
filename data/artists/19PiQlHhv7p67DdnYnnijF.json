@@ -15,9 +15,44 @@
   },
   "elementId": "item80",
   "href": "https://everynoise.com/artistprofile.html?id=19PiQlHhv7p67DdnYnnijF",
-  "id": "19PiQlHhv7p67DdnYnnijF",
+  "spotifyId": "19PiQlHhv7p67DdnYnnijF",
+  "itunesId": null,
   "genres": [
-    "classicfrenchpop",
-    "chansonpaillarde"
+    {
+      "genreName": "classic french pop",
+      "positioning": {
+        "top": 10979,
+        "left": 741
+      },
+      "style": {
+        "color": "#968508",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8ab9025b2120658847166562dd7442f60a3df626",
+        "title": "e.g. Thierry Pastor \"Le coup de folie\"",
+        "trackId": "7nWMVmzfodNQ5Ezj29yJ3S"
+      },
+      "elementId": "item1504",
+      "href": "https://everynoise.com/engenremap-classicfrenchpop.html"
+    },
+    {
+      "genreName": "chanson paillarde",
+      "positioning": {
+        "top": 13782,
+        "left": 1015
+      },
+      "style": {
+        "color": "#8e8004",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/056c1bb1fefe7e4a2df1bccbb620b0a8c78b9bc8",
+        "title": "e.g. Bézu \"Bali balo\"",
+        "trackId": "1WbrQwJj2V3a2K7jWhfcDk"
+      },
+      "elementId": "item2201",
+      "href": "https://everynoise.com/engenremap-chansonpaillarde.html"
+    }
   ]
 }

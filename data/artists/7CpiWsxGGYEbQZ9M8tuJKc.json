@@ -15,9 +15,44 @@
   },
   "elementId": "item27",
   "href": "https://everynoise.com/artistprofile.html?id=7CpiWsxGGYEbQZ9M8tuJKc",
-  "id": "7CpiWsxGGYEbQZ9M8tuJKc",
+  "spotifyId": "7CpiWsxGGYEbQZ9M8tuJKc",
+  "itunesId": 1412704852,
   "genres": [
-    "modernsalsa",
-    "ecuadorianpop"
+    {
+      "genreName": "modern salsa",
+      "positioning": {
+        "top": 12462,
+        "left": 1013
+      },
+      "style": {
+        "color": "#c78602",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4a6983d2688f3222a809774e3368ff7bc1c1d953",
+        "title": "e.g. El Noro y Primera Clase \"La Preferencia\"",
+        "trackId": "2qzE1R69r7RatHTEj5zRR9"
+      },
+      "elementId": "item660",
+      "href": "https://everynoise.com/engenremap-modernsalsa.html"
+    },
+    {
+      "genreName": "ecuadorian pop",
+      "positioning": {
+        "top": 8372,
+        "left": 975
+      },
+      "style": {
+        "color": "#a38c06",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ffa2409884a641befd6f29c4c5d03de971cefbfa",
+        "title": "e.g. Jorge Luis Del Hierro \"Prisionero\"",
+        "trackId": "0qo8ZKyyBPHoro6iTMjJL5"
+      },
+      "elementId": "item1797",
+      "href": "https://everynoise.com/engenremap-ecuadorianpop.html"
+    }
   ]
 }

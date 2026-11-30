@@ -15,9 +15,44 @@
   },
   "elementId": "item144",
   "href": "https://everynoise.com/artistprofile.html?id=3veCPp8rK1z3KSwQQcxzRC",
-  "id": "3veCPp8rK1z3KSwQQcxzRC",
+  "spotifyId": "3veCPp8rK1z3KSwQQcxzRC",
+  "itunesId": null,
   "genres": [
-    "britpop",
-    "baroquepop"
+    {
+      "genreName": "britpop",
+      "positioning": {
+        "top": 6827,
+        "left": 374
+      },
+      "style": {
+        "color": "#b97620",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/965410f1ef2fedb9474077ae8c6f4de167493863",
+        "title": "e.g. The Bluetones \"Slight Return\"",
+        "trackId": "3SyPTIK2xO4UhlpmKPsnK6"
+      },
+      "elementId": "item288",
+      "href": "https://everynoise.com/engenremap-britpop.html"
+    },
+    {
+      "genreName": "baroque pop",
+      "positioning": {
+        "top": 13034,
+        "left": 559
+      },
+      "style": {
+        "color": "#858829",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a44b56383dcc268ffa68d802e7f39f20f2e23e66",
+        "title": "e.g. Foxygen \"Shuggie\"",
+        "trackId": "6RgrpOgbTI3M2qvA8XIvTb"
+      },
+      "elementId": "item291",
+      "href": "https://everynoise.com/engenremap-baroquepop.html"
+    }
   ]
 }

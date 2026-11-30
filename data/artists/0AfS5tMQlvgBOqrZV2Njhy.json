@@ -15,9 +15,44 @@
   },
   "elementId": "item100",
   "href": "https://everynoise.com/artistprofile.html?id=0AfS5tMQlvgBOqrZV2Njhy",
-  "id": "0AfS5tMQlvgBOqrZV2Njhy",
+  "spotifyId": "0AfS5tMQlvgBOqrZV2Njhy",
+  "itunesId": 5154918,
   "genres": [
-    "baroque",
-    "englishbaroque"
+    {
+      "genreName": "baroque",
+      "positioning": {
+        "top": 20573,
+        "left": 394
+      },
+      "style": {
+        "color": "#2ba479",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1fdcd5a816088700d4180db1f57c68cdcbdb2a3b",
+        "title": "e.g. Giovanni Legrenzi \"Lumi, potete piangere\"",
+        "trackId": "6b68ZFSmSx94TfV3K6kDie"
+      },
+      "elementId": "item488",
+      "href": "https://everynoise.com/engenremap-baroque.html"
+    },
+    {
+      "genreName": "english baroque",
+      "positioning": {
+        "top": 20727,
+        "left": 402
+      },
+      "style": {
+        "color": "#29a15d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d4e9d7b0ea401dba6e0c9a5d908ebb8a63d75dd0",
+        "title": "e.g. Matthew Locke \"Fantasy For 2 Trebles And Bass (From \"The Broken Consort\")\"",
+        "trackId": "2RoSHqaRXA1wIhaB6JiNCw"
+      },
+      "elementId": "item1874",
+      "href": "https://everynoise.com/engenremap-englishbaroque.html"
+    }
   ]
 }

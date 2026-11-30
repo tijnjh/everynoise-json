@@ -15,9 +15,44 @@
   },
   "elementId": "item27",
   "href": "https://everynoise.com/artistprofile.html?id=28d8oiCt6QMG9d5i95Pn5h",
-  "id": "28d8oiCt6QMG9d5i95Pn5h",
+  "spotifyId": "28d8oiCt6QMG9d5i95Pn5h",
+  "itunesId": null,
   "genres": [
-    "cologneindie",
-    "indieelectronica"
+    {
+      "genreName": "cologne indie",
+      "positioning": {
+        "top": 6803,
+        "left": 586
+      },
+      "style": {
+        "color": "#a98231",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b88f5c5fd8c57612e8fe9d3f4e939edabd258e1a",
+        "title": "e.g. AnnenMayKantereit \"Tom's Diner\"",
+        "trackId": "0oA9wBGDY4uyILLg4GymWP"
+      },
+      "elementId": "item1683",
+      "href": "https://everynoise.com/engenremap-cologneindie.html"
+    },
+    {
+      "genreName": "indie electronica",
+      "positioning": {
+        "top": 6830,
+        "left": 815
+      },
+      "style": {
+        "color": "#8a929d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3828dfa701de8b35312e77fa771390a7ed8c1e85",
+        "title": "e.g. B. Fleischmann \"Composure\"",
+        "trackId": "5t3x4ZyaDgxwC6AfYrNokO"
+      },
+      "elementId": "item4018",
+      "href": "https://everynoise.com/engenremap-indieelectronica.html"
+    }
   ]
 }

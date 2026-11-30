@@ -15,9 +15,44 @@
   },
   "elementId": "item69",
   "href": "https://everynoise.com/artistprofile.html?id=2OX7SrFyxul6MMqAIm7hj9",
-  "id": "2OX7SrFyxul6MMqAIm7hj9",
+  "spotifyId": "2OX7SrFyxul6MMqAIm7hj9",
+  "itunesId": null,
   "genres": [
-    "portlandpunk",
-    "actionrock"
+    {
+      "genreName": "portland punk",
+      "positioning": {
+        "top": 10575,
+        "left": 321
+      },
+      "style": {
+        "color": "#cf593a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3ed4afbb19c4016c7f90af184b3b99a88c717dcb",
+        "title": "e.g. Wipers \"Return of the Rat\"",
+        "trackId": "3obapaJgTQOm7ATIDBSm0c"
+      },
+      "elementId": "item3334",
+      "href": "https://everynoise.com/engenremap-portlandpunk.html"
+    },
+    {
+      "genreName": "action rock",
+      "positioning": {
+        "top": 7669,
+        "left": 181
+      },
+      "style": {
+        "color": "#e25021",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3f06c9519c4d0ccd384081dd2f21f58db41a7034",
+        "title": "e.g. Scumbag Millionaire \"Full Speed Go\"",
+        "trackId": "6AkbB07TdDuPGUkWPm8bpR"
+      },
+      "elementId": "item3590",
+      "href": "https://everynoise.com/engenremap-actionrock.html"
+    }
   ]
 }

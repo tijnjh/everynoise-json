@@ -15,9 +15,44 @@
   },
   "elementId": "item140",
   "href": "https://everynoise.com/artistprofile.html?id=5je4gsngxk1kwZdn4pHQyy",
-  "id": "5je4gsngxk1kwZdn4pHQyy",
+  "spotifyId": "5je4gsngxk1kwZdn4pHQyy",
+  "itunesId": null,
   "genres": [
-    "gravewave",
-    "frenchblackmetal"
+    {
+      "genreName": "grave wave",
+      "positioning": {
+        "top": 5085,
+        "left": 479
+      },
+      "style": {
+        "color": "#ac807e",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c2c16e4ed14bbc4e83ea2063630a5e8d88cd90f4",
+        "title": "e.g. Led Er Est \"Port Isabel\"",
+        "trackId": "3n0Yv23kbggAdVdcLnoKpv"
+      },
+      "elementId": "item1205",
+      "href": "https://everynoise.com/engenremap-gravewave.html"
+    },
+    {
+      "genreName": "french black metal",
+      "positioning": {
+        "top": 10477,
+        "left": 43
+      },
+      "style": {
+        "color": "#cd4491",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/20a43920a85529e5ead1949c1edd2d7d6bb9bfcd",
+        "title": "e.g. Aorlhac \"Au travers de nos cris\"",
+        "trackId": "1LtlkepWPnQFXdf31wKdmY"
+      },
+      "elementId": "item3907",
+      "href": "https://everynoise.com/engenremap-frenchblackmetal.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item15",
   "href": "https://everynoise.com/artistprofile.html?id=04pwBSWIWlF5Bdvg6SmrRc",
-  "id": "04pwBSWIWlF5Bdvg6SmrRc",
+  "spotifyId": "04pwBSWIWlF5Bdvg6SmrRc",
+  "itunesId": null,
   "genres": [
-    "ghouse",
-    "belarusianelectronic"
+    {
+      "genreName": "g-house",
+      "positioning": {
+        "top": 2740,
+        "left": 1060
+      },
+      "style": {
+        "color": "#b68b3b",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d52b6a750387f6b18a8a3e375135d9ca748ccdcb",
+        "title": "e.g. Payin' Top Dolla \"Add It Up\"",
+        "trackId": "6CIQtjbzvexXy7y7lf6JkI"
+      },
+      "elementId": "item1082",
+      "href": "https://everynoise.com/engenremap-ghouse.html"
+    },
+    {
+      "genreName": "belarusian electronic",
+      "positioning": {
+        "top": 1146,
+        "left": 1099
+      },
+      "style": {
+        "color": "#be8db3",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fb8d8f7e633b275bd5b4b73ff66db0aee551945c",
+        "title": "e.g. Otnicka \"Peaky Blinder\"",
+        "trackId": "2ccERNgupCOr0XjIikHDKJ"
+      },
+      "elementId": "item3278",
+      "href": "https://everynoise.com/engenremap-belarusianelectronic.html"
+    }
   ]
 }

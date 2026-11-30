@@ -15,9 +15,44 @@
   },
   "elementId": "item68",
   "href": "https://everynoise.com/artistprofile.html?id=30v0ayJxGE8EMNvzCohGQL",
-  "id": "30v0ayJxGE8EMNvzCohGQL",
+  "spotifyId": "30v0ayJxGE8EMNvzCohGQL",
+  "itunesId": null,
   "genres": [
-    "ethnomusicology",
-    "uzbektraditional"
+    {
+      "genreName": "ethnomusicology",
+      "positioning": {
+        "top": 18440,
+        "left": 917
+      },
+      "style": {
+        "color": "#57844d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/604baf512602c6a71ebad02f95544d2a7ae8c8ee",
+        "title": "e.g. Nonesuch Explorer Series \"Polegnala E Todora (Theodora Is Dozing)\"",
+        "trackId": "4WBQInmjo5HeRaYLx5tFoq"
+      },
+      "elementId": "item6018",
+      "href": "https://everynoise.com/engenremap-ethnomusicology.html"
+    },
+    {
+      "genreName": "uzbek traditional",
+      "positioning": {
+        "top": 20164,
+        "left": 711
+      },
+      "style": {
+        "color": "#3d9f34",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7d6814885973ae3b4abbfd68bdc07c2c6ecd2a88",
+        "title": "e.g. Turgun Alimatov \"Kosh-Chenar\"",
+        "trackId": "05kf0ujcPsTgKU8XExvXqs"
+      },
+      "elementId": "item6261",
+      "href": "https://everynoise.com/engenremap-uzbektraditional.html"
+    }
   ]
 }

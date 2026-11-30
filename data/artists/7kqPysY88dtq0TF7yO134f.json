@@ -15,9 +15,44 @@
   },
   "elementId": "item138",
   "href": "https://everynoise.com/artistprofile.html?id=7kqPysY88dtq0TF7yO134f",
-  "id": "7kqPysY88dtq0TF7yO134f",
+  "spotifyId": "7kqPysY88dtq0TF7yO134f",
+  "itunesId": null,
   "genres": [
-    "crankwave",
-    "leedsindie"
+    {
+      "genreName": "crank wave",
+      "positioning": {
+        "top": 7423,
+        "left": 466
+      },
+      "style": {
+        "color": "#ba7449",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ed29cf8b3c43e352168516177322c98fc035c04c",
+        "title": "e.g. Squid \"Swing (In A Dream)\"",
+        "trackId": "3L7aQYaKfELkdsoMUAv8zN"
+      },
+      "elementId": "item1035",
+      "href": "https://everynoise.com/engenremap-crankwave.html"
+    },
+    {
+      "genreName": "leeds indie",
+      "positioning": {
+        "top": 7473,
+        "left": 384
+      },
+      "style": {
+        "color": "#b47729",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0103882f91e6c262afc9390a89ab818c8ad80665",
+        "title": "e.g. Green Gardens \"Bellyful\"",
+        "trackId": "0mxHdHfDDqxqKisOaAtR1v"
+      },
+      "elementId": "item3290",
+      "href": "https://everynoise.com/engenremap-leedsindie.html"
+    }
   ]
 }

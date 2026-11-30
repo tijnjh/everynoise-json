@@ -15,9 +15,44 @@
   },
   "elementId": "item31",
   "href": "https://everynoise.com/artistprofile.html?id=4vC1DrwqCb43puGttDWlwL",
-  "id": "4vC1DrwqCb43puGttDWlwL",
+  "spotifyId": "4vC1DrwqCb43puGttDWlwL",
+  "itunesId": null,
   "genres": [
-    "polishrock",
-    "polishpostpunk"
+    {
+      "genreName": "polish rock",
+      "positioning": {
+        "top": 8311,
+        "left": 554
+      },
+      "style": {
+        "color": "#b17917",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b42d0776b46e00916e30b50022dd5b43277aeaed",
+        "title": "e.g. Chłopcy Z Placu Broni \"Kocham wolność - Live\"",
+        "trackId": "2WrTRx6Jzzwyr2dMhfXZ7y"
+      },
+      "elementId": "item1416",
+      "href": "https://everynoise.com/engenremap-polishrock.html"
+    },
+    {
+      "genreName": "polish post-punk",
+      "positioning": {
+        "top": 7643,
+        "left": 526
+      },
+      "style": {
+        "color": "#b37731",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3cddff6b7c5c037e178af06ea26988bf3f081134",
+        "title": "e.g. Klaus Mitffoch \"Jezu jak się cieszę\"",
+        "trackId": "1rD0BmlixRov9u1zPGFpZu"
+      },
+      "elementId": "item2797",
+      "href": "https://everynoise.com/engenremap-polishpostpunk.html"
+    }
   ]
 }

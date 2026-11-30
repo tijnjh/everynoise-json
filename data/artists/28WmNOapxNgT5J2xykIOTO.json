@@ -15,9 +15,44 @@
   },
   "elementId": "item10",
   "href": "https://everynoise.com/artistprofile.html?id=28WmNOapxNgT5J2xykIOTO",
-  "id": "28WmNOapxNgT5J2xykIOTO",
+  "spotifyId": "28WmNOapxNgT5J2xykIOTO",
+  "itunesId": 376060652,
   "genres": [
-    "blacksludge",
-    "utahmetal"
+    {
+      "genreName": "black sludge",
+      "positioning": {
+        "top": 11213,
+        "left": 147
+      },
+      "style": {
+        "color": "#c36290",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e551a98f385832abb2567526195ec6f5a03d90eb",
+        "title": "e.g. Inter Arma \"Purple Rain\"",
+        "trackId": "0tzfH5AOmKZElt7Q6me7Gb"
+      },
+      "elementId": "item5218",
+      "href": "https://everynoise.com/engenremap-blacksludge.html"
+    },
+    {
+      "genreName": "utah metal",
+      "positioning": {
+        "top": 9426,
+        "left": 199
+      },
+      "style": {
+        "color": "#d25c66",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f1deee64a201504f11d34a54ecb92a0f297419af",
+        "title": "e.g. Visigoth \"Dungeon Master\"",
+        "trackId": "48m9uy3iM1YPt9QIuqMchF"
+      },
+      "elementId": "item5553",
+      "href": "https://everynoise.com/engenremap-utahmetal.html"
+    }
   ]
 }

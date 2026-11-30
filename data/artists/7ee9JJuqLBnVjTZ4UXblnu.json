@@ -15,9 +15,44 @@
   },
   "elementId": "item171",
   "href": "https://everynoise.com/artistprofile.html?id=7ee9JJuqLBnVjTZ4UXblnu",
-  "id": "7ee9JJuqLBnVjTZ4UXblnu",
+  "spotifyId": "7ee9JJuqLBnVjTZ4UXblnu",
+  "itunesId": null,
   "genres": [
-    "chanson",
-    "classicfrenchpop"
+    {
+      "genreName": "chanson",
+      "positioning": {
+        "top": 16202,
+        "left": 756
+      },
+      "style": {
+        "color": "#6b9007",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8de86861b43512362a32d9e5afb72ae98a9a6a14",
+        "title": "e.g. Alain Souchon \"Foule sentimentale\"",
+        "trackId": "2W4ZxAHZAXOf6r65pCskGR"
+      },
+      "elementId": "item259",
+      "href": "https://everynoise.com/engenremap-chanson.html"
+    },
+    {
+      "genreName": "classic french pop",
+      "positioning": {
+        "top": 10979,
+        "left": 741
+      },
+      "style": {
+        "color": "#968508",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8ab9025b2120658847166562dd7442f60a3df626",
+        "title": "e.g. Thierry Pastor \"Le coup de folie\"",
+        "trackId": "7nWMVmzfodNQ5Ezj29yJ3S"
+      },
+      "elementId": "item1504",
+      "href": "https://everynoise.com/engenremap-classicfrenchpop.html"
+    }
   ]
 }

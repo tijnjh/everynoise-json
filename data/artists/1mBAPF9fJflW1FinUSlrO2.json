@@ -15,9 +15,44 @@
   },
   "elementId": "item160",
   "href": "https://everynoise.com/artistprofile.html?id=1mBAPF9fJflW1FinUSlrO2",
-  "id": "1mBAPF9fJflW1FinUSlrO2",
+  "spotifyId": "1mBAPF9fJflW1FinUSlrO2",
+  "itunesId": null,
   "genres": [
-    "pagode",
-    "pagodenovo"
+    {
+      "genreName": "pagode",
+      "positioning": {
+        "top": 11529,
+        "left": 830
+      },
+      "style": {
+        "color": "#ad8002",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ae2ea19c6d7f8bb6fd5fb6ec2be8fd9a068a55e1",
+        "title": "e.g. Katinguelê \"Inaraí\"",
+        "trackId": "56bWd9eEu5xsIWETPBIA8k"
+      },
+      "elementId": "item157",
+      "href": "https://everynoise.com/engenremap-pagode.html"
+    },
+    {
+      "genreName": "pagode novo",
+      "positioning": {
+        "top": 11955,
+        "left": 795
+      },
+      "style": {
+        "color": "#b08401",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/86d6b63e64bae75be99316c7a1446baf24046e38",
+        "title": "e.g. Suel \"Me Assume Ou Me Esquece - Ao Vivo\"",
+        "trackId": "4yz7AL8Ym6DkRlnekiA8vM"
+      },
+      "elementId": "item190",
+      "href": "https://everynoise.com/engenremap-pagodenovo.html"
+    }
   ]
 }

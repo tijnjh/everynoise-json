@@ -15,10 +15,62 @@
   },
   "elementId": "item174",
   "href": "https://everynoise.com/artistprofile.html?id=3UuqXbqtygNK5ZtNggr5S7",
-  "id": "3UuqXbqtygNK5ZtNggr5S7",
+  "spotifyId": "3UuqXbqtygNK5ZtNggr5S7",
+  "itunesId": null,
   "genres": [
-    "numetal",
-    "industrialmetal",
-    "groovemetal"
+    {
+      "genreName": "nu metal",
+      "positioning": {
+        "top": 5839,
+        "left": 335
+      },
+      "style": {
+        "color": "#d75e20",
+        "fontSize": "118%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/902dacc92715211e588270b1f4e62fd3681e218e",
+        "title": "e.g. Mudvayne \"Happy?\"",
+        "trackId": "0INUE1K7cEiE8VH63Rv5RJ"
+      },
+      "elementId": "item41",
+      "href": "https://everynoise.com/engenremap-numetal.html"
+    },
+    {
+      "genreName": "industrial metal",
+      "positioning": {
+        "top": 2657,
+        "left": 447
+      },
+      "style": {
+        "color": "#d6624d",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/38a15a5372657e385d7481dcfd28a37f7ca666c7",
+        "title": "e.g. Orgy \"Blue Monday\"",
+        "trackId": "5267gVdYWrLoz6ClOhlqmE"
+      },
+      "elementId": "item290",
+      "href": "https://everynoise.com/engenremap-industrialmetal.html"
+    },
+    {
+      "genreName": "groove metal",
+      "positioning": {
+        "top": 8552,
+        "left": 242
+      },
+      "style": {
+        "color": "#e6473b",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0caff60ca782cce034748c592e4823915d03f96c",
+        "title": "e.g. Cavalera Conspiracy \"Inflikted\"",
+        "trackId": "3bSnE01X7tezLVR8ppZjvB"
+      },
+      "elementId": "item374",
+      "href": "https://everynoise.com/engenremap-groovemetal.html"
+    }
   ]
 }

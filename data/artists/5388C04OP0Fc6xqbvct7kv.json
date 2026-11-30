@@ -15,9 +15,44 @@
   },
   "elementId": "item94",
   "href": "https://everynoise.com/artistprofile.html?id=5388C04OP0Fc6xqbvct7kv",
-  "id": "5388C04OP0Fc6xqbvct7kv",
+  "spotifyId": "5388C04OP0Fc6xqbvct7kv",
+  "itunesId": null,
   "genres": [
-    "ranchera",
-    "latinarenapop"
+    {
+      "genreName": "ranchera",
+      "positioning": {
+        "top": 14637,
+        "left": 834
+      },
+      "style": {
+        "color": "#769507",
+        "fontSize": "115%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c854bfb4703a1edc834234811c4d89119b6ae116",
+        "title": "e.g. Lucha Villa \"No Discutamos\"",
+        "trackId": "1kEWmwBPNkG1LtMb1H0xtZ"
+      },
+      "elementId": "item60",
+      "href": "https://everynoise.com/engenremap-ranchera.html"
+    },
+    {
+      "genreName": "latin arena pop",
+      "positioning": {
+        "top": 6358,
+        "left": 686
+      },
+      "style": {
+        "color": "#af8803",
+        "fontSize": "114%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ea659448ef6ed8bccfcb444246e1057ddfc41a9c",
+        "title": "e.g. Río Roma \"Tú Me Gustas\"",
+        "trackId": "30TZy1etY3FAGBDGS58hRj"
+      },
+      "elementId": "item70",
+      "href": "https://everynoise.com/engenremap-latinarenapop.html"
+    }
   ]
 }

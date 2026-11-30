@@ -15,10 +15,62 @@
   },
   "elementId": "item34",
   "href": "https://everynoise.com/artistprofile.html?id=3a9AG5fMqAqrXkeiwYtarJ",
-  "id": "3a9AG5fMqAqrXkeiwYtarJ",
+  "spotifyId": "3a9AG5fMqAqrXkeiwYtarJ",
+  "itunesId": null,
   "genres": [
-    "belgianpop",
-    "belgianrock",
-    "belgianindie"
+    {
+      "genreName": "belgian pop",
+      "positioning": {
+        "top": 6691,
+        "left": 793
+      },
+      "style": {
+        "color": "#988e15",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d0e1dd2428b6e8189a804cc2f4104f90f074d4b1",
+        "title": "e.g. Bazart \"Goud\"",
+        "trackId": "7mrKDTg9hyGJYwNWPczjQT"
+      },
+      "elementId": "item843",
+      "href": "https://everynoise.com/engenremap-belgianpop.html"
+    },
+    {
+      "genreName": "belgian rock",
+      "positioning": {
+        "top": 8910,
+        "left": 607
+      },
+      "style": {
+        "color": "#978621",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/40069ac6b1078c090139621a237dc6f92b2eb64d",
+        "title": "e.g. De Mens \"Irene\"",
+        "trackId": "7aeMoOjk2XxtFopJOSesrO"
+      },
+      "elementId": "item1623",
+      "href": "https://everynoise.com/engenremap-belgianrock.html"
+    },
+    {
+      "genreName": "belgian indie",
+      "positioning": {
+        "top": 8999,
+        "left": 526
+      },
+      "style": {
+        "color": "#908b32",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/47903639a5cc5a1cd69159a16a6e711712d169a2",
+        "title": "e.g. Admiral Freebee \"Coming Of The Light\"",
+        "trackId": "3JE4JOPxIe5xsOKfqjGHmt"
+      },
+      "elementId": "item1704",
+      "href": "https://everynoise.com/engenremap-belgianindie.html"
+    }
   ]
 }

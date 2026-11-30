@@ -15,10 +15,62 @@
   },
   "elementId": "item14",
   "href": "https://everynoise.com/artistprofile.html?id=5t28BP42x2axFnqOOMg3CM",
-  "id": "5t28BP42x2axFnqOOMg3CM",
+  "spotifyId": "5t28BP42x2axFnqOOMg3CM",
+  "itunesId": 258875116,
   "genres": [
-    "alternativemetal",
-    "numetal",
-    "groovemetal"
+    {
+      "genreName": "alternative metal",
+      "positioning": {
+        "top": 6864,
+        "left": 306
+      },
+      "style": {
+        "color": "#d65c23",
+        "fontSize": "124%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5efe16cd96fbb2c320332c1ba8f120909db22d21",
+        "title": "e.g. Drowning Pool \"Bodies\"",
+        "trackId": "7CpbhqKUedOIrcvc94p60Y"
+      },
+      "elementId": "item18",
+      "href": "https://everynoise.com/engenremap-alternativemetal.html"
+    },
+    {
+      "genreName": "nu metal",
+      "positioning": {
+        "top": 5839,
+        "left": 335
+      },
+      "style": {
+        "color": "#d75e20",
+        "fontSize": "118%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/902dacc92715211e588270b1f4e62fd3681e218e",
+        "title": "e.g. Mudvayne \"Happy?\"",
+        "trackId": "0INUE1K7cEiE8VH63Rv5RJ"
+      },
+      "elementId": "item41",
+      "href": "https://everynoise.com/engenremap-numetal.html"
+    },
+    {
+      "genreName": "groove metal",
+      "positioning": {
+        "top": 8552,
+        "left": 242
+      },
+      "style": {
+        "color": "#e6473b",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0caff60ca782cce034748c592e4823915d03f96c",
+        "title": "e.g. Cavalera Conspiracy \"Inflikted\"",
+        "trackId": "3bSnE01X7tezLVR8ppZjvB"
+      },
+      "elementId": "item374",
+      "href": "https://everynoise.com/engenremap-groovemetal.html"
+    }
   ]
 }

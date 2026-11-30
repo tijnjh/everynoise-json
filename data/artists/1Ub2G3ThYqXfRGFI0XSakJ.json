@@ -15,10 +15,62 @@
   },
   "elementId": "item56",
   "href": "https://everynoise.com/artistprofile.html?id=1Ub2G3ThYqXfRGFI0XSakJ",
-  "id": "1Ub2G3ThYqXfRGFI0XSakJ",
+  "spotifyId": "1Ub2G3ThYqXfRGFI0XSakJ",
+  "itunesId": 104107429,
   "genres": [
-    "freejazz",
-    "tzadik",
-    "experimentalpercussion"
+    {
+      "genreName": "free jazz",
+      "positioning": {
+        "top": 18323,
+        "left": 718
+      },
+      "style": {
+        "color": "#5a8c52",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6e2cdef686f8e9e1f93bf9f0fdc812d6c39b24fb",
+        "title": "e.g. Anthony Braxton \"6-77AR-36K (Opus 23B)\"",
+        "trackId": "4x7ApI0Nu0YPzcDi5QRVZ0"
+      },
+      "elementId": "item2226",
+      "href": "https://everynoise.com/engenremap-freejazz.html"
+    },
+    {
+      "genreName": "tzadik",
+      "positioning": {
+        "top": 18060,
+        "left": 521
+      },
+      "style": {
+        "color": "#4b8c84",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/506079c98361ec599da5216d6a77bc98a65826da",
+        "title": "e.g. Morton Feldman \"Rothko Chapel 5\"",
+        "trackId": "3ci95cJaK7fYZN3o9YBTXf"
+      },
+      "elementId": "item4387",
+      "href": "https://everynoise.com/engenremap-tzadik.html"
+    },
+    {
+      "genreName": "experimental percussion",
+      "positioning": {
+        "top": 15249,
+        "left": 561
+      },
+      "style": {
+        "color": "#6e7b92",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/73a316253e21dab7125d882ac3c562f6e4a44de6",
+        "title": "e.g. Valentina Magaletti \"Rumours of Bread\"",
+        "trackId": "3gfHadzT6UhT1CxBBCDOuH"
+      },
+      "elementId": "item5743",
+      "href": "https://everynoise.com/engenremap-experimentalpercussion.html"
+    }
   ]
 }

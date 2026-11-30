@@ -15,9 +15,44 @@
   },
   "elementId": "item22",
   "href": "https://everynoise.com/artistprofile.html?id=2giPdYEC3rlTTtSCIUTJHA",
-  "id": "2giPdYEC3rlTTtSCIUTJHA",
+  "spotifyId": "2giPdYEC3rlTTtSCIUTJHA",
+  "itunesId": 368673338,
   "genres": [
-    "polishdeathmetal",
-    "christiandeathmetal"
+    {
+      "genreName": "polish death metal",
+      "positioning": {
+        "top": 8577,
+        "left": 133
+      },
+      "style": {
+        "color": "#e93b70",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/38e5725adae74aab5eb999bc9a75e659dc7d9164",
+        "title": "e.g. Azarath \"Praise the Beast\"",
+        "trackId": "5C9zTG0EwrP78IONKkguN1"
+      },
+      "elementId": "item3520",
+      "href": "https://everynoise.com/engenremap-polishdeathmetal.html"
+    },
+    {
+      "genreName": "christian death metal",
+      "positioning": {
+        "top": 6778,
+        "left": 194
+      },
+      "style": {
+        "color": "#e04e6e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ca2db464ebebd2d73bcb24e18330e7c5d7ef4053",
+        "title": "e.g. Consuming Fire \"Eradicate the Enemy\"",
+        "trackId": "5HYaDNbk8qi0RB72p94SEd"
+      },
+      "elementId": "item5429",
+      "href": "https://everynoise.com/engenremap-christiandeathmetal.html"
+    }
   ]
 }

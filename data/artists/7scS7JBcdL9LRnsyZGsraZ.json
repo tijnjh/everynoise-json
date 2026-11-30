@@ -15,9 +15,44 @@
   },
   "elementId": "item54",
   "href": "https://everynoise.com/artistprofile.html?id=7scS7JBcdL9LRnsyZGsraZ",
-  "id": "7scS7JBcdL9LRnsyZGsraZ",
+  "spotifyId": "7scS7JBcdL9LRnsyZGsraZ",
+  "itunesId": null,
   "genres": [
-    "belgianjazz",
-    "belgianmodernjazz"
+    {
+      "genreName": "belgian jazz",
+      "positioning": {
+        "top": 18732,
+        "left": 808
+      },
+      "style": {
+        "color": "#519d74",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/621f3d571b76821629ccf38ed244cf07e196c9d1",
+        "title": "e.g. Philip Catherine \"Je me suis dait tout petit\"",
+        "trackId": "7rpzJI8s1mCu86z9bevugc"
+      },
+      "elementId": "item4227",
+      "href": "https://everynoise.com/engenremap-belgianjazz.html"
+    },
+    {
+      "genreName": "belgian modern jazz",
+      "positioning": {
+        "top": 15237,
+        "left": 713
+      },
+      "style": {
+        "color": "#6e9186",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/18bf2a990cee01e66d97a5cc2c2f9b41ad70646f",
+        "title": "e.g. De Beren Gieren \"Gentse Leugentjes\"",
+        "trackId": "3p0GOH8SUICpgPLKUYffze"
+      },
+      "elementId": "item4354",
+      "href": "https://everynoise.com/engenremap-belgianmodernjazz.html"
+    }
   ]
 }

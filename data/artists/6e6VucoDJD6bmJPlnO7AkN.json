@@ -15,9 +15,44 @@
   },
   "elementId": "item48",
   "href": "https://everynoise.com/artistprofile.html?id=6e6VucoDJD6bmJPlnO7AkN",
-  "id": "6e6VucoDJD6bmJPlnO7AkN",
+  "spotifyId": "6e6VucoDJD6bmJPlnO7AkN",
+  "itunesId": 160709650,
   "genres": [
-    "arabpop",
-    "lebanesepop"
+    {
+      "genreName": "arab pop",
+      "positioning": {
+        "top": 9599,
+        "left": 746
+      },
+      "style": {
+        "color": "#a48108",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3dc6f08b070c42fb3bc6a769fbbd324452c0cc62",
+        "title": "e.g. Ramy Ayach \"قصة حب - نسخة شرقي\"",
+        "trackId": "6ojYumgu8f7i15xshyg6Bj"
+      },
+      "elementId": "item403",
+      "href": "https://everynoise.com/engenremap-arabpop.html"
+    },
+    {
+      "genreName": "lebanese pop",
+      "positioning": {
+        "top": 10738,
+        "left": 721
+      },
+      "style": {
+        "color": "#a1810a",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a2f3b204d7b547b64481b7a1f10b664bca590472",
+        "title": "e.g. Assi El Hallani \"لبنانى\"",
+        "trackId": "3NN8CnCJkKX1efxvfEvaZi"
+      },
+      "elementId": "item1084",
+      "href": "https://everynoise.com/engenremap-lebanesepop.html"
+    }
   ]
 }

@@ -15,12 +15,98 @@
   },
   "elementId": "item18",
   "href": "https://everynoise.com/artistprofile.html?id=2MRBDr0crHWE5JwPceFncq",
-  "id": "2MRBDr0crHWE5JwPceFncq",
+  "spotifyId": "2MRBDr0crHWE5JwPceFncq",
+  "itunesId": null,
   "genres": [
-    "musicamexicana",
-    "latinpop",
-    "ranchera",
-    "mariachi",
-    "cancionmelodica"
+    {
+      "genreName": "musica mexicana",
+      "positioning": {
+        "top": 13121,
+        "left": 986
+      },
+      "style": {
+        "color": "#988f04",
+        "fontSize": "126%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/77d607329b195dceb8adc4fac811e2456c5ef410",
+        "title": "e.g. Voz De Mando \"Levantando Polvadera\"",
+        "trackId": "4rQyZTWAh23M9fndTO0TWG"
+      },
+      "elementId": "item12",
+      "href": "https://everynoise.com/engenremap-musicamexicana.html"
+    },
+    {
+      "genreName": "latin pop",
+      "positioning": {
+        "top": 6316,
+        "left": 826
+      },
+      "style": {
+        "color": "#ae8a03",
+        "fontSize": "126%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3829c17a7890155b43266bc3097cdddd8099a511",
+        "title": "e.g. La Quinta Estacion \"El Sol No Regresa\"",
+        "trackId": "2awKQgW88iq9jFM54VaCAp"
+      },
+      "elementId": "item13",
+      "href": "https://everynoise.com/engenremap-latinpop.html"
+    },
+    {
+      "genreName": "ranchera",
+      "positioning": {
+        "top": 14637,
+        "left": 834
+      },
+      "style": {
+        "color": "#769507",
+        "fontSize": "115%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c854bfb4703a1edc834234811c4d89119b6ae116",
+        "title": "e.g. Lucha Villa \"No Discutamos\"",
+        "trackId": "1kEWmwBPNkG1LtMb1H0xtZ"
+      },
+      "elementId": "item60",
+      "href": "https://everynoise.com/engenremap-ranchera.html"
+    },
+    {
+      "genreName": "mariachi",
+      "positioning": {
+        "top": 15208,
+        "left": 765
+      },
+      "style": {
+        "color": "#6b992a",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4a82ad861eef70378068813c7ac9e6ac6f9eb935",
+        "title": "e.g. Mariachi Juvenil Tecalitlan \"El Sinaloense\"",
+        "trackId": "1mJfI3URp5PhC2jCH14lz7"
+      },
+      "elementId": "item202",
+      "href": "https://everynoise.com/engenremap-mariachi.html"
+    },
+    {
+      "genreName": "cancion melodica",
+      "positioning": {
+        "top": 16891,
+        "left": 607
+      },
+      "style": {
+        "color": "#6d9305",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/06d6db803f9abf09ef2869fa2af327905e1b6fd8",
+        "title": "e.g. Massiel \"Brindaremos por él\"",
+        "trackId": "3FVpM9dyJHgiTNYcp87dId"
+      },
+      "elementId": "item363",
+      "href": "https://everynoise.com/engenremap-cancionmelodica.html"
+    }
   ]
 }

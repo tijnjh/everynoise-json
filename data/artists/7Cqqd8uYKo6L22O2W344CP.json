@@ -15,9 +15,44 @@
   },
   "elementId": "item46",
   "href": "https://everynoise.com/artistprofile.html?id=7Cqqd8uYKo6L22O2W344CP",
-  "id": "7Cqqd8uYKo6L22O2W344CP",
+  "spotifyId": "7Cqqd8uYKo6L22O2W344CP",
+  "itunesId": null,
   "genres": [
-    "reggaetoncolombiano",
-    "champeta"
+    {
+      "genreName": "reggaeton colombiano",
+      "positioning": {
+        "top": 3653,
+        "left": 1159
+      },
+      "style": {
+        "color": "#b99201",
+        "fontSize": "116%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c68c8081615f6d3ddca71be0871ae32c29cb074b",
+        "title": "e.g. Andy Rivera \"Alguien Me Gusta\"",
+        "trackId": "4iFTIshL0xDCw8JJUl5AJ3"
+      },
+      "elementId": "item49",
+      "href": "https://everynoise.com/engenremap-reggaetoncolombiano.html"
+    },
+    {
+      "genreName": "champeta",
+      "positioning": {
+        "top": 3870,
+        "left": 1134
+      },
+      "style": {
+        "color": "#cb7808",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b77433dcf8b3c41e11521c19fbaacf571d3740be",
+        "title": "e.g. Yanky La Mente Maestra \"La Suerte No Está Echada\"",
+        "trackId": "259XXxrzUTjT1saa5ZTGJw"
+      },
+      "elementId": "item2466",
+      "href": "https://everynoise.com/engenremap-champeta.html"
+    }
   ]
 }

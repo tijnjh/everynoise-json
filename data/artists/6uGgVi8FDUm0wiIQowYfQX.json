@@ -15,9 +15,44 @@
   },
   "elementId": "item67",
   "href": "https://everynoise.com/artistprofile.html?id=6uGgVi8FDUm0wiIQowYfQX",
-  "id": "6uGgVi8FDUm0wiIQowYfQX",
+  "spotifyId": "6uGgVi8FDUm0wiIQowYfQX",
+  "itunesId": null,
   "genres": [
-    "guadalajaraindie",
-    "funkmexicano"
+    {
+      "genreName": "guadalajara indie",
+      "positioning": {
+        "top": 6543,
+        "left": 756
+      },
+      "style": {
+        "color": "#a0882c",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0837feb0094dafebfcf43a78ee5a62f0df96e7f4",
+        "title": "e.g. Porter \"Espiral\"",
+        "trackId": "3LLMudAmQlHRqmD5BG3CQS"
+      },
+      "elementId": "item1451",
+      "href": "https://everynoise.com/engenremap-guadalajaraindie.html"
+    },
+    {
+      "genreName": "funk mexicano",
+      "positioning": {
+        "top": 4208,
+        "left": 909
+      },
+      "style": {
+        "color": "#ba7d55",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/35ea8864e67a74bd784debc6b4a21c86c09a5106",
+        "title": "e.g. Los Músicos De José \"Dirty Sunday\"",
+        "trackId": "6B3zM9GRGRx4o1NVd6nOqr"
+      },
+      "elementId": "item3392",
+      "href": "https://everynoise.com/engenremap-funkmexicano.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item64",
   "href": "https://everynoise.com/artistprofile.html?id=74PgKw5GRgABOzbgRu03N0",
-  "id": "74PgKw5GRgABOzbgRu03N0",
+  "spotifyId": "74PgKw5GRgABOzbgRu03N0",
+  "itunesId": null,
   "genres": [
-    "russianfolkmetal",
-    "karelianfolk"
+    {
+      "genreName": "russian folk metal",
+      "positioning": {
+        "top": 5990,
+        "left": 209
+      },
+      "style": {
+        "color": "#d06a45",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ded5ecf2b0708cd23179209b9398086541bc2ace",
+        "title": "e.g. Кот-Баюн \"Кот-Баюн\"",
+        "trackId": "1M41qUS7LNrkNPTkHK3ffC"
+      },
+      "elementId": "item5018",
+      "href": "https://everynoise.com/engenremap-russianfolkmetal.html"
+    },
+    {
+      "genreName": "karelian folk",
+      "positioning": {
+        "top": 14033,
+        "left": 591
+      },
+      "style": {
+        "color": "#799121",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9bedc7e1d720b7745d28d9f9ffbdf095afcd770d",
+        "title": "e.g. Myllärit \"Petroskoi\"",
+        "trackId": "1H4JKL96Gl2x6mgIWGVbQV"
+      },
+      "elementId": "item6022",
+      "href": "https://everynoise.com/engenremap-karelianfolk.html"
+    }
   ]
 }

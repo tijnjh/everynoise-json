@@ -15,9 +15,44 @@
   },
   "elementId": "item18",
   "href": "https://everynoise.com/artistprofile.html?id=3LO8yErv06QFLCdgxmG2Lt",
-  "id": "3LO8yErv06QFLCdgxmG2Lt",
+  "spotifyId": "3LO8yErv06QFLCdgxmG2Lt",
+  "itunesId": 1373310295,
   "genres": [
-    "birminghamgrime",
-    "birminghamhiphop"
+    {
+      "genreName": "birmingham grime",
+      "positioning": {
+        "top": 11228,
+        "left": 1070
+      },
+      "style": {
+        "color": "#b38417",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/24bff724783350d9631026421197eeead9325a3e",
+        "title": "e.g. Safone \"Still Got It\"",
+        "trackId": "4GknHD1ctoYTOuu45uI4wF"
+      },
+      "elementId": "item1724",
+      "href": "https://everynoise.com/engenremap-birminghamgrime.html"
+    },
+    {
+      "genreName": "birmingham hip hop",
+      "positioning": {
+        "top": 12363,
+        "left": 1051
+      },
+      "style": {
+        "color": "#a68412",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/dc35c7c9fb6d38239c59aab6b013d5abc1cb7c6c",
+        "title": "e.g. Stardom \"Hashtag\"",
+        "trackId": "6qU3NYZdDkpBHdLWsD0uRR"
+      },
+      "elementId": "item2023",
+      "href": "https://everynoise.com/engenremap-birminghamhiphop.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item141",
   "href": "https://everynoise.com/artistprofile.html?id=6Y3bDSmZ6MSvRaNTeq40EN",
-  "id": "6Y3bDSmZ6MSvRaNTeq40EN",
+  "spotifyId": "6Y3bDSmZ6MSvRaNTeq40EN",
+  "itunesId": null,
   "genres": [
-    "classicpolishpop",
-    "poezjaspiewana"
+    {
+      "genreName": "classic polish pop",
+      "positioning": {
+        "top": 15225,
+        "left": 741
+      },
+      "style": {
+        "color": "#718e07",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a9726889a2ff87b640b0d70fbea1a0df858fcbdd",
+        "title": "e.g. Zbigniew Zamachowski \"Kobiety jak te kwiaty\"",
+        "trackId": "0EUxk35x2a4KhZj9OE9uMC"
+      },
+      "elementId": "item1855",
+      "href": "https://everynoise.com/engenremap-classicpolishpop.html"
+    },
+    {
+      "genreName": "poezja spiewana",
+      "positioning": {
+        "top": 15046,
+        "left": 779
+      },
+      "style": {
+        "color": "#6f9409",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/50369de252b49790d4c52728a936dd7252850f74",
+        "title": "e.g. Czerwony Tulipan \"Jedyne co mam\"",
+        "trackId": "5WWK07aVRFrnOhcYw3jOHl"
+      },
+      "elementId": "item2286",
+      "href": "https://everynoise.com/engenremap-poezjaspiewana.html"
+    }
   ]
 }

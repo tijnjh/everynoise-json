@@ -15,11 +15,80 @@
   },
   "elementId": "item14",
   "href": "https://everynoise.com/artistprofile.html?id=1Qj5bnkLVEVgkJfap3tBOq",
-  "id": "1Qj5bnkLVEVgkJfap3tBOq",
+  "spotifyId": "1Qj5bnkLVEVgkJfap3tBOq",
+  "itunesId": 1328866800,
   "genres": [
-    "bhajan",
-    "indianclassical",
-    "mantra",
-    "marathidevotional"
+    {
+      "genreName": "bhajan",
+      "positioning": {
+        "top": 14860,
+        "left": 760
+      },
+      "style": {
+        "color": "#8f8606",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5fa826fced3c3d841c4c09abaa59e011e14e54a2",
+        "title": "e.g. Satish Dehra \"Shree RamcHandra Krupalu\"",
+        "trackId": "4VIDUK3kXaoh8vlOfqhUx3"
+      },
+      "elementId": "item965",
+      "href": "https://everynoise.com/engenremap-bhajan.html"
+    },
+    {
+      "genreName": "indian classical",
+      "positioning": {
+        "top": 18673,
+        "left": 694
+      },
+      "style": {
+        "color": "#798b41",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c754e0b9fa9a6e669cb95e2853bc0bcf25d368b3",
+        "title": "e.g. Shahid Parvez \"Dhun In Raga Bhairavi\"",
+        "trackId": "3iYuSL6nIf7mVNx5vjINin"
+      },
+      "elementId": "item1497",
+      "href": "https://everynoise.com/engenremap-indianclassical.html"
+    },
+    {
+      "genreName": "mantra",
+      "positioning": {
+        "top": 14601,
+        "left": 845
+      },
+      "style": {
+        "color": "#7e8f0b",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3a877b85c7df7d7fef080d4191192d69ce69c97e",
+        "title": "e.g. Ravindra Sathe \"Shendur Laal Chadhayo (Aarti)\"",
+        "trackId": "5sf6rDJBoVyFXmYgNQIBy3"
+      },
+      "elementId": "item1730",
+      "href": "https://everynoise.com/engenremap-mantra.html"
+    },
+    {
+      "genreName": "marathi devotional",
+      "positioning": {
+        "top": 12986,
+        "left": 824
+      },
+      "style": {
+        "color": "#838d09",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f1ae4cb96350c72f2217ee923d71dff56571deb6",
+        "title": "e.g. Shubhangi Joshi \"Taal Bole Chipalila\"",
+        "trackId": "6xse78KytTpkj2wrPFhi7X"
+      },
+      "elementId": "item3135",
+      "href": "https://everynoise.com/engenremap-marathidevotional.html"
+    }
   ]
 }

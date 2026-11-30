@@ -15,9 +15,44 @@
   },
   "elementId": "item291",
   "href": "https://everynoise.com/artistprofile.html?id=5A81GkfzRSHiNQrge5m9gv",
-  "id": "5A81GkfzRSHiNQrge5m9gv",
+  "spotifyId": "5A81GkfzRSHiNQrge5m9gv",
+  "itunesId": null,
   "genres": [
-    "vpop",
-    "rockviet"
+    {
+      "genreName": "v-pop",
+      "positioning": {
+        "top": 10785,
+        "left": 724
+      },
+      "style": {
+        "color": "#8c9407",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3b933496e9fbf6f241ab0b5758413c3297e7524e",
+        "title": "e.g. Miu Lê \"Vì Mẹ Anh Bắt Chia Tay\"",
+        "trackId": "5mG5cQE6SEYxnGCX3I09IC"
+      },
+      "elementId": "item345",
+      "href": "https://everynoise.com/engenremap-vpop.html"
+    },
+    {
+      "genreName": "rock viet",
+      "positioning": {
+        "top": 9908,
+        "left": 473
+      },
+      "style": {
+        "color": "#a08319",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f2711a121833ee5f684ff2ede1943086ec435ceb",
+        "title": "e.g. iTeu \"Khi Ta Không Còn Nhau\"",
+        "trackId": "4sCSanxiehydhNCOyi318E"
+      },
+      "elementId": "item2541",
+      "href": "https://everynoise.com/engenremap-rockviet.html"
+    }
   ]
 }

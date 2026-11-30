@@ -15,9 +15,44 @@
   },
   "elementId": "item126",
   "href": "https://everynoise.com/artistprofile.html?id=62xQQN2TCGZpRo4ZoFy7qq",
-  "id": "62xQQN2TCGZpRo4ZoFy7qq",
+  "spotifyId": "62xQQN2TCGZpRo4ZoFy7qq",
+  "itunesId": null,
   "genres": [
-    "brooklynindie",
-    "experimentalpsych"
+    {
+      "genreName": "brooklyn indie",
+      "positioning": {
+        "top": 8546,
+        "left": 447
+      },
+      "style": {
+        "color": "#a5803f",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/19c90988b5e3a3d7a53c27a6dc7434c1d46e17f0",
+        "title": "e.g. DIIV \"Doused\"",
+        "trackId": "30uvCVEYqgktyLfDcI76Hx"
+      },
+      "elementId": "item292",
+      "href": "https://everynoise.com/engenremap-brooklynindie.html"
+    },
+    {
+      "genreName": "experimental psych",
+      "positioning": {
+        "top": 15722,
+        "left": 274
+      },
+      "style": {
+        "color": "#7684a2",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4daa2614c876333ffd60ce7d429db30ac19ea67e",
+        "title": "e.g. Marisa Anderson \"Hesitation Theme and Variation Blues\"",
+        "trackId": "2h4KmvKPMxvZjTpHTpq2FE"
+      },
+      "elementId": "item4869",
+      "href": "https://everynoise.com/engenremap-experimentalpsych.html"
+    }
   ]
 }

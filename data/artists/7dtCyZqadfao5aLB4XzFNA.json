@@ -15,9 +15,44 @@
   },
   "elementId": "item77",
   "href": "https://everynoise.com/artistprofile.html?id=7dtCyZqadfao5aLB4XzFNA",
-  "id": "7dtCyZqadfao5aLB4XzFNA",
+  "spotifyId": "7dtCyZqadfao5aLB4XzFNA",
+  "itunesId": null,
   "genres": [
-    "samoanpop",
-    "tonganpop"
+    {
+      "genreName": "samoan pop",
+      "positioning": {
+        "top": 6148,
+        "left": 911
+      },
+      "style": {
+        "color": "#908f11",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/585c8226c305651bac0445e1b8a1139a25165710",
+        "title": "e.g. Mount Fao Band \"Ua Lologo\"",
+        "trackId": "132qb7HYfP4hwlS0e1VynU"
+      },
+      "elementId": "item3608",
+      "href": "https://everynoise.com/engenremap-samoanpop.html"
+    },
+    {
+      "genreName": "tongan pop",
+      "positioning": {
+        "top": 12560,
+        "left": 885
+      },
+      "style": {
+        "color": "#709627",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b5fb44ce0d3d0bd5c196f265216a41db20db0d20",
+        "title": "e.g. Loa Pole'o \"Ma'ili E Matangi (Feat. D Tunez)\"",
+        "trackId": "57X4YXqnuIuU8ZqDgRM1Av"
+      },
+      "elementId": "item5217",
+      "href": "https://everynoise.com/engenremap-tonganpop.html"
+    }
   ]
 }

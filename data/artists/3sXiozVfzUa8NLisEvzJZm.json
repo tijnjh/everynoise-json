@@ -15,10 +15,62 @@
   },
   "elementId": "item49",
   "href": "https://everynoise.com/artistprofile.html?id=3sXiozVfzUa8NLisEvzJZm",
-  "id": "3sXiozVfzUa8NLisEvzJZm",
+  "spotifyId": "3sXiozVfzUa8NLisEvzJZm",
+  "itunesId": null,
   "genres": [
-    "brazilianjazz",
-    "choro",
-    "pianompb"
+    {
+      "genreName": "brazilian jazz",
+      "positioning": {
+        "top": 17370,
+        "left": 851
+      },
+      "style": {
+        "color": "#5b9951",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ed6214dc6473707fb9c71788958157b88d0c03c5",
+        "title": "e.g. Zimbo Trio \"Que Maravilha / Chove Chuva\"",
+        "trackId": "39JDxc2pA6pBI9HAnL3pht"
+      },
+      "elementId": "item1102",
+      "href": "https://everynoise.com/engenremap-brazilianjazz.html"
+    },
+    {
+      "genreName": "choro",
+      "positioning": {
+        "top": 18235,
+        "left": 901
+      },
+      "style": {
+        "color": "#5e9f91",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6fde1a384a4ad9c26e1d4267e231dd051f2e7b93",
+        "title": "e.g. Benedito Lacerda \"Um A Zero\"",
+        "trackId": "7hcGLZfZ9AW25kYaxeg1wa"
+      },
+      "elementId": "item3198",
+      "href": "https://everynoise.com/engenremap-choro.html"
+    },
+    {
+      "genreName": "piano mpb",
+      "positioning": {
+        "top": 17992,
+        "left": 779
+      },
+      "style": {
+        "color": "#599d9d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/648ea5bb5522dd0e1f88927375a2aa49e86a2ab9",
+        "title": "e.g. Gilson Peranzzetta \"Com Que Roupa\"",
+        "trackId": "5ZrKovXoraoca4V1JIq8dr"
+      },
+      "elementId": "item3522",
+      "href": "https://everynoise.com/engenremap-pianompb.html"
+    }
   ]
 }

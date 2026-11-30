@@ -15,10 +15,62 @@
   },
   "elementId": "item21",
   "href": "https://everynoise.com/artistprofile.html?id=03wtLmrx51o98GKld7O0RU",
-  "id": "03wtLmrx51o98GKld7O0RU",
+  "spotifyId": "03wtLmrx51o98GKld7O0RU",
+  "itunesId": null,
   "genres": [
-    "neoclassicaldarkwave",
-    "medievalfolk",
-    "nordicfolk"
+    {
+      "genreName": "neoclassical darkwave",
+      "positioning": {
+        "top": 16219,
+        "left": 341
+      },
+      "style": {
+        "color": "#49a19e",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/507d7e8d60c37cfcbced8ff834e81449eafb596a",
+        "title": "e.g. Autumn Tears \"They Watch With Closed Eyes\"",
+        "trackId": "26qdWFc3rl3IKvEJdAMAAS"
+      },
+      "elementId": "item1444",
+      "href": "https://everynoise.com/engenremap-neoclassicaldarkwave.html"
+    },
+    {
+      "genreName": "medieval folk",
+      "positioning": {
+        "top": 12350,
+        "left": 368
+      },
+      "style": {
+        "color": "#7a9450",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/15163044dda8539cef4040b5e4953d5a3e8dff20",
+        "title": "e.g. Qntal \"Flamma\"",
+        "trackId": "6vgDvbPU232vR5ZrndgU8z"
+      },
+      "elementId": "item2367",
+      "href": "https://everynoise.com/engenremap-medievalfolk.html"
+    },
+    {
+      "genreName": "nordic folk",
+      "positioning": {
+        "top": 15196,
+        "left": 469
+      },
+      "style": {
+        "color": "#629c40",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e9271e9f2b81bba62d234fece60114f9aba5c8e8",
+        "title": "e.g. Hedningarna \"Räven\"",
+        "trackId": "1tzL0ZN9RGFPROrFikLVZk"
+      },
+      "elementId": "item2754",
+      "href": "https://everynoise.com/engenremap-nordicfolk.html"
+    }
   ]
 }

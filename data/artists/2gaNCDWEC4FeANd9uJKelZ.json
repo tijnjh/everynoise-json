@@ -15,10 +15,62 @@
   },
   "elementId": "item126",
   "href": "https://everynoise.com/artistprofile.html?id=2gaNCDWEC4FeANd9uJKelZ",
-  "id": "2gaNCDWEC4FeANd9uJKelZ",
+  "spotifyId": "2gaNCDWEC4FeANd9uJKelZ",
+  "itunesId": null,
   "genres": [
-    "nederpop",
-    "dutchprog",
-    "dutchblues"
+    {
+      "genreName": "nederpop",
+      "positioning": {
+        "top": 12338,
+        "left": 615
+      },
+      "style": {
+        "color": "#868713",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/25242b870979fd70243b80448294fc4b5f85b5fe",
+        "title": "e.g. Earth & Fire \"Weekend\"",
+        "trackId": "5COEZEGmgolCyrMZPvWviH"
+      },
+      "elementId": "item1188",
+      "href": "https://everynoise.com/engenremap-nederpop.html"
+    },
+    {
+      "genreName": "dutch prog",
+      "positioning": {
+        "top": 12154,
+        "left": 503
+      },
+      "style": {
+        "color": "#948639",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4a1f3950515c1228cdd99752e00c0afd4a7337c6",
+        "title": "e.g. Kayak \"Ruthless Queen\"",
+        "trackId": "3QtSipg5he2abXSKDw8K5e"
+      },
+      "elementId": "item3246",
+      "href": "https://everynoise.com/engenremap-dutchprog.html"
+    },
+    {
+      "genreName": "dutch blues",
+      "positioning": {
+        "top": 12474,
+        "left": 593
+      },
+      "style": {
+        "color": "#978221",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5b096c6ff67cd122fdca06e9a8a50869f9dcc337",
+        "title": "e.g. Cuby & The Blizzards \"Window Of My Eyes - From \"The American\" Soundtrack\"",
+        "trackId": "5sTFozFnwuXbWyw0Qaj4LX"
+      },
+      "elementId": "item4208",
+      "href": "https://everynoise.com/engenremap-dutchblues.html"
+    }
   ]
 }

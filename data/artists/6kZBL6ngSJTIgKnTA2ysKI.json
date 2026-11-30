@@ -15,9 +15,44 @@
   },
   "elementId": "item97",
   "href": "https://everynoise.com/artistprofile.html?id=6kZBL6ngSJTIgKnTA2ysKI",
-  "id": "6kZBL6ngSJTIgKnTA2ysKI",
+  "spotifyId": "6kZBL6ngSJTIgKnTA2ysKI",
+  "itunesId": null,
   "genres": [
-    "anarchopunk",
-    "crustpunk"
+    {
+      "genreName": "anarcho-punk",
+      "positioning": {
+        "top": 11051,
+        "left": 302
+      },
+      "style": {
+        "color": "#d44743",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b2c43d9d13a88caacf01365bb43247e9bd75beb4",
+        "title": "e.g. Icons Of Filth \"Fucked Up State\"",
+        "trackId": "5PjquT4W5iy8L45wKYZOgB"
+      },
+      "elementId": "item2702",
+      "href": "https://everynoise.com/engenremap-anarchopunk.html"
+    },
+    {
+      "genreName": "crust punk",
+      "positioning": {
+        "top": 10575,
+        "left": 198
+      },
+      "style": {
+        "color": "#e23564",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/26fb8d778d90c0273a0d12d11041bf317af47f37",
+        "title": "e.g. Anti Cimex \"Braincell Battle\"",
+        "trackId": "2f3on8xxpoS808cLkdVG0E"
+      },
+      "elementId": "item2955",
+      "href": "https://everynoise.com/engenremap-crustpunk.html"
+    }
   ]
 }

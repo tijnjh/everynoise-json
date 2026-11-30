@@ -15,9 +15,44 @@
   },
   "elementId": "item15",
   "href": "https://everynoise.com/artistprofile.html?id=74YaL1CwdKlao06KrJyuX2",
-  "id": "74YaL1CwdKlao06KrJyuX2",
+  "spotifyId": "74YaL1CwdKlao06KrJyuX2",
+  "itunesId": null,
   "genres": [
-    "modernhardrock",
-    "gymcore"
+    {
+      "genreName": "modern hard rock",
+      "positioning": {
+        "top": 6038,
+        "left": 281
+      },
+      "style": {
+        "color": "#d36511",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ffbe5edee400bebd26371b8b3e7d551fad618c05",
+        "title": "e.g. Wayward Sons \"Until the End\"",
+        "trackId": "1sGZXEaPsQh6haktBQgHzT"
+      },
+      "elementId": "item840",
+      "href": "https://everynoise.com/engenremap-modernhardrock.html"
+    },
+    {
+      "genreName": "gymcore",
+      "positioning": {
+        "top": 3594,
+        "left": 244
+      },
+      "style": {
+        "color": "#d26a19",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8fe21a3c1bd48adc19a6b0cf70c62ed449e9394c",
+        "title": "e.g. Silent Season \"Stars\"",
+        "trackId": "0b0JgA26HUtX2xz5SXO1lU"
+      },
+      "elementId": "item1061",
+      "href": "https://everynoise.com/engenremap-gymcore.html"
+    }
   ]
 }

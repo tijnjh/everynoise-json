@@ -15,9 +15,44 @@
   },
   "elementId": "item37",
   "href": "https://everynoise.com/artistprofile.html?id=3Q1JqFy5L609CKH4cUjCCF",
-  "id": "3Q1JqFy5L609CKH4cUjCCF",
+  "spotifyId": "3Q1JqFy5L609CKH4cUjCCF",
+  "itunesId": 467339464,
   "genres": [
-    "hoerspiel",
-    "kabarett"
+    {
+      "genreName": "hoerspiel",
+      "positioning": {
+        "top": 16131,
+        "left": 1325
+      },
+      "style": {
+        "color": "#5e6700",
+        "fontSize": "112%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bf6f16f3fd476f2bdc730f533a2ccb98f5c69a5a",
+        "title": "e.g. Die Originale \"076 - Die Bremer Stadtmusikanten - Teil 01\"",
+        "trackId": "5xBTZ0lcvIGxCOrOMIjJBj"
+      },
+      "elementId": "item104",
+      "href": "https://everynoise.com/engenremap-hoerspiel.html"
+    },
+    {
+      "genreName": "kabarett",
+      "positioning": {
+        "top": 17300,
+        "left": 1207
+      },
+      "style": {
+        "color": "#7a6502",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e328249507d78c18e07e9f01869bac33151c648a",
+        "title": "e.g. Claus von Wagner \"Claus von Wagner Korr#1\"",
+        "trackId": "5v8J7VjrWxAHU9QARKxI4m"
+      },
+      "elementId": "item1575",
+      "href": "https://everynoise.com/engenremap-kabarett.html"
+    }
   ]
 }

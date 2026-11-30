@@ -15,9 +15,44 @@
   },
   "elementId": "item48",
   "href": "https://everynoise.com/artistprofile.html?id=57EfKVyWb4KoQsZ5CNJMQd",
-  "id": "57EfKVyWb4KoQsZ5CNJMQd",
+  "spotifyId": "57EfKVyWb4KoQsZ5CNJMQd",
+  "itunesId": null,
   "genres": [
-    "kodomonoongaku",
-    "shojo"
+    {
+      "genreName": "kodomo no ongaku",
+      "positioning": {
+        "top": 12475,
+        "left": 1025
+      },
+      "style": {
+        "color": "#80940d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/31d0290a164cb9a917ab419d7bbfbedbfb46f119",
+        "title": "e.g. Naoko Inamura \"山の音楽家\"",
+        "trackId": "1BuRiMcq01lFBOWXnvre30"
+      },
+      "elementId": "item2474",
+      "href": "https://everynoise.com/engenremap-kodomonoongaku.html"
+    },
+    {
+      "genreName": "shojo",
+      "positioning": {
+        "top": 4588,
+        "left": 510
+      },
+      "style": {
+        "color": "#b57b41",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/25154d22044140ef457b09baf2a84c7a95fa2fd2",
+        "title": "e.g. 池田彩 \"Alright!ハートキャッチプリキュア!\"",
+        "trackId": "2rH4mBejCYWx3cIVgFLWO8"
+      },
+      "elementId": "item2584",
+      "href": "https://everynoise.com/engenremap-shojo.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item81",
   "href": "https://everynoise.com/artistprofile.html?id=2aJ1gtjIgoynCMc0iaDb9O",
-  "id": "2aJ1gtjIgoynCMc0iaDb9O",
+  "spotifyId": "2aJ1gtjIgoynCMc0iaDb9O",
+  "itunesId": null,
   "genres": [
-    "minimalism",
-    "hungariancontemporaryclassical"
+    {
+      "genreName": "minimalism",
+      "positioning": {
+        "top": 20923,
+        "left": 354
+      },
+      "style": {
+        "color": "#23a7af",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2ebf816cc705544460cc05dab25b874e149f624f",
+        "title": "e.g. Terry Riley \"A Rainbow in the Curved Air - Instrumental\"",
+        "trackId": "0aGvcIUEdMq9PelZIGJOBU"
+      },
+      "elementId": "item1716",
+      "href": "https://everynoise.com/engenremap-minimalism.html"
+    },
+    {
+      "genreName": "hungarian contemporary classical",
+      "positioning": {
+        "top": 21449,
+        "left": 396
+      },
+      "style": {
+        "color": "#1c9e86",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b630ceb551471dc8df7b1ff1662354e07e90afc4",
+        "title": "e.g. György Ligeti \"Ligeti: Requiem: II. Kyrie. Molto espressivo\"",
+        "trackId": "2OWzoQiL6VDTczQwBxmWVx"
+      },
+      "elementId": "item5424",
+      "href": "https://everynoise.com/engenremap-hungariancontemporaryclassical.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item56",
   "href": "https://everynoise.com/artistprofile.html?id=3omPckNeXtMpCdOXVfcOST",
-  "id": "3omPckNeXtMpCdOXVfcOST",
+  "spotifyId": "3omPckNeXtMpCdOXVfcOST",
+  "itunesId": null,
   "genres": [
-    "barnmusik",
-    "vintageswedishpop"
+    {
+      "genreName": "barnmusik",
+      "positioning": {
+        "top": 14896,
+        "left": 1073
+      },
+      "style": {
+        "color": "#5b8f23",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2ef33e2d148466583872acd02d3213bddd92d367",
+        "title": "e.g. Truls Söderman Carlberg \"Du käre lille snickerbo\"",
+        "trackId": "2qWK67avb4EndczgysMkxu"
+      },
+      "elementId": "item853",
+      "href": "https://everynoise.com/engenremap-barnmusik.html"
+    },
+    {
+      "genreName": "vintage swedish pop",
+      "positioning": {
+        "top": 17108,
+        "left": 854
+      },
+      "style": {
+        "color": "#659015",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3b1906b1c16978c0369e285b67861557a1542c01",
+        "title": "e.g. Bertil Boo \"Violer till mor\"",
+        "trackId": "7gl7izWukORFBHMskrBLzt"
+      },
+      "elementId": "item3364",
+      "href": "https://everynoise.com/engenremap-vintageswedishpop.html"
+    }
   ]
 }

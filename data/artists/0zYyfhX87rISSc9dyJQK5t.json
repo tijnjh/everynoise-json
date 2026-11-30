@@ -15,9 +15,44 @@
   },
   "elementId": "item12",
   "href": "https://everynoise.com/artistprofile.html?id=0zYyfhX87rISSc9dyJQK5t",
-  "id": "0zYyfhX87rISSc9dyJQK5t",
+  "spotifyId": "0zYyfhX87rISSc9dyJQK5t",
+  "itunesId": null,
   "genres": [
-    "instrumentalbluegrass",
-    "irishdance"
+    {
+      "genreName": "instrumental bluegrass",
+      "positioning": {
+        "top": 15009,
+        "left": 793
+      },
+      "style": {
+        "color": "#759a6f",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/89d9205616e27e4bdb9ddad9b395819ae7a4d71d",
+        "title": "e.g. Adam Steffey \"Durang's Hornpipe\"",
+        "trackId": "3641YZnq3rVsdJB4DPXDpt"
+      },
+      "elementId": "item2499",
+      "href": "https://everynoise.com/engenremap-instrumentalbluegrass.html"
+    },
+    {
+      "genreName": "irish dance",
+      "positioning": {
+        "top": 11869,
+        "left": 845
+      },
+      "style": {
+        "color": "#69a557",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/66999a3d818cd3fa6e81ef42ed82c5a6d2a8237b",
+        "title": "e.g. Christopher McGrory \"Reels 3 (113) Twigs & Bark\"",
+        "trackId": "5eZFhMsM7mEFUi0ihqerFJ"
+      },
+      "elementId": "item4276",
+      "href": "https://everynoise.com/engenremap-irishdance.html"
+    }
   ]
 }

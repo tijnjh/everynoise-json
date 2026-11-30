@@ -15,9 +15,44 @@
   },
   "elementId": "item37",
   "href": "https://everynoise.com/artistprofile.html?id=0Z8OmT1MNUsJNlWZEKAER5",
-  "id": "0Z8OmT1MNUsJNlWZEKAER5",
+  "spotifyId": "0Z8OmT1MNUsJNlWZEKAER5",
+  "itunesId": null,
   "genres": [
-    "progressivemetalcore",
-    "progressivedeathcore"
+    {
+      "genreName": "progressive metalcore",
+      "positioning": {
+        "top": 4124,
+        "left": 190
+      },
+      "style": {
+        "color": "#e5583e",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f76d9b4dd545927af3dd26dd9397966bc9532738",
+        "title": "e.g. Above, Below \"Scorpion\"",
+        "trackId": "1es5sIZAW1pfQEjkOSTDxj"
+      },
+      "elementId": "item1303",
+      "href": "https://everynoise.com/engenremap-progressivemetalcore.html"
+    },
+    {
+      "genreName": "progressive deathcore",
+      "positioning": {
+        "top": 5676,
+        "left": 190
+      },
+      "style": {
+        "color": "#ea4767",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/89f8c19c64204444565867a17448dd8148fe6ef6",
+        "title": "e.g. A Trust Unclean \"Whore - EP Edit\"",
+        "trackId": "2Hg2neWovQhNa84SCpRsmq"
+      },
+      "elementId": "item1768",
+      "href": "https://everynoise.com/engenremap-progressivedeathcore.html"
+    }
   ]
 }

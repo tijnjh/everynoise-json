@@ -15,9 +15,44 @@
   },
   "elementId": "item43",
   "href": "https://everynoise.com/artistprofile.html?id=3zSM6eDCxFSNzPMMwu3awR",
-  "id": "3zSM6eDCxFSNzPMMwu3awR",
+  "spotifyId": "3zSM6eDCxFSNzPMMwu3awR",
+  "itunesId": 213355291,
   "genres": [
-    "soulflow",
-    "milwaukeehiphop"
+    {
+      "genreName": "soul flow",
+      "positioning": {
+        "top": 9406,
+        "left": 937
+      },
+      "style": {
+        "color": "#b07b09",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/374e209e7acf7298f7680b79d3f247dfb412e6f2",
+        "title": "e.g. Fashawn \"Relaxation\"",
+        "trackId": "3BVt1MH9KaZjQw4W58SUTV"
+      },
+      "elementId": "item4136",
+      "href": "https://everynoise.com/engenremap-soulflow.html"
+    },
+    {
+      "genreName": "milwaukee hip hop",
+      "positioning": {
+        "top": 8589,
+        "left": 1028
+      },
+      "style": {
+        "color": "#9f8e06",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3c2e7747bc6bb5008718fda3dc92629cd31574b0",
+        "title": "e.g. Ypn Kes \"Land lord\"",
+        "trackId": "5iNoMnpn9zZkSLWp9g6t3E"
+      },
+      "elementId": "item4228",
+      "href": "https://everynoise.com/engenremap-milwaukeehiphop.html"
+    }
   ]
 }

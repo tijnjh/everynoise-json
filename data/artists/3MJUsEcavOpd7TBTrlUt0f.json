@@ -15,9 +15,44 @@
   },
   "elementId": "item15",
   "href": "https://everynoise.com/artistprofile.html?id=3MJUsEcavOpd7TBTrlUt0f",
-  "id": "3MJUsEcavOpd7TBTrlUt0f",
+  "spotifyId": "3MJUsEcavOpd7TBTrlUt0f",
+  "itunesId": null,
   "genres": [
-    "christianacappella",
-    "universitychoir"
+    {
+      "genreName": "christian a cappella",
+      "positioning": {
+        "top": 16611,
+        "left": 431
+      },
+      "style": {
+        "color": "#529309",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9a7e6468ccd417462f3aab032e635083b3db51d1",
+        "title": "e.g. Sweet Deliverance \"Are you washed in the Blood\"",
+        "trackId": "3OILLUK5vtECnolpVLLXHB"
+      },
+      "elementId": "item3293",
+      "href": "https://everynoise.com/engenremap-christianacappella.html"
+    },
+    {
+      "genreName": "university choir",
+      "positioning": {
+        "top": 21632,
+        "left": 181
+      },
+      "style": {
+        "color": "#2d922f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c6251cc32cffed049385dd4f0cd22f582d4bff08",
+        "title": "e.g. BYU Singers \"If You Could Hie to Kolob (arr. R. Staheli for choir)\"",
+        "trackId": "16dgc9hSvY04LLsxztxF9P"
+      },
+      "elementId": "item4986",
+      "href": "https://everynoise.com/engenremap-universitychoir.html"
+    }
   ]
 }

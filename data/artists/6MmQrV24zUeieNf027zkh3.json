@@ -15,9 +15,44 @@
   },
   "elementId": "item55",
   "href": "https://everynoise.com/artistprofile.html?id=6MmQrV24zUeieNf027zkh3",
-  "id": "6MmQrV24zUeieNf027zkh3",
+  "spotifyId": "6MmQrV24zUeieNf027zkh3",
+  "itunesId": null,
   "genres": [
-    "compositionalambient",
-    "folktronica"
+    {
+      "genreName": "compositional ambient",
+      "positioning": {
+        "top": 20317,
+        "left": 366
+      },
+      "style": {
+        "color": "#29a5be",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cdf16706e57a63373e0969bf6b1de5a0cfa47550",
+        "title": "e.g. Jóhann Jóhannsson \"A Model of the Universe\"",
+        "trackId": "5ay0cvjtVAbMLOe8gTadFh"
+      },
+      "elementId": "item314",
+      "href": "https://everynoise.com/engenremap-compositionalambient.html"
+    },
+    {
+      "genreName": "folktronica",
+      "positioning": {
+        "top": 11491,
+        "left": 646
+      },
+      "style": {
+        "color": "#7b9168",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e74ec75ff0500170375dc6fa0c2d1a48ea51fedd",
+        "title": "e.g. Colleen \"Soul Alphabet\"",
+        "trackId": "1TkEWtBcGGo3iEryzHB7LG"
+      },
+      "elementId": "item1548",
+      "href": "https://everynoise.com/engenremap-folktronica.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item9",
   "href": "https://everynoise.com/artistprofile.html?id=3ib3ECT421EXd8CNLfNqAL",
-  "id": "3ib3ECT421EXd8CNLfNqAL",
+  "spotifyId": "3ib3ECT421EXd8CNLfNqAL",
+  "itunesId": null,
   "genres": [
-    "hauntology",
-    "modularsynth"
+    {
+      "genreName": "hauntology",
+      "positioning": {
+        "top": 13594,
+        "left": 388
+      },
+      "style": {
+        "color": "#7484a8",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/427b0819f97a4f8481c50540b857c8511705f023",
+        "title": "e.g. Pye Corner Audio \"Hollow Earth\"",
+        "trackId": "4e09seMli7tAi2UcXy5lkm"
+      },
+      "elementId": "item2525",
+      "href": "https://everynoise.com/engenremap-hauntology.html"
+    },
+    {
+      "genreName": "modular synth",
+      "positioning": {
+        "top": 12921,
+        "left": 473
+      },
+      "style": {
+        "color": "#6d96c6",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2346d77e147d540a6666b40df4e27d18e5ff0d22",
+        "title": "e.g. r beny \"Cascade Symmetry\"",
+        "trackId": "385Oid3inOxoC8Jpgax6Au"
+      },
+      "elementId": "item3003",
+      "href": "https://everynoise.com/engenremap-modularsynth.html"
+    }
   ]
 }

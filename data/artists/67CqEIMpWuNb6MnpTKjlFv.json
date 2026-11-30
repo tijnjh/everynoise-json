@@ -15,10 +15,62 @@
   },
   "elementId": "item4",
   "href": "https://everynoise.com/artistprofile.html?id=67CqEIMpWuNb6MnpTKjlFv",
-  "id": "67CqEIMpWuNb6MnpTKjlFv",
+  "spotifyId": "67CqEIMpWuNb6MnpTKjlFv",
+  "itunesId": null,
   "genres": [
-    "slcindie",
-    "lds",
-    "ldsinstrumental"
+    {
+      "genreName": "slc indie",
+      "positioning": {
+        "top": 7409,
+        "left": 443
+      },
+      "style": {
+        "color": "#a58035",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9faa4da098735497475983e78c8569c538f51c97",
+        "title": "e.g. Fictionist \"City at War\"",
+        "trackId": "2bKPyh6gg5F8T6vThNENiX"
+      },
+      "elementId": "item1690",
+      "href": "https://everynoise.com/engenremap-slcindie.html"
+    },
+    {
+      "genreName": "lds",
+      "positioning": {
+        "top": 18030,
+        "left": 402
+      },
+      "style": {
+        "color": "#449c49",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e4b448a922565582a59db7e51f64a58cf326fbb2",
+        "title": "e.g. Steven Kapp Perry \"I Never Stand Alone\"",
+        "trackId": "4oosXTD57Mf1uSgnil1PZ5"
+      },
+      "elementId": "item2018",
+      "href": "https://everynoise.com/engenremap-lds.html"
+    },
+    {
+      "genreName": "lds instrumental",
+      "positioning": {
+        "top": 20760,
+        "left": 327
+      },
+      "style": {
+        "color": "#27a981",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3468cd8702eb178bd57cc17f2806564906e596d5",
+        "title": "e.g. Michael Hardey \"How Great Thou Art (Piano Solo)\"",
+        "trackId": "5g9HCoXxPH10XnSwbMW9fU"
+      },
+      "elementId": "item2916",
+      "href": "https://everynoise.com/engenremap-ldsinstrumental.html"
+    }
   ]
 }

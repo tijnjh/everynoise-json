@@ -15,12 +15,98 @@
   },
   "elementId": "item302",
   "href": "https://everynoise.com/artistprofile.html?id=1cXjeY6DeuvHqOLioXcHZk",
-  "id": "1cXjeY6DeuvHqOLioXcHZk",
+  "spotifyId": "1cXjeY6DeuvHqOLioXcHZk",
+  "itunesId": null,
   "genres": [
-    "filmi",
-    "classicbollywood",
-    "sufi",
-    "indianclassical",
-    "hindustaniclassical"
+    {
+      "genreName": "filmi",
+      "positioning": {
+        "top": 15070,
+        "left": 772
+      },
+      "style": {
+        "color": "#8b8719",
+        "fontSize": "124%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2fae1d6e0e7a0c6ffdeb22472b8df6ddc9cef296",
+        "title": "e.g. Kavita Krishnamurthy \"Koi Mil Gaya\"",
+        "trackId": "5L9fLNHSj5SuGvJRljdWJb"
+      },
+      "elementId": "item15",
+      "href": "https://everynoise.com/engenremap-filmi.html"
+    },
+    {
+      "genreName": "classic bollywood",
+      "positioning": {
+        "top": 17388,
+        "left": 689
+      },
+      "style": {
+        "color": "#7b8823",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/db74f63119414f93bac37166717bf58e0658b4a4",
+        "title": "e.g. Kalyanji-Anandji \"Neele Neele Ambar Par - Male Version\"",
+        "trackId": "02zPo0Dt0R4TTFY5zLJZnK"
+      },
+      "elementId": "item313",
+      "href": "https://everynoise.com/engenremap-classicbollywood.html"
+    },
+    {
+      "genreName": "sufi",
+      "positioning": {
+        "top": 12872,
+        "left": 731
+      },
+      "style": {
+        "color": "#9b8010",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/723158708c1b681c5c7e13df9a6e067d0eb1c5b5",
+        "title": "e.g. Abida Parveen \"Chaap Tilak\"",
+        "trackId": "2mVqfKbKGmxVXlVswhlI5T"
+      },
+      "elementId": "item416",
+      "href": "https://everynoise.com/engenremap-sufi.html"
+    },
+    {
+      "genreName": "indian classical",
+      "positioning": {
+        "top": 18673,
+        "left": 694
+      },
+      "style": {
+        "color": "#798b41",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c754e0b9fa9a6e669cb95e2853bc0bcf25d368b3",
+        "title": "e.g. Shahid Parvez \"Dhun In Raga Bhairavi\"",
+        "trackId": "3iYuSL6nIf7mVNx5vjINin"
+      },
+      "elementId": "item1497",
+      "href": "https://everynoise.com/engenremap-indianclassical.html"
+    },
+    {
+      "genreName": "hindustani classical",
+      "positioning": {
+        "top": 18539,
+        "left": 568
+      },
+      "style": {
+        "color": "#6f8c64",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/06785e7e2675bbf9ca93db71e2744cc9cb8677c1",
+        "title": "e.g. Ajoy Chakrabarty \"Prakhar Diner Alo Oi Nibhe Ashe - Original\"",
+        "trackId": "4pm0ubDQ5f0ZWkyxo2sNJq"
+      },
+      "elementId": "item2572",
+      "href": "https://everynoise.com/engenremap-hindustaniclassical.html"
+    }
   ]
 }

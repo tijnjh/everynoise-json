@@ -15,9 +15,44 @@
   },
   "elementId": "item101",
   "href": "https://everynoise.com/artistprofile.html?id=4NbV8Mk4JMa3yT4jv4hMRU",
-  "id": "4NbV8Mk4JMa3yT4jv4hMRU",
+  "spotifyId": "4NbV8Mk4JMa3yT4jv4hMRU",
+  "itunesId": null,
   "genres": [
-    "healinghz",
-    "528hz"
+    {
+      "genreName": "healing hz",
+      "positioning": {
+        "top": 19499,
+        "left": 108
+      },
+      "style": {
+        "color": "#3398d9",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b1b672ca784a6e9de63117c4fc733a4fa86d5403",
+        "title": "e.g. Chaccara \"Naname 528 Hz\"",
+        "trackId": "2maqfMMJ5PBFwolrqMwmK7"
+      },
+      "elementId": "item334",
+      "href": "https://everynoise.com/engenremap-healinghz.html"
+    },
+    {
+      "genreName": "528hz",
+      "positioning": {
+        "top": 19755,
+        "left": 85
+      },
+      "style": {
+        "color": "#2d96da",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0e128ba6b85b0349d341e284bc27feb572470519",
+        "title": "e.g. Lo Amber \"Mint Green 528 Hz\"",
+        "trackId": "7CoNMmP4XciExedSMAQkM4"
+      },
+      "elementId": "item2719",
+      "href": "https://everynoise.com/engenremap-528hz.html"
+    }
   ]
 }

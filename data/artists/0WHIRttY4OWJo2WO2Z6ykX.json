@@ -15,10 +15,62 @@
   },
   "elementId": "item44",
   "href": "https://everynoise.com/artistprofile.html?id=0WHIRttY4OWJo2WO2Z6ykX",
-  "id": "0WHIRttY4OWJo2WO2Z6ykX",
+  "spotifyId": "0WHIRttY4OWJo2WO2Z6ykX",
+  "itunesId": null,
   "genres": [
-    "warmetal",
-    "peruvianmetal",
-    "peruviandeathmetal"
+    {
+      "genreName": "war metal",
+      "positioning": {
+        "top": 11441,
+        "left": 31
+      },
+      "style": {
+        "color": "#de27a2",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5df51316c6ab7d654c4ede08b4b18d2a418c459c",
+        "title": "e.g. Abysmal Lord \"Sabbat\"",
+        "trackId": "35AEAjQRo4PkjuBieP1pEn"
+      },
+      "elementId": "item5036",
+      "href": "https://everynoise.com/engenremap-warmetal.html"
+    },
+    {
+      "genreName": "peruvian metal",
+      "positioning": {
+        "top": 7866,
+        "left": 229
+      },
+      "style": {
+        "color": "#d35e54",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fdd89379e92bbf3284f03aa9cb57e0d2bba9edb3",
+        "title": "e.g. M.A.S.A.C.R.E \"El Hechicero\"",
+        "trackId": "2FFETGeFXF0yyRI1VaxgiC"
+      },
+      "elementId": "item5220",
+      "href": "https://everynoise.com/engenremap-peruvianmetal.html"
+    },
+    {
+      "genreName": "peruvian death metal",
+      "positioning": {
+        "top": 10599,
+        "left": 154
+      },
+      "style": {
+        "color": "#e34072",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ced7f4aa1d82004b3b51b27815752b461920f7fe",
+        "title": "e.g. Anal Vomit \"Sendero Siniestro\"",
+        "trackId": "5mfyiAYTK4MxWq2elg1Kpv"
+      },
+      "elementId": "item6173",
+      "href": "https://everynoise.com/engenremap-peruviandeathmetal.html"
+    }
   ]
 }

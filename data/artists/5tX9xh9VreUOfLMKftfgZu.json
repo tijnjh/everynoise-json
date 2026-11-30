@@ -15,9 +15,44 @@
   },
   "elementId": "item102",
   "href": "https://everynoise.com/artistprofile.html?id=5tX9xh9VreUOfLMKftfgZu",
-  "id": "5tX9xh9VreUOfLMKftfgZu",
+  "spotifyId": "5tX9xh9VreUOfLMKftfgZu",
+  "itunesId": null,
   "genres": [
-    "spedup",
-    "indianlofi"
+    {
+      "genreName": "sped up",
+      "positioning": {
+        "top": 5314,
+        "left": 864
+      },
+      "style": {
+        "color": "#989336",
+        "fontSize": "111%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/05956518dbeace260858a0d29f13c006381dcb25",
+        "title": "e.g. sped up nightcore \"SPIT IN MY FACE! (ThxSoMch) - Sped Up Version\"",
+        "trackId": "7ASpv7mIovCn7biq7AB8VV"
+      },
+      "elementId": "item109",
+      "href": "https://everynoise.com/engenremap-spedup.html"
+    },
+    {
+      "genreName": "indian lo-fi",
+      "positioning": {
+        "top": 10918,
+        "left": 731
+      },
+      "style": {
+        "color": "#749b50",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3f440f49b031487b1bf9b9dc73d9b3d5327c50ea",
+        "title": "e.g. Deepanshu Ruhela \"Tum Tak - Lofi Flip\"",
+        "trackId": "4DvAqLQNC0kW3XT2EE69cY"
+      },
+      "elementId": "item1406",
+      "href": "https://everynoise.com/engenremap-indianlofi.html"
+    }
   ]
 }

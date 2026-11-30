@@ -15,9 +15,44 @@
   },
   "elementId": "item33",
   "href": "https://everynoise.com/artistprofile.html?id=2ubLClBEuddw29m7QRx4IL",
-  "id": "2ubLClBEuddw29m7QRx4IL",
+  "spotifyId": "2ubLClBEuddw29m7QRx4IL",
+  "itunesId": null,
   "genres": [
-    "memphissoul",
-    "chicagosoul"
+    {
+      "genreName": "memphis soul",
+      "positioning": {
+        "top": 13970,
+        "left": 881
+      },
+      "style": {
+        "color": "#7b8517",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/56d560d63221ed73be640ca5d8740a1c09fda906",
+        "title": "e.g. The Soul Children \"I'll Be The Other Woman\"",
+        "trackId": "7y1esZGKT43GYtf0mY3Qoy"
+      },
+      "elementId": "item558",
+      "href": "https://everynoise.com/engenremap-memphissoul.html"
+    },
+    {
+      "genreName": "chicago soul",
+      "positioning": {
+        "top": 15134,
+        "left": 741
+      },
+      "style": {
+        "color": "#808107",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2e0ce38e1c0f9987dcd9c618d2dff82d66f02f83",
+        "title": "e.g. Gene Chandler \"Duke of Earl\"",
+        "trackId": "6Hy22YDN9HJMRlJP1LwnJy"
+      },
+      "elementId": "item1361",
+      "href": "https://everynoise.com/engenremap-chicagosoul.html"
+    }
   ]
 }

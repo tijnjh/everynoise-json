@@ -15,9 +15,44 @@
   },
   "elementId": "item49",
   "href": "https://everynoise.com/artistprofile.html?id=1eND8rjUapJK23klyXxHqk",
-  "id": "1eND8rjUapJK23klyXxHqk",
+  "spotifyId": "1eND8rjUapJK23klyXxHqk",
+  "itunesId": null,
   "genres": [
-    "cinematicpostrock",
-    "britishpostrock"
+    {
+      "genreName": "cinematic post-rock",
+      "positioning": {
+        "top": 11368,
+        "left": 203
+      },
+      "style": {
+        "color": "#7595c9",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ed99ee196b5c9502721a6b92ce0cbfc277c02a3c",
+        "title": "e.g. Degree of Arc \"Raptures\"",
+        "trackId": "7ImSDMTmvk6oa1cFI3TwPB"
+      },
+      "elementId": "item3434",
+      "href": "https://everynoise.com/engenremap-cinematicpostrock.html"
+    },
+    {
+      "genreName": "british post-rock",
+      "positioning": {
+        "top": 11404,
+        "left": 275
+      },
+      "style": {
+        "color": "#7d91b5",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/941a2f1852d4c550697a15bdff97c0cc0c4559e0",
+        "title": "e.g. Maybeshewill \"He Films The Clouds Pt. 2\"",
+        "trackId": "07nYZZQT49i7yAIs3k3tOe"
+      },
+      "elementId": "item3687",
+      "href": "https://everynoise.com/engenremap-britishpostrock.html"
+    }
   ]
 }

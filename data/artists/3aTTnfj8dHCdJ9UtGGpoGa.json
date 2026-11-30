@@ -15,9 +15,44 @@
   },
   "elementId": "item11",
   "href": "https://everynoise.com/artistprofile.html?id=3aTTnfj8dHCdJ9UtGGpoGa",
-  "id": "3aTTnfj8dHCdJ9UtGGpoGa",
+  "spotifyId": "3aTTnfj8dHCdJ9UtGGpoGa",
+  "itunesId": null,
   "genres": [
-    "renaissance",
-    "lute"
+    {
+      "genreName": "renaissance",
+      "positioning": {
+        "top": 21852,
+        "left": 244
+      },
+      "style": {
+        "color": "#20a65b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/54c100ee480cfbf28970502441b02c4042ffbb1c",
+        "title": "e.g. Jacob Obrecht \"Salve Regina\"",
+        "trackId": "0bDp3oq2bu2DM696YPAAdE"
+      },
+      "elementId": "item2682",
+      "href": "https://everynoise.com/engenremap-renaissance.html"
+    },
+    {
+      "genreName": "lute",
+      "positioning": {
+        "top": 21391,
+        "left": 903
+      },
+      "style": {
+        "color": "#1da8bb",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a422a50cb23261185cd2d3e672526268707558ec",
+        "title": "e.g. Federico Marincola \"2ème livre de tabulature de leut: Fantaisie\"",
+        "trackId": "2L1qQGIWPNfMiCxmBXghL3"
+      },
+      "elementId": "item5374",
+      "href": "https://everynoise.com/engenremap-lute.html"
+    }
   ]
 }

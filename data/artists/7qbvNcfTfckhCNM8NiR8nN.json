@@ -15,12 +15,98 @@
   },
   "elementId": "item18",
   "href": "https://everynoise.com/artistprofile.html?id=7qbvNcfTfckhCNM8NiR8nN",
-  "id": "7qbvNcfTfckhCNM8NiR8nN",
+  "spotifyId": "7qbvNcfTfckhCNM8NiR8nN",
+  "itunesId": null,
   "genres": [
-    "emo",
-    "dreamo",
-    "alternativeemo",
-    "indiepunk",
-    "lofiemo"
+    {
+      "genreName": "emo",
+      "positioning": {
+        "top": 7485,
+        "left": 333
+      },
+      "style": {
+        "color": "#c56b19",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3349afe908060946bd6a01a38267e49a70208b6d",
+        "title": "e.g. The Promise Ring \"Red & Blue Jeans\"",
+        "trackId": "0j3m9AfsZfanscT1uLrVk1"
+      },
+      "elementId": "item253",
+      "href": "https://everynoise.com/engenremap-emo.html"
+    },
+    {
+      "genreName": "dreamo",
+      "positioning": {
+        "top": 6530,
+        "left": 274
+      },
+      "style": {
+        "color": "#b97644",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/14ccb6a38efd019f807b96f19d86b90277e4b072",
+        "title": "e.g. Gleemer \"Come Down\"",
+        "trackId": "6aoslVx9b2J5tbYvbp3TbD"
+      },
+      "elementId": "item458",
+      "href": "https://everynoise.com/engenremap-dreamo.html"
+    },
+    {
+      "genreName": "alternative emo",
+      "positioning": {
+        "top": 6815,
+        "left": 317
+      },
+      "style": {
+        "color": "#c36e16",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6680e9ef0adc855ad00a0795926d38bbe86c28e3",
+        "title": "e.g. You Blew It! \"Match & Tinder\"",
+        "trackId": "1M5F0iablulCzXqiFSyRHI"
+      },
+      "elementId": "item575",
+      "href": "https://everynoise.com/engenremap-alternativeemo.html"
+    },
+    {
+      "genreName": "indie punk",
+      "positioning": {
+        "top": 9315,
+        "left": 281
+      },
+      "style": {
+        "color": "#c36739",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7dd73cf655791f14da87e5ef35c6c3b1bb61603b",
+        "title": "e.g. Swearin' \"Grow into a Ghost\"",
+        "trackId": "6N9fpsLzS5isZUBzgwEQyQ"
+      },
+      "elementId": "item1189",
+      "href": "https://everynoise.com/engenremap-indiepunk.html"
+    },
+    {
+      "genreName": "lo-fi emo",
+      "positioning": {
+        "top": 11612,
+        "left": 392
+      },
+      "style": {
+        "color": "#947d4c",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/63c065d7e073cf91ae27f685c0e6173e917ac4a2",
+        "title": "e.g. Your Arms Are My Cocoon \"Snowy!\"",
+        "trackId": "2eCfDUp3bPTS8gGSlfQBos"
+      },
+      "elementId": "item1215",
+      "href": "https://everynoise.com/engenremap-lofiemo.html"
+    }
   ]
 }

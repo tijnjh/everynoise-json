@@ -15,9 +15,44 @@
   },
   "elementId": "item65",
   "href": "https://everynoise.com/artistprofile.html?id=4UF1hCRGLStkewCaAi67W8",
-  "id": "4UF1hCRGLStkewCaAi67W8",
+  "spotifyId": "4UF1hCRGLStkewCaAi67W8",
+  "itunesId": null,
   "genres": [
-    "irishmetal",
-    "progressivethrash"
+    {
+      "genreName": "irish metal",
+      "positioning": {
+        "top": 8334,
+        "left": 156
+      },
+      "style": {
+        "color": "#cf565a",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a656526d15fb6347c2a272910ed242255b52ed7e",
+        "title": "e.g. Ten Ton Slug \"Matriarch of Slime\"",
+        "trackId": "2LaqAG5yaeIADkmzZQLz9b"
+      },
+      "elementId": "item2517",
+      "href": "https://everynoise.com/engenremap-irishmetal.html"
+    },
+    {
+      "genreName": "progressive thrash",
+      "positioning": {
+        "top": 7694,
+        "left": 231
+      },
+      "style": {
+        "color": "#d95c52",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d289cea201dbb379fac5588c721501c368e48fab",
+        "title": "e.g. Vektor \"Tetrastructural Minds\"",
+        "trackId": "7vuI7MKPrRX3vPbsft78qz"
+      },
+      "elementId": "item4505",
+      "href": "https://everynoise.com/engenremap-progressivethrash.html"
+    }
   ]
 }

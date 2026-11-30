@@ -15,9 +15,44 @@
   },
   "elementId": "item129",
   "href": "https://everynoise.com/artistprofile.html?id=0xhIBddw7R69CWKsCt2gVt",
-  "id": "0xhIBddw7R69CWKsCt2gVt",
+  "spotifyId": "0xhIBddw7R69CWKsCt2gVt",
+  "itunesId": null,
   "genres": [
-    "christianalternativerock",
-    "christianpunk"
+    {
+      "genreName": "christian alternative rock",
+      "positioning": {
+        "top": 5816,
+        "left": 392
+      },
+      "style": {
+        "color": "#a9840f",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e7d1c84e75a3dfebf350d2a33fc25bfd64684a19",
+        "title": "e.g. Sanctus Real \"Confidence\"",
+        "trackId": "6sToW2vF0y8ZEXuHoMQob9"
+      },
+      "elementId": "item219",
+      "href": "https://everynoise.com/engenremap-christianalternativerock.html"
+    },
+    {
+      "genreName": "christian punk",
+      "positioning": {
+        "top": 6965,
+        "left": 392
+      },
+      "style": {
+        "color": "#d26418",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/894c96ea4a0b1c6fe89a31b801084ffed1fd05b8",
+        "title": "e.g. Ninety Pound Wuss \"Perserverences\"",
+        "trackId": "6nuUk5McjC2UVQHlbTInui"
+      },
+      "elementId": "item2410",
+      "href": "https://everynoise.com/engenremap-christianpunk.html"
+    }
   ]
 }

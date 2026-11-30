@@ -15,10 +15,62 @@
   },
   "elementId": "item146",
   "href": "https://everynoise.com/artistprofile.html?id=7wriGPpss8vyq9bZKXhysg",
-  "id": "7wriGPpss8vyq9bZKXhysg",
+  "spotifyId": "7wriGPpss8vyq9bZKXhysg",
+  "itunesId": null,
   "genres": [
-    "jamband",
-    "bayareaindie",
-    "westernamericana"
+    {
+      "genreName": "jam band",
+      "positioning": {
+        "top": 12961,
+        "left": 677
+      },
+      "style": {
+        "color": "#9c7d3a",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/200e9d6f400bb3bbd51f880d78a7705b38ffbac6",
+        "title": "e.g. moe. \"In A Big Country\"",
+        "trackId": "11WtZDdbNlLxLyMo9xozCb"
+      },
+      "elementId": "item566",
+      "href": "https://everynoise.com/engenremap-jamband.html"
+    },
+    {
+      "genreName": "bay area indie",
+      "positioning": {
+        "top": 11502,
+        "left": 484
+      },
+      "style": {
+        "color": "#a17f3a",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6a2aab5e4da1103bbc03aaa541a4313b3949eaeb",
+        "title": "e.g. Ty Segall \"My Lady's On Fire\"",
+        "trackId": "5EbTamOuKNYlEsOUGc51kE"
+      },
+      "elementId": "item1709",
+      "href": "https://everynoise.com/engenremap-bayareaindie.html"
+    },
+    {
+      "genreName": "western americana",
+      "positioning": {
+        "top": 13663,
+        "left": 642
+      },
+      "style": {
+        "color": "#838e0e",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/693031f3e69d0b1f17af3266e928767a74d9fa08",
+        "title": "e.g. John Craigie \"I Am California\"",
+        "trackId": "27ytYULTu6QSZBhGaOKq9i"
+      },
+      "elementId": "item2577",
+      "href": "https://everynoise.com/engenremap-westernamericana.html"
+    }
   ]
 }

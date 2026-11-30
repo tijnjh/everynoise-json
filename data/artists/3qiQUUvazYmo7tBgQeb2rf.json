@@ -15,9 +15,44 @@
   },
   "elementId": "item91",
   "href": "https://everynoise.com/artistprofile.html?id=3qiQUUvazYmo7tBgQeb2rf",
-  "id": "3qiQUUvazYmo7tBgQeb2rf",
+  "spotifyId": "3qiQUUvazYmo7tBgQeb2rf",
+  "itunesId": null,
   "genres": [
-    "urbanoespanol",
-    "drillespanol"
+    {
+      "genreName": "urbano espanol",
+      "positioning": {
+        "top": 10083,
+        "left": 1047
+      },
+      "style": {
+        "color": "#a48f07",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/37c30a46efb9e88375f5b4c38345dd29ae423dd4",
+        "title": "e.g. Soto Asa \"Smartphone\"",
+        "trackId": "7Dhvtb3KnYj2KaRKhdLhMS"
+      },
+      "elementId": "item159",
+      "href": "https://everynoise.com/engenremap-urbanoespanol.html"
+    },
+    {
+      "genreName": "drill espanol",
+      "positioning": {
+        "top": 8297,
+        "left": 1134
+      },
+      "style": {
+        "color": "#969504",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0535f5a9e06dab18727f5a9e1bbe0ef9c6e0bbe1",
+        "title": "e.g. BobbyBlock \"Air Force One\"",
+        "trackId": "2JxkHQKQjkQYpPXc3PJcWc"
+      },
+      "elementId": "item474",
+      "href": "https://everynoise.com/engenremap-drillespanol.html"
+    }
   ]
 }

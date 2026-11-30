@@ -15,9 +15,44 @@
   },
   "elementId": "item119",
   "href": "https://everynoise.com/artistprofile.html?id=5TI8IZa6vgPAcb8wuMZfN7",
-  "id": "5TI8IZa6vgPAcb8wuMZfN7",
+  "spotifyId": "5TI8IZa6vgPAcb8wuMZfN7",
+  "itunesId": 276197379,
   "genres": [
-    "folkloreargentino",
-    "argentinejazz"
+    {
+      "genreName": "folklore argentino",
+      "positioning": {
+        "top": 16465,
+        "left": 933
+      },
+      "style": {
+        "color": "#6f9318",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2e2545e44d68612a1ceeafde889349a8ef7a69bb",
+        "title": "e.g. Peteco Carabajal \"Bajo la Sombra de un Árbol\"",
+        "trackId": "3qJoxHKIggEiseJWAALdbU"
+      },
+      "elementId": "item879",
+      "href": "https://everynoise.com/engenremap-folkloreargentino.html"
+    },
+    {
+      "genreName": "argentine jazz",
+      "positioning": {
+        "top": 17738,
+        "left": 847
+      },
+      "style": {
+        "color": "#539b9a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ceae8cd37b3d9a58ba4e4263dd9ec6c077ed755a",
+        "title": "e.g. Hernán Jacinto \"Here, There And Everywhere\"",
+        "trackId": "56Uv8bzvUrNrbRspPjA7wv"
+      },
+      "elementId": "item4829",
+      "href": "https://everynoise.com/engenremap-argentinejazz.html"
+    }
   ]
 }

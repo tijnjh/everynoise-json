@@ -15,9 +15,44 @@
   },
   "elementId": "item43",
   "href": "https://everynoise.com/artistprofile.html?id=5B0adbB8W5LvnSVF2gJJmI",
-  "id": "5B0adbB8W5LvnSVF2gJJmI",
+  "spotifyId": "5B0adbB8W5LvnSVF2gJJmI",
+  "itunesId": null,
   "genres": [
-    "musiquetahitienne",
-    "polynesiantraditional"
+    {
+      "genreName": "musique tahitienne",
+      "positioning": {
+        "top": 10411,
+        "left": 832
+      },
+      "style": {
+        "color": "#908d24",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e31a5507cb81cbe1b8321569c702ca3fd8ae8c0a",
+        "title": "e.g. Royal Kikiriri \"To Reo Iti Maru\"",
+        "trackId": "2a9oVJyt4fqi5X1KBQSQxM"
+      },
+      "elementId": "item4297",
+      "href": "https://everynoise.com/engenremap-musiquetahitienne.html"
+    },
+    {
+      "genreName": "polynesian traditional",
+      "positioning": {
+        "top": 18556,
+        "left": 760
+      },
+      "style": {
+        "color": "#688042",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/92258b128cf85ccf147c130e32ccf03be67eeab3",
+        "title": "e.g. Coco Hotahota \"Faa Ieie\"",
+        "trackId": "12LEdbRBanIY5osjfTNr8p"
+      },
+      "elementId": "item5692",
+      "href": "https://everynoise.com/engenremap-polynesiantraditional.html"
+    }
   ]
 }

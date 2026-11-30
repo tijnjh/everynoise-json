@@ -15,9 +15,44 @@
   },
   "elementId": "item154",
   "href": "https://everynoise.com/artistprofile.html?id=6tYuW96NhiYI3sAxEDsqK4",
-  "id": "6tYuW96NhiYI3sAxEDsqK4",
+  "spotifyId": "6tYuW96NhiYI3sAxEDsqK4",
+  "itunesId": null,
   "genres": [
-    "reggaeton",
-    "colombianpop"
+    {
+      "genreName": "reggaeton",
+      "positioning": {
+        "top": 3087,
+        "left": 1173
+      },
+      "style": {
+        "color": "#c08f02",
+        "fontSize": "131%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3c1278cf0eb6aba0f72552a3aa469dfed37d8e75",
+        "title": "e.g. Zion \"More\"",
+        "trackId": "0AAl3LtvIhEilWXZmYHeh5"
+      },
+      "elementId": "item7",
+      "href": "https://everynoise.com/engenremap-reggaeton.html"
+    },
+    {
+      "genreName": "colombian pop",
+      "positioning": {
+        "top": 4479,
+        "left": 1009
+      },
+      "style": {
+        "color": "#b48d01",
+        "fontSize": "115%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/421b190bc8aceef3ab60ae23839d3fb0d3d58366",
+        "title": "e.g. Fonseca \"Te Mando Flores\"",
+        "trackId": "2in1gSZtv2lRbcZUmN9aAl"
+      },
+      "elementId": "item52",
+      "href": "https://everynoise.com/engenremap-colombianpop.html"
+    }
   ]
 }

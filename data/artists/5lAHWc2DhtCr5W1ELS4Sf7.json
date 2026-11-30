@@ -15,9 +15,44 @@
   },
   "elementId": "item40",
   "href": "https://everynoise.com/artistprofile.html?id=5lAHWc2DhtCr5W1ELS4Sf7",
-  "id": "5lAHWc2DhtCr5W1ELS4Sf7",
+  "spotifyId": "5lAHWc2DhtCr5W1ELS4Sf7",
+  "itunesId": null,
   "genres": [
-    "jazzdoublebass",
-    "jazzcatala"
+    {
+      "genreName": "jazz double bass",
+      "positioning": {
+        "top": 18686,
+        "left": 795
+      },
+      "style": {
+        "color": "#4d9474",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3e9b95a5dc21a8cb3ccb12c1b73b945348e5520f",
+        "title": "e.g. Dave Holland \"Another Land\"",
+        "trackId": "4hXCLt55j8I2NGm9nhhglr"
+      },
+      "elementId": "item3215",
+      "href": "https://everynoise.com/engenremap-jazzdoublebass.html"
+    },
+    {
+      "genreName": "jazz catala",
+      "positioning": {
+        "top": 18177,
+        "left": 883
+      },
+      "style": {
+        "color": "#619677",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/97f00e16f7395d39b7a3502afe9e9997beb62305",
+        "title": "e.g. Rita Payés \"Algo contigo\"",
+        "trackId": "3HMuJG1y7pyjg7Rrk17Rsb"
+      },
+      "elementId": "item3718",
+      "href": "https://everynoise.com/engenremap-jazzcatala.html"
+    }
   ]
 }

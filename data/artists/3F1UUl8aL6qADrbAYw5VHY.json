@@ -15,11 +15,80 @@
   },
   "elementId": "item100",
   "href": "https://everynoise.com/artistprofile.html?id=3F1UUl8aL6qADrbAYw5VHY",
-  "id": "3F1UUl8aL6qADrbAYw5VHY",
+  "spotifyId": "3F1UUl8aL6qADrbAYw5VHY",
+  "itunesId": null,
   "genres": [
-    "progressivebluegrass",
-    "canadianfolk",
-    "banjo",
-    "manitobaindie"
+    {
+      "genreName": "progressive bluegrass",
+      "positioning": {
+        "top": 15349,
+        "left": 751
+      },
+      "style": {
+        "color": "#779436",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/09b9ed261aaad519d1d29283fcbb96f0cf5a104a",
+        "title": "e.g. Sam Bush \"Play By Your Own Rules\"",
+        "trackId": "1ckFSTIyJECBMf9PX0Ezhc"
+      },
+      "elementId": "item900",
+      "href": "https://everynoise.com/engenremap-progressivebluegrass.html"
+    },
+    {
+      "genreName": "canadian folk",
+      "positioning": {
+        "top": 13812,
+        "left": 663
+      },
+      "style": {
+        "color": "#719713",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4ee816ab7b94f6423a0fc2c2eb1e31b3aa8d545c",
+        "title": "e.g. Catherine MacLellan \"Water In The Ground\"",
+        "trackId": "7JLmcM4ALgw1HazqFfsLDt"
+      },
+      "elementId": "item1669",
+      "href": "https://everynoise.com/engenremap-canadianfolk.html"
+    },
+    {
+      "genreName": "banjo",
+      "positioning": {
+        "top": 16318,
+        "left": 885
+      },
+      "style": {
+        "color": "#709231",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7dc20a1799c5603653180febde3b68c49a1104e2",
+        "title": "e.g. J.D. Crowe & The New South \"Old Home Place\"",
+        "trackId": "4JQYyvk9dOqYNTyBzUoPxU"
+      },
+      "elementId": "item1851",
+      "href": "https://everynoise.com/engenremap-banjo.html"
+    },
+    {
+      "genreName": "manitoba indie",
+      "positioning": {
+        "top": 11539,
+        "left": 547
+      },
+      "style": {
+        "color": "#888d1d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/032b515e04e5ebf3470c53fbad472ab25dd96fda",
+        "title": "e.g. Begonia \"Juniper (Radio Edit)\"",
+        "trackId": "4pSkT9i3ok9hZyzRNgmldy"
+      },
+      "elementId": "item3174",
+      "href": "https://everynoise.com/engenremap-manitobaindie.html"
+    }
   ]
 }

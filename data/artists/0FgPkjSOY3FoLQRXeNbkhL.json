@@ -15,10 +15,62 @@
   },
   "elementId": "item55",
   "href": "https://everynoise.com/artistprofile.html?id=0FgPkjSOY3FoLQRXeNbkhL",
-  "id": "0FgPkjSOY3FoLQRXeNbkhL",
+  "spotifyId": "0FgPkjSOY3FoLQRXeNbkhL",
+  "itunesId": null,
   "genres": [
-    "finnishpop",
-    "finnishhiphop",
-    "finnishdancepop"
+    {
+      "genreName": "finnish pop",
+      "positioning": {
+        "top": 5729,
+        "left": 670
+      },
+      "style": {
+        "color": "#a68807",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/848d042ad4698aaf51f82f8e9e8c47a89dcadbab",
+        "title": "e.g. Jannika B \"Paras osa\"",
+        "trackId": "6vKo37eHfd7O6uraCVtpiB"
+      },
+      "elementId": "item671",
+      "href": "https://everynoise.com/engenremap-finnishpop.html"
+    },
+    {
+      "genreName": "finnish hip hop",
+      "positioning": {
+        "top": 5935,
+        "left": 1021
+      },
+      "style": {
+        "color": "#af8408",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a6fd31894c8c2fef07afb03b64c72629de438902",
+        "title": "e.g. Heikki Kuula \"Kaksi karamellia\"",
+        "trackId": "3ets2aXsDgNkbZFz8EnplX"
+      },
+      "elementId": "item685",
+      "href": "https://everynoise.com/engenremap-finnishhiphop.html"
+    },
+    {
+      "genreName": "finnish dance pop",
+      "positioning": {
+        "top": 4413,
+        "left": 866
+      },
+      "style": {
+        "color": "#b58505",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3d71cd86a965444675ef4e25196591d638dfd238",
+        "title": "e.g. Nikke Ankara \"Rikkinäinen Prinsessa\"",
+        "trackId": "5eKpOnlRJC70PfzunR3UWO"
+      },
+      "elementId": "item836",
+      "href": "https://everynoise.com/engenremap-finnishdancepop.html"
+    }
   ]
 }

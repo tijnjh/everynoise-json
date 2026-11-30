@@ -15,9 +15,44 @@
   },
   "elementId": "item112",
   "href": "https://everynoise.com/artistprofile.html?id=6OlcRxdAiJfOY2SiexBMej",
-  "id": "6OlcRxdAiJfOY2SiexBMej",
+  "spotifyId": "6OlcRxdAiJfOY2SiexBMej",
+  "itunesId": 772262063,
   "genres": [
-    "chicagorap",
-    "chicagobop"
+    {
+      "genreName": "chicago rap",
+      "positioning": {
+        "top": 6791,
+        "left": 1011
+      },
+      "style": {
+        "color": "#a58d08",
+        "fontSize": "114%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5e37e03c759ee2aecb93090018eb90aa9e2efb3d",
+        "title": "e.g. Edai \"War\"",
+        "trackId": "3I7TyZyuculDUCCe57K41z"
+      },
+      "elementId": "item71",
+      "href": "https://everynoise.com/engenremap-chicagorap.html"
+    },
+    {
+      "genreName": "chicago bop",
+      "positioning": {
+        "top": 5224,
+        "left": 965
+      },
+      "style": {
+        "color": "#9b9403",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f1b2f8cd4631846c2068be2592d00005d3434297",
+        "title": "e.g. Lil Mouse \"Get Smoked (Explicit)\"",
+        "trackId": "3PbsqhAJ69bpyPkFWIJ7KJ"
+      },
+      "elementId": "item905",
+      "href": "https://everynoise.com/engenremap-chicagobop.html"
+    }
   ]
 }

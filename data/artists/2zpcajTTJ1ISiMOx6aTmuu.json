@@ -15,9 +15,44 @@
   },
   "elementId": "item62",
   "href": "https://everynoise.com/artistprofile.html?id=2zpcajTTJ1ISiMOx6aTmuu",
-  "id": "2zpcajTTJ1ISiMOx6aTmuu",
+  "spotifyId": "2zpcajTTJ1ISiMOx6aTmuu",
+  "itunesId": null,
   "genres": [
-    "londonrap",
-    "ukmelodicrap"
+    {
+      "genreName": "london rap",
+      "positioning": {
+        "top": 11403,
+        "left": 1075
+      },
+      "style": {
+        "color": "#a88b06",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6e0b05bf16a0d20ae2dff00e828b311be5c62626",
+        "title": "e.g. Yung Fume \"Secrets (feat. Lil Durk)\"",
+        "trackId": "0x1h2PLZtZSvg0NVWCQAOa"
+      },
+      "elementId": "item883",
+      "href": "https://everynoise.com/engenremap-londonrap.html"
+    },
+    {
+      "genreName": "uk melodic rap",
+      "positioning": {
+        "top": 11464,
+        "left": 1058
+      },
+      "style": {
+        "color": "#999504",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f216907d5c907f2f60cb5819c0050925c6f439c6",
+        "title": "e.g. 38 Shamz \"Diamonds\"",
+        "trackId": "461lhM36Qc1R1kqiOOgC6J"
+      },
+      "elementId": "item1671",
+      "href": "https://everynoise.com/engenremap-ukmelodicrap.html"
+    }
   ]
 }

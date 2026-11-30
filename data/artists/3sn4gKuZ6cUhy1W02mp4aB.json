@@ -15,9 +15,44 @@
   },
   "elementId": "item64",
   "href": "https://everynoise.com/artistprofile.html?id=3sn4gKuZ6cUhy1W02mp4aB",
-  "id": "3sn4gKuZ6cUhy1W02mp4aB",
+  "spotifyId": "3sn4gKuZ6cUhy1W02mp4aB",
+  "itunesId": null,
   "genres": [
-    "zillertal",
-    "alpineyodeling"
+    {
+      "genreName": "zillertal",
+      "positioning": {
+        "top": 8397,
+        "left": 868
+      },
+      "style": {
+        "color": "#b48523",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0a3d073bc540efba9dab8a94f667a2660954149c",
+        "title": "e.g. Brugger Buam \"I hab an Regenbogen g'sehn\"",
+        "trackId": "2ZDmz5FB8WdIb0Gpnz5h8H"
+      },
+      "elementId": "item3184",
+      "href": "https://everynoise.com/engenremap-zillertal.html"
+    },
+    {
+      "genreName": "alpine yodeling",
+      "positioning": {
+        "top": 8778,
+        "left": 731
+      },
+      "style": {
+        "color": "#ac7a0b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c039e6ee878fcbe65f14dd12d181b2d167df7f18",
+        "title": "e.g. Zillertaler Gipfelwind \"Mit A Tiroler Musig Aus Den Bergen\"",
+        "trackId": "5H96Q3abzF8o0YEORpCYMw"
+      },
+      "elementId": "item3595",
+      "href": "https://everynoise.com/engenremap-alpineyodeling.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item65",
   "href": "https://everynoise.com/artistprofile.html?id=6R2tMGEaOBoWsLEY81ihRX",
-  "id": "6R2tMGEaOBoWsLEY81ihRX",
+  "spotifyId": "6R2tMGEaOBoWsLEY81ihRX",
+  "itunesId": null,
   "genres": [
-    "nasheed",
-    "syrianpop"
+    {
+      "genreName": "nasheed",
+      "positioning": {
+        "top": 15809,
+        "left": 686
+      },
+      "style": {
+        "color": "#6f9409",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c31001da908ea49efc11fc625b6dd74267fd4029",
+        "title": "e.g. Nazeel Azami \"Ya Ummi\"",
+        "trackId": "151v4JOYgaXbszMMMb1yCh"
+      },
+      "elementId": "item1029",
+      "href": "https://everynoise.com/engenremap-nasheed.html"
+    },
+    {
+      "genreName": "syrian pop",
+      "positioning": {
+        "top": 13309,
+        "left": 636
+      },
+      "style": {
+        "color": "#94850f",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4834ae90ecff276dd13d0ae489f962f97ad64d6f",
+        "title": "e.g. Hossam Jneed \"بفرح فيكي\"",
+        "trackId": "2WueRuscWNLCRybIdD5Qml"
+      },
+      "elementId": "item2160",
+      "href": "https://everynoise.com/engenremap-syrianpop.html"
+    }
   ]
 }

@@ -15,11 +15,80 @@
   },
   "elementId": "item33",
   "href": "https://everynoise.com/artistprofile.html?id=6WfEk4Fu51PowJUvnX7zNn",
-  "id": "6WfEk4Fu51PowJUvnX7zNn",
+  "spotifyId": "6WfEk4Fu51PowJUvnX7zNn",
+  "itunesId": null,
   "genres": [
-    "brazilianexperimental",
-    "acousmatic",
-    "braziliancontemporaryclassical",
-    "electroacousticcomposition"
+    {
+      "genreName": "brazilian experimental",
+      "positioning": {
+        "top": 11330,
+        "left": 646
+      },
+      "style": {
+        "color": "#86849b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2a680a11b2c5537c9c97b396d9e9f016e24085cc",
+        "title": "e.g. Ana Frango Elétrico \"Electric Fish\"",
+        "trackId": "71nZeuoiMnfxISvp7luJy2"
+      },
+      "elementId": "item4258",
+      "href": "https://everynoise.com/engenremap-brazilianexperimental.html"
+    },
+    {
+      "genreName": "acousmatic",
+      "positioning": {
+        "top": 19784,
+        "left": 456
+      },
+      "style": {
+        "color": "#3d7e7f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8dfaf59c06e6a963b9b625c36f9947d97c33c617",
+        "title": "e.g. Laurie Spiegel \"The Unquestioned Answer\"",
+        "trackId": "2Xi2uBeFHI8zs5spiNmyqg"
+      },
+      "elementId": "item4676",
+      "href": "https://everynoise.com/engenremap-acousmatic.html"
+    },
+    {
+      "genreName": "brazilian contemporary classical",
+      "positioning": {
+        "top": 20865,
+        "left": 599
+      },
+      "style": {
+        "color": "#35a2b3",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9d2d13d07210ccc7fa840c8bffc2d9909e4cc158",
+        "title": "e.g. Radamés Gnattali \"Valsas Para Piano: Valsa No. 1, Lento\"",
+        "trackId": "2Bbl6TasRwoU9QIDoHBWhK"
+      },
+      "elementId": "item5654",
+      "href": "https://everynoise.com/engenremap-braziliancontemporaryclassical.html"
+    },
+    {
+      "genreName": "electroacoustic composition",
+      "positioning": {
+        "top": 18469,
+        "left": 374
+      },
+      "style": {
+        "color": "#516777",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e7f859c4d9fbd40e62b488ae4530a32fe118bd64",
+        "title": "e.g. Daphne Oram \"Rotolock\"",
+        "trackId": "6UAaByvqqfvzVVLBbsj6MC"
+      },
+      "elementId": "item5868",
+      "href": "https://everynoise.com/engenremap-electroacousticcomposition.html"
+    }
   ]
 }

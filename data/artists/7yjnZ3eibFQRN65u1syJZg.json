@@ -15,9 +15,44 @@
   },
   "elementId": "item13",
   "href": "https://everynoise.com/artistprofile.html?id=7yjnZ3eibFQRN65u1syJZg",
-  "id": "7yjnZ3eibFQRN65u1syJZg",
+  "spotifyId": "7yjnZ3eibFQRN65u1syJZg",
+  "itunesId": null,
   "genres": [
-    "russianpostpunk",
-    "darkpostpunk"
+    {
+      "genreName": "russian post-punk",
+      "positioning": {
+        "top": 7411,
+        "left": 542
+      },
+      "style": {
+        "color": "#ac7b60",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5fe00b2967639bbfa3e81d52b6b7b983c2196b31",
+        "title": "e.g. культодиночества \"25\"",
+        "trackId": "41Wq7tJmekvLQOsWLTFc2q"
+      },
+      "elementId": "item1358",
+      "href": "https://everynoise.com/engenremap-russianpostpunk.html"
+    },
+    {
+      "genreName": "dark post-punk",
+      "positioning": {
+        "top": 2440,
+        "left": 408
+      },
+      "style": {
+        "color": "#c27d8a",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7ea74a9b0c5ea930936c5751114fd823af70b3fd",
+        "title": "e.g. Undertheskin \"Drown\"",
+        "trackId": "3AFKSIXELjQGDLOeNeBoDi"
+      },
+      "elementId": "item1881",
+      "href": "https://everynoise.com/engenremap-darkpostpunk.html"
+    }
   ]
 }

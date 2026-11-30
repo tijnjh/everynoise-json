@@ -15,9 +15,44 @@
   },
   "elementId": "item114",
   "href": "https://everynoise.com/artistprofile.html?id=2I2cZ5S4iWHVr1aOh0iuyg",
-  "id": "2I2cZ5S4iWHVr1aOh0iuyg",
+  "spotifyId": "2I2cZ5S4iWHVr1aOh0iuyg",
+  "itunesId": null,
   "genres": [
-    "indiepunk",
-    "chaotichardcore"
+    {
+      "genreName": "indie punk",
+      "positioning": {
+        "top": 9315,
+        "left": 281
+      },
+      "style": {
+        "color": "#c36739",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7dd73cf655791f14da87e5ef35c6c3b1bb61603b",
+        "title": "e.g. Swearin' \"Grow into a Ghost\"",
+        "trackId": "6N9fpsLzS5isZUBzgwEQyQ"
+      },
+      "elementId": "item1189",
+      "href": "https://everynoise.com/engenremap-indiepunk.html"
+    },
+    {
+      "genreName": "chaotic hardcore",
+      "positioning": {
+        "top": 10929,
+        "left": 152
+      },
+      "style": {
+        "color": "#df4557",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1e5d900a7f72e050f7de34e90b1c6ad6dd4ecb83",
+        "title": "e.g. Baptists \"Betterment\"",
+        "trackId": "7j4hdUnDlhZno5LKfnaMd1"
+      },
+      "elementId": "item2277",
+      "href": "https://everynoise.com/engenremap-chaotichardcore.html"
+    }
   ]
 }

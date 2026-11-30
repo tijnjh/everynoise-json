@@ -15,9 +15,44 @@
   },
   "elementId": "item98",
   "href": "https://everynoise.com/artistprofile.html?id=2FosTj3chhpsnDdwLpd0Z0",
-  "id": "2FosTj3chhpsnDdwLpd0Z0",
+  "spotifyId": "2FosTj3chhpsnDdwLpd0Z0",
+  "itunesId": null,
   "genres": [
-    "goregrind",
-    "danishdeathmetal"
+    {
+      "genreName": "goregrind",
+      "positioning": {
+        "top": 10843,
+        "left": 165
+      },
+      "style": {
+        "color": "#e13390",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ac1aef4ebeb4468ecb1241f646aeef2b6eeea3fc",
+        "title": "e.g. Dead Infection \"From the Anatomical Deeps\"",
+        "trackId": "5zFZWe9jezCSSEeKEr8oGE"
+      },
+      "elementId": "item2803",
+      "href": "https://everynoise.com/engenremap-goregrind.html"
+    },
+    {
+      "genreName": "danish death metal",
+      "positioning": {
+        "top": 6690,
+        "left": 149
+      },
+      "style": {
+        "color": "#e84781",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/950f66f35ca73e4d712e815dbd7f4c010906839e",
+        "title": "e.g. Illdisposed \"I Believe in Me\"",
+        "trackId": "0MFLaPIIryLx1zNOXGlPwY"
+      },
+      "elementId": "item4693",
+      "href": "https://everynoise.com/engenremap-danishdeathmetal.html"
+    }
   ]
 }

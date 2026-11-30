@@ -15,9 +15,44 @@
   },
   "elementId": "item39",
   "href": "https://everynoise.com/artistprofile.html?id=3jfG98eZ52LwCzKNfa9Nch",
-  "id": "3jfG98eZ52LwCzKNfa9Nch",
+  "spotifyId": "3jfG98eZ52LwCzKNfa9Nch",
+  "itunesId": 252509868,
   "genres": [
-    "comediemusicale",
-    "chansonquebecois"
+    {
+      "genreName": "comedie musicale",
+      "positioning": {
+        "top": 8485,
+        "left": 630
+      },
+      "style": {
+        "color": "#938f0f",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cbdd94d04b91d058692ae0d5f82233b5df6df8d1",
+        "title": "e.g. Damien Sargue \"Les rois du monde - Roméo & Juliette, Les enfants de Vérone\"",
+        "trackId": "2QxpVhguEv67Lwlf3wwltb"
+      },
+      "elementId": "item2236",
+      "href": "https://everynoise.com/engenremap-comediemusicale.html"
+    },
+    {
+      "genreName": "chanson quebecois",
+      "positioning": {
+        "top": 14414,
+        "left": 633
+      },
+      "style": {
+        "color": "#808f08",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/64def099aa81479e09efbf17732f028110eb3905",
+        "title": "e.g. Dany Aubé \"Ma casquette\"",
+        "trackId": "0pij2Rz3Funn33ZCvtzfkD"
+      },
+      "elementId": "item2556",
+      "href": "https://everynoise.com/engenremap-chansonquebecois.html"
+    }
   ]
 }

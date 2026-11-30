@@ -15,10 +15,62 @@
   },
   "elementId": "item21",
   "href": "https://everynoise.com/artistprofile.html?id=5WS3dnCZR6MuN6m3dTMuwF",
-  "id": "5WS3dnCZR6MuN6m3dTMuwF",
+  "spotifyId": "5WS3dnCZR6MuN6m3dTMuwF",
+  "itunesId": null,
   "genres": [
-    "britishfolk",
-    "scottishsingersongwriter",
-    "scottishfolk"
+    {
+      "genreName": "british folk",
+      "positioning": {
+        "top": 16565,
+        "left": 777
+      },
+      "style": {
+        "color": "#569b1c",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ed51c02cb2e8fc384dfc838869c9ec364d8eac3a",
+        "title": "e.g. Sandy Denny \"It'll Take A Long Time\"",
+        "trackId": "5Hc8WIK7qgBQ2vRSn19gG6"
+      },
+      "elementId": "item1004",
+      "href": "https://everynoise.com/engenremap-britishfolk.html"
+    },
+    {
+      "genreName": "scottish singer-songwriter",
+      "positioning": {
+        "top": 13825,
+        "left": 636
+      },
+      "style": {
+        "color": "#709416",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fa67ebc180f1021ffd8c2ffe05c0260b6fef2401",
+        "title": "e.g. King Creosote \"Blue Marbled Elm Trees\"",
+        "trackId": "71wTcC03dBgJv3Xwkl5C7l"
+      },
+      "elementId": "item1127",
+      "href": "https://everynoise.com/engenremap-scottishsingersongwriter.html"
+    },
+    {
+      "genreName": "scottish folk",
+      "positioning": {
+        "top": 16051,
+        "left": 490
+      },
+      "style": {
+        "color": "#62a238",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e205dc9dc0b1ccdb7003cb5070cebfbbf924d5b5",
+        "title": "e.g. Breabach \"Knees Up\"",
+        "trackId": "49RXdBY5e5w0iutd2OwloU"
+      },
+      "elementId": "item2618",
+      "href": "https://everynoise.com/engenremap-scottishfolk.html"
+    }
   ]
 }

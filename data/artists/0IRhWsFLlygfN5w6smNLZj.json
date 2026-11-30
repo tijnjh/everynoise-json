@@ -15,9 +15,44 @@
   },
   "elementId": "item42",
   "href": "https://everynoise.com/artistprofile.html?id=0IRhWsFLlygfN5w6smNLZj",
-  "id": "0IRhWsFLlygfN5w6smNLZj",
+  "spotifyId": "0IRhWsFLlygfN5w6smNLZj",
+  "itunesId": 319950868,
   "genres": [
-    "australianindiefolk",
-    "perthindie"
+    {
+      "genreName": "australian indie folk",
+      "positioning": {
+        "top": 12634,
+        "left": 627
+      },
+      "style": {
+        "color": "#779619",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/36958794d2804e76d7a72066be3bc3b5f366113d",
+        "title": "e.g. Kyle Lionhart \"Sorry I'm Gone\"",
+        "trackId": "60r0gseRNjgAfF3EiiRFXL"
+      },
+      "elementId": "item878",
+      "href": "https://everynoise.com/engenremap-australianindiefolk.html"
+    },
+    {
+      "genreName": "perth indie",
+      "positioning": {
+        "top": 9266,
+        "left": 481
+      },
+      "style": {
+        "color": "#a08423",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/102251a7624f1a834d2b8c35c337accc2e458b9c",
+        "title": "e.g. Carla Geneve \"The Right Reasons\"",
+        "trackId": "7CIWLQbC6pP1P3YJqTb1Y9"
+      },
+      "elementId": "item2129",
+      "href": "https://everynoise.com/engenremap-perthindie.html"
+    }
   ]
 }

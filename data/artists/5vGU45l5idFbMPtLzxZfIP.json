@@ -15,9 +15,44 @@
   },
   "elementId": "item30",
   "href": "https://everynoise.com/artistprofile.html?id=5vGU45l5idFbMPtLzxZfIP",
-  "id": "5vGU45l5idFbMPtLzxZfIP",
+  "spotifyId": "5vGU45l5idFbMPtLzxZfIP",
+  "itunesId": null,
   "genres": [
-    "folkblackmetal",
-    "instrumentalblackmetal"
+    {
+      "genreName": "folk black metal",
+      "positioning": {
+        "top": 8515,
+        "left": 115
+      },
+      "style": {
+        "color": "#cb5c70",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f4f8199c4ab56d539c28dea7e80f8493da50de74",
+        "title": "e.g. Myrkgrav \"De To Spellemenn\"",
+        "trackId": "54gvgvMHPrKuIICtBmIT9v"
+      },
+      "elementId": "item4013",
+      "href": "https://everynoise.com/engenremap-folkblackmetal.html"
+    },
+    {
+      "genreName": "instrumental black metal",
+      "positioning": {
+        "top": 9475,
+        "left": 27
+      },
+      "style": {
+        "color": "#9c67c6",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/338786174d57097f30638697a3f95a396998a473",
+        "title": "e.g. Lustre \"The First Snow\"",
+        "trackId": "6vzi2VdyRFaD70XSNXTAo1"
+      },
+      "elementId": "item5855",
+      "href": "https://everynoise.com/engenremap-instrumentalblackmetal.html"
+    }
   ]
 }

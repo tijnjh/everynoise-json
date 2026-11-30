@@ -15,9 +15,44 @@
   },
   "elementId": "item99",
   "href": "https://everynoise.com/artistprofile.html?id=1b29nZ6xklvBmiabrGZcfE",
-  "id": "1b29nZ6xklvBmiabrGZcfE",
+  "spotifyId": "1b29nZ6xklvBmiabrGZcfE",
+  "itunesId": null,
   "genres": [
-    "deepgroovehouse",
-    "ukgarage"
+    {
+      "genreName": "deep groove house",
+      "positioning": {
+        "top": 1453,
+        "left": 1150
+      },
+      "style": {
+        "color": "#cc815c",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9be6a01ff285653dd5da07f513aef0087d028fdf",
+        "title": "e.g. Ryan Blyth \"Show Me\"",
+        "trackId": "2RzLCfWMkXVWWquwf9wY4K"
+      },
+      "elementId": "item838",
+      "href": "https://everynoise.com/engenremap-deepgroovehouse.html"
+    },
+    {
+      "genreName": "uk garage",
+      "positioning": {
+        "top": 2374,
+        "left": 1155
+      },
+      "style": {
+        "color": "#bc7c4e",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d4ecd2007b270cfa3a4ef9721662da7e478c626c",
+        "title": "e.g. Architechs \"Body Groove - Mix Mc Version\"",
+        "trackId": "56UNoQz1kXeBZeqmQbFpYe"
+      },
+      "elementId": "item1741",
+      "href": "https://everynoise.com/engenremap-ukgarage.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item47",
   "href": "https://everynoise.com/artistprofile.html?id=47KsZ7WY3lQUXxhOpXkIG8",
-  "id": "47KsZ7WY3lQUXxhOpXkIG8",
+  "spotifyId": "47KsZ7WY3lQUXxhOpXkIG8",
+  "itunesId": 522096199,
   "genres": [
-    "canadianmetal",
-    "quebecmetal"
+    {
+      "genreName": "canadian metal",
+      "positioning": {
+        "top": 8122,
+        "left": 232
+      },
+      "style": {
+        "color": "#da533e",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2a9701ee77a836a0e77310babdc7b3899dabd6a4",
+        "title": "e.g. Beyond Creation \"Omnipresent Perception\"",
+        "trackId": "37tmFNDLCoe1U9zfZqQ1Qf"
+      },
+      "elementId": "item606",
+      "href": "https://everynoise.com/engenremap-canadianmetal.html"
+    },
+    {
+      "genreName": "quebec metal",
+      "positioning": {
+        "top": 6370,
+        "left": 285
+      },
+      "style": {
+        "color": "#e25135",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/074fcab7b56b53d6ac73cbcea470ecb55afbe4a6",
+        "title": "e.g. Last Dance Among Wolves \"Werewolves\"",
+        "trackId": "1qSJe7rGv6uryMD5LCeF84"
+      },
+      "elementId": "item5769",
+      "href": "https://everynoise.com/engenremap-quebecmetal.html"
+    }
   ]
 }

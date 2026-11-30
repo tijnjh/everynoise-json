@@ -15,9 +15,44 @@
   },
   "elementId": "item14",
   "href": "https://everynoise.com/artistprofile.html?id=7wHvox8DtmBBPpDFRVURv4",
-  "id": "7wHvox8DtmBBPpDFRVURv4",
+  "spotifyId": "7wHvox8DtmBBPpDFRVURv4",
+  "itunesId": 1206741918,
   "genres": [
-    "russianpop",
-    "russiandance"
+    {
+      "genreName": "russian pop",
+      "positioning": {
+        "top": 3632,
+        "left": 847
+      },
+      "style": {
+        "color": "#ba8308",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e9e94096a21faab92eab886e8b06dda16aed694e",
+        "title": "e.g. Elena Temnikova \"Импульсы города\"",
+        "trackId": "62nHtpBeYC0LVKLGkq1UyK"
+      },
+      "elementId": "item433",
+      "href": "https://everynoise.com/engenremap-russianpop.html"
+    },
+    {
+      "genreName": "russian dance",
+      "positioning": {
+        "top": 4383,
+        "left": 957
+      },
+      "style": {
+        "color": "#b08f0a",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2569abbc40c0b708b774fde8df0ae3a63950a575",
+        "title": "e.g. Dzhozzi \"В жизни так бывает (feat. MACAN)\"",
+        "trackId": "4TdpW6DwVfOy6yRqTGLKcN"
+      },
+      "elementId": "item763",
+      "href": "https://everynoise.com/engenremap-russiandance.html"
+    }
   ]
 }

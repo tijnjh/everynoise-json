@@ -15,9 +15,44 @@
   },
   "elementId": "item88",
   "href": "https://everynoise.com/artistprofile.html?id=7fgmB2VsOJb11hSaOyyfEA",
-  "id": "7fgmB2VsOJb11hSaOyyfEA",
+  "spotifyId": "7fgmB2VsOJb11hSaOyyfEA",
+  "itunesId": null,
   "genres": [
-    "brazilianblackmetal",
-    "metalparanaense"
+    {
+      "genreName": "brazilian black metal",
+      "positioning": {
+        "top": 10966,
+        "left": 92
+      },
+      "style": {
+        "color": "#d24277",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8c7bc34fddedf27f8a466af276a8203ba8a15a23",
+        "title": "e.g. Amen Corner \"Black Thorn\"",
+        "trackId": "3MbuAojMzHXIL8YyzkeD8L"
+      },
+      "elementId": "item5169",
+      "href": "https://everynoise.com/engenremap-brazilianblackmetal.html"
+    },
+    {
+      "genreName": "metal paranaense",
+      "positioning": {
+        "top": 8800,
+        "left": 214
+      },
+      "style": {
+        "color": "#d9505c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/63f6e3c11499f79d6b70b42ef65c4009e8f5efba",
+        "title": "e.g. Semblant \"What Lies Ahead\"",
+        "trackId": "0r1z4x797gTR4lf6z6UkXR"
+      },
+      "elementId": "item5352",
+      "href": "https://everynoise.com/engenremap-metalparanaense.html"
+    }
   ]
 }

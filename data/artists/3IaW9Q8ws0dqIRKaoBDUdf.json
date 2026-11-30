@@ -15,9 +15,44 @@
   },
   "elementId": "item6",
   "href": "https://everynoise.com/artistprofile.html?id=3IaW9Q8ws0dqIRKaoBDUdf",
-  "id": "3IaW9Q8ws0dqIRKaoBDUdf",
+  "spotifyId": "3IaW9Q8ws0dqIRKaoBDUdf",
+  "itunesId": null,
   "genres": [
-    "jalsat",
-    "yemenipop"
+    {
+      "genreName": "jalsat",
+      "positioning": {
+        "top": 11157,
+        "left": 694
+      },
+      "style": {
+        "color": "#a37f01",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/aa7d2136e74f23a959662d11aa867783d6d75099",
+        "title": "e.g. Rashed Al-Majed \"وحشتيني\"",
+        "trackId": "43RAsvZjJ0Ugau59NJqoTL"
+      },
+      "elementId": "item3972",
+      "href": "https://everynoise.com/engenremap-jalsat.html"
+    },
+    {
+      "genreName": "yemeni pop",
+      "positioning": {
+        "top": 11403,
+        "left": 885
+      },
+      "style": {
+        "color": "#a0860d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ba66d1ce21f75e7dcd43edd397f602f52f3faca1",
+        "title": "e.g. Hussain Moheb \"فائق الغزلان\"",
+        "trackId": "48OuCA67DLWGPuPAIy7cZm"
+      },
+      "elementId": "item4625",
+      "href": "https://everynoise.com/engenremap-yemenipop.html"
+    }
   ]
 }

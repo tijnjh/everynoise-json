@@ -15,9 +15,44 @@
   },
   "elementId": "item37",
   "href": "https://everynoise.com/artistprofile.html?id=7ejHKHw1TwhzW50cd14z9A",
-  "id": "7ejHKHw1TwhzW50cd14z9A",
+  "spotifyId": "7ejHKHw1TwhzW50cd14z9A",
+  "itunesId": null,
   "genres": [
-    "nuevofolkloremexicano",
-    "oaxacaindie"
+    {
+      "genreName": "nuevo folklore mexicano",
+      "positioning": {
+        "top": 13850,
+        "left": 799
+      },
+      "style": {
+        "color": "#78950d",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c92d91aded3fcd1d1ed4499a8bd49be9d2abc908",
+        "title": "e.g. Sonex \"Café\"",
+        "trackId": "1bBmF5nqaoyKKFXPT60pUg"
+      },
+      "elementId": "item1726",
+      "href": "https://everynoise.com/engenremap-nuevofolkloremexicano.html"
+    },
+    {
+      "genreName": "oaxaca indie",
+      "positioning": {
+        "top": 10788,
+        "left": 797
+      },
+      "style": {
+        "color": "#8b911d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d6ddaaffa703723bf81d6b7169883baaed572495",
+        "title": "e.g. Lila Downs \"Cariñito\"",
+        "trackId": "03dzTYCKFMjo7qwbYec61S"
+      },
+      "elementId": "item3645",
+      "href": "https://everynoise.com/engenremap-oaxacaindie.html"
+    }
   ]
 }

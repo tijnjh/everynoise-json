@@ -15,9 +15,44 @@
   },
   "elementId": "item10",
   "href": "https://everynoise.com/artistprofile.html?id=1B4C6IVJnYoKQnfpYpykyx",
-  "id": "1B4C6IVJnYoKQnfpYpykyx",
+  "spotifyId": "1B4C6IVJnYoKQnfpYpykyx",
+  "itunesId": 821343593,
   "genres": [
-    "muzicacrestina",
-    "russianccm"
+    {
+      "genreName": "muzica crestina",
+      "positioning": {
+        "top": 12844,
+        "left": 506
+      },
+      "style": {
+        "color": "#799612",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d5deccdee93e1353ddfde5c9e658c01e032bdc35",
+        "title": "e.g. Ciurdas Andrei \"Domnul Meu, Lumina Mea\"",
+        "trackId": "4AzXfjbY5H9AguXhqDsMtR"
+      },
+      "elementId": "item3636",
+      "href": "https://everynoise.com/engenremap-muzicacrestina.html"
+    },
+    {
+      "genreName": "russian ccm",
+      "positioning": {
+        "top": 9844,
+        "left": 542
+      },
+      "style": {
+        "color": "#8a930b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/350ceb6d8bbfd6b3e9e350b2cb8ebd69a2e026ef",
+        "title": "e.g. ПИРС \"Что Ты Скажешь Ему\"",
+        "trackId": "5dX4mcNkKQUwb5vrhlTobL"
+      },
+      "elementId": "item3732",
+      "href": "https://everynoise.com/engenremap-russianccm.html"
+    }
   ]
 }

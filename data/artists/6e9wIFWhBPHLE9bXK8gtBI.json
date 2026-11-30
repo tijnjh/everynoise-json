@@ -15,11 +15,80 @@
   },
   "elementId": "item123",
   "href": "https://everynoise.com/artistprofile.html?id=6e9wIFWhBPHLE9bXK8gtBI",
-  "id": "6e9wIFWhBPHLE9bXK8gtBI",
+  "spotifyId": "6e9wIFWhBPHLE9bXK8gtBI",
+  "itunesId": null,
   "genres": [
-    "modernrock",
-    "indierock",
-    "newrave",
-    "britishindierock"
+    {
+      "genreName": "modern rock",
+      "positioning": {
+        "top": 5689,
+        "left": 471
+      },
+      "style": {
+        "color": "#bd7812",
+        "fontSize": "127%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a7a72315d777f4ed078d955238f9db158c915fc1",
+        "title": "e.g. Cage The Elephant \"Cigarette Daydreams\"",
+        "trackId": "2tznHmp70DxMyr2XhWLOW0"
+      },
+      "elementId": "item10",
+      "href": "https://everynoise.com/engenremap-modernrock.html"
+    },
+    {
+      "genreName": "indie rock",
+      "positioning": {
+        "top": 9921,
+        "left": 469
+      },
+      "style": {
+        "color": "#a1823a",
+        "fontSize": "112%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/85280509156c3f6ba4f72d9c25f455f72e9f8240",
+        "title": "e.g. Grizzly Bear \"Two Weeks\"",
+        "trackId": "04uR2cdkgiaLIzebPcs25m"
+      },
+      "elementId": "item93",
+      "href": "https://everynoise.com/engenremap-indierock.html"
+    },
+    {
+      "genreName": "new rave",
+      "positioning": {
+        "top": 2688,
+        "left": 815
+      },
+      "style": {
+        "color": "#bc7d44",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/632037798d8c706947c37b51757671d363ceb7c7",
+        "title": "e.g. Klaxons \"Golden Skans\"",
+        "trackId": "6BqWhxll86CGGE6WxgdRqG"
+      },
+      "elementId": "item466",
+      "href": "https://everynoise.com/engenremap-newrave.html"
+    },
+    {
+      "genreName": "british indie rock",
+      "positioning": {
+        "top": 6407,
+        "left": 400
+      },
+      "style": {
+        "color": "#be7614",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8535ebeaad36ca58303d220561f1d7e9a32afa86",
+        "title": "e.g. The Maccabees \"Toothpaste Kisses\"",
+        "trackId": "4BAWCedKFfdwxPFmFv4DMG"
+      },
+      "elementId": "item1018",
+      "href": "https://everynoise.com/engenremap-britishindierock.html"
+    }
   ]
 }

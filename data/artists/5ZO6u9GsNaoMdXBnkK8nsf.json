@@ -15,9 +15,44 @@
   },
   "elementId": "item52",
   "href": "https://everynoise.com/artistprofile.html?id=5ZO6u9GsNaoMdXBnkK8nsf",
-  "id": "5ZO6u9GsNaoMdXBnkK8nsf",
+  "spotifyId": "5ZO6u9GsNaoMdXBnkK8nsf",
+  "itunesId": null,
   "genres": [
-    "polishdeathmetal",
-    "grislydeathmetal"
+    {
+      "genreName": "polish death metal",
+      "positioning": {
+        "top": 8577,
+        "left": 133
+      },
+      "style": {
+        "color": "#e93b70",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/38e5725adae74aab5eb999bc9a75e659dc7d9164",
+        "title": "e.g. Azarath \"Praise the Beast\"",
+        "trackId": "5C9zTG0EwrP78IONKkguN1"
+      },
+      "elementId": "item3520",
+      "href": "https://everynoise.com/engenremap-polishdeathmetal.html"
+    },
+    {
+      "genreName": "grisly death metal",
+      "positioning": {
+        "top": 8322,
+        "left": 147
+      },
+      "style": {
+        "color": "#e94189",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3d2c5233139e062e98bc25c54c65a9760379d90d",
+        "title": "e.g. Skeletal Remains \"Void of Despair\"",
+        "trackId": "7KfqeyqviGbEwOKDziI4Ay"
+      },
+      "elementId": "item5510",
+      "href": "https://everynoise.com/engenremap-grislydeathmetal.html"
+    }
   ]
 }

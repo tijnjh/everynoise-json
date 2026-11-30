@@ -15,9 +15,44 @@
   },
   "elementId": "item31",
   "href": "https://everynoise.com/artistprofile.html?id=7DhtcH8dO2bHDqRyVt0lVc",
-  "id": "7DhtcH8dO2bHDqRyVt0lVc",
+  "spotifyId": "7DhtcH8dO2bHDqRyVt0lVc",
+  "itunesId": null,
   "genres": [
-    "cooljazz",
-    "jazzquartet"
+    {
+      "genreName": "cool jazz",
+      "positioning": {
+        "top": 19328,
+        "left": 860
+      },
+      "style": {
+        "color": "#4d965c",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1406b9eeedd7756cba6e52040aaa75f4461e2d25",
+        "title": "e.g. Lee Konitz \"Someone To Watch Over Me\"",
+        "trackId": "3Gcpi1CwKoQtc8B3H2ZOIX"
+      },
+      "elementId": "item891",
+      "href": "https://everynoise.com/engenremap-cooljazz.html"
+    },
+    {
+      "genreName": "jazz quartet",
+      "positioning": {
+        "top": 18644,
+        "left": 883
+      },
+      "style": {
+        "color": "#4a9a56",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/803866951c20a5780dfd9fbc43ba3db4702789bc",
+        "title": "e.g. Charlie Parker Quartet \"Laird Baird\"",
+        "trackId": "3vwLF3EZd4LqUqZe8K1C0c"
+      },
+      "elementId": "item1957",
+      "href": "https://everynoise.com/engenremap-jazzquartet.html"
+    }
   ]
 }

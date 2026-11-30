@@ -15,9 +15,44 @@
   },
   "elementId": "item27",
   "href": "https://everynoise.com/artistprofile.html?id=3rNMLAo2aDZXjHzTkA0mTM",
-  "id": "3rNMLAo2aDZXjHzTkA0mTM",
+  "spotifyId": "3rNMLAo2aDZXjHzTkA0mTM",
+  "itunesId": 910767522,
   "genres": [
-    "gruperoromantico",
-    "musicaqueretana"
+    {
+      "genreName": "grupero romantico",
+      "positioning": {
+        "top": 8677,
+        "left": 891
+      },
+      "style": {
+        "color": "#a19405",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2f6a50b3825bdc92ae1274044e627177e74c6244",
+        "title": "e.g. Grupo Catrin \"Los Dias De Lluvia\"",
+        "trackId": "4uW8D0kyN1QrgcM3zTJkTn"
+      },
+      "elementId": "item790",
+      "href": "https://everynoise.com/engenremap-gruperoromantico.html"
+    },
+    {
+      "genreName": "musica queretana",
+      "positioning": {
+        "top": 12252,
+        "left": 919
+      },
+      "style": {
+        "color": "#999106",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7f4eb5062a8d7e781c87015069f48d88bf90de63",
+        "title": "e.g. Los Reyes del Party \"Juliantla\"",
+        "trackId": "6KD1ry90qZmM90CIiFN7II"
+      },
+      "elementId": "item5132",
+      "href": "https://everynoise.com/engenremap-musicaqueretana.html"
+    }
   ]
 }

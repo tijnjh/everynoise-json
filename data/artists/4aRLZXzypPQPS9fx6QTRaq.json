@@ -15,9 +15,44 @@
   },
   "elementId": "item93",
   "href": "https://everynoise.com/artistprofile.html?id=4aRLZXzypPQPS9fx6QTRaq",
-  "id": "4aRLZXzypPQPS9fx6QTRaq",
+  "spotifyId": "4aRLZXzypPQPS9fx6QTRaq",
+  "itunesId": null,
   "genres": [
-    "talentshow",
-    "operaticpop"
+    {
+      "genreName": "talent show",
+      "positioning": {
+        "top": 4617,
+        "left": 683
+      },
+      "style": {
+        "color": "#b18405",
+        "fontSize": "111%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9569ed39233720069f71c9e0503af9b2862c33d6",
+        "title": "e.g. Olly Murs \"Troublemaker (feat. Flo Rida)\"",
+        "trackId": "6s8nHXTJVqFjXE4yVZPDHR"
+      },
+      "elementId": "item112",
+      "href": "https://everynoise.com/engenremap-talentshow.html"
+    },
+    {
+      "genreName": "operatic pop",
+      "positioning": {
+        "top": 18235,
+        "left": 268
+      },
+      "style": {
+        "color": "#5a9c1e",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bac92b9719e71fd643134f5b4b2d960d81215230",
+        "title": "e.g. Amici forever \"So Far Away\"",
+        "trackId": "3SGrE5fV1ys8ZyAAHcTL9B"
+      },
+      "elementId": "item590",
+      "href": "https://everynoise.com/engenremap-operaticpop.html"
+    }
   ]
 }

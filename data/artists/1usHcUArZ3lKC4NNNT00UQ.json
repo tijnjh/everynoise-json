@@ -15,9 +15,44 @@
   },
   "elementId": "item102",
   "href": "https://everynoise.com/artistprofile.html?id=1usHcUArZ3lKC4NNNT00UQ",
-  "id": "1usHcUArZ3lKC4NNNT00UQ",
+  "spotifyId": "1usHcUArZ3lKC4NNNT00UQ",
+  "itunesId": 844186543,
   "genres": [
-    "psychedelicdoom",
-    "ukstonerrock"
+    {
+      "genreName": "psychedelic doom",
+      "positioning": {
+        "top": 10990,
+        "left": 214
+      },
+      "style": {
+        "color": "#bd7366",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/536caaba0c8fa5cd530a2a82a8c7c112b4042ae4",
+        "title": "e.g. Mothership \"High Strangeness\"",
+        "trackId": "7BwH9joPpvHIVyFnghQ5h1"
+      },
+      "elementId": "item2496",
+      "href": "https://everynoise.com/engenremap-psychedelicdoom.html"
+    },
+    {
+      "genreName": "uk stoner rock",
+      "positioning": {
+        "top": 11417,
+        "left": 207
+      },
+      "style": {
+        "color": "#bf6f54",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0bfd1a2117810c9f3aefe8fabc7823ff2b79c2da",
+        "title": "e.g. Elephant Tree \"Echoes\"",
+        "trackId": "1GfHQDtIduaP66nrjb2leG"
+      },
+      "elementId": "item4151",
+      "href": "https://everynoise.com/engenremap-ukstonerrock.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item71",
   "href": "https://everynoise.com/artistprofile.html?id=3XNtHd5CLFi4fhNLQlQMHs",
-  "id": "3XNtHd5CLFi4fhNLQlQMHs",
+  "spotifyId": "3XNtHd5CLFi4fhNLQlQMHs",
+  "itunesId": null,
   "genres": [
-    "polyphony",
-    "musicapiemonteisa"
+    {
+      "genreName": "polyphony",
+      "positioning": {
+        "top": 19825,
+        "left": 258
+      },
+      "style": {
+        "color": "#3d9f12",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/960dc5bac6dae8387ca80850f333919c60a1e3aa",
+        "title": "e.g. Voci di a Gravona \"Sucietà\"",
+        "trackId": "6Bbdmt1zcZb1yDNW455cht"
+      },
+      "elementId": "item3789",
+      "href": "https://everynoise.com/engenremap-polyphony.html"
+    },
+    {
+      "genreName": "musica piemonteisa",
+      "positioning": {
+        "top": 14724,
+        "left": 951
+      },
+      "style": {
+        "color": "#71963d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9786ad3bfb9d9965a8afc6b271260a264545e7f1",
+        "title": "e.g. Gipo Farassino \"Mia mamma veul che fila\"",
+        "trackId": "4pXzCdAkHSCKWM097zyjBP"
+      },
+      "elementId": "item6039",
+      "href": "https://everynoise.com/engenremap-musicapiemonteisa.html"
+    }
   ]
 }

@@ -15,11 +15,80 @@
   },
   "elementId": "item36",
   "href": "https://everynoise.com/artistprofile.html?id=0Ij7th9uWcDVYNAIOn5W22",
-  "id": "0Ij7th9uWcDVYNAIOn5W22",
+  "spotifyId": "0Ij7th9uWcDVYNAIOn5W22",
+  "itunesId": null,
   "genres": [
-    "floathouse",
-    "lofihouse",
-    "swedishelectronic",
-    "swedishhouse"
+    {
+      "genreName": "float house",
+      "positioning": {
+        "top": 1768,
+        "left": 1148
+      },
+      "style": {
+        "color": "#ab8ebd",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/aee38fd9392fa212568de86985c235b28dc6e4e0",
+        "title": "e.g. Lauer \"Make It Stay (Gerd Janson Remix)\"",
+        "trackId": "3CDcPx2e1fWeZpLMmkMCdf"
+      },
+      "elementId": "item957",
+      "href": "https://everynoise.com/engenremap-floathouse.html"
+    },
+    {
+      "genreName": "lo-fi house",
+      "positioning": {
+        "top": 2703,
+        "left": 1139
+      },
+      "style": {
+        "color": "#ad89b2",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e43cfca7ec58ad359bb1e8d4caa8a9e4a522a784",
+        "title": "e.g. Route 8 \"Relaxed\"",
+        "trackId": "3WeBHZ8z5YVdyDojUAARjs"
+      },
+      "elementId": "item1552",
+      "href": "https://everynoise.com/engenremap-lofihouse.html"
+    },
+    {
+      "genreName": "swedish electronic",
+      "positioning": {
+        "top": 1306,
+        "left": 1191
+      },
+      "style": {
+        "color": "#b28fc5",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e8fd3bb7b7ab677483a945e148989cdfb5829e65",
+        "title": "e.g. Axel Boman \"Hello\"",
+        "trackId": "73z0nxgDAKFdbjtOOPzRf8"
+      },
+      "elementId": "item2859",
+      "href": "https://everynoise.com/engenremap-swedishelectronic.html"
+    },
+    {
+      "genreName": "swedish house",
+      "positioning": {
+        "top": 1391,
+        "left": 1217
+      },
+      "style": {
+        "color": "#ab8ca7",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6f5ff735f85005af4aa85b80f855a6db1f445f0e",
+        "title": "e.g. Kornél Kovács \"Szikra\"",
+        "trackId": "3qAvjZ84KUD5cCWkt4iCcb"
+      },
+      "elementId": "item3228",
+      "href": "https://everynoise.com/engenremap-swedishhouse.html"
+    }
   ]
 }

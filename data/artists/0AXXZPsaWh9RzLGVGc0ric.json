@@ -15,10 +15,62 @@
   },
   "elementId": "item23",
   "href": "https://everynoise.com/artistprofile.html?id=0AXXZPsaWh9RzLGVGc0ric",
-  "id": "0AXXZPsaWh9RzLGVGc0ric",
+  "spotifyId": "0AXXZPsaWh9RzLGVGc0ric",
+  "itunesId": null,
   "genres": [
-    "musicaandina",
-    "andeanflute",
-    "musicaotavalena"
+    {
+      "genreName": "musica andina",
+      "positioning": {
+        "top": 15285,
+        "left": 929
+      },
+      "style": {
+        "color": "#759438",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/42263de837e848d832d010b2c98457c09427bf3e",
+        "title": "e.g. Mallku De Los Andes \"Flor Hermosa\"",
+        "trackId": "0zXR77X03NKuehNjDpiPxm"
+      },
+      "elementId": "item1842",
+      "href": "https://everynoise.com/engenremap-musicaandina.html"
+    },
+    {
+      "genreName": "andean flute",
+      "positioning": {
+        "top": 12675,
+        "left": 724
+      },
+      "style": {
+        "color": "#83985a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2fb3d821ce53ce1f7d7b9d207ed2ca101c490370",
+        "title": "e.g. Alosaka \"Camino Al Sol\"",
+        "trackId": "3dvGbAVn8gRBYxmpwyUHlL"
+      },
+      "elementId": "item3134",
+      "href": "https://everynoise.com/engenremap-andeanflute.html"
+    },
+    {
+      "genreName": "musica otavalena",
+      "positioning": {
+        "top": 7981,
+        "left": 786
+      },
+      "style": {
+        "color": "#b1881b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b34e1e7b2f1c878b6fe2ec10e38f09f5572c3e4a",
+        "title": "e.g. Churay \"Morochito\"",
+        "trackId": "06Wct3NApJEM5g1iB7XUas"
+      },
+      "elementId": "item5058",
+      "href": "https://everynoise.com/engenremap-musicaotavalena.html"
+    }
   ]
 }

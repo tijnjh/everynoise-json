@@ -15,9 +15,44 @@
   },
   "elementId": "item180",
   "href": "https://everynoise.com/artistprofile.html?id=1gLOm7DWohvOBgXPb4iJ1c",
-  "id": "1gLOm7DWohvOBgXPb4iJ1c",
+  "spotifyId": "1gLOm7DWohvOBgXPb4iJ1c",
+  "itunesId": null,
   "genres": [
-    "nwothm",
-    "cypriotmetal"
+    {
+      "genreName": "nwothm",
+      "positioning": {
+        "top": 7136,
+        "left": 216
+      },
+      "style": {
+        "color": "#df562e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cc3777a5caf624c3dbc2d8ab39f71a2dbc6b5d50",
+        "title": "e.g. HIGH SPIRITS \"This Is the Night\"",
+        "trackId": "3NFbjY7c562BrA6KgNTazz"
+      },
+      "elementId": "item3620",
+      "href": "https://everynoise.com/engenremap-nwothm.html"
+    },
+    {
+      "genreName": "cypriot metal",
+      "positioning": {
+        "top": 6505,
+        "left": 190
+      },
+      "style": {
+        "color": "#dc5e40",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b361b0d2d3365827ece3a83b4998bd6adf9f713c",
+        "title": "e.g. Zivanished \"Oi Oi Oi\"",
+        "trackId": "3Y4I7Y2zBgjQWWZQy6M0aU"
+      },
+      "elementId": "item6157",
+      "href": "https://everynoise.com/engenremap-cypriotmetal.html"
+    }
   ]
 }

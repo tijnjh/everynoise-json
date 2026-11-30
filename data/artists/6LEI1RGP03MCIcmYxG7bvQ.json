@@ -15,9 +15,44 @@
   },
   "elementId": "item52",
   "href": "https://everynoise.com/artistprofile.html?id=6LEI1RGP03MCIcmYxG7bvQ",
-  "id": "6LEI1RGP03MCIcmYxG7bvQ",
+  "spotifyId": "6LEI1RGP03MCIcmYxG7bvQ",
+  "itunesId": null,
   "genres": [
-    "womensmusic",
-    "grandrapidsindie"
+    {
+      "genreName": "women's music",
+      "positioning": {
+        "top": 14478,
+        "left": 802
+      },
+      "style": {
+        "color": "#669507",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c163660874d25898b21f123b880a6314232c96d9",
+        "title": "e.g. Catie Curtis \"Patience\"",
+        "trackId": "3uE5hOz6EHFu6SkrpMVfSY"
+      },
+      "elementId": "item1021",
+      "href": "https://everynoise.com/engenremap-womensmusic.html"
+    },
+    {
+      "genreName": "grand rapids indie",
+      "positioning": {
+        "top": 11418,
+        "left": 503
+      },
+      "style": {
+        "color": "#a57e2d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1219d742d0a607f930abe49ec803ef0dfc5863d0",
+        "title": "e.g. The Crane Wives \"The Moon Will Sing\"",
+        "trackId": "4c0tJe2ENJwrZbn9Bap2qs"
+      },
+      "elementId": "item2351",
+      "href": "https://everynoise.com/engenremap-grandrapidsindie.html"
+    }
   ]
 }

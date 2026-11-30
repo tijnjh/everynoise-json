@@ -15,10 +15,62 @@
   },
   "elementId": "item16",
   "href": "https://everynoise.com/artistprofile.html?id=73M9RjjrrKjXnf6Is6hNdg",
-  "id": "73M9RjjrrKjXnf6Is6hNdg",
+  "spotifyId": "73M9RjjrrKjXnf6Is6hNdg",
+  "itunesId": null,
   "genres": [
-    "thaipop",
-    "thaiindiepop",
-    "thaifolk"
+    {
+      "genreName": "thai pop",
+      "positioning": {
+        "top": 7743,
+        "left": 708
+      },
+      "style": {
+        "color": "#978e0b",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/92cef0dce8ab6b4ed3e6bd581c081f8bd766a96e",
+        "title": "e.g. bamm \"ใครเพื่อนแก\"",
+        "trackId": "47WfK6QKlLwIOxJaonJ3bA"
+      },
+      "elementId": "item297",
+      "href": "https://everynoise.com/engenremap-thaipop.html"
+    },
+    {
+      "genreName": "thai indie pop",
+      "positioning": {
+        "top": 6839,
+        "left": 655
+      },
+      "style": {
+        "color": "#9d8b16",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/13f766f1cfbee0469ab87b63c14934d06a57cd69",
+        "title": "e.g. Lemon Soup \"\"แล้วเขาจะกลับมาไหม?\"\"",
+        "trackId": "7y8OsPnW3UB4TKAtZbPtAf"
+      },
+      "elementId": "item1052",
+      "href": "https://everynoise.com/engenremap-thaiindiepop.html"
+    },
+    {
+      "genreName": "thai folk",
+      "positioning": {
+        "top": 12847,
+        "left": 624
+      },
+      "style": {
+        "color": "#7a941a",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0f7f64fcfe420f256c21c9912c64c8caf70b32da",
+        "title": "e.g. Selina and Sirinya \"เรา\"",
+        "trackId": "6gFmXIgcUlSWdXXv6RsLT3"
+      },
+      "elementId": "item2464",
+      "href": "https://everynoise.com/engenremap-thaifolk.html"
+    }
   ]
 }

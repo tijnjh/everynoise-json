@@ -15,10 +15,62 @@
   },
   "elementId": "item90",
   "href": "https://everynoise.com/artistprofile.html?id=1Ma3pJzPIrAyYPNRkp3SUF",
-  "id": "1Ma3pJzPIrAyYPNRkp3SUF",
+  "spotifyId": "1Ma3pJzPIrAyYPNRkp3SUF",
+  "itunesId": null,
   "genres": [
-    "electronica",
-    "futuregarage",
-    "lofihouse"
+    {
+      "genreName": "electronica",
+      "positioning": {
+        "top": 4483,
+        "left": 817
+      },
+      "style": {
+        "color": "#9e8982",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/723823fc69400fdf4dd0ada971633170961b668e",
+        "title": "e.g. Caribou \"Can't Do Without You\"",
+        "trackId": "2f14cB0pXqhgQDeNmQDkXf"
+      },
+      "elementId": "item224",
+      "href": "https://everynoise.com/engenremap-electronica.html"
+    },
+    {
+      "genreName": "future garage",
+      "positioning": {
+        "top": 3098,
+        "left": 982
+      },
+      "style": {
+        "color": "#aa8d9d",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bd46a2992dec0ee2c045279408e24a38bc9535be",
+        "title": "e.g. Joy Orbison \"better\"",
+        "trackId": "7oNOKWpTqTnTJeyLwkwWqN"
+      },
+      "elementId": "item885",
+      "href": "https://everynoise.com/engenremap-futuregarage.html"
+    },
+    {
+      "genreName": "lo-fi house",
+      "positioning": {
+        "top": 2703,
+        "left": 1139
+      },
+      "style": {
+        "color": "#ad89b2",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e43cfca7ec58ad359bb1e8d4caa8a9e4a522a784",
+        "title": "e.g. Route 8 \"Relaxed\"",
+        "trackId": "3WeBHZ8z5YVdyDojUAARjs"
+      },
+      "elementId": "item1552",
+      "href": "https://everynoise.com/engenremap-lofihouse.html"
+    }
   ]
 }

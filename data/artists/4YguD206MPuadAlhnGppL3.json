@@ -15,9 +15,44 @@
   },
   "elementId": "item17",
   "href": "https://everynoise.com/artistprofile.html?id=4YguD206MPuadAlhnGppL3",
-  "id": "4YguD206MPuadAlhnGppL3",
+  "spotifyId": "4YguD206MPuadAlhnGppL3",
+  "itunesId": 1050731300,
   "genres": [
-    "steampunk",
-    "atlantametal"
+    {
+      "genreName": "steampunk",
+      "positioning": {
+        "top": 9999,
+        "left": 588
+      },
+      "style": {
+        "color": "#987f2c",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/12df8c2d5ccc32d11054d353547c1d019c60c6d3",
+        "title": "e.g. Vernian Process \"Something Wicked (That Way Went)\"",
+        "trackId": "54gnNFYCatf3daWXCeSFvC"
+      },
+      "elementId": "item1845",
+      "href": "https://everynoise.com/engenremap-steampunk.html"
+    },
+    {
+      "genreName": "atlanta metal",
+      "positioning": {
+        "top": 5978,
+        "left": 201
+      },
+      "style": {
+        "color": "#e44f42",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8b34dc989432523386f059bda8ef6217b35ee9d2",
+        "title": "e.g. Mastodon \"Blood and Thunder\"",
+        "trackId": "3jagGO7eHHuaD53ibehkux"
+      },
+      "elementId": "item2194",
+      "href": "https://everynoise.com/engenremap-atlantametal.html"
+    }
   ]
 }

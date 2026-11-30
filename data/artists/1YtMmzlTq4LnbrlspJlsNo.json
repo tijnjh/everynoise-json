@@ -15,9 +15,44 @@
   },
   "elementId": "item83",
   "href": "https://everynoise.com/artistprofile.html?id=1YtMmzlTq4LnbrlspJlsNo",
-  "id": "1YtMmzlTq4LnbrlspJlsNo",
+  "spotifyId": "1YtMmzlTq4LnbrlspJlsNo",
+  "itunesId": null,
   "genres": [
-    "pianorock",
-    "neonpoppunk"
+    {
+      "genreName": "piano rock",
+      "positioning": {
+        "top": 12549,
+        "left": 588
+      },
+      "style": {
+        "color": "#9a820c",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/12219c6fd17e96b5196e2ec083d825ee8d13b8e3",
+        "title": "e.g. Jack's Mannequin \"Dark Blue - 2015 Remastered\"",
+        "trackId": "3tZwKujD64Ad6vlDVxZOrg"
+      },
+      "elementId": "item139",
+      "href": "https://everynoise.com/engenremap-pianorock.html"
+    },
+    {
+      "genreName": "neon pop punk",
+      "positioning": {
+        "top": 4483,
+        "left": 344
+      },
+      "style": {
+        "color": "#cb6f06",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6e23fcc4affb471e1a2077e1b23cc7ff240c0060",
+        "title": "e.g. Every Avenue \"Tell Me I'm A Wreck\"",
+        "trackId": "203zTFd1zbfG0fiOG9OREv"
+      },
+      "elementId": "item252",
+      "href": "https://everynoise.com/engenremap-neonpoppunk.html"
+    }
   ]
 }

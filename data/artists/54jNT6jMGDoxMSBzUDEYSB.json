@@ -15,9 +15,44 @@
   },
   "elementId": "item14",
   "href": "https://everynoise.com/artistprofile.html?id=54jNT6jMGDoxMSBzUDEYSB",
-  "id": "54jNT6jMGDoxMSBzUDEYSB",
+  "spotifyId": "54jNT6jMGDoxMSBzUDEYSB",
+  "itunesId": null,
   "genres": [
-    "instrumentalbluegrass",
-    "oldtimefiddle"
+    {
+      "genreName": "instrumental bluegrass",
+      "positioning": {
+        "top": 15009,
+        "left": 793
+      },
+      "style": {
+        "color": "#759a6f",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/89d9205616e27e4bdb9ddad9b395819ae7a4d71d",
+        "title": "e.g. Adam Steffey \"Durang's Hornpipe\"",
+        "trackId": "3641YZnq3rVsdJB4DPXDpt"
+      },
+      "elementId": "item2499",
+      "href": "https://everynoise.com/engenremap-instrumentalbluegrass.html"
+    },
+    {
+      "genreName": "old-time fiddle",
+      "positioning": {
+        "top": 16349,
+        "left": 708
+      },
+      "style": {
+        "color": "#70a15b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/aaefe9826e6af840594136527768f5cbf7cab6ea",
+        "title": "e.g. Rhys Jones, Jeff Miller And Jim Nelson \"Possum On A Rail\"",
+        "trackId": "3d6nIsqIYrUMLvC3UqphIU"
+      },
+      "elementId": "item5004",
+      "href": "https://everynoise.com/engenremap-oldtimefiddle.html"
+    }
   ]
 }

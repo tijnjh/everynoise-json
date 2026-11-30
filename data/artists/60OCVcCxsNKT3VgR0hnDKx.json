@@ -15,9 +15,44 @@
   },
   "elementId": "item77",
   "href": "https://everynoise.com/artistprofile.html?id=60OCVcCxsNKT3VgR0hnDKx",
-  "id": "60OCVcCxsNKT3VgR0hnDKx",
+  "spotifyId": "60OCVcCxsNKT3VgR0hnDKx",
+  "itunesId": 1105199004,
   "genres": [
-    "techhouse",
-    "ghouse"
+    {
+      "genreName": "tech house",
+      "positioning": {
+        "top": 555,
+        "left": 1347
+      },
+      "style": {
+        "color": "#d47b9b",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0113b58da8f8013fcf266f86819c2ac73e9b17be",
+        "title": "e.g. Deeper Purpose \"Up N' Down (feat. JmNPR)\"",
+        "trackId": "0XT1NN2f0Zb3vjW4Z46Bmi"
+      },
+      "elementId": "item408",
+      "href": "https://everynoise.com/engenremap-techhouse.html"
+    },
+    {
+      "genreName": "g-house",
+      "positioning": {
+        "top": 2740,
+        "left": 1060
+      },
+      "style": {
+        "color": "#b68b3b",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d52b6a750387f6b18a8a3e375135d9ca748ccdcb",
+        "title": "e.g. Payin' Top Dolla \"Add It Up\"",
+        "trackId": "6CIQtjbzvexXy7y7lf6JkI"
+      },
+      "elementId": "item1082",
+      "href": "https://everynoise.com/engenremap-ghouse.html"
+    }
   ]
 }

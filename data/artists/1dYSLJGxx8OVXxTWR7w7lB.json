@@ -15,9 +15,44 @@
   },
   "elementId": "item49",
   "href": "https://everynoise.com/artistprofile.html?id=1dYSLJGxx8OVXxTWR7w7lB",
-  "id": "1dYSLJGxx8OVXxTWR7w7lB",
+  "spotifyId": "1dYSLJGxx8OVXxTWR7w7lB",
+  "itunesId": 79436508,
   "genres": [
-    "piratenmuziek",
-    "ostschlager"
+    {
+      "genreName": "piratenmuziek",
+      "positioning": {
+        "top": 9495,
+        "left": 748
+      },
+      "style": {
+        "color": "#9a860a",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c8ee845f8f2ea95e49000de6bc97fa8b5843c7d4",
+        "title": "e.g. Jenny \"Als de Dag Begint\"",
+        "trackId": "089wWZhswXIMKc4bDvCP9D"
+      },
+      "elementId": "item2560",
+      "href": "https://everynoise.com/engenremap-piratenmuziek.html"
+    },
+    {
+      "genreName": "ostschlager",
+      "positioning": {
+        "top": 14860,
+        "left": 609
+      },
+      "style": {
+        "color": "#818d04",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b97a834ddb781251623c5c11cb058afc28c98b3a",
+        "title": "e.g. Andreas Holm \"Morgenrot - Abendrot\"",
+        "trackId": "62DntWgXDbB1fFBOqnSJg1"
+      },
+      "elementId": "item4806",
+      "href": "https://everynoise.com/engenremap-ostschlager.html"
+    }
   ]
 }

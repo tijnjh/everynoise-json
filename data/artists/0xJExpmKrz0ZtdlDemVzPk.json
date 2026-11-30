@@ -15,9 +15,44 @@
   },
   "elementId": "item90",
   "href": "https://everynoise.com/artistprofile.html?id=0xJExpmKrz0ZtdlDemVzPk",
-  "id": "0xJExpmKrz0ZtdlDemVzPk",
+  "spotifyId": "0xJExpmKrz0ZtdlDemVzPk",
+  "itunesId": null,
   "genres": [
-    "latinjazz",
-    "jazzflute"
+    {
+      "genreName": "latin jazz",
+      "positioning": {
+        "top": 17291,
+        "left": 965
+      },
+      "style": {
+        "color": "#808653",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b4d9f5d1a0a6dbe73696a62738b9d4f8ca8d2f7c",
+        "title": "e.g. Charlie Palmieri \"La Hija De Lola\"",
+        "trackId": "5xS8g8E2mPuIjCbxQj2Yx4"
+      },
+      "elementId": "item1145",
+      "href": "https://everynoise.com/engenremap-latinjazz.html"
+    },
+    {
+      "genreName": "jazz flute",
+      "positioning": {
+        "top": 17780,
+        "left": 939
+      },
+      "style": {
+        "color": "#599659",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7e933299a5162082cc881382cb3609230ec1cac8",
+        "title": "e.g. Herbie Mann \"Comin' Home Baby\"",
+        "trackId": "6OH7UCFY7SEJxxQkaYfAv8"
+      },
+      "elementId": "item4762",
+      "href": "https://everynoise.com/engenremap-jazzflute.html"
+    }
   ]
 }

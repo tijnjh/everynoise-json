@@ -15,9 +15,44 @@
   },
   "elementId": "item36",
   "href": "https://everynoise.com/artistprofile.html?id=0UHy12S8f94Sa0jc4dd6Jz",
-  "id": "0UHy12S8f94Sa0jc4dd6Jz",
+  "spotifyId": "0UHy12S8f94Sa0jc4dd6Jz",
+  "itunesId": null,
   "genres": [
-    "laiko",
-    "classicgreekrock"
+    {
+      "genreName": "laiko",
+      "positioning": {
+        "top": 12400,
+        "left": 772
+      },
+      "style": {
+        "color": "#948c04",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1fd1c8de8c08a8c90fdb4d908e17887a643ed8a5",
+        "title": "e.g. Peggy Zina \"Ime Kala\"",
+        "trackId": "3xXKrYAUTDFvI1wbqXpBAD"
+      },
+      "elementId": "item702",
+      "href": "https://everynoise.com/engenremap-laiko.html"
+    },
+    {
+      "genreName": "classic greek rock",
+      "positioning": {
+        "top": 11710,
+        "left": 633
+      },
+      "style": {
+        "color": "#898a10",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/30c214cb01bd5006c2b241fda662aefd9d0e3b49",
+        "title": "e.g. Lakis Papadopoulos \"Ta Isiha Vradia - Live\"",
+        "trackId": "3Pg5vjXhk1Q1hwirpc9paB"
+      },
+      "elementId": "item2808",
+      "href": "https://everynoise.com/engenremap-classicgreekrock.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item105",
   "href": "https://everynoise.com/artistprofile.html?id=6HU9iwTohez3raWWSePDaK",
-  "id": "6HU9iwTohez3raWWSePDaK",
+  "spotifyId": "6HU9iwTohez3raWWSePDaK",
+  "itunesId": null,
   "genres": [
-    "tzadik",
-    "hammereddulcimer"
+    {
+      "genreName": "tzadik",
+      "positioning": {
+        "top": 18060,
+        "left": 521
+      },
+      "style": {
+        "color": "#4b8c84",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/506079c98361ec599da5216d6a77bc98a65826da",
+        "title": "e.g. Morton Feldman \"Rothko Chapel 5\"",
+        "trackId": "3ci95cJaK7fYZN3o9YBTXf"
+      },
+      "elementId": "item4387",
+      "href": "https://everynoise.com/engenremap-tzadik.html"
+    },
+    {
+      "genreName": "hammered dulcimer",
+      "positioning": {
+        "top": 15663,
+        "left": 683
+      },
+      "style": {
+        "color": "#60a4a0",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bf2044545136ea182fe77b2a4d8bd1381f18223a",
+        "title": "e.g. Maggie Sansone \"Bressay Lullaby/Don Oiche\"",
+        "trackId": "0CRfeOLeXkctY5OfhzbXHC"
+      },
+      "elementId": "item5026",
+      "href": "https://everynoise.com/engenremap-hammereddulcimer.html"
+    }
   ]
 }

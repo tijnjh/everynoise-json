@@ -15,9 +15,44 @@
   },
   "elementId": "item53",
   "href": "https://everynoise.com/artistprofile.html?id=2Dnl3zSlmEnQKW5bsqfROS",
-  "id": "2Dnl3zSlmEnQKW5bsqfROS",
+  "spotifyId": "2Dnl3zSlmEnQKW5bsqfROS",
+  "itunesId": null,
   "genres": [
-    "rapnapoletano",
-    "rbitaliano"
+    {
+      "genreName": "rap napoletano",
+      "positioning": {
+        "top": 8322,
+        "left": 925
+      },
+      "style": {
+        "color": "#a88613",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/98af7b9b0eacb46aabf67fbd2daaca3e9a168b59",
+        "title": "e.g. Ntò \"Pe t'avè\"",
+        "trackId": "2bRXm4AA0GbbDXlo5SuSNW"
+      },
+      "elementId": "item462",
+      "href": "https://everynoise.com/engenremap-rapnapoletano.html"
+    },
+    {
+      "genreName": "r&b italiano",
+      "positioning": {
+        "top": 8564,
+        "left": 828
+      },
+      "style": {
+        "color": "#9c8e0c",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b3405cce6d5f7adc52e271eed33b6d836cb2bd84",
+        "title": "e.g. IRBIS 37 \"Bacio\"",
+        "trackId": "3zdVa9wy2Cq4dNUwQkSNne"
+      },
+      "elementId": "item2095",
+      "href": "https://everynoise.com/engenremap-rbitaliano.html"
+    }
   ]
 }

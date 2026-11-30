@@ -15,9 +15,44 @@
   },
   "elementId": "item8",
   "href": "https://everynoise.com/artistprofile.html?id=2LegXHizJmJBkySjODVanw",
-  "id": "2LegXHizJmJBkySjODVanw",
+  "spotifyId": "2LegXHizJmJBkySjODVanw",
+  "itunesId": null,
   "genres": [
-    "icelandictraditional",
-    "icelandicchoir"
+    {
+      "genreName": "icelandic traditional",
+      "positioning": {
+        "top": 18159,
+        "left": 549
+      },
+      "style": {
+        "color": "#3f9f33",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/dcc2c50e3b7c48652c48683e84c0fb8967d9ccc4",
+        "title": "e.g. Þrjú á palli \"Syngjandi hér, syngjandi þar\"",
+        "trackId": "2Emp8Y8q9eXB0a5vXHz8n7"
+      },
+      "elementId": "item5450",
+      "href": "https://everynoise.com/engenremap-icelandictraditional.html"
+    },
+    {
+      "genreName": "icelandic choir",
+      "positioning": {
+        "top": 20281,
+        "left": 264
+      },
+      "style": {
+        "color": "#36981b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c18e2d9fbae31e1c4df86fc54c8f9391534d27e4",
+        "title": "e.g. Karlakór Reykjavíkur \"Undir Dalanna sól\"",
+        "trackId": "5hmAuY5JF2q1t48JUiWSa0"
+      },
+      "elementId": "item5959",
+      "href": "https://everynoise.com/engenremap-icelandicchoir.html"
+    }
   ]
 }

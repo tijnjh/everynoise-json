@@ -15,9 +15,44 @@
   },
   "elementId": "item12",
   "href": "https://everynoise.com/artistprofile.html?id=4absIsYhSblDmCxEIGmEan",
-  "id": "4absIsYhSblDmCxEIGmEan",
+  "spotifyId": "4absIsYhSblDmCxEIGmEan",
+  "itunesId": null,
   "genres": [
-    "southafricanchoral",
-    "zcc"
+    {
+      "genreName": "south african choral",
+      "positioning": {
+        "top": 16978,
+        "left": 670
+      },
+      "style": {
+        "color": "#688704",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/876f63f523785d9613fc6be7d235140e9162eaab",
+        "title": "e.g. Soweto Gospel Choir \"Shosholoza\"",
+        "trackId": "3adLkKm3qlM85mzQMdOoyB"
+      },
+      "elementId": "item3218",
+      "href": "https://everynoise.com/engenremap-southafricanchoral.html"
+    },
+    {
+      "genreName": "zcc",
+      "positioning": {
+        "top": 14537,
+        "left": 535
+      },
+      "style": {
+        "color": "#848d05",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d4c933945acebbf010312eb37503e05048ea9877",
+        "title": "e.g. Masogana A Khotso featuring Kenny \"Eloi-Eloi Lamasabathani\"",
+        "trackId": "53nrSSliD3lDsvB6B3hMzO"
+      },
+      "elementId": "item3544",
+      "href": "https://everynoise.com/engenremap-zcc.html"
+    }
   ]
 }

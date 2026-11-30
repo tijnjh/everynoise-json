@@ -15,10 +15,62 @@
   },
   "elementId": "item44",
   "href": "https://everynoise.com/artistprofile.html?id=5zhn89Em2jWUUWdpcLO3YL",
-  "id": "5zhn89Em2jWUUWdpcLO3YL",
+  "spotifyId": "5zhn89Em2jWUUWdpcLO3YL",
+  "itunesId": null,
   "genres": [
-    "britpop",
-    "scottishrock",
-    "brightonindie"
+    {
+      "genreName": "britpop",
+      "positioning": {
+        "top": 6827,
+        "left": 374
+      },
+      "style": {
+        "color": "#b97620",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/965410f1ef2fedb9474077ae8c6f4de167493863",
+        "title": "e.g. The Bluetones \"Slight Return\"",
+        "trackId": "3SyPTIK2xO4UhlpmKPsnK6"
+      },
+      "elementId": "item288",
+      "href": "https://everynoise.com/engenremap-britpop.html"
+    },
+    {
+      "genreName": "scottish rock",
+      "positioning": {
+        "top": 7878,
+        "left": 406
+      },
+      "style": {
+        "color": "#ae7a25",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4c4e9445462a39692536aa21df72daef1d0a71d4",
+        "title": "e.g. Frightened Rabbit \"The Woodpile\"",
+        "trackId": "5Zt5q2j5OEdcR3HtwxivZQ"
+      },
+      "elementId": "item711",
+      "href": "https://everynoise.com/engenremap-scottishrock.html"
+    },
+    {
+      "genreName": "brighton indie",
+      "positioning": {
+        "top": 8137,
+        "left": 454
+      },
+      "style": {
+        "color": "#aa7d34",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0ba10cdcb1c731e63c21bae107d3e31c0e61169d",
+        "title": "e.g. Tigercub \"Play My Favourite Song\"",
+        "trackId": "4fNlUk5SjD5bltAlOZDCSC"
+      },
+      "elementId": "item937",
+      "href": "https://everynoise.com/engenremap-brightonindie.html"
+    }
   ]
 }

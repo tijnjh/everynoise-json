@@ -15,9 +15,44 @@
   },
   "elementId": "item17",
   "href": "https://everynoise.com/artistprofile.html?id=6lKPQEUCOZnjA1pQ96bcvW",
-  "id": "6lKPQEUCOZnjA1pQ96bcvW",
+  "spotifyId": "6lKPQEUCOZnjA1pQ96bcvW",
+  "itunesId": null,
   "genres": [
-    "polyphony",
-    "armenianfolk"
+    {
+      "genreName": "polyphony",
+      "positioning": {
+        "top": 19825,
+        "left": 258
+      },
+      "style": {
+        "color": "#3d9f12",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/960dc5bac6dae8387ca80850f333919c60a1e3aa",
+        "title": "e.g. Voci di a Gravona \"Sucietà\"",
+        "trackId": "6Bbdmt1zcZb1yDNW455cht"
+      },
+      "elementId": "item3789",
+      "href": "https://everynoise.com/engenremap-polyphony.html"
+    },
+    {
+      "genreName": "armenian folk",
+      "positioning": {
+        "top": 14624,
+        "left": 542
+      },
+      "style": {
+        "color": "#759150",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/38cfef4d6445f28fcf81686bb6391b9c9848457f",
+        "title": "e.g. Element Band \"Soltane Ghalbha\"",
+        "trackId": "1hKzTEVtLWjwOqXSibElng"
+      },
+      "elementId": "item4038",
+      "href": "https://everynoise.com/engenremap-armenianfolk.html"
+    }
   ]
 }

@@ -15,10 +15,62 @@
   },
   "elementId": "item24",
   "href": "https://everynoise.com/artistprofile.html?id=74IIqlVQQmvf04EHOI6yKh",
-  "id": "74IIqlVQQmvf04EHOI6yKh",
+  "spotifyId": "74IIqlVQQmvf04EHOI6yKh",
+  "itunesId": null,
   "genres": [
-    "comic",
-    "comicmetal",
-    "jazzcover"
+    {
+      "genreName": "comic",
+      "positioning": {
+        "top": 14502,
+        "left": 961
+      },
+      "style": {
+        "color": "#84790c",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/357692e8a1f439a69e3ed2ed87b451ba8cf39a15",
+        "title": "e.g. \"Weird Al\" Yankovic \"Amish Paradise (Parody of \"Gangsta's Paradise\" by Coolio)\"",
+        "trackId": "5r96TaQquRrlo3Ym3ZlSL2"
+      },
+      "elementId": "item624",
+      "href": "https://everynoise.com/engenremap-comic.html"
+    },
+    {
+      "genreName": "comic metal",
+      "positioning": {
+        "top": 5951,
+        "left": 435
+      },
+      "style": {
+        "color": "#cf5e20",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/36db9dc87c5ae52f91425406b6408650c8ea2fb7",
+        "title": "e.g. Alestorm \"Drink\"",
+        "trackId": "732EU1uX5FJmF9sG2AOfNq"
+      },
+      "elementId": "item941",
+      "href": "https://everynoise.com/engenremap-comicmetal.html"
+    },
+    {
+      "genreName": "jazz cover",
+      "positioning": {
+        "top": 13700,
+        "left": 858
+      },
+      "style": {
+        "color": "#60a10c",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4181ab792c6c8b4655b52f9109b7cfe9c38e430d",
+        "title": "e.g. George White Group \"I Love You\"",
+        "trackId": "1VYvWpbuOfXKSm4jpuJblj"
+      },
+      "elementId": "item1017",
+      "href": "https://everynoise.com/engenremap-jazzcover.html"
+    }
   ]
 }

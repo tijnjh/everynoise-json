@@ -15,9 +15,44 @@
   },
   "elementId": "item24",
   "href": "https://everynoise.com/artistprofile.html?id=5ofNbaAPdR7uI0W1MctUod",
-  "id": "5ofNbaAPdR7uI0W1MctUod",
+  "spotifyId": "5ofNbaAPdR7uI0W1MctUod",
+  "itunesId": 1109072072,
   "genres": [
-    "peruvianmetal",
-    "folkmetallatinoamericano"
+    {
+      "genreName": "peruvian metal",
+      "positioning": {
+        "top": 7866,
+        "left": 229
+      },
+      "style": {
+        "color": "#d35e54",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fdd89379e92bbf3284f03aa9cb57e0d2bba9edb3",
+        "title": "e.g. M.A.S.A.C.R.E \"El Hechicero\"",
+        "trackId": "2FFETGeFXF0yyRI1VaxgiC"
+      },
+      "elementId": "item5220",
+      "href": "https://everynoise.com/engenremap-peruvianmetal.html"
+    },
+    {
+      "genreName": "folk metal latinoamericano",
+      "positioning": {
+        "top": 8776,
+        "left": 242
+      },
+      "style": {
+        "color": "#ce6734",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c44004e8752188db56b664035f317e669cc67bad",
+        "title": "e.g. Cemican \"Itlach In Mictlantecuhtli\"",
+        "trackId": "34GRaNwJWPza6cDVimRI4F"
+      },
+      "elementId": "item5242",
+      "href": "https://everynoise.com/engenremap-folkmetallatinoamericano.html"
+    }
   ]
 }

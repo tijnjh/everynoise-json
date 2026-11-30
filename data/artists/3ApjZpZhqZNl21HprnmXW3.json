@@ -15,9 +15,44 @@
   },
   "elementId": "item21",
   "href": "https://everynoise.com/artistprofile.html?id=3ApjZpZhqZNl21HprnmXW3",
-  "id": "3ApjZpZhqZNl21HprnmXW3",
+  "spotifyId": "3ApjZpZhqZNl21HprnmXW3",
+  "itunesId": 18311767,
   "genres": [
-    "tzadik",
-    "swissjazz"
+    {
+      "genreName": "tzadik",
+      "positioning": {
+        "top": 18060,
+        "left": 521
+      },
+      "style": {
+        "color": "#4b8c84",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/506079c98361ec599da5216d6a77bc98a65826da",
+        "title": "e.g. Morton Feldman \"Rothko Chapel 5\"",
+        "trackId": "3ci95cJaK7fYZN3o9YBTXf"
+      },
+      "elementId": "item4387",
+      "href": "https://everynoise.com/engenremap-tzadik.html"
+    },
+    {
+      "genreName": "swiss jazz",
+      "positioning": {
+        "top": 16777,
+        "left": 815
+      },
+      "style": {
+        "color": "#5d8c92",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b26de951e3e2edbf798b62c2636aea48bd481c66",
+        "title": "e.g. Erik Truffaz \"In Heaven\"",
+        "trackId": "3YjDLKrBH1u30LCnT2l1gt"
+      },
+      "elementId": "item4930",
+      "href": "https://everynoise.com/engenremap-swissjazz.html"
+    }
   ]
 }

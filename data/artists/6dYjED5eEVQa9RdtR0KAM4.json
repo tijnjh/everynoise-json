@@ -15,10 +15,62 @@
   },
   "elementId": "item13",
   "href": "https://everynoise.com/artistprofile.html?id=6dYjED5eEVQa9RdtR0KAM4",
-  "id": "6dYjED5eEVQa9RdtR0KAM4",
+  "spotifyId": "6dYjED5eEVQa9RdtR0KAM4",
+  "itunesId": 79503894,
   "genres": [
-    "oldwest",
-    "boogiewoogie",
-    "honkytonkpiano"
+    {
+      "genreName": "old west",
+      "positioning": {
+        "top": 14699,
+        "left": 887
+      },
+      "style": {
+        "color": "#8192c1",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4594e02056fb59c5c7e01cfb7033012b3d67f4c2",
+        "title": "e.g. Franky ‘Fastfingers’ Flint \"The Homestead\"",
+        "trackId": "1QN2dn7vtpMtI5NY09Ddop"
+      },
+      "elementId": "item2953",
+      "href": "https://everynoise.com/engenremap-oldwest.html"
+    },
+    {
+      "genreName": "boogie-woogie",
+      "positioning": {
+        "top": 18352,
+        "left": 1007
+      },
+      "style": {
+        "color": "#6a8b88",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f86c5a8a492a3c7d61016a3b540746fafc7e63f0",
+        "title": "e.g. Albert Ammons \"Boogie Woogie Prayer\"",
+        "trackId": "5DETB3BsCmTaxsdU2xSYEx"
+      },
+      "elementId": "item4112",
+      "href": "https://everynoise.com/engenremap-boogiewoogie.html"
+    },
+    {
+      "genreName": "honky-tonk piano",
+      "positioning": {
+        "top": 15336,
+        "left": 963
+      },
+      "style": {
+        "color": "#8090ab",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c15d503c668280f553fff66afa03becf8302e376",
+        "title": "e.g. Crazy Otto \"Glad rag doll\"",
+        "trackId": "54aEL9QbDvJk9Hd7A1XDK5"
+      },
+      "elementId": "item4905",
+      "href": "https://everynoise.com/engenremap-honkytonkpiano.html"
+    }
   ]
 }

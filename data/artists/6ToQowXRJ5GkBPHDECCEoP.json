@@ -15,9 +15,44 @@
   },
   "elementId": "item47",
   "href": "https://everynoise.com/artistprofile.html?id=6ToQowXRJ5GkBPHDECCEoP",
-  "id": "6ToQowXRJ5GkBPHDECCEoP",
+  "spotifyId": "6ToQowXRJ5GkBPHDECCEoP",
+  "itunesId": null,
   "genres": [
-    "kenyanrb",
-    "southafricanrb"
+    {
+      "genreName": "kenyan r&b",
+      "positioning": {
+        "top": 9213,
+        "left": 967
+      },
+      "style": {
+        "color": "#8e960a",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/00cfdf295a2542e5c6651be3e9968f33fec0dc54",
+        "title": "e.g. SERRO \"Aheri\"",
+        "trackId": "5vEmN5ml5878eDF1vJI1Uc"
+      },
+      "elementId": "item2488",
+      "href": "https://everynoise.com/engenremap-kenyanrb.html"
+    },
+    {
+      "genreName": "south african r&b",
+      "positioning": {
+        "top": 11029,
+        "left": 933
+      },
+      "style": {
+        "color": "#769d0d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/02d4368c7c8bacedc9f56b1f937b2a0bb9352877",
+        "title": "e.g. Joda Kgosi \"Lunatic\"",
+        "trackId": "4Q9X488zEhbNmJU4VkIJbx"
+      },
+      "elementId": "item4170",
+      "href": "https://everynoise.com/engenremap-southafricanrb.html"
+    }
   ]
 }

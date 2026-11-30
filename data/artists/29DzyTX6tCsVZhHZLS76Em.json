@@ -15,9 +15,44 @@
   },
   "elementId": "item115",
   "href": "https://everynoise.com/artistprofile.html?id=29DzyTX6tCsVZhHZLS76Em",
-  "id": "29DzyTX6tCsVZhHZLS76Em",
+  "spotifyId": "29DzyTX6tCsVZhHZLS76Em",
+  "itunesId": null,
   "genres": [
-    "classicalera",
-    "anglicanliturgy"
+    {
+      "genreName": "classical era",
+      "positioning": {
+        "top": 21693,
+        "left": 462
+      },
+      "style": {
+        "color": "#21a397",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/74ff1fa6b1b239b2207fdd3f5cf8a42e10dcd74e",
+        "title": "e.g. Christian Cannabich \"Symphony No. 51 in D Major: I. Allegro\"",
+        "trackId": "5mbRGo2Ur7SKGlzHp7t8Db"
+      },
+      "elementId": "item542",
+      "href": "https://everynoise.com/engenremap-classicalera.html"
+    },
+    {
+      "genreName": "anglican liturgy",
+      "positioning": {
+        "top": 21767,
+        "left": 136
+      },
+      "style": {
+        "color": "#1da16d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bb965c9b62e021a9544c830a287d504b05cf64fe",
+        "title": "e.g. Edward Bairstow \"Let all mortal flesh keep silence\"",
+        "trackId": "4v5wcScHBySf8cxmlfuxjC"
+      },
+      "elementId": "item3517",
+      "href": "https://everynoise.com/engenremap-anglicanliturgy.html"
+    }
   ]
 }

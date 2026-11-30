@@ -15,9 +15,44 @@
   },
   "elementId": "item8",
   "href": "https://everynoise.com/artistprofile.html?id=2z5PPOztYLholwAHp3teQq",
-  "id": "2z5PPOztYLholwAHp3teQq",
+  "spotifyId": "2z5PPOztYLholwAHp3teQq",
+  "itunesId": null,
   "genres": [
-    "chinesemetal",
-    "macaupop"
+    {
+      "genreName": "chinese metal",
+      "positioning": {
+        "top": 5063,
+        "left": 287
+      },
+      "style": {
+        "color": "#c8695c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/38a3538a05ec8f832f9aadf25b9ba69bff7883cf",
+        "title": "e.g. 雪沉乐队 \"乌木\"",
+        "trackId": "6JzcLZCj5TVmRgTKWZwY4l"
+      },
+      "elementId": "item5416",
+      "href": "https://everynoise.com/engenremap-chinesemetal.html"
+    },
+    {
+      "genreName": "macau pop",
+      "positioning": {
+        "top": 8861,
+        "left": 544
+      },
+      "style": {
+        "color": "#938c10",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6ef42d82606173a623645f635600a59a8b9aa0d0",
+        "title": "e.g. 劉藴晴 Rachel \"青春快門 (日出版)\"",
+        "trackId": "0iJhV3pBll9AWg8JNZ7ZCu"
+      },
+      "elementId": "item5852",
+      "href": "https://everynoise.com/engenremap-macaupop.html"
+    }
   ]
 }

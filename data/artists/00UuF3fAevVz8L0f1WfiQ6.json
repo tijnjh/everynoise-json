@@ -15,10 +15,62 @@
   },
   "elementId": "item100",
   "href": "https://everynoise.com/artistprofile.html?id=00UuF3fAevVz8L0f1WfiQ6",
-  "id": "00UuF3fAevVz8L0f1WfiQ6",
+  "spotifyId": "00UuF3fAevVz8L0f1WfiQ6",
+  "itunesId": 1389129,
   "genres": [
-    "traditionalblues",
-    "countryblues",
-    "memphisblues"
+    {
+      "genreName": "traditional blues",
+      "positioning": {
+        "top": 18815,
+        "left": 1032
+      },
+      "style": {
+        "color": "#628823",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1ef7d8ce578d449dd20f111e5cbd1c82cb93aaaa",
+        "title": "e.g. Blind Lemon Jefferson \"Match Box Blues\"",
+        "trackId": "1c676ThK6tHWNmCZw4yWGN"
+      },
+      "elementId": "item933",
+      "href": "https://everynoise.com/engenremap-traditionalblues.html"
+    },
+    {
+      "genreName": "country blues",
+      "positioning": {
+        "top": 20193,
+        "left": 1092
+      },
+      "style": {
+        "color": "#4d9226",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/515b6e0a268fa4ee926cfaae1190f4a80e6a1910",
+        "title": "e.g. Mance Lipscomb \"Sugar Babe\"",
+        "trackId": "4Er5rZBXn4DHdSRpnyLgRb"
+      },
+      "elementId": "item2066",
+      "href": "https://everynoise.com/engenremap-countryblues.html"
+    },
+    {
+      "genreName": "memphis blues",
+      "positioning": {
+        "top": 18177,
+        "left": 1023
+      },
+      "style": {
+        "color": "#6c821d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/dfa4feaac048e4cf4ae62ac928959ad1d785f941",
+        "title": "e.g. Sleepy John Estes \"Little Laura Blues\"",
+        "trackId": "5oh9VZzYQcr1DW5cAOFZjV"
+      },
+      "elementId": "item2426",
+      "href": "https://everynoise.com/engenremap-memphisblues.html"
+    }
   ]
 }

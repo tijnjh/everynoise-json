@@ -15,9 +15,44 @@
   },
   "elementId": "item75",
   "href": "https://everynoise.com/artistprofile.html?id=4UBYxIqcHfPV9hpkCQgBIx",
-  "id": "4UBYxIqcHfPV9hpkCQgBIx",
+  "spotifyId": "4UBYxIqcHfPV9hpkCQgBIx",
+  "itunesId": null,
   "genres": [
-    "bostonmetal",
-    "postdoommetal"
+    {
+      "genreName": "boston metal",
+      "positioning": {
+        "top": 9303,
+        "left": 167
+      },
+      "style": {
+        "color": "#d75057",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a723deb644338717f2180129e45e3382c1131676",
+        "title": "e.g. Killswitch Engage \"My Curse\"",
+        "trackId": "6zKF4293k44ItKWJJgrhXv"
+      },
+      "elementId": "item2205",
+      "href": "https://everynoise.com/engenremap-bostonmetal.html"
+    },
+    {
+      "genreName": "post-doom metal",
+      "positioning": {
+        "top": 11490,
+        "left": 127
+      },
+      "style": {
+        "color": "#c35993",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3621f441cbb5058373fb3a7d9614632f85d67eae",
+        "title": "e.g. Sumac \"Image of Control (II)\"",
+        "trackId": "309iQkCKxZMYsaHajSuah9"
+      },
+      "elementId": "item2919",
+      "href": "https://everynoise.com/engenremap-postdoommetal.html"
+    }
   ]
 }

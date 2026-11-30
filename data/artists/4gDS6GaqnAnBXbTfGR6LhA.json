@@ -15,12 +15,98 @@
   },
   "elementId": "item148",
   "href": "https://everynoise.com/artistprofile.html?id=4gDS6GaqnAnBXbTfGR6LhA",
-  "id": "4gDS6GaqnAnBXbTfGR6LhA",
+  "spotifyId": "4gDS6GaqnAnBXbTfGR6LhA",
+  "itunesId": null,
   "genres": [
-    "progressiverock",
-    "symphonicrock",
-    "progressivemetal",
-    "phillyindie",
-    "neoprogressive"
+    {
+      "genreName": "progressive rock",
+      "positioning": {
+        "top": 12672,
+        "left": 412
+      },
+      "style": {
+        "color": "#947e3a",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/057d5caf3148d48d357f5cce33f1e01cf1de2a0a",
+        "title": "e.g. Steve Hackett \"Spectral Mornings - Remastered 2005\"",
+        "trackId": "45c7mjTXPfjuaB1QoZfRbx"
+      },
+      "elementId": "item247",
+      "href": "https://everynoise.com/engenremap-progressiverock.html"
+    },
+    {
+      "genreName": "symphonic rock",
+      "positioning": {
+        "top": 12884,
+        "left": 435
+      },
+      "style": {
+        "color": "#8d8036",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6edfb135549e2fc92671e8c8a4dd365155fa06ad",
+        "title": "e.g. Emerson, Lake & Palmer \"Lucky Man\"",
+        "trackId": "4hToeA1JqbZYM6sONocroe"
+      },
+      "elementId": "item319",
+      "href": "https://everynoise.com/engenremap-symphonicrock.html"
+    },
+    {
+      "genreName": "progressive metal",
+      "positioning": {
+        "top": 7878,
+        "left": 247
+      },
+      "style": {
+        "color": "#b67433",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/406f6564097438e1b5a6a54760ba4e3c0e97da72",
+        "title": "e.g. Pain of Salvation \"Undertow\"",
+        "trackId": "3ihYW3baWXEULD5ecp5ggn"
+      },
+      "elementId": "item605",
+      "href": "https://everynoise.com/engenremap-progressivemetal.html"
+    },
+    {
+      "genreName": "philly indie",
+      "positioning": {
+        "top": 10097,
+        "left": 352
+      },
+      "style": {
+        "color": "#ae7936",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/81be39e822f18cac5ad3faf4cf14f0a7ad5a2c30",
+        "title": "e.g. Glocca Morra \"Ya'll Boots Hats? (Die Angry)\"",
+        "trackId": "5Ipz5x7qcYgvvaM1qgNySO"
+      },
+      "elementId": "item619",
+      "href": "https://everynoise.com/engenremap-phillyindie.html"
+    },
+    {
+      "genreName": "neo-progressive",
+      "positioning": {
+        "top": 10880,
+        "left": 300
+      },
+      "style": {
+        "color": "#93882a",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8d5a2a5519590a03d4003c9a18984f05d1ff20de",
+        "title": "e.g. Pallas \"Eyes in the Night - Arrive Alive\"",
+        "trackId": "73QEfy1UtYeHrzifPj1DIL"
+      },
+      "elementId": "item2672",
+      "href": "https://everynoise.com/engenremap-neoprogressive.html"
+    }
   ]
 }

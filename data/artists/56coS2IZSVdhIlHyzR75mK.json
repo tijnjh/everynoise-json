@@ -15,10 +15,62 @@
   },
   "elementId": "item225",
   "href": "https://everynoise.com/artistprofile.html?id=56coS2IZSVdhIlHyzR75mK",
-  "id": "56coS2IZSVdhIlHyzR75mK",
+  "spotifyId": "56coS2IZSVdhIlHyzR75mK",
+  "itunesId": null,
   "genres": [
-    "electrohouse",
-    "basshouse",
-    "canadianelectronic"
+    {
+      "genreName": "electro house",
+      "positioning": {
+        "top": 2180,
+        "left": 839
+      },
+      "style": {
+        "color": "#d07c4f",
+        "fontSize": "113%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/105556269db8065f39f5d17b348475f8bb19051b",
+        "title": "e.g. Laidback Luke \"Whistle (feat. Bertie Scott)\"",
+        "trackId": "6hEJvWfNOvTUhLuV1Or1of"
+      },
+      "elementId": "item77",
+      "href": "https://everynoise.com/engenremap-electrohouse.html"
+    },
+    {
+      "genreName": "bass house",
+      "positioning": {
+        "top": 1502,
+        "left": 1214
+      },
+      "style": {
+        "color": "#ce7b75",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/35c1ce0c71a6b5a81d093376507da8b3c429410f",
+        "title": "e.g. Bushbaby \"Woman's Touch\"",
+        "trackId": "0gCk62c74B2D5TF6cOrmBt"
+      },
+      "elementId": "item586",
+      "href": "https://everynoise.com/engenremap-basshouse.html"
+    },
+    {
+      "genreName": "canadian electronic",
+      "positioning": {
+        "top": 2177,
+        "left": 986
+      },
+      "style": {
+        "color": "#bf846d",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/16a85b6dfa325f9e56d90784fef549e3cd02d04c",
+        "title": "e.g. Zeds Dead \"One Three Nine\"",
+        "trackId": "5WsSAyixmdLYcl3FRMjZM1"
+      },
+      "elementId": "item851",
+      "href": "https://everynoise.com/engenremap-canadianelectronic.html"
+    }
   ]
 }

@@ -15,10 +15,62 @@
   },
   "elementId": "item314",
   "href": "https://everynoise.com/artistprofile.html?id=1srksAznrtVj3kxLcCYxvs",
-  "id": "1srksAznrtVj3kxLcCYxvs",
+  "spotifyId": "1srksAznrtVj3kxLcCYxvs",
+  "itunesId": 883429522,
   "genres": [
-    "norteno",
-    "texmex",
-    "musicaneoleonesa"
+    {
+      "genreName": "norteno",
+      "positioning": {
+        "top": 12859,
+        "left": 1021
+      },
+      "style": {
+        "color": "#988e03",
+        "fontSize": "122%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5de4dbcb2385cecb5cb6f73d8f85438f956ff897",
+        "title": "e.g. Los Huracanes del Norte \"El Gato De Chihuahua\"",
+        "trackId": "1PKoT3dROitNnZQch89TgT"
+      },
+      "elementId": "item23",
+      "href": "https://everynoise.com/engenremap-norteno.html"
+    },
+    {
+      "genreName": "tex-mex",
+      "positioning": {
+        "top": 9767,
+        "left": 1034
+      },
+      "style": {
+        "color": "#a79107",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8699a67e4bef977198a282e7814ddf829a88e9d5",
+        "title": "e.g. Grupo Enigma \"Antes de Irme\"",
+        "trackId": "4PIw6lregjInCNQY1M86PZ"
+      },
+      "elementId": "item1905",
+      "href": "https://everynoise.com/engenremap-texmex.html"
+    },
+    {
+      "genreName": "musica neoleonesa",
+      "positioning": {
+        "top": 12053,
+        "left": 1106
+      },
+      "style": {
+        "color": "#939004",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a100968c105f57fbfaeb8d7f9121311e331ba137",
+        "title": "e.g. Relampaguitos \"El Guiri Guiri - En Vivo\"",
+        "trackId": "5X8QVoJydTOBbjsGcWFdiX"
+      },
+      "elementId": "item1920",
+      "href": "https://everynoise.com/engenremap-musicaneoleonesa.html"
+    }
   ]
 }

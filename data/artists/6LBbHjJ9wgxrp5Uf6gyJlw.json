@@ -15,9 +15,44 @@
   },
   "elementId": "item216",
   "href": "https://everynoise.com/artistprofile.html?id=6LBbHjJ9wgxrp5Uf6gyJlw",
-  "id": "6LBbHjJ9wgxrp5Uf6gyJlw",
+  "spotifyId": "6LBbHjJ9wgxrp5Uf6gyJlw",
+  "itunesId": null,
   "genres": [
-    "baroque",
-    "italianopera"
+    {
+      "genreName": "baroque",
+      "positioning": {
+        "top": 20573,
+        "left": 394
+      },
+      "style": {
+        "color": "#2ba479",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1fdcd5a816088700d4180db1f57c68cdcbdb2a3b",
+        "title": "e.g. Giovanni Legrenzi \"Lumi, potete piangere\"",
+        "trackId": "6b68ZFSmSx94TfV3K6kDie"
+      },
+      "elementId": "item488",
+      "href": "https://everynoise.com/engenremap-baroque.html"
+    },
+    {
+      "genreName": "italian opera",
+      "positioning": {
+        "top": 22122,
+        "left": 333
+      },
+      "style": {
+        "color": "#2e972e",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e3ba7a8f01561375c2f5b440bfbac71b27397ae5",
+        "title": "e.g. Gaetano Donizetti \"L'elisir d'amore / Act II: \"Una furtiva lagrima\"\"",
+        "trackId": "7DKv6FjD4xxeT4ZmEdec9W"
+      },
+      "elementId": "item1589",
+      "href": "https://everynoise.com/engenremap-italianopera.html"
+    }
   ]
 }

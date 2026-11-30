@@ -15,9 +15,44 @@
   },
   "elementId": "item30",
   "href": "https://everynoise.com/artistprofile.html?id=1sjYzan2NJYiHEDPMVXgtD",
-  "id": "1sjYzan2NJYiHEDPMVXgtD",
+  "spotifyId": "1sjYzan2NJYiHEDPMVXgtD",
+  "itunesId": 1381397205,
   "genres": [
-    "guineanpop",
-    "rapmalien"
+    {
+      "genreName": "guinean pop",
+      "positioning": {
+        "top": 12029,
+        "left": 1021
+      },
+      "style": {
+        "color": "#b6890d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/da0e828ab6cd3e042fb0021c81ba01a9303f432a",
+        "title": "e.g. Petit Kandia \"à l'ombre des baobabs\"",
+        "trackId": "6g0qPAjmJqMeMbbq3v0WeQ"
+      },
+      "elementId": "item3427",
+      "href": "https://everynoise.com/engenremap-guineanpop.html"
+    },
+    {
+      "genreName": "rap malien",
+      "positioning": {
+        "top": 7584,
+        "left": 1175
+      },
+      "style": {
+        "color": "#b08c03",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/45b04431f872396a68df456efc5c1c438ab01e92",
+        "title": "e.g. Moms Loup \"Maman\"",
+        "trackId": "1FvCYiDYHnZvfTkWVQJR75"
+      },
+      "elementId": "item5171",
+      "href": "https://everynoise.com/engenremap-rapmalien.html"
+    }
   ]
 }

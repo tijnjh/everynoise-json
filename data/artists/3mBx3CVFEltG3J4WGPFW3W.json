@@ -15,9 +15,44 @@
   },
   "elementId": "item23",
   "href": "https://everynoise.com/artistprofile.html?id=3mBx3CVFEltG3J4WGPFW3W",
-  "id": "3mBx3CVFEltG3J4WGPFW3W",
+  "spotifyId": "3mBx3CVFEltG3J4WGPFW3W",
+  "itunesId": null,
   "genres": [
-    "bregaparaense",
-    "tecnobrega"
+    {
+      "genreName": "brega paraense",
+      "positioning": {
+        "top": 4805,
+        "left": 986
+      },
+      "style": {
+        "color": "#c28904",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3822da239a43f7625c51f2a605e86ccefbcdf1e5",
+        "title": "e.g. Banda Richter \"Sonhos e Planos\"",
+        "trackId": "2kRXBXQ3ibJGRVcI42sAIH"
+      },
+      "elementId": "item1350",
+      "href": "https://everynoise.com/engenremap-bregaparaense.html"
+    },
+    {
+      "genreName": "tecnobrega",
+      "positioning": {
+        "top": 6223,
+        "left": 881
+      },
+      "style": {
+        "color": "#c48704",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/22ed934b4f83edc17964ebf9a3011bd4d3b6877f",
+        "title": "e.g. Banda Xeiro Verde \"O Astronauta de Mármore\"",
+        "trackId": "1aBK2oYHGtOUzub9C9OaxI"
+      },
+      "elementId": "item1405",
+      "href": "https://everynoise.com/engenremap-tecnobrega.html"
+    }
   ]
 }

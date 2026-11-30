@@ -15,9 +15,44 @@
   },
   "elementId": "item24",
   "href": "https://everynoise.com/artistprofile.html?id=1Fd2Lwa5pgk9GUKufPKlU8",
-  "id": "1Fd2Lwa5pgk9GUKufPKlU8",
+  "spotifyId": "1Fd2Lwa5pgk9GUKufPKlU8",
+  "itunesId": 1484810757,
   "genres": [
-    "szanty",
-    "polishfolk"
+    {
+      "genreName": "szanty",
+      "positioning": {
+        "top": 14241,
+        "left": 786
+      },
+      "style": {
+        "color": "#808c08",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f15a7e63817e1a60cd7432485494c2292dd2ae83",
+        "title": "e.g. Brasy \"Szanta Oliwska\"",
+        "trackId": "0KHsp3sEaroOR3HxhvjpsC"
+      },
+      "elementId": "item4441",
+      "href": "https://everynoise.com/engenremap-szanty.html"
+    },
+    {
+      "genreName": "polish folk",
+      "positioning": {
+        "top": 14636,
+        "left": 596
+      },
+      "style": {
+        "color": "#74961f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2e7e6958864f58b80f68c5599056b5ad2d04e99d",
+        "title": "e.g. Kapela Maliszów \"Zielona Lipka\"",
+        "trackId": "1P1ZLkgmzrIeXEnHsKHRVG"
+      },
+      "elementId": "item4442",
+      "href": "https://everynoise.com/engenremap-polishfolk.html"
+    }
   ]
 }

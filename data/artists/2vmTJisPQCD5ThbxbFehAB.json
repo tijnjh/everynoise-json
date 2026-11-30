@@ -15,9 +15,44 @@
   },
   "elementId": "item87",
   "href": "https://everynoise.com/artistprofile.html?id=2vmTJisPQCD5ThbxbFehAB",
-  "id": "2vmTJisPQCD5ThbxbFehAB",
+  "spotifyId": "2vmTJisPQCD5ThbxbFehAB",
+  "itunesId": null,
   "genres": [
-    "latinrock",
-    "souldies"
+    {
+      "genreName": "latin rock",
+      "positioning": {
+        "top": 5289,
+        "left": 711
+      },
+      "style": {
+        "color": "#b28212",
+        "fontSize": "113%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a5c1c6d54c02805228618fb5cf7496b6475086c9",
+        "title": "e.g. Los Fabulosos Cadillacs \"Vasos Vacíos - Remasterizado 2008\"",
+        "trackId": "198qSChSMQFuSimdeeY9gK"
+      },
+      "elementId": "item83",
+      "href": "https://everynoise.com/engenremap-latinrock.html"
+    },
+    {
+      "genreName": "souldies",
+      "positioning": {
+        "top": 12974,
+        "left": 683
+      },
+      "style": {
+        "color": "#96793c",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/21ddb574bb09ef69adb6b3b28468938ad74dcf7f",
+        "title": "e.g. Joey Quinones \"It Was Only a Dream\"",
+        "trackId": "6rICwAoIjzdTjvm7OvW6qJ"
+      },
+      "elementId": "item1324",
+      "href": "https://everynoise.com/engenremap-souldies.html"
+    }
   ]
 }

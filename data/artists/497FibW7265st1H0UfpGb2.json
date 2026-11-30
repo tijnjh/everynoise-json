@@ -15,9 +15,44 @@
   },
   "elementId": "item176",
   "href": "https://everynoise.com/artistprofile.html?id=497FibW7265st1H0UfpGb2",
-  "id": "497FibW7265st1H0UfpGb2",
+  "spotifyId": "497FibW7265st1H0UfpGb2",
+  "itunesId": null,
   "genres": [
-    "movietunes",
-    "classicsoundtrack"
+    {
+      "genreName": "movie tunes",
+      "positioning": {
+        "top": 16335,
+        "left": 705
+      },
+      "style": {
+        "color": "#5d8e2b",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3994419c9a602c540f11b33ede826192599f5b42",
+        "title": "e.g. Robby Benson \"Something There\"",
+        "trackId": "7qQDSdhFkh0MMAE1LO5c3K"
+      },
+      "elementId": "item264",
+      "href": "https://everynoise.com/engenremap-movietunes.html"
+    },
+    {
+      "genreName": "classic soundtrack",
+      "positioning": {
+        "top": 18902,
+        "left": 300
+      },
+      "style": {
+        "color": "#45979e",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3824a8a05295f15095bc642ebcd99cf5dffe8655",
+        "title": "e.g. Alfred Newman \"Airport Love Theme #2\"",
+        "trackId": "4ts4qtl704shlLJb1jkffh"
+      },
+      "elementId": "item1093",
+      "href": "https://everynoise.com/engenremap-classicsoundtrack.html"
+    }
   ]
 }

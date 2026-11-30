@@ -15,9 +15,44 @@
   },
   "elementId": "item22",
   "href": "https://everynoise.com/artistprofile.html?id=0ircDsEvOEB5iDlGl2lT63",
-  "id": "0ircDsEvOEB5iDlGl2lT63",
+  "spotifyId": "0ircDsEvOEB5iDlGl2lT63",
+  "itunesId": null,
   "genres": [
-    "celticrock",
-    "celticpunk"
+    {
+      "genreName": "celtic rock",
+      "positioning": {
+        "top": 10956,
+        "left": 439
+      },
+      "style": {
+        "color": "#a1811d",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ac2998ec85cf529f6ae6af384b756f92c9a4dbdc",
+        "title": "e.g. Young Dubliners \"Foggy Dew\"",
+        "trackId": "3P5xGbdRQxsCOAcrz9B6GN"
+      },
+      "elementId": "item592",
+      "href": "https://everynoise.com/engenremap-celticrock.html"
+    },
+    {
+      "genreName": "celtic punk",
+      "positioning": {
+        "top": 7743,
+        "left": 346
+      },
+      "style": {
+        "color": "#d0690f",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/37d085dda329322cf473910b423f5b8be32ec3b7",
+        "title": "e.g. Brick Top Blaggers \"Walk the Plank Again\"",
+        "trackId": "6EiQJaVP4JLBDVhKTG8tZ3"
+      },
+      "elementId": "item1591",
+      "href": "https://everynoise.com/engenremap-celticpunk.html"
+    }
   ]
 }

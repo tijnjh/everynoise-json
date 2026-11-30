@@ -15,9 +15,44 @@
   },
   "elementId": "item56",
   "href": "https://everynoise.com/artistprofile.html?id=6LoEkCBwjOvQ9IQ6dFS11Q",
-  "id": "6LoEkCBwjOvQ9IQ6dFS11Q",
+  "spotifyId": "6LoEkCBwjOvQ9IQ6dFS11Q",
+  "itunesId": null,
   "genres": [
-    "flemishfolk",
-    "sunsetlounge"
+    {
+      "genreName": "flemish folk",
+      "positioning": {
+        "top": 13527,
+        "left": 751
+      },
+      "style": {
+        "color": "#7b9122",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c6ebebaa818c66194c921affc64a949a015ac564",
+        "title": "e.g. Laïs \"'t Smidje\"",
+        "trackId": "1JlrnS4a8lc0nDlMAGVlCR"
+      },
+      "elementId": "item3969",
+      "href": "https://everynoise.com/engenremap-flemishfolk.html"
+    },
+    {
+      "genreName": "sunset lounge",
+      "positioning": {
+        "top": 5200,
+        "left": 1053
+      },
+      "style": {
+        "color": "#769ec7",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/adff1e51bd60c5dcfa1b2a5e9293039a36c79b49",
+        "title": "e.g. Eldon De Baker \"Calm and Relax in My Garden\"",
+        "trackId": "5PMCljZUCz6M3FM1TqlMbl"
+      },
+      "elementId": "item5156",
+      "href": "https://everynoise.com/engenremap-sunsetlounge.html"
+    }
   ]
 }

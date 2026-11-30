@@ -15,9 +15,44 @@
   },
   "elementId": "item23",
   "href": "https://everynoise.com/artistprofile.html?id=395n6GMcpEaHFHKHyfbyRs",
-  "id": "395n6GMcpEaHFHKHyfbyRs",
+  "spotifyId": "395n6GMcpEaHFHKHyfbyRs",
+  "itunesId": null,
   "genres": [
-    "stuttgartindie",
-    "baselindie"
+    {
+      "genreName": "stuttgart indie",
+      "positioning": {
+        "top": 8521,
+        "left": 495
+      },
+      "style": {
+        "color": "#9f8636",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4ad7af967db5e25e535f2583805ac84ef30314b9",
+        "title": "e.g. Rikas \"Overthinking\"",
+        "trackId": "5yG8CqBL4jMnakBDOSoJYG"
+      },
+      "elementId": "item4663",
+      "href": "https://everynoise.com/engenremap-stuttgartindie.html"
+    },
+    {
+      "genreName": "basel indie",
+      "positioning": {
+        "top": 8359,
+        "left": 475
+      },
+      "style": {
+        "color": "#a58041",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9222673ba99f3c7dbb2eb0b0f740047ffc4be1c3",
+        "title": "e.g. Audio Dope \"Absence of Gravity\"",
+        "trackId": "3Cy08m1LFm3r6AQOtJqQTa"
+      },
+      "elementId": "item5168",
+      "href": "https://everynoise.com/engenremap-baselindie.html"
+    }
   ]
 }

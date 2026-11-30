@@ -15,9 +15,44 @@
   },
   "elementId": "item46",
   "href": "https://everynoise.com/artistprofile.html?id=7pzL12Pd5NdHCjHzp5bh5h",
-  "id": "7pzL12Pd5NdHCjHzp5bh5h",
+  "spotifyId": "7pzL12Pd5NdHCjHzp5bh5h",
+  "itunesId": null,
   "genres": [
-    "krock",
-    "koreansingersongwriter"
+    {
+      "genreName": "k-rock",
+      "positioning": {
+        "top": 7273,
+        "left": 431
+      },
+      "style": {
+        "color": "#b47917",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/417bdb903836f9a1c9321faf022f36057565c36c",
+        "title": "e.g. No Brain \"Your Crush On Me\"",
+        "trackId": "2sDQ1EB8BvyL6YFxzXymoy"
+      },
+      "elementId": "item2267",
+      "href": "https://everynoise.com/engenremap-krock.html"
+    },
+    {
+      "genreName": "korean singer-songwriter",
+      "positioning": {
+        "top": 13589,
+        "left": 607
+      },
+      "style": {
+        "color": "#709a1b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4d2ec7484aa07163a7edb9fb9865def1431f9e3f",
+        "title": "e.g. Lee So Ra \"Song Request (feat. SUGA of BTS)\"",
+        "trackId": "6Au7CCNN2wXgCNxdavgxDM"
+      },
+      "elementId": "item2534",
+      "href": "https://everynoise.com/engenremap-koreansingersongwriter.html"
+    }
   ]
 }

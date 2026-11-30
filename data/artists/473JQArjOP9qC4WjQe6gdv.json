@@ -15,9 +15,44 @@
   },
   "elementId": "item22",
   "href": "https://everynoise.com/artistprofile.html?id=473JQArjOP9qC4WjQe6gdv",
-  "id": "473JQArjOP9qC4WjQe6gdv",
+  "spotifyId": "473JQArjOP9qC4WjQe6gdv",
+  "itunesId": null,
   "genres": [
-    "novamusicacarioca",
-    "deepbrazilianpop"
+    {
+      "genreName": "nova musica carioca",
+      "positioning": {
+        "top": 11416,
+        "left": 839
+      },
+      "style": {
+        "color": "#849120",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/547990a4f3728196f39b5a4c587d880312ebb250",
+        "title": "e.g. Ava Rocha \"LONGE LONGE DE MIM\"",
+        "trackId": "6p69ERue7tvSXy4Eisa3jI"
+      },
+      "elementId": "item2380",
+      "href": "https://everynoise.com/engenremap-novamusicacarioca.html"
+    },
+    {
+      "genreName": "deep brazilian pop",
+      "positioning": {
+        "top": 15988,
+        "left": 847
+      },
+      "style": {
+        "color": "#5f9d14",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/06ef80e38a94630fb30219fee6581702d9cea2df",
+        "title": "e.g. Zé Miguel Wisnik \"Saudade da Saudade\"",
+        "trackId": "70ig40aEN4esNMLSOAQWlR"
+      },
+      "elementId": "item4097",
+      "href": "https://everynoise.com/engenremap-deepbrazilianpop.html"
+    }
   ]
 }

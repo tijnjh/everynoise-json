@@ -15,9 +15,44 @@
   },
   "elementId": "item48",
   "href": "https://everynoise.com/artistprofile.html?id=5k7ly6stBhv3Pw43X7oMtg",
-  "id": "5k7ly6stBhv3Pw43X7oMtg",
+  "spotifyId": "5k7ly6stBhv3Pw43X7oMtg",
+  "itunesId": null,
   "genres": [
-    "futurefunk",
-    "hawaiianindie"
+    {
+      "genreName": "future funk",
+      "positioning": {
+        "top": 2905,
+        "left": 866
+      },
+      "style": {
+        "color": "#b77b6d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/00264e6511ca3876df0a6c1b2b001127ce2c4470",
+        "title": "e.g. FIBRE \"Supernatural\"",
+        "trackId": "3byWsc0jCDhEcpl3w46lp4"
+      },
+      "elementId": "item1775",
+      "href": "https://everynoise.com/engenremap-futurefunk.html"
+    },
+    {
+      "genreName": "hawaiian indie",
+      "positioning": {
+        "top": 8625,
+        "left": 618
+      },
+      "style": {
+        "color": "#9e8135",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/705e6b6c6cb53a45090f925d0e81af6c8173f0d7",
+        "title": "e.g. The Bougies \"Fancy B\"",
+        "trackId": "2uxw82V5xMtn67m3rYjHBa"
+      },
+      "elementId": "item5155",
+      "href": "https://everynoise.com/engenremap-hawaiianindie.html"
+    }
   ]
 }

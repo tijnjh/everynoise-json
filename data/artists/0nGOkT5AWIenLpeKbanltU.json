@@ -15,10 +15,62 @@
   },
   "elementId": "item56",
   "href": "https://everynoise.com/artistprofile.html?id=0nGOkT5AWIenLpeKbanltU",
-  "id": "0nGOkT5AWIenLpeKbanltU",
+  "spotifyId": "0nGOkT5AWIenLpeKbanltU",
+  "itunesId": null,
   "genres": [
-    "enka",
-    "shamisen",
-    "minyo"
+    {
+      "genreName": "enka",
+      "positioning": {
+        "top": 14991,
+        "left": 427
+      },
+      "style": {
+        "color": "#6c9d10",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/67390eae89872149438901b8bca6ae778e8678b6",
+        "title": "e.g. Eisaku Okawa \"さざんかの宿\"",
+        "trackId": "0KDuoTEuIKKIjsB5ljqBpm"
+      },
+      "elementId": "item2369",
+      "href": "https://everynoise.com/engenremap-enka.html"
+    },
+    {
+      "genreName": "shamisen",
+      "positioning": {
+        "top": 13770,
+        "left": 1108
+      },
+      "style": {
+        "color": "#7a9298",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e8a8f35a42e14438d22680852ddd509037b64cdc",
+        "title": "e.g. Shinobu Kawashima \"弾-DAN-\"",
+        "trackId": "6PmdE9jNKCVELbdX4yqkRo"
+      },
+      "elementId": "item4167",
+      "href": "https://everynoise.com/engenremap-shamisen.html"
+    },
+    {
+      "genreName": "min'yo",
+      "positioning": {
+        "top": 17125,
+        "left": 639
+      },
+      "style": {
+        "color": "#5b9e18",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/53f308e1d6bf88de480d2021af754452f29737ee",
+        "title": "e.g. 原田直之 \"東京音頭 (東京)\"",
+        "trackId": "6eYsJElcOS4pcaX3B1mUcb"
+      },
+      "elementId": "item5620",
+      "href": "https://everynoise.com/engenremap-minyo.html"
+    }
   ]
 }

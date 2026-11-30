@@ -15,9 +15,44 @@
   },
   "elementId": "item43",
   "href": "https://everynoise.com/artistprofile.html?id=4S2kgf4ivbHPgIDLuwTaLu",
-  "id": "4S2kgf4ivbHPgIDLuwTaLu",
+  "spotifyId": "4S2kgf4ivbHPgIDLuwTaLu",
+  "itunesId": null,
   "genres": [
-    "atmosphericpostrock",
-    "belgianpostrock"
+    {
+      "genreName": "atmospheric post-rock",
+      "positioning": {
+        "top": 11100,
+        "left": 247
+      },
+      "style": {
+        "color": "#8494c3",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e524b938fa31fb93bf05f6b05cfc881c5c2ced07",
+        "title": "e.g. WakeThisDay \"Transmitting Light\"",
+        "trackId": "1WvIgzDBDrQDsHc1f6iwTz"
+      },
+      "elementId": "item5053",
+      "href": "https://everynoise.com/engenremap-atmosphericpostrock.html"
+    },
+    {
+      "genreName": "belgian post-rock",
+      "positioning": {
+        "top": 10724,
+        "left": 327
+      },
+      "style": {
+        "color": "#858fa4",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1edbd30d980f840337bcdce156c7edc83c1056d1",
+        "title": "e.g. MIAVA \"Every Heart Is A Beating Piece Of Shit\"",
+        "trackId": "7mtJeiA4HQiWoTY2OtoxFZ"
+      },
+      "elementId": "item5297",
+      "href": "https://everynoise.com/engenremap-belgianpostrock.html"
+    }
   ]
 }

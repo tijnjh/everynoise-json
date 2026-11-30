@@ -15,9 +15,44 @@
   },
   "elementId": "item74",
   "href": "https://everynoise.com/artistprofile.html?id=2Rc1ttffcPZjmgwyrfs7ir",
-  "id": "2Rc1ttffcPZjmgwyrfs7ir",
+  "spotifyId": "2Rc1ttffcPZjmgwyrfs7ir",
+  "itunesId": null,
   "genres": [
-    "canadianpunk",
-    "fastmelodicpunk"
+    {
+      "genreName": "canadian punk",
+      "positioning": {
+        "top": 7063,
+        "left": 258
+      },
+      "style": {
+        "color": "#e3501d",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/885da2d988f70504fd9b275a721bb81f6d8fc60c",
+        "title": "e.g. The Flatliners \"Fred's Got Slacks\"",
+        "trackId": "5GPrVZItFl0cxKNeRPDcPp"
+      },
+      "elementId": "item781",
+      "href": "https://everynoise.com/engenremap-canadianpunk.html"
+    },
+    {
+      "genreName": "fast melodic punk",
+      "positioning": {
+        "top": 5854,
+        "left": 266
+      },
+      "style": {
+        "color": "#ea4f13",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ae97da684f0f3021d4c91f3f0ed3baa39a634f55",
+        "title": "e.g. Laughing In The Face Of \"I'm Not Your Buddy, Guy!\"",
+        "trackId": "3yygHYHyhSE6KzjB4koXqK"
+      },
+      "elementId": "item4053",
+      "href": "https://everynoise.com/engenremap-fastmelodicpunk.html"
+    }
   ]
 }

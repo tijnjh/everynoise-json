@@ -15,10 +15,62 @@
   },
   "elementId": "item9",
   "href": "https://everynoise.com/artistprofile.html?id=1OFP2fSFWTfJ80rzUo5AGb",
-  "id": "1OFP2fSFWTfJ80rzUo5AGb",
+  "spotifyId": "1OFP2fSFWTfJ80rzUo5AGb",
+  "itunesId": 690911230,
   "genres": [
-    "popnacional",
-    "brazilianhiphop",
-    "brazilianreggae"
+    {
+      "genreName": "pop nacional",
+      "positioning": {
+        "top": 6928,
+        "left": 935
+      },
+      "style": {
+        "color": "#ad8d05",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f648095024a94fb0a30c972d3995634a13375b88",
+        "title": "e.g. Manu Gavassi \"Deve ser horrível dormir sem mim\"",
+        "trackId": "6Q9NH5cNBY58nJkp5Jbs9j"
+      },
+      "elementId": "item183",
+      "href": "https://everynoise.com/engenremap-popnacional.html"
+    },
+    {
+      "genreName": "brazilian hip hop",
+      "positioning": {
+        "top": 11377,
+        "left": 1066
+      },
+      "style": {
+        "color": "#a3860e",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/11cdc638ff43a7945ef9d05e26474428f8ee724a",
+        "title": "e.g. Edi Rock \"That's My Way\"",
+        "trackId": "4M7bbRsVNB8iWQaX8Sbfln"
+      },
+      "elementId": "item235",
+      "href": "https://everynoise.com/engenremap-brazilianhiphop.html"
+    },
+    {
+      "genreName": "brazilian reggae",
+      "positioning": {
+        "top": 8740,
+        "left": 1009
+      },
+      "style": {
+        "color": "#a38907",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/817bc1e6fca2a56d2a9e348cc452bc5b15bc6c64",
+        "title": "e.g. Leoes De Israel \"Etnia\"",
+        "trackId": "3AKgCXmGKMGoynBDRZIHDU"
+      },
+      "elementId": "item404",
+      "href": "https://everynoise.com/engenremap-brazilianreggae.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item20",
   "href": "https://everynoise.com/artistprofile.html?id=24WPEGLYPvEsmk4GSDFyST",
-  "id": "24WPEGLYPvEsmk4GSDFyST",
+  "spotifyId": "24WPEGLYPvEsmk4GSDFyST",
+  "itunesId": null,
   "genres": [
-    "popsoul",
-    "indieanthemfolk"
+    {
+      "genreName": "pop soul",
+      "positioning": {
+        "top": 9831,
+        "left": 799
+      },
+      "style": {
+        "color": "#87910c",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3970f8df24bee0f6bbed7357e000d1b14e044628",
+        "title": "e.g. Emily King \"Distance\"",
+        "trackId": "1IlBPaXuM7Fl6tiH9CPQlQ"
+      },
+      "elementId": "item212",
+      "href": "https://everynoise.com/engenremap-popsoul.html"
+    },
+    {
+      "genreName": "indie anthem-folk",
+      "positioning": {
+        "top": 13626,
+        "left": 542
+      },
+      "style": {
+        "color": "#6d9b12",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e8fa13df443d5d8dcbcef790ad22aa4be99c54fe",
+        "title": "e.g. Harrison Storm \"Be Slow\"",
+        "trackId": "3j2SaDGyzZhiifh5g5tmNw"
+      },
+      "elementId": "item348",
+      "href": "https://everynoise.com/engenremap-indieanthemfolk.html"
+    }
   ]
 }

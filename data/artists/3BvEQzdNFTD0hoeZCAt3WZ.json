@@ -15,9 +15,44 @@
   },
   "elementId": "item89",
   "href": "https://everynoise.com/artistprofile.html?id=3BvEQzdNFTD0hoeZCAt3WZ",
-  "id": "3BvEQzdNFTD0hoeZCAt3WZ",
+  "spotifyId": "3BvEQzdNFTD0hoeZCAt3WZ",
+  "itunesId": 6708718,
   "genres": [
-    "chillwave",
-    "nordicshoegaze"
+    {
+      "genreName": "chillwave",
+      "positioning": {
+        "top": 6296,
+        "left": 599
+      },
+      "style": {
+        "color": "#a08b6b",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e142d104ffe00ff322e44e071f0b1b64c29efb01",
+        "title": "e.g. Washed Out \"Feel It All Around\"",
+        "trackId": "4V0x90QcMh4ZxwHzEWOdtK"
+      },
+      "elementId": "item667",
+      "href": "https://everynoise.com/engenremap-chillwave.html"
+    },
+    {
+      "genreName": "nordic shoegaze",
+      "positioning": {
+        "top": 7100,
+        "left": 221
+      },
+      "style": {
+        "color": "#af8072",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f3052303088e4f9800eabc1d622b8a8c9856affb",
+        "title": "e.g. The Radio Dept. \"Pulling Our Weight\"",
+        "trackId": "5JfibYpOT2Rtw6a0iWHiNm"
+      },
+      "elementId": "item4300",
+      "href": "https://everynoise.com/engenremap-nordicshoegaze.html"
+    }
   ]
 }

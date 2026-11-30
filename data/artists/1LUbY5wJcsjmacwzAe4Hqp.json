@@ -15,9 +15,44 @@
   },
   "elementId": "item73",
   "href": "https://everynoise.com/artistprofile.html?id=1LUbY5wJcsjmacwzAe4Hqp",
-  "id": "1LUbY5wJcsjmacwzAe4Hqp",
+  "spotifyId": "1LUbY5wJcsjmacwzAe4Hqp",
+  "itunesId": null,
   "genres": [
-    "germanblackmetal",
-    "neocrust"
+    {
+      "genreName": "german black metal",
+      "positioning": {
+        "top": 10122,
+        "left": 73
+      },
+      "style": {
+        "color": "#c94a80",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/49dd168dd5f859b2c28e81e139b4c3828d741242",
+        "title": "e.g. Totenwache \"Urteil: Niedergang\"",
+        "trackId": "5qG6pdOeRyYhLwkbL7OWkE"
+      },
+      "elementId": "item3928",
+      "href": "https://everynoise.com/engenremap-germanblackmetal.html"
+    },
+    {
+      "genreName": "neo-crust",
+      "positioning": {
+        "top": 10612,
+        "left": 117
+      },
+      "style": {
+        "color": "#d24b8b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3d98c49b5a513c22c47025bdb440cde666fd0f91",
+        "title": "e.g. Alpinist \"Abgerichtet\"",
+        "trackId": "0OdVVg7hW9CBTwYGJnZY3S"
+      },
+      "elementId": "item4480",
+      "href": "https://everynoise.com/engenremap-neocrust.html"
+    }
   ]
 }

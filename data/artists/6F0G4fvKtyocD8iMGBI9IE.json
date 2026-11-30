@@ -15,9 +15,44 @@
   },
   "elementId": "item69",
   "href": "https://everynoise.com/artistprofile.html?id=6F0G4fvKtyocD8iMGBI9IE",
-  "id": "6F0G4fvKtyocD8iMGBI9IE",
+  "spotifyId": "6F0G4fvKtyocD8iMGBI9IE",
+  "itunesId": null,
   "genres": [
-    "texaspunk",
-    "streetpunk"
+    {
+      "genreName": "texas punk",
+      "positioning": {
+        "top": 9995,
+        "left": 335
+      },
+      "style": {
+        "color": "#d8532e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d3b665eeda1b206ab583328ff0fbf84587cab5b8",
+        "title": "e.g. Sniper 66 \"Annihilator\"",
+        "trackId": "6iuyJWITxQK57XgFeDVpbj"
+      },
+      "elementId": "item4116",
+      "href": "https://everynoise.com/engenremap-texaspunk.html"
+    },
+    {
+      "genreName": "street punk",
+      "positioning": {
+        "top": 9279,
+        "left": 255
+      },
+      "style": {
+        "color": "#ed431f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3cf4ca308613c5eb07cc9eb3f1b802f201a598f5",
+        "title": "e.g. Chaotic Alliance \"Full Force Attack\"",
+        "trackId": "2Zz1SrP8Jmxv8cCgnzDW8Q"
+      },
+      "elementId": "item4703",
+      "href": "https://everynoise.com/engenremap-streetpunk.html"
+    }
   ]
 }

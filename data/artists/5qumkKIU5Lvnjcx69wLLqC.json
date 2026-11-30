@@ -15,9 +15,44 @@
   },
   "elementId": "item184",
   "href": "https://everynoise.com/artistprofile.html?id=5qumkKIU5Lvnjcx69wLLqC",
-  "id": "5qumkKIU5Lvnjcx69wLLqC",
+  "spotifyId": "5qumkKIU5Lvnjcx69wLLqC",
+  "itunesId": null,
   "genres": [
-    "irishcountry",
-    "irishaccordion"
+    {
+      "genreName": "irish country",
+      "positioning": {
+        "top": 14008,
+        "left": 544
+      },
+      "style": {
+        "color": "#719607",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/14aeaa05b0945e28c00e5f2ab69b7105b12aee82",
+        "title": "e.g. Larry Cunningham \"Lovely Leitrim\"",
+        "trackId": "2lxb1d7m3AnaJWlTKtPaPM"
+      },
+      "elementId": "item1931",
+      "href": "https://everynoise.com/engenremap-irishcountry.html"
+    },
+    {
+      "genreName": "irish accordion",
+      "positioning": {
+        "top": 15299,
+        "left": 760
+      },
+      "style": {
+        "color": "#7d9c49",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/efbd80e14b46f0eb36d0da57ea1631c766afdeb7",
+        "title": "e.g. Jackie Daly \"Ashoken Farewell\"",
+        "trackId": "13qVCPAVhUb4I7dY0BjckG"
+      },
+      "elementId": "item5211",
+      "href": "https://everynoise.com/engenremap-irishaccordion.html"
+    }
   ]
 }

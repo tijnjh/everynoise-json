@@ -15,9 +15,44 @@
   },
   "elementId": "item163",
   "href": "https://everynoise.com/artistprofile.html?id=4XJsls7jbZi1tEX0umPf20",
-  "id": "4XJsls7jbZi1tEX0umPf20",
+  "spotifyId": "4XJsls7jbZi1tEX0umPf20",
+  "itunesId": null,
   "genres": [
-    "canadiansingersongwriter",
-    "edmontonindie"
+    {
+      "genreName": "canadian singer-songwriter",
+      "positioning": {
+        "top": 13750,
+        "left": 599
+      },
+      "style": {
+        "color": "#7a910f",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bd186b39fb5d9d15960c09962e6e00b20afd53f5",
+        "title": "e.g. Sarah Harmer \"Basement Apt.\"",
+        "trackId": "4l2ZwGfd6ugIZViw7dtV8K"
+      },
+      "elementId": "item473",
+      "href": "https://everynoise.com/engenremap-canadiansingersongwriter.html"
+    },
+    {
+      "genreName": "edmonton indie",
+      "positioning": {
+        "top": 9465,
+        "left": 554
+      },
+      "style": {
+        "color": "#97862a",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ed3c14456957606eab7464734c0784d102e7f7e4",
+        "title": "e.g. Scenic Route to Alaska \"Love Keeps\"",
+        "trackId": "23IJVlSoWA8WDFGcpeya6H"
+      },
+      "elementId": "item564",
+      "href": "https://everynoise.com/engenremap-edmontonindie.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item30",
   "href": "https://everynoise.com/artistprofile.html?id=6D9uGmfgrCZnR5AxBFxZXj",
-  "id": "6D9uGmfgrCZnR5AxBFxZXj",
+  "spotifyId": "6D9uGmfgrCZnR5AxBFxZXj",
+  "itunesId": null,
   "genres": [
-    "synthpunk",
-    "frenchpunk"
+    {
+      "genreName": "synth punk",
+      "positioning": {
+        "top": 5729,
+        "left": 479
+      },
+      "style": {
+        "color": "#c3665a",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4922b7d1da8aee837d5a53101438979e73ed1ef8",
+        "title": "e.g. Powerplant \"Dungen\"",
+        "trackId": "72f3lxZoBqtgNasIAopOVy"
+      },
+      "elementId": "item2669",
+      "href": "https://everynoise.com/engenremap-synthpunk.html"
+    },
+    {
+      "genreName": "french punk",
+      "positioning": {
+        "top": 6591,
+        "left": 400
+      },
+      "style": {
+        "color": "#d95b17",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/31b1f996e4676a136ce46b3a8f129aa4bd035734",
+        "title": "e.g. Guerilla Poubelle \"Demain il pleut\"",
+        "trackId": "2h1aovvKPbIupnb8DQLPy6"
+      },
+      "elementId": "item3051",
+      "href": "https://everynoise.com/engenremap-frenchpunk.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item88",
   "href": "https://everynoise.com/artistprofile.html?id=2OIMXBOL1ujW6Gtv43yfNH",
-  "id": "2OIMXBOL1ujW6Gtv43yfNH",
+  "spotifyId": "2OIMXBOL1ujW6Gtv43yfNH",
+  "itunesId": null,
   "genres": [
-    "irishindierock",
-    "corkindie"
+    {
+      "genreName": "irish indie rock",
+      "positioning": {
+        "top": 7448,
+        "left": 370
+      },
+      "style": {
+        "color": "#aa7d31",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c97174a7c48ae2c9e36e7db764030197961f99b1",
+        "title": "e.g. THUMPER \"The Loser\"",
+        "trackId": "0RN8kJDmnAmbf56YtqDpCs"
+      },
+      "elementId": "item2750",
+      "href": "https://everynoise.com/engenremap-irishindierock.html"
+    },
+    {
+      "genreName": "cork indie",
+      "positioning": {
+        "top": 12548,
+        "left": 488
+      },
+      "style": {
+        "color": "#7c8f1f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9d2a1a1e875301c5cdab0cc00f0b17d261808155",
+        "title": "e.g. Mick Flannery \"I'll Be out Here\"",
+        "trackId": "4IYmLtGKr9gfIYw1ZKsl1A"
+      },
+      "elementId": "item4481",
+      "href": "https://everynoise.com/engenremap-corkindie.html"
+    }
   ]
 }

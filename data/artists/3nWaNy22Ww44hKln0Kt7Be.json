@@ -15,9 +15,44 @@
   },
   "elementId": "item145",
   "href": "https://everynoise.com/artistprofile.html?id=3nWaNy22Ww44hKln0Kt7Be",
-  "id": "3nWaNy22Ww44hKln0Kt7Be",
+  "spotifyId": "3nWaNy22Ww44hKln0Kt7Be",
+  "itunesId": null,
   "genres": [
-    "classicalguitar",
-    "guitarraclasica"
+    {
+      "genreName": "classical guitar",
+      "positioning": {
+        "top": 21946,
+        "left": 866
+      },
+      "style": {
+        "color": "#20acd0",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cf6bf593f1e19427f785571ca08c55dc15b3e5c3",
+        "title": "e.g. Lorenzo Micheli \"Romanza\"",
+        "trackId": "1ezqle0CLSBPjjZcjKhFuh"
+      },
+      "elementId": "item2729",
+      "href": "https://everynoise.com/engenremap-classicalguitar.html"
+    },
+    {
+      "genreName": "guitarra clasica",
+      "positioning": {
+        "top": 22005,
+        "left": 923
+      },
+      "style": {
+        "color": "#20abdc",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/28bd47f621f4b89e7f9a9b35b6efc3a65ce8cdea",
+        "title": "e.g. Ricardo Cobo \"Estudios sencillos: First Series: II\"",
+        "trackId": "3l0GoVyooi3TdpdNLg186c"
+      },
+      "elementId": "item4026",
+      "href": "https://everynoise.com/engenremap-guitarraclasica.html"
+    }
   ]
 }

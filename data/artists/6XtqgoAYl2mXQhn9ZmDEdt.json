@@ -15,9 +15,44 @@
   },
   "elementId": "item161",
   "href": "https://everynoise.com/artistprofile.html?id=6XtqgoAYl2mXQhn9ZmDEdt",
-  "id": "6XtqgoAYl2mXQhn9ZmDEdt",
+  "spotifyId": "6XtqgoAYl2mXQhn9ZmDEdt",
+  "itunesId": null,
   "genres": [
-    "dutchpop",
-    "nederpop"
+    {
+      "genreName": "dutch pop",
+      "positioning": {
+        "top": 9749,
+        "left": 708
+      },
+      "style": {
+        "color": "#8c8d09",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e58a6b3c59fd208fa3a7e1ffecd0fd22ede4baca",
+        "title": "e.g. Maan \"Stiekem\"",
+        "trackId": "4fWyBvLIPO68D2Ff87t1em"
+      },
+      "elementId": "item367",
+      "href": "https://everynoise.com/engenremap-dutchpop.html"
+    },
+    {
+      "genreName": "nederpop",
+      "positioning": {
+        "top": 12338,
+        "left": 615
+      },
+      "style": {
+        "color": "#868713",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/25242b870979fd70243b80448294fc4b5f85b5fe",
+        "title": "e.g. Earth & Fire \"Weekend\"",
+        "trackId": "5COEZEGmgolCyrMZPvWviH"
+      },
+      "elementId": "item1188",
+      "href": "https://everynoise.com/engenremap-nederpop.html"
+    }
   ]
 }

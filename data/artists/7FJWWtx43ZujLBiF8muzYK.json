@@ -15,9 +15,44 @@
   },
   "elementId": "item31",
   "href": "https://everynoise.com/artistprofile.html?id=7FJWWtx43ZujLBiF8muzYK",
-  "id": "7FJWWtx43ZujLBiF8muzYK",
+  "spotifyId": "7FJWWtx43ZujLBiF8muzYK",
+  "itunesId": null,
   "genres": [
-    "sacramentoindie",
-    "folkpunk"
+    {
+      "genreName": "sacramento indie",
+      "positioning": {
+        "top": 8321,
+        "left": 406
+      },
+      "style": {
+        "color": "#b77431",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d0fca1a516d07cea609f8f259faf940af456cdfa",
+        "title": "e.g. Deftones \"Change (In the House of Flies)\"",
+        "trackId": "51c94ac31swyDQj9B3Lzs3"
+      },
+      "elementId": "item565",
+      "href": "https://everynoise.com/engenremap-sacramentoindie.html"
+    },
+    {
+      "genreName": "folk punk",
+      "positioning": {
+        "top": 12909,
+        "left": 581
+      },
+      "style": {
+        "color": "#99800d",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/83d2ea614b844c7b93e8fc669876fd6cd9cc4615",
+        "title": "e.g. Mischief Brew \"Coffee, God, And Cigarettes\"",
+        "trackId": "0SQmgir2AkvVKa3snPcn2z"
+      },
+      "elementId": "item1196",
+      "href": "https://everynoise.com/engenremap-folkpunk.html"
+    }
   ]
 }

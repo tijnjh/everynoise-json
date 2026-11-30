@@ -15,9 +15,44 @@
   },
   "elementId": "item72",
   "href": "https://everynoise.com/artistprofile.html?id=6u53rgRUxnjgX8gyyqRsml",
-  "id": "6u53rgRUxnjgX8gyyqRsml",
+  "spotifyId": "6u53rgRUxnjgX8gyyqRsml",
+  "itunesId": null,
   "genres": [
-    "melodicmetal",
-    "symphonicpowermetal"
+    {
+      "genreName": "melodic metal",
+      "positioning": {
+        "top": 4562,
+        "left": 187
+      },
+      "style": {
+        "color": "#db5e17",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f648aa7336ad4684af910a5d59baed2c4babf339",
+        "title": "e.g. Veonity \"Altar of Power\"",
+        "trackId": "0VwzxtkLcWVsFwdLSHfHfX"
+      },
+      "elementId": "item1503",
+      "href": "https://everynoise.com/engenremap-melodicmetal.html"
+    },
+    {
+      "genreName": "symphonic power metal",
+      "positioning": {
+        "top": 4413,
+        "left": 185
+      },
+      "style": {
+        "color": "#d86219",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a8a6c6c19ced2727ec425a04d3fc1eaeb0c9ee39",
+        "title": "e.g. Thornbridge \"Theatrical Masterpiece\"",
+        "trackId": "6l1Ijsf6clOeSAcmtqrmqn"
+      },
+      "elementId": "item2323",
+      "href": "https://everynoise.com/engenremap-symphonicpowermetal.html"
+    }
   ]
 }

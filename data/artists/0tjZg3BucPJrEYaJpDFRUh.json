@@ -15,9 +15,44 @@
   },
   "elementId": "item112",
   "href": "https://everynoise.com/artistprofile.html?id=0tjZg3BucPJrEYaJpDFRUh",
-  "id": "0tjZg3BucPJrEYaJpDFRUh",
+  "spotifyId": "0tjZg3BucPJrEYaJpDFRUh",
+  "itunesId": null,
   "genres": [
-    "cumbia",
-    "latinxalternative"
+    {
+      "genreName": "cumbia",
+      "positioning": {
+        "top": 11440,
+        "left": 1141
+      },
+      "style": {
+        "color": "#a18c10",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ea4a02dd4edf39ca3e65af84a7bc4c630f367842",
+        "title": "e.g. Gabriel Romero \"La Subienda\"",
+        "trackId": "17drX2eiXycTkC7Fjj44wf"
+      },
+      "elementId": "item675",
+      "href": "https://everynoise.com/engenremap-cumbia.html"
+    },
+    {
+      "genreName": "latinx alternative",
+      "positioning": {
+        "top": 7470,
+        "left": 849
+      },
+      "style": {
+        "color": "#ab8517",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/28b43adac1fecfe7b4b8ec252d8b7729b71939da",
+        "title": "e.g. Chicano Batman \"Black Lipstick\"",
+        "trackId": "2wsW7FXHByxfP6Qzwf4iaj"
+      },
+      "elementId": "item1559",
+      "href": "https://everynoise.com/engenremap-latinxalternative.html"
+    }
   ]
 }

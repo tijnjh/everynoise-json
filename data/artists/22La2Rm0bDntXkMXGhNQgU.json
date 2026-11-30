@@ -15,10 +15,62 @@
   },
   "elementId": "item43",
   "href": "https://everynoise.com/artistprofile.html?id=22La2Rm0bDntXkMXGhNQgU",
-  "id": "22La2Rm0bDntXkMXGhNQgU",
+  "spotifyId": "22La2Rm0bDntXkMXGhNQgU",
+  "itunesId": null,
   "genres": [
-    "jazztrumpet",
-    "dixieland",
-    "jazztrombone"
+    {
+      "genreName": "jazz trumpet",
+      "positioning": {
+        "top": 19024,
+        "left": 887
+      },
+      "style": {
+        "color": "#578c64",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/943520b7ec43d945e37ca684e0854ce7e1460c22",
+        "title": "e.g. Tom Harrell \"I nodi e il pettine\"",
+        "trackId": "62qXHh4lRUEtjpwMu2NhLo"
+      },
+      "elementId": "item849",
+      "href": "https://everynoise.com/engenremap-jazztrumpet.html"
+    },
+    {
+      "genreName": "dixieland",
+      "positioning": {
+        "top": 19521,
+        "left": 1028
+      },
+      "style": {
+        "color": "#5d8077",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/86e25b67bdabc01583ad4fd2f5797c07c2a4a615",
+        "title": "e.g. King Oliver \"Speakeasy Blues\"",
+        "trackId": "1mWA7EZ5MEVD7GJg57wPpB"
+      },
+      "elementId": "item1331",
+      "href": "https://everynoise.com/engenremap-dixieland.html"
+    },
+    {
+      "genreName": "jazz trombone",
+      "positioning": {
+        "top": 19428,
+        "left": 858
+      },
+      "style": {
+        "color": "#568470",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/685ddc9feeb44ba686a56e8293dd4851368ff39b",
+        "title": "e.g. Frank Rosolino \"Autumn Leaves\"",
+        "trackId": "2Es56C4pQg3pDyVoh6Ujkq"
+      },
+      "elementId": "item2708",
+      "href": "https://everynoise.com/engenremap-jazztrombone.html"
+    }
   ]
 }

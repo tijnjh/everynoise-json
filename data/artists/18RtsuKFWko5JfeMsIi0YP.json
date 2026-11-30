@@ -15,9 +15,44 @@
   },
   "elementId": "item77",
   "href": "https://everynoise.com/artistprofile.html?id=18RtsuKFWko5JfeMsIi0YP",
-  "id": "18RtsuKFWko5JfeMsIi0YP",
+  "spotifyId": "18RtsuKFWko5JfeMsIi0YP",
+  "itunesId": null,
   "genres": [
-    "arrocha",
-    "funkpop"
+    {
+      "genreName": "arrocha",
+      "positioning": {
+        "top": 8462,
+        "left": 961
+      },
+      "style": {
+        "color": "#bb8d00",
+        "fontSize": "116%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/125d70024c88bb1bf45666f6396dc21a181c416e",
+        "title": "e.g. Israel & Rodolffo \"Seu Brilho Sumiu - Ao Vivo\"",
+        "trackId": "3PH1nUysW7ybo3Yu8sqlPN"
+      },
+      "elementId": "item50",
+      "href": "https://everynoise.com/engenremap-arrocha.html"
+    },
+    {
+      "genreName": "funk pop",
+      "positioning": {
+        "top": 3928,
+        "left": 1162
+      },
+      "style": {
+        "color": "#ba8d02",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/62074bf33c41eaf84213f755c61fbbcdbd6d1bd9",
+        "title": "e.g. Lexa \"Chama Ela (feat. Pedro Sampaio)\"",
+        "trackId": "1tdP9ND6rKEq1vJZlMQ5KW"
+      },
+      "elementId": "item613",
+      "href": "https://everynoise.com/engenremap-funkpop.html"
+    }
   ]
 }

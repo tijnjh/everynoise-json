@@ -15,9 +15,44 @@
   },
   "elementId": "item146",
   "href": "https://everynoise.com/artistprofile.html?id=3FMbhaYng6VoeCltbwqmtG",
-  "id": "3FMbhaYng6VoeCltbwqmtG",
+  "spotifyId": "3FMbhaYng6VoeCltbwqmtG",
+  "itunesId": null,
   "genres": [
-    "artpop",
-    "miamiindie"
+    {
+      "genreName": "art pop",
+      "positioning": {
+        "top": 9611,
+        "left": 599
+      },
+      "style": {
+        "color": "#8c8b3b",
+        "fontSize": "117%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/559376c76e6833bf834b2cd49190be0c1531a456",
+        "title": "e.g. Julia Holter \"Sun Girl\"",
+        "trackId": "0sMgwHapnEjJ7ixPHuvE8m"
+      },
+      "elementId": "item43",
+      "href": "https://everynoise.com/engenremap-artpop.html"
+    },
+    {
+      "genreName": "miami indie",
+      "positioning": {
+        "top": 7299,
+        "left": 490
+      },
+      "style": {
+        "color": "#ad7b29",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5fee79180a42cde9bb484edbe5a26379a4a05470",
+        "title": "e.g. Cannibal Kids \"Troubled Mind\"",
+        "trackId": "1RbdVGt8TF9ovqhTOUO6MG"
+      },
+      "elementId": "item3043",
+      "href": "https://everynoise.com/engenremap-miamiindie.html"
+    }
   ]
 }

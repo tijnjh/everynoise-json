@@ -15,9 +15,44 @@
   },
   "elementId": "item112",
   "href": "https://everynoise.com/artistprofile.html?id=1B6YLr705p5ddQ3ZjMPf9H",
-  "id": "1B6YLr705p5ddQ3ZjMPf9H",
+  "spotifyId": "1B6YLr705p5ddQ3ZjMPf9H",
+  "itunesId": 118815205,
   "genres": [
-    "bluegrass",
-    "neotraditionalbluegrass"
+    {
+      "genreName": "bluegrass",
+      "positioning": {
+        "top": 15287,
+        "left": 834
+      },
+      "style": {
+        "color": "#729527",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c6aebdc93af4e622c9fac485c9ee4a4640c3ad40",
+        "title": "e.g. Del McCoury \"High On A Mountain\"",
+        "trackId": "2irrKhyx2kbg7BsWnpy4Jg"
+      },
+      "elementId": "item1487",
+      "href": "https://everynoise.com/engenremap-bluegrass.html"
+    },
+    {
+      "genreName": "neo-traditional bluegrass",
+      "positioning": {
+        "top": 13626,
+        "left": 697
+      },
+      "style": {
+        "color": "#879517",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e27a112a69f7f71313302eaa946d035e8d9bea56",
+        "title": "e.g. Mile Twelve \"City That Drowned\"",
+        "trackId": "3kawMkt6ox3rlyl1DhV4ey"
+      },
+      "elementId": "item2228",
+      "href": "https://everynoise.com/engenremap-neotraditionalbluegrass.html"
+    }
   ]
 }

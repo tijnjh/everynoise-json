@@ -15,9 +15,44 @@
   },
   "elementId": "item131",
   "href": "https://everynoise.com/artistprofile.html?id=3gXda5vRsUgJEgEutqJqbl",
-  "id": "3gXda5vRsUgJEgEutqJqbl",
+  "spotifyId": "3gXda5vRsUgJEgEutqJqbl",
+  "itunesId": 601574869,
   "genres": [
-    "postmetal",
-    "dissonantdeathmetal"
+    {
+      "genreName": "post-metal",
+      "positioning": {
+        "top": 10697,
+        "left": 133
+      },
+      "style": {
+        "color": "#b069a2",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a7949a2c9171e6f64a40559785df353ca970beda",
+        "title": "e.g. Rosetta \"Homesick\"",
+        "trackId": "2qveJNR21hBHXi1IAWulR4"
+      },
+      "elementId": "item1942",
+      "href": "https://everynoise.com/engenremap-postmetal.html"
+    },
+    {
+      "genreName": "dissonant death metal",
+      "positioning": {
+        "top": 11685,
+        "left": 94
+      },
+      "style": {
+        "color": "#dd3ba1",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/801a8392c256ce0dff24c2862aad0517d40223eb",
+        "title": "e.g. Artificial Brain \"Celestial Cyst\"",
+        "trackId": "3m758NcN0GwiZN5WqvAzgF"
+      },
+      "elementId": "item3128",
+      "href": "https://everynoise.com/engenremap-dissonantdeathmetal.html"
+    }
   ]
 }

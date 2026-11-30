@@ -15,9 +15,44 @@
   },
   "elementId": "item13",
   "href": "https://everynoise.com/artistprofile.html?id=3jxlXqh6SD2hMUgYEHUNwG",
-  "id": "3jxlXqh6SD2hMUgYEHUNwG",
+  "spotifyId": "3jxlXqh6SD2hMUgYEHUNwG",
+  "itunesId": 280456987,
   "genres": [
-    "newwaveofthrashmetal",
-    "technicalthrash"
+    {
+      "genreName": "new wave of thrash metal",
+      "positioning": {
+        "top": 7088,
+        "left": 242
+      },
+      "style": {
+        "color": "#f1443a",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6a1478f0ad469b953e1202a22a4072146cf0d4aa",
+        "title": "e.g. Thrashback \"Night of the Sacrifice\"",
+        "trackId": "7tOhVCRwE93AodlnPuyKwA"
+      },
+      "elementId": "item2870",
+      "href": "https://everynoise.com/engenremap-newwaveofthrashmetal.html"
+    },
+    {
+      "genreName": "technical thrash",
+      "positioning": {
+        "top": 9376,
+        "left": 214
+      },
+      "style": {
+        "color": "#e04664",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/edf2baedaa7b70e2657cb74cf0dd0d1ecc9929c8",
+        "title": "e.g. Coroner \"Semtex Revolution\"",
+        "trackId": "6ZpcI3ZJtbbONbJ6LQm1XO"
+      },
+      "elementId": "item3177",
+      "href": "https://everynoise.com/engenremap-technicalthrash.html"
+    }
   ]
 }

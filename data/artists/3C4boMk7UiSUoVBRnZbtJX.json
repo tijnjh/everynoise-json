@@ -15,9 +15,44 @@
   },
   "elementId": "item165",
   "href": "https://everynoise.com/artistprofile.html?id=3C4boMk7UiSUoVBRnZbtJX",
-  "id": "3C4boMk7UiSUoVBRnZbtJX",
+  "spotifyId": "3C4boMk7UiSUoVBRnZbtJX",
+  "itunesId": null,
   "genres": [
-    "neorockabilly",
-    "traditionalrockabilly"
+    {
+      "genreName": "neo-rockabilly",
+      "positioning": {
+        "top": 11692,
+        "left": 777
+      },
+      "style": {
+        "color": "#bc7214",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e166e6206a47629ee637e5f1d49841fde55fc830",
+        "title": "e.g. Red Hot 'n' Blue \"Sure Like the Look in Your Eyes\"",
+        "trackId": "2HJfUKJx5JIIbpKA26KPq3"
+      },
+      "elementId": "item3493",
+      "href": "https://everynoise.com/engenremap-neorockabilly.html"
+    },
+    {
+      "genreName": "traditional rockabilly",
+      "positioning": {
+        "top": 15209,
+        "left": 881
+      },
+      "style": {
+        "color": "#a0730d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fa6ad9b2524e2809b51e7883bf479bf60e5cdae9",
+        "title": "e.g. Pat Cupp \"Do Me No Wrong (Demo)\"",
+        "trackId": "61vCg9VRY7AXw3rFRd39g9"
+      },
+      "elementId": "item4319",
+      "href": "https://everynoise.com/engenremap-traditionalrockabilly.html"
+    }
   ]
 }

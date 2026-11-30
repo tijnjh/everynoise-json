@@ -15,9 +15,44 @@
   },
   "elementId": "item1",
   "href": "https://everynoise.com/artistprofile.html?id=3loTvAld5Tpk5aSNbboGpj",
-  "id": "3loTvAld5Tpk5aSNbboGpj",
+  "spotifyId": "3loTvAld5Tpk5aSNbboGpj",
+  "itunesId": null,
   "genres": [
-    "russelater",
-    "swedisheurodance"
+    {
+      "genreName": "russelater",
+      "positioning": {
+        "top": 3608,
+        "left": 937
+      },
+      "style": {
+        "color": "#bd8111",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1bc176634c160c3638b87cfe0805ee95396e33ea",
+        "title": "e.g. Hilnigger \"Moshpit 2019 (Mosh Edit)\"",
+        "trackId": "1ihh9KI4GXxNfCMdnj3VTO"
+      },
+      "elementId": "item916",
+      "href": "https://everynoise.com/engenremap-russelater.html"
+    },
+    {
+      "genreName": "swedish eurodance",
+      "positioning": {
+        "top": 2540,
+        "left": 891
+      },
+      "style": {
+        "color": "#cc7b12",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/288ff45af6d0b14ce33a04806e07c8bef0ad5d6d",
+        "title": "e.g. Discocrew \"Pilsnerhäck\"",
+        "trackId": "54z2UMZ45swQMEcllOBZAP"
+      },
+      "elementId": "item1064",
+      "href": "https://everynoise.com/engenremap-swedisheurodance.html"
+    }
   ]
 }

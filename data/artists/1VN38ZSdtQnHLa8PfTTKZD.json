@@ -15,9 +15,44 @@
   },
   "elementId": "item63",
   "href": "https://everynoise.com/artistprofile.html?id=1VN38ZSdtQnHLa8PfTTKZD",
-  "id": "1VN38ZSdtQnHLa8PfTTKZD",
+  "spotifyId": "1VN38ZSdtQnHLa8PfTTKZD",
+  "itunesId": null,
   "genres": [
-    "broadway",
-    "classicsoundtrack"
+    {
+      "genreName": "broadway",
+      "positioning": {
+        "top": 18218,
+        "left": 521
+      },
+      "style": {
+        "color": "#50942c",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/63d19d7e59df5f8e35e75f433d4d0f58c451dfd5",
+        "title": "e.g. Christian Borle \"Hard to Be the Bard\"",
+        "trackId": "7MV1c2eclBShziAJRf3Q0Q"
+      },
+      "elementId": "item405",
+      "href": "https://everynoise.com/engenremap-broadway.html"
+    },
+    {
+      "genreName": "classic soundtrack",
+      "positioning": {
+        "top": 18902,
+        "left": 300
+      },
+      "style": {
+        "color": "#45979e",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3824a8a05295f15095bc642ebcd99cf5dffe8655",
+        "title": "e.g. Alfred Newman \"Airport Love Theme #2\"",
+        "trackId": "4ts4qtl704shlLJb1jkffh"
+      },
+      "elementId": "item1093",
+      "href": "https://everynoise.com/engenremap-classicsoundtrack.html"
+    }
   ]
 }

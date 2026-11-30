@@ -15,9 +15,44 @@
   },
   "elementId": "item130",
   "href": "https://everynoise.com/artistprofile.html?id=75dwejlCIMVLnxHWLBKcNX",
-  "id": "75dwejlCIMVLnxHWLBKcNX",
+  "spotifyId": "75dwejlCIMVLnxHWLBKcNX",
+  "itunesId": null,
   "genres": [
-    "indiepunk",
-    "grungegaze"
+    {
+      "genreName": "indie punk",
+      "positioning": {
+        "top": 9315,
+        "left": 281
+      },
+      "style": {
+        "color": "#c36739",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7dd73cf655791f14da87e5ef35c6c3b1bb61603b",
+        "title": "e.g. Swearin' \"Grow into a Ghost\"",
+        "trackId": "6N9fpsLzS5isZUBzgwEQyQ"
+      },
+      "elementId": "item1189",
+      "href": "https://everynoise.com/engenremap-indiepunk.html"
+    },
+    {
+      "genreName": "grungegaze",
+      "positioning": {
+        "top": 6530,
+        "left": 143
+      },
+      "style": {
+        "color": "#b9737b",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/28584f73b398e4af72bacc1fada4f3cfcf489cec",
+        "title": "e.g. Downward \"Your Way\"",
+        "trackId": "35vNfLChAWby8ybNdhARNK"
+      },
+      "elementId": "item1352",
+      "href": "https://everynoise.com/engenremap-grungegaze.html"
+    }
   ]
 }

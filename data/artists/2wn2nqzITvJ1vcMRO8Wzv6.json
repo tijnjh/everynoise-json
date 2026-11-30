@@ -15,10 +15,62 @@
   },
   "elementId": "item74",
   "href": "https://everynoise.com/artistprofile.html?id=2wn2nqzITvJ1vcMRO8Wzv6",
-  "id": "2wn2nqzITvJ1vcMRO8Wzv6",
+  "spotifyId": "2wn2nqzITvJ1vcMRO8Wzv6",
+  "itunesId": null,
   "genres": [
-    "jazzsaxophone",
-    "freejazz",
-    "avantgardejazz"
+    {
+      "genreName": "jazz saxophone",
+      "positioning": {
+        "top": 18790,
+        "left": 868
+      },
+      "style": {
+        "color": "#588f5e",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0b8bbc608840e1ba6853a854d6f7c3c62cb0c608",
+        "title": "e.g. Sonny Stitt \"Alone Together\"",
+        "trackId": "7lApnj6eswDJvT8mqGrut6"
+      },
+      "elementId": "item927",
+      "href": "https://everynoise.com/engenremap-jazzsaxophone.html"
+    },
+    {
+      "genreName": "free jazz",
+      "positioning": {
+        "top": 18323,
+        "left": 718
+      },
+      "style": {
+        "color": "#5a8c52",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6e2cdef686f8e9e1f93bf9f0fdc812d6c39b24fb",
+        "title": "e.g. Anthony Braxton \"6-77AR-36K (Opus 23B)\"",
+        "trackId": "4x7ApI0Nu0YPzcDi5QRVZ0"
+      },
+      "elementId": "item2226",
+      "href": "https://everynoise.com/engenremap-freejazz.html"
+    },
+    {
+      "genreName": "avant-garde jazz",
+      "positioning": {
+        "top": 18206,
+        "left": 729
+      },
+      "style": {
+        "color": "#588b61",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7261f0ddccabfecd6c325c739c9846f74c8770d3",
+        "title": "e.g. Art Ensemble Of Chicago \"Thème de Yoyo\"",
+        "trackId": "6fiG1M6mhrH82dgNwlRjJ1"
+      },
+      "elementId": "item2831",
+      "href": "https://everynoise.com/engenremap-avantgardejazz.html"
+    }
   ]
 }

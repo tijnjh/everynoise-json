@@ -15,9 +15,44 @@
   },
   "elementId": "item63",
   "href": "https://everynoise.com/artistprofile.html?id=2Z26mCIDIN7TnXBRaBlHSl",
-  "id": "2Z26mCIDIN7TnXBRaBlHSl",
+  "spotifyId": "2Z26mCIDIN7TnXBRaBlHSl",
+  "itunesId": 585675222,
   "genres": [
-    "britishbrassband",
-    "marsmuziek"
+    {
+      "genreName": "british brass band",
+      "positioning": {
+        "top": 21242,
+        "left": 400
+      },
+      "style": {
+        "color": "#3990c9",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fea4bd160e782139378784dce8e4d708120e6777",
+        "title": "e.g. Brighouse And Rastrick Brass Band \"The Floral Dance\"",
+        "trackId": "1QfaXzeHGPavaO5GOV8HDu"
+      },
+      "elementId": "item5200",
+      "href": "https://everynoise.com/engenremap-britishbrassband.html"
+    },
+    {
+      "genreName": "marsmuziek",
+      "positioning": {
+        "top": 19007,
+        "left": 566
+      },
+      "style": {
+        "color": "#6b73b0",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/50d95230500da87ebee43effadd267a6fd63ecdf",
+        "title": "e.g. Johan Willem Friso Kapel \"Udo Jürgens Live\"",
+        "trackId": "4zOhT7FhxeW6ycmCVYwE6k"
+      },
+      "elementId": "item5953",
+      "href": "https://everynoise.com/engenremap-marsmuziek.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item123",
   "href": "https://everynoise.com/artistprofile.html?id=3NYrNNkFB1F1Hg4gxKX5ub",
-  "id": "3NYrNNkFB1F1Hg4gxKX5ub",
+  "spotifyId": "3NYrNNkFB1F1Hg4gxKX5ub",
+  "itunesId": null,
   "genres": [
-    "folkloreboliviano",
-    "charango"
+    {
+      "genreName": "folklore boliviano",
+      "positioning": {
+        "top": 13323,
+        "left": 897
+      },
+      "style": {
+        "color": "#9a8810",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7e089b8638a8d289c53b6ddcc46e6d4784cac78d",
+        "title": "e.g. Enriqueta Ulloa \"Morir Cantando\"",
+        "trackId": "5rzsRSaPppS0DklXtUQZ5a"
+      },
+      "elementId": "item2490",
+      "href": "https://everynoise.com/engenremap-folkloreboliviano.html"
+    },
+    {
+      "genreName": "charango",
+      "positioning": {
+        "top": 14786,
+        "left": 961
+      },
+      "style": {
+        "color": "#8a8d47",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/50153cb947aa467deac49fb20b7c9ca323d8b9da",
+        "title": "e.g. Ernesto Cavour \"Los Alaracos\"",
+        "trackId": "5PVj3K6kztl975RrAxH27M"
+      },
+      "elementId": "item3564",
+      "href": "https://everynoise.com/engenremap-charango.html"
+    }
   ]
 }

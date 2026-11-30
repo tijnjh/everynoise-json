@@ -15,9 +15,44 @@
   },
   "elementId": "item112",
   "href": "https://everynoise.com/artistprofile.html?id=695gNCDVviH3s5ZYVs2VNK",
-  "id": "695gNCDVviH3s5ZYVs2VNK",
+  "spotifyId": "695gNCDVviH3s5ZYVs2VNK",
+  "itunesId": 551708,
   "genres": [
-    "easylistening",
-    "kermis"
+    {
+      "genreName": "easy listening",
+      "positioning": {
+        "top": 18744,
+        "left": 519
+      },
+      "style": {
+        "color": "#519139",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f82e4e42d99db8c1808469d66b287c3f81dcc63f",
+        "title": "e.g. Percy Faith \"The Song from Moulin Rouge (Alternate Take)\"",
+        "trackId": "1fcGLyglvnCDoaZivomA0H"
+      },
+      "elementId": "item243",
+      "href": "https://everynoise.com/engenremap-easylistening.html"
+    },
+    {
+      "genreName": "kermis",
+      "positioning": {
+        "top": 12734,
+        "left": 591
+      },
+      "style": {
+        "color": "#8c8b38",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1004d8d297aa085c121a4a368b77f9a61502917c",
+        "title": "e.g. John Dé \"We Gaan Nog Lang Niet Naar Bed\"",
+        "trackId": "5zErFpjeOn2yVRrdcOuLiE"
+      },
+      "elementId": "item1737",
+      "href": "https://everynoise.com/engenremap-kermis.html"
+    }
   ]
 }

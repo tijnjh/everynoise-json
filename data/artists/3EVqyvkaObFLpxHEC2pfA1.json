@@ -15,9 +15,44 @@
   },
   "elementId": "item76",
   "href": "https://everynoise.com/artistprofile.html?id=3EVqyvkaObFLpxHEC2pfA1",
-  "id": "3EVqyvkaObFLpxHEC2pfA1",
+  "spotifyId": "3EVqyvkaObFLpxHEC2pfA1",
+  "itunesId": null,
   "genres": [
-    "doomgaze",
-    "blackenedhardcore"
+    {
+      "genreName": "doomgaze",
+      "positioning": {
+        "top": 10042,
+        "left": 88
+      },
+      "style": {
+        "color": "#8b80ab",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7ad9cc8c7c2c76569e0ea2c09d117cbbe27bae8e",
+        "title": "e.g. Holy Fawn \"Dark Stone\"",
+        "trackId": "4WVb36fxYnEHVKDKiMRZHw"
+      },
+      "elementId": "item2649",
+      "href": "https://everynoise.com/engenremap-doomgaze.html"
+    },
+    {
+      "genreName": "blackened hardcore",
+      "positioning": {
+        "top": 9843,
+        "left": 88
+      },
+      "style": {
+        "color": "#d74c8b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ac4d4556d0fc355a7aaf6a6994217ce06e47e6c0",
+        "title": "e.g. Svalbard \"Faking It\"",
+        "trackId": "4yRqoKU4KlQIYlVFP4MiuJ"
+      },
+      "elementId": "item4890",
+      "href": "https://everynoise.com/engenremap-blackenedhardcore.html"
+    }
   ]
 }

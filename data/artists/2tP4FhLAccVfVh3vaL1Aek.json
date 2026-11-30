@@ -15,9 +15,44 @@
   },
   "elementId": "item205",
   "href": "https://everynoise.com/artistprofile.html?id=2tP4FhLAccVfVh3vaL1Aek",
-  "id": "2tP4FhLAccVfVh3vaL1Aek",
+  "spotifyId": "2tP4FhLAccVfVh3vaL1Aek",
+  "itunesId": null,
   "genres": [
-    "instrumentallullaby",
-    "lullaby"
+    {
+      "genreName": "instrumental lullaby",
+      "positioning": {
+        "top": 19708,
+        "left": 943
+      },
+      "style": {
+        "color": "#10b6dd",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9473955d70bdd1826fdc1c70e9a923dfe83e574c",
+        "title": "e.g. Rozalia Simon \"Tonight all the stars all blinking\"",
+        "trackId": "4YDIM1CZ20cVtRlT65khDY"
+      },
+      "elementId": "item321",
+      "href": "https://everynoise.com/engenremap-instrumentallullaby.html"
+    },
+    {
+      "genreName": "lullaby",
+      "positioning": {
+        "top": 17797,
+        "left": 462
+      },
+      "style": {
+        "color": "#2994ae",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f3915ec4f5404b6c93dfd1a8c2ef0de283ea3330",
+        "title": "e.g. Zee Zee Sleeps \"Mummy Love You\"",
+        "trackId": "3dzk98kSoXR4eZTDeK0YrP"
+      },
+      "elementId": "item425",
+      "href": "https://everynoise.com/engenremap-lullaby.html"
+    }
   ]
 }

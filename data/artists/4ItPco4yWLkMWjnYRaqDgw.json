@@ -15,9 +15,44 @@
   },
   "elementId": "item12",
   "href": "https://everynoise.com/artistprofile.html?id=4ItPco4yWLkMWjnYRaqDgw",
-  "id": "4ItPco4yWLkMWjnYRaqDgw",
+  "spotifyId": "4ItPco4yWLkMWjnYRaqDgw",
+  "itunesId": 82208789,
   "genres": [
-    "musiqueconcrete",
-    "dutchexperimental"
+    {
+      "genreName": "musique concrete",
+      "positioning": {
+        "top": 19521,
+        "left": 425
+      },
+      "style": {
+        "color": "#43767b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/af16d538bad6b366ec21a609121156a6a091b498",
+        "title": "e.g. Pierre Henry \"Messe pour le temps présent: 2. Psyché rock\"",
+        "trackId": "1SeFJKXiXP8o374gDUylL9"
+      },
+      "elementId": "item5594",
+      "href": "https://everynoise.com/engenremap-musiqueconcrete.html"
+    },
+    {
+      "genreName": "dutch experimental",
+      "positioning": {
+        "top": 15663,
+        "left": 342
+      },
+      "style": {
+        "color": "#577fae",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/39c01eac38f0137c1254911a20eed96497de1049",
+        "title": "e.g. Machinefabriek \"+ Joana Gama\"",
+        "trackId": "02No8JjYZWEoXkaMpLk1sB"
+      },
+      "elementId": "item5778",
+      "href": "https://everynoise.com/engenremap-dutchexperimental.html"
+    }
   ]
 }

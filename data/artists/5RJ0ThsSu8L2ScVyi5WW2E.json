@@ -15,9 +15,44 @@
   },
   "elementId": "item64",
   "href": "https://everynoise.com/artistprofile.html?id=5RJ0ThsSu8L2ScVyi5WW2E",
-  "id": "5RJ0ThsSu8L2ScVyi5WW2E",
+  "spotifyId": "5RJ0ThsSu8L2ScVyi5WW2E",
+  "itunesId": null,
   "genres": [
-    "darkcabaret",
-    "gothicamericana"
+    {
+      "genreName": "dark cabaret",
+      "positioning": {
+        "top": 12697,
+        "left": 549
+      },
+      "style": {
+        "color": "#8e8425",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/591e376d8314c466986f5f681c9176e094ea5df9",
+        "title": "e.g. Humanwine \"Rivolta Silenziosa\"",
+        "trackId": "6MVpKpsxKiZHtO1bIV6t7H"
+      },
+      "elementId": "item1789",
+      "href": "https://everynoise.com/engenremap-darkcabaret.html"
+    },
+    {
+      "genreName": "gothic americana",
+      "positioning": {
+        "top": 12973,
+        "left": 488
+      },
+      "style": {
+        "color": "#8e8629",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9f22ab451ab1e90ddb936032995128b0a988ee0f",
+        "title": "e.g. Strawfoot \"Damnation Way\"",
+        "trackId": "16IYTFQPGLo8OPCt2JXW1o"
+      },
+      "elementId": "item3130",
+      "href": "https://everynoise.com/engenremap-gothicamericana.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item123",
   "href": "https://everynoise.com/artistprofile.html?id=23OijqlKZ7GeLscnBXwZCq",
-  "id": "23OijqlKZ7GeLscnBXwZCq",
+  "spotifyId": "23OijqlKZ7GeLscnBXwZCq",
+  "itunesId": 493020290,
   "genres": [
-    "latinchristian",
-    "musicacristianaguatemalteca"
+    {
+      "genreName": "latin christian",
+      "positioning": {
+        "top": 8198,
+        "left": 593
+      },
+      "style": {
+        "color": "#9c8b13",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8f9a7fb3ee6f52b149f29c2a4b2c7b9ac08f21bf",
+        "title": "e.g. Jaime Murrell \"Yo Quiero Más De Ti\"",
+        "trackId": "635ZYBBghUS9A5Yl55HPhM"
+      },
+      "elementId": "item263",
+      "href": "https://everynoise.com/engenremap-latinchristian.html"
+    },
+    {
+      "genreName": "musica cristiana guatemalteca",
+      "positioning": {
+        "top": 11567,
+        "left": 891
+      },
+      "style": {
+        "color": "#959312",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9f4a90d76c6d4b5e4abace1e92a3d3b63f9215e7",
+        "title": "e.g. SOL DE JUSTICIA \"Yo No Camino Solo\"",
+        "trackId": "2KySP5mabejZaKooa39XE9"
+      },
+      "elementId": "item2211",
+      "href": "https://everynoise.com/engenremap-musicacristianaguatemalteca.html"
+    }
   ]
 }

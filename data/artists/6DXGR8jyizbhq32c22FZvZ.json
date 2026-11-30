@@ -15,9 +15,44 @@
   },
   "elementId": "item69",
   "href": "https://everynoise.com/artistprofile.html?id=6DXGR8jyizbhq32c22FZvZ",
-  "id": "6DXGR8jyizbhq32c22FZvZ",
+  "spotifyId": "6DXGR8jyizbhq32c22FZvZ",
+  "itunesId": null,
   "genres": [
-    "cyberpunk",
-    "neometal"
+    {
+      "genreName": "cyberpunk",
+      "positioning": {
+        "top": 3828,
+        "left": 447
+      },
+      "style": {
+        "color": "#b87788",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c580b6ee1692073de238ff753c2cb81fe23b2ea6",
+        "title": "e.g. Street Cleaner \"Nightlife\"",
+        "trackId": "3eOnpUxxM5FjSETY4fWXhd"
+      },
+      "elementId": "item1125",
+      "href": "https://everynoise.com/engenremap-cyberpunk.html"
+    },
+    {
+      "genreName": "neo metal",
+      "positioning": {
+        "top": 5322,
+        "left": 362
+      },
+      "style": {
+        "color": "#db5d29",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b7310c53dfd74f385e54e6815a514d9123cb399b",
+        "title": "e.g. Pleymo \"New Wave\"",
+        "trackId": "4AzGCoOKMsFx1ulnXNvtPm"
+      },
+      "elementId": "item3326",
+      "href": "https://everynoise.com/engenremap-neometal.html"
+    }
   ]
 }

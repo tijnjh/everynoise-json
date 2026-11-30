@@ -15,9 +15,44 @@
   },
   "elementId": "item109",
   "href": "https://everynoise.com/artistprofile.html?id=5UH0MJYNrZoaqu9P0A3SII",
-  "id": "5UH0MJYNrZoaqu9P0A3SII",
+  "spotifyId": "5UH0MJYNrZoaqu9P0A3SII",
+  "itunesId": null,
   "genres": [
-    "norwegianjazz",
-    "norwegianexperimental"
+    {
+      "genreName": "norwegian jazz",
+      "positioning": {
+        "top": 17504,
+        "left": 581
+      },
+      "style": {
+        "color": "#449a87",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f705763fac0e0992f2a7ed65d64c8a5f78845411",
+        "title": "e.g. Nils Petter Molvær \"Little Indian - Live\"",
+        "trackId": "0OqIsXiz1T2dXUdzSih8WM"
+      },
+      "elementId": "item2550",
+      "href": "https://everynoise.com/engenremap-norwegianjazz.html"
+    },
+    {
+      "genreName": "norwegian experimental",
+      "positioning": {
+        "top": 13922,
+        "left": 350
+      },
+      "style": {
+        "color": "#70818d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7603a7d219941ff8267966ffbdedd012ca1eaaa0",
+        "title": "e.g. Deathprod \"Dead People's Things\"",
+        "trackId": "26slB6pfz5F8T723pMq32K"
+      },
+      "elementId": "item4894",
+      "href": "https://everynoise.com/engenremap-norwegianexperimental.html"
+    }
   ]
 }

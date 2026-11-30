@@ -15,9 +15,44 @@
   },
   "elementId": "item23",
   "href": "https://everynoise.com/artistprofile.html?id=5oTo90z4UYa7QUQ3Je3dQ7",
-  "id": "5oTo90z4UYa7QUQ3Je3dQ7",
+  "spotifyId": "5oTo90z4UYa7QUQ3Je3dQ7",
+  "itunesId": null,
   "genres": [
-    "electronicaargentina",
-    "houseargentino"
+    {
+      "genreName": "electronica argentina",
+      "positioning": {
+        "top": 5933,
+        "left": 744
+      },
+      "style": {
+        "color": "#9e8d39",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4bdfda44c31ed9eeb211ea58633fc2b3cc0c0a61",
+        "title": "e.g. LUPE \"Hablarme\"",
+        "trackId": "0UFEtH48ChOsYpLN7Q3pIN"
+      },
+      "elementId": "item921",
+      "href": "https://everynoise.com/engenremap-electronicaargentina.html"
+    },
+    {
+      "genreName": "house argentino",
+      "positioning": {
+        "top": 365,
+        "left": 1386
+      },
+      "style": {
+        "color": "#b88fd1",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1c6d503fbe6ba06dd534ab71d8db7749b6d1eca2",
+        "title": "e.g. Jorge Savoretti \"Ruth\"",
+        "trackId": "4gYN0RorW2UO3ld5Pkbbp7"
+      },
+      "elementId": "item4322",
+      "href": "https://everynoise.com/engenremap-houseargentino.html"
+    }
   ]
 }

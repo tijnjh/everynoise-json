@@ -15,9 +15,44 @@
   },
   "elementId": "item48",
   "href": "https://everynoise.com/artistprofile.html?id=7bRRWmUqERkyOVSSU6MPFu",
-  "id": "7bRRWmUqERkyOVSSU6MPFu",
+  "spotifyId": "7bRRWmUqERkyOVSSU6MPFu",
+  "itunesId": null,
   "genres": [
-    "britishblues",
-    "rockdrums"
+    {
+      "genreName": "british blues",
+      "positioning": {
+        "top": 12154,
+        "left": 586
+      },
+      "style": {
+        "color": "#a27824",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7158555616ff08c18b474500d258817bde01c08b",
+        "title": "e.g. Savoy Brown \"Hellbound Train\"",
+        "trackId": "3IPpgcViKQ2E81XgMnT3yw"
+      },
+      "elementId": "item795",
+      "href": "https://everynoise.com/engenremap-britishblues.html"
+    },
+    {
+      "genreName": "rock drums",
+      "positioning": {
+        "top": 9231,
+        "left": 663
+      },
+      "style": {
+        "color": "#a47743",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c9fb1873b13684eddd0538783354025a0a413724",
+        "title": "e.g. Vinnie Colaiuta \"I'm Tweeked / Attack Of The 20lb Pizza\"",
+        "trackId": "2OYuTa9FD8rIIxvxD3nKgt"
+      },
+      "elementId": "item960",
+      "href": "https://everynoise.com/engenremap-rockdrums.html"
+    }
   ]
 }

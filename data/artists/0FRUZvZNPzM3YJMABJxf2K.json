@@ -15,9 +15,44 @@
   },
   "elementId": "item115",
   "href": "https://everynoise.com/artistprofile.html?id=0FRUZvZNPzM3YJMABJxf2K",
-  "id": "0FRUZvZNPzM3YJMABJxf2K",
+  "spotifyId": "0FRUZvZNPzM3YJMABJxf2K",
+  "itunesId": 840523045,
   "genres": [
-    "kpop",
-    "koreanpop"
+    {
+      "genreName": "k-pop",
+      "positioning": {
+        "top": 5326,
+        "left": 777
+      },
+      "style": {
+        "color": "#ba8414",
+        "fontSize": "123%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/33e5ec94a2f425d6b83a045a760be6bc90bba335",
+        "title": "e.g. EXID \"Up & Down\"",
+        "trackId": "6BKOhvRPY54uvfqWwg7MKi"
+      },
+      "elementId": "item19",
+      "href": "https://everynoise.com/engenremap-kpop.html"
+    },
+    {
+      "genreName": "korean pop",
+      "positioning": {
+        "top": 12722,
+        "left": 618
+      },
+      "style": {
+        "color": "#789a2f",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ccc098aeb267eb51d53751553ed23e86398585fb",
+        "title": "e.g. Shin Yong Jae \"Feel You\"",
+        "trackId": "02jRV2tJmXu3zCnwTN4SPb"
+      },
+      "elementId": "item629",
+      "href": "https://everynoise.com/engenremap-koreanpop.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item31",
   "href": "https://everynoise.com/artistprofile.html?id=6JOnrabL8UpMWMdhHQFzkn",
-  "id": "6JOnrabL8UpMWMdhHQFzkn",
+  "spotifyId": "6JOnrabL8UpMWMdhHQFzkn",
+  "itunesId": null,
   "genres": [
-    "victorianbritain",
-    "irishclassical"
+    {
+      "genreName": "victorian britain",
+      "positioning": {
+        "top": 21742,
+        "left": 212
+      },
+      "style": {
+        "color": "#229a89",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/aa0edaab9e5530206e284f596196776bdd601c90",
+        "title": "e.g. Samuel Sebastian Wesley \"The Church's one foundation\"",
+        "trackId": "5mRySuJYKFg9ybx8JncwL2"
+      },
+      "elementId": "item3047",
+      "href": "https://everynoise.com/engenremap-victorianbritain.html"
+    },
+    {
+      "genreName": "irish classical",
+      "positioning": {
+        "top": 21902,
+        "left": 310
+      },
+      "style": {
+        "color": "#1fa085",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fd0593c5de6c785e64725cfd36b87733615aad2a",
+        "title": "e.g. John Field \"Nocturne No. 2 in C Minor\"",
+        "trackId": "6cDytuMZ5Z4iMEhK65HiHL"
+      },
+      "elementId": "item4163",
+      "href": "https://everynoise.com/engenremap-irishclassical.html"
+    }
   ]
 }

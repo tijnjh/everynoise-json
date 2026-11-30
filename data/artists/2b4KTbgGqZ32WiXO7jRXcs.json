@@ -15,9 +15,44 @@
   },
   "elementId": "item34",
   "href": "https://everynoise.com/artistprofile.html?id=2b4KTbgGqZ32WiXO7jRXcs",
-  "id": "2b4KTbgGqZ32WiXO7jRXcs",
+  "spotifyId": "2b4KTbgGqZ32WiXO7jRXcs",
+  "itunesId": 164872404,
   "genres": [
-    "musiqueconcrete",
-    "dutchcontemporaryclassical"
+    {
+      "genreName": "musique concrete",
+      "positioning": {
+        "top": 19521,
+        "left": 425
+      },
+      "style": {
+        "color": "#43767b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/af16d538bad6b366ec21a609121156a6a091b498",
+        "title": "e.g. Pierre Henry \"Messe pour le temps présent: 2. Psyché rock\"",
+        "trackId": "1SeFJKXiXP8o374gDUylL9"
+      },
+      "elementId": "item5594",
+      "href": "https://everynoise.com/engenremap-musiqueconcrete.html"
+    },
+    {
+      "genreName": "dutch contemporary classical",
+      "positioning": {
+        "top": 20714,
+        "left": 402
+      },
+      "style": {
+        "color": "#2b989e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/db8fce3deee8a8b9ca4e8aa4a39d67efecc2d19a",
+        "title": "e.g. Simeon ten Holt \"Canto Ostinato: Section 1 - Live\"",
+        "trackId": "65LP2nfdoYNMggfwPJLKXx"
+      },
+      "elementId": "item5687",
+      "href": "https://everynoise.com/engenremap-dutchcontemporaryclassical.html"
+    }
   ]
 }

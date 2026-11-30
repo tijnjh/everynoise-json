@@ -15,9 +15,44 @@
   },
   "elementId": "item48",
   "href": "https://everynoise.com/artistprofile.html?id=09OiMXVWu7ykkRZrZGH0CT",
-  "id": "09OiMXVWu7ykkRZrZGH0CT",
+  "spotifyId": "09OiMXVWu7ykkRZrZGH0CT",
+  "itunesId": null,
   "genres": [
-    "newyorkdeathmetal",
-    "nycmetal"
+    {
+      "genreName": "new york death metal",
+      "positioning": {
+        "top": 11588,
+        "left": 131
+      },
+      "style": {
+        "color": "#e539a0",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0bb04d929c1d910b150e7b6a40245681ce2846c0",
+        "title": "e.g. Internal Bleeding \"Anointed in Servitude\"",
+        "trackId": "3rFbAAjM5kM37LyEH6yJrY"
+      },
+      "elementId": "item3741",
+      "href": "https://everynoise.com/engenremap-newyorkdeathmetal.html"
+    },
+    {
+      "genreName": "nyc metal",
+      "positioning": {
+        "top": 10055,
+        "left": 122
+      },
+      "style": {
+        "color": "#cd5390",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f180c836ef7be24d3e1d1188437ea8cce1479c8e",
+        "title": "e.g. Krallice \"IIIIIII\"",
+        "trackId": "50x1mJ6S8hShxdl7MdKwmY"
+      },
+      "elementId": "item4674",
+      "href": "https://everynoise.com/engenremap-nycmetal.html"
+    }
   ]
 }

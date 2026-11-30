@@ -15,9 +15,44 @@
   },
   "elementId": "item219",
   "href": "https://everynoise.com/artistprofile.html?id=0IY57wBvjSofir6h6AS6Gh",
-  "id": "0IY57wBvjSofir6h6AS6Gh",
+  "spotifyId": "0IY57wBvjSofir6h6AS6Gh",
+  "itunesId": null,
   "genres": [
-    "classictexascountry",
-    "deepcontemporarycountry"
+    {
+      "genreName": "classic texas country",
+      "positioning": {
+        "top": 12451,
+        "left": 705
+      },
+      "style": {
+        "color": "#838c0c",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b75852c4cb27d406c353bfcff0fd5625132fb387",
+        "title": "e.g. Cory Morrow \"Lonesome\"",
+        "trackId": "6Ca9qN2UcEgenWa5px1HyR"
+      },
+      "elementId": "item278",
+      "href": "https://everynoise.com/engenremap-classictexascountry.html"
+    },
+    {
+      "genreName": "deep contemporary country",
+      "positioning": {
+        "top": 10325,
+        "left": 639
+      },
+      "style": {
+        "color": "#8a9104",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b706349740f2b2c66a031bf0f7172ec21baa3e43",
+        "title": "e.g. Danni Leigh \"Ol' Lonesome\"",
+        "trackId": "2wAsjlCQDzATDQOUFmra1R"
+      },
+      "elementId": "item3686",
+      "href": "https://everynoise.com/engenremap-deepcontemporarycountry.html"
+    }
   ]
 }

@@ -15,10 +15,62 @@
   },
   "elementId": "item193",
   "href": "https://everynoise.com/artistprofile.html?id=6A5OYN0WDfjctlg2pLjckq",
-  "id": "6A5OYN0WDfjctlg2pLjckq",
+  "spotifyId": "6A5OYN0WDfjctlg2pLjckq",
+  "itunesId": null,
   "genres": [
-    "dangdut",
-    "dangdutkoplo",
-    "javanesedangdut"
+    {
+      "genreName": "dangdut",
+      "positioning": {
+        "top": 7668,
+        "left": 677
+      },
+      "style": {
+        "color": "#9a950f",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/15a9848ad7bb4fc17fc47026d815930277158d60",
+        "title": "e.g. Ikke Nurjanah \"Memandangmu\"",
+        "trackId": "3fxjxW6tchPM6zYfOZH4zZ"
+      },
+      "elementId": "item477",
+      "href": "https://everynoise.com/engenremap-dangdut.html"
+    },
+    {
+      "genreName": "dangdut koplo",
+      "positioning": {
+        "top": 6766,
+        "left": 813
+      },
+      "style": {
+        "color": "#af9609",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8fac761dd01015b37a3a220a88069146b6677262",
+        "title": "e.g. Jihan Audy \"Terdiam Sepi\"",
+        "trackId": "0o6Pfgqbq7kQBd1uYpf6Ds"
+      },
+      "elementId": "item570",
+      "href": "https://everynoise.com/engenremap-dangdutkoplo.html"
+    },
+    {
+      "genreName": "javanese dangdut",
+      "positioning": {
+        "top": 6016,
+        "left": 858
+      },
+      "style": {
+        "color": "#ad9a0b",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/899d04331a1b751ecc06051802c05d65a454675b",
+        "title": "e.g. Ndarboy Genk \"Koyo Jogja Istimewa - From \"Cidro Asmoro\"\"",
+        "trackId": "1GVygn86oLm8eDLNPUtC2N"
+      },
+      "elementId": "item573",
+      "href": "https://everynoise.com/engenremap-javanesedangdut.html"
+    }
   ]
 }

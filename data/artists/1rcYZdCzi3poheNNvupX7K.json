@@ -15,9 +15,44 @@
   },
   "elementId": "item126",
   "href": "https://everynoise.com/artistprofile.html?id=1rcYZdCzi3poheNNvupX7K",
-  "id": "1rcYZdCzi3poheNNvupX7K",
+  "spotifyId": "1rcYZdCzi3poheNNvupX7K",
+  "itunesId": null,
   "genres": [
-    "floathouse",
-    "russianelectronic"
+    {
+      "genreName": "float house",
+      "positioning": {
+        "top": 1768,
+        "left": 1148
+      },
+      "style": {
+        "color": "#ab8ebd",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/aee38fd9392fa212568de86985c235b28dc6e4e0",
+        "title": "e.g. Lauer \"Make It Stay (Gerd Janson Remix)\"",
+        "trackId": "3CDcPx2e1fWeZpLMmkMCdf"
+      },
+      "elementId": "item957",
+      "href": "https://everynoise.com/engenremap-floathouse.html"
+    },
+    {
+      "genreName": "russian electronic",
+      "positioning": {
+        "top": 3669,
+        "left": 925
+      },
+      "style": {
+        "color": "#a28fa0",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b7fc7032677a6676ac9a1b973bc2fd2a13269521",
+        "title": "e.g. Mujuice \"Юность\"",
+        "trackId": "2Aa9HGLRhBjgIywnAkiPaE"
+      },
+      "elementId": "item1505",
+      "href": "https://everynoise.com/engenremap-russianelectronic.html"
+    }
   ]
 }

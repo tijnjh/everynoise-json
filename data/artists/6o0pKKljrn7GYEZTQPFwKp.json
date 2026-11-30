@@ -15,9 +15,44 @@
   },
   "elementId": "item133",
   "href": "https://everynoise.com/artistprofile.html?id=6o0pKKljrn7GYEZTQPFwKp",
-  "id": "6o0pKKljrn7GYEZTQPFwKp",
+  "spotifyId": "6o0pKKljrn7GYEZTQPFwKp",
+  "itunesId": null,
   "genres": [
-    "neoclassical",
-    "experimentalclassical"
+    {
+      "genreName": "neo-classical",
+      "positioning": {
+        "top": 20923,
+        "left": 512
+      },
+      "style": {
+        "color": "#27abda",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/619f2e72c100b8f8fbc45c0ed96cd0f457054132",
+        "title": "e.g. Jesse Brown \"Under A Tree\"",
+        "trackId": "4NdYGPJgcPBMYhHea8oCVg"
+      },
+      "elementId": "item411",
+      "href": "https://everynoise.com/engenremap-neoclassical.html"
+    },
+    {
+      "genreName": "experimental classical",
+      "positioning": {
+        "top": 19521,
+        "left": 218
+      },
+      "style": {
+        "color": "#2da1bb",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/42407a4c50129a5230c82334afd2ff2c007be6f2",
+        "title": "e.g. John Luther Adams \"Canticles of the Sky: I. Sky with Four Suns\"",
+        "trackId": "0QlZY0HcpofkMGvewP3tS1"
+      },
+      "elementId": "item2113",
+      "href": "https://everynoise.com/engenremap-experimentalclassical.html"
+    }
   ]
 }

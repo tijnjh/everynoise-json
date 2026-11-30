@@ -15,9 +15,44 @@
   },
   "elementId": "item37",
   "href": "https://everynoise.com/artistprofile.html?id=4IklPVT3RSf0yeLsFmLFJT",
-  "id": "4IklPVT3RSf0yeLsFmLFJT",
+  "spotifyId": "4IklPVT3RSf0yeLsFmLFJT",
+  "itunesId": null,
   "genres": [
-    "birminghammetal",
-    "metaltico"
+    {
+      "genreName": "birmingham metal",
+      "positioning": {
+        "top": 9920,
+        "left": 192
+      },
+      "style": {
+        "color": "#d14d4c",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/65f7a628ea029b7ca78825f3d050619f28fe043b",
+        "title": "e.g. Memoriam \"Undefeated\"",
+        "trackId": "3fh241Vermb9OusRhK8IEm"
+      },
+      "elementId": "item704",
+      "href": "https://everynoise.com/engenremap-birminghammetal.html"
+    },
+    {
+      "genreName": "metal tico",
+      "positioning": {
+        "top": 8873,
+        "left": 251
+      },
+      "style": {
+        "color": "#d55257",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/77094b4086b7fb89f822d87561bf10af8c44b982",
+        "title": "e.g. Catarsis Incarne \"Des-Integración (Desafío de la Creación)\"",
+        "trackId": "1u8mlMGQqaFV1qgd3XupVU"
+      },
+      "elementId": "item5556",
+      "href": "https://everynoise.com/engenremap-metaltico.html"
+    }
   ]
 }

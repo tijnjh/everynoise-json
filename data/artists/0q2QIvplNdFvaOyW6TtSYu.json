@@ -15,10 +15,62 @@
   },
   "elementId": "item20",
   "href": "https://everynoise.com/artistprofile.html?id=0q2QIvplNdFvaOyW6TtSYu",
-  "id": "0q2QIvplNdFvaOyW6TtSYu",
+  "spotifyId": "0q2QIvplNdFvaOyW6TtSYu",
+  "itunesId": null,
   "genres": [
-    "progressivesludge",
-    "portugueseindie",
-    "portuguesepostrock"
+    {
+      "genreName": "progressive sludge",
+      "positioning": {
+        "top": 9908,
+        "left": 158
+      },
+      "style": {
+        "color": "#c26588",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/725813129dfae3a525feba7ded7bbefbb8b08447",
+        "title": "e.g. Kylesa \"Scapegoat - 2022 Remaster\"",
+        "trackId": "1hxxOv1emWViNUdqB5Uxe4"
+      },
+      "elementId": "item2642",
+      "href": "https://everynoise.com/engenremap-progressivesludge.html"
+    },
+    {
+      "genreName": "portuguese indie",
+      "positioning": {
+        "top": 10227,
+        "left": 601
+      },
+      "style": {
+        "color": "#8b8e45",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/dca6c2027fbda25cfee4177c7a5c1f5fae6d4456",
+        "title": "e.g. Glockenwise \"Besta\"",
+        "trackId": "2GyFwthdTb64TD8QdRepBm"
+      },
+      "elementId": "item3366",
+      "href": "https://everynoise.com/engenremap-portugueseindie.html"
+    },
+    {
+      "genreName": "portuguese post-rock",
+      "positioning": {
+        "top": 11526,
+        "left": 277
+      },
+      "style": {
+        "color": "#8590b5",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0c0b770db2287ddae0c22ff510e8c7e0b91489f2",
+        "title": "e.g. Surma \"Maasai\"",
+        "trackId": "7KV5DR4WCGrRU9XQIBAaF7"
+      },
+      "elementId": "item6025",
+      "href": "https://everynoise.com/engenremap-portuguesepostrock.html"
+    }
   ]
 }

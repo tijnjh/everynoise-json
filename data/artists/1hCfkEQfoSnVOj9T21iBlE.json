@@ -15,11 +15,80 @@
   },
   "elementId": "item148",
   "href": "https://everynoise.com/artistprofile.html?id=1hCfkEQfoSnVOj9T21iBlE",
-  "id": "1hCfkEQfoSnVOj9T21iBlE",
+  "spotifyId": "1hCfkEQfoSnVOj9T21iBlE",
+  "itunesId": null,
   "genres": [
-    "classicalera",
-    "galanteera",
-    "germanopera",
-    "bohemianbaroque"
+    {
+      "genreName": "classical era",
+      "positioning": {
+        "top": 21693,
+        "left": 462
+      },
+      "style": {
+        "color": "#21a397",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/74ff1fa6b1b239b2207fdd3f5cf8a42e10dcd74e",
+        "title": "e.g. Christian Cannabich \"Symphony No. 51 in D Major: I. Allegro\"",
+        "trackId": "5mbRGo2Ur7SKGlzHp7t8Db"
+      },
+      "elementId": "item542",
+      "href": "https://everynoise.com/engenremap-classicalera.html"
+    },
+    {
+      "genreName": "galante era",
+      "positioning": {
+        "top": 21084,
+        "left": 408
+      },
+      "style": {
+        "color": "#25a364",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d4cf0c1fc5ece4b81f1b364d9adb72a8be88c5be",
+        "title": "e.g. Baldassare Galuppi \"I. Allegro moderato\"",
+        "trackId": "3R3d9GdiGr5hYHTIwKaVjw"
+      },
+      "elementId": "item2378",
+      "href": "https://everynoise.com/engenremap-galanteera.html"
+    },
+    {
+      "genreName": "german opera",
+      "positioning": {
+        "top": 22098,
+        "left": 283
+      },
+      "style": {
+        "color": "#318f3d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4656b90ee64b65d6375d82200a2450a380a97222",
+        "title": "e.g. Leo Fall \"Der fidele Bauer: Jeder tragt sein Pinkerl\"",
+        "trackId": "3TwSjtSotoaftrCCqUUOaq"
+      },
+      "elementId": "item3379",
+      "href": "https://everynoise.com/engenremap-germanopera.html"
+    },
+    {
+      "genreName": "bohemian baroque",
+      "positioning": {
+        "top": 20797,
+        "left": 333
+      },
+      "style": {
+        "color": "#24a864",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/edb3fd7ca716e381a4f378af5241bda7aa4ab469",
+        "title": "e.g. Jan Dismas Zelenka \"Miserere in C Minor Psalm 50, ZWV. 57\"",
+        "trackId": "2HlogpD3MSw6oaETL4hE6l"
+      },
+      "elementId": "item4937",
+      "href": "https://everynoise.com/engenremap-bohemianbaroque.html"
+    }
   ]
 }

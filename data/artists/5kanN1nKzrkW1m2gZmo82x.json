@@ -15,12 +15,98 @@
   },
   "elementId": "item56",
   "href": "https://everynoise.com/artistprofile.html?id=5kanN1nKzrkW1m2gZmo82x",
-  "id": "5kanN1nKzrkW1m2gZmo82x",
+  "spotifyId": "5kanN1nKzrkW1m2gZmo82x",
+  "itunesId": 47709744,
   "genres": [
-    "powermetal",
-    "symphonicmetal",
-    "gothicmetal",
-    "gothicsymphonicmetal",
-    "austrianmetal"
+    {
+      "genreName": "power metal",
+      "positioning": {
+        "top": 5740,
+        "left": 203
+      },
+      "style": {
+        "color": "#d75e24",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0dc965881b0f62cb47a2d2620b2018860fb48226",
+        "title": "e.g. Edguy \"King of Fools\"",
+        "trackId": "4wEtmW6jIuPQ8NTYHbkOGm"
+      },
+      "elementId": "item375",
+      "href": "https://everynoise.com/engenremap-powermetal.html"
+    },
+    {
+      "genreName": "symphonic metal",
+      "positioning": {
+        "top": 6100,
+        "left": 192
+      },
+      "style": {
+        "color": "#ce662b",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/775dd0346e770ded19dc7228efd9c2e3552e5e08",
+        "title": "e.g. Edenbridge \"Higher\"",
+        "trackId": "5nc1VsBQKLMX7ozuTlwaj5"
+      },
+      "elementId": "item504",
+      "href": "https://everynoise.com/engenremap-symphonicmetal.html"
+    },
+    {
+      "genreName": "gothic metal",
+      "positioning": {
+        "top": 6210,
+        "left": 209
+      },
+      "style": {
+        "color": "#c47035",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6f0d41467195d023b8ef9b283c4495d13c87123a",
+        "title": "e.g. Tristania \"My Lost Lenore\"",
+        "trackId": "6TtbLnu83juDQgXcJyzNvI"
+      },
+      "elementId": "item764",
+      "href": "https://everynoise.com/engenremap-gothicmetal.html"
+    },
+    {
+      "genreName": "gothic symphonic metal",
+      "positioning": {
+        "top": 5915,
+        "left": 210
+      },
+      "style": {
+        "color": "#c67023",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5f11c5a8f84a1ec2204500cece832cfc313b81c5",
+        "title": "e.g. Amberian Dawn \"Lay All Your Love On Me\"",
+        "trackId": "30uAChStbIUgI2170pVBP5"
+      },
+      "elementId": "item811",
+      "href": "https://everynoise.com/engenremap-gothicsymphonicmetal.html"
+    },
+    {
+      "genreName": "austrian metal",
+      "positioning": {
+        "top": 6641,
+        "left": 207
+      },
+      "style": {
+        "color": "#d65945",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6c0558eea4f45a6eb4472762e4982bddd86b6140",
+        "title": "e.g. We Blame The Empire \"As I Fall\"",
+        "trackId": "0pgINHDWuYS5pPvYyGUsWA"
+      },
+      "elementId": "item3580",
+      "href": "https://everynoise.com/engenremap-austrianmetal.html"
+    }
   ]
 }

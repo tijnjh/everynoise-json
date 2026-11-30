@@ -15,9 +15,44 @@
   },
   "elementId": "item12",
   "href": "https://everynoise.com/artistprofile.html?id=1fqb04dI9vaEcGDbIVrcib",
-  "id": "1fqb04dI9vaEcGDbIVrcib",
+  "spotifyId": "1fqb04dI9vaEcGDbIVrcib",
+  "itunesId": 855182890,
   "genres": [
-    "chineseindie",
-    "chineseminyao"
+    {
+      "genreName": "chinese indie",
+      "positioning": {
+        "top": 10907,
+        "left": 530
+      },
+      "style": {
+        "color": "#84901a",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/351018fa875b16cc7a377726c753c60fb53b73fa",
+        "title": "e.g. 黃小楨 \"just like you\"",
+        "trackId": "41Rk18JqD8CbBcWM8VH0kk"
+      },
+      "elementId": "item1608",
+      "href": "https://everynoise.com/engenremap-chineseindie.html"
+    },
+    {
+      "genreName": "chinese minyao",
+      "positioning": {
+        "top": 13367,
+        "left": 596
+      },
+      "style": {
+        "color": "#6b9d1d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/56471868d1335df2936551cc5c9e17940869f45d",
+        "title": "e.g. 周雲蓬 \"九月 (第三版)\"",
+        "trackId": "5EzMv98RdSvV2zQYUlQHH0"
+      },
+      "elementId": "item2485",
+      "href": "https://everynoise.com/engenremap-chineseminyao.html"
+    }
   ]
 }

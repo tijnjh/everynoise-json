@@ -15,9 +15,44 @@
   },
   "elementId": "item50",
   "href": "https://everynoise.com/artistprofile.html?id=13bb43GIQWR0f6rYeQcrUV",
-  "id": "13bb43GIQWR0f6rYeQcrUV",
+  "spotifyId": "13bb43GIQWR0f6rYeQcrUV",
+  "itunesId": null,
   "genres": [
-    "videogamemusic",
-    "soundteam"
+    {
+      "genreName": "video game music",
+      "positioning": {
+        "top": 12423,
+        "left": 272
+      },
+      "style": {
+        "color": "#5f91c7",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2ee4bde1aba818882e17f66eab4f158b463faaff",
+        "title": "e.g. Inon Zur \"Fallout 4 Main Theme\"",
+        "trackId": "11wKe8bZjcb3npZX6aAcXi"
+      },
+      "elementId": "item410",
+      "href": "https://everynoise.com/engenremap-videogamemusic.html"
+    },
+    {
+      "genreName": "sound team",
+      "positioning": {
+        "top": 6297,
+        "left": 362
+      },
+      "style": {
+        "color": "#9681b0",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e87401876d61a3c527640666ae7d6891a467830e",
+        "title": "e.g. Capcom Sound Team \"\"DEVILS NEVER CRY\"(スタッフロール)\"",
+        "trackId": "3ozivYJGJGq6TSzdy8m64X"
+      },
+      "elementId": "item1369",
+      "href": "https://everynoise.com/engenremap-soundteam.html"
+    }
   ]
 }

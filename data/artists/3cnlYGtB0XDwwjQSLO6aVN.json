@@ -15,9 +15,44 @@
   },
   "elementId": "item24",
   "href": "https://everynoise.com/artistprofile.html?id=3cnlYGtB0XDwwjQSLO6aVN",
-  "id": "3cnlYGtB0XDwwjQSLO6aVN",
+  "spotifyId": "3cnlYGtB0XDwwjQSLO6aVN",
+  "itunesId": null,
   "genres": [
-    "frenchgaragerock",
-    "garagepunkblues"
+    {
+      "genreName": "french garage rock",
+      "positioning": {
+        "top": 7842,
+        "left": 323
+      },
+      "style": {
+        "color": "#cb654e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/79b5ab2309cc93d6b9493ff6f190482e7c99df33",
+        "title": "e.g. Th Da Freak \"Serie A\"",
+        "trackId": "79XDTCqnEDBEeDWXzUKC6f"
+      },
+      "elementId": "item3833",
+      "href": "https://everynoise.com/engenremap-frenchgaragerock.html"
+    },
+    {
+      "genreName": "garage punk blues",
+      "positioning": {
+        "top": 13429,
+        "left": 547
+      },
+      "style": {
+        "color": "#b8623b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b3b54789156fcc14d282390b03a115ab1792973c",
+        "title": "e.g. Bob Log III \"Log Bomb\"",
+        "trackId": "6idZqzr7uz9h4ts04Tgt0h"
+      },
+      "elementId": "item3844",
+      "href": "https://everynoise.com/engenremap-garagepunkblues.html"
+    }
   ]
 }

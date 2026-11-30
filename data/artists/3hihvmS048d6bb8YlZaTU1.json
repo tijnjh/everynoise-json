@@ -15,9 +15,44 @@
   },
   "elementId": "item36",
   "href": "https://everynoise.com/artistprofile.html?id=3hihvmS048d6bb8YlZaTU1",
-  "id": "3hihvmS048d6bb8YlZaTU1",
+  "spotifyId": "3hihvmS048d6bb8YlZaTU1",
+  "itunesId": null,
   "genres": [
-    "indiesurf",
-    "scottishindierock"
+    {
+      "genreName": "indie surf",
+      "positioning": {
+        "top": 7002,
+        "left": 366
+      },
+      "style": {
+        "color": "#bf7743",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/90e4e6d4d9d5e3b6cc4e9ca5f63284bb20fd0892",
+        "title": "e.g. Wavves \"Nine Is God\"",
+        "trackId": "5ZGM626be3ItMW4UPjfqdY"
+      },
+      "elementId": "item641",
+      "href": "https://everynoise.com/engenremap-indiesurf.html"
+    },
+    {
+      "genreName": "scottish indie rock",
+      "positioning": {
+        "top": 5297,
+        "left": 372
+      },
+      "style": {
+        "color": "#bb7919",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a4681d2ecf1a594e5ac3170379eaa5de85a3b017",
+        "title": "e.g. The Dunts \"Dimitri\"",
+        "trackId": "3igpUOlOm66YX9bDtN6sU5"
+      },
+      "elementId": "item2214",
+      "href": "https://everynoise.com/engenremap-scottishindierock.html"
+    }
   ]
 }

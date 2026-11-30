@@ -15,9 +15,44 @@
   },
   "elementId": "item21",
   "href": "https://everynoise.com/artistprofile.html?id=5JqQoiFfA877tjqAyAbgEb",
-  "id": "5JqQoiFfA877tjqAyAbgEb",
+  "spotifyId": "5JqQoiFfA877tjqAyAbgEb",
+  "itunesId": null,
   "genres": [
-    "lezginka",
-    "chechenpop"
+    {
+      "genreName": "lezginka",
+      "positioning": {
+        "top": 4220,
+        "left": 788
+      },
+      "style": {
+        "color": "#d27907",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fe512ed4b0f020d682035000f2c81cbbc55c7a3c",
+        "title": "e.g. Шамхан Далдаев \"Кавказ\"",
+        "trackId": "2aAGRKyWbbkmJSpXHrFFUm"
+      },
+      "elementId": "item4204",
+      "href": "https://everynoise.com/engenremap-lezginka.html"
+    },
+    {
+      "genreName": "chechen pop",
+      "positioning": {
+        "top": 5551,
+        "left": 874
+      },
+      "style": {
+        "color": "#cb790a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/27af00d595caa0639469497f6a3f91037345338e",
+        "title": "e.g. Элина Дагаева \"Ох как же я тебя забуду\"",
+        "trackId": "0jMSI6Vm3AnEzsJCVgXRhk"
+      },
+      "elementId": "item5151",
+      "href": "https://everynoise.com/engenremap-chechenpop.html"
+    }
   ]
 }

@@ -15,10 +15,62 @@
   },
   "elementId": "item182",
   "href": "https://everynoise.com/artistprofile.html?id=6JlgvkzzxFaMfDpu7zxUav",
-  "id": "6JlgvkzzxFaMfDpu7zxUav",
+  "spotifyId": "6JlgvkzzxFaMfDpu7zxUav",
+  "itunesId": null,
   "genres": [
-    "suomirock",
-    "classicfinnishrock",
-    "finnishprogressiverock"
+    {
+      "genreName": "suomi rock",
+      "positioning": {
+        "top": 8934,
+        "left": 599
+      },
+      "style": {
+        "color": "#a97e10",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cbdf284169459662d42bdb6a244dcaed53fe7029",
+        "title": "e.g. Ismo Alanko \"Taiteilijaelämää\"",
+        "trackId": "5Jrw5bbvh56dZVDwQGs23d"
+      },
+      "elementId": "item940",
+      "href": "https://everynoise.com/engenremap-suomirock.html"
+    },
+    {
+      "genreName": "classic finnish rock",
+      "positioning": {
+        "top": 12265,
+        "left": 686
+      },
+      "style": {
+        "color": "#988016",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f5584bb62e448fa2d14b6c74754efa2b7787ebed",
+        "title": "e.g. Blues Section \"Hey Hey Hey\"",
+        "trackId": "7tyq970eIOMQvLEyjD98w9"
+      },
+      "elementId": "item2914",
+      "href": "https://everynoise.com/engenremap-classicfinnishrock.html"
+    },
+    {
+      "genreName": "finnish progressive rock",
+      "positioning": {
+        "top": 12105,
+        "left": 384
+      },
+      "style": {
+        "color": "#9e8157",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/751599387e241cd59fd9105dda589f4fa8127a7c",
+        "title": "e.g. Kingston Wall \"Shine On Me\"",
+        "trackId": "1Za42zP82buuWhIgBqQGC8"
+      },
+      "elementId": "item4430",
+      "href": "https://everynoise.com/engenremap-finnishprogressiverock.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item164",
   "href": "https://everynoise.com/artistprofile.html?id=1j2rZAs0HP4mbyZYhlwI32",
-  "id": "1j2rZAs0HP4mbyZYhlwI32",
+  "spotifyId": "1j2rZAs0HP4mbyZYhlwI32",
+  "itunesId": null,
   "genres": [
-    "progressiverock",
-    "symphonicrock"
+    {
+      "genreName": "progressive rock",
+      "positioning": {
+        "top": 12672,
+        "left": 412
+      },
+      "style": {
+        "color": "#947e3a",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/057d5caf3148d48d357f5cce33f1e01cf1de2a0a",
+        "title": "e.g. Steve Hackett \"Spectral Mornings - Remastered 2005\"",
+        "trackId": "45c7mjTXPfjuaB1QoZfRbx"
+      },
+      "elementId": "item247",
+      "href": "https://everynoise.com/engenremap-progressiverock.html"
+    },
+    {
+      "genreName": "symphonic rock",
+      "positioning": {
+        "top": 12884,
+        "left": 435
+      },
+      "style": {
+        "color": "#8d8036",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6edfb135549e2fc92671e8c8a4dd365155fa06ad",
+        "title": "e.g. Emerson, Lake & Palmer \"Lucky Man\"",
+        "trackId": "4hToeA1JqbZYM6sONocroe"
+      },
+      "elementId": "item319",
+      "href": "https://everynoise.com/engenremap-symphonicrock.html"
+    }
   ]
 }

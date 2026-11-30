@@ -15,9 +15,44 @@
   },
   "elementId": "item55",
   "href": "https://everynoise.com/artistprofile.html?id=1RvRcyEoFhC2hxNJ182Vi2",
-  "id": "1RvRcyEoFhC2hxNJ182Vi2",
+  "spotifyId": "1RvRcyEoFhC2hxNJ182Vi2",
+  "itunesId": null,
   "genres": [
-    "ambeat",
-    "japanesejazzfusion"
+    {
+      "genreName": "ambeat",
+      "positioning": {
+        "top": 6404,
+        "left": 957
+      },
+      "style": {
+        "color": "#908d69",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/aeb1740d8ed10b9acafa9ceb7b968c35f0ab3fe4",
+        "title": "e.g. Kondor \"Tribute to Nujabes\"",
+        "trackId": "1pWi0UbuUQzQRAJq93TeKd"
+      },
+      "elementId": "item1748",
+      "href": "https://everynoise.com/engenremap-ambeat.html"
+    },
+    {
+      "genreName": "japanese jazz fusion",
+      "positioning": {
+        "top": 9676,
+        "left": 705
+      },
+      "style": {
+        "color": "#a684a5",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3a9c2c822e3785f39e05ddf5ae8db25272d30390",
+        "title": "e.g. The Hey Song \"Greenfield\"",
+        "trackId": "2puY8TFmn0geYy2NuPC8Jo"
+      },
+      "elementId": "item2714",
+      "href": "https://everynoise.com/engenremap-japanesejazzfusion.html"
+    }
   ]
 }

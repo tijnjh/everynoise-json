@@ -15,9 +15,44 @@
   },
   "elementId": "item1",
   "href": "https://everynoise.com/artistprofile.html?id=1FhamVtJlNqaekPnwxQpbk",
-  "id": "1FhamVtJlNqaekPnwxQpbk",
+  "spotifyId": "1FhamVtJlNqaekPnwxQpbk",
+  "itunesId": 967081100,
   "genres": [
-    "hardmotivation",
-    "motivation"
+    {
+      "genreName": "hard motivation",
+      "positioning": {
+        "top": 14687,
+        "left": 1009
+      },
+      "style": {
+        "color": "#877b0a",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7989da0a30f708108cc33f618f4cdab0b90dab4f",
+        "title": "e.g. William Hollis \"boost\"",
+        "trackId": "1VjraZuqx8NRZ5bIcArsgA"
+      },
+      "elementId": "item2549",
+      "href": "https://everynoise.com/engenremap-hardmotivation.html"
+    },
+    {
+      "genreName": "motivation",
+      "positioning": {
+        "top": 16219,
+        "left": 1328
+      },
+      "style": {
+        "color": "#4d740b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/673ae20110e4f418a637b061b8f05ebab5960dc8",
+        "title": "e.g. Earl Nightingale \"Specialized Knowledge\"",
+        "trackId": "595zxHWcM4suupg8SOrvie"
+      },
+      "elementId": "item2552",
+      "href": "https://everynoise.com/engenremap-motivation.html"
+    }
   ]
 }

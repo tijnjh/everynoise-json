@@ -15,10 +15,62 @@
   },
   "elementId": "item90",
   "href": "https://everynoise.com/artistprofile.html?id=4unllJ7RMbdpBbTELvKwys",
-  "id": "4unllJ7RMbdpBbTELvKwys",
+  "spotifyId": "4unllJ7RMbdpBbTELvKwys",
+  "itunesId": null,
   "genres": [
-    "modernhardrock",
-    "retrometal",
-    "austinrock"
+    {
+      "genreName": "modern hard rock",
+      "positioning": {
+        "top": 6038,
+        "left": 281
+      },
+      "style": {
+        "color": "#d36511",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ffbe5edee400bebd26371b8b3e7d551fad618c05",
+        "title": "e.g. Wayward Sons \"Until the End\"",
+        "trackId": "1sGZXEaPsQh6haktBQgHzT"
+      },
+      "elementId": "item840",
+      "href": "https://everynoise.com/engenremap-modernhardrock.html"
+    },
+    {
+      "genreName": "retro metal",
+      "positioning": {
+        "top": 11027,
+        "left": 234
+      },
+      "style": {
+        "color": "#c66d4e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5ec723be482a6865fb46b69ac31347f2eb2c1c92",
+        "title": "e.g. Rainbows Are Free \"The Botanist\"",
+        "trackId": "4Oy1tuqfiD7prUyIhqOrU0"
+      },
+      "elementId": "item3190",
+      "href": "https://everynoise.com/engenremap-retrometal.html"
+    },
+    {
+      "genreName": "austin rock",
+      "positioning": {
+        "top": 8552,
+        "left": 341
+      },
+      "style": {
+        "color": "#bd7037",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/28f2e19c9e03bf50ef9e9effd1f56adb705876b2",
+        "title": "e.g. Annabelle Chairlegs \"Candy Apple Red\"",
+        "trackId": "1d6hbjN5MIr37UCuIFeoMr"
+      },
+      "elementId": "item3631",
+      "href": "https://everynoise.com/engenremap-austinrock.html"
+    }
   ]
 }

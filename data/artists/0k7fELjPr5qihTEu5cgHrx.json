@@ -15,9 +15,44 @@
   },
   "elementId": "item43",
   "href": "https://everynoise.com/artistprofile.html?id=0k7fELjPr5qihTEu5cgHrx",
-  "id": "0k7fELjPr5qihTEu5cgHrx",
+  "spotifyId": "0k7fELjPr5qihTEu5cgHrx",
+  "itunesId": 45012371,
   "genres": [
-    "renaissance",
-    "frenchrenaissance"
+    {
+      "genreName": "renaissance",
+      "positioning": {
+        "top": 21852,
+        "left": 244
+      },
+      "style": {
+        "color": "#20a65b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/54c100ee480cfbf28970502441b02c4042ffbb1c",
+        "title": "e.g. Jacob Obrecht \"Salve Regina\"",
+        "trackId": "0bDp3oq2bu2DM696YPAAdE"
+      },
+      "elementId": "item2682",
+      "href": "https://everynoise.com/engenremap-renaissance.html"
+    },
+    {
+      "genreName": "french renaissance",
+      "positioning": {
+        "top": 21401,
+        "left": 342
+      },
+      "style": {
+        "color": "#26a462",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9a0ec24ca5c9c1a4d9c58c11f35434123243ec3e",
+        "title": "e.g. Giovanni de Macque \"Io piango o filli, madrigal à 5\"",
+        "trackId": "14dJAU0QWOgwV7xIA3edRU"
+      },
+      "elementId": "item5314",
+      "href": "https://everynoise.com/engenremap-frenchrenaissance.html"
+    }
   ]
 }

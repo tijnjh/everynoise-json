@@ -15,9 +15,44 @@
   },
   "elementId": "item122",
   "href": "https://everynoise.com/artistprofile.html?id=2CsZ80GFg8Cu1ZoWxHw2Ig",
-  "id": "2CsZ80GFg8Cu1ZoWxHw2Ig",
+  "spotifyId": "2CsZ80GFg8Cu1ZoWxHw2Ig",
+  "itunesId": null,
   "genres": [
-    "nwothm",
-    "belgianmetal"
+    {
+      "genreName": "nwothm",
+      "positioning": {
+        "top": 7136,
+        "left": 216
+      },
+      "style": {
+        "color": "#df562e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cc3777a5caf624c3dbc2d8ab39f71a2dbc6b5d50",
+        "title": "e.g. HIGH SPIRITS \"This Is the Night\"",
+        "trackId": "3NFbjY7c562BrA6KgNTazz"
+      },
+      "elementId": "item3620",
+      "href": "https://everynoise.com/engenremap-nwothm.html"
+    },
+    {
+      "genreName": "belgian metal",
+      "positioning": {
+        "top": 8197,
+        "left": 174
+      },
+      "style": {
+        "color": "#db5059",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/102295f7c5e91caf2da6f8300e6c841a19cec97b",
+        "title": "e.g. STAKE \"Dickhead\"",
+        "trackId": "34uwL0ulkK25wNFeilwXYa"
+      },
+      "elementId": "item3720",
+      "href": "https://everynoise.com/engenremap-belgianmetal.html"
+    }
   ]
 }

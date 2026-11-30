@@ -15,9 +15,44 @@
   },
   "elementId": "item71",
   "href": "https://everynoise.com/artistprofile.html?id=28nfdxDKC9hymmAjsfrdIP",
-  "id": "28nfdxDKC9hymmAjsfrdIP",
+  "spotifyId": "28nfdxDKC9hymmAjsfrdIP",
+  "itunesId": 465064051,
   "genres": [
-    "videogamemusic",
-    "scorecore"
+    {
+      "genreName": "video game music",
+      "positioning": {
+        "top": 12423,
+        "left": 272
+      },
+      "style": {
+        "color": "#5f91c7",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2ee4bde1aba818882e17f66eab4f158b463faaff",
+        "title": "e.g. Inon Zur \"Fallout 4 Main Theme\"",
+        "trackId": "11wKe8bZjcb3npZX6aAcXi"
+      },
+      "elementId": "item410",
+      "href": "https://everynoise.com/engenremap-videogamemusic.html"
+    },
+    {
+      "genreName": "scorecore",
+      "positioning": {
+        "top": 12560,
+        "left": 325
+      },
+      "style": {
+        "color": "#6496b6",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d07ad17740cf69119e7b45e42820e6f141f94df9",
+        "title": "e.g. Brian Tyler \"Formula 1 Theme\"",
+        "trackId": "5r7egnfTIQjaKSGREhIky9"
+      },
+      "elementId": "item724",
+      "href": "https://everynoise.com/engenremap-scorecore.html"
+    }
   ]
 }

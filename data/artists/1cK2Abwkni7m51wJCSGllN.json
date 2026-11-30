@@ -15,10 +15,62 @@
   },
   "elementId": "item11",
   "href": "https://everynoise.com/artistprofile.html?id=1cK2Abwkni7m51wJCSGllN",
-  "id": "1cK2Abwkni7m51wJCSGllN",
+  "spotifyId": "1cK2Abwkni7m51wJCSGllN",
+  "itunesId": 3692442,
   "genres": [
-    "divahouse",
-    "vocalhouse",
-    "garagehouse"
+    {
+      "genreName": "diva house",
+      "positioning": {
+        "top": 1492,
+        "left": 1073
+      },
+      "style": {
+        "color": "#c57b40",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8c65fff6dc6d63e9e94e37e4de8ccf76faaa5a32",
+        "title": "e.g. Rozalla \"Everybody's Free (To Feel Good)\"",
+        "trackId": "1PrlCxehcEi0KvIwKzJuOl"
+      },
+      "elementId": "item882",
+      "href": "https://everynoise.com/engenremap-divahouse.html"
+    },
+    {
+      "genreName": "vocal house",
+      "positioning": {
+        "top": 1170,
+        "left": 1101
+      },
+      "style": {
+        "color": "#c77c5d",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/154e5416c913491a1fbb6f5ba1573253da1764ed",
+        "title": "e.g. David Morales \"Needin' U (I Needed U) - Radio Mix\"",
+        "trackId": "7GCdYWykXhqB91Wnnjvqhu"
+      },
+      "elementId": "item915",
+      "href": "https://everynoise.com/engenremap-vocalhouse.html"
+    },
+    {
+      "genreName": "garage house",
+      "positioning": {
+        "top": 889,
+        "left": 1238
+      },
+      "style": {
+        "color": "#c37b71",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/07a4d1fefb37d7f74adf43b1ff9f8ae96e37a3d6",
+        "title": "e.g. Barbara Tucker \"Beautiful People (Obskür Remix)\"",
+        "trackId": "4xqtuTUaJMrzRv2NCJ7X72"
+      },
+      "elementId": "item2979",
+      "href": "https://everynoise.com/engenremap-garagehouse.html"
+    }
   ]
 }

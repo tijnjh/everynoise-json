@@ -15,9 +15,44 @@
   },
   "elementId": "item12",
   "href": "https://everynoise.com/artistprofile.html?id=1egsOeSvcQyacni1rL6c4C",
-  "id": "1egsOeSvcQyacni1rL6c4C",
+  "spotifyId": "1egsOeSvcQyacni1rL6c4C",
+  "itunesId": null,
   "genres": [
-    "blackpunk",
-    "missouriindie"
+    {
+      "genreName": "black punk",
+      "positioning": {
+        "top": 8693,
+        "left": 396
+      },
+      "style": {
+        "color": "#cd5b2d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/df9bc47b301d93ce55d4b1d9e733dc305b43885c",
+        "title": "e.g. Pleasure Venom \"Hive\"",
+        "trackId": "44klNNmsylLmjcasFHLfOT"
+      },
+      "elementId": "item2959",
+      "href": "https://everynoise.com/engenremap-blackpunk.html"
+    },
+    {
+      "genreName": "missouri indie",
+      "positioning": {
+        "top": 12413,
+        "left": 526
+      },
+      "style": {
+        "color": "#8c8821",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/83aa5c89e9f480d9989f1db18415136800f7fbbe",
+        "title": "e.g. The Hooten Hallers \"Cat Scrap\"",
+        "trackId": "2GToliidKEteuYUIGTB2Cx"
+      },
+      "elementId": "item5364",
+      "href": "https://everynoise.com/engenremap-missouriindie.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item211",
   "href": "https://everynoise.com/artistprofile.html?id=6iRZdxIQcXkxForKg5eVm3",
-  "id": "6iRZdxIQcXkxForKg5eVm3",
+  "spotifyId": "6iRZdxIQcXkxForKg5eVm3",
+  "itunesId": null,
   "genres": [
-    "rapcristiano",
-    "puertoricanindie"
+    {
+      "genreName": "rap cristiano",
+      "positioning": {
+        "top": 7459,
+        "left": 1079
+      },
+      "style": {
+        "color": "#b78905",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ebbff2e9a6b36d85dbe781f4b02fd5efa855e3b0",
+        "title": "e.g. Michael Pratts \"El Nazareno\"",
+        "trackId": "0CCGmlB7Z02xzNsREzPV0e"
+      },
+      "elementId": "item973",
+      "href": "https://everynoise.com/engenremap-rapcristiano.html"
+    },
+    {
+      "genreName": "puerto rican indie",
+      "positioning": {
+        "top": 8362,
+        "left": 703
+      },
+      "style": {
+        "color": "#aa8035",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4fc12830fb983f9b00077cd83219ba5513cd8ca2",
+        "title": "e.g. Campo-Formio \"Femme Fatale\"",
+        "trackId": "2ZSh12Vx0qmqsLVKFMtE5l"
+      },
+      "elementId": "item3767",
+      "href": "https://everynoise.com/engenremap-puertoricanindie.html"
+    }
   ]
 }

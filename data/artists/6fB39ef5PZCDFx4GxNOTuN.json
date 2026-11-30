@@ -15,9 +15,44 @@
   },
   "elementId": "item89",
   "href": "https://everynoise.com/artistprofile.html?id=6fB39ef5PZCDFx4GxNOTuN",
-  "id": "6fB39ef5PZCDFx4GxNOTuN",
+  "spotifyId": "6fB39ef5PZCDFx4GxNOTuN",
+  "itunesId": null,
   "genres": [
-    "swissfolk",
-    "landler"
+    {
+      "genreName": "swiss folk",
+      "positioning": {
+        "top": 14786,
+        "left": 751
+      },
+      "style": {
+        "color": "#70a537",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cafdf37f369cc744fff1f75370205a56c1d6f02d",
+        "title": "e.g. Engadiner Ländlerfründa \"Malojawind\"",
+        "trackId": "2AfAV6HSlFH924dd35pqaV"
+      },
+      "elementId": "item3920",
+      "href": "https://everynoise.com/engenremap-swissfolk.html"
+    },
+    {
+      "genreName": "landler",
+      "positioning": {
+        "top": 15572,
+        "left": 905
+      },
+      "style": {
+        "color": "#74a766",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/70f4488cb001f067fdd662bd8d515d289a0b345a",
+        "title": "e.g. Ländlerkapelle Hans Muff \"Steiner Chilbi\"",
+        "trackId": "6rBTZ2fY7FhTgV3Y04fNbt"
+      },
+      "elementId": "item6001",
+      "href": "https://everynoise.com/engenremap-landler.html"
+    }
   ]
 }

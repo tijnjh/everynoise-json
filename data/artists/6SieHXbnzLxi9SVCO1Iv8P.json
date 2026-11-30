@@ -15,9 +15,44 @@
   },
   "elementId": "item32",
   "href": "https://everynoise.com/artistprofile.html?id=6SieHXbnzLxi9SVCO1Iv8P",
-  "id": "6SieHXbnzLxi9SVCO1Iv8P",
+  "spotifyId": "6SieHXbnzLxi9SVCO1Iv8P",
+  "itunesId": null,
   "genres": [
-    "acappella",
-    "barbershop"
+    {
+      "genreName": "a cappella",
+      "positioning": {
+        "top": 13675,
+        "left": 609
+      },
+      "style": {
+        "color": "#769107",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/53ef0ab7280285de101be48bd7a0394bfea17707",
+        "title": "e.g. Tufts Beelzebubs \"Hey Juliet\"",
+        "trackId": "5sCrcqn74sRGARWDwI4llo"
+      },
+      "elementId": "item1027",
+      "href": "https://everynoise.com/engenremap-acappella.html"
+    },
+    {
+      "genreName": "barbershop",
+      "positioning": {
+        "top": 18235,
+        "left": 458
+      },
+      "style": {
+        "color": "#479111",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/94096b2735a6ced51ac5cbbdd18b85e57fc95be2",
+        "title": "e.g. Michigan Jake \"I'm Beginning to See the Light\"",
+        "trackId": "78Q9OKjmstmtXVvjicoxNB"
+      },
+      "elementId": "item4305",
+      "href": "https://everynoise.com/engenremap-barbershop.html"
+    }
   ]
 }

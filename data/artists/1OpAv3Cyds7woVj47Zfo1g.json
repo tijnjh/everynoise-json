@@ -15,9 +15,44 @@
   },
   "elementId": "item63",
   "href": "https://everynoise.com/artistprofile.html?id=1OpAv3Cyds7woVj47Zfo1g",
-  "id": "1OpAv3Cyds7woVj47Zfo1g",
+  "spotifyId": "1OpAv3Cyds7woVj47Zfo1g",
+  "itunesId": null,
   "genres": [
-    "belgianjazz",
-    "jazztuba"
+    {
+      "genreName": "belgian jazz",
+      "positioning": {
+        "top": 18732,
+        "left": 808
+      },
+      "style": {
+        "color": "#519d74",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/621f3d571b76821629ccf38ed244cf07e196c9d1",
+        "title": "e.g. Philip Catherine \"Je me suis dait tout petit\"",
+        "trackId": "7rpzJI8s1mCu86z9bevugc"
+      },
+      "elementId": "item4227",
+      "href": "https://everynoise.com/engenremap-belgianjazz.html"
+    },
+    {
+      "genreName": "jazz tuba",
+      "positioning": {
+        "top": 17224,
+        "left": 832
+      },
+      "style": {
+        "color": "#4a969d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a4c0d8449e4f4c91fb049031725d565453c00b36",
+        "title": "e.g. Sam Pilafian \"Don't Get Around Much Anymore\"",
+        "trackId": "5WNg0bPlqg9Dg9TuuPPJlr"
+      },
+      "elementId": "item5495",
+      "href": "https://everynoise.com/engenremap-jazztuba.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item42",
   "href": "https://everynoise.com/artistprofile.html?id=3aZjceC4dONXcAS3jB2ssn",
-  "id": "3aZjceC4dONXcAS3jB2ssn",
+  "spotifyId": "3aZjceC4dONXcAS3jB2ssn",
+  "itunesId": null,
   "genres": [
-    "guitarramexicana",
-    "guitarraclasica"
+    {
+      "genreName": "guitarra mexicana",
+      "positioning": {
+        "top": 16406,
+        "left": 1099
+      },
+      "style": {
+        "color": "#31aeb5",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/31bdc9f8e974d8ed6ef4e27b98a7266c82138835",
+        "title": "e.g. Ramon Dona-Dio \"Guadalajara\"",
+        "trackId": "57dWY6ZFcJ0WMnrPKehhj8"
+      },
+      "elementId": "item2622",
+      "href": "https://everynoise.com/engenremap-guitarramexicana.html"
+    },
+    {
+      "genreName": "guitarra clasica",
+      "positioning": {
+        "top": 22005,
+        "left": 923
+      },
+      "style": {
+        "color": "#20abdc",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/28bd47f621f4b89e7f9a9b35b6efc3a65ce8cdea",
+        "title": "e.g. Ricardo Cobo \"Estudios sencillos: First Series: II\"",
+        "trackId": "3l0GoVyooi3TdpdNLg186c"
+      },
+      "elementId": "item4026",
+      "href": "https://everynoise.com/engenremap-guitarraclasica.html"
+    }
   ]
 }

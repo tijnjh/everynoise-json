@@ -15,9 +15,44 @@
   },
   "elementId": "item86",
   "href": "https://everynoise.com/artistprofile.html?id=4UuXO2W0oFIBZMArMPDXev",
-  "id": "4UuXO2W0oFIBZMArMPDXev",
+  "spotifyId": "4UuXO2W0oFIBZMArMPDXev",
+  "itunesId": null,
   "genres": [
-    "classicgaragerock",
-    "freakbeat"
+    {
+      "genreName": "classic garage rock",
+      "positioning": {
+        "top": 12413,
+        "left": 633
+      },
+      "style": {
+        "color": "#9a7716",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ace410a43c898c3a925b1bb33dd421adb870c7a6",
+        "title": "e.g. The Standells \"Dirty Water\"",
+        "trackId": "3NINDFPIYnyT26cWWRomOQ"
+      },
+      "elementId": "item1619",
+      "href": "https://everynoise.com/engenremap-classicgaragerock.html"
+    },
+    {
+      "genreName": "freakbeat",
+      "positioning": {
+        "top": 12611,
+        "left": 530
+      },
+      "style": {
+        "color": "#a67620",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/026c9d84eb7923568216b94934341ecdb610cc50",
+        "title": "e.g. The Smoke \"Wake Up Cherylina\"",
+        "trackId": "1cD0IY5vKsQFcPQpKoU8v5"
+      },
+      "elementId": "item4103",
+      "href": "https://everynoise.com/engenremap-freakbeat.html"
+    }
   ]
 }

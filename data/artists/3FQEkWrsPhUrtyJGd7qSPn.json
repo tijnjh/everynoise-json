@@ -15,10 +15,62 @@
   },
   "elementId": "item210",
   "href": "https://everynoise.com/artistprofile.html?id=3FQEkWrsPhUrtyJGd7qSPn",
-  "id": "3FQEkWrsPhUrtyJGd7qSPn",
+  "spotifyId": "3FQEkWrsPhUrtyJGd7qSPn",
+  "itunesId": null,
   "genres": [
-    "hungarianrock",
-    "hungarianmetal",
-    "hungarianblackmetal"
+    {
+      "genreName": "hungarian rock",
+      "positioning": {
+        "top": 5938,
+        "left": 486
+      },
+      "style": {
+        "color": "#c56f1d",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1b877a584eb1b7e60eeda8ce2523c92233b6ec34",
+        "title": "e.g. Fish! \"Ne Is Figyelj Rám\"",
+        "trackId": "64c5fPDTH8tXThIoayvX4M"
+      },
+      "elementId": "item1721",
+      "href": "https://everynoise.com/engenremap-hungarianrock.html"
+    },
+    {
+      "genreName": "hungarian metal",
+      "positioning": {
+        "top": 5418,
+        "left": 298
+      },
+      "style": {
+        "color": "#db5c2e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/838318fff9c8a4480a7acd82f8e2423e0f6e0c1f",
+        "title": "e.g. Akela \"Rockernek Születtem\"",
+        "trackId": "6YmxtlVhu1rP0UZpokq8Bx"
+      },
+      "elementId": "item3500",
+      "href": "https://everynoise.com/engenremap-hungarianmetal.html"
+    },
+    {
+      "genreName": "hungarian black metal",
+      "positioning": {
+        "top": 8086,
+        "left": 85
+      },
+      "style": {
+        "color": "#ce4c9b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b6381dca376d79e1124dd71d32d7d33c7cc3d87a",
+        "title": "e.g. Christian Epidemic \"Újjászületett\"",
+        "trackId": "5riDf5kBRoSQfQVuGH2ZDF"
+      },
+      "elementId": "item5760",
+      "href": "https://everynoise.com/engenremap-hungarianblackmetal.html"
+    }
   ]
 }

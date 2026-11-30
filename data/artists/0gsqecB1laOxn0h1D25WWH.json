@@ -15,9 +15,44 @@
   },
   "elementId": "item65",
   "href": "https://everynoise.com/artistprofile.html?id=0gsqecB1laOxn0h1D25WWH",
-  "id": "0gsqecB1laOxn0h1D25WWH",
+  "spotifyId": "0gsqecB1laOxn0h1D25WWH",
+  "itunesId": null,
   "genres": [
-    "metalguitar",
-    "deepjazzfusion"
+    {
+      "genreName": "metal guitar",
+      "positioning": {
+        "top": 8911,
+        "left": 321
+      },
+      "style": {
+        "color": "#bb6c81",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3fa7ad39a3eb7439e44ea866c735701dbfefebf1",
+        "title": "e.g. Rob Balducci \"Violet Horizon\"",
+        "trackId": "0l6ytbZ49OyP2FLJ22kjct"
+      },
+      "elementId": "item2796",
+      "href": "https://everynoise.com/engenremap-metalguitar.html"
+    },
+    {
+      "genreName": "deep jazz fusion",
+      "positioning": {
+        "top": 12203,
+        "left": 724
+      },
+      "style": {
+        "color": "#8789a5",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a227d0e755c06836a4df0d9a690802d1df813107",
+        "title": "e.g. Electric Outlet \"Odd Garage\"",
+        "trackId": "1rXXtm3ltyw95MwL8OM0eY"
+      },
+      "elementId": "item5532",
+      "href": "https://everynoise.com/engenremap-deepjazzfusion.html"
+    }
   ]
 }

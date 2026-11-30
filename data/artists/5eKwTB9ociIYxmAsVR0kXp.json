@@ -15,10 +15,62 @@
   },
   "elementId": "item8",
   "href": "https://everynoise.com/artistprofile.html?id=5eKwTB9ociIYxmAsVR0kXp",
-  "id": "5eKwTB9ociIYxmAsVR0kXp",
+  "spotifyId": "5eKwTB9ociIYxmAsVR0kXp",
+  "itunesId": null,
   "genres": [
-    "canadianamericana",
-    "canadianfolk",
-    "halifaxindie"
+    {
+      "genreName": "canadian americana",
+      "positioning": {
+        "top": 14478,
+        "left": 609
+      },
+      "style": {
+        "color": "#719515",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/122d5d0a2abf70109e38965067ebec0fc20bd187",
+        "title": "e.g. Old Man Luedecke \"I Quit My Job\"",
+        "trackId": "6c5dTqcw1QzWS0ixXHjV5B"
+      },
+      "elementId": "item1322",
+      "href": "https://everynoise.com/engenremap-canadianamericana.html"
+    },
+    {
+      "genreName": "canadian folk",
+      "positioning": {
+        "top": 13812,
+        "left": 663
+      },
+      "style": {
+        "color": "#719713",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4ee816ab7b94f6423a0fc2c2eb1e31b3aa8d545c",
+        "title": "e.g. Catherine MacLellan \"Water In The Ground\"",
+        "trackId": "7JLmcM4ALgw1HazqFfsLDt"
+      },
+      "elementId": "item1669",
+      "href": "https://everynoise.com/engenremap-canadianfolk.html"
+    },
+    {
+      "genreName": "halifax indie",
+      "positioning": {
+        "top": 9340,
+        "left": 521
+      },
+      "style": {
+        "color": "#a78127",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2123c740336992cda8cf308b69ebba7dd46515a2",
+        "title": "e.g. Matt Mays \"Cocaine Cowgirl\"",
+        "trackId": "4MH1kOQnLpJtQghDYYHO81"
+      },
+      "elementId": "item4027",
+      "href": "https://everynoise.com/engenremap-halifaxindie.html"
+    }
   ]
 }

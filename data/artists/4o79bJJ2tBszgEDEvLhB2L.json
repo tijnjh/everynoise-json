@@ -15,9 +15,44 @@
   },
   "elementId": "item1",
   "href": "https://everynoise.com/artistprofile.html?id=4o79bJJ2tBszgEDEvLhB2L",
-  "id": "4o79bJJ2tBszgEDEvLhB2L",
+  "spotifyId": "4o79bJJ2tBszgEDEvLhB2L",
+  "itunesId": 575743999,
   "genres": [
-    "rosary",
-    "convent"
+    {
+      "genreName": "rosary",
+      "positioning": {
+        "top": 17154,
+        "left": 360
+      },
+      "style": {
+        "color": "#48a429",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3d4f25b0ca079e5cd255e0baa260214f76d7c444",
+        "title": "e.g. Michael Joncas \"Take and Eat\"",
+        "trackId": "2mOqngA1suSp5CHIHVlMLK"
+      },
+      "elementId": "item2867",
+      "href": "https://everynoise.com/engenremap-rosary.html"
+    },
+    {
+      "genreName": "convent",
+      "positioning": {
+        "top": 22122,
+        "left": 156
+      },
+      "style": {
+        "color": "#19b660",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/afccf63db0746d1a037ccf20852a0afb55740c78",
+        "title": "e.g. Benedictines of Mary, Queen of Apostles \"Holy God, We Praise Thy Name\"",
+        "trackId": "3Dz0ptX5hww5XrERss8uBs"
+      },
+      "elementId": "item5081",
+      "href": "https://everynoise.com/engenremap-convent.html"
+    }
   ]
 }

@@ -15,10 +15,62 @@
   },
   "elementId": "item102",
   "href": "https://everynoise.com/artistprofile.html?id=3XZgiEl1KvPRAbrJWp95XA",
-  "id": "3XZgiEl1KvPRAbrJWp95XA",
+  "spotifyId": "3XZgiEl1KvPRAbrJWp95XA",
+  "itunesId": 132635354,
   "genres": [
-    "drone",
-    "soundart",
-    "lowercase"
+    {
+      "genreName": "drone",
+      "positioning": {
+        "top": 16745,
+        "left": 194
+      },
+      "style": {
+        "color": "#4e8cc0",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/38364f218cbfee55d902e28e585386ad593dbf55",
+        "title": "e.g. Tim Hecker \"Trade Winds, White Heat\"",
+        "trackId": "56DtANH92Wh0BE7cUrb7hy"
+      },
+      "elementId": "item1371",
+      "href": "https://everynoise.com/engenremap-drone.html"
+    },
+    {
+      "genreName": "sound art",
+      "positioning": {
+        "top": 16803,
+        "left": 220
+      },
+      "style": {
+        "color": "#5078b5",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/de9033c13238bb254902a6ef5e0f170b65f74c03",
+        "title": "e.g. William Basinski \"Melancholia II\"",
+        "trackId": "243SYVzBHECQf3paZxeHGd"
+      },
+      "elementId": "item3400",
+      "href": "https://everynoise.com/engenremap-soundart.html"
+    },
+    {
+      "genreName": "lowercase",
+      "positioning": {
+        "top": 16774,
+        "left": 229
+      },
+      "style": {
+        "color": "#4b75b7",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a0e85b1841447cb8072694aefe1acad3b00012db",
+        "title": "e.g. Steve Roden \"On Recycled Paper\"",
+        "trackId": "7xE2Aj5NPCfUJhPd3K659o"
+      },
+      "elementId": "item5170",
+      "href": "https://everynoise.com/engenremap-lowercase.html"
+    }
   ]
 }

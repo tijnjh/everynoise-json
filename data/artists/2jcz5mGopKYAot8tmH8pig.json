@@ -15,9 +15,44 @@
   },
   "elementId": "item40",
   "href": "https://everynoise.com/artistprofile.html?id=2jcz5mGopKYAot8tmH8pig",
-  "id": "2jcz5mGopKYAot8tmH8pig",
+  "spotifyId": "2jcz5mGopKYAot8tmH8pig",
+  "itunesId": null,
   "genres": [
-    "cosmicamerican",
-    "psychedelicfolkrock"
+    {
+      "genreName": "cosmic american",
+      "positioning": {
+        "top": 14749,
+        "left": 667
+      },
+      "style": {
+        "color": "#7c852f",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/64c2d2acddfabda67ed082429b581bd5d257c087",
+        "title": "e.g. Jeff Cowell \"Momma\"",
+        "trackId": "6Tt9fiKLyYjC9AxcZoDTWR"
+      },
+      "elementId": "item1332",
+      "href": "https://everynoise.com/engenremap-cosmicamerican.html"
+    },
+    {
+      "genreName": "psychedelic folk rock",
+      "positioning": {
+        "top": 14081,
+        "left": 571
+      },
+      "style": {
+        "color": "#858938",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/141e6e9852c9cfe3975f3c3d4af80c458117b5f2",
+        "title": "e.g. Robert Lester Folsom \"My Stove's on Fire\"",
+        "trackId": "4FUavalD11hbfbd6GiZ6xs"
+      },
+      "elementId": "item3558",
+      "href": "https://everynoise.com/engenremap-psychedelicfolkrock.html"
+    }
   ]
 }

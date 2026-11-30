@@ -15,9 +15,44 @@
   },
   "elementId": "item106",
   "href": "https://everynoise.com/artistprofile.html?id=2EaQjDG7awZDbOx79mN35a",
-  "id": "2EaQjDG7awZDbOx79mN35a",
+  "spotifyId": "2EaQjDG7awZDbOx79mN35a",
+  "itunesId": null,
   "genres": [
-    "classiccolombianpop",
-    "deeplatinalternative"
+    {
+      "genreName": "classic colombian pop",
+      "positioning": {
+        "top": 13794,
+        "left": 1126
+      },
+      "style": {
+        "color": "#85960c",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b2125b1b36c7b405cecb1fb20366eec385d0467e",
+        "title": "e.g. Los medicos \"El Aguacate\"",
+        "trackId": "5wbykas8g2Kn3SGUklWTAe"
+      },
+      "elementId": "item1113",
+      "href": "https://everynoise.com/engenremap-classiccolombianpop.html"
+    },
+    {
+      "genreName": "deep latin alternative",
+      "positioning": {
+        "top": 8298,
+        "left": 718
+      },
+      "style": {
+        "color": "#9d873b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2e04f7614ea68805b556030dc4c9f36045151bbb",
+        "title": "e.g. Prietto Viaja al Cosmos con Mariano \"Av Corrientes\"",
+        "trackId": "1aSDvMDslZNEC6GjZI14ge"
+      },
+      "elementId": "item3146",
+      "href": "https://everynoise.com/engenremap-deeplatinalternative.html"
+    }
   ]
 }

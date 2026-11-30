@@ -15,9 +15,44 @@
   },
   "elementId": "item126",
   "href": "https://everynoise.com/artistprofile.html?id=3zmCgv8ATJj6TCHlD6S7lN",
-  "id": "3zmCgv8ATJj6TCHlD6S7lN",
+  "spotifyId": "3zmCgv8ATJj6TCHlD6S7lN",
+  "itunesId": null,
   "genres": [
-    "indiequebecois",
-    "popquebecois"
+    {
+      "genreName": "indie quebecois",
+      "positioning": {
+        "top": 11381,
+        "left": 593
+      },
+      "style": {
+        "color": "#858f26",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/14088ae72905a6910814ede2f9c36ccfb6574d7c",
+        "title": "e.g. Philippe B \"Explosion\"",
+        "trackId": "0JKO9jlTWf5yzIMSyiS78i"
+      },
+      "elementId": "item994",
+      "href": "https://everynoise.com/engenremap-indiequebecois.html"
+    },
+    {
+      "genreName": "pop quebecois",
+      "positioning": {
+        "top": 9278,
+        "left": 612
+      },
+      "style": {
+        "color": "#928f0d",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4271d79c7be5804465165ba95edc622b1e9b8863",
+        "title": "e.g. Andréanne A. Malette \"Fou\"",
+        "trackId": "3rOZqce1BxTwNZW92Ojtzn"
+      },
+      "elementId": "item1670",
+      "href": "https://everynoise.com/engenremap-popquebecois.html"
+    }
   ]
 }

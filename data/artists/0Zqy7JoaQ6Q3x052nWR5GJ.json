@@ -15,9 +15,44 @@
   },
   "elementId": "item17",
   "href": "https://everynoise.com/artistprofile.html?id=0Zqy7JoaQ6Q3x052nWR5GJ",
-  "id": "0Zqy7JoaQ6Q3x052nWR5GJ",
+  "spotifyId": "0Zqy7JoaQ6Q3x052nWR5GJ",
+  "itunesId": null,
   "genres": [
-    "mexicanpostrock",
-    "indiepoblano"
+    {
+      "genreName": "mexican post-rock",
+      "positioning": {
+        "top": 10625,
+        "left": 308
+      },
+      "style": {
+        "color": "#988baa",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3efb0954b09f47fd9c58e3f8ac24a6c16adee8fa",
+        "title": "e.g. Wohl \"Luciérnagas\"",
+        "trackId": "0kNB7AljqCOhP8SZ9WQkQT"
+      },
+      "elementId": "item5063",
+      "href": "https://everynoise.com/engenremap-mexicanpostrock.html"
+    },
+    {
+      "genreName": "indie poblano",
+      "positioning": {
+        "top": 9303,
+        "left": 528
+      },
+      "style": {
+        "color": "#a1803a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/24cf5fdbeb5bb582433e266c2c10cf1a1e403d8d",
+        "title": "e.g. Carlos Arellano \"Tomando café\"",
+        "trackId": "6S9DOgHtn1gKCdEElAW3FT"
+      },
+      "elementId": "item5340",
+      "href": "https://everynoise.com/engenremap-indiepoblano.html"
+    }
   ]
 }

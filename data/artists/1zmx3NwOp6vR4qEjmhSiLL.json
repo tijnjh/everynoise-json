@@ -15,10 +15,62 @@
   },
   "elementId": "item24",
   "href": "https://everynoise.com/artistprofile.html?id=1zmx3NwOp6vR4qEjmhSiLL",
-  "id": "1zmx3NwOp6vR4qEjmhSiLL",
+  "spotifyId": "1zmx3NwOp6vR4qEjmhSiLL",
+  "itunesId": null,
   "genres": [
-    "americanmetalcore",
-    "progressivemetalcore",
-    "progressiveposthardcore"
+    {
+      "genreName": "american metalcore",
+      "positioning": {
+        "top": 5085,
+        "left": 225
+      },
+      "style": {
+        "color": "#e55023",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0ffccd1a419d83f193c6f0977620a692d8251a01",
+        "title": "e.g. Speaking With Ghosts \"Faint\"",
+        "trackId": "7CPYzk4nmFyDkKhRUFgUlo"
+      },
+      "elementId": "item850",
+      "href": "https://everynoise.com/engenremap-americanmetalcore.html"
+    },
+    {
+      "genreName": "progressive metalcore",
+      "positioning": {
+        "top": 4124,
+        "left": 190
+      },
+      "style": {
+        "color": "#e5583e",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f76d9b4dd545927af3dd26dd9397966bc9532738",
+        "title": "e.g. Above, Below \"Scorpion\"",
+        "trackId": "1es5sIZAW1pfQEjkOSTDxj"
+      },
+      "elementId": "item1303",
+      "href": "https://everynoise.com/engenremap-progressivemetalcore.html"
+    },
+    {
+      "genreName": "progressive post-hardcore",
+      "positioning": {
+        "top": 6481,
+        "left": 279
+      },
+      "style": {
+        "color": "#c56e20",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b158de2ea2115e70967a6f5c14732c76fa4557ec",
+        "title": "e.g. Sianvar \"1100 Days\"",
+        "trackId": "25fJdCK6uoqpeBh5BDmj19"
+      },
+      "elementId": "item1614",
+      "href": "https://everynoise.com/engenremap-progressiveposthardcore.html"
+    }
   ]
 }

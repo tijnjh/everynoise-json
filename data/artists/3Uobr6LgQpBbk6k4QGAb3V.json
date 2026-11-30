@@ -15,9 +15,44 @@
   },
   "elementId": "item41",
   "href": "https://everynoise.com/artistprofile.html?id=3Uobr6LgQpBbk6k4QGAb3V",
-  "id": "3Uobr6LgQpBbk6k4QGAb3V",
+  "spotifyId": "3Uobr6LgQpBbk6k4QGAb3V",
+  "itunesId": 948448824,
   "genres": [
-    "alternativemetal",
-    "numetalcore"
+    {
+      "genreName": "alternative metal",
+      "positioning": {
+        "top": 6864,
+        "left": 306
+      },
+      "style": {
+        "color": "#d65c23",
+        "fontSize": "124%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5efe16cd96fbb2c320332c1ba8f120909db22d21",
+        "title": "e.g. Drowning Pool \"Bodies\"",
+        "trackId": "7CpbhqKUedOIrcvc94p60Y"
+      },
+      "elementId": "item18",
+      "href": "https://everynoise.com/engenremap-alternativemetal.html"
+    },
+    {
+      "genreName": "nu-metalcore",
+      "positioning": {
+        "top": 3937,
+        "left": 296
+      },
+      "style": {
+        "color": "#e35723",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/25ab3edbf2de44fe9a478176fe95aa9748df68da",
+        "title": "e.g. VCTMS \"The Duality Of Suffering\"",
+        "trackId": "0F64ZLNFwud7JHbVQeh9ts"
+      },
+      "elementId": "item1058",
+      "href": "https://everynoise.com/engenremap-numetalcore.html"
+    }
   ]
 }

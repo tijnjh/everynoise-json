@@ -15,10 +15,62 @@
   },
   "elementId": "item46",
   "href": "https://everynoise.com/artistprofile.html?id=3hXQmVUYo3Mppb16f8wFOx",
-  "id": "3hXQmVUYo3Mppb16f8wFOx",
+  "spotifyId": "3hXQmVUYo3Mppb16f8wFOx",
+  "itunesId": 128936180,
   "genres": [
-    "bayareaindie",
-    "newweirdamerica",
-    "canadianindigenousmusic"
+    {
+      "genreName": "bay area indie",
+      "positioning": {
+        "top": 11502,
+        "left": 484
+      },
+      "style": {
+        "color": "#a17f3a",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6a2aab5e4da1103bbc03aaa541a4313b3949eaeb",
+        "title": "e.g. Ty Segall \"My Lady's On Fire\"",
+        "trackId": "5EbTamOuKNYlEsOUGc51kE"
+      },
+      "elementId": "item1709",
+      "href": "https://everynoise.com/engenremap-bayareaindie.html"
+    },
+    {
+      "genreName": "new weird america",
+      "positioning": {
+        "top": 15771,
+        "left": 501
+      },
+      "style": {
+        "color": "#6f8b54",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2c19ed939289bd2d1e770d1060c76620303e1f9c",
+        "title": "e.g. Fursaxa \"Alone In The Dark Wood\"",
+        "trackId": "7H7Cb2xJkWFbvcFWgS81u1"
+      },
+      "elementId": "item1732",
+      "href": "https://everynoise.com/engenremap-newweirdamerica.html"
+    },
+    {
+      "genreName": "canadian indigenous music",
+      "positioning": {
+        "top": 10475,
+        "left": 724
+      },
+      "style": {
+        "color": "#808e28",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4ff94bb4a05bded491ae3602f744aa31fb10b945",
+        "title": "e.g. Quantum Tangle \"Tiny Hands\"",
+        "trackId": "2vDTHG3N9deeRmlImoCvIB"
+      },
+      "elementId": "item3314",
+      "href": "https://everynoise.com/engenremap-canadianindigenousmusic.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item42",
   "href": "https://everynoise.com/artistprofile.html?id=38jHe0KywiPJlalbQqcXwV",
-  "id": "38jHe0KywiPJlalbQqcXwV",
+  "spotifyId": "38jHe0KywiPJlalbQqcXwV",
+  "itunesId": 418652774,
   "genres": [
-    "detroitrock",
-    "classicgaragerock"
+    {
+      "genreName": "detroit rock",
+      "positioning": {
+        "top": 11005,
+        "left": 384
+      },
+      "style": {
+        "color": "#c2612a",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/85adc37fc69aeb2bfc078ce8a511de70661fe606",
+        "title": "e.g. The Dirtbombs \"Chains of Love\"",
+        "trackId": "10CzIyOWd75NDoVfJ1myca"
+      },
+      "elementId": "item866",
+      "href": "https://everynoise.com/engenremap-detroitrock.html"
+    },
+    {
+      "genreName": "classic garage rock",
+      "positioning": {
+        "top": 12413,
+        "left": 633
+      },
+      "style": {
+        "color": "#9a7716",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ace410a43c898c3a925b1bb33dd421adb870c7a6",
+        "title": "e.g. The Standells \"Dirty Water\"",
+        "trackId": "3NINDFPIYnyT26cWWRomOQ"
+      },
+      "elementId": "item1619",
+      "href": "https://everynoise.com/engenremap-classicgaragerock.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item84",
   "href": "https://everynoise.com/artistprofile.html?id=1IRl8IBX8ghUZ30O62AsG0",
-  "id": "1IRl8IBX8ghUZ30O62AsG0",
+  "spotifyId": "1IRl8IBX8ghUZ30O62AsG0",
+  "itunesId": null,
   "genres": [
-    "covertronica",
-    "turkishedm"
+    {
+      "genreName": "covertronica",
+      "positioning": {
+        "top": 3013,
+        "left": 856
+      },
+      "style": {
+        "color": "#c4861f",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/822a3867785b3714dad6584be794a92b462f1e16",
+        "title": "e.g. Andrea Concari \"Mad World\"",
+        "trackId": "3UWlFVlkx4ntPqKWVS15Ih"
+      },
+      "elementId": "item524",
+      "href": "https://everynoise.com/engenremap-covertronica.html"
+    },
+    {
+      "genreName": "turkish edm",
+      "positioning": {
+        "top": 1934,
+        "left": 1110
+      },
+      "style": {
+        "color": "#bf8d59",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8794d51b0f61a742b337138cfe0bd12bd223a0ad",
+        "title": "e.g. Luwian \"In The Morning\"",
+        "trackId": "2zotTyClrRwTbhqC3TVWvz"
+      },
+      "elementId": "item1585",
+      "href": "https://everynoise.com/engenremap-turkishedm.html"
+    }
   ]
 }

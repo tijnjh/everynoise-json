@@ -15,17 +15,188 @@
   },
   "elementId": "item114",
   "href": "https://everynoise.com/artistprofile.html?id=6NrkINd80slV25wkBu9mEB",
-  "id": "6NrkINd80slV25wkBu9mEB",
+  "spotifyId": "6NrkINd80slV25wkBu9mEB",
+  "itunesId": null,
   "genres": [
-    "indierock",
-    "dreampop",
-    "neosynthpop",
-    "shoegaze",
-    "shimmerpop",
-    "noisepop",
-    "indiesurf",
-    "chillwave",
-    "moderndreampop",
-    "nugaze"
+    {
+      "genreName": "indie rock",
+      "positioning": {
+        "top": 9921,
+        "left": 469
+      },
+      "style": {
+        "color": "#a1823a",
+        "fontSize": "112%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/85280509156c3f6ba4f72d9c25f455f72e9f8240",
+        "title": "e.g. Grizzly Bear \"Two Weeks\"",
+        "trackId": "04uR2cdkgiaLIzebPcs25m"
+      },
+      "elementId": "item93",
+      "href": "https://everynoise.com/engenremap-indierock.html"
+    },
+    {
+      "genreName": "dream pop",
+      "positioning": {
+        "top": 10178,
+        "left": 337
+      },
+      "style": {
+        "color": "#968067",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1bdf9462299ead9b3ac560a82ed871195550e115",
+        "title": "e.g. Pale Saints \"Kinky Love\"",
+        "trackId": "5hUCTgttGB1eS4GJdPEQEM"
+      },
+      "elementId": "item239",
+      "href": "https://everynoise.com/engenremap-dreampop.html"
+    },
+    {
+      "genreName": "neo-synthpop",
+      "positioning": {
+        "top": 2718,
+        "left": 734
+      },
+      "style": {
+        "color": "#b68447",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/551fa43f4dc5cf78435eb1ed2de49faa2bb1398e",
+        "title": "e.g. Rupesh Cartel \"Embers\"",
+        "trackId": "3pzeBXcv4FNQfVnnPbsTh9"
+      },
+      "elementId": "item241",
+      "href": "https://everynoise.com/engenremap-neosynthpop.html"
+    },
+    {
+      "genreName": "shoegaze",
+      "positioning": {
+        "top": 9401,
+        "left": 255
+      },
+      "style": {
+        "color": "#a97473",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c47ffeed1dfaaf95a2a3e0ef1c750126dec83493",
+        "title": "e.g. Chapterhouse \"Pearl\"",
+        "trackId": "19QGKOXTqmk1ezHQpiUIwA"
+      },
+      "elementId": "item286",
+      "href": "https://everynoise.com/engenremap-shoegaze.html"
+    },
+    {
+      "genreName": "shimmer pop",
+      "positioning": {
+        "top": 5231,
+        "left": 573
+      },
+      "style": {
+        "color": "#a9862b",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3f7dd00abe1ba0d6feeee3ff3756ddf56290df77",
+        "title": "e.g. St. Lucia \"Dancing On Glass\"",
+        "trackId": "0aersVHlGGXcHeRvHtuaSt"
+      },
+      "elementId": "item424",
+      "href": "https://everynoise.com/engenremap-shimmerpop.html"
+    },
+    {
+      "genreName": "noise pop",
+      "positioning": {
+        "top": 10637,
+        "left": 337
+      },
+      "style": {
+        "color": "#ad725a",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3a8c27d8264a0a8de4ba68fd472e4bb490015214",
+        "title": "e.g. Deerhunter \"Revival\"",
+        "trackId": "2h1tUggJBTBYNbi2SqM4tK"
+      },
+      "elementId": "item434",
+      "href": "https://everynoise.com/engenremap-noisepop.html"
+    },
+    {
+      "genreName": "indie surf",
+      "positioning": {
+        "top": 7002,
+        "left": 366
+      },
+      "style": {
+        "color": "#bf7743",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/90e4e6d4d9d5e3b6cc4e9ca5f63284bb20fd0892",
+        "title": "e.g. Wavves \"Nine Is God\"",
+        "trackId": "5ZGM626be3ItMW4UPjfqdY"
+      },
+      "elementId": "item641",
+      "href": "https://everynoise.com/engenremap-indiesurf.html"
+    },
+    {
+      "genreName": "chillwave",
+      "positioning": {
+        "top": 6296,
+        "left": 599
+      },
+      "style": {
+        "color": "#a08b6b",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e142d104ffe00ff322e44e071f0b1b64c29efb01",
+        "title": "e.g. Washed Out \"Feel It All Around\"",
+        "trackId": "4V0x90QcMh4ZxwHzEWOdtK"
+      },
+      "elementId": "item667",
+      "href": "https://everynoise.com/engenremap-chillwave.html"
+    },
+    {
+      "genreName": "modern dream pop",
+      "positioning": {
+        "top": 6444,
+        "left": 352
+      },
+      "style": {
+        "color": "#a08968",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/afad7c000435a5c70ddd6516dced7f4106414a20",
+        "title": "e.g. Launder \"Annie Blue\"",
+        "trackId": "2CL9DIH08V6ZrpsmDMcZxM"
+      },
+      "elementId": "item693",
+      "href": "https://everynoise.com/engenremap-moderndreampop.html"
+    },
+    {
+      "genreName": "nu gaze",
+      "positioning": {
+        "top": 6419,
+        "left": 212
+      },
+      "style": {
+        "color": "#b17984",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/72e36e7f4181e7bb8a7d68a324a1b255c55b5534",
+        "title": "e.g. Ringo Deathstarr \"Kaleidoscope\"",
+        "trackId": "17djDdG4A6RaonAObaffsH"
+      },
+      "elementId": "item930",
+      "href": "https://everynoise.com/engenremap-nugaze.html"
+    }
   ]
 }

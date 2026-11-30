@@ -15,9 +15,44 @@
   },
   "elementId": "item31",
   "href": "https://everynoise.com/artistprofile.html?id=4gNSSAZEES95BsbgNdyO2O",
-  "id": "4gNSSAZEES95BsbgNdyO2O",
+  "spotifyId": "4gNSSAZEES95BsbgNdyO2O",
+  "itunesId": null,
   "genres": [
-    "irishmetal",
-    "progressivesludge"
+    {
+      "genreName": "irish metal",
+      "positioning": {
+        "top": 8334,
+        "left": 156
+      },
+      "style": {
+        "color": "#cf565a",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a656526d15fb6347c2a272910ed242255b52ed7e",
+        "title": "e.g. Ten Ton Slug \"Matriarch of Slime\"",
+        "trackId": "2LaqAG5yaeIADkmzZQLz9b"
+      },
+      "elementId": "item2517",
+      "href": "https://everynoise.com/engenremap-irishmetal.html"
+    },
+    {
+      "genreName": "progressive sludge",
+      "positioning": {
+        "top": 9908,
+        "left": 158
+      },
+      "style": {
+        "color": "#c26588",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/725813129dfae3a525feba7ded7bbefbb8b08447",
+        "title": "e.g. Kylesa \"Scapegoat - 2022 Remaster\"",
+        "trackId": "1hxxOv1emWViNUdqB5Uxe4"
+      },
+      "elementId": "item2642",
+      "href": "https://everynoise.com/engenremap-progressivesludge.html"
+    }
   ]
 }

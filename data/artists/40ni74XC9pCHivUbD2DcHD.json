@@ -15,9 +15,44 @@
   },
   "elementId": "item70",
   "href": "https://everynoise.com/artistprofile.html?id=40ni74XC9pCHivUbD2DcHD",
-  "id": "40ni74XC9pCHivUbD2DcHD",
+  "spotifyId": "40ni74XC9pCHivUbD2DcHD",
+  "itunesId": null,
   "genres": [
-    "childrenschoir",
-    "austrianchoir"
+    {
+      "genreName": "children's choir",
+      "positioning": {
+        "top": 16115,
+        "left": 547
+      },
+      "style": {
+        "color": "#51992b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3f2107152ef3fc2a84ba75c56eb46f2ad9b6633e",
+        "title": "e.g. Vienna Boys' Choir \"Kaiserwalzer, Op. 437 (Arr. Wirth) - Live\"",
+        "trackId": "7Mjox8YbydVoEDkmHNA55B"
+      },
+      "elementId": "item2531",
+      "href": "https://everynoise.com/engenremap-childrenschoir.html"
+    },
+    {
+      "genreName": "austrian choir",
+      "positioning": {
+        "top": 21681,
+        "left": 260
+      },
+      "style": {
+        "color": "#2f9d28",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b9902e3563b109b11a3671accdbf7a3ebb7a5953",
+        "title": "e.g. Vienna State Opera Chorus \"Wagner: Lohengrin, WWV 75, Act 3 Scene 1: Prelude (Sehr lebhaft)\"",
+        "trackId": "6jiObVsHgZrALo2n9mHPQe"
+      },
+      "elementId": "item5948",
+      "href": "https://everynoise.com/engenremap-austrianchoir.html"
+    }
   ]
 }

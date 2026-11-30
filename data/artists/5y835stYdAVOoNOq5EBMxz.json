@@ -15,9 +15,44 @@
   },
   "elementId": "item24",
   "href": "https://everynoise.com/artistprofile.html?id=5y835stYdAVOoNOq5EBMxz",
-  "id": "5y835stYdAVOoNOq5EBMxz",
+  "spotifyId": "5y835stYdAVOoNOq5EBMxz",
+  "itunesId": null,
   "genres": [
-    "glitch",
-    "soundart"
+    {
+      "genreName": "glitch",
+      "positioning": {
+        "top": 10664,
+        "left": 646
+      },
+      "style": {
+        "color": "#7f829d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/dce521b6eeb19252ae7c0127956cefc83184d7fa",
+        "title": "e.g. Frank Bretschneider \"A soft throbbing of time\"",
+        "trackId": "1IRR93lVJMvpGYSeGSyIAl"
+      },
+      "elementId": "item1987",
+      "href": "https://everynoise.com/engenremap-glitch.html"
+    },
+    {
+      "genreName": "sound art",
+      "positioning": {
+        "top": 16803,
+        "left": 220
+      },
+      "style": {
+        "color": "#5078b5",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/de9033c13238bb254902a6ef5e0f170b65f74c03",
+        "title": "e.g. William Basinski \"Melancholia II\"",
+        "trackId": "243SYVzBHECQf3paZxeHGd"
+      },
+      "elementId": "item3400",
+      "href": "https://everynoise.com/engenremap-soundart.html"
+    }
   ]
 }

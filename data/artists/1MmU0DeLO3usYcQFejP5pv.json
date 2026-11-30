@@ -15,10 +15,62 @@
   },
   "elementId": "item126",
   "href": "https://everynoise.com/artistprofile.html?id=1MmU0DeLO3usYcQFejP5pv",
-  "id": "1MmU0DeLO3usYcQFejP5pv",
+  "spotifyId": "1MmU0DeLO3usYcQFejP5pv",
+  "itunesId": null,
   "genres": [
-    "suomirock",
-    "classiciskelma",
-    "classicfinnishrock"
+    {
+      "genreName": "suomi rock",
+      "positioning": {
+        "top": 8934,
+        "left": 599
+      },
+      "style": {
+        "color": "#a97e10",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cbdf284169459662d42bdb6a244dcaed53fe7029",
+        "title": "e.g. Ismo Alanko \"Taiteilijaelämää\"",
+        "trackId": "5Jrw5bbvh56dZVDwQGs23d"
+      },
+      "elementId": "item940",
+      "href": "https://everynoise.com/engenremap-suomirock.html"
+    },
+    {
+      "genreName": "classic iskelma",
+      "positioning": {
+        "top": 14132,
+        "left": 711
+      },
+      "style": {
+        "color": "#7c8f07",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ec3fdd6d19eb98e1093ded5be17d89f6f9784f9c",
+        "title": "e.g. Marita Taavitsainen \"André\"",
+        "trackId": "7u8VaxyRzg4ZTcUIrCfxDt"
+      },
+      "elementId": "item1731",
+      "href": "https://everynoise.com/engenremap-classiciskelma.html"
+    },
+    {
+      "genreName": "classic finnish rock",
+      "positioning": {
+        "top": 12265,
+        "left": 686
+      },
+      "style": {
+        "color": "#988016",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f5584bb62e448fa2d14b6c74754efa2b7787ebed",
+        "title": "e.g. Blues Section \"Hey Hey Hey\"",
+        "trackId": "7tyq970eIOMQvLEyjD98w9"
+      },
+      "elementId": "item2914",
+      "href": "https://everynoise.com/engenremap-classicfinnishrock.html"
+    }
   ]
 }

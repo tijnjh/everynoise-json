@@ -15,10 +15,62 @@
   },
   "elementId": "item69",
   "href": "https://everynoise.com/artistprofile.html?id=1AiQK5vJEjhf6pFcWs5nWp",
-  "id": "1AiQK5vJEjhf6pFcWs5nWp",
+  "spotifyId": "1AiQK5vJEjhf6pFcWs5nWp",
+  "itunesId": null,
   "genres": [
-    "instrumentalfunk",
-    "britishjazz",
-    "acidjazz"
+    {
+      "genreName": "instrumental funk",
+      "positioning": {
+        "top": 13212,
+        "left": 965
+      },
+      "style": {
+        "color": "#9c8386",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/db765389a5b5ea60fd298d06f34a0ab84b6546b8",
+        "title": "e.g. The New Mastersounds \"Freckles\"",
+        "trackId": "1cGpjqxs56wNKE6LOBnUcD"
+      },
+      "elementId": "item1238",
+      "href": "https://everynoise.com/engenremap-instrumentalfunk.html"
+    },
+    {
+      "genreName": "british jazz",
+      "positioning": {
+        "top": 16540,
+        "left": 736
+      },
+      "style": {
+        "color": "#6d8b7a",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4ffa7e0b768e1ab5d17d078df367f74f199f3a49",
+        "title": "e.g. Ezra Collective \"What Am I to Do?\"",
+        "trackId": "7CLzqUggnD6KW5q8GG95ja"
+      },
+      "elementId": "item2172",
+      "href": "https://everynoise.com/engenremap-britishjazz.html"
+    },
+    {
+      "genreName": "acid jazz",
+      "positioning": {
+        "top": 4822,
+        "left": 1002
+      },
+      "style": {
+        "color": "#ac7f53",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/26a2d9cf68be7bc70fd29746418a31e317f0dd34",
+        "title": "e.g. Galliano \"Prince Of Peace\"",
+        "trackId": "0bzncFV24esz0QZOo4r1ss"
+      },
+      "elementId": "item2636",
+      "href": "https://everynoise.com/engenremap-acidjazz.html"
+    }
   ]
 }

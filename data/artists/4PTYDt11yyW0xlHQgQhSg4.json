@@ -15,9 +15,44 @@
   },
   "elementId": "item82",
   "href": "https://everynoise.com/artistprofile.html?id=4PTYDt11yyW0xlHQgQhSg4",
-  "id": "4PTYDt11yyW0xlHQgQhSg4",
+  "spotifyId": "4PTYDt11yyW0xlHQgQhSg4",
+  "itunesId": 808461828,
   "genres": [
-    "chamberchoir",
-    "schoolchoir"
+    {
+      "genreName": "chamber choir",
+      "positioning": {
+        "top": 22151,
+        "left": 110
+      },
+      "style": {
+        "color": "#219c45",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/24df2c05eef7506802f54787cf3ec8ab06f698f1",
+        "title": "e.g. Tenebrae \"Miserere\"",
+        "trackId": "2ED1VZ53iRImo252U2PEsu"
+      },
+      "elementId": "item5238",
+      "href": "https://everynoise.com/engenremap-chamberchoir.html"
+    },
+    {
+      "genreName": "school choir",
+      "positioning": {
+        "top": 17329,
+        "left": 420
+      },
+      "style": {
+        "color": "#4c9119",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/545aadc60bc956577ec7a0c24e1208643328a922",
+        "title": "e.g. The Choir of Kings School, Canterbury \"St. Columba \"The King of Love My Shepherd Is\"\"",
+        "trackId": "3vSPkAcdkvmMIO23LQAOTa"
+      },
+      "elementId": "item6151",
+      "href": "https://everynoise.com/engenremap-schoolchoir.html"
+    }
   ]
 }

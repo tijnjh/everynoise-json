@@ -15,9 +15,44 @@
   },
   "elementId": "item12",
   "href": "https://everynoise.com/artistprofile.html?id=7vFY7zTh1ZMBlD8rjubmC6",
-  "id": "7vFY7zTh1ZMBlD8rjubmC6",
+  "spotifyId": "7vFY7zTh1ZMBlD8rjubmC6",
+  "itunesId": null,
   "genres": [
-    "eritreanpop",
-    "tigrignapop"
+    {
+      "genreName": "eritrean pop",
+      "positioning": {
+        "top": 10550,
+        "left": 856
+      },
+      "style": {
+        "color": "#a38717",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/152aef8e15b15ff4f6d81e449ca517987943759b",
+        "title": "e.g. Jemal Romodan \"Gezana\"",
+        "trackId": "0na2ibGphRg7IKx6bbUCWA"
+      },
+      "elementId": "item3841",
+      "href": "https://everynoise.com/engenremap-eritreanpop.html"
+    },
+    {
+      "genreName": "tigrigna pop",
+      "positioning": {
+        "top": 12724,
+        "left": 746
+      },
+      "style": {
+        "color": "#af8709",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0fe5d5988f216d0c4e67d56106b5cc6c1e34b87c",
+        "title": "e.g. Rahel Haile \"Heji Grem\"",
+        "trackId": "1MLxlcFoOER9XusaVuc7Kd"
+      },
+      "elementId": "item4797",
+      "href": "https://everynoise.com/engenremap-tigrignapop.html"
+    }
   ]
 }

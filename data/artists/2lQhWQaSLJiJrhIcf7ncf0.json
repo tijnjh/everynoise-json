@@ -15,9 +15,44 @@
   },
   "elementId": "item99",
   "href": "https://everynoise.com/artistprofile.html?id=2lQhWQaSLJiJrhIcf7ncf0",
-  "id": "2lQhWQaSLJiJrhIcf7ncf0",
+  "spotifyId": "2lQhWQaSLJiJrhIcf7ncf0",
+  "itunesId": null,
   "genres": [
-    "funkmtg",
-    "funk150bpm"
+    {
+      "genreName": "funk mtg",
+      "positioning": {
+        "top": 8253,
+        "left": 1261
+      },
+      "style": {
+        "color": "#af8508",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1338c58c38aefa05be096424a64cac2e6f6a1b29",
+        "title": "e.g. DJ 2K DO TAQUARIL \"Se Tu Gamar Eu Só Lamento\"",
+        "trackId": "1mOhZacm8RMaoOAVGSWeNT"
+      },
+      "elementId": "item205",
+      "href": "https://everynoise.com/engenremap-funkmtg.html"
+    },
+    {
+      "genreName": "funk 150 bpm",
+      "positioning": {
+        "top": 7167,
+        "left": 1299
+      },
+      "style": {
+        "color": "#b88006",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ec73d97c7d42affdd05bb9a3cea7b569acbf4804",
+        "title": "e.g. Rennan da Penha \"SexToU\"",
+        "trackId": "0RMpa3qNoB6rlVyhRmwwVO"
+      },
+      "elementId": "item935",
+      "href": "https://everynoise.com/engenremap-funk150bpm.html"
+    }
   ]
 }

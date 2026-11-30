@@ -15,9 +15,44 @@
   },
   "elementId": "item51",
   "href": "https://everynoise.com/artistprofile.html?id=3OVmFlXlOUDDxOxnV59M9D",
-  "id": "3OVmFlXlOUDDxOxnV59M9D",
+  "spotifyId": "3OVmFlXlOUDDxOxnV59M9D",
+  "itunesId": null,
   "genres": [
-    "irishpop",
-    "musicaladvocacy"
+    {
+      "genreName": "irish pop",
+      "positioning": {
+        "top": 10539,
+        "left": 624
+      },
+      "style": {
+        "color": "#869413",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3862746d97a0e7344d0a5206e61dd2289ae27afb",
+        "title": "e.g. Le Boom \"Friday Night - Radio Edit\"",
+        "trackId": "4uQsXtL7L3o8hUn41Ehz5I"
+      },
+      "elementId": "item603",
+      "href": "https://everynoise.com/engenremap-irishpop.html"
+    },
+    {
+      "genreName": "musical advocacy",
+      "positioning": {
+        "top": 9230,
+        "left": 490
+      },
+      "style": {
+        "color": "#8e870a",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a07a1ae9d8e9a9ef04e27bc2be38828af0ee373a",
+        "title": "e.g. X Factor Finalists 2009 \"You Are Not Alone\"",
+        "trackId": "2F8PtXLzVEXA5c7xzINCAD"
+      },
+      "elementId": "item2613",
+      "href": "https://everynoise.com/engenremap-musicaladvocacy.html"
+    }
   ]
 }

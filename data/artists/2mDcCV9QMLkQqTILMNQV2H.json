@@ -15,10 +15,62 @@
   },
   "elementId": "item73",
   "href": "https://everynoise.com/artistprofile.html?id=2mDcCV9QMLkQqTILMNQV2H",
-  "id": "2mDcCV9QMLkQqTILMNQV2H",
+  "spotifyId": "2mDcCV9QMLkQqTILMNQV2H",
+  "itunesId": null,
   "genres": [
-    "swedishblackmetal",
-    "chileanmetal",
-    "chileanblackmetal"
+    {
+      "genreName": "swedish black metal",
+      "positioning": {
+        "top": 9807,
+        "left": 62
+      },
+      "style": {
+        "color": "#d23e80",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a61cc8331d3c6e98662334ae84f8d0a754fd9f9d",
+        "title": "e.g. Funeral Mist \"Naught but Death\"",
+        "trackId": "3y4sgr7zN897ck5odWN5uP"
+      },
+      "elementId": "item2996",
+      "href": "https://everynoise.com/engenremap-swedishblackmetal.html"
+    },
+    {
+      "genreName": "chilean metal",
+      "positioning": {
+        "top": 9896,
+        "left": 251
+      },
+      "style": {
+        "color": "#d35756",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5c64bdb0e969623cc750e94ec8eebf2c07e3680d",
+        "title": "e.g. Undercroft \"Carros De Fuegg\"",
+        "trackId": "2l8dOkZk5Bth3E3keO3ymH"
+      },
+      "elementId": "item4855",
+      "href": "https://everynoise.com/engenremap-chileanmetal.html"
+    },
+    {
+      "genreName": "chilean black metal",
+      "positioning": {
+        "top": 11161,
+        "left": 85
+      },
+      "style": {
+        "color": "#cf437b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b4888cf9c9012467e1eb412cb7daa3580c5eb200",
+        "title": "e.g. Miserycore \"Milicia de Rabia\"",
+        "trackId": "2Q9ioktLG7vwS7TG5qJNuM"
+      },
+      "elementId": "item6166",
+      "href": "https://everynoise.com/engenremap-chileanblackmetal.html"
+    }
   ]
 }

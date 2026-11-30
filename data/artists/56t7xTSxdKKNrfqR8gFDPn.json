@@ -15,9 +15,44 @@
   },
   "elementId": "item20",
   "href": "https://everynoise.com/artistprofile.html?id=56t7xTSxdKKNrfqR8gFDPn",
-  "id": "56t7xTSxdKKNrfqR8gFDPn",
+  "spotifyId": "56t7xTSxdKKNrfqR8gFDPn",
+  "itunesId": 264830430,
   "genres": [
-    "norwegiandeathmetal",
-    "grislydeathmetal"
+    {
+      "genreName": "norwegian death metal",
+      "positioning": {
+        "top": 10086,
+        "left": 108
+      },
+      "style": {
+        "color": "#e6367e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cbd2b961f1171aa3fc2a2335b5f60f8c17907b70",
+        "title": "e.g. Darkthrone \"Transilvanian Hunger - Studio\"",
+        "trackId": "2JIRtFAIUkd86PQD12Hm7r"
+      },
+      "elementId": "item4492",
+      "href": "https://everynoise.com/engenremap-norwegiandeathmetal.html"
+    },
+    {
+      "genreName": "grisly death metal",
+      "positioning": {
+        "top": 8322,
+        "left": 147
+      },
+      "style": {
+        "color": "#e94189",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3d2c5233139e062e98bc25c54c65a9760379d90d",
+        "title": "e.g. Skeletal Remains \"Void of Despair\"",
+        "trackId": "7KfqeyqviGbEwOKDziI4Ay"
+      },
+      "elementId": "item5510",
+      "href": "https://everynoise.com/engenremap-grislydeathmetal.html"
+    }
   ]
 }

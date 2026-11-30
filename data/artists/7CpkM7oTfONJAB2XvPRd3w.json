@@ -15,9 +15,44 @@
   },
   "elementId": "item81",
   "href": "https://everynoise.com/artistprofile.html?id=7CpkM7oTfONJAB2XvPRd3w",
-  "id": "7CpkM7oTfONJAB2XvPRd3w",
+  "spotifyId": "7CpkM7oTfONJAB2XvPRd3w",
+  "itunesId": null,
   "genres": [
-    "britishfolk",
-    "bushballad"
+    {
+      "genreName": "british folk",
+      "positioning": {
+        "top": 16565,
+        "left": 777
+      },
+      "style": {
+        "color": "#569b1c",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ed51c02cb2e8fc384dfc838869c9ec364d8eac3a",
+        "title": "e.g. Sandy Denny \"It'll Take A Long Time\"",
+        "trackId": "5Hc8WIK7qgBQ2vRSn19gG6"
+      },
+      "elementId": "item1004",
+      "href": "https://everynoise.com/engenremap-britishfolk.html"
+    },
+    {
+      "genreName": "bush ballad",
+      "positioning": {
+        "top": 15534,
+        "left": 927
+      },
+      "style": {
+        "color": "#619708",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/891c064fab1efb9369546620b34805390f101d11",
+        "title": "e.g. John Williamson \"True Blue\"",
+        "trackId": "2MGZFL6kqsXxXojlm64BUn"
+      },
+      "elementId": "item3610",
+      "href": "https://everynoise.com/engenremap-bushballad.html"
+    }
   ]
 }

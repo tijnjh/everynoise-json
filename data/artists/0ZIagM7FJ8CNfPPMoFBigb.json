@@ -15,9 +15,44 @@
   },
   "elementId": "item54",
   "href": "https://everynoise.com/artistprofile.html?id=0ZIagM7FJ8CNfPPMoFBigb",
-  "id": "0ZIagM7FJ8CNfPPMoFBigb",
+  "spotifyId": "0ZIagM7FJ8CNfPPMoFBigb",
+  "itunesId": null,
   "genres": [
-    "germanmetal",
-    "germandeathmetal"
+    {
+      "genreName": "german metal",
+      "positioning": {
+        "top": 5890,
+        "left": 249
+      },
+      "style": {
+        "color": "#d95926",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f6857a2ec6f8e6d5950c8a93e956b04cc653e6a2",
+        "title": "e.g. Iron Savior \"Heavy Metal Never Dies\"",
+        "trackId": "4mJmi9z3o1B6k2vry39Ufh"
+      },
+      "elementId": "item397",
+      "href": "https://everynoise.com/engenremap-germanmetal.html"
+    },
+    {
+      "genreName": "german death metal",
+      "positioning": {
+        "top": 6579,
+        "left": 176
+      },
+      "style": {
+        "color": "#e64471",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/dc82ba63b9027063f5d392c8fc6ba490e5c26773",
+        "title": "e.g. Deserted Fear \"Reborn Paradise\"",
+        "trackId": "07LT9HPRxaw6ZbkPZ9f4Ti"
+      },
+      "elementId": "item4392",
+      "href": "https://everynoise.com/engenremap-germandeathmetal.html"
+    }
   ]
 }

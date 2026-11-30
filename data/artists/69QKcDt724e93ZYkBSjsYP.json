@@ -15,9 +15,44 @@
   },
   "elementId": "item100",
   "href": "https://everynoise.com/artistprofile.html?id=69QKcDt724e93ZYkBSjsYP",
-  "id": "69QKcDt724e93ZYkBSjsYP",
+  "spotifyId": "69QKcDt724e93ZYkBSjsYP",
+  "itunesId": 258426684,
   "genres": [
-    "ukdance",
-    "bouncyhouse"
+    {
+      "genreName": "uk dance",
+      "positioning": {
+        "top": 2202,
+        "left": 947
+      },
+      "style": {
+        "color": "#c7842f",
+        "fontSize": "113%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d156060faa3d61d5fa3ea817f7ebc4008a954549",
+        "title": "e.g. Nathan Dawe \"21 Reasons (feat. Ella Henderson)\"",
+        "trackId": "1RF02Cf80mTaeNXG2P2boR"
+      },
+      "elementId": "item89",
+      "href": "https://everynoise.com/engenremap-ukdance.html"
+    },
+    {
+      "genreName": "bouncy house",
+      "positioning": {
+        "top": 1403,
+        "left": 925
+      },
+      "style": {
+        "color": "#e06e68",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/dc370f4b3ebba624188b3eab29fc8eef440b407a",
+        "title": "e.g. Pitch Invader \"Crush - Radio Edit\"",
+        "trackId": "31szonCobBJyBkiIrgR9Oo"
+      },
+      "elementId": "item2051",
+      "href": "https://everynoise.com/engenremap-bouncyhouse.html"
+    }
   ]
 }

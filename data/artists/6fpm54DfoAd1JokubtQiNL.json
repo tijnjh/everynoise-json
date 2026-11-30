@@ -15,9 +15,44 @@
   },
   "elementId": "item14",
   "href": "https://everynoise.com/artistprofile.html?id=6fpm54DfoAd1JokubtQiNL",
-  "id": "6fpm54DfoAd1JokubtQiNL",
+  "spotifyId": "6fpm54DfoAd1JokubtQiNL",
+  "itunesId": null,
   "genres": [
-    "anglicanliturgy",
-    "classicalorgan"
+    {
+      "genreName": "anglican liturgy",
+      "positioning": {
+        "top": 21767,
+        "left": 136
+      },
+      "style": {
+        "color": "#1da16d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bb965c9b62e021a9544c830a287d504b05cf64fe",
+        "title": "e.g. Edward Bairstow \"Let all mortal flesh keep silence\"",
+        "trackId": "4v5wcScHBySf8cxmlfuxjC"
+      },
+      "elementId": "item3517",
+      "href": "https://everynoise.com/engenremap-anglicanliturgy.html"
+    },
+    {
+      "genreName": "classical organ",
+      "positioning": {
+        "top": 19901,
+        "left": 52
+      },
+      "style": {
+        "color": "#1aa0ba",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1f4221b1da72147e5a412993633dd553c053c5a8",
+        "title": "e.g. Olivier Latry \"Fauré: Pelléas et Mélisande, Op. 80: III. Sicilienne (Arr. Robilliard)\"",
+        "trackId": "7saXrRRQh1AZbqDToa2ien"
+      },
+      "elementId": "item5032",
+      "href": "https://everynoise.com/engenremap-classicalorgan.html"
+    }
   ]
 }

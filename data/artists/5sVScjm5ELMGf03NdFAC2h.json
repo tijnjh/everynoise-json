@@ -15,9 +15,44 @@
   },
   "elementId": "item85",
   "href": "https://everynoise.com/artistprofile.html?id=5sVScjm5ELMGf03NdFAC2h",
-  "id": "5sVScjm5ELMGf03NdFAC2h",
+  "spotifyId": "5sVScjm5ELMGf03NdFAC2h",
+  "itunesId": null,
   "genres": [
-    "classichungarianpop",
-    "magyarretrodance"
+    {
+      "genreName": "classic hungarian pop",
+      "positioning": {
+        "top": 9155,
+        "left": 748
+      },
+      "style": {
+        "color": "#9c8309",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f96e7524598fa4859f0c1e22696a3198917d0e78",
+        "title": "e.g. Marta Zaray \"Homokora\"",
+        "trackId": "346sbskaY9boTa1pqwMpAG"
+      },
+      "elementId": "item3321",
+      "href": "https://everynoise.com/engenremap-classichungarianpop.html"
+    },
+    {
+      "genreName": "magyar retro dance",
+      "positioning": {
+        "top": 3544,
+        "left": 891
+      },
+      "style": {
+        "color": "#c17a1d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/01542333b200c0f99c65384ea920de5bb48b29dd",
+        "title": "e.g. Baby Sisters \"Szeresd a testem\"",
+        "trackId": "6In8RJsVCzojLbHmC2mKaz"
+      },
+      "elementId": "item3889",
+      "href": "https://everynoise.com/engenremap-magyarretrodance.html"
+    }
   ]
 }

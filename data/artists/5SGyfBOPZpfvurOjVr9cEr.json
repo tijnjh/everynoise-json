@@ -15,9 +15,44 @@
   },
   "elementId": "item21",
   "href": "https://everynoise.com/artistprofile.html?id=5SGyfBOPZpfvurOjVr9cEr",
-  "id": "5SGyfBOPZpfvurOjVr9cEr",
+  "spotifyId": "5SGyfBOPZpfvurOjVr9cEr",
+  "itunesId": null,
   "genres": [
-    "canadianccm",
-    "deepchristianrock"
+    {
+      "genreName": "canadian ccm",
+      "positioning": {
+        "top": 7124,
+        "left": 408
+      },
+      "style": {
+        "color": "#9c880b",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3aa430fafb7622bce677d7e7fe4dab00fd54a4ec",
+        "title": "e.g. Hawk Nelson \"Sold Out\"",
+        "trackId": "1WyBe9jWz0wbwUItMAnaLb"
+      },
+      "elementId": "item1423",
+      "href": "https://everynoise.com/engenremap-canadianccm.html"
+    },
+    {
+      "genreName": "deep christian rock",
+      "positioning": {
+        "top": 9131,
+        "left": 566
+      },
+      "style": {
+        "color": "#8f8114",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/786a4ed55e07622ce3eb84d8b843f953504bb526",
+        "title": "e.g. Daniel Amos \"Shotgun Angel\"",
+        "trackId": "4eSMEn7XUPJjWU7HCJv96d"
+      },
+      "elementId": "item3226",
+      "href": "https://everynoise.com/engenremap-deepchristianrock.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item49",
   "href": "https://everynoise.com/artistprofile.html?id=3gSTjwtSzCzkTuY2RqhOru",
-  "id": "3gSTjwtSzCzkTuY2RqhOru",
+  "spotifyId": "3gSTjwtSzCzkTuY2RqhOru",
+  "itunesId": null,
   "genres": [
-    "newjerseypunk",
-    "asburyparkindie"
+    {
+      "genreName": "new jersey punk",
+      "positioning": {
+        "top": 10196,
+        "left": 296
+      },
+      "style": {
+        "color": "#d75520",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4427300714c7df4c0e0407eb1b418b37c9d83bdf",
+        "title": "e.g. The Ergs! \"Hey Jealousy\"",
+        "trackId": "1zVuOp3i19QqXmKDFey7i2"
+      },
+      "elementId": "item1673",
+      "href": "https://everynoise.com/engenremap-newjerseypunk.html"
+    },
+    {
+      "genreName": "asbury park indie",
+      "positioning": {
+        "top": 10501,
+        "left": 512
+      },
+      "style": {
+        "color": "#a07d20",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/af6ccb61397eed55b7f2a021a8b3eb93daa27ec0",
+        "title": "e.g. Little Hag \"Tetris\"",
+        "trackId": "2U5iGpjELasQ0uepZtFAnx"
+      },
+      "elementId": "item2009",
+      "href": "https://everynoise.com/engenremap-asburyparkindie.html"
+    }
   ]
 }

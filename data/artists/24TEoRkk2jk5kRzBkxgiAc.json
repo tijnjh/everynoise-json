@@ -15,9 +15,44 @@
   },
   "elementId": "item31",
   "href": "https://everynoise.com/artistprofile.html?id=24TEoRkk2jk5kRzBkxgiAc",
-  "id": "24TEoRkk2jk5kRzBkxgiAc",
+  "spotifyId": "24TEoRkk2jk5kRzBkxgiAc",
+  "itunesId": null,
   "genres": [
-    "punta",
-    "puntarock"
+    {
+      "genreName": "punta",
+      "positioning": {
+        "top": 6805,
+        "left": 1041
+      },
+      "style": {
+        "color": "#be7a10",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e76fcf56e439bc4d3d24cda14ff53bfe48307f18",
+        "title": "e.g. Los Silver Star \"El Pato y la Gallina\"",
+        "trackId": "1LWk0hrphIPqDorCCzASZF"
+      },
+      "elementId": "item3985",
+      "href": "https://everynoise.com/engenremap-punta.html"
+    },
+    {
+      "genreName": "punta rock",
+      "positioning": {
+        "top": 6915,
+        "left": 1021
+      },
+      "style": {
+        "color": "#c7770c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9f3d8566b5158310e5da4f7105c599ae3c09484f",
+        "title": "e.g. Mohobub \"Garifuna Punta\"",
+        "trackId": "0mDcnE7ZElnQugHMOXYmlJ"
+      },
+      "elementId": "item3990",
+      "href": "https://everynoise.com/engenremap-puntarock.html"
+    }
   ]
 }

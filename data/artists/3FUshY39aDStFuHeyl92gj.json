@@ -15,9 +15,44 @@
   },
   "elementId": "item211",
   "href": "https://everynoise.com/artistprofile.html?id=3FUshY39aDStFuHeyl92gj",
-  "id": "3FUshY39aDStFuHeyl92gj",
+  "spotifyId": "3FUshY39aDStFuHeyl92gj",
+  "itunesId": null,
   "genres": [
-    "melodicmetalcore",
-    "melodichardcore"
+    {
+      "genreName": "melodic metalcore",
+      "positioning": {
+        "top": 5715,
+        "left": 201
+      },
+      "style": {
+        "color": "#e94c2f",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/819ad3103bc07695733e8148d15a569a08041464",
+        "title": "e.g. Unearth \"My Will Be Done\"",
+        "trackId": "76u2aab2a33Ohs7dOKoUOa"
+      },
+      "elementId": "item208",
+      "href": "https://everynoise.com/engenremap-melodicmetalcore.html"
+    },
+    {
+      "genreName": "melodic hardcore",
+      "positioning": {
+        "top": 8693,
+        "left": 245
+      },
+      "style": {
+        "color": "#e74e15",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a013b987d3c93c8a6073acb358d47d07b0c5b0ce",
+        "title": "e.g. Strike Anywhere \"I'm Your Opposite Number\"",
+        "trackId": "4eFitXM5sj5S708388O7D3"
+      },
+      "elementId": "item2006",
+      "href": "https://everynoise.com/engenremap-melodichardcore.html"
+    }
   ]
 }

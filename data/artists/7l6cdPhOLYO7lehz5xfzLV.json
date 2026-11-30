@@ -15,9 +15,44 @@
   },
   "elementId": "item104",
   "href": "https://everynoise.com/artistprofile.html?id=7l6cdPhOLYO7lehz5xfzLV",
-  "id": "7l6cdPhOLYO7lehz5xfzLV",
+  "spotifyId": "7l6cdPhOLYO7lehz5xfzLV",
+  "itunesId": null,
   "genres": [
-    "mexicanhiphop",
-    "mexicanindie"
+    {
+      "genreName": "mexican hip hop",
+      "positioning": {
+        "top": 6803,
+        "left": 1112
+      },
+      "style": {
+        "color": "#a98404",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/02245b0342a74112139e08d5a6bd80d349b305bd",
+        "title": "e.g. Eptos Uno \"Un Momento\"",
+        "trackId": "1nVDfIjgVWJqVyUoKhw39u"
+      },
+      "elementId": "item144",
+      "href": "https://everynoise.com/engenremap-mexicanhiphop.html"
+    },
+    {
+      "genreName": "mexican indie",
+      "positioning": {
+        "top": 5523,
+        "left": 670
+      },
+      "style": {
+        "color": "#a5882e",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ae075d5afdff8c50314fe384267bc3861f256aa2",
+        "title": "e.g. Disco Ruido \"Go Twisters\"",
+        "trackId": "2ZaGShFCTU1PptY61nLzoT"
+      },
+      "elementId": "item499",
+      "href": "https://everynoise.com/engenremap-mexicanindie.html"
+    }
   ]
 }

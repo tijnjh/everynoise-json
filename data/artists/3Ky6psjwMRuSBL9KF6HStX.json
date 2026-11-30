@@ -15,10 +15,62 @@
   },
   "elementId": "item147",
   "href": "https://everynoise.com/artistprofile.html?id=3Ky6psjwMRuSBL9KF6HStX",
-  "id": "3Ky6psjwMRuSBL9KF6HStX",
+  "spotifyId": "3Ky6psjwMRuSBL9KF6HStX",
+  "itunesId": 1483147627,
   "genres": [
-    "atmosphericblackmetal",
-    "swissblackmetal",
-    "medievalblackmetal"
+    {
+      "genreName": "atmospheric black metal",
+      "positioning": {
+        "top": 10342,
+        "left": 50
+      },
+      "style": {
+        "color": "#b658b9",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/23b1b42c8e08f3bb6d457dcc9a79a2c725118ad1",
+        "title": "e.g. Fen \"The Dead Light, Pt. 2\"",
+        "trackId": "2F2N5KXgqg4bimIjdoMCGa"
+      },
+      "elementId": "item2248",
+      "href": "https://everynoise.com/engenremap-atmosphericblackmetal.html"
+    },
+    {
+      "genreName": "swiss black metal",
+      "positioning": {
+        "top": 7174,
+        "left": 129
+      },
+      "style": {
+        "color": "#d34c80",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/127731a9d841087227af698081769b63f907dc14",
+        "title": "e.g. Aara \"Phthonos I\"",
+        "trackId": "1wTkT3b4kn7qENfiAtoNVr"
+      },
+      "elementId": "item4598",
+      "href": "https://everynoise.com/engenremap-swissblackmetal.html"
+    },
+    {
+      "genreName": "medieval black metal",
+      "positioning": {
+        "top": 11002,
+        "left": 83
+      },
+      "style": {
+        "color": "#cd419e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e775db4076f6fef3367ae58aaa6d7bb451583737",
+        "title": "e.g. Ungfell \"De Türst und s Wüetisheer\"",
+        "trackId": "5jmi7WrH1cMXhsSl01e1dL"
+      },
+      "elementId": "item4837",
+      "href": "https://everynoise.com/engenremap-medievalblackmetal.html"
+    }
   ]
 }

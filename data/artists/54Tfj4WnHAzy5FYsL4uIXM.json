@@ -15,9 +15,44 @@
   },
   "elementId": "item101",
   "href": "https://everynoise.com/artistprofile.html?id=54Tfj4WnHAzy5FYsL4uIXM",
-  "id": "54Tfj4WnHAzy5FYsL4uIXM",
+  "spotifyId": "54Tfj4WnHAzy5FYsL4uIXM",
+  "itunesId": null,
   "genres": [
-    "welshrock",
-    "welshhiphop"
+    {
+      "genreName": "welsh rock",
+      "positioning": {
+        "top": 7174,
+        "left": 380
+      },
+      "style": {
+        "color": "#b6771a",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4eafc99653bae4e5815fed3ae6467726e98341d0",
+        "title": "e.g. Yr Ods \"Y Bêl yn Rowlio\"",
+        "trackId": "7ixzHhNTLNmlQ0sOLrwLnm"
+      },
+      "elementId": "item1347",
+      "href": "https://everynoise.com/engenremap-welshrock.html"
+    },
+    {
+      "genreName": "welsh hip hop",
+      "positioning": {
+        "top": 6729,
+        "left": 949
+      },
+      "style": {
+        "color": "#ac8432",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a05c562118468027adba64c82c28eacd235c9e7a",
+        "title": "e.g. Local \"Allstars Mic (feat. DnB Allstars)\"",
+        "trackId": "5CDSFSwAyL9Ck7sSKjQtdY"
+      },
+      "elementId": "item3384",
+      "href": "https://everynoise.com/engenremap-welshhiphop.html"
+    }
   ]
 }

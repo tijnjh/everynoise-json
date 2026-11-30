@@ -15,9 +15,44 @@
   },
   "elementId": "item93",
   "href": "https://everynoise.com/artistprofile.html?id=0bEcCKYQTH9obXZO5FMl8r",
-  "id": "0bEcCKYQTH9obXZO5FMl8r",
+  "spotifyId": "0bEcCKYQTH9obXZO5FMl8r",
+  "itunesId": null,
   "genres": [
-    "progressivethrash",
-    "chileanmetal"
+    {
+      "genreName": "progressive thrash",
+      "positioning": {
+        "top": 7694,
+        "left": 231
+      },
+      "style": {
+        "color": "#d95c52",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d289cea201dbb379fac5588c721501c368e48fab",
+        "title": "e.g. Vektor \"Tetrastructural Minds\"",
+        "trackId": "7vuI7MKPrRX3vPbsft78qz"
+      },
+      "elementId": "item4505",
+      "href": "https://everynoise.com/engenremap-progressivethrash.html"
+    },
+    {
+      "genreName": "chilean metal",
+      "positioning": {
+        "top": 9896,
+        "left": 251
+      },
+      "style": {
+        "color": "#d35756",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5c64bdb0e969623cc750e94ec8eebf2c07e3680d",
+        "title": "e.g. Undercroft \"Carros De Fuegg\"",
+        "trackId": "2l8dOkZk5Bth3E3keO3ymH"
+      },
+      "elementId": "item4855",
+      "href": "https://everynoise.com/engenremap-chileanmetal.html"
+    }
   ]
 }

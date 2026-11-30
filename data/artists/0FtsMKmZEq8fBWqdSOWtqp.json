@@ -15,9 +15,44 @@
   },
   "elementId": "item31",
   "href": "https://everynoise.com/artistprofile.html?id=0FtsMKmZEq8fBWqdSOWtqp",
-  "id": "0FtsMKmZEq8fBWqdSOWtqp",
+  "spotifyId": "0FtsMKmZEq8fBWqdSOWtqp",
+  "itunesId": null,
   "genres": [
-    "melodicrap",
-    "calirap"
+    {
+      "genreName": "melodic rap",
+      "positioning": {
+        "top": 4726,
+        "left": 1060
+      },
+      "style": {
+        "color": "#979c02",
+        "fontSize": "119%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5375749526c97f47a4dd645ca575a107c3423c13",
+        "title": "e.g. Rich The Kid \"Plug Walk\"",
+        "trackId": "1ZAyjvIk9YiD76yYy0TEG6"
+      },
+      "elementId": "item34",
+      "href": "https://everynoise.com/engenremap-melodicrap.html"
+    },
+    {
+      "genreName": "cali rap",
+      "positioning": {
+        "top": 7215,
+        "left": 1101
+      },
+      "style": {
+        "color": "#a28902",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9e5d10beeb9088f6970b68d0e4b6fa94503847ee",
+        "title": "e.g. Lil Yase \"Get It In - Remix\"",
+        "trackId": "7hfeg28hyWvglV5it9RuA8"
+      },
+      "elementId": "item268",
+      "href": "https://everynoise.com/engenremap-calirap.html"
+    }
   ]
 }

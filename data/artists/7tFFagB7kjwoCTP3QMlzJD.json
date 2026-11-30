@@ -15,9 +15,44 @@
   },
   "elementId": "item12",
   "href": "https://everynoise.com/artistprofile.html?id=7tFFagB7kjwoCTP3QMlzJD",
-  "id": "7tFFagB7kjwoCTP3QMlzJD",
+  "spotifyId": "7tFFagB7kjwoCTP3QMlzJD",
+  "itunesId": 39344033,
   "genres": [
-    "ectofolk",
-    "bostonfolk"
+    {
+      "genreName": "ectofolk",
+      "positioning": {
+        "top": 14192,
+        "left": 624
+      },
+      "style": {
+        "color": "#6a980b",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/53706a1fbab873e05a8385c6988bfde69760b4b4",
+        "title": "e.g. Dar Williams \"The Beauty Of The Rain\"",
+        "trackId": "1BTuLC5SER17fj9WEnFy1y"
+      },
+      "elementId": "item652",
+      "href": "https://everynoise.com/engenremap-ectofolk.html"
+    },
+    {
+      "genreName": "boston folk",
+      "positioning": {
+        "top": 14601,
+        "left": 607
+      },
+      "style": {
+        "color": "#669b0c",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/03636693c01676b5423dc1c1690afce26d46dbf1",
+        "title": "e.g. Lula Wiles \"Love Gone Wrong\"",
+        "trackId": "4x3c8AbiCt9HV9E4rXsseZ"
+      },
+      "elementId": "item1199",
+      "href": "https://everynoise.com/engenremap-bostonfolk.html"
+    }
   ]
 }

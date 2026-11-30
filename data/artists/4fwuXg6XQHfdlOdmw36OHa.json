@@ -15,10 +15,62 @@
   },
   "elementId": "item25",
   "href": "https://everynoise.com/artistprofile.html?id=4fwuXg6XQHfdlOdmw36OHa",
-  "id": "4fwuXg6XQHfdlOdmw36OHa",
+  "spotifyId": "4fwuXg6XQHfdlOdmw36OHa",
+  "itunesId": null,
   "genres": [
-    "ukpop",
-    "talentshow",
-    "britishsoul"
+    {
+      "genreName": "uk pop",
+      "positioning": {
+        "top": 8311,
+        "left": 760
+      },
+      "style": {
+        "color": "#989104",
+        "fontSize": "119%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/28f56f19466d4fd09f4e791e0f40bd694c5c6cf9",
+        "title": "e.g. Griff \"Vertigo\"",
+        "trackId": "7KQejvX8GC4qMjB8vWSp2p"
+      },
+      "elementId": "item33",
+      "href": "https://everynoise.com/engenremap-ukpop.html"
+    },
+    {
+      "genreName": "talent show",
+      "positioning": {
+        "top": 4617,
+        "left": 683
+      },
+      "style": {
+        "color": "#b18405",
+        "fontSize": "111%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9569ed39233720069f71c9e0503af9b2862c33d6",
+        "title": "e.g. Olly Murs \"Troublemaker (feat. Flo Rida)\"",
+        "trackId": "6s8nHXTJVqFjXE4yVZPDHR"
+      },
+      "elementId": "item112",
+      "href": "https://everynoise.com/engenremap-talentshow.html"
+    },
+    {
+      "genreName": "british soul",
+      "positioning": {
+        "top": 6791,
+        "left": 847
+      },
+      "style": {
+        "color": "#998a0f",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7c85f376ca9618554d26d16c4768431da5ce20af",
+        "title": "e.g. GABRIELLE \"Out Of Reach\"",
+        "trackId": "0HKD13PLq2WicViBBhSrOl"
+      },
+      "elementId": "item171",
+      "href": "https://everynoise.com/engenremap-britishsoul.html"
+    }
   ]
 }

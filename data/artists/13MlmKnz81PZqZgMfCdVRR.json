@@ -15,9 +15,44 @@
   },
   "elementId": "item6",
   "href": "https://everynoise.com/artistprofile.html?id=13MlmKnz81PZqZgMfCdVRR",
-  "id": "13MlmKnz81PZqZgMfCdVRR",
+  "spotifyId": "13MlmKnz81PZqZgMfCdVRR",
+  "itunesId": 55154735,
   "genres": [
-    "vintageitaliansoundtrack",
-    "italianlibrarymusic"
+    {
+      "genreName": "vintage italian soundtrack",
+      "positioning": {
+        "top": 17037,
+        "left": 394
+      },
+      "style": {
+        "color": "#509a9e",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/495e10e122b3556fae6daead0ab017e93c37175b",
+        "title": "e.g. Gianni Ferrio \"Elena Elena\"",
+        "trackId": "2Y5IAZBw7mSct1jpLck07h"
+      },
+      "elementId": "item1472",
+      "href": "https://everynoise.com/engenremap-vintageitaliansoundtrack.html"
+    },
+    {
+      "genreName": "italian library music",
+      "positioning": {
+        "top": 14069,
+        "left": 615
+      },
+      "style": {
+        "color": "#6e9aa4",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/11f9ef192a3fc7cbdb6468879432c503185849dc",
+        "title": "e.g. Giuliano Sorgini \"Curiosità\"",
+        "trackId": "17tJb1wHHddKSf0tBl3bcn"
+      },
+      "elementId": "item3641",
+      "href": "https://everynoise.com/engenremap-italianlibrarymusic.html"
+    }
   ]
 }

@@ -15,10 +15,62 @@
   },
   "elementId": "item22",
   "href": "https://everynoise.com/artistprofile.html?id=6yzuBFtT6dK2aQMZJZtcB1",
-  "id": "6yzuBFtT6dK2aQMZJZtcB1",
+  "spotifyId": "6yzuBFtT6dK2aQMZJZtcB1",
+  "itunesId": null,
   "genres": [
-    "bubblegrunge",
-    "countrygaze",
-    "surfpunk"
+    {
+      "genreName": "bubblegrunge",
+      "positioning": {
+        "top": 9537,
+        "left": 388
+      },
+      "style": {
+        "color": "#a57f26",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/846beb5ca15d8c4cd98ef88154e1221d9122129f",
+        "title": "e.g. Remember Sports \"Get Bummed Out\"",
+        "trackId": "43rJxnkXh5fa841vweoXiL"
+      },
+      "elementId": "item500",
+      "href": "https://everynoise.com/engenremap-bubblegrunge.html"
+    },
+    {
+      "genreName": "countrygaze",
+      "positioning": {
+        "top": 13763,
+        "left": 466
+      },
+      "style": {
+        "color": "#71933c",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e2d939054c9d00c2d5a63619daa6f787c05cef2a",
+        "title": "e.g. Adrianne Lenker \"anything\"",
+        "trackId": "4PwWESSlTwzvw9B7bmtTLS"
+      },
+      "elementId": "item608",
+      "href": "https://everynoise.com/engenremap-countrygaze.html"
+    },
+    {
+      "genreName": "surf punk",
+      "positioning": {
+        "top": 8210,
+        "left": 306
+      },
+      "style": {
+        "color": "#cd5e59",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e231893d615d5b3bcbc6093dc1e35aa44590af82",
+        "title": "e.g. Beach Goons \"Hunny Bunnies\"",
+        "trackId": "5f374Wc8HcUD37RHmNxDNO"
+      },
+      "elementId": "item1394",
+      "href": "https://everynoise.com/engenremap-surfpunk.html"
+    }
   ]
 }

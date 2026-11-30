@@ -15,16 +15,170 @@
   },
   "elementId": "item86",
   "href": "https://everynoise.com/artistprofile.html?id=6I2DJf8fZwixA0GTLAvR1b",
-  "id": "6I2DJf8fZwixA0GTLAvR1b",
+  "spotifyId": "6I2DJf8fZwixA0GTLAvR1b",
+  "itunesId": 4262282,
   "genres": [
-    "cantautor",
-    "trova",
-    "folkloreargentino",
-    "nuevacancion",
-    "rocknacional",
-    "musicaandina",
-    "folkloresurero",
-    "zamba",
-    "guitarraargentina"
+    {
+      "genreName": "cantautor",
+      "positioning": {
+        "top": 13996,
+        "left": 763
+      },
+      "style": {
+        "color": "#7e900d",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cfdb3c31b1b2cf09906e6e1a6aa7dd9fd61d5ef6",
+        "title": "e.g. Pedro Guerra \"Loco\"",
+        "trackId": "4OCBvT6SZHbNVQF4i2x5HX"
+      },
+      "elementId": "item258",
+      "href": "https://everynoise.com/engenremap-cantautor.html"
+    },
+    {
+      "genreName": "trova",
+      "positioning": {
+        "top": 16715,
+        "left": 860
+      },
+      "style": {
+        "color": "#619812",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3e4ce0bac763515aedd38d71848b1243ef852777",
+        "title": "e.g. Santiago Feliú \"Para Bárbara\"",
+        "trackId": "1osBVTaQ0sK1omLUlP7CWi"
+      },
+      "elementId": "item672",
+      "href": "https://everynoise.com/engenremap-trova.html"
+    },
+    {
+      "genreName": "folklore argentino",
+      "positioning": {
+        "top": 16465,
+        "left": 933
+      },
+      "style": {
+        "color": "#6f9318",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2e2545e44d68612a1ceeafde889349a8ef7a69bb",
+        "title": "e.g. Peteco Carabajal \"Bajo la Sombra de un Árbol\"",
+        "trackId": "3qJoxHKIggEiseJWAALdbU"
+      },
+      "elementId": "item879",
+      "href": "https://everynoise.com/engenremap-folkloreargentino.html"
+    },
+    {
+      "genreName": "nueva cancion",
+      "positioning": {
+        "top": 17709,
+        "left": 911
+      },
+      "style": {
+        "color": "#599a15",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1f3cdd51f44d4dd65628f01531f0f04000107ab2",
+        "title": "e.g. Quilapayún \"La Muralla\"",
+        "trackId": "0mVONIZXWCRXVueqDXZuUm"
+      },
+      "elementId": "item963",
+      "href": "https://everynoise.com/engenremap-nuevacancion.html"
+    },
+    {
+      "genreName": "rock nacional",
+      "positioning": {
+        "top": 15196,
+        "left": 718
+      },
+      "style": {
+        "color": "#768d2e",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b6d38fbaa3bc9cf9fd33d936e182edc955cb29ef",
+        "title": "e.g. Manal \"Jugo de Tomate\"",
+        "trackId": "0agzpJR3jRbfLKhG5nWxx3"
+      },
+      "elementId": "item1118",
+      "href": "https://everynoise.com/engenremap-rocknacional.html"
+    },
+    {
+      "genreName": "musica andina",
+      "positioning": {
+        "top": 15285,
+        "left": 929
+      },
+      "style": {
+        "color": "#759438",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/42263de837e848d832d010b2c98457c09427bf3e",
+        "title": "e.g. Mallku De Los Andes \"Flor Hermosa\"",
+        "trackId": "0zXR77X03NKuehNjDpiPxm"
+      },
+      "elementId": "item1842",
+      "href": "https://everynoise.com/engenremap-musicaandina.html"
+    },
+    {
+      "genreName": "folklore surero",
+      "positioning": {
+        "top": 20176,
+        "left": 1086
+      },
+      "style": {
+        "color": "#509d2b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3a425e01a4d0952c06d5452c86e05c1a172395b7",
+        "title": "e.g. Gustavo Guichón \"Payada al Caballo - Milonga\"",
+        "trackId": "6t7snF2m3avgXn8MpEkEWq"
+      },
+      "elementId": "item2431",
+      "href": "https://everynoise.com/engenremap-folkloresurero.html"
+    },
+    {
+      "genreName": "zamba",
+      "positioning": {
+        "top": 18936,
+        "left": 1058
+      },
+      "style": {
+        "color": "#549823",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/287c1de042231e4d89e08a2be87342c08924540f",
+        "title": "e.g. Los Fronterizos \"Zamba Del Negro Alegre\"",
+        "trackId": "7surOH29RMSvRAdInzGhLU"
+      },
+      "elementId": "item2942",
+      "href": "https://everynoise.com/engenremap-zamba.html"
+    },
+    {
+      "genreName": "guitarra argentina",
+      "positioning": {
+        "top": 20953,
+        "left": 1079
+      },
+      "style": {
+        "color": "#3ba795",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f2bce867ecd8830d85a8de5e6f37d2ef8553e313",
+        "title": "e.g. Juan Falú \"Ya me Voy\"",
+        "trackId": "6BWU3P2Q73XEicLPQTAgCN"
+      },
+      "elementId": "item4275",
+      "href": "https://everynoise.com/engenremap-guitarraargentina.html"
+    }
   ]
 }

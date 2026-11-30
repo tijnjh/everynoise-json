@@ -15,9 +15,44 @@
   },
   "elementId": "item78",
   "href": "https://everynoise.com/artistprofile.html?id=6uGKydhYXrVOEXM6QbVzyH",
-  "id": "6uGKydhYXrVOEXM6QbVzyH",
+  "spotifyId": "6uGKydhYXrVOEXM6QbVzyH",
+  "itunesId": null,
   "genres": [
-    "dutchpop",
-    "vocalhouse"
+    {
+      "genreName": "dutch pop",
+      "positioning": {
+        "top": 9749,
+        "left": 708
+      },
+      "style": {
+        "color": "#8c8d09",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e58a6b3c59fd208fa3a7e1ffecd0fd22ede4baca",
+        "title": "e.g. Maan \"Stiekem\"",
+        "trackId": "4fWyBvLIPO68D2Ff87t1em"
+      },
+      "elementId": "item367",
+      "href": "https://everynoise.com/engenremap-dutchpop.html"
+    },
+    {
+      "genreName": "vocal house",
+      "positioning": {
+        "top": 1170,
+        "left": 1101
+      },
+      "style": {
+        "color": "#c77c5d",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/154e5416c913491a1fbb6f5ba1573253da1764ed",
+        "title": "e.g. David Morales \"Needin' U (I Needed U) - Radio Mix\"",
+        "trackId": "7GCdYWykXhqB91Wnnjvqhu"
+      },
+      "elementId": "item915",
+      "href": "https://everynoise.com/engenremap-vocalhouse.html"
+    }
   ]
 }

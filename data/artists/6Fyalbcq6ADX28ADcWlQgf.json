@@ -15,9 +15,44 @@
   },
   "elementId": "item31",
   "href": "https://everynoise.com/artistprofile.html?id=6Fyalbcq6ADX28ADcWlQgf",
-  "id": "6Fyalbcq6ADX28ADcWlQgf",
+  "spotifyId": "6Fyalbcq6ADX28ADcWlQgf",
+  "itunesId": null,
   "genres": [
-    "protohyperpop",
-    "tontipop"
+    {
+      "genreName": "proto-hyperpop",
+      "positioning": {
+        "top": 5460,
+        "left": 834
+      },
+      "style": {
+        "color": "#a88643",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/45ffb6371104d20d77be9122964bf00f17d50c2a",
+        "title": "e.g. EASYFUN \"Be Your USA\"",
+        "trackId": "2v3wrFuzJTGl9e4seco6n4"
+      },
+      "elementId": "item1115",
+      "href": "https://everynoise.com/engenremap-protohyperpop.html"
+    },
+    {
+      "genreName": "tontipop",
+      "positioning": {
+        "top": 5582,
+        "left": 551
+      },
+      "style": {
+        "color": "#b2841d",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/511d9e0ca8b9f79fda50bcafb80138a1b8e3f03b",
+        "title": "e.g. Confeti de Odio \"Viernes Siento Amor\"",
+        "trackId": "5RoHs6F9G5eH1kl488diEu"
+      },
+      "elementId": "item1288",
+      "href": "https://everynoise.com/engenremap-tontipop.html"
+    }
   ]
 }

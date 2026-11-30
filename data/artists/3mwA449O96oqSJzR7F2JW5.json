@@ -15,9 +15,44 @@
   },
   "elementId": "item26",
   "href": "https://everynoise.com/artistprofile.html?id=3mwA449O96oqSJzR7F2JW5",
-  "id": "3mwA449O96oqSJzR7F2JW5",
+  "spotifyId": "3mwA449O96oqSJzR7F2JW5",
+  "itunesId": 1170184301,
   "genres": [
-    "icelandicpop",
-    "icelandicclassical"
+    {
+      "genreName": "icelandic pop",
+      "positioning": {
+        "top": 10031,
+        "left": 683
+      },
+      "style": {
+        "color": "#868d19",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ea5d67e01cd2faa3da19ba7867da699d4a5900c4",
+        "title": "e.g. Friðrik Dór \"Í síðasta skipti\"",
+        "trackId": "0s6wluanO3gDy0IU5wyQYW"
+      },
+      "elementId": "item1391",
+      "href": "https://everynoise.com/engenremap-icelandicpop.html"
+    },
+    {
+      "genreName": "icelandic classical",
+      "positioning": {
+        "top": 20088,
+        "left": 346
+      },
+      "style": {
+        "color": "#23a3ae",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/43bc57c08fb08e8797c407bba62a5e4b6f8d0613",
+        "title": "e.g. Ólafur Arnalds \"Reminiscence\"",
+        "trackId": "7tJi6GDPUK9PgIA44dLWtn"
+      },
+      "elementId": "item1518",
+      "href": "https://everynoise.com/engenremap-icelandicclassical.html"
+    }
   ]
 }

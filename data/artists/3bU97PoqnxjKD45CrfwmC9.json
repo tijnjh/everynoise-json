@@ -15,9 +15,44 @@
   },
   "elementId": "item106",
   "href": "https://everynoise.com/artistprofile.html?id=3bU97PoqnxjKD45CrfwmC9",
-  "id": "3bU97PoqnxjKD45CrfwmC9",
+  "spotifyId": "3bU97PoqnxjKD45CrfwmC9",
+  "itunesId": 5880721,
   "genres": [
-    "talentshow",
-    "outsider"
+    {
+      "genreName": "talent show",
+      "positioning": {
+        "top": 4617,
+        "left": 683
+      },
+      "style": {
+        "color": "#b18405",
+        "fontSize": "111%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9569ed39233720069f71c9e0503af9b2862c33d6",
+        "title": "e.g. Olly Murs \"Troublemaker (feat. Flo Rida)\"",
+        "trackId": "6s8nHXTJVqFjXE4yVZPDHR"
+      },
+      "elementId": "item112",
+      "href": "https://everynoise.com/engenremap-talentshow.html"
+    },
+    {
+      "genreName": "outsider",
+      "positioning": {
+        "top": 15442,
+        "left": 583
+      },
+      "style": {
+        "color": "#6c7e4d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e26c3352c1c75112ecedf3cef495e628bdb5b561",
+        "title": "e.g. Daniel Johnston \"Walking the Cow\"",
+        "trackId": "7GnsF8ycXY7Xh89DuQX7R6"
+      },
+      "elementId": "item3019",
+      "href": "https://everynoise.com/engenremap-outsider.html"
+    }
   ]
 }

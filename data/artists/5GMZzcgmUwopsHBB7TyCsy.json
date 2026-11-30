@@ -15,9 +15,44 @@
   },
   "elementId": "item63",
   "href": "https://everynoise.com/artistprofile.html?id=5GMZzcgmUwopsHBB7TyCsy",
-  "id": "5GMZzcgmUwopsHBB7TyCsy",
+  "spotifyId": "5GMZzcgmUwopsHBB7TyCsy",
+  "itunesId": null,
   "genres": [
-    "folkpop",
-    "newamericana"
+    {
+      "genreName": "folk-pop",
+      "positioning": {
+        "top": 11056,
+        "left": 583
+      },
+      "style": {
+        "color": "#88910a",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/91913c54e76ab68663419c0710d9fba7e2e9c82e",
+        "title": "e.g. The Head And The Heart \"Rivers and Roads\"",
+        "trackId": "3z7kvwJVRfA4HCOfm9ngog"
+      },
+      "elementId": "item188",
+      "href": "https://everynoise.com/engenremap-folkpop.html"
+    },
+    {
+      "genreName": "new americana",
+      "positioning": {
+        "top": 14205,
+        "left": 618
+      },
+      "style": {
+        "color": "#799210",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a61f0bc45c93c97763ab3e4d84b1c89e9a355251",
+        "title": "e.g. Justin Townes Earle \"Maybe A Moment\"",
+        "trackId": "5tZGN34gCAwk7Rz3RXy3Dv"
+      },
+      "elementId": "item353",
+      "href": "https://everynoise.com/engenremap-newamericana.html"
+    }
   ]
 }

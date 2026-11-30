@@ -15,9 +15,44 @@
   },
   "elementId": "item35",
   "href": "https://everynoise.com/artistprofile.html?id=7CgeS68e7HyUPVPbge7Ovy",
-  "id": "7CgeS68e7HyUPVPbge7Ovy",
+  "spotifyId": "7CgeS68e7HyUPVPbge7Ovy",
+  "itunesId": null,
   "genres": [
-    "spaceambient",
-    "ambientdubtechno"
+    {
+      "genreName": "space ambient",
+      "positioning": {
+        "top": 11417,
+        "left": 312
+      },
+      "style": {
+        "color": "#6f9ad0",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f73ebdaee2bea1260a47787d62fe9ea7ab4b530a",
+        "title": "e.g. Germind \"Tapio\"",
+        "trackId": "2zTpgep6FhqYrDCNEZixmQ"
+      },
+      "elementId": "item2694",
+      "href": "https://everynoise.com/engenremap-spaceambient.html"
+    },
+    {
+      "genreName": "ambient dub techno",
+      "positioning": {
+        "top": 3110,
+        "left": 1058
+      },
+      "style": {
+        "color": "#8a93d8",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d2130d0f2f495589848c588f714213fac20820da",
+        "title": "e.g. Zzzzra \"Donjon 64 - Original Mix\"",
+        "trackId": "7eupsoz9v0rann0SSTCHfZ"
+      },
+      "elementId": "item4395",
+      "href": "https://everynoise.com/engenremap-ambientdubtechno.html"
+    }
   ]
 }

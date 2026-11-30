@@ -15,9 +15,44 @@
   },
   "elementId": "item120",
   "href": "https://everynoise.com/artistprofile.html?id=4nCFpRRLWXwZc3EQYD7GgH",
-  "id": "4nCFpRRLWXwZc3EQYD7GgH",
+  "spotifyId": "4nCFpRRLWXwZc3EQYD7GgH",
+  "itunesId": 7681537,
   "genres": [
-    "easylistening",
-    "jazzviolin"
+    {
+      "genreName": "easy listening",
+      "positioning": {
+        "top": 18744,
+        "left": 519
+      },
+      "style": {
+        "color": "#519139",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f82e4e42d99db8c1808469d66b287c3f81dcc63f",
+        "title": "e.g. Percy Faith \"The Song from Moulin Rouge (Alternate Take)\"",
+        "trackId": "1fcGLyglvnCDoaZivomA0H"
+      },
+      "elementId": "item243",
+      "href": "https://everynoise.com/engenremap-easylistening.html"
+    },
+    {
+      "genreName": "jazz violin",
+      "positioning": {
+        "top": 18293,
+        "left": 808
+      },
+      "style": {
+        "color": "#5c9269",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b74030db0313f034b93b6cf8cece096ac6b45947",
+        "title": "e.g. Stéphane Grappelli \"Les Valseuses\"",
+        "trackId": "0iPBmj4tOQjQv1k20vVf77"
+      },
+      "elementId": "item4346",
+      "href": "https://everynoise.com/engenremap-jazzviolin.html"
+    }
   ]
 }

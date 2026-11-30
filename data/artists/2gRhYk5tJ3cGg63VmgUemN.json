@@ -15,9 +15,44 @@
   },
   "elementId": "item20",
   "href": "https://everynoise.com/artistprofile.html?id=2gRhYk5tJ3cGg63VmgUemN",
-  "id": "2gRhYk5tJ3cGg63VmgUemN",
+  "spotifyId": "2gRhYk5tJ3cGg63VmgUemN",
+  "itunesId": null,
   "genres": [
-    "celticpunk",
-    "irishfolk"
+    {
+      "genreName": "celtic punk",
+      "positioning": {
+        "top": 7743,
+        "left": 346
+      },
+      "style": {
+        "color": "#d0690f",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/37d085dda329322cf473910b423f5b8be32ec3b7",
+        "title": "e.g. Brick Top Blaggers \"Walk the Plank Again\"",
+        "trackId": "6EiQJaVP4JLBDVhKTG8tZ3"
+      },
+      "elementId": "item1591",
+      "href": "https://everynoise.com/engenremap-celticpunk.html"
+    },
+    {
+      "genreName": "irish folk",
+      "positioning": {
+        "top": 17278,
+        "left": 756
+      },
+      "style": {
+        "color": "#5e961c",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/53722244dc40c8dd95aed37eded2a3c604b31b0c",
+        "title": "e.g. De Dannan \"The Wren's Nest\"",
+        "trackId": "5dW0XRu5qb8sU6XsuIYlGk"
+      },
+      "elementId": "item1592",
+      "href": "https://everynoise.com/engenremap-irishfolk.html"
+    }
   ]
 }

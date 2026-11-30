@@ -15,10 +15,62 @@
   },
   "elementId": "item32",
   "href": "https://everynoise.com/artistprofile.html?id=6uxDuPWsZwqC5tLhmoaAFZ",
-  "id": "6uxDuPWsZwqC5tLhmoaAFZ",
+  "spotifyId": "6uxDuPWsZwqC5tLhmoaAFZ",
+  "itunesId": null,
   "genres": [
-    "jazzpop",
-    "singaporeanpop",
-    "singaporeanmandopop"
+    {
+      "genreName": "jazz pop",
+      "positioning": {
+        "top": 15809,
+        "left": 790
+      },
+      "style": {
+        "color": "#589a13",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e952dc08d40f75d7cdd701e0b41bc1b11ae1b627",
+        "title": "e.g. Tom Petrone \"Fly Again\"",
+        "trackId": "6Z5aIVVWy31Wjm0GPoyoWT"
+      },
+      "elementId": "item412",
+      "href": "https://everynoise.com/engenremap-jazzpop.html"
+    },
+    {
+      "genreName": "singaporean pop",
+      "positioning": {
+        "top": 10501,
+        "left": 713
+      },
+      "style": {
+        "color": "#80960f",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/de9f8365dc5dbc6a238d250fb0b7c4cc901cd63d",
+        "title": "e.g. Gentle Bones \"dear me,\"",
+        "trackId": "7aGaP4VJ1WOAIL7QlEl1pA"
+      },
+      "elementId": "item1071",
+      "href": "https://everynoise.com/engenremap-singaporeanpop.html"
+    },
+    {
+      "genreName": "singaporean mandopop",
+      "positioning": {
+        "top": 12301,
+        "left": 588
+      },
+      "style": {
+        "color": "#7b9806",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a060fbf12e30c4d43ee76b8f3dca28810c079e2f",
+        "title": "e.g. Joi Chua \"陪我看日出\"",
+        "trackId": "54vBDYCulMrXboGiXiABXD"
+      },
+      "elementId": "item1292",
+      "href": "https://everynoise.com/engenremap-singaporeanmandopop.html"
+    }
   ]
 }

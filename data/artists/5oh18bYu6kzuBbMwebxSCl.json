@@ -15,9 +15,44 @@
   },
   "elementId": "item42",
   "href": "https://everynoise.com/artistprofile.html?id=5oh18bYu6kzuBbMwebxSCl",
-  "id": "5oh18bYu6kzuBbMwebxSCl",
+  "spotifyId": "5oh18bYu6kzuBbMwebxSCl",
+  "itunesId": null,
   "genres": [
-    "skaargentino",
-    "indieplatense"
+    {
+      "genreName": "ska argentino",
+      "positioning": {
+        "top": 6642,
+        "left": 841
+      },
+      "style": {
+        "color": "#b4800e",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2f3c32f00e77b46df9609a4b4c132c499929a4df",
+        "title": "e.g. Karamelo Santo \"Como Te Voy a Olvidar - Edit\"",
+        "trackId": "1vNuHEbQONnN0DJUBKeUXJ"
+      },
+      "elementId": "item369",
+      "href": "https://everynoise.com/engenremap-skaargentino.html"
+    },
+    {
+      "genreName": "indie platense",
+      "positioning": {
+        "top": 8559,
+        "left": 495
+      },
+      "style": {
+        "color": "#a28826",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/adec11cacbb7fcdfc567e4669114917a27731b3c",
+        "title": "e.g. Perez \"Ahinoa\"",
+        "trackId": "7ezFSRjTh80pqJ4xYN59yr"
+      },
+      "elementId": "item2590",
+      "href": "https://everynoise.com/engenremap-indieplatense.html"
+    }
   ]
 }

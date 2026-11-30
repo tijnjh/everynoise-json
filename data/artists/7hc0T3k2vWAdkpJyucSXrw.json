@@ -15,9 +15,44 @@
   },
   "elementId": "item40",
   "href": "https://everynoise.com/artistprofile.html?id=7hc0T3k2vWAdkpJyucSXrw",
-  "id": "7hc0T3k2vWAdkpJyucSXrw",
+  "spotifyId": "7hc0T3k2vWAdkpJyucSXrw",
+  "itunesId": null,
   "genres": [
-    "grimebrasileiro",
-    "rapbaixadafluminense"
+    {
+      "genreName": "grime brasileiro",
+      "positioning": {
+        "top": 10333,
+        "left": 1068
+      },
+      "style": {
+        "color": "#a08b15",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6bbf03be7fcd224920b2b9bc55edef2def130a48",
+        "title": "e.g. SD9 \"40°.40, Pt. I\"",
+        "trackId": "2WmSlxpP3pauTMuWyQVd6C"
+      },
+      "elementId": "item1777",
+      "href": "https://everynoise.com/engenremap-grimebrasileiro.html"
+    },
+    {
+      "genreName": "rap baixada fluminense",
+      "positioning": {
+        "top": 12191,
+        "left": 998
+      },
+      "style": {
+        "color": "#908e15",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a29192fae3adc6c06a16d95193ef87158a99049d",
+        "title": "e.g. BIN \"Saturno\"",
+        "trackId": "68cPbG7hJnwDW9nPX1uQcX"
+      },
+      "elementId": "item2084",
+      "href": "https://everynoise.com/engenremap-rapbaixadafluminense.html"
+    }
   ]
 }

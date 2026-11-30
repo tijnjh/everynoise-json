@@ -15,9 +15,44 @@
   },
   "elementId": "item49",
   "href": "https://everynoise.com/artistprofile.html?id=7M09zCsqzX6J3AqZMeFNNu",
-  "id": "7M09zCsqzX6J3AqZMeFNNu",
+  "spotifyId": "7M09zCsqzX6J3AqZMeFNNu",
+  "itunesId": null,
   "genres": [
-    "croatianmetal",
-    "crypticblackmetal"
+    {
+      "genreName": "croatian metal",
+      "positioning": {
+        "top": 5468,
+        "left": 285
+      },
+      "style": {
+        "color": "#db5d31",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0ed49140a29f970e83f76d5ded2e4746d4e38e43",
+        "title": "e.g. Manntra \"Ori Ori\"",
+        "trackId": "7xl2RRRKy0Q7oldxpPpfVK"
+      },
+      "elementId": "item5461",
+      "href": "https://everynoise.com/engenremap-croatianmetal.html"
+    },
+    {
+      "genreName": "cryptic black metal",
+      "positioning": {
+        "top": 10685,
+        "left": 19
+      },
+      "style": {
+        "color": "#d8309b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e5f648a052112b9d425fcfd8fe738cb7301702cf",
+        "title": "e.g. Unhuman Disease \"Darkest Night\"",
+        "trackId": "6ElIL8ShR56JsB1ftgjBKU"
+      },
+      "elementId": "item6009",
+      "href": "https://everynoise.com/engenremap-crypticblackmetal.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item74",
   "href": "https://everynoise.com/artistprofile.html?id=5FTUVQzJDLW4MBP1vvKRc1",
-  "id": "5FTUVQzJDLW4MBP1vvKRc1",
+  "spotifyId": "5FTUVQzJDLW4MBP1vvKRc1",
+  "itunesId": null,
   "genres": [
-    "gothenburgindie",
-    "vaporpop"
+    {
+      "genreName": "gothenburg indie",
+      "positioning": {
+        "top": 10674,
+        "left": 486
+      },
+      "style": {
+        "color": "#928b39",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a7a4690494897b6eb142fe4563a683cd6b7502fe",
+        "title": "e.g. Håkan Hellström \"Det kommer aldrig va över för mig\"",
+        "trackId": "3SjXx3rbNGk8nCho8YEoz5"
+      },
+      "elementId": "item1438",
+      "href": "https://everynoise.com/engenremap-gothenburgindie.html"
+    },
+    {
+      "genreName": "vapor pop",
+      "positioning": {
+        "top": 6605,
+        "left": 639
+      },
+      "style": {
+        "color": "#969127",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c6b4004311cce47de37c598f53fdad43103fe71d",
+        "title": "e.g. Vaults \"One Last Night\"",
+        "trackId": "157wQAD7Lvxvz3J0R3ixYk"
+      },
+      "elementId": "item1447",
+      "href": "https://everynoise.com/engenremap-vaporpop.html"
+    }
   ]
 }

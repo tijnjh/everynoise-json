@@ -15,9 +15,44 @@
   },
   "elementId": "item8",
   "href": "https://everynoise.com/artistprofile.html?id=2nDnA9vWyd6gOd01yOcybq",
-  "id": "2nDnA9vWyd6gOd01yOcybq",
+  "spotifyId": "2nDnA9vWyd6gOd01yOcybq",
+  "itunesId": null,
   "genres": [
-    "turkceremix",
-    "kurdishremix"
+    {
+      "genreName": "turkce remix",
+      "positioning": {
+        "top": 2399,
+        "left": 1164
+      },
+      "style": {
+        "color": "#a99654",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bf62e1fe623dffbe1bcc5c58a08dedf0c6c3dcca",
+        "title": "e.g. Furkan Demir \"Sana Yanarım - Remix\"",
+        "trackId": "7bLG2EW6nZYCFIvLTPwxUG"
+      },
+      "elementId": "item2668",
+      "href": "https://everynoise.com/engenremap-turkceremix.html"
+    },
+    {
+      "genreName": "kurdish remix",
+      "positioning": {
+        "top": 3857,
+        "left": 923
+      },
+      "style": {
+        "color": "#9d9164",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8b1872d028e0aadc7ff148f7315c72b9c9d568b3",
+        "title": "e.g. Etd Produktion \"Karacadağ 2 - Remix\"",
+        "trackId": "1rhUdidtI0K2zUnoPImyMk"
+      },
+      "elementId": "item3311",
+      "href": "https://everynoise.com/engenremap-kurdishremix.html"
+    }
   ]
 }

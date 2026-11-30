@@ -15,9 +15,44 @@
   },
   "elementId": "item86",
   "href": "https://everynoise.com/artistprofile.html?id=297iAMOXxjCEhJgV1xXBLo",
-  "id": "297iAMOXxjCEhJgV1xXBLo",
+  "spotifyId": "297iAMOXxjCEhJgV1xXBLo",
+  "itunesId": null,
   "genres": [
-    "instrumentalmathrock",
-    "tennesseemetal"
+    {
+      "genreName": "instrumental math rock",
+      "positioning": {
+        "top": 9884,
+        "left": 515
+      },
+      "style": {
+        "color": "#b677aa",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/05e5aa5d93b68fcaddfcfe47cf427fcfcd8d2f8c",
+        "title": "e.g. Floral \"Marsh Partition\"",
+        "trackId": "3NrmXanmUQKkbJEUQlgQUv"
+      },
+      "elementId": "item2504",
+      "href": "https://everynoise.com/engenremap-instrumentalmathrock.html"
+    },
+    {
+      "genreName": "tennessee metal",
+      "positioning": {
+        "top": 9267,
+        "left": 196
+      },
+      "style": {
+        "color": "#d55366",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/377266d426c3911b03f7767b73cb7b8c1a387429",
+        "title": "e.g. Whitechapel \"The Saw Is the Law\"",
+        "trackId": "6rLEeo9rNT87t2xHry8xUl"
+      },
+      "elementId": "item3474",
+      "href": "https://everynoise.com/engenremap-tennesseemetal.html"
+    }
   ]
 }

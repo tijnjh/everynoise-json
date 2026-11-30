@@ -15,9 +15,44 @@
   },
   "elementId": "item99",
   "href": "https://everynoise.com/artistprofile.html?id=2PPTQiGbPGHHxuOWii0e2n",
-  "id": "2PPTQiGbPGHHxuOWii0e2n",
+  "spotifyId": "2PPTQiGbPGHHxuOWii0e2n",
+  "itunesId": null,
   "genres": [
-    "finnishheavymetal",
-    "fallenangel"
+    {
+      "genreName": "finnish heavy metal",
+      "positioning": {
+        "top": 4646,
+        "left": 227
+      },
+      "style": {
+        "color": "#d86329",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/82d3aff95d9d699a22a44b4dcd935f7aa1512cee",
+        "title": "e.g. Stam1na \"Vereen piirretty viiva\"",
+        "trackId": "1Gx9WNMMRQaDlfTs44OPmQ"
+      },
+      "elementId": "item1985",
+      "href": "https://everynoise.com/engenremap-finnishheavymetal.html"
+    },
+    {
+      "genreName": "fallen angel",
+      "positioning": {
+        "top": 5639,
+        "left": 218
+      },
+      "style": {
+        "color": "#c7721f",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2df99daeea1879545fce3fef01c7a67f352d9ff0",
+        "title": "e.g. Elegy Of Madness \"Hybrid Love\"",
+        "trackId": "6QpCH8AdgXnMOdAFYyF9m2"
+      },
+      "elementId": "item2884",
+      "href": "https://everynoise.com/engenremap-fallenangel.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item2",
   "href": "https://everynoise.com/artistprofile.html?id=6x9jRPDmA8Ihpw3A9FBowD",
-  "id": "6x9jRPDmA8Ihpw3A9FBowD",
+  "spotifyId": "6x9jRPDmA8Ihpw3A9FBowD",
+  "itunesId": null,
   "genres": [
-    "germanrock",
-    "germanhardrock"
+    {
+      "genreName": "german rock",
+      "positioning": {
+        "top": 8236,
+        "left": 621
+      },
+      "style": {
+        "color": "#ad730b",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/02aa55629a354795469a22482175e388449acb92",
+        "title": "e.g. BAP \"Verdamp lang her\"",
+        "trackId": "12Gf7Ffl7pxj7mQF1ehRBy"
+      },
+      "elementId": "item431",
+      "href": "https://everynoise.com/engenremap-germanrock.html"
+    },
+    {
+      "genreName": "german hard rock",
+      "positioning": {
+        "top": 6879,
+        "left": 270
+      },
+      "style": {
+        "color": "#ce6520",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1a039361471a7fc870097f93eac1ffd2ddadb0b3",
+        "title": "e.g. Voodoo Circle \"Higher Love\"",
+        "trackId": "7xqDFlVE4MSx1auDR2nmpW"
+      },
+      "elementId": "item1011",
+      "href": "https://everynoise.com/engenremap-germanhardrock.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item32",
   "href": "https://everynoise.com/artistprofile.html?id=1Gzl5Z2qCVDIYnlR1q6EjM",
-  "id": "1Gzl5Z2qCVDIYnlR1q6EjM",
+  "spotifyId": "1Gzl5Z2qCVDIYnlR1q6EjM",
+  "itunesId": 1251294901,
   "genres": [
-    "bayareaindie",
-    "socalindie"
+    {
+      "genreName": "bay area indie",
+      "positioning": {
+        "top": 11502,
+        "left": 484
+      },
+      "style": {
+        "color": "#a17f3a",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6a2aab5e4da1103bbc03aaa541a4313b3949eaeb",
+        "title": "e.g. Ty Segall \"My Lady's On Fire\"",
+        "trackId": "5EbTamOuKNYlEsOUGc51kE"
+      },
+      "elementId": "item1709",
+      "href": "https://everynoise.com/engenremap-bayareaindie.html"
+    },
+    {
+      "genreName": "socal indie",
+      "positioning": {
+        "top": 10539,
+        "left": 425
+      },
+      "style": {
+        "color": "#a87839",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/51298409550ca35059d97d2be3507444b618185d",
+        "title": "e.g. The High Curbs \"Want\"",
+        "trackId": "3n2TUAXGwteNyjIEHVzZmC"
+      },
+      "elementId": "item2755",
+      "href": "https://everynoise.com/engenremap-socalindie.html"
+    }
   ]
 }

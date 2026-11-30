@@ -15,9 +15,44 @@
   },
   "elementId": "item119",
   "href": "https://everynoise.com/artistprofile.html?id=1rlDsPo1oKph7bAtq4Pxr9",
-  "id": "1rlDsPo1oKph7bAtq4Pxr9",
+  "spotifyId": "1rlDsPo1oKph7bAtq4Pxr9",
+  "itunesId": null,
   "genres": [
-    "shoegaze",
-    "fluterock"
+    {
+      "genreName": "shoegaze",
+      "positioning": {
+        "top": 9401,
+        "left": 255
+      },
+      "style": {
+        "color": "#a97473",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c47ffeed1dfaaf95a2a3e0ef1c750126dec83493",
+        "title": "e.g. Chapterhouse \"Pearl\"",
+        "trackId": "19QGKOXTqmk1ezHQpiUIwA"
+      },
+      "elementId": "item286",
+      "href": "https://everynoise.com/engenremap-shoegaze.html"
+    },
+    {
+      "genreName": "flute rock",
+      "positioning": {
+        "top": 13035,
+        "left": 422
+      },
+      "style": {
+        "color": "#888447",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c897610d67fc43401e22b28955daa8ce3813bbc9",
+        "title": "e.g. Gnidrolog \"I Could Never Be A Soldier\"",
+        "trackId": "4T0WozDcbe7i9bLZCqYbWP"
+      },
+      "elementId": "item2035",
+      "href": "https://everynoise.com/engenremap-fluterock.html"
+    }
   ]
 }

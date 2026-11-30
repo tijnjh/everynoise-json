@@ -15,9 +15,44 @@
   },
   "elementId": "item20",
   "href": "https://everynoise.com/artistprofile.html?id=5qWDx3HMRoA7QeNJRBuvHw",
-  "id": "5qWDx3HMRoA7QeNJRBuvHw",
+  "spotifyId": "5qWDx3HMRoA7QeNJRBuvHw",
+  "itunesId": null,
   "genres": [
-    "rapcanario",
-    "boombapespanol"
+    {
+      "genreName": "rap canario",
+      "positioning": {
+        "top": 7030,
+        "left": 1117
+      },
+      "style": {
+        "color": "#a28d0a",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/de6c5b302fc1c645535d20fc39fc8205b2cf63d8",
+        "title": "e.g. La$$ Suga' \"Sueños\"",
+        "trackId": "63aNfSyaUiiBwyigHZaUOP"
+      },
+      "elementId": "item414",
+      "href": "https://everynoise.com/engenremap-rapcanario.html"
+    },
+    {
+      "genreName": "boom bap espanol",
+      "positioning": {
+        "top": 12874,
+        "left": 1007
+      },
+      "style": {
+        "color": "#af7c1b",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4bfc5c58b5e03e6ddd436b34315631b6548535de",
+        "title": "e.g. N-Wise Allah \"Marginal\"",
+        "trackId": "32vLiVzjfaezvOSSyJ92hq"
+      },
+      "elementId": "item700",
+      "href": "https://everynoise.com/engenremap-boombapespanol.html"
+    }
   ]
 }

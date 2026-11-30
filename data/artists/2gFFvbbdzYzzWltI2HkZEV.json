@@ -15,9 +15,44 @@
   },
   "elementId": "item5",
   "href": "https://everynoise.com/artistprofile.html?id=2gFFvbbdzYzzWltI2HkZEV",
-  "id": "2gFFvbbdzYzzWltI2HkZEV",
+  "spotifyId": "2gFFvbbdzYzzWltI2HkZEV",
+  "itunesId": null,
   "genres": [
-    "qawwali",
-    "indianfolk"
+    {
+      "genreName": "qawwali",
+      "positioning": {
+        "top": 14589,
+        "left": 779
+      },
+      "style": {
+        "color": "#a9760b",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f211e629855842f15f4efdf8755493aa85af7cdb",
+        "title": "e.g. Nusrat Fateh Ali Khan \"Mere Rashke Qamar\"",
+        "trackId": "4sNiMTu47WkUgW87qeUlWF"
+      },
+      "elementId": "item1252",
+      "href": "https://everynoise.com/engenremap-qawwali.html"
+    },
+    {
+      "genreName": "indian folk",
+      "positioning": {
+        "top": 9793,
+        "left": 753
+      },
+      "style": {
+        "color": "#9e8612",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/625f24c87fdf9eb7d1ea38fc88a60de6e28a562a",
+        "title": "e.g. Maati Baani \"Baawariya (feat. Shankar Tucker)\"",
+        "trackId": "0U7L8mBg4fzIPdPuioazgv"
+      },
+      "elementId": "item1265",
+      "href": "https://everynoise.com/engenremap-indianfolk.html"
+    }
   ]
 }

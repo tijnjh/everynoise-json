@@ -15,9 +15,44 @@
   },
   "elementId": "item50",
   "href": "https://everynoise.com/artistprofile.html?id=3JxNeLgMuJI0DEmDt9dLzc",
-  "id": "3JxNeLgMuJI0DEmDt9dLzc",
+  "spotifyId": "3JxNeLgMuJI0DEmDt9dLzc",
+  "itunesId": null,
   "genres": [
-    "slaphouse",
-    "pophouse"
+    {
+      "genreName": "slap house",
+      "positioning": {
+        "top": 2352,
+        "left": 868
+      },
+      "style": {
+        "color": "#cc8232",
+        "fontSize": "113%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2c4b983548830cd246d4a10a451a1c1f2fb25efa",
+        "title": "e.g. VINAI \"Rise Up (feat. Vamero)\"",
+        "trackId": "46lyJh9GYmWsHez3EsvmAx"
+      },
+      "elementId": "item90",
+      "href": "https://everynoise.com/engenremap-slaphouse.html"
+    },
+    {
+      "genreName": "pop house",
+      "positioning": {
+        "top": 1812,
+        "left": 941
+      },
+      "style": {
+        "color": "#ca7e2b",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c2e0abcc83e9b61ab8ad78e012c37ccf16e92000",
+        "title": "e.g. Mike Candys \"Tell Me Why\"",
+        "trackId": "4IJrHJKM6VZUenHwM8ykhZ"
+      },
+      "elementId": "item597",
+      "href": "https://everynoise.com/engenremap-pophouse.html"
+    }
   ]
 }

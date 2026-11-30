@@ -15,9 +15,44 @@
   },
   "elementId": "item42",
   "href": "https://everynoise.com/artistprofile.html?id=67Bvv2wUyCph0smNq72LrK",
-  "id": "67Bvv2wUyCph0smNq72LrK",
+  "spotifyId": "67Bvv2wUyCph0smNq72LrK",
+  "itunesId": null,
   "genres": [
-    "classicpraise",
-    "swissworship"
+    {
+      "genreName": "classic praise",
+      "positioning": {
+        "top": 12947,
+        "left": 497
+      },
+      "style": {
+        "color": "#6b931e",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2d2768f3cbe2e3e4c6fc2c3aed3700440c2a48f0",
+        "title": "e.g. David Grothe \"How Excellent Is Thy Name\"",
+        "trackId": "1kAwdmRQ8yYCcb4Wh3FrxQ"
+      },
+      "elementId": "item1273",
+      "href": "https://everynoise.com/engenremap-classicpraise.html"
+    },
+    {
+      "genreName": "swiss worship",
+      "positioning": {
+        "top": 8173,
+        "left": 418
+      },
+      "style": {
+        "color": "#938d0d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d95bc730cea5d280062c94ce91d16d22ad55d2dc",
+        "title": "e.g. Upstream \"So liebt wie du\"",
+        "trackId": "06CqXjQo2H43QA7uE46tjb"
+      },
+      "elementId": "item4591",
+      "href": "https://everynoise.com/engenremap-swissworship.html"
+    }
   ]
 }

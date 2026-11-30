@@ -15,9 +15,44 @@
   },
   "elementId": "item64",
   "href": "https://everynoise.com/artistprofile.html?id=3rkvTohJjRrfR0FwRVZGJ2",
-  "id": "3rkvTohJjRrfR0FwRVZGJ2",
+  "spotifyId": "3rkvTohJjRrfR0FwRVZGJ2",
+  "itunesId": 1603524829,
   "genres": [
-    "indiesurf",
-    "asburyparkindie"
+    {
+      "genreName": "indie surf",
+      "positioning": {
+        "top": 7002,
+        "left": 366
+      },
+      "style": {
+        "color": "#bf7743",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/90e4e6d4d9d5e3b6cc4e9ca5f63284bb20fd0892",
+        "title": "e.g. Wavves \"Nine Is God\"",
+        "trackId": "5ZGM626be3ItMW4UPjfqdY"
+      },
+      "elementId": "item641",
+      "href": "https://everynoise.com/engenremap-indiesurf.html"
+    },
+    {
+      "genreName": "asbury park indie",
+      "positioning": {
+        "top": 10501,
+        "left": 512
+      },
+      "style": {
+        "color": "#a07d20",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/af6ccb61397eed55b7f2a021a8b3eb93daa27ec0",
+        "title": "e.g. Little Hag \"Tetris\"",
+        "trackId": "2U5iGpjELasQ0uepZtFAnx"
+      },
+      "elementId": "item2009",
+      "href": "https://everynoise.com/engenremap-asburyparkindie.html"
+    }
   ]
 }

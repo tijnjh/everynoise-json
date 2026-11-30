@@ -15,9 +15,44 @@
   },
   "elementId": "item121",
   "href": "https://everynoise.com/artistprofile.html?id=2oHlbqzFur6HlxDmKXcIFy",
-  "id": "2oHlbqzFur6HlxDmKXcIFy",
+  "spotifyId": "2oHlbqzFur6HlxDmKXcIFy",
+  "itunesId": null,
   "genres": [
-    "scottishindie",
-    "edinburghindie"
+    {
+      "genreName": "scottish indie",
+      "positioning": {
+        "top": 8469,
+        "left": 392
+      },
+      "style": {
+        "color": "#a47e39",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/755b6202f21285d68a490aeb763f27272ce6ecd2",
+        "title": "e.g. Teenage Fanclub \"What You Do To Me\"",
+        "trackId": "6DOJgDuUVDaJ98GQxwyLTh"
+      },
+      "elementId": "item1469",
+      "href": "https://everynoise.com/engenremap-scottishindie.html"
+    },
+    {
+      "genreName": "edinburgh indie",
+      "positioning": {
+        "top": 8112,
+        "left": 422
+      },
+      "style": {
+        "color": "#a38237",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bde1c733de73f90a27cdecc15982b4f09b910875",
+        "title": "e.g. Vistas \"Stranger\"",
+        "trackId": "6rpmHPyW3hakVFHQyzQpjj"
+      },
+      "elementId": "item4184",
+      "href": "https://everynoise.com/engenremap-edinburghindie.html"
+    }
   ]
 }

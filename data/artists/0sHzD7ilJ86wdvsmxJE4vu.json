@@ -15,10 +15,62 @@
   },
   "elementId": "item88",
   "href": "https://everynoise.com/artistprofile.html?id=0sHzD7ilJ86wdvsmxJE4vu",
-  "id": "0sHzD7ilJ86wdvsmxJE4vu",
+  "spotifyId": "0sHzD7ilJ86wdvsmxJE4vu",
+  "itunesId": null,
   "genres": [
-    "oldschoolthrash",
-    "floridadeathmetal",
-    "miamimetal"
+    {
+      "genreName": "old school thrash",
+      "positioning": {
+        "top": 10048,
+        "left": 238
+      },
+      "style": {
+        "color": "#e4443e",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a0c497784123f075a8a9997aa5d19d5008fa5e97",
+        "title": "e.g. Sadus \"Certain Death\"",
+        "trackId": "6K6bdBIpKj3pL0IrA4b1Kt"
+      },
+      "elementId": "item312",
+      "href": "https://everynoise.com/engenremap-oldschoolthrash.html"
+    },
+    {
+      "genreName": "florida death metal",
+      "positioning": {
+        "top": 11296,
+        "left": 183
+      },
+      "style": {
+        "color": "#e6396f",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/63d778fdbffb73fa0e84142687a5c692382f290d",
+        "title": "e.g. Monstrosity \"Angel of Death\"",
+        "trackId": "7lOGvp9WlpD1K04dM8svcK"
+      },
+      "elementId": "item2598",
+      "href": "https://everynoise.com/engenremap-floridadeathmetal.html"
+    },
+    {
+      "genreName": "miami metal",
+      "positioning": {
+        "top": 8717,
+        "left": 231
+      },
+      "style": {
+        "color": "#d45858",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b65bf9bfe6706a70abb0770f3c450b9efe84d5f5",
+        "title": "e.g. Torche \"Healer\"",
+        "trackId": "3ku39O3x9l50jiWkkuMeO4"
+      },
+      "elementId": "item3422",
+      "href": "https://everynoise.com/engenremap-miamimetal.html"
+    }
   ]
 }

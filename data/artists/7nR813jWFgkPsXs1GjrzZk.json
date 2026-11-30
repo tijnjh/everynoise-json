@@ -15,9 +15,44 @@
   },
   "elementId": "item223",
   "href": "https://everynoise.com/artistprofile.html?id=7nR813jWFgkPsXs1GjrzZk",
-  "id": "7nR813jWFgkPsXs1GjrzZk",
+  "spotifyId": "7nR813jWFgkPsXs1GjrzZk",
+  "itunesId": 1178559469,
   "genres": [
-    "sleep",
-    "asmr"
+    {
+      "genreName": "sleep",
+      "positioning": {
+        "top": 17972,
+        "left": 83
+      },
+      "style": {
+        "color": "#7800c8",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2b6424283a97df5182999ca7f640d6f0edafbe1e",
+        "title": "e.g. One Stop \"Sleep Drone\"",
+        "trackId": "2lRINOduUGo6lyIMP8kUh4"
+      },
+      "elementId": "item165",
+      "href": "https://everynoise.com/engenremap-sleep.html"
+    },
+    {
+      "genreName": "asmr",
+      "positioning": {
+        "top": 15546,
+        "left": 443
+      },
+      "style": {
+        "color": "#79009a",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7192d131a1692eda01c9f78edc936173e050a8c2",
+        "title": "e.g. Alexa ASMR \"Intense Crinkle Sounds for Sleep\"",
+        "trackId": "47kEl0e0BGd3Y1afqIPWIM"
+      },
+      "elementId": "item817",
+      "href": "https://everynoise.com/engenremap-asmr.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item56",
   "href": "https://everynoise.com/artistprofile.html?id=5pdaQakNk7ljMzKQTODXfS",
-  "id": "5pdaQakNk7ljMzKQTODXfS",
+  "spotifyId": "5pdaQakNk7ljMzKQTODXfS",
+  "itunesId": null,
   "genres": [
-    "kentuckyroots",
-    "rootsamericana"
+    {
+      "genreName": "kentucky roots",
+      "positioning": {
+        "top": 12587,
+        "left": 612
+      },
+      "style": {
+        "color": "#869014",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/08fb45818b804c431d1dd468759f51be5bc7e720",
+        "title": "e.g. Eric Bolander \"The Wind\"",
+        "trackId": "0XXvRJoRqujddH0FNVMzfk"
+      },
+      "elementId": "item656",
+      "href": "https://everynoise.com/engenremap-kentuckyroots.html"
+    },
+    {
+      "genreName": "roots americana",
+      "positioning": {
+        "top": 11144,
+        "left": 604
+      },
+      "style": {
+        "color": "#908d08",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5a9729c682c4329472d9f4d326bfd82d5fa4c3c3",
+        "title": "e.g. Jeremy Pinnell \"Ballad of 1892\"",
+        "trackId": "0hMQ7O4h9m3C3GJfXHRvAl"
+      },
+      "elementId": "item1933",
+      "href": "https://everynoise.com/engenremap-rootsamericana.html"
+    }
   ]
 }

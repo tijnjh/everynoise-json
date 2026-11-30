@@ -15,10 +15,62 @@
   },
   "elementId": "item50",
   "href": "https://everynoise.com/artistprofile.html?id=4MELFYzpsOtvvwR7IgytQs",
-  "id": "4MELFYzpsOtvvwR7IgytQs",
+  "spotifyId": "4MELFYzpsOtvvwR7IgytQs",
+  "itunesId": null,
   "genres": [
-    "canadianpunk",
-    "powerpoppunk",
-    "ramonescore"
+    {
+      "genreName": "canadian punk",
+      "positioning": {
+        "top": 7063,
+        "left": 258
+      },
+      "style": {
+        "color": "#e3501d",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/885da2d988f70504fd9b275a721bb81f6d8fc60c",
+        "title": "e.g. The Flatliners \"Fred's Got Slacks\"",
+        "trackId": "5GPrVZItFl0cxKNeRPDcPp"
+      },
+      "elementId": "item781",
+      "href": "https://everynoise.com/engenremap-canadianpunk.html"
+    },
+    {
+      "genreName": "power-pop punk",
+      "positioning": {
+        "top": 7212,
+        "left": 304
+      },
+      "style": {
+        "color": "#e1551a",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/83615d33f41b94e8077917504117c45e6a224823",
+        "title": "e.g. Teen Idols \"20 Below\"",
+        "trackId": "6VrrptphVOl9DFHL5vAKN0"
+      },
+      "elementId": "item2639",
+      "href": "https://everynoise.com/engenremap-powerpoppunk.html"
+    },
+    {
+      "genreName": "ramonescore",
+      "positioning": {
+        "top": 5455,
+        "left": 294
+      },
+      "style": {
+        "color": "#e45819",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/21d8831f9399fde4a542a907303d124eeb5c63fe",
+        "title": "e.g. The Mugwumps \"Love Is Out\"",
+        "trackId": "0Kus8w8HvjYPQN5Cqemfr6"
+      },
+      "elementId": "item3585",
+      "href": "https://everynoise.com/engenremap-ramonescore.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item112",
   "href": "https://everynoise.com/artistprofile.html?id=0vMfvtQ4YXnMFh1az1izft",
-  "id": "0vMfvtQ4YXnMFh1az1izft",
+  "spotifyId": "0vMfvtQ4YXnMFh1az1izft",
+  "itunesId": null,
   "genres": [
-    "metallichardcore",
-    "modernmelodichardcore"
+    {
+      "genreName": "metallic hardcore",
+      "positioning": {
+        "top": 9562,
+        "left": 262
+      },
+      "style": {
+        "color": "#e54f3f",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/670496e71a64c06c2aa41951b4d49b2e1414ae1e",
+        "title": "e.g. Vamachara \"Reign of Hate\"",
+        "trackId": "6RBV4bWrlEU1pGx26SkjOe"
+      },
+      "elementId": "item1703",
+      "href": "https://everynoise.com/engenremap-metallichardcore.html"
+    },
+    {
+      "genreName": "modern melodic hardcore",
+      "positioning": {
+        "top": 7804,
+        "left": 227
+      },
+      "style": {
+        "color": "#e7501e",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/29a346d34c32d1799a994d30c1d50e29c4e8aaf2",
+        "title": "e.g. Mil-Spec \"The Days Don't End\"",
+        "trackId": "2UYWP1CkAdBOy6XMgzaUCA"
+      },
+      "elementId": "item2019",
+      "href": "https://everynoise.com/engenremap-modernmelodichardcore.html"
+    }
   ]
 }

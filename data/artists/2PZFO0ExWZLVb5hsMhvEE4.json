@@ -15,9 +15,44 @@
   },
   "elementId": "item14",
   "href": "https://everynoise.com/artistprofile.html?id=2PZFO0ExWZLVb5hsMhvEE4",
-  "id": "2PZFO0ExWZLVb5hsMhvEE4",
+  "spotifyId": "2PZFO0ExWZLVb5hsMhvEE4",
+  "itunesId": null,
   "genres": [
-    "orkiestrasymfoniczna",
-    "polishchoir"
+    {
+      "genreName": "orkiestra symfoniczna",
+      "positioning": {
+        "top": 21157,
+        "left": 223
+      },
+      "style": {
+        "color": "#309987",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e3d62b1ea6d6d74f3a73e90c17faec738b9d1698",
+        "title": "e.g. Polish National Radio Symphony Orchestra \"Má vlast (My Country): No. 2, Vltava [Moldau]\"",
+        "trackId": "0P3TUNfXfhdJ4rgdZAUL6i"
+      },
+      "elementId": "item6000",
+      "href": "https://everynoise.com/engenremap-orkiestrasymfoniczna.html"
+    },
+    {
+      "genreName": "polish choir",
+      "positioning": {
+        "top": 21926,
+        "left": 185
+      },
+      "style": {
+        "color": "#2c9c32",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d59d13531ad943eaa60a1b45bdfe6527b2dd5ca1",
+        "title": "e.g. Dominikański Ośrodek Liturgiczny \"Hymn na cześć Eucharystii\"",
+        "trackId": "0aL2jkyDglYOFA2k3oSHZ7"
+      },
+      "elementId": "item6221",
+      "href": "https://everynoise.com/engenremap-polishchoir.html"
+    }
   ]
 }

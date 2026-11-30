@@ -15,9 +15,44 @@
   },
   "elementId": "item72",
   "href": "https://everynoise.com/artistprofile.html?id=4Tm4WyfnQOaaI9bS3Dzoda",
-  "id": "4Tm4WyfnQOaaI9bS3Dzoda",
+  "spotifyId": "4Tm4WyfnQOaaI9bS3Dzoda",
+  "itunesId": null,
   "genres": [
-    "californiahardcore",
-    "emopunk"
+    {
+      "genreName": "california hardcore",
+      "positioning": {
+        "top": 11355,
+        "left": 272
+      },
+      "style": {
+        "color": "#e04738",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/62cc36729f60957cc9a8044e791a8ab116b7ac70",
+        "title": "e.g. DARE \"Hard to Cope\"",
+        "trackId": "7nR7eREyJlh4aQZWg1PoQm"
+      },
+      "elementId": "item2178",
+      "href": "https://everynoise.com/engenremap-californiahardcore.html"
+    },
+    {
+      "genreName": "emo punk",
+      "positioning": {
+        "top": 10337,
+        "left": 339
+      },
+      "style": {
+        "color": "#bb702f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5a302a40d29d9bd4b082bad0604637eb93aacf32",
+        "title": "e.g. Pop Unknown \"Writing It Down For You\"",
+        "trackId": "0mAV7mZ7LwFoQmLFkBPY6x"
+      },
+      "elementId": "item3188",
+      "href": "https://everynoise.com/engenremap-emopunk.html"
+    }
   ]
 }

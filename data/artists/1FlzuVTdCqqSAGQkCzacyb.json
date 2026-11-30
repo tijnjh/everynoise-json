@@ -15,9 +15,44 @@
   },
   "elementId": "item141",
   "href": "https://everynoise.com/artistprofile.html?id=1FlzuVTdCqqSAGQkCzacyb",
-  "id": "1FlzuVTdCqqSAGQkCzacyb",
+  "spotifyId": "1FlzuVTdCqqSAGQkCzacyb",
+  "itunesId": null,
   "genres": [
-    "braziliandeathmetal",
-    "metalpiauiense"
+    {
+      "genreName": "brazilian death metal",
+      "positioning": {
+        "top": 10733,
+        "left": 165
+      },
+      "style": {
+        "color": "#e93967",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ed4dbeeb769027b4afb0147df0df57a1e21af257",
+        "title": "e.g. Funeratus \"Accept the Death\"",
+        "trackId": "5hKKI9omQWQoO767XnXN8L"
+      },
+      "elementId": "item4630",
+      "href": "https://everynoise.com/engenremap-braziliandeathmetal.html"
+    },
+    {
+      "genreName": "metal piauiense",
+      "positioning": {
+        "top": 9574,
+        "left": 167
+      },
+      "style": {
+        "color": "#e43c63",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f7cd867d041dfe191aeab657e40763f2b21dadad",
+        "title": "e.g. Into Morphin \"Forbidden Legacy\"",
+        "trackId": "01tZDpLDLsrZk6L6n7mNTZ"
+      },
+      "elementId": "item6266",
+      "href": "https://everynoise.com/engenremap-metalpiauiense.html"
+    }
   ]
 }

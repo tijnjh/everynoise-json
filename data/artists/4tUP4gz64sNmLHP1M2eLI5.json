@@ -15,9 +15,44 @@
   },
   "elementId": "item19",
   "href": "https://everynoise.com/artistprofile.html?id=4tUP4gz64sNmLHP1M2eLI5",
-  "id": "4tUP4gz64sNmLHP1M2eLI5",
+  "spotifyId": "4tUP4gz64sNmLHP1M2eLI5",
+  "itunesId": 467814100,
   "genres": [
-    "edmontonindie",
-    "canadianindie"
+    {
+      "genreName": "edmonton indie",
+      "positioning": {
+        "top": 9465,
+        "left": 554
+      },
+      "style": {
+        "color": "#97862a",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ed3c14456957606eab7464734c0784d102e7f7e4",
+        "title": "e.g. Scenic Route to Alaska \"Love Keeps\"",
+        "trackId": "23IJVlSoWA8WDFGcpeya6H"
+      },
+      "elementId": "item564",
+      "href": "https://everynoise.com/engenremap-edmontonindie.html"
+    },
+    {
+      "genreName": "canadian indie",
+      "positioning": {
+        "top": 9999,
+        "left": 477
+      },
+      "style": {
+        "color": "#9b851c",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cb7b63d0a19596bde811d5936955472cc5fe177e",
+        "title": "e.g. Hawksley Workman \"Jealous of Your Cigarette\"",
+        "trackId": "72TUTgcTgjei16kKNBRrcR"
+      },
+      "elementId": "item634",
+      "href": "https://everynoise.com/engenremap-canadianindie.html"
+    }
   ]
 }

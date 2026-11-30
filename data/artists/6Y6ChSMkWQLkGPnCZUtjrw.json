@@ -15,9 +15,44 @@
   },
   "elementId": "item46",
   "href": "https://everynoise.com/artistprofile.html?id=6Y6ChSMkWQLkGPnCZUtjrw",
-  "id": "6Y6ChSMkWQLkGPnCZUtjrw",
+  "spotifyId": "6Y6ChSMkWQLkGPnCZUtjrw",
+  "itunesId": null,
   "genres": [
-    "technicalgrindcore",
-    "westernnymetal"
+    {
+      "genreName": "technical grindcore",
+      "positioning": {
+        "top": 11345,
+        "left": 127
+      },
+      "style": {
+        "color": "#e72386",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/93914f486053106c91294c0986d12c30a58d84da",
+        "title": "e.g. Gridlink \"Silk Ash Cascade\"",
+        "trackId": "2lw0HzDl7TwEhh7XH19PsI"
+      },
+      "elementId": "item4410",
+      "href": "https://everynoise.com/engenremap-technicalgrindcore.html"
+    },
+    {
+      "genreName": "western ny metal",
+      "positioning": {
+        "top": 8601,
+        "left": 183
+      },
+      "style": {
+        "color": "#e3445e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/871555e782a66137e6b7f9e53453e1a8a8f70195",
+        "title": "e.g. Perspectives NY \"Prevaricator\"",
+        "trackId": "5eMRBqrI5vpdvDRdMHo2Q3"
+      },
+      "elementId": "item5714",
+      "href": "https://everynoise.com/engenremap-westernnymetal.html"
+    }
   ]
 }

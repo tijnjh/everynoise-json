@@ -15,9 +15,44 @@
   },
   "elementId": "item64",
   "href": "https://everynoise.com/artistprofile.html?id=7x86PNyfIjdo5UwXmXcU2h",
-  "id": "7x86PNyfIjdo5UwXmXcU2h",
+  "spotifyId": "7x86PNyfIjdo5UwXmXcU2h",
+  "itunesId": null,
   "genres": [
-    "afrofuturism",
-    "shiverpop"
+    {
+      "genreName": "afrofuturism",
+      "positioning": {
+        "top": 10460,
+        "left": 845
+      },
+      "style": {
+        "color": "#908245",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f2cbe872533ae55d7d60a44c42de96850198bb9c",
+        "title": "e.g. Flying Lotus \"Crust\"",
+        "trackId": "6ri6ZQWxqIZgYd2RfsnKNa"
+      },
+      "elementId": "item333",
+      "href": "https://everynoise.com/engenremap-afrofuturism.html"
+    },
+    {
+      "genreName": "shiver pop",
+      "positioning": {
+        "top": 6581,
+        "left": 689
+      },
+      "style": {
+        "color": "#9c8d42",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/866012baf012be6c4516c656e8c357ab93b4224d",
+        "title": "e.g. Empress Of \"Kiss Me (feat. Rina Sawayama)\"",
+        "trackId": "7iUvtFAYg293pzSfKNBGlG"
+      },
+      "elementId": "item848",
+      "href": "https://everynoise.com/engenremap-shiverpop.html"
+    }
   ]
 }

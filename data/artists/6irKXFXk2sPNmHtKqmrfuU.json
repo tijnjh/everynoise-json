@@ -15,11 +15,80 @@
   },
   "elementId": "item43",
   "href": "https://everynoise.com/artistprofile.html?id=6irKXFXk2sPNmHtKqmrfuU",
-  "id": "6irKXFXk2sPNmHtKqmrfuU",
+  "spotifyId": "6irKXFXk2sPNmHtKqmrfuU",
+  "itunesId": null,
   "genres": [
-    "powermetal",
-    "gothicsymphonicmetal",
-    "slayer",
-    "vancouvermetal"
+    {
+      "genreName": "power metal",
+      "positioning": {
+        "top": 5740,
+        "left": 203
+      },
+      "style": {
+        "color": "#d75e24",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0dc965881b0f62cb47a2d2620b2018860fb48226",
+        "title": "e.g. Edguy \"King of Fools\"",
+        "trackId": "4wEtmW6jIuPQ8NTYHbkOGm"
+      },
+      "elementId": "item375",
+      "href": "https://everynoise.com/engenremap-powermetal.html"
+    },
+    {
+      "genreName": "gothic symphonic metal",
+      "positioning": {
+        "top": 5915,
+        "left": 210
+      },
+      "style": {
+        "color": "#c67023",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5f11c5a8f84a1ec2204500cece832cfc313b81c5",
+        "title": "e.g. Amberian Dawn \"Lay All Your Love On Me\"",
+        "trackId": "30uAChStbIUgI2170pVBP5"
+      },
+      "elementId": "item811",
+      "href": "https://everynoise.com/engenremap-gothicsymphonicmetal.html"
+    },
+    {
+      "genreName": "slayer",
+      "positioning": {
+        "top": 4725,
+        "left": 232
+      },
+      "style": {
+        "color": "#d66321",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8e7eac205eb437de3cce28d05f490ac977e6af55",
+        "title": "e.g. Synlakross \"Dark Seed\"",
+        "trackId": "1E3zOBwEqZJrQdJOfgPJrf"
+      },
+      "elementId": "item1426",
+      "href": "https://everynoise.com/engenremap-slayer.html"
+    },
+    {
+      "genreName": "vancouver metal",
+      "positioning": {
+        "top": 8013,
+        "left": 229
+      },
+      "style": {
+        "color": "#cf595a",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4e986b86d942e87846ff6429e342ef045f6a12fd",
+        "title": "e.g. Neck of the Woods \"Bloodletting A Phantom Limb\"",
+        "trackId": "51QefLSI5YDkWcDtFtUtGc"
+      },
+      "elementId": "item2998",
+      "href": "https://everynoise.com/engenremap-vancouvermetal.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item147",
   "href": "https://everynoise.com/artistprofile.html?id=1CjvI1dBcZPfgd2PLD8pVj",
-  "id": "1CjvI1dBcZPfgd2PLD8pVj",
+  "spotifyId": "1CjvI1dBcZPfgd2PLD8pVj",
+  "itunesId": null,
   "genres": [
-    "mpb",
-    "popnacionalantigas"
+    {
+      "genreName": "mpb",
+      "positioning": {
+        "top": 14082,
+        "left": 806
+      },
+      "style": {
+        "color": "#848c14",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0ba092ccda5e2e6237cd15a9eadac6936bb0263b",
+        "title": "e.g. Ney Matogrosso \"Poema\"",
+        "trackId": "7qvL8BbYdxvhOinapMiEeF"
+      },
+      "elementId": "item156",
+      "href": "https://everynoise.com/engenremap-mpb.html"
+    },
+    {
+      "genreName": "pop nacional antigas",
+      "positioning": {
+        "top": 12860,
+        "left": 674
+      },
+      "style": {
+        "color": "#858f07",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/03261b548cf30bca5adc62858bf8bb2ce90fdd9d",
+        "title": "e.g. Antonio Marcos \"Volte Amor (Torneró)\"",
+        "trackId": "0cJhwTDrYPDhse2CCbEvYe"
+      },
+      "elementId": "item1237",
+      "href": "https://everynoise.com/engenremap-popnacionalantigas.html"
+    }
   ]
 }

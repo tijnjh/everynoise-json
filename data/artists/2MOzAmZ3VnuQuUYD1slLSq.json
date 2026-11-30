@@ -15,9 +15,44 @@
   },
   "elementId": "item25",
   "href": "https://everynoise.com/artistprofile.html?id=2MOzAmZ3VnuQuUYD1slLSq",
-  "id": "2MOzAmZ3VnuQuUYD1slLSq",
+  "spotifyId": "2MOzAmZ3VnuQuUYD1slLSq",
+  "itunesId": null,
   "genres": [
-    "rapmineiro",
-    "rapfemininonacional"
+    {
+      "genreName": "rap mineiro",
+      "positioning": {
+        "top": 11252,
+        "left": 1079
+      },
+      "style": {
+        "color": "#91950c",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4a3b979afa3bec17812249265d8bd646e62a3346",
+        "title": "e.g. FBC \"Delírios\"",
+        "trackId": "546KHf7B5TeIifYB1gVZ9E"
+      },
+      "elementId": "item1068",
+      "href": "https://everynoise.com/engenremap-rapmineiro.html"
+    },
+    {
+      "genreName": "rap feminino nacional",
+      "positioning": {
+        "top": 10122,
+        "left": 1073
+      },
+      "style": {
+        "color": "#9e8f04",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4a3582f72bde00951c1bc6ff947da790e38a383e",
+        "title": "e.g. Bivolt \"Qdo Ce Me Vê\"",
+        "trackId": "6b0vkISczGYEbeRpAUI6fv"
+      },
+      "elementId": "item1333",
+      "href": "https://everynoise.com/engenremap-rapfemininonacional.html"
+    }
   ]
 }

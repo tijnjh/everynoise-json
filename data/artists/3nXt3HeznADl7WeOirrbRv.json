@@ -15,9 +15,44 @@
   },
   "elementId": "item55",
   "href": "https://everynoise.com/artistprofile.html?id=3nXt3HeznADl7WeOirrbRv",
-  "id": "3nXt3HeznADl7WeOirrbRv",
+  "spotifyId": "3nXt3HeznADl7WeOirrbRv",
+  "itunesId": null,
   "genres": [
-    "gothenburgmetal",
-    "blackdeath"
+    {
+      "genreName": "gothenburg metal",
+      "positioning": {
+        "top": 6432,
+        "left": 194
+      },
+      "style": {
+        "color": "#dd5457",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f4f4e646e4c0d2d5e284730b8eb703b2cfdc8e07",
+        "title": "e.g. In Flames \"Only for the Weak\"",
+        "trackId": "0JBQnLKfLXmlkquabLtAgd"
+      },
+      "elementId": "item1573",
+      "href": "https://everynoise.com/engenremap-gothenburgmetal.html"
+    },
+    {
+      "genreName": "black death",
+      "positioning": {
+        "top": 11748,
+        "left": 87
+      },
+      "style": {
+        "color": "#dc3587",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/23f03e8f4f148ee74448770e24335b3b1d21dd45",
+        "title": "e.g. Diocletian \"Wretched Sons\"",
+        "trackId": "1rbPdy3TmvQYHEtqZKDGHZ"
+      },
+      "elementId": "item4651",
+      "href": "https://everynoise.com/engenremap-blackdeath.html"
+    }
   ]
 }

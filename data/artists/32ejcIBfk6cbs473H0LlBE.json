@@ -15,9 +15,44 @@
   },
   "elementId": "item15",
   "href": "https://everynoise.com/artistprofile.html?id=32ejcIBfk6cbs473H0LlBE",
-  "id": "32ejcIBfk6cbs473H0LlBE",
+  "spotifyId": "32ejcIBfk6cbs473H0LlBE",
+  "itunesId": null,
   "genres": [
-    "danishelectronic",
-    "dakkedak"
+    {
+      "genreName": "danish electronic",
+      "positioning": {
+        "top": 1863,
+        "left": 1026
+      },
+      "style": {
+        "color": "#bd8475",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5dba0d704dc36acbe60347b6bef82775f46f2f74",
+        "title": "e.g. Morten Hampenberg \"Easy\"",
+        "trackId": "5sDsJTZWHoXZfLgVXzW6fb"
+      },
+      "elementId": "item1542",
+      "href": "https://everynoise.com/engenremap-danishelectronic.html"
+    },
+    {
+      "genreName": "dakke dak",
+      "positioning": {
+        "top": 2484,
+        "left": 1017
+      },
+      "style": {
+        "color": "#ca7e26",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/44a8c3a03487eeebca95a89044420eb55e2962a3",
+        "title": "e.g. Johny Cola \"Hvorfor Går Louise Til Bal\"",
+        "trackId": "6NTTWKpVjBKvukAaXzMz4E"
+      },
+      "elementId": "item2627",
+      "href": "https://everynoise.com/engenremap-dakkedak.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item168",
   "href": "https://everynoise.com/artistprofile.html?id=3lYwzzMJbMCXmBqjo0OdSz",
-  "id": "3lYwzzMJbMCXmBqjo0OdSz",
+  "spotifyId": "3lYwzzMJbMCXmBqjo0OdSz",
+  "itunesId": 278770109,
   "genres": [
-    "argentineindie",
-    "funktronica"
+    {
+      "genreName": "argentine indie",
+      "positioning": {
+        "top": 9193,
+        "left": 655
+      },
+      "style": {
+        "color": "#968a2b",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cd242912b9b2e9bd7d247e6ffc2a78e8ac6207f0",
+        "title": "e.g. Los Besos \"Helados Verdes\"",
+        "trackId": "1RfqoUWIhPB7hCwMAC65CD"
+      },
+      "elementId": "item599",
+      "href": "https://everynoise.com/engenremap-argentineindie.html"
+    },
+    {
+      "genreName": "funktronica",
+      "positioning": {
+        "top": 2688,
+        "left": 957
+      },
+      "style": {
+        "color": "#b28345",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/88180417f28a9d63ca31a4d8fc8a45b7245dc15c",
+        "title": "e.g. Breakbot \"Baby I'm Yours\"",
+        "trackId": "0tZkVZ9DeAa0MNK2gY5NtV"
+      },
+      "elementId": "item2189",
+      "href": "https://everynoise.com/engenremap-funktronica.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item2",
   "href": "https://everynoise.com/artistprofile.html?id=7evlWm7RyagYqxSQN5E6UN",
-  "id": "7evlWm7RyagYqxSQN5E6UN",
+  "spotifyId": "7evlWm7RyagYqxSQN5E6UN",
+  "itunesId": 269270940,
   "genres": [
-    "muziekvoorkinderen",
-    "childrenschoir"
+    {
+      "genreName": "muziek voor kinderen",
+      "positioning": {
+        "top": 12587,
+        "left": 1043
+      },
+      "style": {
+        "color": "#749120",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d5e0c08a20feba3482fdd7b0bc947d6e48961002",
+        "title": "e.g. De Gouden Nachtegaaltjes \"M'n Opa\"",
+        "trackId": "2fHJaKocnL2cSLOKdJ2tW4"
+      },
+      "elementId": "item990",
+      "href": "https://everynoise.com/engenremap-muziekvoorkinderen.html"
+    },
+    {
+      "genreName": "children's choir",
+      "positioning": {
+        "top": 16115,
+        "left": 547
+      },
+      "style": {
+        "color": "#51992b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3f2107152ef3fc2a84ba75c56eb46f2ad9b6633e",
+        "title": "e.g. Vienna Boys' Choir \"Kaiserwalzer, Op. 437 (Arr. Wirth) - Live\"",
+        "trackId": "7Mjox8YbydVoEDkmHNA55B"
+      },
+      "elementId": "item2531",
+      "href": "https://everynoise.com/engenremap-childrenschoir.html"
+    }
   ]
 }

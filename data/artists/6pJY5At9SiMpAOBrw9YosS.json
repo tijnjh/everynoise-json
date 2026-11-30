@@ -15,10 +15,62 @@
   },
   "elementId": "item12",
   "href": "https://everynoise.com/artistprofile.html?id=6pJY5At9SiMpAOBrw9YosS",
-  "id": "6pJY5At9SiMpAOBrw9YosS",
+  "spotifyId": "6pJY5At9SiMpAOBrw9YosS",
+  "itunesId": 945475884,
   "genres": [
-    "deephouse",
-    "lofihouse",
-    "jazzhouse"
+    {
+      "genreName": "deep house",
+      "positioning": {
+        "top": 1121,
+        "left": 1226
+      },
+      "style": {
+        "color": "#bb8480",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bb78c73622dde03a395fdf42db71fc61a59fe1cc",
+        "title": "e.g. Kerri Chandler \"You Are In My System - Faster Horses Sport Mix\"",
+        "trackId": "4cxpgHXbVh4sGwb1C7TAG2"
+      },
+      "elementId": "item479",
+      "href": "https://everynoise.com/engenremap-deephouse.html"
+    },
+    {
+      "genreName": "lo-fi house",
+      "positioning": {
+        "top": 2703,
+        "left": 1139
+      },
+      "style": {
+        "color": "#ad89b2",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e43cfca7ec58ad359bb1e8d4caa8a9e4a522a784",
+        "title": "e.g. Route 8 \"Relaxed\"",
+        "trackId": "3WeBHZ8z5YVdyDojUAARjs"
+      },
+      "elementId": "item1552",
+      "href": "https://everynoise.com/engenremap-lofihouse.html"
+    },
+    {
+      "genreName": "jazz house",
+      "positioning": {
+        "top": 1440,
+        "left": 1265
+      },
+      "style": {
+        "color": "#ae88af",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5f331286613eba71100da41c91986e470c1d050a",
+        "title": "e.g. Tour-Maubourg \"Floating on Silence\"",
+        "trackId": "0x29CeLQLR31LY4OtWkcPp"
+      },
+      "elementId": "item2289",
+      "href": "https://everynoise.com/engenremap-jazzhouse.html"
+    }
   ]
 }

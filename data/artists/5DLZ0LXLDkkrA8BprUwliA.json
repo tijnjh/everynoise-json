@@ -15,9 +15,44 @@
   },
   "elementId": "item61",
   "href": "https://everynoise.com/artistprofile.html?id=5DLZ0LXLDkkrA8BprUwliA",
-  "id": "5DLZ0LXLDkkrA8BprUwliA",
+  "spotifyId": "5DLZ0LXLDkkrA8BprUwliA",
+  "itunesId": null,
   "genres": [
-    "traditionalcountry",
-    "vintagegospel"
+    {
+      "genreName": "traditional country",
+      "positioning": {
+        "top": 17926,
+        "left": 901
+      },
+      "style": {
+        "color": "#539411",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e65d9d027f74707829b248443bc657a716b232ef",
+        "title": "e.g. Roy Acuff \"Wabash Cannonball\"",
+        "trackId": "5RKPe1oN9lGayUCKn00fYi"
+      },
+      "elementId": "item1961",
+      "href": "https://everynoise.com/engenremap-traditionalcountry.html"
+    },
+    {
+      "genreName": "vintage gospel",
+      "positioning": {
+        "top": 21859,
+        "left": 847
+      },
+      "style": {
+        "color": "#46841c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/09cc29a30e0f33d41f135308eacd2a3c176fea48",
+        "title": "e.g. Washington Phillips \"Mother's Last Word To Her Son\"",
+        "trackId": "4BYNmRwujD9Fi6j3bpGCez"
+      },
+      "elementId": "item5971",
+      "href": "https://everynoise.com/engenremap-vintagegospel.html"
+    }
   ]
 }

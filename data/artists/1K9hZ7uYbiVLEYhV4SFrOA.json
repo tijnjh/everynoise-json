@@ -15,10 +15,62 @@
   },
   "elementId": "item23",
   "href": "https://everynoise.com/artistprofile.html?id=1K9hZ7uYbiVLEYhV4SFrOA",
-  "id": "1K9hZ7uYbiVLEYhV4SFrOA",
+  "spotifyId": "1K9hZ7uYbiVLEYhV4SFrOA",
+  "itunesId": null,
   "genres": [
-    "scottishindie",
-    "queercore",
-    "edinburghindie"
+    {
+      "genreName": "scottish indie",
+      "positioning": {
+        "top": 8469,
+        "left": 392
+      },
+      "style": {
+        "color": "#a47e39",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/755b6202f21285d68a490aeb763f27272ce6ecd2",
+        "title": "e.g. Teenage Fanclub \"What You Do To Me\"",
+        "trackId": "6DOJgDuUVDaJ98GQxwyLTh"
+      },
+      "elementId": "item1469",
+      "href": "https://everynoise.com/engenremap-scottishindie.html"
+    },
+    {
+      "genreName": "queercore",
+      "positioning": {
+        "top": 8407,
+        "left": 495
+      },
+      "style": {
+        "color": "#bb6933",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/999da61bbc84f8533db91aa3fbce6036ac2fe261",
+        "title": "e.g. Tribe 8 \"Wrong Bathroom\"",
+        "trackId": "2rxPRLVeFZOuBhaNnwHKDS"
+      },
+      "elementId": "item2607",
+      "href": "https://everynoise.com/engenremap-queercore.html"
+    },
+    {
+      "genreName": "edinburgh indie",
+      "positioning": {
+        "top": 8112,
+        "left": 422
+      },
+      "style": {
+        "color": "#a38237",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bde1c733de73f90a27cdecc15982b4f09b910875",
+        "title": "e.g. Vistas \"Stranger\"",
+        "trackId": "6rpmHPyW3hakVFHQyzQpjj"
+      },
+      "elementId": "item4184",
+      "href": "https://everynoise.com/engenremap-edinburghindie.html"
+    }
   ]
 }

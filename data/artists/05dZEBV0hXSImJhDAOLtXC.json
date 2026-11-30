@@ -15,9 +15,44 @@
   },
   "elementId": "item48",
   "href": "https://everynoise.com/artistprofile.html?id=05dZEBV0hXSImJhDAOLtXC",
-  "id": "05dZEBV0hXSImJhDAOLtXC",
+  "spotifyId": "05dZEBV0hXSImJhDAOLtXC",
+  "itunesId": null,
   "genres": [
-    "acidrock",
-    "detroitrock"
+    {
+      "genreName": "acid rock",
+      "positioning": {
+        "top": 13010,
+        "left": 473
+      },
+      "style": {
+        "color": "#a36e2b",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a3f92d50fd16dcee2156acb502ea065bb45c2eb6",
+        "title": "e.g. Quicksilver Messenger Service \"Who Do You Love - Pt. 1\"",
+        "trackId": "14hykKy6TC9y6chiptCtje"
+      },
+      "elementId": "item708",
+      "href": "https://everynoise.com/engenremap-acidrock.html"
+    },
+    {
+      "genreName": "detroit rock",
+      "positioning": {
+        "top": 11005,
+        "left": 384
+      },
+      "style": {
+        "color": "#c2612a",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/85adc37fc69aeb2bfc078ce8a511de70661fe606",
+        "title": "e.g. The Dirtbombs \"Chains of Love\"",
+        "trackId": "10CzIyOWd75NDoVfJ1myca"
+      },
+      "elementId": "item866",
+      "href": "https://everynoise.com/engenremap-detroitrock.html"
+    }
   ]
 }

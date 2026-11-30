@@ -15,9 +15,44 @@
   },
   "elementId": "item71",
   "href": "https://everynoise.com/artistprofile.html?id=4oFSDUi4VgAWAn7t5RNaan",
-  "id": "4oFSDUi4VgAWAn7t5RNaan",
+  "spotifyId": "4oFSDUi4VgAWAn7t5RNaan",
+  "itunesId": null,
   "genres": [
-    "pianorock",
-    "rockkeyboard"
+    {
+      "genreName": "piano rock",
+      "positioning": {
+        "top": 12549,
+        "left": 588
+      },
+      "style": {
+        "color": "#9a820c",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/12219c6fd17e96b5196e2ec083d825ee8d13b8e3",
+        "title": "e.g. Jack's Mannequin \"Dark Blue - 2015 Remastered\"",
+        "trackId": "3tZwKujD64Ad6vlDVxZOrg"
+      },
+      "elementId": "item139",
+      "href": "https://everynoise.com/engenremap-pianorock.html"
+    },
+    {
+      "genreName": "rock keyboard",
+      "positioning": {
+        "top": 13355,
+        "left": 544
+      },
+      "style": {
+        "color": "#868572",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8b76df1f372513392b148c9fa82acfbecaff7ec6",
+        "title": "e.g. Patrick Moraz \"Karu\"",
+        "trackId": "7ng5xIa6NUYntJeKHlIBlB"
+      },
+      "elementId": "item3448",
+      "href": "https://everynoise.com/engenremap-rockkeyboard.html"
+    }
   ]
 }

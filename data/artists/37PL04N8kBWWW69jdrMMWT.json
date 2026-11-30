@@ -15,9 +15,44 @@
   },
   "elementId": "item7",
   "href": "https://everynoise.com/artistprofile.html?id=37PL04N8kBWWW69jdrMMWT",
-  "id": "37PL04N8kBWWW69jdrMMWT",
+  "spotifyId": "37PL04N8kBWWW69jdrMMWT",
+  "itunesId": null,
   "genres": [
-    "dutchindie",
-    "turkishpsych"
+    {
+      "genreName": "dutch indie",
+      "positioning": {
+        "top": 11031,
+        "left": 547
+      },
+      "style": {
+        "color": "#928825",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/39179debe2740f6e86a711cc7c18935dc45d9bf1",
+        "title": "e.g. Spinvis \"Voor Ik Vergeet\"",
+        "trackId": "5lQozZo5ESEJ1g2cWjetba"
+      },
+      "elementId": "item1243",
+      "href": "https://everynoise.com/engenremap-dutchindie.html"
+    },
+    {
+      "genreName": "turkish psych",
+      "positioning": {
+        "top": 14241,
+        "left": 659
+      },
+      "style": {
+        "color": "#8d8523",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/74f69159e122c895ea0facb070996dd205221f40",
+        "title": "e.g. Selçuk Alagöz \"Malabadi Köprüsü\"",
+        "trackId": "06kKzXzzIuE6uteIJ2PFHB"
+      },
+      "elementId": "item1276",
+      "href": "https://everynoise.com/engenremap-turkishpsych.html"
+    }
   ]
 }

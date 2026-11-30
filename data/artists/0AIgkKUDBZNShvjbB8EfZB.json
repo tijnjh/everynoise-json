@@ -15,9 +15,44 @@
   },
   "elementId": "item55",
   "href": "https://everynoise.com/artistprofile.html?id=0AIgkKUDBZNShvjbB8EfZB",
-  "id": "0AIgkKUDBZNShvjbB8EfZB",
+  "spotifyId": "0AIgkKUDBZNShvjbB8EfZB",
+  "itunesId": null,
   "genres": [
-    "russianpostpunk",
-    "sovietwave"
+    {
+      "genreName": "russian post-punk",
+      "positioning": {
+        "top": 7411,
+        "left": 542
+      },
+      "style": {
+        "color": "#ac7b60",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5fe00b2967639bbfa3e81d52b6b7b983c2196b31",
+        "title": "e.g. культодиночества \"25\"",
+        "trackId": "41Wq7tJmekvLQOsWLTFc2q"
+      },
+      "elementId": "item1358",
+      "href": "https://everynoise.com/engenremap-russianpostpunk.html"
+    },
+    {
+      "genreName": "sovietwave",
+      "positioning": {
+        "top": 4325,
+        "left": 596
+      },
+      "style": {
+        "color": "#a98d9b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2275ec182db65eccb7ac391124687ff3c4f3808e",
+        "title": "e.g. Протон-4 \"За пределами млечного пути\"",
+        "trackId": "2szDEc61pJd0T1alWOyUqt"
+      },
+      "elementId": "item2322",
+      "href": "https://everynoise.com/engenremap-sovietwave.html"
+    }
   ]
 }

@@ -15,11 +15,80 @@
   },
   "elementId": "item102",
   "href": "https://everynoise.com/artistprofile.html?id=3QDaXfnxfQqqJQK5lSdjLN",
-  "id": "3QDaXfnxfQqqJQK5lSdjLN",
+  "spotifyId": "3QDaXfnxfQqqJQK5lSdjLN",
+  "itunesId": null,
   "genres": [
-    "countryrock",
-    "rootsrock",
-    "jamband",
-    "jamgrass"
+    {
+      "genreName": "country rock",
+      "positioning": {
+        "top": 13862,
+        "left": 680
+      },
+      "style": {
+        "color": "#878213",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/13d49e04b9b549cf258c142773f90c2e457dd392",
+        "title": "e.g. Pure Prairie League \"Amie - Remastered January 1992\"",
+        "trackId": "0jxcw9bsXmHbPUSZqscNai"
+      },
+      "elementId": "item142",
+      "href": "https://everynoise.com/engenremap-countryrock.html"
+    },
+    {
+      "genreName": "roots rock",
+      "positioning": {
+        "top": 14045,
+        "left": 683
+      },
+      "style": {
+        "color": "#828618",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3358b2e58d10a0e6356fc3aa8a3d20547eaa627e",
+        "title": "e.g. Son Volt \"Windfall - 2015 Remaster\"",
+        "trackId": "52iyhfd6jgU2wYB8QIYs6t"
+      },
+      "elementId": "item406",
+      "href": "https://everynoise.com/engenremap-rootsrock.html"
+    },
+    {
+      "genreName": "jam band",
+      "positioning": {
+        "top": 12961,
+        "left": 677
+      },
+      "style": {
+        "color": "#9c7d3a",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/200e9d6f400bb3bbd51f880d78a7705b38ffbac6",
+        "title": "e.g. moe. \"In A Big Country\"",
+        "trackId": "11WtZDdbNlLxLyMo9xozCb"
+      },
+      "elementId": "item566",
+      "href": "https://everynoise.com/engenremap-jamband.html"
+    },
+    {
+      "genreName": "jamgrass",
+      "positioning": {
+        "top": 13896,
+        "left": 783
+      },
+      "style": {
+        "color": "#908a3e",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ccb1926ca4757ae69c6f4b85dc67e3f848014792",
+        "title": "e.g. Railroad Earth \"Long Way To Go\"",
+        "trackId": "71aoPq0Cez3dtsSMXJHqXI"
+      },
+      "elementId": "item2280",
+      "href": "https://everynoise.com/engenremap-jamgrass.html"
+    }
   ]
 }

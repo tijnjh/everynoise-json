@@ -15,9 +15,44 @@
   },
   "elementId": "item14",
   "href": "https://everynoise.com/artistprofile.html?id=1xUfYbC5Wf7gieUsNSfnVi",
-  "id": "1xUfYbC5Wf7gieUsNSfnVi",
+  "spotifyId": "1xUfYbC5Wf7gieUsNSfnVi",
+  "itunesId": null,
   "genres": [
-    "finnishclassical",
-    "hengellisetlaulut"
+    {
+      "genreName": "finnish classical",
+      "positioning": {
+        "top": 22036,
+        "left": 198
+      },
+      "style": {
+        "color": "#1c9d97",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/877a5bcfd8a4459a7f0bade3f096a77d63508fce",
+        "title": "e.g. Oskar Merikanto \"Kesaillan idylli (Summer Night's Idyll), Op. 16, No. 2 (arr. J. Panula)\"",
+        "trackId": "5FPfFCdI9x81ZLt8w5Jxw9"
+      },
+      "elementId": "item2780",
+      "href": "https://everynoise.com/engenremap-finnishclassical.html"
+    },
+    {
+      "genreName": "hengelliset laulut",
+      "positioning": {
+        "top": 21559,
+        "left": 187
+      },
+      "style": {
+        "color": "#26a562",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e14564b62471257164bbaa1c8111871f8b1b07e5",
+        "title": "e.g. Anna-Mari Linna \"Siionin laulu 244: Niin monta kysymystä\"",
+        "trackId": "6l3FkTnnG1CXxC6YpG2Dye"
+      },
+      "elementId": "item4288",
+      "href": "https://everynoise.com/engenremap-hengellisetlaulut.html"
+    }
   ]
 }

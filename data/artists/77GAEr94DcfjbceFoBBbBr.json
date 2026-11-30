@@ -15,9 +15,44 @@
   },
   "elementId": "item78",
   "href": "https://everynoise.com/artistprofile.html?id=77GAEr94DcfjbceFoBBbBr",
-  "id": "77GAEr94DcfjbceFoBBbBr",
+  "spotifyId": "77GAEr94DcfjbceFoBBbBr",
+  "itunesId": null,
   "genres": [
-    "swedishmelodeath",
-    "swedishdoommetal"
+    {
+      "genreName": "swedish melodeath",
+      "positioning": {
+        "top": 5839,
+        "left": 158
+      },
+      "style": {
+        "color": "#e9475b",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/958dafa4ee8ad60485dc39b2726ac760b23ae850",
+        "title": "e.g. Nightrage \"Affliction\"",
+        "trackId": "4qYZqA8jZ9etOfvxgawV5D"
+      },
+      "elementId": "item1250",
+      "href": "https://everynoise.com/engenremap-swedishmelodeath.html"
+    },
+    {
+      "genreName": "swedish doom metal",
+      "positioning": {
+        "top": 9451,
+        "left": 169
+      },
+      "style": {
+        "color": "#b57750",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5bdcd9fff485e92695412131edd097c8dc8d321c",
+        "title": "e.g. Candlemass \"Solitude\"",
+        "trackId": "0v3WyEt2g04WFpfVwcnfXm"
+      },
+      "elementId": "item2907",
+      "href": "https://everynoise.com/engenremap-swedishdoommetal.html"
+    }
   ]
 }

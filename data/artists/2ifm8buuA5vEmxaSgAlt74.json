@@ -15,9 +15,44 @@
   },
   "elementId": "item32",
   "href": "https://everynoise.com/artistprofile.html?id=2ifm8buuA5vEmxaSgAlt74",
-  "id": "2ifm8buuA5vEmxaSgAlt74",
+  "spotifyId": "2ifm8buuA5vEmxaSgAlt74",
+  "itunesId": 1300323339,
   "genres": [
-    "neokraut",
-    "psicodeliamexicana"
+    {
+      "genreName": "neo-kraut",
+      "positioning": {
+        "top": 7385,
+        "left": 486
+      },
+      "style": {
+        "color": "#a184a9",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8fea1b8854719f8cfa12238868e5cfd1f5b70484",
+        "title": "e.g. Moon Duo \"Lost Heads\"",
+        "trackId": "6f8wIpMdNnL7CZ8zsfmh6v"
+      },
+      "elementId": "item3981",
+      "href": "https://everynoise.com/engenremap-neokraut.html"
+    },
+    {
+      "genreName": "psicodelia mexicana",
+      "positioning": {
+        "top": 8763,
+        "left": 281
+      },
+      "style": {
+        "color": "#ae7978",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3b2865a40387d74dbbf2587389b84bb6d2c313e4",
+        "title": "e.g. Diles que no me maten \"Outro\"",
+        "trackId": "3HFtCewZzBRxOESSqk1nVn"
+      },
+      "elementId": "item5005",
+      "href": "https://everynoise.com/engenremap-psicodeliamexicana.html"
+    }
   ]
 }

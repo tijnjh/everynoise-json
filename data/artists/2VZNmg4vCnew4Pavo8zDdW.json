@@ -15,9 +15,44 @@
   },
   "elementId": "item2",
   "href": "https://everynoise.com/artistprofile.html?id=2VZNmg4vCnew4Pavo8zDdW",
-  "id": "2VZNmg4vCnew4Pavo8zDdW",
+  "spotifyId": "2VZNmg4vCnew4Pavo8zDdW",
+  "itunesId": null,
   "genres": [
-    "compositionalambient",
-    "postminimalism"
+    {
+      "genreName": "compositional ambient",
+      "positioning": {
+        "top": 20317,
+        "left": 366
+      },
+      "style": {
+        "color": "#29a5be",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cdf16706e57a63373e0969bf6b1de5a0cfa47550",
+        "title": "e.g. Jóhann Jóhannsson \"A Model of the Universe\"",
+        "trackId": "5ay0cvjtVAbMLOe8gTadFh"
+      },
+      "elementId": "item314",
+      "href": "https://everynoise.com/engenremap-compositionalambient.html"
+    },
+    {
+      "genreName": "post-minimalism",
+      "positioning": {
+        "top": 20293,
+        "left": 418
+      },
+      "style": {
+        "color": "#31a6ba",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4d09cb0ff1f2d0982290b64883df3fb4de15b8bf",
+        "title": "e.g. John Adams \"Adams: Hallelujah Junction: 1st Movement\"",
+        "trackId": "4A1VmZQ2rdCS07En1TLDNb"
+      },
+      "elementId": "item1570",
+      "href": "https://everynoise.com/engenremap-postminimalism.html"
+    }
   ]
 }

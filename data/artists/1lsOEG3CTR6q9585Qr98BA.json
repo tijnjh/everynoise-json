@@ -15,9 +15,44 @@
   },
   "elementId": "item100",
   "href": "https://everynoise.com/artistprofile.html?id=1lsOEG3CTR6q9585Qr98BA",
-  "id": "1lsOEG3CTR6q9585Qr98BA",
+  "spotifyId": "1lsOEG3CTR6q9585Qr98BA",
+  "itunesId": null,
   "genres": [
-    "trashrock",
-    "frenchrockabilly"
+    {
+      "genreName": "trash rock",
+      "positioning": {
+        "top": 9688,
+        "left": 327
+      },
+      "style": {
+        "color": "#da5a2d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f826e210efe6111f2b994cb445c35e90c133ffc4",
+        "title": "e.g. Las Aspiradoras \"Ni Rastro de Polvo\"",
+        "trackId": "62OjmFPzPgWizsKQ722M80"
+      },
+      "elementId": "item4616",
+      "href": "https://everynoise.com/engenremap-trashrock.html"
+    },
+    {
+      "genreName": "french rockabilly",
+      "positioning": {
+        "top": 12573,
+        "left": 694
+      },
+      "style": {
+        "color": "#a87b11",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b128ea41b1c4ecad90272476f21f61b21ea30de2",
+        "title": "e.g. Howlin' Jaws \"Lost Songs\"",
+        "trackId": "7nzUVkUliZUg4L34C0GM0e"
+      },
+      "elementId": "item6043",
+      "href": "https://everynoise.com/engenremap-frenchrockabilly.html"
+    }
   ]
 }

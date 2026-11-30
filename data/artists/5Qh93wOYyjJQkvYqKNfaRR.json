@@ -15,9 +15,44 @@
   },
   "elementId": "item107",
   "href": "https://everynoise.com/artistprofile.html?id=5Qh93wOYyjJQkvYqKNfaRR",
-  "id": "5Qh93wOYyjJQkvYqKNfaRR",
+  "spotifyId": "5Qh93wOYyjJQkvYqKNfaRR",
+  "itunesId": null,
   "genres": [
-    "swissindie",
-    "bernindie"
+    {
+      "genreName": "swiss indie",
+      "positioning": {
+        "top": 8224,
+        "left": 703
+      },
+      "style": {
+        "color": "#918d23",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cae16e6b52e35f910ab6b8c14f2d18e1507f34ab",
+        "title": "e.g. Jeans for Jesus \"Wosch no chli blibä\"",
+        "trackId": "2TM3OJa7OdmGOPyDOo4OwW"
+      },
+      "elementId": "item2180",
+      "href": "https://everynoise.com/engenremap-swissindie.html"
+    },
+    {
+      "genreName": "bern indie",
+      "positioning": {
+        "top": 8424,
+        "left": 703
+      },
+      "style": {
+        "color": "#978641",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/47e0485cb84433fdbfbc2de1d5c088082d275512",
+        "title": "e.g. Trummer \"Chunnt scho guet\"",
+        "trackId": "3QI79sRgBA7urgIrCRvzMk"
+      },
+      "elementId": "item5386",
+      "href": "https://everynoise.com/engenremap-bernindie.html"
+    }
   ]
 }

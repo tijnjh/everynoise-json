@@ -15,9 +15,44 @@
   },
   "elementId": "item1",
   "href": "https://everynoise.com/artistprofile.html?id=13JLy7UFJgqRypeQGbucP3",
-  "id": "13JLy7UFJgqRypeQGbucP3",
+  "spotifyId": "13JLy7UFJgqRypeQGbucP3",
+  "itunesId": null,
   "genres": [
-    "zimdancehall",
-    "mbira"
+    {
+      "genreName": "zimdancehall",
+      "positioning": {
+        "top": 9479,
+        "left": 1030
+      },
+      "style": {
+        "color": "#b78c10",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7c9bda630c30ae3f9dab8c9f3591acfde485e21d",
+        "title": "e.g. Shinsoman \"Why Worry\"",
+        "trackId": "7qvXH0bkMJ0rFHGPzBmlbp"
+      },
+      "elementId": "item3078",
+      "href": "https://everynoise.com/engenremap-zimdancehall.html"
+    },
+    {
+      "genreName": "mbira",
+      "positioning": {
+        "top": 12475,
+        "left": 975
+      },
+      "style": {
+        "color": "#979020",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/20b4b102b32aedfad9fbc0e7294ca972f707d865",
+        "title": "e.g. Matemai Mbira Group \"Shanda Ugarike (Work Hard)\"",
+        "trackId": "6soCYfeYp9cAkCGbh93AS6"
+      },
+      "elementId": "item4165",
+      "href": "https://everynoise.com/engenremap-mbira.html"
+    }
   ]
 }

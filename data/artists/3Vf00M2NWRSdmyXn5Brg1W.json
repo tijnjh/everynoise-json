@@ -15,9 +15,44 @@
   },
   "elementId": "item32",
   "href": "https://everynoise.com/artistprofile.html?id=3Vf00M2NWRSdmyXn5Brg1W",
-  "id": "3Vf00M2NWRSdmyXn5Brg1W",
+  "spotifyId": "3Vf00M2NWRSdmyXn5Brg1W",
+  "itunesId": null,
   "genres": [
-    "lowercase",
-    "fieldrecording"
+    {
+      "genreName": "lowercase",
+      "positioning": {
+        "top": 16774,
+        "left": 229
+      },
+      "style": {
+        "color": "#4b75b7",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a0e85b1841447cb8072694aefe1acad3b00012db",
+        "title": "e.g. Steve Roden \"On Recycled Paper\"",
+        "trackId": "7xE2Aj5NPCfUJhPd3K659o"
+      },
+      "elementId": "item5170",
+      "href": "https://everynoise.com/engenremap-lowercase.html"
+    },
+    {
+      "genreName": "field recording",
+      "positioning": {
+        "top": 17417,
+        "left": 258
+      },
+      "style": {
+        "color": "#5c5b9b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/19c0a8ace4fb69d3233b65e5a3d5731fe8f6d45c",
+        "title": "e.g. Lawrence English \"Watching It Unfold\"",
+        "trackId": "7uWVu34XKqTFbQOmnRkver"
+      },
+      "elementId": "item5804",
+      "href": "https://everynoise.com/engenremap-fieldrecording.html"
+    }
   ]
 }

@@ -15,10 +15,62 @@
   },
   "elementId": "item16",
   "href": "https://everynoise.com/artistprofile.html?id=6jCZSq4NyG2Ry0LyKHqClp",
-  "id": "6jCZSq4NyG2Ry0LyKHqClp",
+  "spotifyId": "6jCZSq4NyG2Ry0LyKHqClp",
+  "itunesId": null,
   "genres": [
-    "latintronica",
-    "cantautoraargentina",
-    "nuevofolkloreargentino"
+    {
+      "genreName": "latintronica",
+      "positioning": {
+        "top": 4413,
+        "left": 1038
+      },
+      "style": {
+        "color": "#9a9168",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a8b742f455e623ecf82300941eee420950a0df15",
+        "title": "e.g. CERO39 \"Hipnótico\"",
+        "trackId": "4jo8s0TQGVHnmZ2gjErAQ2"
+      },
+      "elementId": "item2093",
+      "href": "https://everynoise.com/engenremap-latintronica.html"
+    },
+    {
+      "genreName": "cantautora argentina",
+      "positioning": {
+        "top": 13920,
+        "left": 830
+      },
+      "style": {
+        "color": "#709a0d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b1dd3798491313c1e3fb71c109e9f957ff69ff1a",
+        "title": "e.g. Noelia Recalde \"Contacto Directo\"",
+        "trackId": "5dZ4bUdscVr4lr3iNVfvYW"
+      },
+      "elementId": "item2257",
+      "href": "https://everynoise.com/engenremap-cantautoraargentina.html"
+    },
+    {
+      "genreName": "nuevo folklore argentino",
+      "positioning": {
+        "top": 11968,
+        "left": 961
+      },
+      "style": {
+        "color": "#83964b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6730efb69491cb2766a6fc925ddcd4484871bba9",
+        "title": "e.g. Tonolec \"Ay Corazoncito\"",
+        "trackId": "2ozNgEixJAuQ9FqAY7y4An"
+      },
+      "elementId": "item2643",
+      "href": "https://everynoise.com/engenremap-nuevofolkloreargentino.html"
+    }
   ]
 }

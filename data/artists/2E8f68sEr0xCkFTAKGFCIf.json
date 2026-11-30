@@ -15,9 +15,44 @@
   },
   "elementId": "item24",
   "href": "https://everynoise.com/artistprofile.html?id=2E8f68sEr0xCkFTAKGFCIf",
-  "id": "2E8f68sEr0xCkFTAKGFCIf",
+  "spotifyId": "2E8f68sEr0xCkFTAKGFCIf",
+  "itunesId": null,
   "genres": [
-    "kavkaz",
-    "circassianfolk"
+    {
+      "genreName": "kavkaz",
+      "positioning": {
+        "top": 4160,
+        "left": 905
+      },
+      "style": {
+        "color": "#c48009",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b174a6ce5bab7cabc95da303903b433f322612a3",
+        "title": "e.g. Азамат Пхешхов \"Роза\"",
+        "trackId": "4Go2WIMeY06Ri6NcB9Xkyt"
+      },
+      "elementId": "item1679",
+      "href": "https://everynoise.com/engenremap-kavkaz.html"
+    },
+    {
+      "genreName": "circassian folk",
+      "positioning": {
+        "top": 6704,
+        "left": 705
+      },
+      "style": {
+        "color": "#af872d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e9c8cadbaa4407801b36a53577e8614f6572d7e1",
+        "title": "e.g. Aslan Tlebzu \"Kafa-Chikh\"",
+        "trackId": "1p6F1AycLxAH6ownl6nn5t"
+      },
+      "elementId": "item5598",
+      "href": "https://everynoise.com/engenremap-circassianfolk.html"
+    }
   ]
 }

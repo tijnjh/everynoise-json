@@ -15,10 +15,62 @@
   },
   "elementId": "item100",
   "href": "https://everynoise.com/artistprofile.html?id=1ME0F6kcxVEKn3lAO55JRW",
-  "id": "1ME0F6kcxVEKn3lAO55JRW",
+  "spotifyId": "1ME0F6kcxVEKn3lAO55JRW",
+  "itunesId": 1352887,
   "genres": [
-    "bluegrass",
-    "instrumentalbluegrass",
-    "traditionalbluegrass"
+    {
+      "genreName": "bluegrass",
+      "positioning": {
+        "top": 15287,
+        "left": 834
+      },
+      "style": {
+        "color": "#729527",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c6aebdc93af4e622c9fac485c9ee4a4640c3ad40",
+        "title": "e.g. Del McCoury \"High On A Mountain\"",
+        "trackId": "2irrKhyx2kbg7BsWnpy4Jg"
+      },
+      "elementId": "item1487",
+      "href": "https://everynoise.com/engenremap-bluegrass.html"
+    },
+    {
+      "genreName": "instrumental bluegrass",
+      "positioning": {
+        "top": 15009,
+        "left": 793
+      },
+      "style": {
+        "color": "#759a6f",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/89d9205616e27e4bdb9ddad9b395819ae7a4d71d",
+        "title": "e.g. Adam Steffey \"Durang's Hornpipe\"",
+        "trackId": "3641YZnq3rVsdJB4DPXDpt"
+      },
+      "elementId": "item2499",
+      "href": "https://everynoise.com/engenremap-instrumentalbluegrass.html"
+    },
+    {
+      "genreName": "traditional bluegrass",
+      "positioning": {
+        "top": 14033,
+        "left": 770
+      },
+      "style": {
+        "color": "#88903e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4410a685f781e71c6376c6fc30a2d692227e56c0",
+        "title": "e.g. The Bluegrass Cardinals \"Just A Little Talk With Jesus\"",
+        "trackId": "60BqTcNIvFFMNeql8WQ6mH"
+      },
+      "elementId": "item5040",
+      "href": "https://everynoise.com/engenremap-traditionalbluegrass.html"
+    }
   ]
 }

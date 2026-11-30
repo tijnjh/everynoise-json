@@ -15,9 +15,44 @@
   },
   "elementId": "item32",
   "href": "https://everynoise.com/artistprofile.html?id=7hCsRnXtcbez8msLPfjbkz",
-  "id": "7hCsRnXtcbez8msLPfjbkz",
+  "spotifyId": "7hCsRnXtcbez8msLPfjbkz",
+  "itunesId": null,
   "genres": [
-    "protopunk",
-    "outsider"
+    {
+      "genreName": "protopunk",
+      "positioning": {
+        "top": 12276,
+        "left": 492
+      },
+      "style": {
+        "color": "#af6b27",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/68ef9b6372ef87e18db0f76354a4d252df7c02a1",
+        "title": "e.g. MC5 \"Kick Out the Jams\"",
+        "trackId": "1cLfXnBwTFuRngRZfQeLof"
+      },
+      "elementId": "item647",
+      "href": "https://everynoise.com/engenremap-protopunk.html"
+    },
+    {
+      "genreName": "outsider",
+      "positioning": {
+        "top": 15442,
+        "left": 583
+      },
+      "style": {
+        "color": "#6c7e4d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e26c3352c1c75112ecedf3cef495e628bdb5b561",
+        "title": "e.g. Daniel Johnston \"Walking the Cow\"",
+        "trackId": "7GnsF8ycXY7Xh89DuQX7R6"
+      },
+      "elementId": "item3019",
+      "href": "https://everynoise.com/engenremap-outsider.html"
+    }
   ]
 }

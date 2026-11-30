@@ -15,9 +15,44 @@
   },
   "elementId": "item61",
   "href": "https://everynoise.com/artistprofile.html?id=4AhpUy7yJ22v7OFk6Z4s0k",
-  "id": "4AhpUy7yJ22v7OFk6Z4s0k",
+  "spotifyId": "4AhpUy7yJ22v7OFk6Z4s0k",
+  "itunesId": null,
   "genres": [
-    "frenchpunk",
-    "frenchemo"
+    {
+      "genreName": "french punk",
+      "positioning": {
+        "top": 6591,
+        "left": 400
+      },
+      "style": {
+        "color": "#d95b17",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/31b1f996e4676a136ce46b3a8f129aa4bd035734",
+        "title": "e.g. Guerilla Poubelle \"Demain il pleut\"",
+        "trackId": "2h1aovvKPbIupnb8DQLPy6"
+      },
+      "elementId": "item3051",
+      "href": "https://everynoise.com/engenremap-frenchpunk.html"
+    },
+    {
+      "genreName": "french emo",
+      "positioning": {
+        "top": 10624,
+        "left": 174
+      },
+      "style": {
+        "color": "#cf5f5e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/771b7497a0f29581e517337840509826a79b118e",
+        "title": "e.g. Sed Non Satiata \"Les hommes sans visage\"",
+        "trackId": "6GeyPP2uOEx2jnqo7YyoSI"
+      },
+      "elementId": "item5087",
+      "href": "https://everynoise.com/engenremap-frenchemo.html"
+    }
   ]
 }

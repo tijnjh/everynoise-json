@@ -15,10 +15,62 @@
   },
   "elementId": "item10",
   "href": "https://everynoise.com/artistprofile.html?id=0iTXrKLnNlV94C1FKHJwpW",
-  "id": "0iTXrKLnNlV94C1FKHJwpW",
+  "spotifyId": "0iTXrKLnNlV94C1FKHJwpW",
+  "itunesId": null,
   "genres": [
-    "collegeacappella",
-    "finnishchoir",
-    "sotalaulut"
+    {
+      "genreName": "college a cappella",
+      "positioning": {
+        "top": 13959,
+        "left": 528
+      },
+      "style": {
+        "color": "#7b9104",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1f3269639a08136c6428a7484c7ed8631989f50d",
+        "title": "e.g. Tufts Jackson Jills \"Misery Business\"",
+        "trackId": "5UbxvYtAW2UkIi5TZHxN9y"
+      },
+      "elementId": "item3477",
+      "href": "https://everynoise.com/engenremap-collegeacappella.html"
+    },
+    {
+      "genreName": "finnish choir",
+      "positioning": {
+        "top": 22180,
+        "left": 158
+      },
+      "style": {
+        "color": "#259a3e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/643ab19e92f761d199aa69dca12673b97fd6d343",
+        "title": "e.g. SRK:n kamarikuoro (Kuopio) \"Virsi 178 Myös isämme uskoivat ennen\"",
+        "trackId": "7dOajk4mF18G0pqA76aW8V"
+      },
+      "elementId": "item5264",
+      "href": "https://everynoise.com/engenremap-finnishchoir.html"
+    },
+    {
+      "genreName": "sotalaulut",
+      "positioning": {
+        "top": 15796,
+        "left": 753
+      },
+      "style": {
+        "color": "#71852a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/43a7f031cbd3560dbd89ee6f1bb7b4d76550781f",
+        "title": "e.g. Mieskuoro Lohjan Miehet \"Karjalan katjuusa\"",
+        "trackId": "3jj61hscrz4UiUwekBbYmv"
+      },
+      "elementId": "item5333",
+      "href": "https://everynoise.com/engenremap-sotalaulut.html"
+    }
   ]
 }

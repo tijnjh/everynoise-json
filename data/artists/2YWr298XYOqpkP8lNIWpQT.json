@@ -15,9 +15,44 @@
   },
   "elementId": "item38",
   "href": "https://everynoise.com/artistprofile.html?id=2YWr298XYOqpkP8lNIWpQT",
-  "id": "2YWr298XYOqpkP8lNIWpQT",
+  "spotifyId": "2YWr298XYOqpkP8lNIWpQT",
+  "itunesId": null,
   "genres": [
-    "newweirdfinland",
-    "finnishexperimental"
+    {
+      "genreName": "new weird finland",
+      "positioning": {
+        "top": 16127,
+        "left": 508
+      },
+      "style": {
+        "color": "#708666",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b7b6834b57aba462430244e1c6db31f83540f086",
+        "title": "e.g. Paavoharju \"Valo tihkuu kaiken läpi\"",
+        "trackId": "5fF1D5ofGlDsBxBE7MTZba"
+      },
+      "elementId": "item4400",
+      "href": "https://everynoise.com/engenremap-newweirdfinland.html"
+    },
+    {
+      "genreName": "finnish experimental",
+      "positioning": {
+        "top": 11343,
+        "left": 588
+      },
+      "style": {
+        "color": "#6f93b1",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e20612d25e702760c2243d3e5bc7665a98b2b17c",
+        "title": "e.g. Pan Sonic \"Lähetys / Transmission - Mixed\"",
+        "trackId": "2bsjrsR0x8wYdv65fmiLsy"
+      },
+      "elementId": "item5310",
+      "href": "https://everynoise.com/engenremap-finnishexperimental.html"
+    }
   ]
 }

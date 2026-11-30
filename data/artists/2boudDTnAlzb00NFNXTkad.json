@@ -15,10 +15,62 @@
   },
   "elementId": "item125",
   "href": "https://everynoise.com/artistprofile.html?id=2boudDTnAlzb00NFNXTkad",
-  "id": "2boudDTnAlzb00NFNXTkad",
+  "spotifyId": "2boudDTnAlzb00NFNXTkad",
+  "itunesId": 1205727682,
   "genres": [
-    "pixel",
-    "rhythmgame",
-    "vgmremix"
+    {
+      "genreName": "pixel",
+      "positioning": {
+        "top": 7103,
+        "left": 860
+      },
+      "style": {
+        "color": "#8f8f77",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f0035907fef89569c5c272a045d27362f9178190",
+        "title": "e.g. Jay Breeze \"Starless Night\"",
+        "trackId": "4tKaIT5VBpjsCC7l09Cenx"
+      },
+      "elementId": "item225",
+      "href": "https://everynoise.com/engenremap-pixel.html"
+    },
+    {
+      "genreName": "rhythm game",
+      "positioning": {
+        "top": 4646,
+        "left": 559
+      },
+      "style": {
+        "color": "#bc7a79",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c6adca36516b4d1c17b00605230d27af4ec61964",
+        "title": "e.g. Matt$ \"Markov\"",
+        "trackId": "0DwzQyIzxPIRgyPyRXH2tP"
+      },
+      "elementId": "item1106",
+      "href": "https://everynoise.com/engenremap-rhythmgame.html"
+    },
+    {
+      "genreName": "vgm remix",
+      "positioning": {
+        "top": 1797,
+        "left": 905
+      },
+      "style": {
+        "color": "#c08da3",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/59faad5239e17065a2b0b58de737bee88ea8288a",
+        "title": "e.g. Ben Briggs \"Attack of the Killer Queen (from \"DELTARUNE Chapter 2\")\"",
+        "trackId": "5JR8JqwfdWUj5y4wX6hbHG"
+      },
+      "elementId": "item2448",
+      "href": "https://everynoise.com/engenremap-vgmremix.html"
+    }
   ]
 }

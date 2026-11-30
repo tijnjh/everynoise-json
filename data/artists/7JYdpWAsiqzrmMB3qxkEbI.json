@@ -15,9 +15,44 @@
   },
   "elementId": "item2",
   "href": "https://everynoise.com/artistprofile.html?id=7JYdpWAsiqzrmMB3qxkEbI",
-  "id": "7JYdpWAsiqzrmMB3qxkEbI",
+  "spotifyId": "7JYdpWAsiqzrmMB3qxkEbI",
+  "itunesId": 20491402,
   "genres": [
-    "dutchjazz",
-    "baithakgana"
+    {
+      "genreName": "dutch jazz",
+      "positioning": {
+        "top": 17154,
+        "left": 697
+      },
+      "style": {
+        "color": "#5a947d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/58dff04c6bc06ef6f77ab34cf3f618240f97980b",
+        "title": "e.g. Benjamin Herman \"A Place I Don’t Know\"",
+        "trackId": "6r5NsGB9lBN4YXT9NXWHDP"
+      },
+      "elementId": "item4233",
+      "href": "https://everynoise.com/engenremap-dutchjazz.html"
+    },
+    {
+      "genreName": "baithak gana",
+      "positioning": {
+        "top": 9626,
+        "left": 837
+      },
+      "style": {
+        "color": "#aa8218",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e5436cadcbd646b7a0aeeb630e64eaf5b0e13d81",
+        "title": "e.g. IRFAAN \"Dekha Hai Teri Aankhon\"",
+        "trackId": "20RHhQ40K7SymciDCBrL1H"
+      },
+      "elementId": "item5549",
+      "href": "https://everynoise.com/engenremap-baithakgana.html"
+    }
   ]
 }

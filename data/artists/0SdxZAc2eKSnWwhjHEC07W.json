@@ -15,9 +15,44 @@
   },
   "elementId": "item30",
   "href": "https://everynoise.com/artistprofile.html?id=0SdxZAc2eKSnWwhjHEC07W",
-  "id": "0SdxZAc2eKSnWwhjHEC07W",
+  "spotifyId": "0SdxZAc2eKSnWwhjHEC07W",
+  "itunesId": null,
   "genres": [
-    "progressivepowermetal",
-    "arabmetal"
+    {
+      "genreName": "progressive power metal",
+      "positioning": {
+        "top": 5866,
+        "left": 247
+      },
+      "style": {
+        "color": "#d66224",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ad1a7533cb26da4d1c525fb036b0ef351461074d",
+        "title": "e.g. Pyramaze \"Back for More\"",
+        "trackId": "1rfztlEkSrTzBbHz7xRC29"
+      },
+      "elementId": "item2897",
+      "href": "https://everynoise.com/engenremap-progressivepowermetal.html"
+    },
+    {
+      "genreName": "arab metal",
+      "positioning": {
+        "top": 6284,
+        "left": 163
+      },
+      "style": {
+        "color": "#db5256",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5cb28a66b51bfc970388fee30949f20f443a93f9",
+        "title": "e.g. Al-Namrood \"Atba'a Al-Namrood\"",
+        "trackId": "483Ijr8RgQkWYvJ3R9g3zh"
+      },
+      "elementId": "item5176",
+      "href": "https://everynoise.com/engenremap-arabmetal.html"
+    }
   ]
 }

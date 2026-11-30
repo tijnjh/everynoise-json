@@ -15,9 +15,44 @@
   },
   "elementId": "item163",
   "href": "https://everynoise.com/artistprofile.html?id=1CyLh5QcvoW2LKpPIzemZ5",
-  "id": "1CyLh5QcvoW2LKpPIzemZ5",
+  "spotifyId": "1CyLh5QcvoW2LKpPIzemZ5",
+  "itunesId": null,
   "genres": [
-    "bhangra",
-    "classicpunjabipop"
+    {
+      "genreName": "bhangra",
+      "positioning": {
+        "top": 5544,
+        "left": 1009
+      },
+      "style": {
+        "color": "#c87711",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/37961b533b01d1f96d9d31ab09cee94e3a336b65",
+        "title": "e.g. Panjabi MC \"Mundian to bach ke - extended version\"",
+        "trackId": "3APFUpVGIR5IvvrjJHoWVu"
+      },
+      "elementId": "item1432",
+      "href": "https://everynoise.com/engenremap-bhangra.html"
+    },
+    {
+      "genreName": "classic punjabi pop",
+      "positioning": {
+        "top": 13059,
+        "left": 988
+      },
+      "style": {
+        "color": "#ba7609",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2ea5ce0f869a9184e680a25ee934e343bc99555b",
+        "title": "e.g. Harbhajan Shera \"Gori Gori Veeni\"",
+        "trackId": "22kmobuOUpMo03rsPa9lll"
+      },
+      "elementId": "item2254",
+      "href": "https://everynoise.com/engenremap-classicpunjabipop.html"
+    }
   ]
 }

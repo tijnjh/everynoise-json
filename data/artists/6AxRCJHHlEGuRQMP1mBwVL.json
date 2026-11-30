@@ -15,10 +15,62 @@
   },
   "elementId": "item101",
   "href": "https://everynoise.com/artistprofile.html?id=6AxRCJHHlEGuRQMP1mBwVL",
-  "id": "6AxRCJHHlEGuRQMP1mBwVL",
+  "spotifyId": "6AxRCJHHlEGuRQMP1mBwVL",
+  "itunesId": null,
   "genres": [
-    "polishpop",
-    "classicpolishpop",
-    "sungpoetry"
+    {
+      "genreName": "polish pop",
+      "positioning": {
+        "top": 6233,
+        "left": 659
+      },
+      "style": {
+        "color": "#a7880a",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7805c378138d8f17f152771b933e5ba9b2fc0240",
+        "title": "e.g. Lanberry \"Dzięki, że jesteś\"",
+        "trackId": "5Qw74vxmtJzAEYjy1wfVCk"
+      },
+      "elementId": "item470",
+      "href": "https://everynoise.com/engenremap-polishpop.html"
+    },
+    {
+      "genreName": "classic polish pop",
+      "positioning": {
+        "top": 15225,
+        "left": 741
+      },
+      "style": {
+        "color": "#718e07",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a9726889a2ff87b640b0d70fbea1a0df858fcbdd",
+        "title": "e.g. Zbigniew Zamachowski \"Kobiety jak te kwiaty\"",
+        "trackId": "0EUxk35x2a4KhZj9OE9uMC"
+      },
+      "elementId": "item1855",
+      "href": "https://everynoise.com/engenremap-classicpolishpop.html"
+    },
+    {
+      "genreName": "sung poetry",
+      "positioning": {
+        "top": 15374,
+        "left": 751
+      },
+      "style": {
+        "color": "#6f930b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/634ce1a46a03fe4eab06cc5d54ded504feaeef69",
+        "title": "e.g. Wojciech Młynarski \"Nie ma jak u mamy\"",
+        "trackId": "7p40ClatdXb2ZG1o29ODP2"
+      },
+      "elementId": "item2400",
+      "href": "https://everynoise.com/engenremap-sungpoetry.html"
+    }
   ]
 }

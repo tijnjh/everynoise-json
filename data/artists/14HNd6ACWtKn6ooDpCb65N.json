@@ -15,9 +15,44 @@
   },
   "elementId": "item20",
   "href": "https://everynoise.com/artistprofile.html?id=14HNd6ACWtKn6ooDpCb65N",
-  "id": "14HNd6ACWtKn6ooDpCb65N",
+  "spotifyId": "14HNd6ACWtKn6ooDpCb65N",
+  "itunesId": 382024593,
   "genres": [
-    "comicmetal",
-    "metalcover"
+    {
+      "genreName": "comic metal",
+      "positioning": {
+        "top": 5951,
+        "left": 435
+      },
+      "style": {
+        "color": "#cf5e20",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/36db9dc87c5ae52f91425406b6408650c8ea2fb7",
+        "title": "e.g. Alestorm \"Drink\"",
+        "trackId": "732EU1uX5FJmF9sG2AOfNq"
+      },
+      "elementId": "item941",
+      "href": "https://everynoise.com/engenremap-comicmetal.html"
+    },
+    {
+      "genreName": "metal cover",
+      "positioning": {
+        "top": 3361,
+        "left": 329
+      },
+      "style": {
+        "color": "#dc6220",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1f5431d2e6f467efac62f5ec0975e98b43b4eda3",
+        "title": "e.g. Leo \"Dance Monkey (Metal Version)\"",
+        "trackId": "2VBs7sKauSRzsyzO52dXWT"
+      },
+      "elementId": "item2196",
+      "href": "https://everynoise.com/engenremap-metalcover.html"
+    }
   ]
 }

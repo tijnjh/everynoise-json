@@ -15,9 +15,44 @@
   },
   "elementId": "item20",
   "href": "https://everynoise.com/artistprofile.html?id=17Lf0xNyXq61mI3hmlWs6y",
-  "id": "17Lf0xNyXq61mI3hmlWs6y",
+  "spotifyId": "17Lf0xNyXq61mI3hmlWs6y",
+  "itunesId": null,
   "genres": [
-    "dongyo",
-    "koreanmusicals"
+    {
+      "genreName": "dong-yo",
+      "positioning": {
+        "top": 11667,
+        "left": 1051
+      },
+      "style": {
+        "color": "#8f9116",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/457787153065d966391e97875bcaa2dabe5fd2a9",
+        "title": "e.g. 팡팡동요 \"개구리 왕눈이\"",
+        "trackId": "4855M6EqzcnyWp9bc4gSxZ"
+      },
+      "elementId": "item1738",
+      "href": "https://everynoise.com/engenremap-dongyo.html"
+    },
+    {
+      "genreName": "korean musicals",
+      "positioning": {
+        "top": 15400,
+        "left": 394
+      },
+      "style": {
+        "color": "#749812",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0e625915afcdd0e39b98749f3622dd667f6f42cd",
+        "title": "e.g. Kai \"With My Heart\"",
+        "trackId": "00uBfAddrHoYdGzQso2pzu"
+      },
+      "elementId": "item5470",
+      "href": "https://everynoise.com/engenremap-koreanmusicals.html"
+    }
   ]
 }

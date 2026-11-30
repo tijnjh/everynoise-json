@@ -15,9 +15,44 @@
   },
   "elementId": "item92",
   "href": "https://everynoise.com/artistprofile.html?id=0cXSfXrW6geiAWjay3bfyn",
-  "id": "0cXSfXrW6geiAWjay3bfyn",
+  "spotifyId": "0cXSfXrW6geiAWjay3bfyn",
+  "itunesId": null,
   "genres": [
-    "swissindie",
-    "zurichindie"
+    {
+      "genreName": "swiss indie",
+      "positioning": {
+        "top": 8224,
+        "left": 703
+      },
+      "style": {
+        "color": "#918d23",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cae16e6b52e35f910ab6b8c14f2d18e1507f34ab",
+        "title": "e.g. Jeans for Jesus \"Wosch no chli blibä\"",
+        "trackId": "2TM3OJa7OdmGOPyDOo4OwW"
+      },
+      "elementId": "item2180",
+      "href": "https://everynoise.com/engenremap-swissindie.html"
+    },
+    {
+      "genreName": "zurich indie",
+      "positioning": {
+        "top": 6940,
+        "left": 663
+      },
+      "style": {
+        "color": "#9c8747",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e11f69cfb0f5710f0604c0a4d86acf500facc975",
+        "title": "e.g. Black Sea Dahu \"In Case I Fall for You\"",
+        "trackId": "2qz7KoWTLGuWuIfwqZmk4y"
+      },
+      "elementId": "item4082",
+      "href": "https://everynoise.com/engenremap-zurichindie.html"
+    }
   ]
 }

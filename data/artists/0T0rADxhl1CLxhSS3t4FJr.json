@@ -15,9 +15,44 @@
   },
   "elementId": "item36",
   "href": "https://everynoise.com/artistprofile.html?id=0T0rADxhl1CLxhSS3t4FJr",
-  "id": "0T0rADxhl1CLxhSS3t4FJr",
+  "spotifyId": "0T0rADxhl1CLxhSS3t4FJr",
+  "itunesId": null,
   "genres": [
-    "polishindie",
-    "polishsynthpop"
+    {
+      "genreName": "polish indie",
+      "positioning": {
+        "top": 7594,
+        "left": 618
+      },
+      "style": {
+        "color": "#948d34",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1348edc3a54bbe963e0ec509c48cf6954e1ca43c",
+        "title": "e.g. SKUBAS \"Co i tak nadejdzie\"",
+        "trackId": "5HCKfxiRdjw6Zbr8VorNhY"
+      },
+      "elementId": "item1680",
+      "href": "https://everynoise.com/engenremap-polishindie.html"
+    },
+    {
+      "genreName": "polish synthpop",
+      "positioning": {
+        "top": 5696,
+        "left": 593
+      },
+      "style": {
+        "color": "#a18839",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9a6fa5fce0b0d130631872f05c0ae159fd0fc99f",
+        "title": "e.g. Niemoc \"Wyspy Chłodne\"",
+        "trackId": "1VhyJaKgs5u00awh4gdN0j"
+      },
+      "elementId": "item3670",
+      "href": "https://everynoise.com/engenremap-polishsynthpop.html"
+    }
   ]
 }

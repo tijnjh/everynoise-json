@@ -15,11 +15,80 @@
   },
   "elementId": "item77",
   "href": "https://everynoise.com/artistprofile.html?id=23fqKkggKUBHNkbKtXEls4",
-  "id": "23fqKkggKUBHNkbKtXEls4",
+  "spotifyId": "23fqKkggKUBHNkbKtXEls4",
+  "itunesId": null,
   "genres": [
-    "pop",
-    "popdance",
-    "edm",
-    "tropicalhouse"
+    {
+      "genreName": "pop",
+      "positioning": {
+        "top": 4997,
+        "left": 783
+      },
+      "style": {
+        "color": "#ad8907",
+        "fontSize": "160%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/17fa164b977074dd1b1869bfb10b08cfd513e53b",
+        "title": "e.g. Demi Lovato \"Heart Attack\"",
+        "trackId": "1V6gIisPpYqgFeWbMLI0bA"
+      },
+      "elementId": "item1",
+      "href": "https://everynoise.com/engenremap-pop.html"
+    },
+    {
+      "genreName": "pop dance",
+      "positioning": {
+        "top": 2608,
+        "left": 779
+      },
+      "style": {
+        "color": "#ca8136",
+        "fontSize": "121%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1164c378d1a70ec8cfa42a28dc108503e8f62768",
+        "title": "e.g. Alesso \"Words (feat. Zara Larsson)\"",
+        "trackId": "1bgKMxPQU7JIZEhNsM1vFs"
+      },
+      "elementId": "item27",
+      "href": "https://everynoise.com/engenremap-popdance.html"
+    },
+    {
+      "genreName": "edm",
+      "positioning": {
+        "top": 2647,
+        "left": 767
+      },
+      "style": {
+        "color": "#ca803d",
+        "fontSize": "121%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/89dff34e3b51bd0aaa6c3910debda6476fe66e4a",
+        "title": "e.g. Sebastian Ingrosso \"Reload - Radio Edit\"",
+        "trackId": "5jyUBKpmaH670zrXrE0wmO"
+      },
+      "elementId": "item29",
+      "href": "https://everynoise.com/engenremap-edm.html"
+    },
+    {
+      "genreName": "tropical house",
+      "positioning": {
+        "top": 3569,
+        "left": 864
+      },
+      "style": {
+        "color": "#b2911b",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/de865e819c2ba4d4e2dbf04f505fe5a5c75dc99c",
+        "title": "e.g. FPXL \"Hold On To The Night\"",
+        "trackId": "2Ou5bIxrNTwNFrwfNaOr3R"
+      },
+      "elementId": "item158",
+      "href": "https://everynoise.com/engenremap-tropicalhouse.html"
+    }
   ]
 }

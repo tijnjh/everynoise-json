@@ -15,9 +15,44 @@
   },
   "elementId": "item10",
   "href": "https://everynoise.com/artistprofile.html?id=1pR1W2iWfLwtMK776UeIcF",
-  "id": "1pR1W2iWfLwtMK776UeIcF",
+  "spotifyId": "1pR1W2iWfLwtMK776UeIcF",
+  "itunesId": null,
   "genres": [
-    "dreampunk",
-    "canadianhouse"
+    {
+      "genreName": "dreampunk",
+      "positioning": {
+        "top": 13238,
+        "left": 266
+      },
+      "style": {
+        "color": "#7688c0",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/743e698a0cd6bd235a12baffc5150ab9e31c7c90",
+        "title": "e.g. AUT2M \"Atmosphere Control\"",
+        "trackId": "3bypXZAUbhcELoxiiEvKcY"
+      },
+      "elementId": "item2036",
+      "href": "https://everynoise.com/engenremap-dreampunk.html"
+    },
+    {
+      "genreName": "canadian house",
+      "positioning": {
+        "top": 1343,
+        "left": 1268
+      },
+      "style": {
+        "color": "#b38bb2",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/912015e3a5356ada9266f96d34c3fba87c741479",
+        "title": "e.g. Priori \"Think Not\"",
+        "trackId": "0t24mwfWtYG7Sv8rQpCx13"
+      },
+      "elementId": "item2854",
+      "href": "https://everynoise.com/engenremap-canadianhouse.html"
+    }
   ]
 }

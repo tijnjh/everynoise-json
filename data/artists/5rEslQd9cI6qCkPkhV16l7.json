@@ -15,9 +15,44 @@
   },
   "elementId": "item86",
   "href": "https://everynoise.com/artistprofile.html?id=5rEslQd9cI6qCkPkhV16l7",
-  "id": "5rEslQd9cI6qCkPkhV16l7",
+  "spotifyId": "5rEslQd9cI6qCkPkhV16l7",
+  "itunesId": null,
   "genres": [
-    "brazilianmetal",
-    "brazilianposthardcore"
+    {
+      "genreName": "brazilian metal",
+      "positioning": {
+        "top": 8705,
+        "left": 244
+      },
+      "style": {
+        "color": "#e04e38",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c4c9cd256d1406a746cac9fd6baa36352a0e5628",
+        "title": "e.g. Korzus \"Truth\"",
+        "trackId": "4xeHISkMQjd0Rb91lBwXGV"
+      },
+      "elementId": "item1916",
+      "href": "https://everynoise.com/engenremap-brazilianmetal.html"
+    },
+    {
+      "genreName": "brazilian post-hardcore",
+      "positioning": {
+        "top": 6014,
+        "left": 317
+      },
+      "style": {
+        "color": "#da5b1b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/37801b56b3edd26f3c30f3e06257d9e24c82e5d8",
+        "title": "e.g. Não Ouça Vozes Alheias \"Difusa\"",
+        "trackId": "5gIzK99n3zVq7lOkqETaqg"
+      },
+      "elementId": "item3941",
+      "href": "https://everynoise.com/engenremap-brazilianposthardcore.html"
+    }
   ]
 }

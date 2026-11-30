@@ -15,11 +15,80 @@
   },
   "elementId": "item10",
   "href": "https://everynoise.com/artistprofile.html?id=44ejFPE33H5aOInxNV2BFP",
-  "id": "44ejFPE33H5aOInxNV2BFP",
+  "spotifyId": "44ejFPE33H5aOInxNV2BFP",
+  "itunesId": null,
   "genres": [
-    "world",
-    "jazztronica",
-    "tango",
-    "neotango"
+    {
+      "genreName": "world",
+      "positioning": {
+        "top": 13287,
+        "left": 843
+      },
+      "style": {
+        "color": "#8f8623",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/77892dd370309c6180876ae705496e8896288cf6",
+        "title": "e.g. Ali Farka Touré \"Ai Du (with Ry Cooder)\"",
+        "trackId": "5ksSzUpY892Gga1BlDN9ey"
+      },
+      "elementId": "item677",
+      "href": "https://everynoise.com/engenremap-world.html"
+    },
+    {
+      "genreName": "jazztronica",
+      "positioning": {
+        "top": 5705,
+        "left": 895
+      },
+      "style": {
+        "color": "#a2877f",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/75bffc08ffdcab989bf6dd535cd8d20d20b01153",
+        "title": "e.g. Fila Brazillia \"A Zed And Two L's\"",
+        "trackId": "0zaNoKovmrdck2PeLdGpeQ"
+      },
+      "elementId": "item1091",
+      "href": "https://everynoise.com/engenremap-jazztronica.html"
+    },
+    {
+      "genreName": "tango",
+      "positioning": {
+        "top": 20397,
+        "left": 913
+      },
+      "style": {
+        "color": "#4f9551",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/43f69ec21cc16f9b59bb1af8cf8924d1c1cae537",
+        "title": "e.g. Sexteto Mayor \"Remolino\"",
+        "trackId": "48OjE2RNkrqVOLhiWcWdny"
+      },
+      "elementId": "item2067",
+      "href": "https://everynoise.com/engenremap-tango.html"
+    },
+    {
+      "genreName": "neotango",
+      "positioning": {
+        "top": 7755,
+        "left": 939
+      },
+      "style": {
+        "color": "#83915b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cc8195123834514c7cc874e0ee72912749e3df43",
+        "title": "e.g. Electrocutango \"Regina\"",
+        "trackId": "4HJaTZTBxNZ7kxZExuMMDr"
+      },
+      "elementId": "item3374",
+      "href": "https://everynoise.com/engenremap-neotango.html"
+    }
   ]
 }

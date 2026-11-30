@@ -15,10 +15,62 @@
   },
   "elementId": "item75",
   "href": "https://everynoise.com/artistprofile.html?id=7mzLOB6ThkqNQX2pVLNy5t",
-  "id": "7mzLOB6ThkqNQX2pVLNy5t",
+  "spotifyId": "7mzLOB6ThkqNQX2pVLNy5t",
+  "itunesId": null,
   "genres": [
-    "brazilianthrashmetal",
-    "metalmineiro",
-    "braziliangroovemetal"
+    {
+      "genreName": "brazilian thrash metal",
+      "positioning": {
+        "top": 10036,
+        "left": 268
+      },
+      "style": {
+        "color": "#ea413e",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/56520de853d7042a174ce23f7a80107c07bf6601",
+        "title": "e.g. Flageladör \"Nas Minhas Veias Corre Fogo\"",
+        "trackId": "62ScmRYVjE0sdaavz6ArdC"
+      },
+      "elementId": "item2659",
+      "href": "https://everynoise.com/engenremap-brazilianthrashmetal.html"
+    },
+    {
+      "genreName": "metal mineiro",
+      "positioning": {
+        "top": 10515,
+        "left": 238
+      },
+      "style": {
+        "color": "#e04648",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8a045b95a4b986cfd56b34b3aeb12d79a13fe104",
+        "title": "e.g. Chakal \"May Not The Mankind Suffer\"",
+        "trackId": "24QH3CWWTeegBTh5K3Xx4A"
+      },
+      "elementId": "item2756",
+      "href": "https://everynoise.com/engenremap-metalmineiro.html"
+    },
+    {
+      "genreName": "brazilian groove metal",
+      "positioning": {
+        "top": 10208,
+        "left": 312
+      },
+      "style": {
+        "color": "#e24838",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6872c1cff7bdfa31df19ff6cad7c7f0e8e28b899",
+        "title": "e.g. Sepultura \"Roots Bloody Roots\"",
+        "trackId": "6ursmCnbc9oDRGa2yHKkoZ"
+      },
+      "elementId": "item2805",
+      "href": "https://everynoise.com/engenremap-braziliangroovemetal.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item213",
   "href": "https://everynoise.com/artistprofile.html?id=4wKVYdJIrhaaW28rYct5tt",
-  "id": "4wKVYdJIrhaaW28rYct5tt",
+  "spotifyId": "4wKVYdJIrhaaW28rYct5tt",
+  "itunesId": null,
   "genres": [
-    "slayer",
-    "frankfurtindie"
+    {
+      "genreName": "slayer",
+      "positioning": {
+        "top": 4725,
+        "left": 232
+      },
+      "style": {
+        "color": "#d66321",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8e7eac205eb437de3cce28d05f490ac977e6af55",
+        "title": "e.g. Synlakross \"Dark Seed\"",
+        "trackId": "1E3zOBwEqZJrQdJOfgPJrf"
+      },
+      "elementId": "item1426",
+      "href": "https://everynoise.com/engenremap-slayer.html"
+    },
+    {
+      "genreName": "frankfurt indie",
+      "positioning": {
+        "top": 7063,
+        "left": 394
+      },
+      "style": {
+        "color": "#bf7229",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/15accab6fd5d1e2bd339580b5c3f067abd79049c",
+        "title": "e.g. Serum 114 \"Verlieren heißt\"",
+        "trackId": "4TEXFKtUl4jIBC9ZS57h1O"
+      },
+      "elementId": "item5215",
+      "href": "https://everynoise.com/engenremap-frankfurtindie.html"
+    }
   ]
 }

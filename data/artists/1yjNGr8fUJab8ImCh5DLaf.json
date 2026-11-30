@@ -15,9 +15,44 @@
   },
   "elementId": "item121",
   "href": "https://everynoise.com/artistprofile.html?id=1yjNGr8fUJab8ImCh5DLaf",
-  "id": "1yjNGr8fUJab8ImCh5DLaf",
+  "spotifyId": "1yjNGr8fUJab8ImCh5DLaf",
+  "itunesId": null,
   "genres": [
-    "jazzdoublebass",
-    "norwegiancontemporaryjazz"
+    {
+      "genreName": "jazz double bass",
+      "positioning": {
+        "top": 18686,
+        "left": 795
+      },
+      "style": {
+        "color": "#4d9474",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3e9b95a5dc21a8cb3ccb12c1b73b945348e5520f",
+        "title": "e.g. Dave Holland \"Another Land\"",
+        "trackId": "4hXCLt55j8I2NGm9nhhglr"
+      },
+      "elementId": "item3215",
+      "href": "https://everynoise.com/engenremap-jazzdoublebass.html"
+    },
+    {
+      "genreName": "norwegian contemporary jazz",
+      "positioning": {
+        "top": 15998,
+        "left": 636
+      },
+      "style": {
+        "color": "#57958c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5e56ecd980cf168f024232fbf2c68ccea7921a96",
+        "title": "e.g. Ellen Andrea Wang \"Strange Flower\"",
+        "trackId": "5yXxlQuUaPjIrHe3e6QKrb"
+      },
+      "elementId": "item4436",
+      "href": "https://everynoise.com/engenremap-norwegiancontemporaryjazz.html"
+    }
   ]
 }

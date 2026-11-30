@@ -15,9 +15,44 @@
   },
   "elementId": "item29",
   "href": "https://everynoise.com/artistprofile.html?id=7kNH9Eo1oB8yI9lEwekRvp",
-  "id": "7kNH9Eo1oB8yI9lEwekRvp",
+  "spotifyId": "7kNH9Eo1oB8yI9lEwekRvp",
+  "itunesId": null,
   "genres": [
-    "moderngoth",
-    "deathrock"
+    {
+      "genreName": "modern goth",
+      "positioning": {
+        "top": 2645,
+        "left": 380
+      },
+      "style": {
+        "color": "#c97453",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e15e677d91032f9a526b31e885c7fc06456a38e6",
+        "title": "e.g. October Burns Black \"With You\"",
+        "trackId": "6DLyOMEfMs2z366uaqQYiY"
+      },
+      "elementId": "item3062",
+      "href": "https://everynoise.com/engenremap-moderngoth.html"
+    },
+    {
+      "genreName": "deathrock",
+      "positioning": {
+        "top": 6407,
+        "left": 317
+      },
+      "style": {
+        "color": "#c46751",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/94239c9234759b7c0e46132ef957bafe90c3da7c",
+        "title": "e.g. Christ vs. Warhol \"Cross Of Lorraine\"",
+        "trackId": "5gu6bKtY1ijtrGUAuPV4km"
+      },
+      "elementId": "item3212",
+      "href": "https://everynoise.com/engenremap-deathrock.html"
+    }
   ]
 }

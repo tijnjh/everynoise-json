@@ -15,9 +15,44 @@
   },
   "elementId": "item92",
   "href": "https://everynoise.com/artistprofile.html?id=09tdBgP6yxiWD6DOHIT3j5",
-  "id": "09tdBgP6yxiWD6DOHIT3j5",
+  "spotifyId": "09tdBgP6yxiWD6DOHIT3j5",
+  "itunesId": 1481053019,
   "genres": [
-    "soca",
-    "trinidadianreggae"
+    {
+      "genreName": "soca",
+      "positioning": {
+        "top": 5519,
+        "left": 1084
+      },
+      "style": {
+        "color": "#bb8408",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5f3f5d2abbf7dfac2560eee92aefaf3461d1be3b",
+        "title": "e.g. Fay-Ann Lyons \"Upgrade\"",
+        "trackId": "60Sprl2dEjGGhLBpeB0fjI"
+      },
+      "elementId": "item1562",
+      "href": "https://everynoise.com/engenremap-soca.html"
+    },
+    {
+      "genreName": "trinidadian reggae",
+      "positioning": {
+        "top": 6109,
+        "left": 1071
+      },
+      "style": {
+        "color": "#b8850d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/757eb34b5a46f31c2325fb3c45c8eeec29e27492",
+        "title": "e.g. Benjai \"Phenomenal\"",
+        "trackId": "7dF3zNNoTlmLcNUjtdgHJs"
+      },
+      "elementId": "item3599",
+      "href": "https://everynoise.com/engenremap-trinidadianreggae.html"
+    }
   ]
 }

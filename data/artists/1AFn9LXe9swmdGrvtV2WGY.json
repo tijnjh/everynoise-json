@@ -15,9 +15,44 @@
   },
   "elementId": "item34",
   "href": "https://everynoise.com/artistprofile.html?id=1AFn9LXe9swmdGrvtV2WGY",
-  "id": "1AFn9LXe9swmdGrvtV2WGY",
+  "spotifyId": "1AFn9LXe9swmdGrvtV2WGY",
+  "itunesId": null,
   "genres": [
-    "icelandicindie",
-    "icelandicsingersongwriter"
+    {
+      "genreName": "icelandic indie",
+      "positioning": {
+        "top": 12961,
+        "left": 526
+      },
+      "style": {
+        "color": "#749441",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/be22c3325fdb00150d272bd704058bd592298bfc",
+        "title": "e.g. Valdimar \"Yfir Borgina\"",
+        "trackId": "1iEDX7UhOWvuVq0idnZwdi"
+      },
+      "elementId": "item1222",
+      "href": "https://everynoise.com/engenremap-icelandicindie.html"
+    },
+    {
+      "genreName": "icelandic singer-songwriter",
+      "positioning": {
+        "top": 13540,
+        "left": 591
+      },
+      "style": {
+        "color": "#719317",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6414eba75348e33c5dd5e8eaeff6608dfd8a3438",
+        "title": "e.g. Jónas Sig \"Hafið er svart\"",
+        "trackId": "1iKWEGmrKJmgSYKFpSDENN"
+      },
+      "elementId": "item2060",
+      "href": "https://everynoise.com/engenremap-icelandicsingersongwriter.html"
+    }
   ]
 }

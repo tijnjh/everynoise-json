@@ -15,9 +15,44 @@
   },
   "elementId": "item114",
   "href": "https://everynoise.com/artistprofile.html?id=0hPU1czS0JdstuT8VRtBPS",
-  "id": "0hPU1czS0JdstuT8VRtBPS",
+  "spotifyId": "0hPU1czS0JdstuT8VRtBPS",
+  "itunesId": 45099030,
   "genres": [
-    "punk",
-    "hardcorepunk"
+    {
+      "genreName": "punk",
+      "positioning": {
+        "top": 8873,
+        "left": 350
+      },
+      "style": {
+        "color": "#d75421",
+        "fontSize": "111%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fca55654c7bbd62eaa1455a33b0dfaf8c9503d1c",
+        "title": "e.g. Dead Kennedys \"Holiday in Cambodia - Single Version\"",
+        "trackId": "6ZR7gzHIvcj4qvo5q4kqXN"
+      },
+      "elementId": "item114",
+      "href": "https://everynoise.com/engenremap-punk.html"
+    },
+    {
+      "genreName": "hardcore punk",
+      "positioning": {
+        "top": 10687,
+        "left": 287
+      },
+      "style": {
+        "color": "#df452d",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/dabdf303a572a3ed0a43df6061a21d7416a3878a",
+        "title": "e.g. Gang Green \"Alcohol\"",
+        "trackId": "3VLCU9gSkSHgmgXaLQ4I8I"
+      },
+      "elementId": "item796",
+      "href": "https://everynoise.com/engenremap-hardcorepunk.html"
+    }
   ]
 }

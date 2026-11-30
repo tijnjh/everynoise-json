@@ -15,9 +15,44 @@
   },
   "elementId": "item34",
   "href": "https://everynoise.com/artistprofile.html?id=7HVJtGyPlWKOJBlLk61Kza",
-  "id": "7HVJtGyPlWKOJBlLk61Kza",
+  "spotifyId": "7HVJtGyPlWKOJBlLk61Kza",
+  "itunesId": null,
   "genres": [
-    "spanishindierock",
-    "galicianindie"
+    {
+      "genreName": "spanish indie rock",
+      "positioning": {
+        "top": 7051,
+        "left": 306
+      },
+      "style": {
+        "color": "#c46e3e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/93a09257ff49abd5e40625533291147b939a5e16",
+        "title": "e.g. Nueva Vulcano \"Te Debo Un Baile\"",
+        "trackId": "13lLSDKLaugfGQwmqqiezF"
+      },
+      "elementId": "item4242",
+      "href": "https://everynoise.com/engenremap-spanishindierock.html"
+    },
+    {
+      "genreName": "galician indie",
+      "positioning": {
+        "top": 9217,
+        "left": 559
+      },
+      "style": {
+        "color": "#9d8a1b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/19c01b0477721a77d2a2269da5d4953202e480bc",
+        "title": "e.g. Grande Amore \"Esta Pena Que a Veces Teño\"",
+        "trackId": "2u4oFAkv99hJyUbbCouPgQ"
+      },
+      "elementId": "item5290",
+      "href": "https://everynoise.com/engenremap-galicianindie.html"
+    }
   ]
 }

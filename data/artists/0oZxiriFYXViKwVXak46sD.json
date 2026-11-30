@@ -15,9 +15,44 @@
   },
   "elementId": "item11",
   "href": "https://everynoise.com/artistprofile.html?id=0oZxiriFYXViKwVXak46sD",
-  "id": "0oZxiriFYXViKwVXak46sD",
+  "spotifyId": "0oZxiriFYXViKwVXak46sD",
+  "itunesId": null,
   "genres": [
-    "danzon",
-    "folkloreveracruzano"
+    {
+      "genreName": "danzon",
+      "positioning": {
+        "top": 15809,
+        "left": 990
+      },
+      "style": {
+        "color": "#708e47",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2099ba0e14e8267fbff345bc9a1702537c86405c",
+        "title": "e.g. La Danzonera Joven De México Del \"Chamaco Aguilar\" \"Aires del Sur\"",
+        "trackId": "2BFWTOxN5GpbaLb9lH4zkp"
+      },
+      "elementId": "item3812",
+      "href": "https://everynoise.com/engenremap-danzon.html"
+    },
+    {
+      "genreName": "folklore veracruzano",
+      "positioning": {
+        "top": 15985,
+        "left": 986
+      },
+      "style": {
+        "color": "#9a8b14",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/dfe2d7b44a42aca45c81557d8e604d6aab889f91",
+        "title": "e.g. Grupo Mono Blanco \"Chiles Verdes\"",
+        "trackId": "0RNh8CssbduCoXiNHlsHzf"
+      },
+      "elementId": "item4439",
+      "href": "https://everynoise.com/engenremap-folkloreveracruzano.html"
+    }
   ]
 }

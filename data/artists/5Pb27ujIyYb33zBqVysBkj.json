@@ -15,9 +15,44 @@
   },
   "elementId": "item13",
   "href": "https://everynoise.com/artistprofile.html?id=5Pb27ujIyYb33zBqVysBkj",
-  "id": "5Pb27ujIyYb33zBqVysBkj",
+  "spotifyId": "5Pb27ujIyYb33zBqVysBkj",
+  "itunesId": null,
   "genres": [
-    "indietronica",
-    "australianelectropop"
+    {
+      "genreName": "indietronica",
+      "positioning": {
+        "top": 5143,
+        "left": 677
+      },
+      "style": {
+        "color": "#a78747",
+        "fontSize": "115%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5f13f4fe96ec9766dfcf0ea5b977190245502a4b",
+        "title": "e.g. Phantogram \"Black Out Days\"",
+        "trackId": "6xWIuPEnPIODp4dCRsAd5I"
+      },
+      "elementId": "item62",
+      "href": "https://everynoise.com/engenremap-indietronica.html"
+    },
+    {
+      "genreName": "australian electropop",
+      "positioning": {
+        "top": 3870,
+        "left": 767
+      },
+      "style": {
+        "color": "#ae8b2c",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c3de48fdc9db2bf298b2facff073fd1dcc11ffe7",
+        "title": "e.g. Alice Ivy \"Howlin' At The New Moon (feat. Mayer Hawthorne)\"",
+        "trackId": "6FXqJmgSKka0NRlrxfhSrv"
+      },
+      "elementId": "item617",
+      "href": "https://everynoise.com/engenremap-australianelectropop.html"
+    }
   ]
 }

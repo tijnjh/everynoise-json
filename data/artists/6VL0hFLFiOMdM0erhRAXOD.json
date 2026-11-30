@@ -15,9 +15,44 @@
   },
   "elementId": "item116",
   "href": "https://everynoise.com/artistprofile.html?id=6VL0hFLFiOMdM0erhRAXOD",
-  "id": "6VL0hFLFiOMdM0erhRAXOD",
+  "spotifyId": "6VL0hFLFiOMdM0erhRAXOD",
+  "itunesId": null,
   "genres": [
-    "gospelrap",
-    "fake"
+    {
+      "genreName": "gospel rap",
+      "positioning": {
+        "top": 8000,
+        "left": 1034
+      },
+      "style": {
+        "color": "#b0800f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/85418a4b00d0806b2e4daa3cedc8eb4810232574",
+        "title": "e.g. True 2 Society \"Let's Do It\"",
+        "trackId": "2haFkbZ7bRF4Pjdv3sz9RH"
+      },
+      "elementId": "item3492",
+      "href": "https://everynoise.com/engenremap-gospelrap.html"
+    },
+    {
+      "genreName": "fake",
+      "positioning": {
+        "top": 6488,
+        "left": 1007
+      },
+      "style": {
+        "color": "#7d976b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c405d3e9f9ef482eef74a104fb593a6781f86db2",
+        "title": "e.g. In A Hopeless Place \"We Found Love\"",
+        "trackId": "4dvjEKAqEvJa80MPFMLMf2"
+      },
+      "elementId": "item3774",
+      "href": "https://everynoise.com/engenremap-fake.html"
+    }
   ]
 }

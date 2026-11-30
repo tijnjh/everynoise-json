@@ -15,9 +15,44 @@
   },
   "elementId": "item14",
   "href": "https://everynoise.com/artistprofile.html?id=0TBzDcdeUkgkRWAXIBYTwK",
-  "id": "0TBzDcdeUkgkRWAXIBYTwK",
+  "spotifyId": "0TBzDcdeUkgkRWAXIBYTwK",
+  "itunesId": null,
   "genres": [
-    "balochipop",
-    "pakistanirock"
+    {
+      "genreName": "balochi pop",
+      "positioning": {
+        "top": 10885,
+        "left": 891
+      },
+      "style": {
+        "color": "#b47b14",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bf8a051ebae78ff08366bfced4eacae0eff1f7e7",
+        "title": "e.g. Khair Jan Baqri \"Hor O Jamroon\"",
+        "trackId": "3YNt2VM7R1yaCo02qpdv0s"
+      },
+      "elementId": "item2741",
+      "href": "https://everynoise.com/engenremap-balochipop.html"
+    },
+    {
+      "genreName": "pakistani rock",
+      "positioning": {
+        "top": 9205,
+        "left": 540
+      },
+      "style": {
+        "color": "#98881a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/dd0ef4cafacb3d9281d3390610b1f30e7eb60d62",
+        "title": "e.g. Karakoram \"Ye Dunya\"",
+        "trackId": "3CLlelB1UWvrGYCyvdAA4B"
+      },
+      "elementId": "item3385",
+      "href": "https://everynoise.com/engenremap-pakistanirock.html"
+    }
   ]
 }

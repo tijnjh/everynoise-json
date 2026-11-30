@@ -15,9 +15,44 @@
   },
   "elementId": "item65",
   "href": "https://everynoise.com/artistprofile.html?id=7C7NNCiIFavKH6oDarjp0v",
-  "id": "7C7NNCiIFavKH6oDarjp0v",
+  "spotifyId": "7C7NNCiIFavKH6oDarjp0v",
+  "itunesId": null,
   "genres": [
-    "arrocha",
-    "bregafunk"
+    {
+      "genreName": "arrocha",
+      "positioning": {
+        "top": 8462,
+        "left": 961
+      },
+      "style": {
+        "color": "#bb8d00",
+        "fontSize": "116%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/125d70024c88bb1bf45666f6396dc21a181c416e",
+        "title": "e.g. Israel & Rodolffo \"Seu Brilho Sumiu - Ao Vivo\"",
+        "trackId": "3PH1nUysW7ybo3Yu8sqlPN"
+      },
+      "elementId": "item50",
+      "href": "https://everynoise.com/engenremap-arrocha.html"
+    },
+    {
+      "genreName": "brega funk",
+      "positioning": {
+        "top": 4518,
+        "left": 1275
+      },
+      "style": {
+        "color": "#be8904",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e6f0bbc1f424d1b0b557873d31d3fc0dce499580",
+        "title": "e.g. Mc Abalo \"Botadão\"",
+        "trackId": "3WE814w0H0JmRyUoBtHvyC"
+      },
+      "elementId": "item1719",
+      "href": "https://everynoise.com/engenremap-bregafunk.html"
+    }
   ]
 }

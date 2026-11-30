@@ -15,9 +15,44 @@
   },
   "elementId": "item34",
   "href": "https://everynoise.com/artistprofile.html?id=5eDguTX2LurUjPuGRRa5I3",
-  "id": "5eDguTX2LurUjPuGRRa5I3",
+  "spotifyId": "5eDguTX2LurUjPuGRRa5I3",
+  "itunesId": null,
   "genres": [
-    "vancouvermetal",
-    "technicaldeathcore"
+    {
+      "genreName": "vancouver metal",
+      "positioning": {
+        "top": 8013,
+        "left": 229
+      },
+      "style": {
+        "color": "#cf595a",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4e986b86d942e87846ff6429e342ef045f6a12fd",
+        "title": "e.g. Neck of the Woods \"Bloodletting A Phantom Limb\"",
+        "trackId": "51QefLSI5YDkWcDtFtUtGc"
+      },
+      "elementId": "item2998",
+      "href": "https://everynoise.com/engenremap-vancouvermetal.html"
+    },
+    {
+      "genreName": "technical deathcore",
+      "positioning": {
+        "top": 7485,
+        "left": 172
+      },
+      "style": {
+        "color": "#e94586",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f5e9d318f052c25302cc484874df5284df78f288",
+        "title": "e.g. Abiotic \"Emerald\"",
+        "trackId": "6M6uFcep2f8DhHz4RNoBvJ"
+      },
+      "elementId": "item3515",
+      "href": "https://everynoise.com/engenremap-technicaldeathcore.html"
+    }
   ]
 }

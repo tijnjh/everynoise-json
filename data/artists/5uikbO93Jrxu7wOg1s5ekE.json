@@ -15,9 +15,44 @@
   },
   "elementId": "item24",
   "href": "https://everynoise.com/artistprofile.html?id=5uikbO93Jrxu7wOg1s5ekE",
-  "id": "5uikbO93Jrxu7wOg1s5ekE",
+  "spotifyId": "5uikbO93Jrxu7wOg1s5ekE",
+  "itunesId": null,
   "genres": [
-    "americanmelodeath",
-    "newenglandmetal"
+    {
+      "genreName": "american melodeath",
+      "positioning": {
+        "top": 6272,
+        "left": 160
+      },
+      "style": {
+        "color": "#ea455f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0bd375a65d7d84a0b4f5df69f939c7193e6623fd",
+        "title": "e.g. Inferi \"Tainted Pact\"",
+        "trackId": "4SWqlgacPVNxV1fvCL7ULs"
+      },
+      "elementId": "item3952",
+      "href": "https://everynoise.com/engenremap-americanmelodeath.html"
+    },
+    {
+      "genreName": "new england metal",
+      "positioning": {
+        "top": 9647,
+        "left": 192
+      },
+      "style": {
+        "color": "#da4e6c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/412160a8245fd35d516a2ab5c3ca4ef670506355",
+        "title": "e.g. Revocation \"Enter the Hall\"",
+        "trackId": "20aCHltA0fUvnd1cADm13j"
+      },
+      "elementId": "item4542",
+      "href": "https://everynoise.com/engenremap-newenglandmetal.html"
+    }
   ]
 }

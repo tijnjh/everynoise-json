@@ -15,9 +15,44 @@
   },
   "elementId": "item26",
   "href": "https://everynoise.com/artistprofile.html?id=00unybLgvbIqKxx0OTyYYZ",
-  "id": "00unybLgvbIqKxx0OTyYYZ",
+  "spotifyId": "00unybLgvbIqKxx0OTyYYZ",
+  "itunesId": null,
   "genres": [
-    "schlager",
-    "austropop"
+    {
+      "genreName": "schlager",
+      "positioning": {
+        "top": 3127,
+        "left": 746
+      },
+      "style": {
+        "color": "#c77f05",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c79767545c5c468e55286a7eadd971786f7acd45",
+        "title": "e.g. Christin Stark \"Kein Plan\"",
+        "trackId": "3bybbFCvK77t8FqXOPrTd0"
+      },
+      "elementId": "item553",
+      "href": "https://everynoise.com/engenremap-schlager.html"
+    },
+    {
+      "genreName": "austropop",
+      "positioning": {
+        "top": 11329,
+        "left": 832
+      },
+      "style": {
+        "color": "#91820b",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f69633c5fd69140d8d6a7b6407e25b30390a69f9",
+        "title": "e.g. Ostbahn-Kurti & Die Chefpartie \"Feuer\"",
+        "trackId": "0N6s9EmhiZv7mCOqyIUp4s"
+      },
+      "elementId": "item1053",
+      "href": "https://everynoise.com/engenremap-austropop.html"
+    }
   ]
 }

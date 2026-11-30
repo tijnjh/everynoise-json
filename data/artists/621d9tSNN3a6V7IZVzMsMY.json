@@ -15,9 +15,44 @@
   },
   "elementId": "item100",
   "href": "https://everynoise.com/artistprofile.html?id=621d9tSNN3a6V7IZVzMsMY",
-  "id": "621d9tSNN3a6V7IZVzMsMY",
+  "spotifyId": "621d9tSNN3a6V7IZVzMsMY",
+  "itunesId": 450388344,
   "genres": [
-    "arabesk",
-    "oyunhavasi"
+    {
+      "genreName": "arabesk",
+      "positioning": {
+        "top": 13775,
+        "left": 612
+      },
+      "style": {
+        "color": "#968609",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7af01e68dc66e93c20f76dbd1b5983e368a426a1",
+        "title": "e.g. Gökhan Güney \"El Değmesin\"",
+        "trackId": "2Lomdp5fE4paKZVSIHugpN"
+      },
+      "elementId": "item505",
+      "href": "https://everynoise.com/engenremap-arabesk.html"
+    },
+    {
+      "genreName": "oyun havasi",
+      "positioning": {
+        "top": 10672,
+        "left": 959
+      },
+      "style": {
+        "color": "#af7f0b",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6dbafc3b6b23015ae282b9e44a789b9bd039d01f",
+        "title": "e.g. Özgür Koç \"Vur Oynasın\"",
+        "trackId": "0oWB1BwW5mspWx3tc1Lrjs"
+      },
+      "elementId": "item1564",
+      "href": "https://everynoise.com/engenremap-oyunhavasi.html"
+    }
   ]
 }

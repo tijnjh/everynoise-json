@@ -15,10 +15,62 @@
   },
   "elementId": "item82",
   "href": "https://everynoise.com/artistprofile.html?id=7JCiEoZpn0yghisiVNvl4X",
-  "id": "7JCiEoZpn0yghisiVNvl4X",
+  "spotifyId": "7JCiEoZpn0yghisiVNvl4X",
+  "itunesId": null,
   "genres": [
-    "deephouse",
-    "soulfulhouse",
-    "smoothsoul"
+    {
+      "genreName": "deep house",
+      "positioning": {
+        "top": 1121,
+        "left": 1226
+      },
+      "style": {
+        "color": "#bb8480",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bb78c73622dde03a395fdf42db71fc61a59fe1cc",
+        "title": "e.g. Kerri Chandler \"You Are In My System - Faster Horses Sport Mix\"",
+        "trackId": "4cxpgHXbVh4sGwb1C7TAG2"
+      },
+      "elementId": "item479",
+      "href": "https://everynoise.com/engenremap-deephouse.html"
+    },
+    {
+      "genreName": "soulful house",
+      "positioning": {
+        "top": 994,
+        "left": 1258
+      },
+      "style": {
+        "color": "#b68678",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3fa4f959782b2873d3b559520f88293c467e0792",
+        "title": "e.g. Reelsoul \"It Seems To Hang On - Groove N' Soul Classic Radio Mix\"",
+        "trackId": "2tW3WYEKQ9RHeNmX2f6P6H"
+      },
+      "elementId": "item2820",
+      "href": "https://everynoise.com/engenremap-soulfulhouse.html"
+    },
+    {
+      "genreName": "smooth soul",
+      "positioning": {
+        "top": 5506,
+        "left": 959
+      },
+      "style": {
+        "color": "#948a18",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6ff7df40c04dee2dbbde01f8d42e7a3d57fd2d56",
+        "title": "e.g. Kloud 9 \"So Many Reasons (feat. Incognito)\"",
+        "trackId": "3eziLeVTBdftwsy4xyYuR1"
+      },
+      "elementId": "item3452",
+      "href": "https://everynoise.com/engenremap-smoothsoul.html"
+    }
   ]
 }

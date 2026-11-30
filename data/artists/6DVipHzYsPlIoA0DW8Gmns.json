@@ -15,11 +15,80 @@
   },
   "elementId": "item146",
   "href": "https://everynoise.com/artistprofile.html?id=6DVipHzYsPlIoA0DW8Gmns",
-  "id": "6DVipHzYsPlIoA0DW8Gmns",
+  "spotifyId": "6DVipHzYsPlIoA0DW8Gmns",
+  "itunesId": null,
   "genres": [
-    "hiphop",
-    "gangsterrap",
-    "detroithiphop",
-    "hardcorehiphop"
+    {
+      "genreName": "hip hop",
+      "positioning": {
+        "top": 6854,
+        "left": 1086
+      },
+      "style": {
+        "color": "#ac7f08",
+        "fontSize": "135%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f27225424bca80900ee9a32f4a494c900a012200",
+        "title": "e.g. Nas \"N.Y. State of Mind\"",
+        "trackId": "0trHOzAhNpGCsGBEu7dOJo"
+      },
+      "elementId": "item5",
+      "href": "https://everynoise.com/engenremap-hiphop.html"
+    },
+    {
+      "genreName": "gangster rap",
+      "positioning": {
+        "top": 6148,
+        "left": 1103
+      },
+      "style": {
+        "color": "#b07d04",
+        "fontSize": "114%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b97f4269cab242c0dd5721c5ba1a515f538fcb59",
+        "title": "e.g. Scarface \"Smile\"",
+        "trackId": "6wvfISRCQBOEpIvhX6UsDj"
+      },
+      "elementId": "item67",
+      "href": "https://everynoise.com/engenremap-gangsterrap.html"
+    },
+    {
+      "genreName": "detroit hip hop",
+      "positioning": {
+        "top": 9970,
+        "left": 1049
+      },
+      "style": {
+        "color": "#a7840a",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2c1fc587ef0dc9573dd9c6452e436e47f69a9719",
+        "title": "e.g. Nuk \"Pluto\"",
+        "trackId": "2Bn8kYkbc2f49itFLh7Zc3"
+      },
+      "elementId": "item140",
+      "href": "https://everynoise.com/engenremap-detroithiphop.html"
+    },
+    {
+      "genreName": "hardcore hip hop",
+      "positioning": {
+        "top": 10245,
+        "left": 1086
+      },
+      "style": {
+        "color": "#b37309",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8062e443b38b4722016771eefe939c5b4de62c34",
+        "title": "e.g. Raekwon \"Ice Cream (feat. Ghostface Killah, Method Man & Cappadonna)\"",
+        "trackId": "6SI4JD7iyQ0rrudhCNtMv0"
+      },
+      "elementId": "item249",
+      "href": "https://everynoise.com/engenremap-hardcorehiphop.html"
+    }
   ]
 }

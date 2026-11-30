@@ -15,11 +15,80 @@
   },
   "elementId": "item34",
   "href": "https://everynoise.com/artistprofile.html?id=4ybzO54FX2pbiKx209CB0t",
-  "id": "4ybzO54FX2pbiKx209CB0t",
+  "spotifyId": "4ybzO54FX2pbiKx209CB0t",
+  "itunesId": 2678016,
   "genres": [
-    "celtic",
-    "canadianceltic",
-    "jigandreel",
-    "capebretonfolk"
+    {
+      "genreName": "celtic",
+      "positioning": {
+        "top": 16102,
+        "left": 501
+      },
+      "style": {
+        "color": "#6a982a",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9978210220f11fdd2ab9f8240cd7892e267c67c3",
+        "title": "e.g. Altan \"The Gap of Dreams / Nia’s Jig / The Beekeeper\"",
+        "trackId": "5MH17KACijBOpJZ6VGVibO"
+      },
+      "elementId": "item1008",
+      "href": "https://everynoise.com/engenremap-celtic.html"
+    },
+    {
+      "genreName": "canadian celtic",
+      "positioning": {
+        "top": 13503,
+        "left": 528
+      },
+      "style": {
+        "color": "#928a18",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/412c99303f6a0a4be9d31fa51b913f989ad90edb",
+        "title": "e.g. The Barra MacNeils \"Banks of the Roses\"",
+        "trackId": "5P0n92zed6tkquSqsLdNlw"
+      },
+      "elementId": "item2271",
+      "href": "https://everynoise.com/engenremap-canadianceltic.html"
+    },
+    {
+      "genreName": "jig and reel",
+      "positioning": {
+        "top": 17738,
+        "left": 721
+      },
+      "style": {
+        "color": "#6aa174",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/033c355d01649557e2d350602f7c0d66f6014588",
+        "title": "e.g. Catherine McEvoy, Caoimhín Ó Raghallaigh & Mícheál Ó Raghallaigh \"The Tinkers Stick, Sunny Banks, The Virginia\"",
+        "trackId": "4IgpOrxfmzRauwAtN6ZlL5"
+      },
+      "elementId": "item3798",
+      "href": "https://everynoise.com/engenremap-jigandreel.html"
+    },
+    {
+      "genreName": "cape breton folk",
+      "positioning": {
+        "top": 16151,
+        "left": 563
+      },
+      "style": {
+        "color": "#829837",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/19a559277dc9b531fd0277c946ee44233e1a7730",
+        "title": "e.g. Natalie MacMaster \"Fingal's Cave\"",
+        "trackId": "4xFCMHRp0RdieQ1HkPaw4t"
+      },
+      "elementId": "item5101",
+      "href": "https://everynoise.com/engenremap-capebretonfolk.html"
+    }
   ]
 }

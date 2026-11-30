@@ -15,10 +15,62 @@
   },
   "elementId": "item38",
   "href": "https://everynoise.com/artistprofile.html?id=1imEozQrzLhh9b8LOZESx5",
-  "id": "1imEozQrzLhh9b8LOZESx5",
+  "spotifyId": "1imEozQrzLhh9b8LOZESx5",
+  "itunesId": 21358791,
   "genres": [
-    "lofi",
-    "tweepop",
-    "tapeclub"
+    {
+      "genreName": "lo-fi",
+      "positioning": {
+        "top": 12167,
+        "left": 445
+      },
+      "style": {
+        "color": "#9e7647",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/79c04c5c9e73974d8eb35f35dcfd762e5c15f9d2",
+        "title": "e.g. Guided By Voices \"I Am A Scientist\"",
+        "trackId": "0oN2fJx5t5BzkKQQiojHrr"
+      },
+      "elementId": "item1000",
+      "href": "https://everynoise.com/engenremap-lofi.html"
+    },
+    {
+      "genreName": "twee pop",
+      "positioning": {
+        "top": 9847,
+        "left": 479
+      },
+      "style": {
+        "color": "#99862f",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2a630abb716afd3aa77e7c04177b62713852b3ff",
+        "title": "e.g. Heavenly \"P.U.N.K. Girl\"",
+        "trackId": "4IiXEeH2j5FAVfCncumgXw"
+      },
+      "elementId": "item2317",
+      "href": "https://everynoise.com/engenremap-tweepop.html"
+    },
+    {
+      "genreName": "tape club",
+      "positioning": {
+        "top": 10625,
+        "left": 447
+      },
+      "style": {
+        "color": "#a08040",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f2d729fb638b9e014e25268a42e1d8617ebb292c",
+        "title": "e.g. The Aislers Set \"Chicago New York\"",
+        "trackId": "1z9qvZfQZAAZwdPjDMZwPo"
+      },
+      "elementId": "item2420",
+      "href": "https://everynoise.com/engenremap-tapeclub.html"
+    }
   ]
 }

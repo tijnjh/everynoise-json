@@ -15,9 +15,44 @@
   },
   "elementId": "item91",
   "href": "https://everynoise.com/artistprofile.html?id=3qEmCeBEKrlbDIfOnsnTax",
-  "id": "3qEmCeBEKrlbDIfOnsnTax",
+  "spotifyId": "3qEmCeBEKrlbDIfOnsnTax",
+  "itunesId": null,
   "genres": [
-    "finnishpunk",
-    "finnishhardcore"
+    {
+      "genreName": "finnish punk",
+      "positioning": {
+        "top": 9587,
+        "left": 337
+      },
+      "style": {
+        "color": "#d6591a",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/63dfcd218e79c8b86ee63605ec8e2e3342a03b13",
+        "title": "e.g. Jätä Jämät \"Kela meidät pelastaa\"",
+        "trackId": "1AgA5zaySER3iRGz5a3vb5"
+      },
+      "elementId": "item2970",
+      "href": "https://everynoise.com/engenremap-finnishpunk.html"
+    },
+    {
+      "genreName": "finnish hardcore",
+      "positioning": {
+        "top": 10746,
+        "left": 249
+      },
+      "style": {
+        "color": "#e3472b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/15e83322acdb4bcc086fe7fc05942b707aa76259",
+        "title": "e.g. Aivolävistys \"Sätkynukkehuorat\"",
+        "trackId": "2H3uRYe1JYkcnrmGkUwsdQ"
+      },
+      "elementId": "item5328",
+      "href": "https://everynoise.com/engenremap-finnishhardcore.html"
+    }
   ]
 }

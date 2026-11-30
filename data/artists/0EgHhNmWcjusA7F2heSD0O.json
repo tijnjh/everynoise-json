@@ -15,9 +15,44 @@
   },
   "elementId": "item4",
   "href": "https://everynoise.com/artistprofile.html?id=0EgHhNmWcjusA7F2heSD0O",
-  "id": "0EgHhNmWcjusA7F2heSD0O",
+  "spotifyId": "0EgHhNmWcjusA7F2heSD0O",
+  "itunesId": null,
   "genres": [
-    "electrofox",
-    "chamberpsych"
+    {
+      "genreName": "electrofox",
+      "positioning": {
+        "top": 2265,
+        "left": 877
+      },
+      "style": {
+        "color": "#b68662",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b0c50b6ea47305fd64f02454b0fd3158435f8666",
+        "title": "e.g. Yuksek \"Cadenza - Edit\"",
+        "trackId": "2eurAydCrpvsrW2nwaKDez"
+      },
+      "elementId": "item1661",
+      "href": "https://everynoise.com/engenremap-electrofox.html"
+    },
+    {
+      "genreName": "chamber psych",
+      "positioning": {
+        "top": 10048,
+        "left": 515
+      },
+      "style": {
+        "color": "#8c8d56",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4fdea4bf38cc00b7f70a5723094ec031f964f09f",
+        "title": "e.g. Jane Weaver \"The Revolution of Super Visions\"",
+        "trackId": "63QQBvV5qzxQ4jIPg4stP4"
+      },
+      "elementId": "item2110",
+      "href": "https://everynoise.com/engenremap-chamberpsych.html"
+    }
   ]
 }

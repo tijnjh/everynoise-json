@@ -15,9 +15,44 @@
   },
   "elementId": "item150",
   "href": "https://everynoise.com/artistprofile.html?id=6JrjHVOaSpBu3aFqh89yJJ",
-  "id": "6JrjHVOaSpBu3aFqh89yJJ",
+  "spotifyId": "6JrjHVOaSpBu3aFqh89yJJ",
+  "itunesId": 1208123220,
   "genres": [
-    "fado",
-    "fadoinstrumental"
+    {
+      "genreName": "fado",
+      "positioning": {
+        "top": 17797,
+        "left": 726
+      },
+      "style": {
+        "color": "#589e13",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/908d5103de6e77db69c17c0c6112002a1d724fed",
+        "title": "e.g. Maria Da Fé \"Divino Fado\"",
+        "trackId": "5WNZmij2ac5Z6YQu8blvC5"
+      },
+      "elementId": "item1799",
+      "href": "https://everynoise.com/engenremap-fado.html"
+    },
+    {
+      "genreName": "fado instrumental",
+      "positioning": {
+        "top": 17291,
+        "left": 758
+      },
+      "style": {
+        "color": "#6ba18e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b5cd78bba0d157f8ffb6116bf519d9b831ca1ff6",
+        "title": "e.g. Francisco Carvalhinho \"Fado canção\"",
+        "trackId": "5rfUbqJcHSELq4BylpJJX3"
+      },
+      "elementId": "item5223",
+      "href": "https://everynoise.com/engenremap-fadoinstrumental.html"
+    }
   ]
 }

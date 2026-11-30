@@ -15,9 +15,44 @@
   },
   "elementId": "item16",
   "href": "https://everynoise.com/artistprofile.html?id=2CXaub1yYrSk6ruDtOx6LZ",
-  "id": "2CXaub1yYrSk6ruDtOx6LZ",
+  "spotifyId": "2CXaub1yYrSk6ruDtOx6LZ",
+  "itunesId": null,
   "genres": [
-    "shiverpop",
-    "bayareaindie"
+    {
+      "genreName": "shiver pop",
+      "positioning": {
+        "top": 6581,
+        "left": 689
+      },
+      "style": {
+        "color": "#9c8d42",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/866012baf012be6c4516c656e8c357ab93b4224d",
+        "title": "e.g. Empress Of \"Kiss Me (feat. Rina Sawayama)\"",
+        "trackId": "7iUvtFAYg293pzSfKNBGlG"
+      },
+      "elementId": "item848",
+      "href": "https://everynoise.com/engenremap-shiverpop.html"
+    },
+    {
+      "genreName": "bay area indie",
+      "positioning": {
+        "top": 11502,
+        "left": 484
+      },
+      "style": {
+        "color": "#a17f3a",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6a2aab5e4da1103bbc03aaa541a4313b3949eaeb",
+        "title": "e.g. Ty Segall \"My Lady's On Fire\"",
+        "trackId": "5EbTamOuKNYlEsOUGc51kE"
+      },
+      "elementId": "item1709",
+      "href": "https://everynoise.com/engenremap-bayareaindie.html"
+    }
   ]
 }

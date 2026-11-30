@@ -15,9 +15,44 @@
   },
   "elementId": "item32",
   "href": "https://everynoise.com/artistprofile.html?id=7gFA7mReXhGfPErV59ISjH",
-  "id": "7gFA7mReXhGfPErV59ISjH",
+  "spotifyId": "7gFA7mReXhGfPErV59ISjH",
+  "itunesId": null,
   "genres": [
-    "kora",
-    "musiquemandingue"
+    {
+      "genreName": "kora",
+      "positioning": {
+        "top": 16160,
+        "left": 949
+      },
+      "style": {
+        "color": "#71986d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d2c11359c29596b91d3da68d1f1874cca254c801",
+        "title": "e.g. Ablaye Cissoko \"Evolution\"",
+        "trackId": "3l7RB2XC5yQlQtxIGEG9c7"
+      },
+      "elementId": "item3170",
+      "href": "https://everynoise.com/engenremap-kora.html"
+    },
+    {
+      "genreName": "musique mandingue",
+      "positioning": {
+        "top": 13819,
+        "left": 1002
+      },
+      "style": {
+        "color": "#998921",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2c4ca05ac85dd8093b8caf32a3b3baa744c0645c",
+        "title": "e.g. Ramata Diakité \"Deri Faramandi\"",
+        "trackId": "7dau8a4B8rpmnOsAlT6pk2"
+      },
+      "elementId": "item4922",
+      "href": "https://everynoise.com/engenremap-musiquemandingue.html"
+    }
   ]
 }

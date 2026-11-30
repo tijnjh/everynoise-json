@@ -15,9 +15,44 @@
   },
   "elementId": "item181",
   "href": "https://everynoise.com/artistprofile.html?id=64qQW90Ho7m1ZNZ2nJ0IvE",
-  "id": "64qQW90Ho7m1ZNZ2nJ0IvE",
+  "spotifyId": "64qQW90Ho7m1ZNZ2nJ0IvE",
+  "itunesId": null,
   "genres": [
-    "mariachi",
-    "musicajalisciense"
+    {
+      "genreName": "mariachi",
+      "positioning": {
+        "top": 15208,
+        "left": 765
+      },
+      "style": {
+        "color": "#6b992a",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4a82ad861eef70378068813c7ac9e6ac6f9eb935",
+        "title": "e.g. Mariachi Juvenil Tecalitlan \"El Sinaloense\"",
+        "trackId": "1mJfI3URp5PhC2jCH14lz7"
+      },
+      "elementId": "item202",
+      "href": "https://everynoise.com/engenremap-mariachi.html"
+    },
+    {
+      "genreName": "musica jalisciense",
+      "positioning": {
+        "top": 11643,
+        "left": 951
+      },
+      "style": {
+        "color": "#a08e05",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bb452716b40aebd290770a09d39bcf193ae992e4",
+        "title": "e.g. Grupo Demente \"Qué Bello\"",
+        "trackId": "4rknLk5weAj6GRPIASQDIY"
+      },
+      "elementId": "item3028",
+      "href": "https://everynoise.com/engenremap-musicajalisciense.html"
+    }
   ]
 }

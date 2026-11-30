@@ -15,9 +15,44 @@
   },
   "elementId": "item105",
   "href": "https://everynoise.com/artistprofile.html?id=1U4d20oJAq9aLa2mhDGwVV",
-  "id": "1U4d20oJAq9aLa2mhDGwVV",
+  "spotifyId": "1U4d20oJAq9aLa2mhDGwVV",
+  "itunesId": 275024907,
   "genres": [
-    "modernbluesrock",
-    "asburyparkindie"
+    {
+      "genreName": "modern blues rock",
+      "positioning": {
+        "top": 11442,
+        "left": 484
+      },
+      "style": {
+        "color": "#b67324",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6da5342d447bb2bbf372cf64d8f321d6e8e0c72d",
+        "title": "e.g. The Stone Foxes \"I'm A King Bee\"",
+        "trackId": "01RPOnIW38TuFv0CvHdVmz"
+      },
+      "elementId": "item330",
+      "href": "https://everynoise.com/engenremap-modernbluesrock.html"
+    },
+    {
+      "genreName": "asbury park indie",
+      "positioning": {
+        "top": 10501,
+        "left": 512
+      },
+      "style": {
+        "color": "#a07d20",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/af6ccb61397eed55b7f2a021a8b3eb93daa27ec0",
+        "title": "e.g. Little Hag \"Tetris\"",
+        "trackId": "2U5iGpjELasQ0uepZtFAnx"
+      },
+      "elementId": "item2009",
+      "href": "https://everynoise.com/engenremap-asburyparkindie.html"
+    }
   ]
 }

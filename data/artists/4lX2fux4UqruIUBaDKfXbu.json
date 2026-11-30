@@ -15,9 +15,44 @@
   },
   "elementId": "item31",
   "href": "https://everynoise.com/artistprofile.html?id=4lX2fux4UqruIUBaDKfXbu",
-  "id": "4lX2fux4UqruIUBaDKfXbu",
+  "spotifyId": "4lX2fux4UqruIUBaDKfXbu",
+  "itunesId": 441312940,
   "genres": [
-    "rockquebecois",
-    "tradquebecois"
+    {
+      "genreName": "rock quebecois",
+      "positioning": {
+        "top": 9934,
+        "left": 481
+      },
+      "style": {
+        "color": "#b0771b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/20376c1473927ea6a36c9ee9c8c397c9cf02c514",
+        "title": "e.g. Vilain Pingouin \"Le train\"",
+        "trackId": "3WXD1s3xsBGydb1rgZagd6"
+      },
+      "elementId": "item1869",
+      "href": "https://everynoise.com/engenremap-rockquebecois.html"
+    },
+    {
+      "genreName": "trad quebecois",
+      "positioning": {
+        "top": 12798,
+        "left": 821
+      },
+      "style": {
+        "color": "#a38422",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0492b5d28c505fbbacb6a306d90e5b03af4459a7",
+        "title": "e.g. Le Bal À L’Huile \"Daniel Boone\"",
+        "trackId": "5MoEr2XhT5PMQvXOHxFgSX"
+      },
+      "elementId": "item4044",
+      "href": "https://everynoise.com/engenremap-tradquebecois.html"
+    }
   ]
 }

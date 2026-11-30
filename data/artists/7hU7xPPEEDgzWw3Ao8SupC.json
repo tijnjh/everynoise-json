@@ -15,9 +15,44 @@
   },
   "elementId": "item35",
   "href": "https://everynoise.com/artistprofile.html?id=7hU7xPPEEDgzWw3Ao8SupC",
-  "id": "7hU7xPPEEDgzWw3Ao8SupC",
+  "spotifyId": "7hU7xPPEEDgzWw3Ao8SupC",
+  "itunesId": null,
   "genres": [
-    "ecuadorianpop",
-    "rapecuatoriano"
+    {
+      "genreName": "ecuadorian pop",
+      "positioning": {
+        "top": 8372,
+        "left": 975
+      },
+      "style": {
+        "color": "#a38c06",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ffa2409884a641befd6f29c4c5d03de971cefbfa",
+        "title": "e.g. Jorge Luis Del Hierro \"Prisionero\"",
+        "trackId": "0qo8ZKyyBPHoro6iTMjJL5"
+      },
+      "elementId": "item1797",
+      "href": "https://everynoise.com/engenremap-ecuadorianpop.html"
+    },
+    {
+      "genreName": "rap ecuatoriano",
+      "positioning": {
+        "top": 6842,
+        "left": 1143
+      },
+      "style": {
+        "color": "#ab850e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1655540ea1681ccf084d33d1bebd0572e4f64fac",
+        "title": "e.g. Marmota \"Rap Pesado\"",
+        "trackId": "6rHPUth4dRjIBmS6yAT6dn"
+      },
+      "elementId": "item4491",
+      "href": "https://everynoise.com/engenremap-rapecuatoriano.html"
+    }
   ]
 }

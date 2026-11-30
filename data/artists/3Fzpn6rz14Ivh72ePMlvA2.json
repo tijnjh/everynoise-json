@@ -15,9 +15,44 @@
   },
   "elementId": "item103",
   "href": "https://everynoise.com/artistprofile.html?id=3Fzpn6rz14Ivh72ePMlvA2",
-  "id": "3Fzpn6rz14Ivh72ePMlvA2",
+  "spotifyId": "3Fzpn6rz14Ivh72ePMlvA2",
+  "itunesId": 1516650464,
   "genres": [
-    "argentinemetal",
-    "argentinehardcore"
+    {
+      "genreName": "argentine metal",
+      "positioning": {
+        "top": 7780,
+        "left": 264
+      },
+      "style": {
+        "color": "#e1572e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9d58ff0b56a81456942da80f370c3c15840d8c7f",
+        "title": "e.g. Güemes \"Traidores de Mierda\"",
+        "trackId": "0Aex6mlMf0iyfp5jmeMQ1i"
+      },
+      "elementId": "item3929",
+      "href": "https://everynoise.com/engenremap-argentinemetal.html"
+    },
+    {
+      "genreName": "argentine hardcore",
+      "positioning": {
+        "top": 10981,
+        "left": 362
+      },
+      "style": {
+        "color": "#d65623",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cdacc774da689becabc374d244dfed82ca789458",
+        "title": "e.g. Los Verdaderos \"Todo por Ganar\"",
+        "trackId": "5TcHyPTPA9yTlyCyvUlDop"
+      },
+      "elementId": "item4274",
+      "href": "https://everynoise.com/engenremap-argentinehardcore.html"
+    }
   ]
 }

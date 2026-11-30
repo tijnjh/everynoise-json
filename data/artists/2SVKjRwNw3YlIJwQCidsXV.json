@@ -15,9 +15,44 @@
   },
   "elementId": "item52",
   "href": "https://everynoise.com/artistprofile.html?id=2SVKjRwNw3YlIJwQCidsXV",
-  "id": "2SVKjRwNw3YlIJwQCidsXV",
+  "spotifyId": "2SVKjRwNw3YlIJwQCidsXV",
+  "itunesId": null,
   "genres": [
-    "chinderlieder",
-    "swissfolk"
+    {
+      "genreName": "chinderlieder",
+      "positioning": {
+        "top": 14933,
+        "left": 1177
+      },
+      "style": {
+        "color": "#698209",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ce0dc097fc60b6220a2e71f2174ff375f574c936",
+        "title": "e.g. Kinder Schweizerdeutsch \"Räge, Rägetröpfli\"",
+        "trackId": "7aimqCY8aZGhV8BSYr3wlO"
+      },
+      "elementId": "item2319",
+      "href": "https://everynoise.com/engenremap-chinderlieder.html"
+    },
+    {
+      "genreName": "swiss folk",
+      "positioning": {
+        "top": 14786,
+        "left": 751
+      },
+      "style": {
+        "color": "#70a537",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cafdf37f369cc744fff1f75370205a56c1d6f02d",
+        "title": "e.g. Engadiner Ländlerfründa \"Malojawind\"",
+        "trackId": "2AfAV6HSlFH924dd35pqaV"
+      },
+      "elementId": "item3920",
+      "href": "https://everynoise.com/engenremap-swissfolk.html"
+    }
   ]
 }

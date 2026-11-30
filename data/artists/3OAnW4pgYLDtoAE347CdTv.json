@@ -15,9 +15,44 @@
   },
   "elementId": "item73",
   "href": "https://everynoise.com/artistprofile.html?id=3OAnW4pgYLDtoAE347CdTv",
-  "id": "3OAnW4pgYLDtoAE347CdTv",
+  "spotifyId": "3OAnW4pgYLDtoAE347CdTv",
+  "itunesId": null,
   "genres": [
-    "lounge",
-    "songpoem"
+    {
+      "genreName": "lounge",
+      "positioning": {
+        "top": 19345,
+        "left": 630
+      },
+      "style": {
+        "color": "#489122",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6f8162900d7dada097b6bbff356b85640655488c",
+        "title": "e.g. Arthur Lyman \"Yellow Bird\"",
+        "trackId": "5MsuoXYls2KeWfqo2JVvV6"
+      },
+      "elementId": "item221",
+      "href": "https://everynoise.com/engenremap-lounge.html"
+    },
+    {
+      "genreName": "song poem",
+      "positioning": {
+        "top": 15780,
+        "left": 770
+      },
+      "style": {
+        "color": "#6e8426",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/28e0ed94ac218b61a03a0a8862ae383f82282c8a",
+        "title": "e.g. Gene Marshall \"Jimmy Carter Says Yes\"",
+        "trackId": "7DjMAanT3jtAYUImBmRMah"
+      },
+      "elementId": "item6063",
+      "href": "https://everynoise.com/engenremap-songpoem.html"
+    }
   ]
 }

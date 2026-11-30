@@ -15,10 +15,62 @@
   },
   "elementId": "item100",
   "href": "https://everynoise.com/artistprofile.html?id=4PjY2961rc0MHE9zHYWEnH",
-  "id": "4PjY2961rc0MHE9zHYWEnH",
+  "spotifyId": "4PjY2961rc0MHE9zHYWEnH",
+  "itunesId": null,
   "genres": [
-    "mandopop",
-    "taiwanpop",
-    "chineserb"
+    {
+      "genreName": "mandopop",
+      "positioning": {
+        "top": 9986,
+        "left": 583
+      },
+      "style": {
+        "color": "#8b9107",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b2f0df35d5194e7889bc92d44b67424bc080ad9e",
+        "title": "e.g. Princess Ai \"對的人\"",
+        "trackId": "0tsEr5a7QUap42Rm55Nief"
+      },
+      "elementId": "item220",
+      "href": "https://everynoise.com/engenremap-mandopop.html"
+    },
+    {
+      "genreName": "taiwan pop",
+      "positioning": {
+        "top": 8815,
+        "left": 581
+      },
+      "style": {
+        "color": "#948b0e",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a8cb1bdc83782deb3844b6ba7c66c41d0e0906e6",
+        "title": "e.g. Quarterback \"當我們不在一起\"",
+        "trackId": "2IrxQL5LAsqdXNOkDP4sAP"
+      },
+      "elementId": "item551",
+      "href": "https://everynoise.com/engenremap-taiwanpop.html"
+    },
+    {
+      "genreName": "chinese r&b",
+      "positioning": {
+        "top": 8928,
+        "left": 756
+      },
+      "style": {
+        "color": "#88920d",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2c791430839f8236cda446d4bcf6f6d0a6e04554",
+        "title": "e.g. LINION \"Can't Find\"",
+        "trackId": "7KKuseiLhKfoP353BjJduf"
+      },
+      "elementId": "item1262",
+      "href": "https://everynoise.com/engenremap-chineserb.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item103",
   "href": "https://everynoise.com/artistprofile.html?id=6usH6EXdwu2I7BBPTYisWc",
-  "id": "6usH6EXdwu2I7BBPTYisWc",
+  "spotifyId": "6usH6EXdwu2I7BBPTYisWc",
+  "itunesId": null,
   "genres": [
-    "riotgrrrl",
-    "bayareaindie"
+    {
+      "genreName": "riot grrrl",
+      "positioning": {
+        "top": 9476,
+        "left": 416
+      },
+      "style": {
+        "color": "#c4652d",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/07e1574fcef234adf00b372bd8a1bce1b53d352f",
+        "title": "e.g. Bratmobile \"Cool Schmool\"",
+        "trackId": "1Ztdel2rhBxoPdRbp9km8z"
+      },
+      "elementId": "item1326",
+      "href": "https://everynoise.com/engenremap-riotgrrrl.html"
+    },
+    {
+      "genreName": "bay area indie",
+      "positioning": {
+        "top": 11502,
+        "left": 484
+      },
+      "style": {
+        "color": "#a17f3a",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6a2aab5e4da1103bbc03aaa541a4313b3949eaeb",
+        "title": "e.g. Ty Segall \"My Lady's On Fire\"",
+        "trackId": "5EbTamOuKNYlEsOUGc51kE"
+      },
+      "elementId": "item1709",
+      "href": "https://everynoise.com/engenremap-bayareaindie.html"
+    }
   ]
 }

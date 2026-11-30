@@ -15,9 +15,44 @@
   },
   "elementId": "item51",
   "href": "https://everynoise.com/artistprofile.html?id=2NRdZaTYZk1CexnDSlnxZU",
-  "id": "2NRdZaTYZk1CexnDSlnxZU",
+  "spotifyId": "2NRdZaTYZk1CexnDSlnxZU",
+  "itunesId": null,
   "genres": [
-    "rbfrancais",
-    "cloudrapfrancais"
+    {
+      "genreName": "r&b francais",
+      "positioning": {
+        "top": 8210,
+        "left": 1015
+      },
+      "style": {
+        "color": "#a59602",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/620e4ead4be92e33aeda73aeaa54046830c5bc5c",
+        "title": "e.g. KeBlack \"LAISSE MOI\"",
+        "trackId": "2ImdwbujxKFxN1UxEvf2dD"
+      },
+      "elementId": "item198",
+      "href": "https://everynoise.com/engenremap-rbfrancais.html"
+    },
+    {
+      "genreName": "cloud rap francais",
+      "positioning": {
+        "top": 11315,
+        "left": 1047
+      },
+      "style": {
+        "color": "#8d9803",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d8775cc66d27d1bce8bed3d761798fee5f123354",
+        "title": "e.g. Roshi \"Journal de bord\"",
+        "trackId": "7ATSdSIJfgcaIiJz0U7WCT"
+      },
+      "elementId": "item452",
+      "href": "https://everynoise.com/engenremap-cloudrapfrancais.html"
+    }
   ]
 }

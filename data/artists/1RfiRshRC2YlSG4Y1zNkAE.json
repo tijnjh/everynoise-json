@@ -15,9 +15,44 @@
   },
   "elementId": "item103",
   "href": "https://everynoise.com/artistprofile.html?id=1RfiRshRC2YlSG4Y1zNkAE",
-  "id": "1RfiRshRC2YlSG4Y1zNkAE",
+  "spotifyId": "1RfiRshRC2YlSG4Y1zNkAE",
+  "itunesId": null,
   "genres": [
-    "eurodance",
-    "divahouse"
+    {
+      "genreName": "eurodance",
+      "positioning": {
+        "top": 1534,
+        "left": 917
+      },
+      "style": {
+        "color": "#d37834",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ae7019859326cbe15f2bfeb87c16bfb4486d1316",
+        "title": "e.g. Mr. President \"Coco Jamboo\"",
+        "trackId": "5fRvePkRGdpn2nKacG7I6d"
+      },
+      "elementId": "item248",
+      "href": "https://everynoise.com/engenremap-eurodance.html"
+    },
+    {
+      "genreName": "diva house",
+      "positioning": {
+        "top": 1492,
+        "left": 1073
+      },
+      "style": {
+        "color": "#c57b40",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8c65fff6dc6d63e9e94e37e4de8ccf76faaa5a32",
+        "title": "e.g. Rozalla \"Everybody's Free (To Feel Good)\"",
+        "trackId": "1PrlCxehcEi0KvIwKzJuOl"
+      },
+      "elementId": "item882",
+      "href": "https://everynoise.com/engenremap-divahouse.html"
+    }
   ]
 }

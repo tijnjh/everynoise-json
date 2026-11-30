@@ -15,9 +15,44 @@
   },
   "elementId": "item31",
   "href": "https://everynoise.com/artistprofile.html?id=25NzF6NSF0lQ3FuzFtFbMd",
-  "id": "25NzF6NSF0lQ3FuzFtFbMd",
+  "spotifyId": "25NzF6NSF0lQ3FuzFtFbMd",
+  "itunesId": null,
   "genres": [
-    "didgeridoo",
-    "jawharp"
+    {
+      "genreName": "didgeridoo",
+      "positioning": {
+        "top": 10942,
+        "left": 756
+      },
+      "style": {
+        "color": "#6c977d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/34135d4b5e058b9745289057ace816b80911a0e0",
+        "title": "e.g. Ash Dargan \"Allambie - Quiet Place\"",
+        "trackId": "3wpEZskHbdFD2LiH6bgQFo"
+      },
+      "elementId": "item3899",
+      "href": "https://everynoise.com/engenremap-didgeridoo.html"
+    },
+    {
+      "genreName": "jaw harp",
+      "positioning": {
+        "top": 17183,
+        "left": 765
+      },
+      "style": {
+        "color": "#6a7e80",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/267409ad957f8ec98a25cfb8f0b82ab62be23c0e",
+        "title": "e.g. UUTAi \"Horse Races\"",
+        "trackId": "5oXa8IISqI6DuGq0PsqJDC"
+      },
+      "elementId": "item6132",
+      "href": "https://everynoise.com/engenremap-jawharp.html"
+    }
   ]
 }

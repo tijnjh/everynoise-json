@@ -15,10 +15,62 @@
   },
   "elementId": "item122",
   "href": "https://everynoise.com/artistprofile.html?id=5fZCjjravLZ8U4v08oEoVH",
-  "id": "5fZCjjravLZ8U4v08oEoVH",
+  "spotifyId": "5fZCjjravLZ8U4v08oEoVH",
+  "itunesId": 563285451,
   "genres": [
-    "funeraldoom",
-    "metalparanaense",
-    "braziliandoommetal"
+    {
+      "genreName": "funeral doom",
+      "positioning": {
+        "top": 11357,
+        "left": 50
+      },
+      "style": {
+        "color": "#8882b0",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b4d49070405fa7391579f1c881c6a1635c003af4",
+        "title": "e.g. Mournful Congregation \"The Indwelling Ascent\"",
+        "trackId": "05hK5CVkjtvdsb5A5EZrYQ"
+      },
+      "elementId": "item4977",
+      "href": "https://everynoise.com/engenremap-funeraldoom.html"
+    },
+    {
+      "genreName": "metal paranaense",
+      "positioning": {
+        "top": 8800,
+        "left": 214
+      },
+      "style": {
+        "color": "#d9505c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/63f6e3c11499f79d6b70b42ef65c4009e8f5efba",
+        "title": "e.g. Semblant \"What Lies Ahead\"",
+        "trackId": "0r1z4x797gTR4lf6z6UkXR"
+      },
+      "elementId": "item5352",
+      "href": "https://everynoise.com/engenremap-metalparanaense.html"
+    },
+    {
+      "genreName": "brazilian doom metal",
+      "positioning": {
+        "top": 11392,
+        "left": 127
+      },
+      "style": {
+        "color": "#b07371",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/775e9446385e0f49c2bc7e3eac2a760c4a78ccc2",
+        "title": "e.g. Mythological Cold Towers \"The Lost Path to Ma-Noa\"",
+        "trackId": "2wIu30L13dhaJPrhPkNMnm"
+      },
+      "elementId": "item6174",
+      "href": "https://everynoise.com/engenremap-braziliandoommetal.html"
+    }
   ]
 }

@@ -15,10 +15,62 @@
   },
   "elementId": "item145",
   "href": "https://everynoise.com/artistprofile.html?id=3TQ7yQyNz2JvOXqiO5Tpz2",
-  "id": "3TQ7yQyNz2JvOXqiO5Tpz2",
+  "spotifyId": "3TQ7yQyNz2JvOXqiO5Tpz2",
+  "itunesId": 587770028,
   "genres": [
-    "frenchrock",
-    "frenchreggae",
-    "frenchdub"
+    {
+      "genreName": "french rock",
+      "positioning": {
+        "top": 11378,
+        "left": 819
+      },
+      "style": {
+        "color": "#8d8612",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/702278b04ee64dd36906cf48a11ee3bf9a8b9f22",
+        "title": "e.g. Les Wampas \"Manu Chao - Single Version\"",
+        "trackId": "3iP2zPzKv47zEB6FsQ5gKW"
+      },
+      "elementId": "item467",
+      "href": "https://everynoise.com/engenremap-frenchrock.html"
+    },
+    {
+      "genreName": "french reggae",
+      "positioning": {
+        "top": 8878,
+        "left": 1041
+      },
+      "style": {
+        "color": "#ae860b",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/68a34df63a44519b46a3b3de68a44d2db5d4c47f",
+        "title": "e.g. Yaniss Odua \"Rouge jaune vert\"",
+        "trackId": "3wvfAvFNKkT0nMOMTAzSMk"
+      },
+      "elementId": "item1166",
+      "href": "https://everynoise.com/engenremap-frenchreggae.html"
+    },
+    {
+      "genreName": "french dub",
+      "positioning": {
+        "top": 2777,
+        "left": 1023
+      },
+      "style": {
+        "color": "#a39068",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/40cfbe5072691537cfe1957d3482805e3e52ba73",
+        "title": "e.g. Mahom \"Le temps de l'amour\"",
+        "trackId": "2lbcuhTF5m5act8BVBKlcO"
+      },
+      "elementId": "item2862",
+      "href": "https://everynoise.com/engenremap-frenchdub.html"
+    }
   ]
 }

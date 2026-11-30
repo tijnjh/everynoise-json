@@ -15,10 +15,62 @@
   },
   "elementId": "item83",
   "href": "https://everynoise.com/artistprofile.html?id=4qAJ54O4V0W8SQcSz0bl1C",
-  "id": "4qAJ54O4V0W8SQcSz0bl1C",
+  "spotifyId": "4qAJ54O4V0W8SQcSz0bl1C",
+  "itunesId": 3274410,
   "genres": [
-    "noisepop",
-    "lofi",
-    "indiepunk"
+    {
+      "genreName": "noise pop",
+      "positioning": {
+        "top": 10637,
+        "left": 337
+      },
+      "style": {
+        "color": "#ad725a",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3a8c27d8264a0a8de4ba68fd472e4bb490015214",
+        "title": "e.g. Deerhunter \"Revival\"",
+        "trackId": "2h1tUggJBTBYNbi2SqM4tK"
+      },
+      "elementId": "item434",
+      "href": "https://everynoise.com/engenremap-noisepop.html"
+    },
+    {
+      "genreName": "lo-fi",
+      "positioning": {
+        "top": 12167,
+        "left": 445
+      },
+      "style": {
+        "color": "#9e7647",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/79c04c5c9e73974d8eb35f35dcfd762e5c15f9d2",
+        "title": "e.g. Guided By Voices \"I Am A Scientist\"",
+        "trackId": "0oN2fJx5t5BzkKQQiojHrr"
+      },
+      "elementId": "item1000",
+      "href": "https://everynoise.com/engenremap-lofi.html"
+    },
+    {
+      "genreName": "indie punk",
+      "positioning": {
+        "top": 9315,
+        "left": 281
+      },
+      "style": {
+        "color": "#c36739",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7dd73cf655791f14da87e5ef35c6c3b1bb61603b",
+        "title": "e.g. Swearin' \"Grow into a Ghost\"",
+        "trackId": "6N9fpsLzS5isZUBzgwEQyQ"
+      },
+      "elementId": "item1189",
+      "href": "https://everynoise.com/engenremap-indiepunk.html"
+    }
   ]
 }

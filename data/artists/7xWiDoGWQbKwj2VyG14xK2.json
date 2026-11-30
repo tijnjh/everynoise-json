@@ -15,9 +15,44 @@
   },
   "elementId": "item103",
   "href": "https://everynoise.com/artistprofile.html?id=7xWiDoGWQbKwj2VyG14xK2",
-  "id": "7xWiDoGWQbKwj2VyG14xK2",
+  "spotifyId": "7xWiDoGWQbKwj2VyG14xK2",
+  "itunesId": null,
   "genres": [
-    "postmetal",
-    "gaiandoom"
+    {
+      "genreName": "post-metal",
+      "positioning": {
+        "top": 10697,
+        "left": 133
+      },
+      "style": {
+        "color": "#b069a2",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a7949a2c9171e6f64a40559785df353ca970beda",
+        "title": "e.g. Rosetta \"Homesick\"",
+        "trackId": "2qveJNR21hBHXi1IAWulR4"
+      },
+      "elementId": "item1942",
+      "href": "https://everynoise.com/engenremap-postmetal.html"
+    },
+    {
+      "genreName": "gaian doom",
+      "positioning": {
+        "top": 11612,
+        "left": 163
+      },
+      "style": {
+        "color": "#a47768",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5de22cdecf333d4678e4d3e713d62ba80c0e0514",
+        "title": "e.g. SubRosa \"Borrowed Time, Borrowed Eyes\"",
+        "trackId": "0L0oz4yFk5hMmo52qAUQRF"
+      },
+      "elementId": "item2458",
+      "href": "https://everynoise.com/engenremap-gaiandoom.html"
+    }
   ]
 }

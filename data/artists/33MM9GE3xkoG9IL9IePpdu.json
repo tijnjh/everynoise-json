@@ -15,9 +15,44 @@
   },
   "elementId": "item98",
   "href": "https://everynoise.com/artistprofile.html?id=33MM9GE3xkoG9IL9IePpdu",
-  "id": "33MM9GE3xkoG9IL9IePpdu",
+  "spotifyId": "33MM9GE3xkoG9IL9IePpdu",
+  "itunesId": null,
   "genres": [
-    "southernrock",
-    "jazzfusion"
+    {
+      "genreName": "southern rock",
+      "positioning": {
+        "top": 12031,
+        "left": 547
+      },
+      "style": {
+        "color": "#ae741d",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cce2af85a8eb18fb3799d6e0329b6365e02e1585",
+        "title": "e.g. Rossington Collins Band \"Don't Misunderstand Me\"",
+        "trackId": "7uODrkf1XnlIGMyUSCLbLU"
+      },
+      "elementId": "item301",
+      "href": "https://everynoise.com/engenremap-southernrock.html"
+    },
+    {
+      "genreName": "jazz fusion",
+      "positioning": {
+        "top": 16752,
+        "left": 746
+      },
+      "style": {
+        "color": "#678c5d",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/698dba358765406d233768cfe749d73a29ae9ca6",
+        "title": "e.g. Return To Forever \"Where Have I Known You Before\"",
+        "trackId": "3sfkTYFCbRhJaIaO0Or0Za"
+      },
+      "elementId": "item1111",
+      "href": "https://everynoise.com/engenremap-jazzfusion.html"
+    }
   ]
 }

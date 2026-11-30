@@ -15,9 +15,44 @@
   },
   "elementId": "item155",
   "href": "https://everynoise.com/artistprofile.html?id=2AecJPGsp2GZr8HgtHGPsE",
-  "id": "2AecJPGsp2GZr8HgtHGPsE",
+  "spotifyId": "2AecJPGsp2GZr8HgtHGPsE",
+  "itunesId": null,
   "genres": [
-    "noiserock",
-    "nowave"
+    {
+      "genreName": "noise rock",
+      "positioning": {
+        "top": 11002,
+        "left": 285
+      },
+      "style": {
+        "color": "#c05772",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/20fb571834b261ce0c7d236940cbf985c685db5c",
+        "title": "e.g. The Jesus Lizard \"Mouth Breather\"",
+        "trackId": "6YRslm9ng5QIwlqaU7BSHr"
+      },
+      "elementId": "item1231",
+      "href": "https://everynoise.com/engenremap-noiserock.html"
+    },
+    {
+      "genreName": "no wave",
+      "positioning": {
+        "top": 10325,
+        "left": 561
+      },
+      "style": {
+        "color": "#a56e5d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/616d7ac49c34ca4ed8b09b38151acdce2fe4f1cc",
+        "title": "e.g. Bush Tetras \"You Can't Be Funky\"",
+        "trackId": "43v9KODObXQjxm0ADkEuU6"
+      },
+      "elementId": "item2176",
+      "href": "https://everynoise.com/engenremap-nowave.html"
+    }
   ]
 }

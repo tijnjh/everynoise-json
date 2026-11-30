@@ -15,9 +15,44 @@
   },
   "elementId": "item89",
   "href": "https://everynoise.com/artistprofile.html?id=1BJLkq1JGHqUapCSV1mDzh",
-  "id": "1BJLkq1JGHqUapCSV1mDzh",
+  "spotifyId": "1BJLkq1JGHqUapCSV1mDzh",
+  "itunesId": null,
   "genres": [
-    "blackthrash",
-    "finnishblackmetal"
+    {
+      "genreName": "black thrash",
+      "positioning": {
+        "top": 10018,
+        "left": 129
+      },
+      "style": {
+        "color": "#e43773",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2efe88664fd76358e3bc43e051fdd7a103135c56",
+        "title": "e.g. Deathhammer \"Warriors of Evil\"",
+        "trackId": "6jwaOZS3PhZk4SNxII4Uof"
+      },
+      "elementId": "item2650",
+      "href": "https://everynoise.com/engenremap-blackthrash.html"
+    },
+    {
+      "genreName": "finnish black metal",
+      "positioning": {
+        "top": 9549,
+        "left": 47
+      },
+      "style": {
+        "color": "#d33e95",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ee0c612474090c7a613503ac53fe532e2608d0c9",
+        "title": "e.g. Sarastus \"Open The Noxious Veins\"",
+        "trackId": "7qa0hLmSqpxUfEzJAlcTpB"
+      },
+      "elementId": "item4306",
+      "href": "https://everynoise.com/engenremap-finnishblackmetal.html"
+    }
   ]
 }

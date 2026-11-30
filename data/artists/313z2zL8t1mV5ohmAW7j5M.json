@@ -15,9 +15,44 @@
   },
   "elementId": "item52",
   "href": "https://everynoise.com/artistprofile.html?id=313z2zL8t1mV5ohmAW7j5M",
-  "id": "313z2zL8t1mV5ohmAW7j5M",
+  "spotifyId": "313z2zL8t1mV5ohmAW7j5M",
+  "itunesId": 1071307589,
   "genres": [
-    "midwestemo",
-    "newenglandemo"
+    {
+      "genreName": "midwest emo",
+      "positioning": {
+        "top": 9871,
+        "left": 333
+      },
+      "style": {
+        "color": "#b87430",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4b116b496f898e4b8f03d4e5dc7a2acba70bedc7",
+        "title": "e.g. Brave Bird \"Scared Enough\"",
+        "trackId": "6iw9Lzmdseky8d3BNerzB9"
+      },
+      "elementId": "item1475",
+      "href": "https://everynoise.com/engenremap-midwestemo.html"
+    },
+    {
+      "genreName": "new england emo",
+      "positioning": {
+        "top": 8136,
+        "left": 315
+      },
+      "style": {
+        "color": "#b47421",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ecf09556334de5e55fa2e10574cb6992fce19f82",
+        "title": "e.g. Perspective, a Lovely Hand to Hold \"Pepe Silvia\"",
+        "trackId": "0pUehjTgCBMPi0uUTeyAcW"
+      },
+      "elementId": "item2522",
+      "href": "https://everynoise.com/engenremap-newenglandemo.html"
+    }
   ]
 }

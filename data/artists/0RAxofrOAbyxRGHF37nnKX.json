@@ -15,9 +15,44 @@
   },
   "elementId": "item28",
   "href": "https://everynoise.com/artistprofile.html?id=0RAxofrOAbyxRGHF37nnKX",
-  "id": "0RAxofrOAbyxRGHF37nnKX",
+  "spotifyId": "0RAxofrOAbyxRGHF37nnKX",
+  "itunesId": 153643078,
   "genres": [
-    "cancionmelodica",
-    "popromantico"
+    {
+      "genreName": "cancion melodica",
+      "positioning": {
+        "top": 16891,
+        "left": 607
+      },
+      "style": {
+        "color": "#6d9305",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/06d6db803f9abf09ef2869fa2af327905e1b6fd8",
+        "title": "e.g. Massiel \"Brindaremos por él\"",
+        "trackId": "3FVpM9dyJHgiTNYcp87dId"
+      },
+      "elementId": "item363",
+      "href": "https://everynoise.com/engenremap-cancionmelodica.html"
+    },
+    {
+      "genreName": "pop romantico",
+      "positioning": {
+        "top": 14143,
+        "left": 607
+      },
+      "style": {
+        "color": "#888c08",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/00e62b2058395d2ada2bdacfe155458fe15a8c5b",
+        "title": "e.g. Heleno \"La Chica de la Boutique\"",
+        "trackId": "3F1cgb9Na1wDhf5OtIpqMu"
+      },
+      "elementId": "item643",
+      "href": "https://everynoise.com/engenremap-popromantico.html"
+    }
   ]
 }

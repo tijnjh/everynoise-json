@@ -15,10 +15,62 @@
   },
   "elementId": "item175",
   "href": "https://everynoise.com/artistprofile.html?id=2fFxNneQmtCTdIwEpfXnqe",
-  "id": "2fFxNneQmtCTdIwEpfXnqe",
+  "spotifyId": "2fFxNneQmtCTdIwEpfXnqe",
+  "itunesId": 427776146,
   "genres": [
-    "classicalperformance",
-    "stringquartet",
-    "quatuoracordes"
+    {
+      "genreName": "classical performance",
+      "positioning": {
+        "top": 21596,
+        "left": 362
+      },
+      "style": {
+        "color": "#279a7d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e64ae1b6e789c754036bfd2db6630fe93250b688",
+        "title": "e.g. René Jacobs \"Le Nozze di Figaro, K. 492: Sinfonia\"",
+        "trackId": "4rjnWmrSRqXVkFWdKMG3pV"
+      },
+      "elementId": "item2340",
+      "href": "https://everynoise.com/engenremap-classicalperformance.html"
+    },
+    {
+      "genreName": "string quartet",
+      "positioning": {
+        "top": 21693,
+        "left": 350
+      },
+      "style": {
+        "color": "#20a77a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/979c5899005f4e035ca1cc7392c28d90634c2298",
+        "title": "e.g. Emerson String Quartet \"String Quartet in D minor, Op. 56 \"Voces intimae\": 1. Andante - Allegro molto moderato\"",
+        "trackId": "3w8AONFPWYKTuSymGGLwbP"
+      },
+      "elementId": "item4901",
+      "href": "https://everynoise.com/engenremap-stringquartet.html"
+    },
+    {
+      "genreName": "quatuor a cordes",
+      "positioning": {
+        "top": 21389,
+        "left": 384
+      },
+      "style": {
+        "color": "#1fa364",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cc8329912932a7f59c62310ea866fe75520e342e",
+        "title": "e.g. Quatuor Ébène \"Ravel: String Quartet, M. 35: I. Allegro moderato - Très doux\"",
+        "trackId": "4bFVSHcI8wpIY4qBskfMcx"
+      },
+      "elementId": "item6268",
+      "href": "https://everynoise.com/engenremap-quatuoracordes.html"
+    }
   ]
 }

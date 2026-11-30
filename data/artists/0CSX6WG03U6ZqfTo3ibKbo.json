@@ -15,9 +15,44 @@
   },
   "elementId": "item45",
   "href": "https://everynoise.com/artistprofile.html?id=0CSX6WG03U6ZqfTo3ibKbo",
-  "id": "0CSX6WG03U6ZqfTo3ibKbo",
+  "spotifyId": "0CSX6WG03U6ZqfTo3ibKbo",
+  "itunesId": null,
   "genres": [
-    "canadianpunk",
-    "quebecpunk"
+    {
+      "genreName": "canadian punk",
+      "positioning": {
+        "top": 7063,
+        "left": 258
+      },
+      "style": {
+        "color": "#e3501d",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/885da2d988f70504fd9b275a721bb81f6d8fc60c",
+        "title": "e.g. The Flatliners \"Fred's Got Slacks\"",
+        "trackId": "5GPrVZItFl0cxKNeRPDcPp"
+      },
+      "elementId": "item781",
+      "href": "https://everynoise.com/engenremap-canadianpunk.html"
+    },
+    {
+      "genreName": "quebec punk",
+      "positioning": {
+        "top": 6641,
+        "left": 386
+      },
+      "style": {
+        "color": "#d86012",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b91a43f0d3916c94564ab251519a26d1ed092990",
+        "title": "e.g. Rouge Pompier \"VHS\"",
+        "trackId": "4iVP1h5i3mL3V6zL95gdLw"
+      },
+      "elementId": "item3642",
+      "href": "https://everynoise.com/engenremap-quebecpunk.html"
+    }
   ]
 }

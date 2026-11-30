@@ -15,9 +15,44 @@
   },
   "elementId": "item5",
   "href": "https://everynoise.com/artistprofile.html?id=0pv7KRBmPGExsFFLcyPv1y",
-  "id": "0pv7KRBmPGExsFFLcyPv1y",
+  "spotifyId": "0pv7KRBmPGExsFFLcyPv1y",
+  "itunesId": null,
   "genres": [
-    "musicamocambicana",
-    "rapmocambicana"
+    {
+      "genreName": "musica mocambicana",
+      "positioning": {
+        "top": 10648,
+        "left": 967
+      },
+      "style": {
+        "color": "#a58b1b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d1e9ffbd3a4d3dab32ff0afcfcc19b5628b4697c",
+        "title": "e.g. Ziqo \"Vamos Embora (Remastered)\"",
+        "trackId": "5t1Qo7f61ab1Fok1UqeBCk"
+      },
+      "elementId": "item4271",
+      "href": "https://everynoise.com/engenremap-musicamocambicana.html"
+    },
+    {
+      "genreName": "rap mocambicana",
+      "positioning": {
+        "top": 11529,
+        "left": 1047
+      },
+      "style": {
+        "color": "#999207",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/80aa5ba80024e433dbb82efb1a456ba6a00fe6b9",
+        "title": "e.g. Hyuta Cezar \"High Fashion\"",
+        "trackId": "6mo70S1B5nZgtRhJYkomSn"
+      },
+      "elementId": "item5074",
+      "href": "https://everynoise.com/engenremap-rapmocambicana.html"
+    }
   ]
 }

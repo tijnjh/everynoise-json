@@ -15,9 +15,44 @@
   },
   "elementId": "item84",
   "href": "https://everynoise.com/artistprofile.html?id=7oBrTCiQMarr4ovOhkfGDF",
-  "id": "7oBrTCiQMarr4ovOhkfGDF",
+  "spotifyId": "7oBrTCiQMarr4ovOhkfGDF",
+  "itunesId": null,
   "genres": [
-    "worldfusion",
-    "worldchill"
+    {
+      "genreName": "world fusion",
+      "positioning": {
+        "top": 6581,
+        "left": 772
+      },
+      "style": {
+        "color": "#938f79",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/905a7af67bc5238c4595609231586519445278cc",
+        "title": "e.g. Cheb i Sabbah \"Qalanderi\"",
+        "trackId": "5yXMdFKXTuTfkMUOOLPgVa"
+      },
+      "elementId": "item2150",
+      "href": "https://everynoise.com/engenremap-worldfusion.html"
+    },
+    {
+      "genreName": "world chill",
+      "positioning": {
+        "top": 5842,
+        "left": 751
+      },
+      "style": {
+        "color": "#8f9691",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1b6623d07e4839c288ba798fde5cdcfc7f0481a5",
+        "title": "e.g. Kirpi \"The Song\"",
+        "trackId": "5WOjhINkZs5p7Oht1GBmM7"
+      },
+      "elementId": "item2833",
+      "href": "https://everynoise.com/engenremap-worldchill.html"
+    }
   ]
 }

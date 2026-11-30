@@ -15,9 +15,44 @@
   },
   "elementId": "item54",
   "href": "https://everynoise.com/artistprofile.html?id=3m4AIdPn8uuaaiKIb3MXQf",
-  "id": "3m4AIdPn8uuaaiKIb3MXQf",
+  "spotifyId": "3m4AIdPn8uuaaiKIb3MXQf",
+  "itunesId": null,
   "genres": [
-    "jazzblues",
-    "pianoblues"
+    {
+      "genreName": "jazz blues",
+      "positioning": {
+        "top": 19341,
+        "left": 864
+      },
+      "style": {
+        "color": "#4f8f18",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/15686eb95a60c52f342967c2afbcf7f06f6deee1",
+        "title": "e.g. Joe Liggins \"Pink Champagne\"",
+        "trackId": "720ucZYHzfmoHxge37h8Pk"
+      },
+      "elementId": "item453",
+      "href": "https://everynoise.com/engenremap-jazzblues.html"
+    },
+    {
+      "genreName": "piano blues",
+      "positioning": {
+        "top": 18247,
+        "left": 913
+      },
+      "style": {
+        "color": "#66882e",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/874cb01616800577a04c7dcb97b41090443991cf",
+        "title": "e.g. Big Maceo \"Worried Life Blues\"",
+        "trackId": "75GGQpqQwXVnIK5UPKEveI"
+      },
+      "elementId": "item1496",
+      "href": "https://everynoise.com/engenremap-pianoblues.html"
+    }
   ]
 }

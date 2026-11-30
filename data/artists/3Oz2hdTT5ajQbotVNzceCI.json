@@ -15,9 +15,44 @@
   },
   "elementId": "item56",
   "href": "https://everynoise.com/artistprofile.html?id=3Oz2hdTT5ajQbotVNzceCI",
-  "id": "3Oz2hdTT5ajQbotVNzceCI",
+  "spotifyId": "3Oz2hdTT5ajQbotVNzceCI",
+  "itunesId": null,
   "genres": [
-    "breakcore",
-    "flashcore"
+    {
+      "genreName": "breakcore",
+      "positioning": {
+        "top": 4237,
+        "left": 783
+      },
+      "style": {
+        "color": "#c96792",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c8cf98befeca6f8584324f5ad74bf9fa2286de9b",
+        "title": "e.g. Ladyscraper \"My Gums Bleed For This Type Of Shit\"",
+        "trackId": "5taH4EtIKoVksnO8zomhrk"
+      },
+      "elementId": "item3209",
+      "href": "https://everynoise.com/engenremap-breakcore.html"
+    },
+    {
+      "genreName": "flashcore",
+      "positioning": {
+        "top": 5611,
+        "left": 627
+      },
+      "style": {
+        "color": "#d55b98",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/57b5143342969c1fe7beb9d02fcc42b2596e027c",
+        "title": "e.g. Datach'i \"Rockledge 3A\"",
+        "trackId": "2pg8ytdwFmXKjSlpHEV5QC"
+      },
+      "elementId": "item5991",
+      "href": "https://everynoise.com/engenremap-flashcore.html"
+    }
   ]
 }

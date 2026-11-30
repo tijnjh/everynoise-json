@@ -15,10 +15,62 @@
   },
   "elementId": "item73",
   "href": "https://everynoise.com/artistprofile.html?id=1WycOcJCIRAH5xyzHXtp1E",
-  "id": "1WycOcJCIRAH5xyzHXtp1E",
+  "spotifyId": "1WycOcJCIRAH5xyzHXtp1E",
+  "itunesId": 203141031,
   "genres": [
-    "frenchpop",
-    "chanson",
-    "comediemusicale"
+    {
+      "genreName": "french pop",
+      "positioning": {
+        "top": 9855,
+        "left": 711
+      },
+      "style": {
+        "color": "#9e8708",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c4ea074194e84f4d281e0adebbcc21b660b4259b",
+        "title": "e.g. Amir \"Longtemps\"",
+        "trackId": "73yB2HMz9zu0VcueZ4P1UU"
+      },
+      "elementId": "item194",
+      "href": "https://everynoise.com/engenremap-frenchpop.html"
+    },
+    {
+      "genreName": "chanson",
+      "positioning": {
+        "top": 16202,
+        "left": 756
+      },
+      "style": {
+        "color": "#6b9007",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8de86861b43512362a32d9e5afb72ae98a9a6a14",
+        "title": "e.g. Alain Souchon \"Foule sentimentale\"",
+        "trackId": "2W4ZxAHZAXOf6r65pCskGR"
+      },
+      "elementId": "item259",
+      "href": "https://everynoise.com/engenremap-chanson.html"
+    },
+    {
+      "genreName": "comedie musicale",
+      "positioning": {
+        "top": 8485,
+        "left": 630
+      },
+      "style": {
+        "color": "#938f0f",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cbdd94d04b91d058692ae0d5f82233b5df6df8d1",
+        "title": "e.g. Damien Sargue \"Les rois du monde - Roméo & Juliette, Les enfants de Vérone\"",
+        "trackId": "2QxpVhguEv67Lwlf3wwltb"
+      },
+      "elementId": "item2236",
+      "href": "https://everynoise.com/engenremap-comediemusicale.html"
+    }
   ]
 }

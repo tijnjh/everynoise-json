@@ -15,9 +15,44 @@
   },
   "elementId": "item44",
   "href": "https://everynoise.com/artistprofile.html?id=0HkcYmcjrBR3SCw9Ld5VZk",
-  "id": "0HkcYmcjrBR3SCw9Ld5VZk",
+  "spotifyId": "0HkcYmcjrBR3SCw9Ld5VZk",
+  "itunesId": null,
   "genres": [
-    "melodicrap",
-    "chicagorap"
+    {
+      "genreName": "melodic rap",
+      "positioning": {
+        "top": 4726,
+        "left": 1060
+      },
+      "style": {
+        "color": "#979c02",
+        "fontSize": "119%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5375749526c97f47a4dd645ca575a107c3423c13",
+        "title": "e.g. Rich The Kid \"Plug Walk\"",
+        "trackId": "1ZAyjvIk9YiD76yYy0TEG6"
+      },
+      "elementId": "item34",
+      "href": "https://everynoise.com/engenremap-melodicrap.html"
+    },
+    {
+      "genreName": "chicago rap",
+      "positioning": {
+        "top": 6791,
+        "left": 1011
+      },
+      "style": {
+        "color": "#a58d08",
+        "fontSize": "114%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5e37e03c759ee2aecb93090018eb90aa9e2efb3d",
+        "title": "e.g. Edai \"War\"",
+        "trackId": "3I7TyZyuculDUCCe57K41z"
+      },
+      "elementId": "item71",
+      "href": "https://everynoise.com/engenremap-chicagorap.html"
+    }
   ]
 }

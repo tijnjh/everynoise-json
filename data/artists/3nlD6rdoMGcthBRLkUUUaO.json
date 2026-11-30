@@ -15,9 +15,44 @@
   },
   "elementId": "item100",
   "href": "https://everynoise.com/artistprofile.html?id=3nlD6rdoMGcthBRLkUUUaO",
-  "id": "3nlD6rdoMGcthBRLkUUUaO",
+  "spotifyId": "3nlD6rdoMGcthBRLkUUUaO",
+  "itunesId": 120682024,
   "genres": [
-    "tekno",
-    "speedcore"
+    {
+      "genreName": "tekno",
+      "positioning": {
+        "top": 1198,
+        "left": 965
+      },
+      "style": {
+        "color": "#e1779b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e8564e34c70e362855f7f876e99e51171c8444bf",
+        "title": "e.g. Guigoo \"La Teuf du Farfadet\"",
+        "trackId": "5UD7lUztoHE12aTkwUWw7x"
+      },
+      "elementId": "item2801",
+      "href": "https://everynoise.com/engenremap-tekno.html"
+    },
+    {
+      "genreName": "speedcore",
+      "positioning": {
+        "top": 2279,
+        "left": 445
+      },
+      "style": {
+        "color": "#f04970",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2bce1777bf922a97e52ee12703a4e60b1c587065",
+        "title": "e.g. The Destroyer \"Italian Madness 2.0\"",
+        "trackId": "4mIz0d31hi3b4ltGiHvyVK"
+      },
+      "elementId": "item4425",
+      "href": "https://everynoise.com/engenremap-speedcore.html"
+    }
   ]
 }

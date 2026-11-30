@@ -15,9 +15,44 @@
   },
   "elementId": "item114",
   "href": "https://everynoise.com/artistprofile.html?id=2UZXWAc62xsFPchCUFM6kW",
-  "id": "2UZXWAc62xsFPchCUFM6kW",
+  "spotifyId": "2UZXWAc62xsFPchCUFM6kW",
+  "itunesId": null,
   "genres": [
-    "chicagoblues",
-    "harmonicablues"
+    {
+      "genreName": "chicago blues",
+      "positioning": {
+        "top": 17504,
+        "left": 1004
+      },
+      "style": {
+        "color": "#77801d",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/dcea0a567337548eef0853a9b522fa218574fd75",
+        "title": "e.g. Big Walter Horton \"Lovin' My Baby\"",
+        "trackId": "0c0LdOWInTFYNhOtAuUyDe"
+      },
+      "elementId": "item1720",
+      "href": "https://everynoise.com/engenremap-chicagoblues.html"
+    },
+    {
+      "genreName": "harmonica blues",
+      "positioning": {
+        "top": 16494,
+        "left": 945
+      },
+      "style": {
+        "color": "#827c1e",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b6db02a6a697a7ea185220f6cc9ccb076e002791",
+        "title": "e.g. Mark Hummel \"Creeper Returns\"",
+        "trackId": "1YoHclLiSPHSsCTZHPVE7x"
+      },
+      "elementId": "item2279",
+      "href": "https://everynoise.com/engenremap-harmonicablues.html"
+    }
   ]
 }

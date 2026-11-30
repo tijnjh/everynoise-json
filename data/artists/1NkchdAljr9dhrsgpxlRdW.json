@@ -15,9 +15,44 @@
   },
   "elementId": "item52",
   "href": "https://everynoise.com/artistprofile.html?id=1NkchdAljr9dhrsgpxlRdW",
-  "id": "1NkchdAljr9dhrsgpxlRdW",
+  "spotifyId": "1NkchdAljr9dhrsgpxlRdW",
+  "itunesId": null,
   "genres": [
-    "stubenmusik",
-    "schrammelmusik"
+    {
+      "genreName": "stubenmusik",
+      "positioning": {
+        "top": 19345,
+        "left": 1110
+      },
+      "style": {
+        "color": "#44ad9b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8562aa4b074ac3cc6df3bcea8785939f794a15ce",
+        "title": "e.g. Adlberger Soatnmusi \"Sachranger Menuett\"",
+        "trackId": "4U9dgclaEtG1RjZXTQaGWq"
+      },
+      "elementId": "item5800",
+      "href": "https://everynoise.com/engenremap-stubenmusik.html"
+    },
+    {
+      "genreName": "schrammelmusik",
+      "positioning": {
+        "top": 19784,
+        "left": 806
+      },
+      "style": {
+        "color": "#469e51",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/322a0b5f49b3ab936bc0a7d3725c1256c81acb1c",
+        "title": "e.g. Schrammel-Ensemble Alfons Bauer \"Wiener Blut\"",
+        "trackId": "14HNoA9ZKujNfi8lidHGjP"
+      },
+      "elementId": "item6198",
+      "href": "https://everynoise.com/engenremap-schrammelmusik.html"
+    }
   ]
 }

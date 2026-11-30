@@ -15,9 +15,44 @@
   },
   "elementId": "item15",
   "href": "https://everynoise.com/artistprofile.html?id=3iXrMGww8ozzbsPVkoysgG",
-  "id": "3iXrMGww8ozzbsPVkoysgG",
+  "spotifyId": "3iXrMGww8ozzbsPVkoysgG",
+  "itunesId": null,
   "genres": [
-    "polishdrill",
-    "polishundergroundrap"
+    {
+      "genreName": "polish drill",
+      "positioning": {
+        "top": 7546,
+        "left": 1077
+      },
+      "style": {
+        "color": "#a09205",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e1772f9b71933926dd8c2f95844d3177f729d5cd",
+        "title": "e.g. Francuz Mordo \"TIKI TAKA\"",
+        "trackId": "55UpMpfSz8CsKoGGT8kLZa"
+      },
+      "elementId": "item1456",
+      "href": "https://everynoise.com/engenremap-polishdrill.html"
+    },
+    {
+      "genreName": "polish underground rap",
+      "positioning": {
+        "top": 6375,
+        "left": 1051
+      },
+      "style": {
+        "color": "#99970d",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f5f18bf75c2f85ac55e4f233a3132581bb23417e",
+        "title": "e.g. Pazzy \"NIE POTRAFIĘ PORADZIĆ SOBIE PO STRACIE\"",
+        "trackId": "0EfYlq8h5TTDN3BbSsKuAk"
+      },
+      "elementId": "item1583",
+      "href": "https://everynoise.com/engenremap-polishundergroundrap.html"
+    }
   ]
 }

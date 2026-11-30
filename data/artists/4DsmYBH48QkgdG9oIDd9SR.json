@@ -15,9 +15,44 @@
   },
   "elementId": "item89",
   "href": "https://everynoise.com/artistprofile.html?id=4DsmYBH48QkgdG9oIDd9SR",
-  "id": "4DsmYBH48QkgdG9oIDd9SR",
+  "spotifyId": "4DsmYBH48QkgdG9oIDd9SR",
+  "itunesId": null,
   "genres": [
-    "deepidm",
-    "japaneseidm"
+    {
+      "genreName": "deep idm",
+      "positioning": {
+        "top": 6175,
+        "left": 826
+      },
+      "style": {
+        "color": "#9b82b2",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fe78b447a81987f54ff7a3648d7e0e6557e0abcd",
+        "title": "e.g. Nautilis \"Why It Got To Be So Damn Tough\"",
+        "trackId": "46UyS4LpzTHBRFl1vGR1Rw"
+      },
+      "elementId": "item3601",
+      "href": "https://everynoise.com/engenremap-deepidm.html"
+    },
+    {
+      "genreName": "japanese idm",
+      "positioning": {
+        "top": 7483,
+        "left": 830
+      },
+      "style": {
+        "color": "#a0809c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/136ef90eec604f0ee2e03b3a8d7417a450330a48",
+        "title": "e.g. Aoki Takamasa \"Fly 2\"",
+        "trackId": "0vQs3PwOpAzhRmSslAcT2v"
+      },
+      "elementId": "item4257",
+      "href": "https://everynoise.com/engenremap-japaneseidm.html"
+    }
   ]
 }

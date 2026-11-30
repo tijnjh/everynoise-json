@@ -15,9 +15,44 @@
   },
   "elementId": "item94",
   "href": "https://everynoise.com/artistprofile.html?id=6MCGntvJ7v0lTpJIZJXzb6",
-  "id": "6MCGntvJ7v0lTpJIZJXzb6",
+  "spotifyId": "6MCGntvJ7v0lTpJIZJXzb6",
+  "itunesId": 564776454,
   "genres": [
-    "azontobeats",
-    "guineanpop"
+    {
+      "genreName": "azontobeats",
+      "positioning": {
+        "top": 8714,
+        "left": 1026
+      },
+      "style": {
+        "color": "#be8606",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/468985d9238cf7154010b470eae25c6a0ba82ba5",
+        "title": "e.g. Serge Beynaud \"C'est dosé\"",
+        "trackId": "0UWLz61FiuLAEcpLebbvZB"
+      },
+      "elementId": "item352",
+      "href": "https://everynoise.com/engenremap-azontobeats.html"
+    },
+    {
+      "genreName": "guinean pop",
+      "positioning": {
+        "top": 12029,
+        "left": 1021
+      },
+      "style": {
+        "color": "#b6890d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/da0e828ab6cd3e042fb0021c81ba01a9303f432a",
+        "title": "e.g. Petit Kandia \"à l'ombre des baobabs\"",
+        "trackId": "6g0qPAjmJqMeMbbq3v0WeQ"
+      },
+      "elementId": "item3427",
+      "href": "https://everynoise.com/engenremap-guineanpop.html"
+    }
   ]
 }

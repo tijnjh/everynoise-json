@@ -15,9 +15,44 @@
   },
   "elementId": "item52",
   "href": "https://everynoise.com/artistprofile.html?id=3IbjmiQvmo6ins3s9cdxtB",
-  "id": "3IbjmiQvmo6ins3s9cdxtB",
+  "spotifyId": "3IbjmiQvmo6ins3s9cdxtB",
+  "itunesId": 619856805,
   "genres": [
-    "musiqueconcrete",
-    "irishexperimental"
+    {
+      "genreName": "musique concrete",
+      "positioning": {
+        "top": 19521,
+        "left": 425
+      },
+      "style": {
+        "color": "#43767b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/af16d538bad6b366ec21a609121156a6a091b498",
+        "title": "e.g. Pierre Henry \"Messe pour le temps présent: 2. Psyché rock\"",
+        "trackId": "1SeFJKXiXP8o374gDUylL9"
+      },
+      "elementId": "item5594",
+      "href": "https://everynoise.com/engenremap-musiqueconcrete.html"
+    },
+    {
+      "genreName": "irish experimental",
+      "positioning": {
+        "top": 15095,
+        "left": 356
+      },
+      "style": {
+        "color": "#5f887c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/950514fc924b0da53f0f441df48ded81b10bc98d",
+        "title": "e.g. Roger Doyle \"Spring Is Coming With a Strawberry in the Mouth\"",
+        "trackId": "6kZmkCEqlDT1Mf694iPJBe"
+      },
+      "elementId": "item5973",
+      "href": "https://everynoise.com/engenremap-irishexperimental.html"
+    }
   ]
 }

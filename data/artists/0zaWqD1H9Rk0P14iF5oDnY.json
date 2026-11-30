@@ -15,9 +15,44 @@
   },
   "elementId": "item108",
   "href": "https://everynoise.com/artistprofile.html?id=0zaWqD1H9Rk0P14iF5oDnY",
-  "id": "0zaWqD1H9Rk0P14iF5oDnY",
+  "spotifyId": "0zaWqD1H9Rk0P14iF5oDnY",
+  "itunesId": 777307,
   "genres": [
-    "postdisco",
-    "pfunk"
+    {
+      "genreName": "post-disco",
+      "positioning": {
+        "top": 5326,
+        "left": 1023
+      },
+      "style": {
+        "color": "#aa7619",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f7d82f9af425649813b2eb83882539839559ba85",
+        "title": "e.g. D-Train \"You're the One for Me\"",
+        "trackId": "66i1lieIMso7ef4P7KdWcE"
+      },
+      "elementId": "item766",
+      "href": "https://everynoise.com/engenremap-postdisco.html"
+    },
+    {
+      "genreName": "p funk",
+      "positioning": {
+        "top": 8360,
+        "left": 1009
+      },
+      "style": {
+        "color": "#a67023",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f6fbd8ac1ccf861c0d11dda966d9c8dfa02be4e8",
+        "title": "e.g. George Clinton \"Atomic Dog\"",
+        "trackId": "4cgodXjv4TfrooNQxvlO4O"
+      },
+      "elementId": "item952",
+      "href": "https://everynoise.com/engenremap-pfunk.html"
+    }
   ]
 }

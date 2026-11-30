@@ -15,9 +15,44 @@
   },
   "elementId": "item61",
   "href": "https://everynoise.com/artistprofile.html?id=1pSER2Jt4y5Jowrn4eInOv",
-  "id": "1pSER2Jt4y5Jowrn4eInOv",
+  "spotifyId": "1pSER2Jt4y5Jowrn4eInOv",
+  "itunesId": null,
   "genres": [
-    "punkblues",
-    "detroitrock"
+    {
+      "genreName": "punk blues",
+      "positioning": {
+        "top": 11857,
+        "left": 437
+      },
+      "style": {
+        "color": "#c45e37",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a43504270508e516f6369f5dedee228acb8a1bf2",
+        "title": "e.g. Oblivians \"Call the Police\"",
+        "trackId": "58HHU9T1qTZZA02yxJgOdt"
+      },
+      "elementId": "item550",
+      "href": "https://everynoise.com/engenremap-punkblues.html"
+    },
+    {
+      "genreName": "detroit rock",
+      "positioning": {
+        "top": 11005,
+        "left": 384
+      },
+      "style": {
+        "color": "#c2612a",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/85adc37fc69aeb2bfc078ce8a511de70661fe606",
+        "title": "e.g. The Dirtbombs \"Chains of Love\"",
+        "trackId": "10CzIyOWd75NDoVfJ1myca"
+      },
+      "elementId": "item866",
+      "href": "https://everynoise.com/engenremap-detroitrock.html"
+    }
   ]
 }

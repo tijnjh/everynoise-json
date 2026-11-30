@@ -15,9 +15,44 @@
   },
   "elementId": "item7",
   "href": "https://everynoise.com/artistprofile.html?id=3f0kobRhjLIHJna3UsEqim",
-  "id": "3f0kobRhjLIHJna3UsEqim",
+  "spotifyId": "3f0kobRhjLIHJna3UsEqim",
+  "itunesId": null,
   "genres": [
-    "scottishtechno",
-    "industrialtechno"
+    {
+      "genreName": "scottish techno",
+      "positioning": {
+        "top": 877,
+        "left": 1155
+      },
+      "style": {
+        "color": "#bb8dcb",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/948a9d632339b35a5a78f5ec77f52430b1a94c9b",
+        "title": "e.g. Slam \"Positive Education\"",
+        "trackId": "3RSvIGylwXhu3r83K1bkJJ"
+      },
+      "elementId": "item3484",
+      "href": "https://everynoise.com/engenremap-scottishtechno.html"
+    },
+    {
+      "genreName": "industrial techno",
+      "positioning": {
+        "top": 1318,
+        "left": 996
+      },
+      "style": {
+        "color": "#c783d3",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3028d848134d0f94b533a06105f2a6ba17b8d5e9",
+        "title": "e.g. UVB \"Mixtion - Original Mix\"",
+        "trackId": "70fBs1HIpcAoQH0jUXgFRY"
+      },
+      "elementId": "item4087",
+      "href": "https://everynoise.com/engenremap-industrialtechno.html"
+    }
   ]
 }

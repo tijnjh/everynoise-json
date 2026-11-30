@@ -15,9 +15,44 @@
   },
   "elementId": "item10",
   "href": "https://everynoise.com/artistprofile.html?id=7BfDn0T1IbJiD0U8j27obe",
-  "id": "7BfDn0T1IbJiD0U8j27obe",
+  "spotifyId": "7BfDn0T1IbJiD0U8j27obe",
+  "itunesId": null,
   "genres": [
-    "reggaeenespanol",
-    "skachileno"
+    {
+      "genreName": "reggae en espanol",
+      "positioning": {
+        "top": 5285,
+        "left": 1119
+      },
+      "style": {
+        "color": "#a98d08",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f825ba7c9e2b267a10b0be7c447822ff96166981",
+        "title": "e.g. La Muza \"Una Vez Mas\"",
+        "trackId": "4FfNa7HIrMUzHm3veqXr2i"
+      },
+      "elementId": "item1255",
+      "href": "https://everynoise.com/engenremap-reggaeenespanol.html"
+    },
+    {
+      "genreName": "ska chileno",
+      "positioning": {
+        "top": 5472,
+        "left": 872
+      },
+      "style": {
+        "color": "#bd7b0f",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/52c0d91233d4c4f068fc93eb70824cd312daf567",
+        "title": "e.g. Santiago Rebelde \"Mardito Querer\"",
+        "trackId": "4xjdgqwKIZE4WEHmf0DiOc"
+      },
+      "elementId": "item1711",
+      "href": "https://everynoise.com/engenremap-skachileno.html"
+    }
   ]
 }

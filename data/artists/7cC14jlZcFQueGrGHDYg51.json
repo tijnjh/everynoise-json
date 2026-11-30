@@ -15,10 +15,62 @@
   },
   "elementId": "item32",
   "href": "https://everynoise.com/artistprofile.html?id=7cC14jlZcFQueGrGHDYg51",
-  "id": "7cC14jlZcFQueGrGHDYg51",
+  "spotifyId": "7cC14jlZcFQueGrGHDYg51",
+  "itunesId": null,
   "genres": [
-    "folclorafrocolombiano",
-    "musicaandinacolombiana",
-    "musicaindigenalatinoamericana"
+    {
+      "genreName": "folclor afrocolombiano",
+      "positioning": {
+        "top": 12784,
+        "left": 1094
+      },
+      "style": {
+        "color": "#aa8711",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e1380aa458812c8a2b0c3e0faa1713551fbfebcf",
+        "title": "e.g. Grupo Bahia \"Kilele\"",
+        "trackId": "5JP0h4RzOslJk1jpPZNMlu"
+      },
+      "elementId": "item2886",
+      "href": "https://everynoise.com/engenremap-folclorafrocolombiano.html"
+    },
+    {
+      "genreName": "musica andina colombiana",
+      "positioning": {
+        "top": 13733,
+        "left": 1056
+      },
+      "style": {
+        "color": "#889425",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1025778caf2a3fb59742321415f5ec72f0132840",
+        "title": "e.g. Trío Morales Pino \"Vino Tinto - Instrumental\"",
+        "trackId": "6csfNkoVp9OXfRIyhYnHXw"
+      },
+      "elementId": "item3163",
+      "href": "https://everynoise.com/engenremap-musicaandinacolombiana.html"
+    },
+    {
+      "genreName": "musica indigena latinoamericana",
+      "positioning": {
+        "top": 13454,
+        "left": 913
+      },
+      "style": {
+        "color": "#8f8f0e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8d6283dda850d37e22edbe3cbad2a10f94d8c227",
+        "title": "e.g. Sara Curruchich \"Pueblos\"",
+        "trackId": "2ltzhhkOVknGFL1WPAxTP3"
+      },
+      "elementId": "item3208",
+      "href": "https://everynoise.com/engenremap-musicaindigenalatinoamericana.html"
+    }
   ]
 }

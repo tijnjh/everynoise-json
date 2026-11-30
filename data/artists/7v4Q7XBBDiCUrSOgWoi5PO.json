@@ -15,9 +15,44 @@
   },
   "elementId": "item41",
   "href": "https://everynoise.com/artistprofile.html?id=7v4Q7XBBDiCUrSOgWoi5PO",
-  "id": "7v4Q7XBBDiCUrSOgWoi5PO",
+  "spotifyId": "7v4Q7XBBDiCUrSOgWoi5PO",
+  "itunesId": null,
   "genres": [
-    "nuevofolkloremexicano",
-    "sonjarocho"
+    {
+      "genreName": "nuevo folklore mexicano",
+      "positioning": {
+        "top": 13850,
+        "left": 799
+      },
+      "style": {
+        "color": "#78950d",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c92d91aded3fcd1d1ed4499a8bd49be9d2abc908",
+        "title": "e.g. Sonex \"Café\"",
+        "trackId": "1bBmF5nqaoyKKFXPT60pUg"
+      },
+      "elementId": "item1726",
+      "href": "https://everynoise.com/engenremap-nuevofolkloremexicano.html"
+    },
+    {
+      "genreName": "son jarocho",
+      "positioning": {
+        "top": 15149,
+        "left": 1038
+      },
+      "style": {
+        "color": "#948d18",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7d520ac3d7be7bf142eaac1c6f11c779c9651d25",
+        "title": "e.g. Son Del Vigía \"El Butaquito\"",
+        "trackId": "4750qQOpglhqxqLggNnHjI"
+      },
+      "elementId": "item5092",
+      "href": "https://everynoise.com/engenremap-sonjarocho.html"
+    }
   ]
 }

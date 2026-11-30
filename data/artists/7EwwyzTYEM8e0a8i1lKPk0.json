@@ -15,9 +15,44 @@
   },
   "elementId": "item86",
   "href": "https://everynoise.com/artistprofile.html?id=7EwwyzTYEM8e0a8i1lKPk0",
-  "id": "7EwwyzTYEM8e0a8i1lKPk0",
+  "spotifyId": "7EwwyzTYEM8e0a8i1lKPk0",
+  "itunesId": null,
   "genres": [
-    "folkpunk",
-    "pittsburghindie"
+    {
+      "genreName": "folk punk",
+      "positioning": {
+        "top": 12909,
+        "left": 581
+      },
+      "style": {
+        "color": "#99800d",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/83d2ea614b844c7b93e8fc669876fd6cd9cc4615",
+        "title": "e.g. Mischief Brew \"Coffee, God, And Cigarettes\"",
+        "trackId": "0SQmgir2AkvVKa3snPcn2z"
+      },
+      "elementId": "item1196",
+      "href": "https://everynoise.com/engenremap-folkpunk.html"
+    },
+    {
+      "genreName": "pittsburgh indie",
+      "positioning": {
+        "top": 11173,
+        "left": 456
+      },
+      "style": {
+        "color": "#9f7f2f",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8228a2d35c1631b82df55086a80b8288f46b310d",
+        "title": "e.g. Rave Ami \"I Don't Wanna Talk About It (IDWTAI)\"",
+        "trackId": "1zPv1pwTi0jRPS9f39htYZ"
+      },
+      "elementId": "item2321",
+      "href": "https://everynoise.com/engenremap-pittsburghindie.html"
+    }
   ]
 }

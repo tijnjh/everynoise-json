@@ -15,9 +15,44 @@
   },
   "elementId": "item80",
   "href": "https://everynoise.com/artistprofile.html?id=5jf8dqTo3zaKS16FmTFxWC",
-  "id": "5jf8dqTo3zaKS16FmTFxWC",
+  "spotifyId": "5jf8dqTo3zaKS16FmTFxWC",
+  "itunesId": 609908941,
   "genres": [
-    "indiequebecois",
-    "quebecindie"
+    {
+      "genreName": "indie quebecois",
+      "positioning": {
+        "top": 11381,
+        "left": 593
+      },
+      "style": {
+        "color": "#858f26",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/14088ae72905a6910814ede2f9c36ccfb6574d7c",
+        "title": "e.g. Philippe B \"Explosion\"",
+        "trackId": "0JKO9jlTWf5yzIMSyiS78i"
+      },
+      "elementId": "item994",
+      "href": "https://everynoise.com/engenremap-indiequebecois.html"
+    },
+    {
+      "genreName": "quebec indie",
+      "positioning": {
+        "top": 9426,
+        "left": 473
+      },
+      "style": {
+        "color": "#9d8443",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6a3db4fda408335a9dd9d27db248217fbd9786c8",
+        "title": "e.g. Wolf Parade \"I'll Believe in Anything\"",
+        "trackId": "7zxikeAavSLQVGocbK2nau"
+      },
+      "elementId": "item1441",
+      "href": "https://everynoise.com/engenremap-quebecindie.html"
+    }
   ]
 }

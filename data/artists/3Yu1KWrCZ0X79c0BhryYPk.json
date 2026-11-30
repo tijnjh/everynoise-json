@@ -15,9 +15,44 @@
   },
   "elementId": "item15",
   "href": "https://everynoise.com/artistprofile.html?id=3Yu1KWrCZ0X79c0BhryYPk",
-  "id": "3Yu1KWrCZ0X79c0BhryYPk",
+  "spotifyId": "3Yu1KWrCZ0X79c0BhryYPk",
+  "itunesId": 1109113385,
   "genres": [
-    "earlymusic",
-    "choral"
+    {
+      "genreName": "early music",
+      "positioning": {
+        "top": 20660,
+        "left": 388
+      },
+      "style": {
+        "color": "#2ba47a",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f05d0ddeea2bbc7851327f842d186db8e02ef682",
+        "title": "e.g. Johannes Ockeghem \"Intemerata Dei mater\"",
+        "trackId": "13dTXGC6c4t9XPMaAzumtU"
+      },
+      "elementId": "item493",
+      "href": "https://everynoise.com/engenremap-earlymusic.html"
+    },
+    {
+      "genreName": "choral",
+      "positioning": {
+        "top": 21864,
+        "left": 147
+      },
+      "style": {
+        "color": "#219f4d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e233d69c5322017aebc4ddcde71260446b41e6d5",
+        "title": "e.g. Stile Antico \"Retire My Soul\"",
+        "trackId": "3Exm7AbsGA7TLRvTjSrnxI"
+      },
+      "elementId": "item2944",
+      "href": "https://everynoise.com/engenremap-choral.html"
+    }
   ]
 }

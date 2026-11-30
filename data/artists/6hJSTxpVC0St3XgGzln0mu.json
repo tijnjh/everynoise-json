@@ -15,10 +15,62 @@
   },
   "elementId": "item26",
   "href": "https://everynoise.com/artistprofile.html?id=6hJSTxpVC0St3XgGzln0mu",
-  "id": "6hJSTxpVC0St3XgGzln0mu",
+  "spotifyId": "6hJSTxpVC0St3XgGzln0mu",
+  "itunesId": null,
   "genres": [
-    "slavicmetal",
-    "forestblackmetal",
-    "rawblackmetal"
+    {
+      "genreName": "slavic metal",
+      "positioning": {
+        "top": 7731,
+        "left": 161
+      },
+      "style": {
+        "color": "#cf5c63",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/14e6776d2f00df66ef7598e7f933442f9268f87b",
+        "title": "e.g. SatanaKozel \"Битва\"",
+        "trackId": "5xO2t9YvLFp5Nuty8XkRge"
+      },
+      "elementId": "item3842",
+      "href": "https://everynoise.com/engenremap-slavicmetal.html"
+    },
+    {
+      "genreName": "forest black metal",
+      "positioning": {
+        "top": 11416,
+        "left": 50
+      },
+      "style": {
+        "color": "#b94ab0",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ebeeb19c0b0ac1339115f0cacf036a65c8b54b65",
+        "title": "e.g. Drudkh \"Furrows of Gods - Борозни Богів\"",
+        "trackId": "4J49wC4YKFjwpCni2HVknh"
+      },
+      "elementId": "item5145",
+      "href": "https://everynoise.com/engenremap-forestblackmetal.html"
+    },
+    {
+      "genreName": "raw black metal",
+      "positioning": {
+        "top": 10452,
+        "left": 76
+      },
+      "style": {
+        "color": "#c83b9c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4537d47bb0b766063db3f288865b2e528bb4100f",
+        "title": "e.g. Vampirska \"Dreamblack: Drowning in Anhedonia\"",
+        "trackId": "1JSQhSugvOlAPWvpXJUdin"
+      },
+      "elementId": "item5351",
+      "href": "https://everynoise.com/engenremap-rawblackmetal.html"
+    }
   ]
 }

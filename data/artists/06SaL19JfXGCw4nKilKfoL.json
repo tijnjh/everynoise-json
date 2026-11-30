@@ -15,9 +15,44 @@
   },
   "elementId": "item13",
   "href": "https://everynoise.com/artistprofile.html?id=06SaL19JfXGCw4nKilKfoL",
-  "id": "06SaL19JfXGCw4nKilKfoL",
+  "spotifyId": "06SaL19JfXGCw4nKilKfoL",
+  "itunesId": 1020428551,
   "genres": [
-    "meditation",
-    "432hz"
+    {
+      "genreName": "meditation",
+      "positioning": {
+        "top": 19521,
+        "left": 87
+      },
+      "style": {
+        "color": "#4270d0",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/32f3164533b69a3dd621f42f5c81b2bf38a09b16",
+        "title": "e.g. Steven Halpern \"Om Zone 2.0 - I\"",
+        "trackId": "0mUambukVp9jZNQtdlnH0s"
+      },
+      "elementId": "item503",
+      "href": "https://everynoise.com/engenremap-meditation.html"
+    },
+    {
+      "genreName": "432hz",
+      "positioning": {
+        "top": 19492,
+        "left": 270
+      },
+      "style": {
+        "color": "#20a3da",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8fdb294f95ad9fddb8e1f1a5bff61fbbea823d97",
+        "title": "e.g. 432 Hz Destroy Unconscious Blockages \"432Hz Energy Cleanse\"",
+        "trackId": "13Yn3fNrwmcMIkl389CE5j"
+      },
+      "elementId": "item3148",
+      "href": "https://everynoise.com/engenremap-432hz.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item72",
   "href": "https://everynoise.com/artistprofile.html?id=0CxfiuohzKHO6dPK0HMivg",
-  "id": "0CxfiuohzKHO6dPK0HMivg",
+  "spotifyId": "0CxfiuohzKHO6dPK0HMivg",
+  "itunesId": null,
   "genres": [
-    "australianindierock",
-    "tassieindie"
+    {
+      "genreName": "australian indie rock",
+      "positioning": {
+        "top": 6952,
+        "left": 429
+      },
+      "style": {
+        "color": "#af8129",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/12e07d5336a7429893df329d5ccf433ecf065b38",
+        "title": "e.g. Death by Denim \"Cigarettes and Honey\"",
+        "trackId": "34lLL6GtDQhihPs0MHKwTX"
+      },
+      "elementId": "item1758",
+      "href": "https://everynoise.com/engenremap-australianindierock.html"
+    },
+    {
+      "genreName": "tassie indie",
+      "positioning": {
+        "top": 11380,
+        "left": 484
+      },
+      "style": {
+        "color": "#898b65",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/72cf113b360bf5f29baf1cd44a747d31904f8559",
+        "title": "e.g. Luca Brasi \"Iris - triple j Like A Version\"",
+        "trackId": "7pEfEyyzMYRZhcJMaUt5aZ"
+      },
+      "elementId": "item3820",
+      "href": "https://everynoise.com/engenremap-tassieindie.html"
+    }
   ]
 }

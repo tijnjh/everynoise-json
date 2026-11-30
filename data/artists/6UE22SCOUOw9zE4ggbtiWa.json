@@ -15,9 +15,44 @@
   },
   "elementId": "item14",
   "href": "https://everynoise.com/artistprofile.html?id=6UE22SCOUOw9zE4ggbtiWa",
-  "id": "6UE22SCOUOw9zE4ggbtiWa",
+  "spotifyId": "6UE22SCOUOw9zE4ggbtiWa",
+  "itunesId": 1193650972,
   "genres": [
-    "steampunk",
-    "geekfolk"
+    {
+      "genreName": "steampunk",
+      "positioning": {
+        "top": 9999,
+        "left": 588
+      },
+      "style": {
+        "color": "#987f2c",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/12df8c2d5ccc32d11054d353547c1d019c60c6d3",
+        "title": "e.g. Vernian Process \"Something Wicked (That Way Went)\"",
+        "trackId": "54gnNFYCatf3daWXCeSFvC"
+      },
+      "elementId": "item1845",
+      "href": "https://everynoise.com/engenremap-steampunk.html"
+    },
+    {
+      "genreName": "geek folk",
+      "positioning": {
+        "top": 13959,
+        "left": 729
+      },
+      "style": {
+        "color": "#739010",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4e44ac9a635e064e23c922e2c2decf4841441558",
+        "title": "e.g. Kathy Mar \"Merlin\"",
+        "trackId": "4ukObiikaYN1zNuLPNzW2w"
+      },
+      "elementId": "item2331",
+      "href": "https://everynoise.com/engenremap-geekfolk.html"
+    }
   ]
 }

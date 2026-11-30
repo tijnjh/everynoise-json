@@ -15,9 +15,44 @@
   },
   "elementId": "item130",
   "href": "https://everynoise.com/artistprofile.html?id=1KXECEUuIe0WcHljWIaDrQ",
-  "id": "1KXECEUuIe0WcHljWIaDrQ",
+  "spotifyId": "1KXECEUuIe0WcHljWIaDrQ",
+  "itunesId": null,
   "genres": [
-    "dutchrock",
-    "darkrock"
+    {
+      "genreName": "dutch rock",
+      "positioning": {
+        "top": 10313,
+        "left": 551
+      },
+      "style": {
+        "color": "#97850c",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/088ac9456f01716dfe85e0b0fbcf7811642ddaa7",
+        "title": "e.g. Van Dik Hout \"Stil In Mij\"",
+        "trackId": "3xOiF0xnt47PgOwprICudF"
+      },
+      "elementId": "item644",
+      "href": "https://everynoise.com/engenremap-dutchrock.html"
+    },
+    {
+      "genreName": "dark rock",
+      "positioning": {
+        "top": 4099,
+        "left": 298
+      },
+      "style": {
+        "color": "#c4722e",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f131709a62e37b1b72291c5ed20dbe6f79695ab7",
+        "title": "e.g. Lacrimas Profundere \"My Release In Pain\"",
+        "trackId": "437t8y6w8ZKPF6zSRKRzaV"
+      },
+      "elementId": "item1880",
+      "href": "https://everynoise.com/engenremap-darkrock.html"
+    }
   ]
 }

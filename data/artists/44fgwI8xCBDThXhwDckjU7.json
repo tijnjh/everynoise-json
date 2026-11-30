@@ -15,9 +15,44 @@
   },
   "elementId": "item100",
   "href": "https://everynoise.com/artistprofile.html?id=44fgwI8xCBDThXhwDckjU7",
-  "id": "44fgwI8xCBDThXhwDckjU7",
+  "spotifyId": "44fgwI8xCBDThXhwDckjU7",
+  "itunesId": null,
   "genres": [
-    "breakcore",
-    "britishexperimental"
+    {
+      "genreName": "breakcore",
+      "positioning": {
+        "top": 4237,
+        "left": 783
+      },
+      "style": {
+        "color": "#c96792",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c8cf98befeca6f8584324f5ad74bf9fa2286de9b",
+        "title": "e.g. Ladyscraper \"My Gums Bleed For This Type Of Shit\"",
+        "trackId": "5taH4EtIKoVksnO8zomhrk"
+      },
+      "elementId": "item3209",
+      "href": "https://everynoise.com/engenremap-breakcore.html"
+    },
+    {
+      "genreName": "british experimental",
+      "positioning": {
+        "top": 13158,
+        "left": 503
+      },
+      "style": {
+        "color": "#7e7496",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c617d7c4e5b3e66570dd20a46751ad518bebaa59",
+        "title": "e.g. Coil \"Tattooed Man - Remastered\"",
+        "trackId": "6YMkdLrYm6jyOn6xq6GqgY"
+      },
+      "elementId": "item3883",
+      "href": "https://everynoise.com/engenremap-britishexperimental.html"
+    }
   ]
 }

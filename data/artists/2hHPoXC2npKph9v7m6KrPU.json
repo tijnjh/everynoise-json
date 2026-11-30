@@ -15,9 +15,44 @@
   },
   "elementId": "item47",
   "href": "https://everynoise.com/artistprofile.html?id=2hHPoXC2npKph9v7m6KrPU",
-  "id": "2hHPoXC2npKph9v7m6KrPU",
+  "spotifyId": "2hHPoXC2npKph9v7m6KrPU",
+  "itunesId": null,
   "genres": [
-    "redneck",
-    "magarap"
+    {
+      "genreName": "redneck",
+      "positioning": {
+        "top": 4483,
+        "left": 925
+      },
+      "style": {
+        "color": "#b18606",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c0651e0c2d64db0c36b4cbaac250e890af43c47c",
+        "title": "e.g. Young Gunner \"Stomp Them Boots\"",
+        "trackId": "1x3kToYa48N2Zb0MOc7iiG"
+      },
+      "elementId": "item725",
+      "href": "https://everynoise.com/engenremap-redneck.html"
+    },
+    {
+      "genreName": "maga rap",
+      "positioning": {
+        "top": 6563,
+        "left": 1088
+      },
+      "style": {
+        "color": "#a69004",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3209530cc15f274344e7bfafda7334e11f71220b",
+        "title": "e.g. Gr!ff The GOP \"Votin' 4 Trump\"",
+        "trackId": "3tPx6FQhw7MHqRm4bpO7CK"
+      },
+      "elementId": "item1606",
+      "href": "https://everynoise.com/engenremap-magarap.html"
+    }
   ]
 }

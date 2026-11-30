@@ -15,9 +15,44 @@
   },
   "elementId": "item129",
   "href": "https://everynoise.com/artistprofile.html?id=6dLcR9Q2Lyik2rZBL2zLjs",
-  "id": "6dLcR9Q2Lyik2rZBL2zLjs",
+  "spotifyId": "6dLcR9Q2Lyik2rZBL2zLjs",
+  "itunesId": 123611812,
   "genres": [
-    "classicswedishpop",
-    "visor"
+    {
+      "genreName": "classic swedish pop",
+      "positioning": {
+        "top": 11193,
+        "left": 686
+      },
+      "style": {
+        "color": "#8f8809",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/82fd5159ca860623c820b252b2643087a4b4adf2",
+        "title": "e.g. Marie Fredriksson \"Ännu doftar kärlek\"",
+        "trackId": "2cvgUpzXjHLtoE6P8SccL6"
+      },
+      "elementId": "item538",
+      "href": "https://everynoise.com/engenremap-classicswedishpop.html"
+    },
+    {
+      "genreName": "visor",
+      "positioning": {
+        "top": 18995,
+        "left": 862
+      },
+      "style": {
+        "color": "#47990b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9c6528865d69d84880bc46844396567e0ed9bcf6",
+        "title": "e.g. Olle Adolphson \"Det gåtfulla folket\"",
+        "trackId": "2LXIDbMQe5KEvJ0g31vA8C"
+      },
+      "elementId": "item3640",
+      "href": "https://everynoise.com/engenremap-visor.html"
+    }
   ]
 }

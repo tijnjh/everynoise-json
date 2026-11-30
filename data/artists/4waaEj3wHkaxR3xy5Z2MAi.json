@@ -15,9 +15,44 @@
   },
   "elementId": "item68",
   "href": "https://everynoise.com/artistprofile.html?id=4waaEj3wHkaxR3xy5Z2MAi",
-  "id": "4waaEj3wHkaxR3xy5Z2MAi",
+  "spotifyId": "4waaEj3wHkaxR3xy5Z2MAi",
+  "itunesId": null,
   "genres": [
-    "jazzorchestra",
-    "austrianjazz"
+    {
+      "genreName": "jazz orchestra",
+      "positioning": {
+        "top": 17651,
+        "left": 563
+      },
+      "style": {
+        "color": "#648367",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/908be4ba764330e365a39346fb04020319c2c80c",
+        "title": "e.g. Gordon Goodwin's Big Phat Band \"Sing Sang Sung\"",
+        "trackId": "4gb74G69RVuBBn8I9RViqh"
+      },
+      "elementId": "item4510",
+      "href": "https://everynoise.com/engenremap-jazzorchestra.html"
+    },
+    {
+      "genreName": "austrian jazz",
+      "positioning": {
+        "top": 17183,
+        "left": 828
+      },
+      "style": {
+        "color": "#58997b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2d6009267cd8b52dc4ba75f2757cdb8b6475f492",
+        "title": "e.g. Wolfgang Muthspiel \"Ending Music\"",
+        "trackId": "36EEVk3plesqeyTtZRhFHM"
+      },
+      "elementId": "item5100",
+      "href": "https://everynoise.com/engenremap-austrianjazz.html"
+    }
   ]
 }

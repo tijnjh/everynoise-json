@@ -15,9 +15,44 @@
   },
   "elementId": "item99",
   "href": "https://everynoise.com/artistprofile.html?id=0dup3BkuQzOH9sH7DQguRX",
-  "id": "0dup3BkuQzOH9sH7DQguRX",
+  "spotifyId": "0dup3BkuQzOH9sH7DQguRX",
+  "itunesId": null,
   "genres": [
-    "indiehiphop",
-    "lofirap"
+    {
+      "genreName": "indie hip hop",
+      "positioning": {
+        "top": 11107,
+        "left": 1032
+      },
+      "style": {
+        "color": "#978d07",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/10d771cbcb255a9ff256fb843f2f7699c3a01964",
+        "title": "e.g. femdot. \"94 Camry Music\"",
+        "trackId": "29BXvdSR0ucyQ4m6WwdHRh"
+      },
+      "elementId": "item595",
+      "href": "https://everynoise.com/engenremap-indiehiphop.html"
+    },
+    {
+      "genreName": "lo-fi rap",
+      "positioning": {
+        "top": 11053,
+        "left": 988
+      },
+      "style": {
+        "color": "#848d3d",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1ea3e3c5d7b113f10822d594323e9a7ce8212ece",
+        "title": "e.g. Scuare \"Hillside\"",
+        "trackId": "541h4d7WuZdj3BMzkCv4mN"
+      },
+      "elementId": "item1192",
+      "href": "https://everynoise.com/engenremap-lofirap.html"
+    }
   ]
 }

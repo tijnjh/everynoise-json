@@ -15,9 +15,44 @@
   },
   "elementId": "item73",
   "href": "https://everynoise.com/artistprofile.html?id=31ZYO5d1GXGqaBxHT9WKbP",
-  "id": "31ZYO5d1GXGqaBxHT9WKbP",
+  "spotifyId": "31ZYO5d1GXGqaBxHT9WKbP",
+  "itunesId": 520206123,
   "genres": [
-    "newagepiano",
-    "japanesepiano"
+    {
+      "genreName": "new age piano",
+      "positioning": {
+        "top": 21449,
+        "left": 705
+      },
+      "style": {
+        "color": "#24b0da",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0784e3faf7fb6a29e3c2442411412e0bcad48558",
+        "title": "e.g. Joe Yamada \"Chasing the Dream\"",
+        "trackId": "73sDy3UcFrJ7yfKuVSsCDy"
+      },
+      "elementId": "item956",
+      "href": "https://everynoise.com/engenremap-newagepiano.html"
+    },
+    {
+      "genreName": "japanese piano",
+      "positioning": {
+        "top": 19645,
+        "left": 519
+      },
+      "style": {
+        "color": "#2fa3c3",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/eee229c7d6efb7b40af432c886b827319b30ecb6",
+        "title": "e.g. Itoko Toma \"Erica\"",
+        "trackId": "4PYHW0oWq4kLX0XtCcizUR"
+      },
+      "elementId": "item2140",
+      "href": "https://everynoise.com/engenremap-japanesepiano.html"
+    }
   ]
 }

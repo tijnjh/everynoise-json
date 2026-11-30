@@ -15,9 +15,44 @@
   },
   "elementId": "item18",
   "href": "https://everynoise.com/artistprofile.html?id=53UyRYctxSwEIt3gpIzrYt",
-  "id": "53UyRYctxSwEIt3gpIzrYt",
+  "spotifyId": "53UyRYctxSwEIt3gpIzrYt",
+  "itunesId": null,
   "genres": [
-    "spanishbaroque",
-    "latinamericanbaroque"
+    {
+      "genreName": "spanish baroque",
+      "positioning": {
+        "top": 20807,
+        "left": 596
+      },
+      "style": {
+        "color": "#25a679",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/094deba0e505215d6a89c8ed0fa00342362c88c1",
+        "title": "e.g. Gaspar Sanz \"Canarios\"",
+        "trackId": "6GUGZQ7sYacEfhDc1wTvM1"
+      },
+      "elementId": "item5587",
+      "href": "https://everynoise.com/engenremap-spanishbaroque.html"
+    },
+    {
+      "genreName": "latin american baroque",
+      "positioning": {
+        "top": 21121,
+        "left": 342
+      },
+      "style": {
+        "color": "#28a447",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/81153539f8c984d8108f534b07ef2a9989bc7132",
+        "title": "e.g. Gaspar Fernandes \"Xicochi Conetzintle\"",
+        "trackId": "5oMZVjSfYnkEZtNEGMMp0T"
+      },
+      "elementId": "item5915",
+      "href": "https://everynoise.com/engenremap-latinamericanbaroque.html"
+    }
   ]
 }

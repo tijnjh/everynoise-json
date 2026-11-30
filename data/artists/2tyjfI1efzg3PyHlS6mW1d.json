@@ -15,9 +15,44 @@
   },
   "elementId": "item67",
   "href": "https://everynoise.com/artistprofile.html?id=2tyjfI1efzg3PyHlS6mW1d",
-  "id": "2tyjfI1efzg3PyHlS6mW1d",
+  "spotifyId": "2tyjfI1efzg3PyHlS6mW1d",
+  "itunesId": 349202602,
   "genres": [
-    "brassband",
-    "streetband"
+    {
+      "genreName": "brass band",
+      "positioning": {
+        "top": 14638,
+        "left": 758
+      },
+      "style": {
+        "color": "#818480",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/80e5bd5b7252905f16816803c16a322affa5294b",
+        "title": "e.g. Rebirth Brass Band \"Do Whatcha Wanna\"",
+        "trackId": "5UqzRN9qi2oxmKWff9oIRC"
+      },
+      "elementId": "item2595",
+      "href": "https://everynoise.com/engenremap-brassband.html"
+    },
+    {
+      "genreName": "street band",
+      "positioning": {
+        "top": 11218,
+        "left": 851
+      },
+      "style": {
+        "color": "#a8785e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/82a27a64a781d01f43c6c1d49a43c884c2f8da65",
+        "title": "e.g. Youngblood Brass Band \"Brooklyn\"",
+        "trackId": "7aNwURnV4t19bPQM4mvpLY"
+      },
+      "elementId": "item4486",
+      "href": "https://everynoise.com/engenremap-streetband.html"
+    }
   ]
 }

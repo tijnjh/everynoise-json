@@ -15,9 +15,44 @@
   },
   "elementId": "item132",
   "href": "https://everynoise.com/artistprofile.html?id=0YqHvtiDZXqBe4n4hiMnHx",
-  "id": "0YqHvtiDZXqBe4n4hiMnHx",
+  "spotifyId": "0YqHvtiDZXqBe4n4hiMnHx",
+  "itunesId": 956641114,
   "genres": [
-    "neoclassical",
-    "newagepiano"
+    {
+      "genreName": "neo-classical",
+      "positioning": {
+        "top": 20923,
+        "left": 512
+      },
+      "style": {
+        "color": "#27abda",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/619f2e72c100b8f8fbc45c0ed96cd0f457054132",
+        "title": "e.g. Jesse Brown \"Under A Tree\"",
+        "trackId": "4NdYGPJgcPBMYhHea8oCVg"
+      },
+      "elementId": "item411",
+      "href": "https://everynoise.com/engenremap-neoclassical.html"
+    },
+    {
+      "genreName": "new age piano",
+      "positioning": {
+        "top": 21449,
+        "left": 705
+      },
+      "style": {
+        "color": "#24b0da",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0784e3faf7fb6a29e3c2442411412e0bcad48558",
+        "title": "e.g. Joe Yamada \"Chasing the Dream\"",
+        "trackId": "73sDy3UcFrJ7yfKuVSsCDy"
+      },
+      "elementId": "item956",
+      "href": "https://everynoise.com/engenremap-newagepiano.html"
+    }
   ]
 }

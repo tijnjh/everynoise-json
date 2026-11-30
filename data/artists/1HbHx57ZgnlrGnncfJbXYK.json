@@ -15,11 +15,80 @@
   },
   "elementId": "item197",
   "href": "https://everynoise.com/artistprofile.html?id=1HbHx57ZgnlrGnncfJbXYK",
-  "id": "1HbHx57ZgnlrGnncfJbXYK",
+  "spotifyId": "1HbHx57ZgnlrGnncfJbXYK",
+  "itunesId": null,
   "genres": [
-    "salsa",
-    "latinjazz",
-    "musicatradicionalcubana",
-    "salsainternational"
+    {
+      "genreName": "salsa",
+      "positioning": {
+        "top": 13887,
+        "left": 1049
+      },
+      "style": {
+        "color": "#a68616",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ccc6a1cc99620938ba32a8432b93c2bdd2e8d1d9",
+        "title": "e.g. Lalo Rodriguez \"Ven Devórame Otra Vez\"",
+        "trackId": "2HbmLkHkkI15eES8kpWRuI"
+      },
+      "elementId": "item196",
+      "href": "https://everynoise.com/engenremap-salsa.html"
+    },
+    {
+      "genreName": "latin jazz",
+      "positioning": {
+        "top": 17291,
+        "left": 965
+      },
+      "style": {
+        "color": "#808653",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b4d9f5d1a0a6dbe73696a62738b9d4f8ca8d2f7c",
+        "title": "e.g. Charlie Palmieri \"La Hija De Lola\"",
+        "trackId": "5xS8g8E2mPuIjCbxQj2Yx4"
+      },
+      "elementId": "item1145",
+      "href": "https://everynoise.com/engenremap-latinjazz.html"
+    },
+    {
+      "genreName": "musica tradicional cubana",
+      "positioning": {
+        "top": 16745,
+        "left": 1023
+      },
+      "style": {
+        "color": "#868331",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7e6da4424bc9db17120a5b13add904ca74862c18",
+        "title": "e.g. Ñico Saquito \"Maria Cristina\"",
+        "trackId": "3hqjYthxFa5f21ISWn9xdN"
+      },
+      "elementId": "item1268",
+      "href": "https://everynoise.com/engenremap-musicatradicionalcubana.html"
+    },
+    {
+      "genreName": "salsa international",
+      "positioning": {
+        "top": 14143,
+        "left": 1064
+      },
+      "style": {
+        "color": "#a4871c",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/64c7bf7bb7bbbf1190124fe8d8cfe908fd9483ca",
+        "title": "e.g. La Terrifica \"De Alguna Manera\"",
+        "trackId": "2LaVlOJFGO7eP4Cg0Zo50U"
+      },
+      "elementId": "item2460",
+      "href": "https://everynoise.com/engenremap-salsainternational.html"
+    }
   ]
 }

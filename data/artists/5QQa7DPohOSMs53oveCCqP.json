@@ -15,9 +15,44 @@
   },
   "elementId": "item156",
   "href": "https://everynoise.com/artistprofile.html?id=5QQa7DPohOSMs53oveCCqP",
-  "id": "5QQa7DPohOSMs53oveCCqP",
+  "spotifyId": "5QQa7DPohOSMs53oveCCqP",
+  "itunesId": null,
   "genres": [
-    "cumbia",
-    "chicha"
+    {
+      "genreName": "cumbia",
+      "positioning": {
+        "top": 11440,
+        "left": 1141
+      },
+      "style": {
+        "color": "#a18c10",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ea4a02dd4edf39ca3e65af84a7bc4c630f367842",
+        "title": "e.g. Gabriel Romero \"La Subienda\"",
+        "trackId": "17drX2eiXycTkC7Fjj44wf"
+      },
+      "elementId": "item675",
+      "href": "https://everynoise.com/engenremap-cumbia.html"
+    },
+    {
+      "genreName": "chicha",
+      "positioning": {
+        "top": 11179,
+        "left": 961
+      },
+      "style": {
+        "color": "#ae8d20",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/14cc018f97fc6ffc99a7ea701e01e86b65b0a73b",
+        "title": "e.g. Los Beta 5 \"Amor sublime\"",
+        "trackId": "6TdqTNgFUQzfQXp8PiT4QG"
+      },
+      "elementId": "item1129",
+      "href": "https://everynoise.com/engenremap-chicha.html"
+    }
   ]
 }

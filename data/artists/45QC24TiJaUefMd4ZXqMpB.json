@@ -15,9 +15,44 @@
   },
   "elementId": "item38",
   "href": "https://everynoise.com/artistprofile.html?id=45QC24TiJaUefMd4ZXqMpB",
-  "id": "45QC24TiJaUefMd4ZXqMpB",
+  "spotifyId": "45QC24TiJaUefMd4ZXqMpB",
+  "itunesId": null,
   "genres": [
-    "neworleansrap",
-    "bounce"
+    {
+      "genreName": "new orleans rap",
+      "positioning": {
+        "top": 7521,
+        "left": 1073
+      },
+      "style": {
+        "color": "#a78604",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f96e2b17738c2d76e5aac4da19b9fce951f95ac0",
+        "title": "e.g. Soulja Slim \"I'll Pay For It\"",
+        "trackId": "3CD5unS9lFEAp4HOkZy0qK"
+      },
+      "elementId": "item228",
+      "href": "https://everynoise.com/engenremap-neworleansrap.html"
+    },
+    {
+      "genreName": "bounce",
+      "positioning": {
+        "top": 3945,
+        "left": 1134
+      },
+      "style": {
+        "color": "#b3820e",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a2b3965cf4280adc17a04d30ee147aee8f61e56a",
+        "title": "e.g. DJ Jubilee \"N.O. Block Party\"",
+        "trackId": "1L5lQh9dO1NbXhBLPntTwD"
+      },
+      "elementId": "item2579",
+      "href": "https://everynoise.com/engenremap-bounce.html"
+    }
   ]
 }

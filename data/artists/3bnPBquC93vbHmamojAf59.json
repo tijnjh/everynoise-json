@@ -15,9 +15,44 @@
   },
   "elementId": "item15",
   "href": "https://everynoise.com/artistprofile.html?id=3bnPBquC93vbHmamojAf59",
-  "id": "3bnPBquC93vbHmamojAf59",
+  "spotifyId": "3bnPBquC93vbHmamojAf59",
+  "itunesId": 153374625,
   "genres": [
-    "spanishmetal",
-    "newwaveofthrashmetal"
+    {
+      "genreName": "spanish metal",
+      "positioning": {
+        "top": 5940,
+        "left": 283
+      },
+      "style": {
+        "color": "#d7621d",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1040c4f003ddf0325ca6a7aaf079329fc45d4df5",
+        "title": "e.g. Sylvania \"Vivo en tu Memoria\"",
+        "trackId": "2GtR4SAXYT3hexO0TxJza2"
+      },
+      "elementId": "item1156",
+      "href": "https://everynoise.com/engenremap-spanishmetal.html"
+    },
+    {
+      "genreName": "new wave of thrash metal",
+      "positioning": {
+        "top": 7088,
+        "left": 242
+      },
+      "style": {
+        "color": "#f1443a",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6a1478f0ad469b953e1202a22a4072146cf0d4aa",
+        "title": "e.g. Thrashback \"Night of the Sacrifice\"",
+        "trackId": "7tOhVCRwE93AodlnPuyKwA"
+      },
+      "elementId": "item2870",
+      "href": "https://everynoise.com/engenremap-newwaveofthrashmetal.html"
+    }
   ]
 }

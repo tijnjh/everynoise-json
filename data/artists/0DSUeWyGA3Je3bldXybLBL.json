@@ -15,9 +15,44 @@
   },
   "elementId": "item72",
   "href": "https://everynoise.com/artistprofile.html?id=0DSUeWyGA3Je3bldXybLBL",
-  "id": "0DSUeWyGA3Je3bldXybLBL",
+  "spotifyId": "0DSUeWyGA3Je3bldXybLBL",
+  "itunesId": null,
   "genres": [
-    "progressivemetalcore",
-    "instrumentalprogressivemetal"
+    {
+      "genreName": "progressive metalcore",
+      "positioning": {
+        "top": 4124,
+        "left": 190
+      },
+      "style": {
+        "color": "#e5583e",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f76d9b4dd545927af3dd26dd9397966bc9532738",
+        "title": "e.g. Above, Below \"Scorpion\"",
+        "trackId": "1es5sIZAW1pfQEjkOSTDxj"
+      },
+      "elementId": "item1303",
+      "href": "https://everynoise.com/engenremap-progressivemetalcore.html"
+    },
+    {
+      "genreName": "instrumental progressive metal",
+      "positioning": {
+        "top": 5517,
+        "left": 262
+      },
+      "style": {
+        "color": "#cb6ebe",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5c308edde72e1b7306bbcb5129a61d2072e13d57",
+        "title": "e.g. Joel Lindfors \"Dawn\"",
+        "trackId": "3k2GFOQmJK4vUMS6IBG9Pr"
+      },
+      "elementId": "item3586",
+      "href": "https://everynoise.com/engenremap-instrumentalprogressivemetal.html"
+    }
   ]
 }

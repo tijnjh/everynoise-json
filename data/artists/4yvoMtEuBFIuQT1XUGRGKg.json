@@ -15,9 +15,44 @@
   },
   "elementId": "item58",
   "href": "https://everynoise.com/artistprofile.html?id=4yvoMtEuBFIuQT1XUGRGKg",
-  "id": "4yvoMtEuBFIuQT1XUGRGKg",
+  "spotifyId": "4yvoMtEuBFIuQT1XUGRGKg",
+  "itunesId": null,
   "genres": [
-    "memerap",
-    "lofirap"
+    {
+      "genreName": "meme rap",
+      "positioning": {
+        "top": 6980,
+        "left": 1043
+      },
+      "style": {
+        "color": "#988f13",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/985edf971524fda5f7e6cf0f7d8d2534e189cbf7",
+        "title": "e.g. Shotgun Willy \"Oreo\"",
+        "trackId": "6hhRhOIkpUIu1CFNNJfsnt"
+      },
+      "elementId": "item514",
+      "href": "https://everynoise.com/engenremap-memerap.html"
+    },
+    {
+      "genreName": "lo-fi rap",
+      "positioning": {
+        "top": 11053,
+        "left": 988
+      },
+      "style": {
+        "color": "#848d3d",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1ea3e3c5d7b113f10822d594323e9a7ce8212ece",
+        "title": "e.g. Scuare \"Hillside\"",
+        "trackId": "541h4d7WuZdj3BMzkCv4mN"
+      },
+      "elementId": "item1192",
+      "href": "https://everynoise.com/engenremap-lofirap.html"
+    }
   ]
 }

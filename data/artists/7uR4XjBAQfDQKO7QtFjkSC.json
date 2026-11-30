@@ -15,9 +15,44 @@
   },
   "elementId": "item32",
   "href": "https://everynoise.com/artistprofile.html?id=7uR4XjBAQfDQKO7QtFjkSC",
-  "id": "7uR4XjBAQfDQKO7QtFjkSC",
+  "spotifyId": "7uR4XjBAQfDQKO7QtFjkSC",
+  "itunesId": null,
   "genres": [
-    "rockandaluz",
-    "spanishpsychedelicrock"
+    {
+      "genreName": "rock andaluz",
+      "positioning": {
+        "top": 10628,
+        "left": 650
+      },
+      "style": {
+        "color": "#b67a0f",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f0326fa645f4ab00b3302cf143f5dd4ff72becad",
+        "title": "e.g. MARTIRES DEL COMPAS \"Colores\"",
+        "trackId": "7DuGsuSO82wJJLSrVS1Mqe"
+      },
+      "elementId": "item1595",
+      "href": "https://everynoise.com/engenremap-rockandaluz.html"
+    },
+    {
+      "genreName": "spanish psychedelic rock",
+      "positioning": {
+        "top": 9983,
+        "left": 308
+      },
+      "style": {
+        "color": "#b37b64",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/490fdd06acd0038df41dacd4bd2cdd5fc316e64e",
+        "title": "e.g. Los Estanques \"Tu Pelo de Flores\"",
+        "trackId": "6346LOiPOPSckjqe25cu4O"
+      },
+      "elementId": "item5569",
+      "href": "https://everynoise.com/engenremap-spanishpsychedelicrock.html"
+    }
   ]
 }

@@ -15,10 +15,62 @@
   },
   "elementId": "item44",
   "href": "https://everynoise.com/artistprofile.html?id=1WimZWJ79dwC7jNGCFyJs2",
-  "id": "1WimZWJ79dwC7jNGCFyJs2",
+  "spotifyId": "1WimZWJ79dwC7jNGCFyJs2",
+  "itunesId": null,
   "genres": [
-    "jambient",
-    "shibuyakei",
-    "japanesejazztronica"
+    {
+      "genreName": "j-ambient",
+      "positioning": {
+        "top": 16014,
+        "left": 441
+      },
+      "style": {
+        "color": "#5498b1",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d6700c89578179c6744d9a16f4e45f5a7aab1495",
+        "title": "e.g. Daisuke Miyatani \"Memories of Furniture\"",
+        "trackId": "4rMUYNfP8tZGSr9oojyhGA"
+      },
+      "elementId": "item1850",
+      "href": "https://everynoise.com/engenremap-jambient.html"
+    },
+    {
+      "genreName": "shibuya-kei",
+      "positioning": {
+        "top": 5314,
+        "left": 770
+      },
+      "style": {
+        "color": "#ae7f44",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b343bd2d2672b0612d43c00da07848965f2a9ffb",
+        "title": "e.g. Flipper's Guitar \"恋とマシンガン -Young,Alive,in Love-\"",
+        "trackId": "2fF0kALSrXVJj1H1jJM69G"
+      },
+      "elementId": "item2231",
+      "href": "https://everynoise.com/engenremap-shibuyakei.html"
+    },
+    {
+      "genreName": "japanese jazztronica",
+      "positioning": {
+        "top": 5760,
+        "left": 851
+      },
+      "style": {
+        "color": "#af836b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/aace2bbe937ab0f577497004155727ce0b41f227",
+        "title": "e.g. Jazztronik \"Hizuru - Jazztronik Remix\"",
+        "trackId": "12ycPl7hDIiidFQYvDJHpU"
+      },
+      "elementId": "item2759",
+      "href": "https://everynoise.com/engenremap-japanesejazztronica.html"
+    }
   ]
 }

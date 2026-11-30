@@ -15,9 +15,44 @@
   },
   "elementId": "item4",
   "href": "https://everynoise.com/artistprofile.html?id=1Lec4giQm6I1T4lO5u0FOh",
-  "id": "1Lec4giQm6I1T4lO5u0FOh",
+  "spotifyId": "1Lec4giQm6I1T4lO5u0FOh",
+  "itunesId": 338382571,
   "genres": [
-    "hungarianfolk",
-    "gyerekdalok"
+    {
+      "genreName": "hungarian folk",
+      "positioning": {
+        "top": 13945,
+        "left": 808
+      },
+      "style": {
+        "color": "#7a912e",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ba7b51e932a28d2b0ee2c893848207348946b8e2",
+        "title": "e.g. Sebő együttes \"Rejtelmek\"",
+        "trackId": "20biQM7R2fQmbn5t6NO6k9"
+      },
+      "elementId": "item3097",
+      "href": "https://everynoise.com/engenremap-hungarianfolk.html"
+    },
+    {
+      "genreName": "gyerekdalok",
+      "positioning": {
+        "top": 13565,
+        "left": 1000
+      },
+      "style": {
+        "color": "#659607",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/13da6a15d1a6873019fca4171421901e3ff4a97c",
+        "title": "e.g. Korpás Éva \"Ringató\"",
+        "trackId": "2jzCYTnG7df18wEtzNfjc0"
+      },
+      "elementId": "item3340",
+      "href": "https://everynoise.com/engenremap-gyerekdalok.html"
+    }
   ]
 }

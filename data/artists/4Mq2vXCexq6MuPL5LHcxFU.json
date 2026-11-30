@@ -15,9 +15,44 @@
   },
   "elementId": "item25",
   "href": "https://everynoise.com/artistprofile.html?id=4Mq2vXCexq6MuPL5LHcxFU",
-  "id": "4Mq2vXCexq6MuPL5LHcxFU",
+  "spotifyId": "4Mq2vXCexq6MuPL5LHcxFU",
+  "itunesId": null,
   "genres": [
-    "lowercase",
-    "taiwanexperimental"
+    {
+      "genreName": "lowercase",
+      "positioning": {
+        "top": 16774,
+        "left": 229
+      },
+      "style": {
+        "color": "#4b75b7",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a0e85b1841447cb8072694aefe1acad3b00012db",
+        "title": "e.g. Steve Roden \"On Recycled Paper\"",
+        "trackId": "7xE2Aj5NPCfUJhPd3K659o"
+      },
+      "elementId": "item5170",
+      "href": "https://everynoise.com/engenremap-lowercase.html"
+    },
+    {
+      "genreName": "taiwan experimental",
+      "positioning": {
+        "top": 12986,
+        "left": 537
+      },
+      "style": {
+        "color": "#857d84",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c01bf5ffe926a200e5940f381d8fa9b3c01b8bdd",
+        "title": "e.g. Mong Tong \"A Nambra\"",
+        "trackId": "5VVM5EX9i5rDvbyHHogoYb"
+      },
+      "elementId": "item5979",
+      "href": "https://everynoise.com/engenremap-taiwanexperimental.html"
+    }
   ]
 }

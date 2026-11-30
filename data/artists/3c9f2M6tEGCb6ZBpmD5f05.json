@@ -15,10 +15,62 @@
   },
   "elementId": "item170",
   "href": "https://everynoise.com/artistprofile.html?id=3c9f2M6tEGCb6ZBpmD5f05",
-  "id": "3c9f2M6tEGCb6ZBpmD5f05",
+  "spotifyId": "3c9f2M6tEGCb6ZBpmD5f05",
+  "itunesId": null,
   "genres": [
-    "brutaldeathmetal",
-    "slamdeathmetal",
-    "turkishdeathmetal"
+    {
+      "genreName": "brutal death metal",
+      "positioning": {
+        "top": 10379,
+        "left": 152
+      },
+      "style": {
+        "color": "#eb3986",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4b6ffe8f318788e02298ce9ab71e2b43885e461b",
+        "title": "e.g. Defeated Sanity \"Into The Soil\"",
+        "trackId": "4yT7izc5UroQbDBTvtV0A0"
+      },
+      "elementId": "item1396",
+      "href": "https://everynoise.com/engenremap-brutaldeathmetal.html"
+    },
+    {
+      "genreName": "slam death metal",
+      "positioning": {
+        "top": 9291,
+        "left": 187
+      },
+      "style": {
+        "color": "#e741b5",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c7e28123086215b47180a2becb0f3890ccaa04d0",
+        "title": "e.g. Guttural Corpora Cavernosa \"See You in Disneyland\"",
+        "trackId": "5AzfwGNzOrQhfM1xOntRDY"
+      },
+      "elementId": "item3619",
+      "href": "https://everynoise.com/engenremap-slamdeathmetal.html"
+    },
+    {
+      "genreName": "turkish death metal",
+      "positioning": {
+        "top": 8049,
+        "left": 156
+      },
+      "style": {
+        "color": "#e54090",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9aaf3aeed195d14b10cee66a0df2aca7f83d0662",
+        "title": "e.g. Suicide \"Suicide Pact\"",
+        "trackId": "1Sf7mhlGtZTZBS44bRs8KE"
+      },
+      "elementId": "item5317",
+      "href": "https://everynoise.com/engenremap-turkishdeathmetal.html"
+    }
   ]
 }

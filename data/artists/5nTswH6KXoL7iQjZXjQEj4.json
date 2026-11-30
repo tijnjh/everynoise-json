@@ -15,9 +15,44 @@
   },
   "elementId": "item16",
   "href": "https://everynoise.com/artistprofile.html?id=5nTswH6KXoL7iQjZXjQEj4",
-  "id": "5nTswH6KXoL7iQjZXjQEj4",
+  "spotifyId": "5nTswH6KXoL7iQjZXjQEj4",
+  "itunesId": null,
   "genres": [
-    "turkishclassical",
-    "duduk"
+    {
+      "genreName": "turkish classical",
+      "positioning": {
+        "top": 19901,
+        "left": 447
+      },
+      "style": {
+        "color": "#49a472",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1a6e0ee8a75497b5b94358f71f4fec59dfc40ef1",
+        "title": "e.g. Ihsan Özgen \"Hicazkar Peşrevi\"",
+        "trackId": "4wMMqnw9FAJRIgWSIK1iYP"
+      },
+      "elementId": "item4723",
+      "href": "https://everynoise.com/engenremap-turkishclassical.html"
+    },
+    {
+      "genreName": "duduk",
+      "positioning": {
+        "top": 16628,
+        "left": 390
+      },
+      "style": {
+        "color": "#5da8a9",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8ff1b84d6035ad6e09959756d8d45bde93a4208d",
+        "title": "e.g. Armen Stepanyan \"The death of brave son\"",
+        "trackId": "0YQDbphrG3GDxgRaOI7iyz"
+      },
+      "elementId": "item4979",
+      "href": "https://everynoise.com/engenremap-duduk.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item25",
   "href": "https://everynoise.com/artistprofile.html?id=6hLIT4e0yUtIa8DXwst4mi",
-  "id": "6hLIT4e0yUtIa8DXwst4mi",
+  "spotifyId": "6hLIT4e0yUtIa8DXwst4mi",
+  "itunesId": null,
   "genres": [
-    "icelandicindie",
-    "icelandicpop"
+    {
+      "genreName": "icelandic indie",
+      "positioning": {
+        "top": 12961,
+        "left": 526
+      },
+      "style": {
+        "color": "#749441",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/be22c3325fdb00150d272bd704058bd592298bfc",
+        "title": "e.g. Valdimar \"Yfir Borgina\"",
+        "trackId": "1iEDX7UhOWvuVq0idnZwdi"
+      },
+      "elementId": "item1222",
+      "href": "https://everynoise.com/engenremap-icelandicindie.html"
+    },
+    {
+      "genreName": "icelandic pop",
+      "positioning": {
+        "top": 10031,
+        "left": 683
+      },
+      "style": {
+        "color": "#868d19",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ea5d67e01cd2faa3da19ba7867da699d4a5900c4",
+        "title": "e.g. Friðrik Dór \"Í síðasta skipti\"",
+        "trackId": "0s6wluanO3gDy0IU5wyQYW"
+      },
+      "elementId": "item1391",
+      "href": "https://everynoise.com/engenremap-icelandicpop.html"
+    }
   ]
 }

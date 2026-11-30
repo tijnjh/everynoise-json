@@ -15,10 +15,62 @@
   },
   "elementId": "item43",
   "href": "https://everynoise.com/artistprofile.html?id=17vIaBTHJOVxnU4v7t1DiY",
-  "id": "17vIaBTHJOVxnU4v7t1DiY",
+  "spotifyId": "17vIaBTHJOVxnU4v7t1DiY",
+  "itunesId": null,
   "genres": [
-    "merseybeat",
-    "bubblegumpop",
-    "classicgaragerock"
+    {
+      "genreName": "merseybeat",
+      "positioning": {
+        "top": 14847,
+        "left": 636
+      },
+      "style": {
+        "color": "#82840a",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e866ac247960d2e75abc4d644371f4c7ede6e229",
+        "title": "e.g. The Merseybeats \"I Think Of You\"",
+        "trackId": "65hu3hRDEi7kNWa9hDZJjY"
+      },
+      "elementId": "item284",
+      "href": "https://everynoise.com/engenremap-merseybeat.html"
+    },
+    {
+      "genreName": "bubblegum pop",
+      "positioning": {
+        "top": 14352,
+        "left": 659
+      },
+      "style": {
+        "color": "#838409",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0eb5fcb87ea56e0335c4ccec63d2e4a01dd80b8a",
+        "title": "e.g. The Archies \"Sugar Sugar\"",
+        "trackId": "6MTd61g9zq6CB1FnJydjEb"
+      },
+      "elementId": "item598",
+      "href": "https://everynoise.com/engenremap-bubblegumpop.html"
+    },
+    {
+      "genreName": "classic garage rock",
+      "positioning": {
+        "top": 12413,
+        "left": 633
+      },
+      "style": {
+        "color": "#9a7716",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ace410a43c898c3a925b1bb33dd421adb870c7a6",
+        "title": "e.g. The Standells \"Dirty Water\"",
+        "trackId": "3NINDFPIYnyT26cWWRomOQ"
+      },
+      "elementId": "item1619",
+      "href": "https://everynoise.com/engenremap-classicgaragerock.html"
+    }
   ]
 }

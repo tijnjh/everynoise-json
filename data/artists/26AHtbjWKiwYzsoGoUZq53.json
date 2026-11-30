@@ -15,9 +15,44 @@
   },
   "elementId": "item5",
   "href": "https://everynoise.com/artistprofile.html?id=26AHtbjWKiwYzsoGoUZq53",
-  "id": "26AHtbjWKiwYzsoGoUZq53",
+  "spotifyId": "26AHtbjWKiwYzsoGoUZq53",
+  "itunesId": 466047278,
   "genres": [
-    "viralpop",
-    "acappella"
+    {
+      "genreName": "viral pop",
+      "positioning": {
+        "top": 10233,
+        "left": 765
+      },
+      "style": {
+        "color": "#849506",
+        "fontSize": "111%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/514581d4aa2483fc1ad89a46417418893aa387f1",
+        "title": "e.g. Sam Tsui \"Easy On Me - Piano Acoustic\"",
+        "trackId": "2obimSIFiANEV0k8LMX1GQ"
+      },
+      "elementId": "item111",
+      "href": "https://everynoise.com/engenremap-viralpop.html"
+    },
+    {
+      "genreName": "a cappella",
+      "positioning": {
+        "top": 13675,
+        "left": 609
+      },
+      "style": {
+        "color": "#769107",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/53ef0ab7280285de101be48bd7a0394bfea17707",
+        "title": "e.g. Tufts Beelzebubs \"Hey Juliet\"",
+        "trackId": "5sCrcqn74sRGARWDwI4llo"
+      },
+      "elementId": "item1027",
+      "href": "https://everynoise.com/engenremap-acappella.html"
+    }
   ]
 }

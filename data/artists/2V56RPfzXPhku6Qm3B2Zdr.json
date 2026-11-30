@@ -15,10 +15,62 @@
   },
   "elementId": "item37",
   "href": "https://everynoise.com/artistprofile.html?id=2V56RPfzXPhku6Qm3B2Zdr",
-  "id": "2V56RPfzXPhku6Qm3B2Zdr",
+  "spotifyId": "2V56RPfzXPhku6Qm3B2Zdr",
+  "itunesId": null,
   "genres": [
-    "czechrock",
-    "czechmetal",
-    "powerthrash"
+    {
+      "genreName": "czech rock",
+      "positioning": {
+        "top": 9856,
+        "left": 573
+      },
+      "style": {
+        "color": "#aa7a10",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7125724b4d260322a87993956f0f55e3efd25e8c",
+        "title": "e.g. Vitacit \"Dragon\"",
+        "trackId": "4Q9JQC7KZl1UIwIu8msEaf"
+      },
+      "elementId": "item1026",
+      "href": "https://everynoise.com/engenremap-czechrock.html"
+    },
+    {
+      "genreName": "czech metal",
+      "positioning": {
+        "top": 6382,
+        "left": 264
+      },
+      "style": {
+        "color": "#de593b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/083e6e0b45183415514dbcca2ddf7e9ce99a5fa6",
+        "title": "e.g. Debustrol \"Svět co zatočí s tebou\"",
+        "trackId": "3HrmIAy8BSK0SZ7QrcXZeg"
+      },
+      "elementId": "item3431",
+      "href": "https://everynoise.com/engenremap-czechmetal.html"
+    },
+    {
+      "genreName": "power thrash",
+      "positioning": {
+        "top": 7003,
+        "left": 247
+      },
+      "style": {
+        "color": "#e25037",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/10729f495ee0101e8c381cf55d30508ef02c1845",
+        "title": "e.g. Iced Earth \"Watching over Me - Remixed & Remastered\"",
+        "trackId": "07thLbY0eGli2xWWIPdrN2"
+      },
+      "elementId": "item4070",
+      "href": "https://everynoise.com/engenremap-powerthrash.html"
+    }
   ]
 }

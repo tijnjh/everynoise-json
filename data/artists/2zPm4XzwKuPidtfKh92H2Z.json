@@ -15,10 +15,62 @@
   },
   "elementId": "item23",
   "href": "https://everynoise.com/artistprofile.html?id=2zPm4XzwKuPidtfKh92H2Z",
-  "id": "2zPm4XzwKuPidtfKh92H2Z",
+  "spotifyId": "2zPm4XzwKuPidtfKh92H2Z",
+  "itunesId": 1277232257,
   "genres": [
-    "irishrock",
-    "irishneotraditional",
-    "uilleannpipes"
+    {
+      "genreName": "irish rock",
+      "positioning": {
+        "top": 10337,
+        "left": 449
+      },
+      "style": {
+        "color": "#9b841a",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c544ab744cbf6ac2d9bde244e45b224072620b8c",
+        "title": "e.g. Bell X1 \"The Great Defector\"",
+        "trackId": "5r1y7XYDcTtDLJHzFgODOu"
+      },
+      "elementId": "item370",
+      "href": "https://everynoise.com/engenremap-irishrock.html"
+    },
+    {
+      "genreName": "irish neo-traditional",
+      "positioning": {
+        "top": 15605,
+        "left": 515
+      },
+      "style": {
+        "color": "#6fa133",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8ad55243f9e4abf6ef40d7574338aa7b8e42c86a",
+        "title": "e.g. Téada \"Ríl Liatroma / The Green Cockade / The Mourne Mountains\"",
+        "trackId": "30vvDys9XzFytCWmQw2kO1"
+      },
+      "elementId": "item3538",
+      "href": "https://everynoise.com/engenremap-irishneotraditional.html"
+    },
+    {
+      "genreName": "uilleann pipes",
+      "positioning": {
+        "top": 17061,
+        "left": 327
+      },
+      "style": {
+        "color": "#57a669",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/67433903b8229c41e494b879b42437b7311336e6",
+        "title": "e.g. Paddy Keenan \"Jutland\"",
+        "trackId": "5YZ0A6DLBMPijQDR7Am9h5"
+      },
+      "elementId": "item4408",
+      "href": "https://everynoise.com/engenremap-uilleannpipes.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item91",
   "href": "https://everynoise.com/artistprofile.html?id=27WDr8Ky1j0LtgY82Ttk5S",
-  "id": "27WDr8Ky1j0LtgY82Ttk5S",
+  "spotifyId": "27WDr8Ky1j0LtgY82Ttk5S",
+  "itunesId": null,
   "genres": [
-    "cantopop",
-    "chineseaudiophile"
+    {
+      "genreName": "cantopop",
+      "positioning": {
+        "top": 10425,
+        "left": 615
+      },
+      "style": {
+        "color": "#898e05",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1c9c0d009717ab8de9cf97e92ff0b62cc9e0254c",
+        "title": "e.g. Vincy Chan \"感應\"",
+        "trackId": "5JHcpKOc9zpZTWlpdaZKvo"
+      },
+      "elementId": "item495",
+      "href": "https://everynoise.com/engenremap-cantopop.html"
+    },
+    {
+      "genreName": "chinese audiophile",
+      "positioning": {
+        "top": 14712,
+        "left": 581
+      },
+      "style": {
+        "color": "#5aa306",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b2a523a925d78ba0b2c56f88b298f512a8b2e32a",
+        "title": "e.g. Chen Guo \"A Love Story of a Genius and an Idiot\"",
+        "trackId": "1DZjIldEV1sr5vKJ796OMs"
+      },
+      "elementId": "item3506",
+      "href": "https://everynoise.com/engenremap-chineseaudiophile.html"
+    }
   ]
 }

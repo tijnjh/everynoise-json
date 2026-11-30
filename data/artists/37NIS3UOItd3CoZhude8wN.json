@@ -15,9 +15,44 @@
   },
   "elementId": "item107",
   "href": "https://everynoise.com/artistprofile.html?id=37NIS3UOItd3CoZhude8wN",
-  "id": "37NIS3UOItd3CoZhude8wN",
+  "spotifyId": "37NIS3UOItd3CoZhude8wN",
+  "itunesId": null,
   "genres": [
-    "hungarianpop",
-    "classichungarianrock"
+    {
+      "genreName": "hungarian pop",
+      "positioning": {
+        "top": 5906,
+        "left": 858
+      },
+      "style": {
+        "color": "#b47f0c",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3f0d89c56f1a6d4359e11ed9b0b1356c05978375",
+        "title": "e.g. Dér Heni \"Ég Veled\"",
+        "trackId": "0LFvSXQYM0Z2anlD3iqJ8x"
+      },
+      "elementId": "item798",
+      "href": "https://everynoise.com/engenremap-hungarianpop.html"
+    },
+    {
+      "genreName": "classic hungarian rock",
+      "positioning": {
+        "top": 10982,
+        "left": 506
+      },
+      "style": {
+        "color": "#a77716",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/749684a002f9c26a61ddca6a8d6b8de8d9c15d1b",
+        "title": "e.g. V'Moto Rock \"Tűzvarázsló\"",
+        "trackId": "3VUNCsPqA7k24BCU9VL1ga"
+      },
+      "elementId": "item3425",
+      "href": "https://everynoise.com/engenremap-classichungarianrock.html"
+    }
   ]
 }

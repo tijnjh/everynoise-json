@@ -15,9 +15,44 @@
   },
   "elementId": "item131",
   "href": "https://everynoise.com/artistprofile.html?id=0nSstpr48Xb3fVs5AZHOLN",
-  "id": "0nSstpr48Xb3fVs5AZHOLN",
+  "spotifyId": "0nSstpr48Xb3fVs5AZHOLN",
+  "itunesId": null,
   "genres": [
-    "canadiansingersongwriter",
-    "canadianindigenousmusic"
+    {
+      "genreName": "canadian singer-songwriter",
+      "positioning": {
+        "top": 13750,
+        "left": 599
+      },
+      "style": {
+        "color": "#7a910f",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bd186b39fb5d9d15960c09962e6e00b20afd53f5",
+        "title": "e.g. Sarah Harmer \"Basement Apt.\"",
+        "trackId": "4l2ZwGfd6ugIZViw7dtV8K"
+      },
+      "elementId": "item473",
+      "href": "https://everynoise.com/engenremap-canadiansingersongwriter.html"
+    },
+    {
+      "genreName": "canadian indigenous music",
+      "positioning": {
+        "top": 10475,
+        "left": 724
+      },
+      "style": {
+        "color": "#808e28",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4ff94bb4a05bded491ae3602f744aa31fb10b945",
+        "title": "e.g. Quantum Tangle \"Tiny Hands\"",
+        "trackId": "2vDTHG3N9deeRmlImoCvIB"
+      },
+      "elementId": "item3314",
+      "href": "https://everynoise.com/engenremap-canadianindigenousmusic.html"
+    }
   ]
 }

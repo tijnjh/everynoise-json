@@ -15,9 +15,44 @@
   },
   "elementId": "item166",
   "href": "https://everynoise.com/artistprofile.html?id=5ex0EevtawD37swNbgvjQ6",
-  "id": "5ex0EevtawD37swNbgvjQ6",
+  "spotifyId": "5ex0EevtawD37swNbgvjQ6",
+  "itunesId": null,
   "genres": [
-    "metal",
-    "melodicmetalcore"
+    {
+      "genreName": "metal",
+      "positioning": {
+        "top": 8923,
+        "left": 214
+      },
+      "style": {
+        "color": "#dc4e3c",
+        "fontSize": "112%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2121bedf135b44a9f49cce6f4c8b003959c16826",
+        "title": "e.g. King Diamond \"Abigail - Reissue\"",
+        "trackId": "27jgTMFbx4HZhwVVpK0tOC"
+      },
+      "elementId": "item99",
+      "href": "https://everynoise.com/engenremap-metal.html"
+    },
+    {
+      "genreName": "melodic metalcore",
+      "positioning": {
+        "top": 5715,
+        "left": 201
+      },
+      "style": {
+        "color": "#e94c2f",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/819ad3103bc07695733e8148d15a569a08041464",
+        "title": "e.g. Unearth \"My Will Be Done\"",
+        "trackId": "76u2aab2a33Ohs7dOKoUOa"
+      },
+      "elementId": "item208",
+      "href": "https://everynoise.com/engenremap-melodicmetalcore.html"
+    }
   ]
 }

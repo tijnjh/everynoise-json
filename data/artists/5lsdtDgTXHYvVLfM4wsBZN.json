@@ -15,9 +15,44 @@
   },
   "elementId": "item23",
   "href": "https://everynoise.com/artistprofile.html?id=5lsdtDgTXHYvVLfM4wsBZN",
-  "id": "5lsdtDgTXHYvVLfM4wsBZN",
+  "spotifyId": "5lsdtDgTXHYvVLfM4wsBZN",
+  "itunesId": 256533998,
   "genres": [
-    "gregoriandance",
-    "tribute"
+    {
+      "genreName": "gregorian dance",
+      "positioning": {
+        "top": 6604,
+        "left": 460
+      },
+      "style": {
+        "color": "#929063",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8d0f01fd6d9a32c44b652d883086bc7ac6cc08eb",
+        "title": "e.g. Gregorian Choir \"Feel\"",
+        "trackId": "4KS994u9G7pJxRANm38QUW"
+      },
+      "elementId": "item1773",
+      "href": "https://everynoise.com/engenremap-gregoriandance.html"
+    },
+    {
+      "genreName": "tribute",
+      "positioning": {
+        "top": 9106,
+        "left": 721
+      },
+      "style": {
+        "color": "#7f9870",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/699ce77f0553a4a5d4a27b7ed0f14d1319ee26a6",
+        "title": "e.g. The Beatles Revival Band \"And I Love Her - live\"",
+        "trackId": "5uMfIhhgl9zhB8ca1VjRAg"
+      },
+      "elementId": "item4633",
+      "href": "https://everynoise.com/engenremap-tribute.html"
+    }
   ]
 }

@@ -15,10 +15,62 @@
   },
   "elementId": "item124",
   "href": "https://everynoise.com/artistprofile.html?id=3KtTHCjZygtJHbR1yI2ugS",
-  "id": "3KtTHCjZygtJHbR1yI2ugS",
+  "spotifyId": "3KtTHCjZygtJHbR1yI2ugS",
+  "itunesId": 98529455,
   "genres": [
-    "ranchera",
-    "mariachi",
-    "mariachicristiano"
+    {
+      "genreName": "ranchera",
+      "positioning": {
+        "top": 14637,
+        "left": 834
+      },
+      "style": {
+        "color": "#769507",
+        "fontSize": "115%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c854bfb4703a1edc834234811c4d89119b6ae116",
+        "title": "e.g. Lucha Villa \"No Discutamos\"",
+        "trackId": "1kEWmwBPNkG1LtMb1H0xtZ"
+      },
+      "elementId": "item60",
+      "href": "https://everynoise.com/engenremap-ranchera.html"
+    },
+    {
+      "genreName": "mariachi",
+      "positioning": {
+        "top": 15208,
+        "left": 765
+      },
+      "style": {
+        "color": "#6b992a",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4a82ad861eef70378068813c7ac9e6ac6f9eb935",
+        "title": "e.g. Mariachi Juvenil Tecalitlan \"El Sinaloense\"",
+        "trackId": "1mJfI3URp5PhC2jCH14lz7"
+      },
+      "elementId": "item202",
+      "href": "https://everynoise.com/engenremap-mariachi.html"
+    },
+    {
+      "genreName": "mariachi cristiano",
+      "positioning": {
+        "top": 12153,
+        "left": 763
+      },
+      "style": {
+        "color": "#7c991e",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2f0909956d66796aaa4f9a93d525d6715063a695",
+        "title": "e.g. Geovanna Leal \"La Chica Que Se Fue\"",
+        "trackId": "1YPUBwFt8mTynKysDmOebT"
+      },
+      "elementId": "item1337",
+      "href": "https://everynoise.com/engenremap-mariachicristiano.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item108",
   "href": "https://everynoise.com/artistprofile.html?id=1vuOQqxQ5DDExlOwiBecS6",
-  "id": "1vuOQqxQ5DDExlOwiBecS6",
+  "spotifyId": "1vuOQqxQ5DDExlOwiBecS6",
+  "itunesId": null,
   "genres": [
-    "jazztrombone",
-    "jazzbrass"
+    {
+      "genreName": "jazz trombone",
+      "positioning": {
+        "top": 19428,
+        "left": 858
+      },
+      "style": {
+        "color": "#568470",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/685ddc9feeb44ba686a56e8293dd4851368ff39b",
+        "title": "e.g. Frank Rosolino \"Autumn Leaves\"",
+        "trackId": "2Es56C4pQg3pDyVoh6Ujkq"
+      },
+      "elementId": "item2708",
+      "href": "https://everynoise.com/engenremap-jazztrombone.html"
+    },
+    {
+      "genreName": "jazz brass",
+      "positioning": {
+        "top": 18832,
+        "left": 834
+      },
+      "style": {
+        "color": "#509777",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5c579bea642ddd01cf571898eb1fa9a07ec8f7b9",
+        "title": "e.g. Carl Fontana \"Polka Dots And Moonbeams\"",
+        "trackId": "7L2v8jSM3koAG0hTfZDPiU"
+      },
+      "elementId": "item3922",
+      "href": "https://everynoise.com/engenremap-jazzbrass.html"
+    }
   ]
 }

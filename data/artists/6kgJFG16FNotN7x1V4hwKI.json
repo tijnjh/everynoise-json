@@ -15,9 +15,44 @@
   },
   "elementId": "item97",
   "href": "https://everynoise.com/artistprofile.html?id=6kgJFG16FNotN7x1V4hwKI",
-  "id": "6kgJFG16FNotN7x1V4hwKI",
+  "spotifyId": "6kgJFG16FNotN7x1V4hwKI",
+  "itunesId": null,
   "genres": [
-    "workoutproduct",
-    "militarycadence"
+    {
+      "genreName": "workout product",
+      "positioning": {
+        "top": 914,
+        "left": 1223
+      },
+      "style": {
+        "color": "#b49086",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7f8b09bd51bf4949d29ab82ac574964fbcae951d",
+        "title": "e.g. Kate Project \"Fame - 140 BPM\"",
+        "trackId": "2GDhyuX6Dv0LPU7Hs86Y3e"
+      },
+      "elementId": "item2169",
+      "href": "https://everynoise.com/engenremap-workoutproduct.html"
+    },
+    {
+      "genreName": "military cadence",
+      "positioning": {
+        "top": 2513,
+        "left": 1457
+      },
+      "style": {
+        "color": "#8695ac",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/551fe4fd2b5aa677cd008e4b363f68f2860f48ac",
+        "title": "e.g. The U.S. Army Airborne \"Here We Go\"",
+        "trackId": "3hvhMhSpMt1qHIgtVVEkOk"
+      },
+      "elementId": "item4566",
+      "href": "https://everynoise.com/engenremap-militarycadence.html"
+    }
   ]
 }

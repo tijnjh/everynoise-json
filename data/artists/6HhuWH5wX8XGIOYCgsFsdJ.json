@@ -15,9 +15,44 @@
   },
   "elementId": "item34",
   "href": "https://everynoise.com/artistprofile.html?id=6HhuWH5wX8XGIOYCgsFsdJ",
-  "id": "6HhuWH5wX8XGIOYCgsFsdJ",
+  "spotifyId": "6HhuWH5wX8XGIOYCgsFsdJ",
+  "itunesId": null,
   "genres": [
-    "womensmusic",
-    "transpop"
+    {
+      "genreName": "women's music",
+      "positioning": {
+        "top": 14478,
+        "left": 802
+      },
+      "style": {
+        "color": "#669507",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c163660874d25898b21f123b880a6314232c96d9",
+        "title": "e.g. Catie Curtis \"Patience\"",
+        "trackId": "3uE5hOz6EHFu6SkrpMVfSY"
+      },
+      "elementId": "item1021",
+      "href": "https://everynoise.com/engenremap-womensmusic.html"
+    },
+    {
+      "genreName": "transpop",
+      "positioning": {
+        "top": 8187,
+        "left": 713
+      },
+      "style": {
+        "color": "#9b8a24",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/55e835276522183b10e48bb17733e5fe33a9f66a",
+        "title": "e.g. Ah-Mer-Ah-Su \"Heartbeats - Radio Version\"",
+        "trackId": "3xWbWX5XpSUgFXelefhpoQ"
+      },
+      "elementId": "item1407",
+      "href": "https://everynoise.com/engenremap-transpop.html"
+    }
   ]
 }

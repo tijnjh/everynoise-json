@@ -15,9 +15,44 @@
   },
   "elementId": "item4",
   "href": "https://everynoise.com/artistprofile.html?id=4us4jlCknYAd9OSkLSu82e",
-  "id": "4us4jlCknYAd9OSkLSu82e",
+  "spotifyId": "4us4jlCknYAd9OSkLSu82e",
+  "itunesId": 215543306,
   "genres": [
-    "rockalternativoespanol",
-    "euskalrock"
+    {
+      "genreName": "rock alternativo espanol",
+      "positioning": {
+        "top": 6026,
+        "left": 348
+      },
+      "style": {
+        "color": "#c5711b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/35df9b4b336f80faefcc4697c9afcd9da3546f2e",
+        "title": "e.g. Viva Suecia \"El Bien\"",
+        "trackId": "6IuZFiKCeyQINqL0Id3xF2"
+      },
+      "elementId": "item1968",
+      "href": "https://everynoise.com/engenremap-rockalternativoespanol.html"
+    },
+    {
+      "genreName": "euskal rock",
+      "positioning": {
+        "top": 8346,
+        "left": 512
+      },
+      "style": {
+        "color": "#b37913",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b7a56a3f4594f5e301771a160eb17f1e3cb1e80f",
+        "title": "e.g. EH Sukarra \"Aspaldiko loreak\"",
+        "trackId": "4eOmK9BReSB6edyjWvasPS"
+      },
+      "elementId": "item2145",
+      "href": "https://everynoise.com/engenremap-euskalrock.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item145",
   "href": "https://everynoise.com/artistprofile.html?id=43J6c67BjlcVv0jEJAjUwR",
-  "id": "43J6c67BjlcVv0jEJAjUwR",
+  "spotifyId": "43J6c67BjlcVv0jEJAjUwR",
+  "itunesId": null,
   "genres": [
-    "backgroundjazz",
-    "polishjazz"
+    {
+      "genreName": "background jazz",
+      "positioning": {
+        "top": 14921,
+        "left": 883
+      },
+      "style": {
+        "color": "#38aa9a",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/029c8117d0fa3988a33fa4b2a9bc2b7a624402d4",
+        "title": "e.g. The Late Nighters \"Madison\"",
+        "trackId": "4XJwaQOwqrfkiXkAuxZSNd"
+      },
+      "elementId": "item662",
+      "href": "https://everynoise.com/engenremap-backgroundjazz.html"
+    },
+    {
+      "genreName": "polish jazz",
+      "positioning": {
+        "top": 16891,
+        "left": 793
+      },
+      "style": {
+        "color": "#4e9b7f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c4d579f428b11dd861a4649e3644344749d3ad01",
+        "title": "e.g. Zbigniew Namysłowski \"Very Sad Bossa Nova\"",
+        "trackId": "0gqOoIXUXqgR4k9PjN8ZYs"
+      },
+      "elementId": "item3480",
+      "href": "https://everynoise.com/engenremap-polishjazz.html"
+    }
   ]
 }

@@ -15,10 +15,62 @@
   },
   "elementId": "item45",
   "href": "https://everynoise.com/artistprofile.html?id=5eups3T6fqZ9eYYczoheVo",
-  "id": "5eups3T6fqZ9eYYczoheVo",
+  "spotifyId": "5eups3T6fqZ9eYYczoheVo",
+  "itunesId": null,
   "genres": [
-    "cosmicdeathmetal",
-    "voidgrind",
-    "blackdeath"
+    {
+      "genreName": "cosmic death metal",
+      "positioning": {
+        "top": 10502,
+        "left": 138
+      },
+      "style": {
+        "color": "#e63fab",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4baecc798801c14dee061b04111bfd164c903824",
+        "title": "e.g. Cosmic Putrefaction \"The Acrimonious Darkness\"",
+        "trackId": "2Vam79C7arxbwrpwKMqXh5"
+      },
+      "elementId": "item3750",
+      "href": "https://everynoise.com/engenremap-cosmicdeathmetal.html"
+    },
+    {
+      "genreName": "voidgrind",
+      "positioning": {
+        "top": 11806,
+        "left": 43
+      },
+      "style": {
+        "color": "#da38b6",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1c48ea6c8ea51bc44016eb565e84fa6598f1847d",
+        "title": "e.g. Ascended Dead \"Ungodly Death\"",
+        "trackId": "7oUcsrWy1jVdM6idg67ovX"
+      },
+      "elementId": "item4343",
+      "href": "https://everynoise.com/engenremap-voidgrind.html"
+    },
+    {
+      "genreName": "black death",
+      "positioning": {
+        "top": 11748,
+        "left": 87
+      },
+      "style": {
+        "color": "#dc3587",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/23f03e8f4f148ee74448770e24335b3b1d21dd45",
+        "title": "e.g. Diocletian \"Wretched Sons\"",
+        "trackId": "1rbPdy3TmvQYHEtqZKDGHZ"
+      },
+      "elementId": "item4651",
+      "href": "https://everynoise.com/engenremap-blackdeath.html"
+    }
   ]
 }

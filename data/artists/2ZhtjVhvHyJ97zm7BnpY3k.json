@@ -15,9 +15,44 @@
   },
   "elementId": "item28",
   "href": "https://everynoise.com/artistprofile.html?id=2ZhtjVhvHyJ97zm7BnpY3k",
-  "id": "2ZhtjVhvHyJ97zm7BnpY3k",
+  "spotifyId": "2ZhtjVhvHyJ97zm7BnpY3k",
+  "itunesId": null,
   "genres": [
-    "classicpolishpop",
-    "polishsynthpop"
+    {
+      "genreName": "classic polish pop",
+      "positioning": {
+        "top": 15225,
+        "left": 741
+      },
+      "style": {
+        "color": "#718e07",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a9726889a2ff87b640b0d70fbea1a0df858fcbdd",
+        "title": "e.g. Zbigniew Zamachowski \"Kobiety jak te kwiaty\"",
+        "trackId": "0EUxk35x2a4KhZj9OE9uMC"
+      },
+      "elementId": "item1855",
+      "href": "https://everynoise.com/engenremap-classicpolishpop.html"
+    },
+    {
+      "genreName": "polish synthpop",
+      "positioning": {
+        "top": 5696,
+        "left": 593
+      },
+      "style": {
+        "color": "#a18839",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9a6fa5fce0b0d130631872f05c0ae159fd0fc99f",
+        "title": "e.g. Niemoc \"Wyspy Chłodne\"",
+        "trackId": "1VhyJaKgs5u00awh4gdN0j"
+      },
+      "elementId": "item3670",
+      "href": "https://everynoise.com/engenremap-polishsynthpop.html"
+    }
   ]
 }

@@ -15,10 +15,62 @@
   },
   "elementId": "item4",
   "href": "https://everynoise.com/artistprofile.html?id=2j00CVYTPx6q9ANbmB2keb",
-  "id": "2j00CVYTPx6q9ANbmB2keb",
+  "spotifyId": "2j00CVYTPx6q9ANbmB2keb",
+  "itunesId": null,
   "genres": [
-    "japanesevtuber",
-    "kawaiifuturebass",
-    "denpakei"
+    {
+      "genreName": "japanese vtuber",
+      "positioning": {
+        "top": 3536,
+        "left": 599
+      },
+      "style": {
+        "color": "#c47732",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c2e18a1537073aaea1905a195a51f15d95efd61c",
+        "title": "e.g. ロボ子さん \"リルビ\"",
+        "trackId": "0VbwrY9KRHelfekJXRRb2E"
+      },
+      "elementId": "item1398",
+      "href": "https://everynoise.com/engenremap-japanesevtuber.html"
+    },
+    {
+      "genreName": "kawaii future bass",
+      "positioning": {
+        "top": 2805,
+        "left": 705
+      },
+      "style": {
+        "color": "#cb7d52",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0a44cc45188ec2f66a779b1f2f95b7d48241198a",
+        "title": "e.g. KOTONOHOUSE \"センチメンタリズム - feat. 芹澤 優\"",
+        "trackId": "7BIFJ3tHxrU28sBICphJQY"
+      },
+      "elementId": "item1989",
+      "href": "https://everynoise.com/engenremap-kawaiifuturebass.html"
+    },
+    {
+      "genreName": "denpa-kei",
+      "positioning": {
+        "top": 2776,
+        "left": 526
+      },
+      "style": {
+        "color": "#dc6b36",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/96d4bed0bd8ed5d4f6d3950cdb800a8d397b2a78",
+        "title": "e.g. Nanahira \"Can I friend you on Bassbook? lol\"",
+        "trackId": "5wEy787VwmAnA7GGhEzjHR"
+      },
+      "elementId": "item2232",
+      "href": "https://everynoise.com/engenremap-denpakei.html"
+    }
   ]
 }

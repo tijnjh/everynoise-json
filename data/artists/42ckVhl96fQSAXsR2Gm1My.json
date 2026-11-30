@@ -15,10 +15,62 @@
   },
   "elementId": "item79",
   "href": "https://everynoise.com/artistprofile.html?id=42ckVhl96fQSAXsR2Gm1My",
-  "id": "42ckVhl96fQSAXsR2Gm1My",
+  "spotifyId": "42ckVhl96fQSAXsR2Gm1My",
+  "itunesId": null,
   "genres": [
-    "bebop",
-    "souljazz",
-    "hardbop"
+    {
+      "genreName": "bebop",
+      "positioning": {
+        "top": 19354,
+        "left": 913
+      },
+      "style": {
+        "color": "#56916e",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/95fe62bfdccd3758f4ec3bb790d55c25bd3db9e9",
+        "title": "e.g. Clifford Brown \"Joy Spring\"",
+        "trackId": "2oMaXY0yiWhAEWD7SutXh2"
+      },
+      "elementId": "item612",
+      "href": "https://everynoise.com/engenremap-bebop.html"
+    },
+    {
+      "genreName": "soul jazz",
+      "positioning": {
+        "top": 17809,
+        "left": 843
+      },
+      "style": {
+        "color": "#628f4e",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/51fd0dd0c17e352d7f8a6f6c4da689525b5ad415",
+        "title": "e.g. Big John Patton \"Let 'Em Roll\"",
+        "trackId": "1f2hIPiAT870zgTAr7o1Jp"
+      },
+      "elementId": "item912",
+      "href": "https://everynoise.com/engenremap-souljazz.html"
+    },
+    {
+      "genreName": "hard bop",
+      "positioning": {
+        "top": 18773,
+        "left": 854
+      },
+      "style": {
+        "color": "#5c9154",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7f4c4fb5810d2bf0e5d7a58fb9b8bf0bb5ceb27e",
+        "title": "e.g. Johnny Griffin \"Lover Man - Remastered 2006/Rudy Van Gelder Edition\"",
+        "trackId": "5PfcpDnzz8VdUoziFWnhrU"
+      },
+      "elementId": "item1090",
+      "href": "https://everynoise.com/engenremap-hardbop.html"
+    }
   ]
 }

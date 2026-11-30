@@ -15,9 +15,44 @@
   },
   "elementId": "item268",
   "href": "https://everynoise.com/artistprofile.html?id=4pWmLxYkoUHNmsm1KGzS0d",
-  "id": "4pWmLxYkoUHNmsm1KGzS0d",
+  "spotifyId": "4pWmLxYkoUHNmsm1KGzS0d",
+  "itunesId": 354000646,
   "genres": [
-    "mexicanrock",
-    "trashrock"
+    {
+      "genreName": "mexican rock",
+      "positioning": {
+        "top": 5348,
+        "left": 636
+      },
+      "style": {
+        "color": "#b97d1c",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e45755421e33849a741dce2469f7e5817d8c682c",
+        "title": "e.g. Tijuana No! \"Pobre De Ti\"",
+        "trackId": "0j14D2Jp4i9zg9KKm9aSBk"
+      },
+      "elementId": "item185",
+      "href": "https://everynoise.com/engenremap-mexicanrock.html"
+    },
+    {
+      "genreName": "trash rock",
+      "positioning": {
+        "top": 9688,
+        "left": 327
+      },
+      "style": {
+        "color": "#da5a2d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f826e210efe6111f2b994cb445c35e90c133ffc4",
+        "title": "e.g. Las Aspiradoras \"Ni Rastro de Polvo\"",
+        "trackId": "62OjmFPzPgWizsKQ722M80"
+      },
+      "elementId": "item4616",
+      "href": "https://everynoise.com/engenremap-trashrock.html"
+    }
   ]
 }

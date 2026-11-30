@@ -15,9 +15,44 @@
   },
   "elementId": "item157",
   "href": "https://everynoise.com/artistprofile.html?id=3cy473zaKsJ7eo6l3t8SKd",
-  "id": "3cy473zaKsJ7eo6l3t8SKd",
+  "spotifyId": "3cy473zaKsJ7eo6l3t8SKd",
+  "itunesId": null,
   "genres": [
-    "desipop",
-    "garhwalipop"
+    {
+      "genreName": "desi pop",
+      "positioning": {
+        "top": 9243,
+        "left": 813
+      },
+      "style": {
+        "color": "#9b9407",
+        "fontSize": "112%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/adc1a73cffab5e6edea79f5a481257068f929f46",
+        "title": "e.g. Sachet Tandon \"Malang Sajna\"",
+        "trackId": "73K33p4Vyz9koXGqmL5eFs"
+      },
+      "elementId": "item102",
+      "href": "https://everynoise.com/engenremap-desipop.html"
+    },
+    {
+      "genreName": "garhwali pop",
+      "positioning": {
+        "top": 12560,
+        "left": 790
+      },
+      "style": {
+        "color": "#9c8407",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e870f8ff1966ef5ae192ac6e14807c186d610e11",
+        "title": "e.g. Kishan Mahipal \"Fyonladiya Twe Dekhik\"",
+        "trackId": "2BJVTTna9wTutptzbMd99a"
+      },
+      "elementId": "item2258",
+      "href": "https://everynoise.com/engenremap-garhwalipop.html"
+    }
   ]
 }

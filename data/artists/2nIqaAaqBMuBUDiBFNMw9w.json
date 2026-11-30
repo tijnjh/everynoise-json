@@ -15,9 +15,44 @@
   },
   "elementId": "item82",
   "href": "https://everynoise.com/artistprofile.html?id=2nIqaAaqBMuBUDiBFNMw9w",
-  "id": "2nIqaAaqBMuBUDiBFNMw9w",
+  "spotifyId": "2nIqaAaqBMuBUDiBFNMw9w",
+  "itunesId": null,
   "genres": [
-    "classichouse",
-    "detroittechno"
+    {
+      "genreName": "classic house",
+      "positioning": {
+        "top": 772,
+        "left": 1223
+      },
+      "style": {
+        "color": "#c37d7f",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3457a1862d85b2fadbc3db86aec6efee8eccb5cf",
+        "title": "e.g. Marshall Jefferson \"Move Your Body\"",
+        "trackId": "3OrcEhLzxv1YX597jGjEI7"
+      },
+      "elementId": "item1527",
+      "href": "https://everynoise.com/engenremap-classichouse.html"
+    },
+    {
+      "genreName": "detroit techno",
+      "positioning": {
+        "top": 1367,
+        "left": 1193
+      },
+      "style": {
+        "color": "#b486bb",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8a2221c40bd20d436eb00af76be9a39eeede42cb",
+        "title": "e.g. Kenny Larkin \"Tedra\"",
+        "trackId": "0LXrOoeTSHbDF4gsxZXRSD"
+      },
+      "elementId": "item3575",
+      "href": "https://everynoise.com/engenremap-detroittechno.html"
+    }
   ]
 }

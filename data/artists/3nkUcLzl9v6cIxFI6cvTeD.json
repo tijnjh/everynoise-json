@@ -15,9 +15,44 @@
   },
   "elementId": "item59",
   "href": "https://everynoise.com/artistprofile.html?id=3nkUcLzl9v6cIxFI6cvTeD",
-  "id": "3nkUcLzl9v6cIxFI6cvTeD",
+  "spotifyId": "3nkUcLzl9v6cIxFI6cvTeD",
+  "itunesId": null,
   "genres": [
-    "childrensmusic",
-    "kindierock"
+    {
+      "genreName": "children's music",
+      "positioning": {
+        "top": 12524,
+        "left": 1066
+      },
+      "style": {
+        "color": "#78920f",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e164782566f1fc73e8b9bf658ad0ae83b2a4a4ea",
+        "title": "e.g. Grover \"Old MacDonald Had a Farm\"",
+        "trackId": "6w9nu3LpQlk1l55WTW4jRh"
+      },
+      "elementId": "item274",
+      "href": "https://everynoise.com/engenremap-childrensmusic.html"
+    },
+    {
+      "genreName": "kindie rock",
+      "positioning": {
+        "top": 12784,
+        "left": 990
+      },
+      "style": {
+        "color": "#858b05",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9856ca7d6f5ff9df07da367d2aa42ec3c316768e",
+        "title": "e.g. Brady Rymer and the Little Band That Could \"Jump Up (It's a Good Day)\"",
+        "trackId": "79bdAri3mWjJPmCV5DetHs"
+      },
+      "elementId": "item1919",
+      "href": "https://everynoise.com/engenremap-kindierock.html"
+    }
   ]
 }

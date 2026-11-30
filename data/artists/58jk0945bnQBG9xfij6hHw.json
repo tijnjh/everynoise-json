@@ -15,9 +15,44 @@
   },
   "elementId": "item101",
   "href": "https://everynoise.com/artistprofile.html?id=58jk0945bnQBG9xfij6hHw",
-  "id": "58jk0945bnQBG9xfij6hHw",
+  "spotifyId": "58jk0945bnQBG9xfij6hHw",
+  "itunesId": 1213903929,
   "genres": [
-    "indiepop",
-    "nashvillesingersongwriter"
+    {
+      "genreName": "indie pop",
+      "positioning": {
+        "top": 11292,
+        "left": 573
+      },
+      "style": {
+        "color": "#81931e",
+        "fontSize": "112%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/24014ce72466a645baf03cee71fb065bfffef740",
+        "title": "e.g. Phoebe Bridgers \"Motion Sickness\"",
+        "trackId": "5xo8RrjJ9CVNrtRg2S3B1R"
+      },
+      "elementId": "item92",
+      "href": "https://everynoise.com/engenremap-indiepop.html"
+    },
+    {
+      "genreName": "nashville singer-songwriter",
+      "positioning": {
+        "top": 13576,
+        "left": 519
+      },
+      "style": {
+        "color": "#7e7d21",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ce614245b282e512ff9a9f82774b3d70481b86c5",
+        "title": "e.g. Caroline Spence \"True North\"",
+        "trackId": "5vvuajXbTuucQDpcwvKKye"
+      },
+      "elementId": "item1492",
+      "href": "https://everynoise.com/engenremap-nashvillesingersongwriter.html"
+    }
   ]
 }

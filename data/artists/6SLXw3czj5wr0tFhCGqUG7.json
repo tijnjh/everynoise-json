@@ -15,11 +15,80 @@
   },
   "elementId": "item77",
   "href": "https://everynoise.com/artistprofile.html?id=6SLXw3czj5wr0tFhCGqUG7",
-  "id": "6SLXw3czj5wr0tFhCGqUG7",
+  "spotifyId": "6SLXw3czj5wr0tFhCGqUG7",
+  "itunesId": null,
   "genres": [
-    "chileanrock",
-    "punkchileno",
-    "punkmelodicochileno",
-    "chileanmetal"
+    {
+      "genreName": "chilean rock",
+      "positioning": {
+        "top": 9468,
+        "left": 741
+      },
+      "style": {
+        "color": "#9f8214",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/10b9fe41861ae4e48d1473422041d2754ecb95c0",
+        "title": "e.g. Javiera & Los Imposibles \"Compromiso\"",
+        "trackId": "2gzyjld8IfmojwVxyRWOib"
+      },
+      "elementId": "item614",
+      "href": "https://everynoise.com/engenremap-chileanrock.html"
+    },
+    {
+      "genreName": "punk chileno",
+      "positioning": {
+        "top": 9267,
+        "left": 344
+      },
+      "style": {
+        "color": "#dd5c1c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0555288a82c996138d2d9a053f2159dd5ef52993",
+        "title": "e.g. Machuca \"Corazon Desilusionado\"",
+        "trackId": "7tuACuijPSvfCR78bRY5Lh"
+      },
+      "elementId": "item3310",
+      "href": "https://everynoise.com/engenremap-punkchileno.html"
+    },
+    {
+      "genreName": "punk melodico chileno",
+      "positioning": {
+        "top": 8197,
+        "left": 275
+      },
+      "style": {
+        "color": "#e05e18",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f46d7af5ab98f2ffe0b4c65f124b0771a4e6f5a0",
+        "title": "e.g. Sin Remedio \"Ya No Hay Temor\"",
+        "trackId": "0RrEGDZFGLYR27ZKfKIMtN"
+      },
+      "elementId": "item3621",
+      "href": "https://everynoise.com/engenremap-punkmelodicochileno.html"
+    },
+    {
+      "genreName": "chilean metal",
+      "positioning": {
+        "top": 9896,
+        "left": 251
+      },
+      "style": {
+        "color": "#d35756",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5c64bdb0e969623cc750e94ec8eebf2c07e3680d",
+        "title": "e.g. Undercroft \"Carros De Fuegg\"",
+        "trackId": "2l8dOkZk5Bth3E3keO3ymH"
+      },
+      "elementId": "item4855",
+      "href": "https://everynoise.com/engenremap-chileanmetal.html"
+    }
   ]
 }

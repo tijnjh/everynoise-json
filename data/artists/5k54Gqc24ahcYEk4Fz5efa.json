@@ -15,9 +15,44 @@
   },
   "elementId": "item35",
   "href": "https://everynoise.com/artistprofile.html?id=5k54Gqc24ahcYEk4Fz5efa",
-  "id": "5k54Gqc24ahcYEk4Fz5efa",
+  "spotifyId": "5k54Gqc24ahcYEk4Fz5efa",
+  "itunesId": null,
   "genres": [
-    "irishmetal",
-    "fallenangel"
+    {
+      "genreName": "irish metal",
+      "positioning": {
+        "top": 8334,
+        "left": 156
+      },
+      "style": {
+        "color": "#cf565a",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a656526d15fb6347c2a272910ed242255b52ed7e",
+        "title": "e.g. Ten Ton Slug \"Matriarch of Slime\"",
+        "trackId": "2LaqAG5yaeIADkmzZQLz9b"
+      },
+      "elementId": "item2517",
+      "href": "https://everynoise.com/engenremap-irishmetal.html"
+    },
+    {
+      "genreName": "fallen angel",
+      "positioning": {
+        "top": 5639,
+        "left": 218
+      },
+      "style": {
+        "color": "#c7721f",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2df99daeea1879545fce3fef01c7a67f352d9ff0",
+        "title": "e.g. Elegy Of Madness \"Hybrid Love\"",
+        "trackId": "6QpCH8AdgXnMOdAFYyF9m2"
+      },
+      "elementId": "item2884",
+      "href": "https://everynoise.com/engenremap-fallenangel.html"
+    }
   ]
 }

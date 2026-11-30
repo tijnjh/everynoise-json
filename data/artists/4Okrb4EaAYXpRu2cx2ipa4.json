@@ -15,10 +15,62 @@
   },
   "elementId": "item20",
   "href": "https://everynoise.com/artistprofile.html?id=4Okrb4EaAYXpRu2cx2ipa4",
-  "id": "4Okrb4EaAYXpRu2cx2ipa4",
+  "spotifyId": "4Okrb4EaAYXpRu2cx2ipa4",
+  "itunesId": null,
   "genres": [
-    "operametal",
-    "doommetal",
-    "faroeserock"
+    {
+      "genreName": "opera metal",
+      "positioning": {
+        "top": 7571,
+        "left": 198
+      },
+      "style": {
+        "color": "#c07034",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/021dffb7133f9a1b9aa13fc1e5c21e18fd64dd7c",
+        "title": "e.g. Diabulus in Musica \"The Misfit's Swing\"",
+        "trackId": "5mSYEalxJDAFW6nWGAWBpH"
+      },
+      "elementId": "item1468",
+      "href": "https://everynoise.com/engenremap-operametal.html"
+    },
+    {
+      "genreName": "doom metal",
+      "positioning": {
+        "top": 10892,
+        "left": 149
+      },
+      "style": {
+        "color": "#b57160",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7ec66692fc92606d6f29ed6d679022accddc713b",
+        "title": "e.g. Cathedral \"Hopkins (Witchfinder General)\"",
+        "trackId": "77cgeHw3mJPfKjivt1HRk1"
+      },
+      "elementId": "item1883",
+      "href": "https://everynoise.com/engenremap-doommetal.html"
+    },
+    {
+      "genreName": "faroese rock",
+      "positioning": {
+        "top": 6469,
+        "left": 325
+      },
+      "style": {
+        "color": "#c66946",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5b7e4ba31ea656ca8e4c99f948ddb4bccaf1b9cf",
+        "title": "e.g. Týr \"Blood of Heroes\"",
+        "trackId": "4qgDlkfqsbZ0q5tOSp0nqE"
+      },
+      "elementId": "item5027",
+      "href": "https://everynoise.com/engenremap-faroeserock.html"
+    }
   ]
 }

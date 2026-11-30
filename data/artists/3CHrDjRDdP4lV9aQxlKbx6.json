@@ -15,9 +15,44 @@
   },
   "elementId": "item101",
   "href": "https://everynoise.com/artistprofile.html?id=3CHrDjRDdP4lV9aQxlKbx6",
-  "id": "3CHrDjRDdP4lV9aQxlKbx6",
+  "spotifyId": "3CHrDjRDdP4lV9aQxlKbx6",
+  "itunesId": null,
   "genres": [
-    "indiecordoba",
-    "grungeargentina"
+    {
+      "genreName": "indie cordoba",
+      "positioning": {
+        "top": 10538,
+        "left": 772
+      },
+      "style": {
+        "color": "#8e9018",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9760dd8c005c6d41e0961177e0a2ca4bfd301a9c",
+        "title": "e.g. TOCH \"Milonga del Mar\"",
+        "trackId": "0ykjgDytqNVP2VXACJR5xr"
+      },
+      "elementId": "item2753",
+      "href": "https://everynoise.com/engenremap-indiecordoba.html"
+    },
+    {
+      "genreName": "grunge argentina",
+      "positioning": {
+        "top": 6088,
+        "left": 296
+      },
+      "style": {
+        "color": "#c76e19",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d058c8049d603a6062efa1983b2d5a585a889933",
+        "title": "e.g. EnferMa \"Long Time\"",
+        "trackId": "7jrKRMRlR3fPY0gVHQ3BNg"
+      },
+      "elementId": "item6103",
+      "href": "https://everynoise.com/engenremap-grungeargentina.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item78",
   "href": "https://everynoise.com/artistprofile.html?id=72Iirq67NwcvcvgjPpiabj",
-  "id": "72Iirq67NwcvcvgjPpiabj",
+  "spotifyId": "72Iirq67NwcvcvgjPpiabj",
+  "itunesId": 17255399,
   "genres": [
-    "austropop",
-    "vintageschlager"
+    {
+      "genreName": "austropop",
+      "positioning": {
+        "top": 11329,
+        "left": 832
+      },
+      "style": {
+        "color": "#91820b",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f69633c5fd69140d8d6a7b6407e25b30390a69f9",
+        "title": "e.g. Ostbahn-Kurti & Die Chefpartie \"Feuer\"",
+        "trackId": "0N6s9EmhiZv7mCOqyIUp4s"
+      },
+      "elementId": "item1053",
+      "href": "https://everynoise.com/engenremap-austropop.html"
+    },
+    {
+      "genreName": "vintage schlager",
+      "positioning": {
+        "top": 20076,
+        "left": 753
+      },
+      "style": {
+        "color": "#53920d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9ccd1e04ae451af3a9f58e7e61424d392df2c316",
+        "title": "e.g. Marika Rökk \"In der Nacht ist der Mensch nicht gern alleine\"",
+        "trackId": "1ZxojRsmB4FY3WiCOK85YW"
+      },
+      "elementId": "item2444",
+      "href": "https://everynoise.com/engenremap-vintageschlager.html"
+    }
   ]
 }

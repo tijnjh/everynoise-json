@@ -15,9 +15,44 @@
   },
   "elementId": "item199",
   "href": "https://everynoise.com/artistprofile.html?id=3vONIwfmKkR8FJQ70Dq95v",
-  "id": "3vONIwfmKkR8FJQ70Dq95v",
+  "spotifyId": "3vONIwfmKkR8FJQ70Dq95v",
+  "itunesId": null,
   "genres": [
-    "countryroad",
-    "deepcontemporarycountry"
+    {
+      "genreName": "country road",
+      "positioning": {
+        "top": 7385,
+        "left": 563
+      },
+      "style": {
+        "color": "#9e8902",
+        "fontSize": "115%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/63867b119633ebf0164c0790a426c8bb3a6a006d",
+        "title": "e.g. Randy Houser \"Note to Self\"",
+        "trackId": "3Qbjo8ezZdQg1NfPcCo4UV"
+      },
+      "elementId": "item54",
+      "href": "https://everynoise.com/engenremap-countryroad.html"
+    },
+    {
+      "genreName": "deep contemporary country",
+      "positioning": {
+        "top": 10325,
+        "left": 639
+      },
+      "style": {
+        "color": "#8a9104",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b706349740f2b2c66a031bf0f7172ec21baa3e43",
+        "title": "e.g. Danni Leigh \"Ol' Lonesome\"",
+        "trackId": "2wAsjlCQDzATDQOUFmra1R"
+      },
+      "elementId": "item3686",
+      "href": "https://everynoise.com/engenremap-deepcontemporarycountry.html"
+    }
   ]
 }

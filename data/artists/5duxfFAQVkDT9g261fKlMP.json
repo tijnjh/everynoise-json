@@ -15,9 +15,44 @@
   },
   "elementId": "item181",
   "href": "https://everynoise.com/artistprofile.html?id=5duxfFAQVkDT9g261fKlMP",
-  "id": "5duxfFAQVkDT9g261fKlMP",
+  "spotifyId": "5duxfFAQVkDT9g261fKlMP",
+  "itunesId": null,
   "genres": [
-    "classicalperformance",
-    "violin"
+    {
+      "genreName": "classical performance",
+      "positioning": {
+        "top": 21596,
+        "left": 362
+      },
+      "style": {
+        "color": "#279a7d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e64ae1b6e789c754036bfd2db6630fe93250b688",
+        "title": "e.g. René Jacobs \"Le Nozze di Figaro, K. 492: Sinfonia\"",
+        "trackId": "4rjnWmrSRqXVkFWdKMG3pV"
+      },
+      "elementId": "item2340",
+      "href": "https://everynoise.com/engenremap-classicalperformance.html"
+    },
+    {
+      "genreName": "violin",
+      "positioning": {
+        "top": 21510,
+        "left": 454
+      },
+      "style": {
+        "color": "#2ca363",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/29722009ef611d4fb885af65acbff4a6a885ea90",
+        "title": "e.g. Pinchas Zukerman \"Adagio in E Major, K. 261\"",
+        "trackId": "2vBuaUzWANdghLfM1nF0Yw"
+      },
+      "elementId": "item3819",
+      "href": "https://everynoise.com/engenremap-violin.html"
+    }
   ]
 }

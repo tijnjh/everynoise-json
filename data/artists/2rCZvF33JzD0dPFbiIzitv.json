@@ -15,9 +15,44 @@
   },
   "elementId": "item61",
   "href": "https://everynoise.com/artistprofile.html?id=2rCZvF33JzD0dPFbiIzitv",
-  "id": "2rCZvF33JzD0dPFbiIzitv",
+  "spotifyId": "2rCZvF33JzD0dPFbiIzitv",
+  "itunesId": null,
   "genres": [
-    "fantasymetal",
-    "symphonicpowermetal"
+    {
+      "genreName": "fantasy metal",
+      "positioning": {
+        "top": 5688,
+        "left": 176
+      },
+      "style": {
+        "color": "#d0622d",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9fe25c73a71d2d5cdc46c47992d95ad774aea0bd",
+        "title": "e.g. Marius Danielsen \"Temple of the Ancient God\"",
+        "trackId": "5nLO2S1OyG1hB0rYTlvwVj"
+      },
+      "elementId": "item1211",
+      "href": "https://everynoise.com/engenremap-fantasymetal.html"
+    },
+    {
+      "genreName": "symphonic power metal",
+      "positioning": {
+        "top": 4413,
+        "left": 185
+      },
+      "style": {
+        "color": "#d86219",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a8a6c6c19ced2727ec425a04d3fc1eaeb0c9ee39",
+        "title": "e.g. Thornbridge \"Theatrical Masterpiece\"",
+        "trackId": "6l1Ijsf6clOeSAcmtqrmqn"
+      },
+      "elementId": "item2323",
+      "href": "https://everynoise.com/engenremap-symphonicpowermetal.html"
+    }
   ]
 }

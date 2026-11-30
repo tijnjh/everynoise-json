@@ -15,10 +15,62 @@
   },
   "elementId": "item236",
   "href": "https://everynoise.com/artistprofile.html?id=5ADSZA6X6nJBe7pTgcE6nA",
-  "id": "5ADSZA6X6nJBe7pTgcE6nA",
+  "spotifyId": "5ADSZA6X6nJBe7pTgcE6nA",
+  "itunesId": null,
   "genres": [
-    "musicamexicana",
-    "norteno",
-    "tejano"
+    {
+      "genreName": "musica mexicana",
+      "positioning": {
+        "top": 13121,
+        "left": 986
+      },
+      "style": {
+        "color": "#988f04",
+        "fontSize": "126%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/77d607329b195dceb8adc4fac811e2456c5ef410",
+        "title": "e.g. Voz De Mando \"Levantando Polvadera\"",
+        "trackId": "4rQyZTWAh23M9fndTO0TWG"
+      },
+      "elementId": "item12",
+      "href": "https://everynoise.com/engenremap-musicamexicana.html"
+    },
+    {
+      "genreName": "norteno",
+      "positioning": {
+        "top": 12859,
+        "left": 1021
+      },
+      "style": {
+        "color": "#988e03",
+        "fontSize": "122%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5de4dbcb2385cecb5cb6f73d8f85438f956ff897",
+        "title": "e.g. Los Huracanes del Norte \"El Gato De Chihuahua\"",
+        "trackId": "1PKoT3dROitNnZQch89TgT"
+      },
+      "elementId": "item23",
+      "href": "https://everynoise.com/engenremap-norteno.html"
+    },
+    {
+      "genreName": "tejano",
+      "positioning": {
+        "top": 8990,
+        "left": 1007
+      },
+      "style": {
+        "color": "#a38d08",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e1e5a0acd60c9d37112368dbe467c99171054300",
+        "title": "e.g. Shelly Lares \"Ganas De Besarte\"",
+        "trackId": "7yDSq1YW5P3LkvtPbeWuyG"
+      },
+      "elementId": "item354",
+      "href": "https://everynoise.com/engenremap-tejano.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item1",
   "href": "https://everynoise.com/artistprofile.html?id=1U5zgr455OGyIkLNXvDdrf",
-  "id": "1U5zgr455OGyIkLNXvDdrf",
+  "spotifyId": "1U5zgr455OGyIkLNXvDdrf",
+  "itunesId": 1439481382,
   "genres": [
-    "gregorianchant",
-    "puirtabeul"
+    {
+      "genreName": "gregorian chant",
+      "positioning": {
+        "top": 20355,
+        "left": 408
+      },
+      "style": {
+        "color": "#2fa15d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0caa5652c6fa3479ed89aac5e746b7fb724b8a4d",
+        "title": "e.g. Cappella Musicale del Duomo di Milano \"Cantus Officiorum: Responsorium: Tenebrae factae sunt\"",
+        "trackId": "6KYnWycJiAg3w4cdNoXx3X"
+      },
+      "elementId": "item1833",
+      "href": "https://everynoise.com/engenremap-gregorianchant.html"
+    },
+    {
+      "genreName": "puirt-a-beul",
+      "positioning": {
+        "top": 19813,
+        "left": 454
+      },
+      "style": {
+        "color": "#359f5b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/42a516399566108ad171ad976d79276664dcc089",
+        "title": "e.g. Julie Fowlis \"Puirt-À-Beul Set: Ribinnean Riomhach\"",
+        "trackId": "1VVuBjxH9MlkFxCla6qAua"
+      },
+      "elementId": "item2117",
+      "href": "https://everynoise.com/engenremap-puirtabeul.html"
+    }
   ]
 }

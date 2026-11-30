@@ -15,9 +15,44 @@
   },
   "elementId": "item50",
   "href": "https://everynoise.com/artistprofile.html?id=2qLGUeF6YNEfR2lyzY6Nah",
-  "id": "2qLGUeF6YNEfR2lyzY6Nah",
+  "spotifyId": "2qLGUeF6YNEfR2lyzY6Nah",
+  "itunesId": 1467880,
   "genres": [
-    "classicsoundtrack",
-    "theme"
+    {
+      "genreName": "classic soundtrack",
+      "positioning": {
+        "top": 18902,
+        "left": 300
+      },
+      "style": {
+        "color": "#45979e",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3824a8a05295f15095bc642ebcd99cf5dffe8655",
+        "title": "e.g. Alfred Newman \"Airport Love Theme #2\"",
+        "trackId": "4ts4qtl704shlLJb1jkffh"
+      },
+      "elementId": "item1093",
+      "href": "https://everynoise.com/engenremap-classicsoundtrack.html"
+    },
+    {
+      "genreName": "theme",
+      "positioning": {
+        "top": 14019,
+        "left": 422
+      },
+      "style": {
+        "color": "#678c83",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/90b4dfb012aaaebaa1a08804a5eca952f6a5670e",
+        "title": "e.g. Peter Howell \"Doctor Who - Opening Theme (The Five Doctors Special Edition)\"",
+        "trackId": "6kHIAel3DadbEVFna82BW2"
+      },
+      "elementId": "item1649",
+      "href": "https://everynoise.com/engenremap-theme.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item85",
   "href": "https://everynoise.com/artistprofile.html?id=6quKdQHmx2x7FBJwLhmpmB",
-  "id": "6quKdQHmx2x7FBJwLhmpmB",
+  "spotifyId": "6quKdQHmx2x7FBJwLhmpmB",
+  "itunesId": 17428680,
   "genres": [
-    "soundtrack",
-    "frenchsoundtrack"
+    {
+      "genreName": "soundtrack",
+      "positioning": {
+        "top": 16511,
+        "left": 210
+      },
+      "style": {
+        "color": "#3a9cc5",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/65272decca1ff641e3491bc32ec076e891d08697",
+        "title": "e.g. Harry Gregson-Williams \"Only The Beginning of The Adventure\"",
+        "trackId": "7zY46aSULMG2pDG2fMlaI7"
+      },
+      "elementId": "item191",
+      "href": "https://everynoise.com/engenremap-soundtrack.html"
+    },
+    {
+      "genreName": "french soundtrack",
+      "positioning": {
+        "top": 17534,
+        "left": 350
+      },
+      "style": {
+        "color": "#3e9fa9",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/29c571db42bf56de28ddb468959b2d543bd6d64d",
+        "title": "e.g. Philippe Sarde \"Les Choses De La Vie\"",
+        "trackId": "4YvI6J1WvQWIJccExRQRFr"
+      },
+      "elementId": "item1130",
+      "href": "https://everynoise.com/engenremap-frenchsoundtrack.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item172",
   "href": "https://everynoise.com/artistprofile.html?id=4abFxakbctOvcH4kwan0ET",
-  "id": "4abFxakbctOvcH4kwan0ET",
+  "spotifyId": "4abFxakbctOvcH4kwan0ET",
+  "itunesId": null,
   "genres": [
-    "chillhop",
-    "lofihouse"
+    {
+      "genreName": "chillhop",
+      "positioning": {
+        "top": 10969,
+        "left": 1060
+      },
+      "style": {
+        "color": "#769098",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e45bc3a30a3664f22b8b11c9d9957e216d0284c5",
+        "title": "e.g. FloFilz \"Inside Out\"",
+        "trackId": "6ZwlLE1Z7PKjx80do9HwCP"
+      },
+      "elementId": "item554",
+      "href": "https://everynoise.com/engenremap-chillhop.html"
+    },
+    {
+      "genreName": "lo-fi house",
+      "positioning": {
+        "top": 2703,
+        "left": 1139
+      },
+      "style": {
+        "color": "#ad89b2",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e43cfca7ec58ad359bb1e8d4caa8a9e4a522a784",
+        "title": "e.g. Route 8 \"Relaxed\"",
+        "trackId": "3WeBHZ8z5YVdyDojUAARjs"
+      },
+      "elementId": "item1552",
+      "href": "https://everynoise.com/engenremap-lofihouse.html"
+    }
   ]
 }

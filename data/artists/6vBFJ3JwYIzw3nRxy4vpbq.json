@@ -15,9 +15,44 @@
   },
   "elementId": "item60",
   "href": "https://everynoise.com/artistprofile.html?id=6vBFJ3JwYIzw3nRxy4vpbq",
-  "id": "6vBFJ3JwYIzw3nRxy4vpbq",
+  "spotifyId": "6vBFJ3JwYIzw3nRxy4vpbq",
+  "itunesId": null,
   "genres": [
-    "grunge",
-    "hardcorepunk"
+    {
+      "genreName": "grunge",
+      "positioning": {
+        "top": 10489,
+        "left": 308
+      },
+      "style": {
+        "color": "#c36437",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1bc6b4e391d3d3f093a3b236bcf3ff91170c3e43",
+        "title": "e.g. Mudhoney \"Touch Me I'm Sick\"",
+        "trackId": "2x5FYXo5rL4Phmn3UPdkK3"
+      },
+      "elementId": "item193",
+      "href": "https://everynoise.com/engenremap-grunge.html"
+    },
+    {
+      "genreName": "hardcore punk",
+      "positioning": {
+        "top": 10687,
+        "left": 287
+      },
+      "style": {
+        "color": "#df452d",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/dabdf303a572a3ed0a43df6061a21d7416a3878a",
+        "title": "e.g. Gang Green \"Alcohol\"",
+        "trackId": "3VLCU9gSkSHgmgXaLQ4I8I"
+      },
+      "elementId": "item796",
+      "href": "https://everynoise.com/engenremap-hardcorepunk.html"
+    }
   ]
 }

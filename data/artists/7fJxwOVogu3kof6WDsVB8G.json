@@ -15,9 +15,44 @@
   },
   "elementId": "item79",
   "href": "https://everynoise.com/artistprofile.html?id=7fJxwOVogu3kof6WDsVB8G",
-  "id": "7fJxwOVogu3kof6WDsVB8G",
+  "spotifyId": "7fJxwOVogu3kof6WDsVB8G",
+  "itunesId": null,
   "genres": [
-    "rogalandmusikk",
-    "rogalandindie"
+    {
+      "genreName": "rogaland musikk",
+      "positioning": {
+        "top": 11007,
+        "left": 607
+      },
+      "style": {
+        "color": "#94880c",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1ef6cc3dfc3e629696b936a761c1f27035eba458",
+        "title": "e.g. Mods \"Tore Tang\"",
+        "trackId": "25sn39PY451B0DA39WDQuh"
+      },
+      "elementId": "item2744",
+      "href": "https://everynoise.com/engenremap-rogalandmusikk.html"
+    },
+    {
+      "genreName": "rogaland indie",
+      "positioning": {
+        "top": 12081,
+        "left": 460
+      },
+      "style": {
+        "color": "#9c8410",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/205532a15c0291318d41c4509aa6553fd44972e8",
+        "title": "e.g. Kaizers Orchestra \"Hjerteknuser\"",
+        "trackId": "77F3wu9VD3TgxXjHCq8A7W"
+      },
+      "elementId": "item3887",
+      "href": "https://everynoise.com/engenremap-rogalandindie.html"
+    }
   ]
 }

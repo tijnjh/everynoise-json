@@ -15,9 +15,44 @@
   },
   "elementId": "item80",
   "href": "https://everynoise.com/artistprofile.html?id=71D42tm5t3qDDFVAMjNZJG",
-  "id": "71D42tm5t3qDDFVAMjNZJG",
+  "spotifyId": "71D42tm5t3qDDFVAMjNZJG",
+  "itunesId": null,
   "genres": [
-    "jmetal",
-    "japaneseheavymetal"
+    {
+      "genreName": "j-metal",
+      "positioning": {
+        "top": 5664,
+        "left": 234
+      },
+      "style": {
+        "color": "#df572f",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5a950b85d96ec72bddb316029891cb6d67ea002b",
+        "title": "e.g. lynch. \"DEVIL\"",
+        "trackId": "4PZTh5kZJuGEJ4T2Dgq1K3"
+      },
+      "elementId": "item1346",
+      "href": "https://everynoise.com/engenremap-jmetal.html"
+    },
+    {
+      "genreName": "japanese heavy metal",
+      "positioning": {
+        "top": 7285,
+        "left": 242
+      },
+      "style": {
+        "color": "#dc582c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ab80aecafea936365606b8d0d060da9ff6a95d90",
+        "title": "e.g. 44MAGNUM \"I'M ON FIRE\"",
+        "trackId": "7iTeC3IRUC0GRcr4I7AECy"
+      },
+      "elementId": "item3424",
+      "href": "https://everynoise.com/engenremap-japaneseheavymetal.html"
+    }
   ]
 }

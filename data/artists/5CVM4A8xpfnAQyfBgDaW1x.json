@@ -15,9 +15,44 @@
   },
   "elementId": "item111",
   "href": "https://everynoise.com/artistprofile.html?id=5CVM4A8xpfnAQyfBgDaW1x",
-  "id": "5CVM4A8xpfnAQyfBgDaW1x",
+  "spotifyId": "5CVM4A8xpfnAQyfBgDaW1x",
+  "itunesId": null,
   "genres": [
-    "malaysianindie",
-    "skramz"
+    {
+      "genreName": "malaysian indie",
+      "positioning": {
+        "top": 7594,
+        "left": 458
+      },
+      "style": {
+        "color": "#b07b2c",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fa7f97804d64ce4176617bdd2866063bceeb7da8",
+        "title": "e.g. Toko Kilat \"Pemacu Api\"",
+        "trackId": "4Wtgzu0FTaLlVdPZVunHuz"
+      },
+      "elementId": "item1941",
+      "href": "https://everynoise.com/engenremap-malaysianindie.html"
+    },
+    {
+      "genreName": "skramz",
+      "positioning": {
+        "top": 11551,
+        "left": 174
+      },
+      "style": {
+        "color": "#ca5777",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/62ae9bf66d340e4f09647b6dd16264c2446dca0b",
+        "title": "e.g. Kodan Armada \"No Has Never Had Three Letters\"",
+        "trackId": "74cdoePVKeptDlk85Y3aR6"
+      },
+      "elementId": "item3345",
+      "href": "https://everynoise.com/engenremap-skramz.html"
+    }
   ]
 }

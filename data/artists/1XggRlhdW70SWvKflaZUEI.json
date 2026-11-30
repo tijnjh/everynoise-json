@@ -15,9 +15,44 @@
   },
   "elementId": "item30",
   "href": "https://everynoise.com/artistprofile.html?id=1XggRlhdW70SWvKflaZUEI",
-  "id": "1XggRlhdW70SWvKflaZUEI",
+  "spotifyId": "1XggRlhdW70SWvKflaZUEI",
+  "itunesId": null,
   "genres": [
-    "sambareggae",
-    "musicabaiana"
+    {
+      "genreName": "samba reggae",
+      "positioning": {
+        "top": 8076,
+        "left": 911
+      },
+      "style": {
+        "color": "#bd7406",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5f2c8b3fd75b3265e47c3f6343c3cf466dbab0aa",
+        "title": "e.g. Timbalada \"Beija-Flor\"",
+        "trackId": "2qzvVh6WD7pP0DUkSyANNf"
+      },
+      "elementId": "item1840",
+      "href": "https://everynoise.com/engenremap-sambareggae.html"
+    },
+    {
+      "genreName": "musica baiana",
+      "positioning": {
+        "top": 11354,
+        "left": 889
+      },
+      "style": {
+        "color": "#80941b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4718b457b654d8774b322abe6ea2bf490a5af051",
+        "title": "e.g. Josyara \"Não Tem Lua\"",
+        "trackId": "4yV6L8Ow55gGYWrHvPbbrc"
+      },
+      "elementId": "item3223",
+      "href": "https://everynoise.com/engenremap-musicabaiana.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item51",
   "href": "https://everynoise.com/artistprofile.html?id=12I1yoGmoHUfrm0OIrYQhz",
-  "id": "12I1yoGmoHUfrm0OIrYQhz",
+  "spotifyId": "12I1yoGmoHUfrm0OIrYQhz",
+  "itunesId": null,
   "genres": [
-    "classicjrock",
-    "japanesepostpunk"
+    {
+      "genreName": "classic j-rock",
+      "positioning": {
+        "top": 7249,
+        "left": 530
+      },
+      "style": {
+        "color": "#b7721b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/447fc7658a5c61ee1b752fc132b2ae431212deba",
+        "title": "e.g. RC Succession \"雨あがりの夜空に\"",
+        "trackId": "7MrERMGxt39g2iKjafDJ7l"
+      },
+      "elementId": "item1927",
+      "href": "https://everynoise.com/engenremap-classicjrock.html"
+    },
+    {
+      "genreName": "japanese post-punk",
+      "positioning": {
+        "top": 7002,
+        "left": 497
+      },
+      "style": {
+        "color": "#bd6b56",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cb1edebea2f234b8de772dab2dbcc21fec733805",
+        "title": "e.g. 暗黒大陸じゃがたら \"タンゴ\"",
+        "trackId": "3fqtBN6aJBnqcLbh625USB"
+      },
+      "elementId": "item4734",
+      "href": "https://everynoise.com/engenremap-japanesepostpunk.html"
+    }
   ]
 }

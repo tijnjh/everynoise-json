@@ -15,10 +15,62 @@
   },
   "elementId": "item7",
   "href": "https://everynoise.com/artistprofile.html?id=7DBXiFez54rbGjqw1tWi5w",
-  "id": "7DBXiFez54rbGjqw1tWi5w",
+  "spotifyId": "7DBXiFez54rbGjqw1tWi5w",
+  "itunesId": null,
   "genres": [
-    "nintendocore",
-    "chiptune",
-    "nerdcore"
+    {
+      "genreName": "nintendocore",
+      "positioning": {
+        "top": 6493,
+        "left": 323
+      },
+      "style": {
+        "color": "#ce6546",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6823124fa816ee9e0ecf6d64b4c729bfefc31c13",
+        "title": "e.g. Horse The Band \"Murder\"",
+        "trackId": "0BSEqyoDvHHl5M5H1BrmdA"
+      },
+      "elementId": "item1139",
+      "href": "https://everynoise.com/engenremap-nintendocore.html"
+    },
+    {
+      "genreName": "chiptune",
+      "positioning": {
+        "top": 4939,
+        "left": 591
+      },
+      "style": {
+        "color": "#a187a9",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a62e5d837fa8c3e3e97d79db47ad8820bfc9e36b",
+        "title": "e.g. Dubmood \"The Scene Is Dead (MASTER BOOT RECORD Remix)\"",
+        "trackId": "4WxmlI6IjRJJYcfRHU25BB"
+      },
+      "elementId": "item1568",
+      "href": "https://everynoise.com/engenremap-chiptune.html"
+    },
+    {
+      "genreName": "nerdcore",
+      "positioning": {
+        "top": 6575,
+        "left": 1011
+      },
+      "style": {
+        "color": "#b3791c",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f9322c274cf0b68287bc42a3b9f24897b4c30e2b",
+        "title": "e.g. Beefy \"Game Store Girl\"",
+        "trackId": "3ESfTgqBuA8rUR1APQ97Zh"
+      },
+      "elementId": "item2655",
+      "href": "https://everynoise.com/engenremap-nerdcore.html"
+    }
   ]
 }

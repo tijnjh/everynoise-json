@@ -15,10 +15,62 @@
   },
   "elementId": "item18",
   "href": "https://everynoise.com/artistprofile.html?id=5y1SFoys6rcYo6dj6rmGPR",
-  "id": "5y1SFoys6rcYo6dj6rmGPR",
+  "spotifyId": "5y1SFoys6rcYo6dj6rmGPR",
+  "itunesId": null,
   "genres": [
-    "ambientguitar",
-    "organicambient",
-    "ambientpostrock"
+    {
+      "genreName": "ambient guitar",
+      "positioning": {
+        "top": 16014,
+        "left": 172
+      },
+      "style": {
+        "color": "#499ece",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cdefa7abbfa20fc10f4fa57c8347db40fd1e61f4",
+        "title": "e.g. Crows Labyrinth \"Our Last Dream - Single Version\"",
+        "trackId": "5Mh4PPFjmIyUVnGkk4C3St"
+      },
+      "elementId": "item1495",
+      "href": "https://everynoise.com/engenremap-ambientguitar.html"
+    },
+    {
+      "genreName": "organic ambient",
+      "positioning": {
+        "top": 19487,
+        "left": 67
+      },
+      "style": {
+        "color": "#319edc",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f7ca89f86d78c72d9df6886daecb9c6607042612",
+        "title": "e.g. Stilhed \"Blis\"",
+        "trackId": "7pVau53NvKbQ02gKoDgxJi"
+      },
+      "elementId": "item2028",
+      "href": "https://everynoise.com/engenremap-organicambient.html"
+    },
+    {
+      "genreName": "ambient post-rock",
+      "positioning": {
+        "top": 14757,
+        "left": 133
+      },
+      "style": {
+        "color": "#5d98cd",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/dc79a6832c5bceef23eb58f5bbe46445d60eb196",
+        "title": "e.g. Hammock \"I Can Almost See You\"",
+        "trackId": "11n8LudggXuZXmldSlAadR"
+      },
+      "elementId": "item3238",
+      "href": "https://everynoise.com/engenremap-ambientpostrock.html"
+    }
   ]
 }

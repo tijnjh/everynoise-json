@@ -15,9 +15,44 @@
   },
   "elementId": "item9",
   "href": "https://everynoise.com/artistprofile.html?id=2i0kSiF991uhqOBfdKfB24",
-  "id": "2i0kSiF991uhqOBfdKfB24",
+  "spotifyId": "2i0kSiF991uhqOBfdKfB24",
+  "itunesId": null,
   "genres": [
-    "jdivision",
-    "jpopboygroup"
+    {
+      "genreName": "j-division",
+      "positioning": {
+        "top": 3857,
+        "left": 535
+      },
+      "style": {
+        "color": "#c87517",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/195e8acec6f4d89787f7bec35392519a22212aa9",
+        "title": "e.g. キタコレ(cv.小野大輔、岸尾だいすけ) \"Karma\"",
+        "trackId": "6rjRNemWyzcfkF2ItaMjSg"
+      },
+      "elementId": "item358",
+      "href": "https://everynoise.com/engenremap-jdivision.html"
+    },
+    {
+      "genreName": "j-pop boy group",
+      "positioning": {
+        "top": 3039,
+        "left": 639
+      },
+      "style": {
+        "color": "#cb7811",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/157d73674e743e6f814f892dc5ec7e145c8b7a5c",
+        "title": "e.g. SUPER★DRAGON \"Reach the sky\"",
+        "trackId": "15cTlvOmvB9huHgAwRCoSp"
+      },
+      "elementId": "item896",
+      "href": "https://everynoise.com/engenremap-jpopboygroup.html"
+    }
   ]
 }

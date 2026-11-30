@@ -15,9 +15,44 @@
   },
   "elementId": "item11",
   "href": "https://everynoise.com/artistprofile.html?id=56YNBDKiDevyMAF1wCHglM",
-  "id": "56YNBDKiDevyMAF1wCHglM",
+  "spotifyId": "56YNBDKiDevyMAF1wCHglM",
+  "itunesId": 376092134,
   "genres": [
-    "cumbiaandinamexicana",
-    "folkloreboliviano"
+    {
+      "genreName": "cumbia andina mexicana",
+      "positioning": {
+        "top": 10208,
+        "left": 1021
+      },
+      "style": {
+        "color": "#a0950e",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/646abba0266d43652d913098dbfdb6a2d7933282",
+        "title": "e.g. Grupo Saya \"Cumbia Francesa\"",
+        "trackId": "6gcI2byXyIPQM2tFybviuo"
+      },
+      "elementId": "item1975",
+      "href": "https://everynoise.com/engenremap-cumbiaandinamexicana.html"
+    },
+    {
+      "genreName": "folklore boliviano",
+      "positioning": {
+        "top": 13323,
+        "left": 897
+      },
+      "style": {
+        "color": "#9a8810",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7e089b8638a8d289c53b6ddcc46e6d4784cac78d",
+        "title": "e.g. Enriqueta Ulloa \"Morir Cantando\"",
+        "trackId": "5rzsRSaPppS0DklXtUQZ5a"
+      },
+      "elementId": "item2490",
+      "href": "https://everynoise.com/engenremap-folkloreboliviano.html"
+    }
   ]
 }

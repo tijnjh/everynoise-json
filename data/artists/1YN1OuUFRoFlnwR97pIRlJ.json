@@ -15,9 +15,44 @@
   },
   "elementId": "item106",
   "href": "https://everynoise.com/artistprofile.html?id=1YN1OuUFRoFlnwR97pIRlJ",
-  "id": "1YN1OuUFRoFlnwR97pIRlJ",
+  "spotifyId": "1YN1OuUFRoFlnwR97pIRlJ",
+  "itunesId": 73211838,
   "genres": [
-    "loversrock",
-    "ukreggae"
+    {
+      "genreName": "lovers rock",
+      "positioning": {
+        "top": 6400,
+        "left": 1178
+      },
+      "style": {
+        "color": "#8d920b",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bc9048d23144b6f3869bd4a18dcae8debf1e7471",
+        "title": "e.g. Frankie Paul \"Stuck On\"",
+        "trackId": "2SftHzMdLtyX63iRlWaQim"
+      },
+      "elementId": "item1209",
+      "href": "https://everynoise.com/engenremap-loversrock.html"
+    },
+    {
+      "genreName": "uk reggae",
+      "positioning": {
+        "top": 4124,
+        "left": 1166
+      },
+      "style": {
+        "color": "#988f1c",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e7d34836eba2dc4fb455db6b1190c0cab22c5ade",
+        "title": "e.g. Jah Shaka \"Jah Shall Reign Dub\"",
+        "trackId": "4W9vnsbTJuSNFQeSsRWfK5"
+      },
+      "elementId": "item1311",
+      "href": "https://everynoise.com/engenremap-ukreggae.html"
+    }
   ]
 }

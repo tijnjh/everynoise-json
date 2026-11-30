@@ -15,9 +15,44 @@
   },
   "elementId": "item36",
   "href": "https://everynoise.com/artistprofile.html?id=1KD8w4QwMlQtbzoUHSIXKp",
-  "id": "1KD8w4QwMlQtbzoUHSIXKp",
+  "spotifyId": "1KD8w4QwMlQtbzoUHSIXKp",
+  "itunesId": null,
   "genres": [
-    "frenchshoegaze",
-    "frenchpsychedelic"
+    {
+      "genreName": "french shoegaze",
+      "positioning": {
+        "top": 8309,
+        "left": 185
+      },
+      "style": {
+        "color": "#9b8883",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7c997a5e0eaa8fd472cd5420740930f29dba1683",
+        "title": "e.g. Bryan's Magic Tears \"Ghetto Blaster\"",
+        "trackId": "4ZTGfdpt0uJCXPogKP74fK"
+      },
+      "elementId": "item1299",
+      "href": "https://everynoise.com/engenremap-frenchshoegaze.html"
+    },
+    {
+      "genreName": "french psychedelic",
+      "positioning": {
+        "top": 7087,
+        "left": 486
+      },
+      "style": {
+        "color": "#a28b60",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/570aaef972db3b80ffa2071aec01cdf05f84dddf",
+        "title": "e.g. Forever Pavot \"La belle affaire\"",
+        "trackId": "5EG46DQ2sEQpnG7u0QEVor"
+      },
+      "elementId": "item2310",
+      "href": "https://everynoise.com/engenremap-frenchpsychedelic.html"
+    }
   ]
 }

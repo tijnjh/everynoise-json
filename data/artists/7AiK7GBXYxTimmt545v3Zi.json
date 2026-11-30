@@ -15,9 +15,44 @@
   },
   "elementId": "item89",
   "href": "https://everynoise.com/artistprofile.html?id=7AiK7GBXYxTimmt545v3Zi",
-  "id": "7AiK7GBXYxTimmt545v3Zi",
+  "spotifyId": "7AiK7GBXYxTimmt545v3Zi",
+  "itunesId": null,
   "genres": [
-    "turkishfolk",
-    "kurdishfolk"
+    {
+      "genreName": "turkish folk",
+      "positioning": {
+        "top": 15746,
+        "left": 609
+      },
+      "style": {
+        "color": "#779212",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8a34e5df38d6d6d255373f2dd026f536982cb5b8",
+        "title": "e.g. Hüseyin Turan \"Edremit'in Gelini\"",
+        "trackId": "4u6nd30NTdh5sjE815I6N3"
+      },
+      "elementId": "item571",
+      "href": "https://everynoise.com/engenremap-turkishfolk.html"
+    },
+    {
+      "genreName": "kurdish folk",
+      "positioning": {
+        "top": 15085,
+        "left": 713
+      },
+      "style": {
+        "color": "#858c13",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6d630b9643ff8cb2b3fcaddae59222e041092299",
+        "title": "e.g. Farqin \"Bahoz\"",
+        "trackId": "7xAmAKG4PTgySwfMdOHkSh"
+      },
+      "elementId": "item2483",
+      "href": "https://everynoise.com/engenremap-kurdishfolk.html"
+    }
   ]
 }

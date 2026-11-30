@@ -15,9 +15,44 @@
   },
   "elementId": "item19",
   "href": "https://everynoise.com/artistprofile.html?id=1v2lA2moEBT9UFfnRd6Pkx",
-  "id": "1v2lA2moEBT9UFfnRd6Pkx",
+  "spotifyId": "1v2lA2moEBT9UFfnRd6Pkx",
+  "itunesId": null,
   "genres": [
-    "frenchcore",
-    "tekno"
+    {
+      "genreName": "frenchcore",
+      "positioning": {
+        "top": 2922,
+        "left": 568
+      },
+      "style": {
+        "color": "#ee5a4a",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/83b24c1232381455cc802f51a825ad79e82df54a",
+        "title": "e.g. Hungry Beats \"Queen of Darkness - Original Mix\"",
+        "trackId": "4cXEI3pYzAsrcBdQc9SUJv"
+      },
+      "elementId": "item1560",
+      "href": "https://everynoise.com/engenremap-frenchcore.html"
+    },
+    {
+      "genreName": "tekno",
+      "positioning": {
+        "top": 1198,
+        "left": 965
+      },
+      "style": {
+        "color": "#e1779b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e8564e34c70e362855f7f876e99e51171c8444bf",
+        "title": "e.g. Guigoo \"La Teuf du Farfadet\"",
+        "trackId": "5UD7lUztoHE12aTkwUWw7x"
+      },
+      "elementId": "item2801",
+      "href": "https://everynoise.com/engenremap-tekno.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item78",
   "href": "https://everynoise.com/artistprofile.html?id=6grKfiHzsdh4GkzR1wHOQB",
-  "id": "6grKfiHzsdh4GkzR1wHOQB",
+  "spotifyId": "6grKfiHzsdh4GkzR1wHOQB",
+  "itunesId": null,
   "genres": [
-    "grungegaze",
-    "germanshoegaze"
+    {
+      "genreName": "grungegaze",
+      "positioning": {
+        "top": 6530,
+        "left": 143
+      },
+      "style": {
+        "color": "#b9737b",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/28584f73b398e4af72bacc1fada4f3cfcf489cec",
+        "title": "e.g. Downward \"Your Way\"",
+        "trackId": "35vNfLChAWby8ybNdhARNK"
+      },
+      "elementId": "item1352",
+      "href": "https://everynoise.com/engenremap-grungegaze.html"
+    },
+    {
+      "genreName": "german shoegaze",
+      "positioning": {
+        "top": 7928,
+        "left": 225
+      },
+      "style": {
+        "color": "#a67d72",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0b25296ea59fb0bd4b4111cfbaa80e1a847aeefb",
+        "title": "e.g. Seasurfer \"Too Wild\"",
+        "trackId": "67L1qsWV7lvbqzgNlHm6V9"
+      },
+      "elementId": "item5555",
+      "href": "https://everynoise.com/engenremap-germanshoegaze.html"
+    }
   ]
 }

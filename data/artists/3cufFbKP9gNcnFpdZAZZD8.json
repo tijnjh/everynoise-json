@@ -15,9 +15,44 @@
   },
   "elementId": "item31",
   "href": "https://everynoise.com/artistprofile.html?id=3cufFbKP9gNcnFpdZAZZD8",
-  "id": "3cufFbKP9gNcnFpdZAZZD8",
+  "spotifyId": "3cufFbKP9gNcnFpdZAZZD8",
+  "itunesId": null,
   "genres": [
-    "tuaregguitar",
-    "musiquenigerienne"
+    {
+      "genreName": "tuareg guitar",
+      "positioning": {
+        "top": 13311,
+        "left": 843
+      },
+      "style": {
+        "color": "#978e3c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a8a0ece23f10819bfc581a18bde57a7a527e4f38",
+        "title": "e.g. Mdou Moctar \"Chismiten\"",
+        "trackId": "5RHN9R3BqScU4Jzu84U7pZ"
+      },
+      "elementId": "item3703",
+      "href": "https://everynoise.com/engenremap-tuaregguitar.html"
+    },
+    {
+      "genreName": "musique nigerienne",
+      "positioning": {
+        "top": 11742,
+        "left": 915
+      },
+      "style": {
+        "color": "#a6872b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c710f8d945e596ba6fb08e8f061bd7c6f594cda5",
+        "title": "e.g. Les Filles de Illighadad \"Imigradan\"",
+        "trackId": "1Jy8kD72Pk84ICD44Funni"
+      },
+      "elementId": "item4699",
+      "href": "https://everynoise.com/engenremap-musiquenigerienne.html"
+    }
   ]
 }

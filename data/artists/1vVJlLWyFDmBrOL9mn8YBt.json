@@ -15,9 +15,44 @@
   },
   "elementId": "item48",
   "href": "https://everynoise.com/artistprofile.html?id=1vVJlLWyFDmBrOL9mn8YBt",
-  "id": "1vVJlLWyFDmBrOL9mn8YBt",
+  "spotifyId": "1vVJlLWyFDmBrOL9mn8YBt",
+  "itunesId": null,
   "genres": [
-    "mambo",
-    "soncubano"
+    {
+      "genreName": "mambo",
+      "positioning": {
+        "top": 16394,
+        "left": 1005
+      },
+      "style": {
+        "color": "#8b8046",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ad9273bb7bfc609946745f227506705989eb61b0",
+        "title": "e.g. Orquesta Aragón \"Quiéreme Sempre\"",
+        "trackId": "2UkKWdjByMLTsxQDiP3XAc"
+      },
+      "elementId": "item1834",
+      "href": "https://everynoise.com/engenremap-mambo.html"
+    },
+    {
+      "genreName": "son cubano",
+      "positioning": {
+        "top": 16803,
+        "left": 1088
+      },
+      "style": {
+        "color": "#928413",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/11fe4c039187c1d55bb41edacfbf2e81ae4b4fb0",
+        "title": "e.g. Septeto Nacional \"Me Dieron la Clave\"",
+        "trackId": "2zKcT9uG15YJRT9m5gb8qZ"
+      },
+      "elementId": "item2921",
+      "href": "https://everynoise.com/engenremap-soncubano.html"
+    }
   ]
 }

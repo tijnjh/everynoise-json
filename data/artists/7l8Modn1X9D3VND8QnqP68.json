@@ -15,9 +15,44 @@
   },
   "elementId": "item182",
   "href": "https://everynoise.com/artistprofile.html?id=7l8Modn1X9D3VND8QnqP68",
-  "id": "7l8Modn1X9D3VND8QnqP68",
+  "spotifyId": "7l8Modn1X9D3VND8QnqP68",
+  "itunesId": null,
   "genres": [
-    "turkishmetal",
-    "turkishhardcore"
+    {
+      "genreName": "turkish metal",
+      "positioning": {
+        "top": 6802,
+        "left": 339
+      },
+      "style": {
+        "color": "#c76648",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e527499785f8ad95a19173c0f4fbee02184c60be",
+        "title": "e.g. Asafated \"Bileklerimi Keserken\"",
+        "trackId": "5vTZyxQFpV8wrFT11oF00s"
+      },
+      "elementId": "item3224",
+      "href": "https://everynoise.com/engenremap-turkishmetal.html"
+    },
+    {
+      "genreName": "turkish hardcore",
+      "positioning": {
+        "top": 9884,
+        "left": 223
+      },
+      "style": {
+        "color": "#dd4942",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/34e39a995f8c44d8b31ef5099f5d83ae6e88399b",
+        "title": "e.g. ria \"Yapılanlar\"",
+        "trackId": "6p3bLCFZePiPVRjg6P6XvP"
+      },
+      "elementId": "item6074",
+      "href": "https://everynoise.com/engenremap-turkishhardcore.html"
+    }
   ]
 }

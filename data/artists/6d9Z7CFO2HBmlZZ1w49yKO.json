@@ -15,9 +15,44 @@
   },
   "elementId": "item81",
   "href": "https://everynoise.com/artistprofile.html?id=6d9Z7CFO2HBmlZZ1w49yKO",
-  "id": "6d9Z7CFO2HBmlZZ1w49yKO",
+  "spotifyId": "6d9Z7CFO2HBmlZZ1w49yKO",
+  "itunesId": null,
   "genres": [
-    "balkanbrass",
-    "macedonianfolk"
+    {
+      "genreName": "balkan brass",
+      "positioning": {
+        "top": 9282,
+        "left": 874
+      },
+      "style": {
+        "color": "#a38449",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4fb39b04fde84e534cbd1a876015d28f66277460",
+        "title": "e.g. Fanfare Ciocarlia \"Moliendo Café\"",
+        "trackId": "7eOtKm3fNAeAhAoIZmJuEY"
+      },
+      "elementId": "item2795",
+      "href": "https://everynoise.com/engenremap-balkanbrass.html"
+    },
+    {
+      "genreName": "macedonian folk",
+      "positioning": {
+        "top": 12872,
+        "left": 517
+      },
+      "style": {
+        "color": "#a08829",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/446a08040def52617560f922c9f45ae52f0a89f3",
+        "title": "e.g. Selimova - Zelceski \"Makedonsko Devojce\"",
+        "trackId": "7cIx1qKVxTpbaRW2VOaHU6"
+      },
+      "elementId": "item5143",
+      "href": "https://everynoise.com/engenremap-macedonianfolk.html"
+    }
   ]
 }

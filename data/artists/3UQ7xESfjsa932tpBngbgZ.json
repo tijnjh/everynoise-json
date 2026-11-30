@@ -15,9 +15,44 @@
   },
   "elementId": "item4",
   "href": "https://everynoise.com/artistprofile.html?id=3UQ7xESfjsa932tpBngbgZ",
-  "id": "3UQ7xESfjsa932tpBngbgZ",
+  "spotifyId": "3UQ7xESfjsa932tpBngbgZ",
+  "itunesId": null,
   "genres": [
-    "earlyavantgarde",
-    "musiqueconcrete"
+    {
+      "genreName": "early avant garde",
+      "positioning": {
+        "top": 21683,
+        "left": 767
+      },
+      "style": {
+        "color": "#0eaad2",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/23063b891af42f8aedfe5ed0bad332ee6fb2b94e",
+        "title": "e.g. Erik Satie \"Gymnopédie No. 1\"",
+        "trackId": "5NGtFXVpXSvwunEIGeviY3"
+      },
+      "elementId": "item1973",
+      "href": "https://everynoise.com/engenremap-earlyavantgarde.html"
+    },
+    {
+      "genreName": "musique concrete",
+      "positioning": {
+        "top": 19521,
+        "left": 425
+      },
+      "style": {
+        "color": "#43767b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/af16d538bad6b366ec21a609121156a6a091b498",
+        "title": "e.g. Pierre Henry \"Messe pour le temps présent: 2. Psyché rock\"",
+        "trackId": "1SeFJKXiXP8o374gDUylL9"
+      },
+      "elementId": "item5594",
+      "href": "https://everynoise.com/engenremap-musiqueconcrete.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item72",
   "href": "https://everynoise.com/artistprofile.html?id=1ZxfoDdlRykt721TIkTFCA",
-  "id": "1ZxfoDdlRykt721TIkTFCA",
+  "spotifyId": "1ZxfoDdlRykt721TIkTFCA",
+  "itunesId": null,
   "genres": [
-    "symphonicdeathmetal",
-    "czechmetal"
+    {
+      "genreName": "symphonic death metal",
+      "positioning": {
+        "top": 6260,
+        "left": 138
+      },
+      "style": {
+        "color": "#d75a65",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2ef2033513fc3393b39412ca3c27b503c8187eca",
+        "title": "e.g. Shade Empire \"Anti-Life Saviour\"",
+        "trackId": "6ZLvGsqHR5C5K230eFXDkb"
+      },
+      "elementId": "item3024",
+      "href": "https://everynoise.com/engenremap-symphonicdeathmetal.html"
+    },
+    {
+      "genreName": "czech metal",
+      "positioning": {
+        "top": 6382,
+        "left": 264
+      },
+      "style": {
+        "color": "#de593b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/083e6e0b45183415514dbcca2ddf7e9ce99a5fa6",
+        "title": "e.g. Debustrol \"Svět co zatočí s tebou\"",
+        "trackId": "3HrmIAy8BSK0SZ7QrcXZeg"
+      },
+      "elementId": "item3431",
+      "href": "https://everynoise.com/engenremap-czechmetal.html"
+    }
   ]
 }

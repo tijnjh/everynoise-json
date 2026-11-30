@@ -15,9 +15,44 @@
   },
   "elementId": "item95",
   "href": "https://everynoise.com/artistprofile.html?id=5LUSuwI4G6HVYWQA9I0UTN",
-  "id": "5LUSuwI4G6HVYWQA9I0UTN",
+  "spotifyId": "5LUSuwI4G6HVYWQA9I0UTN",
+  "itunesId": null,
   "genres": [
-    "japanesejazz",
-    "jazzorgan"
+    {
+      "genreName": "japanese jazz",
+      "positioning": {
+        "top": 14552,
+        "left": 779
+      },
+      "style": {
+        "color": "#7a8d97",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a1ba59e6e4bb0465d51a9053457e852f75ad6695",
+        "title": "e.g. Chihiro Yamanaka \"To S.\"",
+        "trackId": "1fxupOuHbut5ml1Dsu4q2c"
+      },
+      "elementId": "item2564",
+      "href": "https://everynoise.com/engenremap-japanesejazz.html"
+    },
+    {
+      "genreName": "jazz organ",
+      "positioning": {
+        "top": 16306,
+        "left": 870
+      },
+      "style": {
+        "color": "#778a83",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e3e38d7381670a7950b42ec17676fa392f42fd03",
+        "title": "e.g. Joey DeFrancesco \"Speak Softly Love\"",
+        "trackId": "59R3027volp4oRuROXZUji"
+      },
+      "elementId": "item3433",
+      "href": "https://everynoise.com/engenremap-jazzorgan.html"
+    }
   ]
 }

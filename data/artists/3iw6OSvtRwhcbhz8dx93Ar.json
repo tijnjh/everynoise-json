@@ -15,9 +15,44 @@
   },
   "elementId": "item20",
   "href": "https://everynoise.com/artistprofile.html?id=3iw6OSvtRwhcbhz8dx93Ar",
-  "id": "3iw6OSvtRwhcbhz8dx93Ar",
+  "spotifyId": "3iw6OSvtRwhcbhz8dx93Ar",
+  "itunesId": null,
   "genres": [
-    "leicesterindie",
-    "modernskapunk"
+    {
+      "genreName": "leicester indie",
+      "positioning": {
+        "top": 7461,
+        "left": 454
+      },
+      "style": {
+        "color": "#aa7e25",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cf214c70801df3b2fd9d3d1003d3b991e1065f1f",
+        "title": "e.g. Kasabian \"Fire\"",
+        "trackId": "0Ln5tJyLX5qusquBOtq7wf"
+      },
+      "elementId": "item2198",
+      "href": "https://everynoise.com/engenremap-leicesterindie.html"
+    },
+    {
+      "genreName": "modern ska punk",
+      "positioning": {
+        "top": 6641,
+        "left": 607
+      },
+      "style": {
+        "color": "#d5670d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2279012b4ca10857a65d7fab1de4ec0f426154da",
+        "title": "e.g. King Punch \"Chop Suey!\"",
+        "trackId": "193K4nBkXO1DhzvOx9UkCu"
+      },
+      "elementId": "item2698",
+      "href": "https://everynoise.com/engenremap-modernskapunk.html"
+    }
   ]
 }

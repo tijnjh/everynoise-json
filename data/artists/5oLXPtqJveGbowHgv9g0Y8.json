@@ -15,9 +15,44 @@
   },
   "elementId": "item21",
   "href": "https://everynoise.com/artistprofile.html?id=5oLXPtqJveGbowHgv9g0Y8",
-  "id": "5oLXPtqJveGbowHgv9g0Y8",
+  "spotifyId": "5oLXPtqJveGbowHgv9g0Y8",
+  "itunesId": 63806437,
   "genres": [
-    "minimalism",
-    "russiancontemporaryclassical"
+    {
+      "genreName": "minimalism",
+      "positioning": {
+        "top": 20923,
+        "left": 354
+      },
+      "style": {
+        "color": "#23a7af",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2ebf816cc705544460cc05dab25b874e149f624f",
+        "title": "e.g. Terry Riley \"A Rainbow in the Curved Air - Instrumental\"",
+        "trackId": "0aGvcIUEdMq9PelZIGJOBU"
+      },
+      "elementId": "item1716",
+      "href": "https://everynoise.com/engenremap-minimalism.html"
+    },
+    {
+      "genreName": "russian contemporary classical",
+      "positioning": {
+        "top": 21656,
+        "left": 335
+      },
+      "style": {
+        "color": "#229b8f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c317181ceca621478e88a8f86eb703e562cba381",
+        "title": "e.g. Vladimir Martynov \"Vladimir Martynov: The Beatitudes\"",
+        "trackId": "35bfCo1peMNIjrsrMPm7Aw"
+      },
+      "elementId": "item5289",
+      "href": "https://everynoise.com/engenremap-russiancontemporaryclassical.html"
+    }
   ]
 }

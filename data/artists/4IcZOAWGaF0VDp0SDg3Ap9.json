@@ -15,9 +15,44 @@
   },
   "elementId": "item81",
   "href": "https://everynoise.com/artistprofile.html?id=4IcZOAWGaF0VDp0SDg3Ap9",
-  "id": "4IcZOAWGaF0VDp0SDg3Ap9",
+  "spotifyId": "4IcZOAWGaF0VDp0SDg3Ap9",
+  "itunesId": null,
   "genres": [
-    "ukmetalcore",
-    "belfastmetal"
+    {
+      "genreName": "uk metalcore",
+      "positioning": {
+        "top": 5965,
+        "left": 214
+      },
+      "style": {
+        "color": "#dd591c",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d07d041e6882504c93433806e2adb9e50a919e1c",
+        "title": "e.g. While She Sleeps \"Silence Speaks\"",
+        "trackId": "2hpiAF6SdteB0RbSTSMaXq"
+      },
+      "elementId": "item487",
+      "href": "https://everynoise.com/engenremap-ukmetalcore.html"
+    },
+    {
+      "genreName": "belfast metal",
+      "positioning": {
+        "top": 8210,
+        "left": 165
+      },
+      "style": {
+        "color": "#d65d44",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/dc8e484f9d092467322eab4f842f8095511bfaeb",
+        "title": "e.g. The Crawling \"March of the Worm\"",
+        "trackId": "732QLUxaqT2ZoxdKvL5okh"
+      },
+      "elementId": "item5960",
+      "href": "https://everynoise.com/engenremap-belfastmetal.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item185",
   "href": "https://everynoise.com/artistprofile.html?id=3eK62D3oPi7k737yBUOeki",
-  "id": "3eK62D3oPi7k737yBUOeki",
+  "spotifyId": "3eK62D3oPi7k737yBUOeki",
+  "itunesId": 530415778,
   "genres": [
-    "yugoslavrock",
-    "synthprog"
+    {
+      "genreName": "yugoslav rock",
+      "positioning": {
+        "top": 9377,
+        "left": 599
+      },
+      "style": {
+        "color": "#a77e0b",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e57e563200bede32d3fd08a78d3c6ee982ee51a1",
+        "title": "e.g. Elektricni Orgazam \"Igra Rok En Rol Cela Jugoslavija\"",
+        "trackId": "2ZtBqDaSrcV3iA03zhNLrn"
+      },
+      "elementId": "item1500",
+      "href": "https://everynoise.com/engenremap-yugoslavrock.html"
+    },
+    {
+      "genreName": "synth prog",
+      "positioning": {
+        "top": 12734,
+        "left": 429
+      },
+      "style": {
+        "color": "#898467",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5f45f241f0b9671a37570002cb65aae7f2e9e69b",
+        "title": "e.g. Neuschwanstein \"Loafer Jack\"",
+        "trackId": "4XLBJiWoGg6BZhQsVAVHRp"
+      },
+      "elementId": "item3486",
+      "href": "https://everynoise.com/engenremap-synthprog.html"
+    }
   ]
 }

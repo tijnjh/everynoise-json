@@ -15,9 +15,44 @@
   },
   "elementId": "item16",
   "href": "https://everynoise.com/artistprofile.html?id=6K5m40eGoEYPBOg7hSLjwy",
-  "id": "6K5m40eGoEYPBOg7hSLjwy",
+  "spotifyId": "6K5m40eGoEYPBOg7hSLjwy",
+  "itunesId": null,
   "genres": [
-    "hokkaidoindie",
-    "japanesepostrock"
+    {
+      "genreName": "hokkaido indie",
+      "positioning": {
+        "top": 5766,
+        "left": 466
+      },
+      "style": {
+        "color": "#c4731a",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d39f7cda62521b3c20d9e390615dfb7e4112e4c4",
+        "title": "e.g. THE BOYS&GIRLS \"ボーイ\"",
+        "trackId": "6DIx4tdR6XXzBqVSC0iuZC"
+      },
+      "elementId": "item2479",
+      "href": "https://everynoise.com/engenremap-hokkaidoindie.html"
+    },
+    {
+      "genreName": "japanese post-rock",
+      "positioning": {
+        "top": 11198,
+        "left": 382
+      },
+      "style": {
+        "color": "#9f818f",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a7bb067ec5c3cab459fc903ec6391b0528d870e2",
+        "title": "e.g. World's End Girlfriend \"MEGURI\"",
+        "trackId": "3rHgjp293dDGaahZAiXWvl"
+      },
+      "elementId": "item2878",
+      "href": "https://everynoise.com/engenremap-japanesepostrock.html"
+    }
   ]
 }

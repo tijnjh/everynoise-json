@@ -15,9 +15,44 @@
   },
   "elementId": "item129",
   "href": "https://everynoise.com/artistprofile.html?id=2MR6cssG6XCiKDbQnmerDM",
-  "id": "2MR6cssG6XCiKDbQnmerDM",
+  "spotifyId": "2MR6cssG6XCiKDbQnmerDM",
+  "itunesId": null,
   "genres": [
-    "earlymodernclassical",
-    "swedishclassical"
+    {
+      "genreName": "early modern classical",
+      "positioning": {
+        "top": 21889,
+        "left": 370
+      },
+      "style": {
+        "color": "#209d99",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/657f11208b7634b7e309a9e2f59e4af51633e838",
+        "title": "e.g. Arnold Bax \"Folk Tale\"",
+        "trackId": "43RnDSM6Odhajk4TVhwxAa"
+      },
+      "elementId": "item816",
+      "href": "https://everynoise.com/engenremap-earlymodernclassical.html"
+    },
+    {
+      "genreName": "swedish classical",
+      "positioning": {
+        "top": 20836,
+        "left": 596
+      },
+      "style": {
+        "color": "#22925a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/37b649a6cf184e6da48cec08a0a5c4c0b436afb0",
+        "title": "e.g. Wilhelm Stenhammar \"Sången, Op. 44: Interlude\"",
+        "trackId": "6yQzbmfKXuzncC5ZaN7By8"
+      },
+      "elementId": "item5142",
+      "href": "https://everynoise.com/engenremap-swedishclassical.html"
+    }
   ]
 }

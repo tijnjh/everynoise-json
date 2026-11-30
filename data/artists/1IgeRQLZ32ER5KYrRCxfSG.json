@@ -15,9 +15,44 @@
   },
   "elementId": "item12",
   "href": "https://everynoise.com/artistprofile.html?id=1IgeRQLZ32ER5KYrRCxfSG",
-  "id": "1IgeRQLZ32ER5KYrRCxfSG",
+  "spotifyId": "1IgeRQLZ32ER5KYrRCxfSG",
+  "itunesId": 1145424499,
   "genres": [
-    "trapmetalitaliana",
-    "italianmetalcore"
+    {
+      "genreName": "trap metal italiana",
+      "positioning": {
+        "top": 7066,
+        "left": 767
+      },
+      "style": {
+        "color": "#b7820a",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9ac7c753868a9d96abcf6e0917e82f4557b71146",
+        "title": "e.g. Reakira \"Blackout\"",
+        "trackId": "5jlE4Q19CuMxAO7qb5mwnm"
+      },
+      "elementId": "item2665",
+      "href": "https://everynoise.com/engenremap-trapmetalitaliana.html"
+    },
+    {
+      "genreName": "italian metalcore",
+      "positioning": {
+        "top": 4296,
+        "left": 188
+      },
+      "style": {
+        "color": "#dc5c37",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/003a0031f904bde2b678c84dcb1b076b5a8b522d",
+        "title": "e.g. Elyne \"Outbreak\"",
+        "trackId": "2VpYbysGlfn5GXgksQtwUp"
+      },
+      "elementId": "item4579",
+      "href": "https://everynoise.com/engenremap-italianmetalcore.html"
+    }
   ]
 }

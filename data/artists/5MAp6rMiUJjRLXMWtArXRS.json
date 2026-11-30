@@ -15,9 +15,44 @@
   },
   "elementId": "item75",
   "href": "https://everynoise.com/artistprofile.html?id=5MAp6rMiUJjRLXMWtArXRS",
-  "id": "5MAp6rMiUJjRLXMWtArXRS",
+  "spotifyId": "5MAp6rMiUJjRLXMWtArXRS",
+  "itunesId": null,
   "genres": [
-    "dirtysouthrap",
-    "dfwrap"
+    {
+      "genreName": "dirty south rap",
+      "positioning": {
+        "top": 5026,
+        "left": 1088
+      },
+      "style": {
+        "color": "#a88603",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fd5772f3ae3cb39081bf578929ebe1e0790f1e8a",
+        "title": "e.g. Lil' Flip \"Sunshine (feat. Lea)\"",
+        "trackId": "4s0o8TJHfX9LLHa0umnOzT"
+      },
+      "elementId": "item207",
+      "href": "https://everynoise.com/engenremap-dirtysouthrap.html"
+    },
+    {
+      "genreName": "dfw rap",
+      "positioning": {
+        "top": 5581,
+        "left": 1097
+      },
+      "style": {
+        "color": "#9d8f02",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/54d242c4fafada31774b8ee17e5535c3e7044137",
+        "title": "e.g. Trapboy Freddy \"Freddy (feat. Young Thug)\"",
+        "trackId": "6f7yC0a5lTaUkZcSZ4Dz71"
+      },
+      "elementId": "item223",
+      "href": "https://everynoise.com/engenremap-dfwrap.html"
+    }
   ]
 }

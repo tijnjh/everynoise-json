@@ -15,10 +15,62 @@
   },
   "elementId": "item60",
   "href": "https://everynoise.com/artistprofile.html?id=4LqOXSYI0OCSIk8GxajZrd",
-  "id": "4LqOXSYI0OCSIk8GxajZrd",
+  "spotifyId": "4LqOXSYI0OCSIk8GxajZrd",
+  "itunesId": null,
   "genres": [
-    "ecuadorianindie",
-    "postpunkmexicano",
-    "latinshoegaze"
+    {
+      "genreName": "ecuadorian indie",
+      "positioning": {
+        "top": 8174,
+        "left": 700
+      },
+      "style": {
+        "color": "#9c8634",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b4f9e28ed9f7c8c0be6ad7481a1a2f47e10cafb3",
+        "title": "e.g. Jodamassa \"Charanga\"",
+        "trackId": "1FX3XsuFn2xIOMncjF2iSV"
+      },
+      "elementId": "item2749",
+      "href": "https://everynoise.com/engenremap-ecuadorianindie.html"
+    },
+    {
+      "genreName": "post-punk mexicano",
+      "positioning": {
+        "top": 3916,
+        "left": 412
+      },
+      "style": {
+        "color": "#b68379",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/383efc8ecece4322d7082f2e6b32fc0bec8e9d27",
+        "title": "e.g. Vacíos Cuerpos \"Hoy Solo Quiero Odiar\"",
+        "trackId": "6d4TnEhdm5ohWkhhV6D7zy"
+      },
+      "elementId": "item4191",
+      "href": "https://everynoise.com/engenremap-postpunkmexicano.html"
+    },
+    {
+      "genreName": "latin shoegaze",
+      "positioning": {
+        "top": 7842,
+        "left": 198
+      },
+      "style": {
+        "color": "#a87f9b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/70e57d65228c60f3af28e3ef7c0e25116120349c",
+        "title": "e.g. Pyramides \"Caoscalma\"",
+        "trackId": "66oDBFmPO40WeOufdesXue"
+      },
+      "elementId": "item5105",
+      "href": "https://everynoise.com/engenremap-latinshoegaze.html"
+    }
   ]
 }

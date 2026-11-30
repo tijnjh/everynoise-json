@@ -15,9 +15,44 @@
   },
   "elementId": "item16",
   "href": "https://everynoise.com/artistprofile.html?id=5ucZzHHKydsmjyZJT9vOWe",
-  "id": "5ucZzHHKydsmjyZJT9vOWe",
+  "spotifyId": "5ucZzHHKydsmjyZJT9vOWe",
+  "itunesId": null,
   "genres": [
-    "taiwanpunk",
-    "taiwanrock"
+    {
+      "genreName": "taiwan punk",
+      "positioning": {
+        "top": 4500,
+        "left": 321
+      },
+      "style": {
+        "color": "#cf6a14",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/20ee4ded0efe907316922318eb9afbb1afd30262",
+        "title": "e.g. EmptyORio \"雨\"",
+        "trackId": "0Ou6DX7cbRYrofS4gLe88v"
+      },
+      "elementId": "item2740",
+      "href": "https://everynoise.com/engenremap-taiwanpunk.html"
+    },
+    {
+      "genreName": "taiwan rock",
+      "positioning": {
+        "top": 5627,
+        "left": 410
+      },
+      "style": {
+        "color": "#b6791c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e046669c9db4b7ee8d8a63761988c95bd03ac9e8",
+        "title": "e.g. SADOG \"我是海浪\"",
+        "trackId": "7DkN63ZK2OmsoXUDiR1XDI"
+      },
+      "elementId": "item3447",
+      "href": "https://everynoise.com/engenremap-taiwanrock.html"
+    }
   ]
 }

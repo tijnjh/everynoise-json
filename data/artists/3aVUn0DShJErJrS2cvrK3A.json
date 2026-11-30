@@ -15,9 +15,44 @@
   },
   "elementId": "item62",
   "href": "https://everynoise.com/artistprofile.html?id=3aVUn0DShJErJrS2cvrK3A",
-  "id": "3aVUn0DShJErJrS2cvrK3A",
+  "spotifyId": "3aVUn0DShJErJrS2cvrK3A",
+  "itunesId": null,
   "genres": [
-    "sambapaulista",
-    "rodadesamba"
+    {
+      "genreName": "samba paulista",
+      "positioning": {
+        "top": 12934,
+        "left": 870
+      },
+      "style": {
+        "color": "#968605",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3183736943d809216162f73cb1e63fc207a5a8b2",
+        "title": "e.g. Quinteto em Branco e Preto \"Patrimônio da Humanidade\"",
+        "trackId": "5zPrhDGuaBGLeDkj6qme02"
+      },
+      "elementId": "item1636",
+      "href": "https://everynoise.com/engenremap-sambapaulista.html"
+    },
+    {
+      "genreName": "roda de samba",
+      "positioning": {
+        "top": 12648,
+        "left": 858
+      },
+      "style": {
+        "color": "#9f8802",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f6460bc68c99c7c67e3fd2a687a83140e37a6f87",
+        "title": "e.g. Wilson Moreira \"Judia De Mim - Ao Vivo\"",
+        "trackId": "1CBqg3NfOP3XBtffD6zaJR"
+      },
+      "elementId": "item1798",
+      "href": "https://everynoise.com/engenremap-rodadesamba.html"
+    }
   ]
 }

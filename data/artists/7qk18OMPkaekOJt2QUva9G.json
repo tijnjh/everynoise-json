@@ -15,11 +15,80 @@
   },
   "elementId": "item107",
   "href": "https://everynoise.com/artistprofile.html?id=7qk18OMPkaekOJt2QUva9G",
-  "id": "7qk18OMPkaekOJt2QUva9G",
+  "spotifyId": "7qk18OMPkaekOJt2QUva9G",
+  "itunesId": null,
   "genres": [
-    "intelligentdancemusic",
-    "glitch",
-    "finnishexperimental",
-    "finnishtechno"
+    {
+      "genreName": "intelligent dance music",
+      "positioning": {
+        "top": 6136,
+        "left": 772
+      },
+      "style": {
+        "color": "#9885b0",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b938d7e5addec0a27260b7002b94fce4fe53f152",
+        "title": "e.g. Autechre \"Bike\"",
+        "trackId": "65aOpbmM4eUogQaVEx8fCp"
+      },
+      "elementId": "item887",
+      "href": "https://everynoise.com/engenremap-intelligentdancemusic.html"
+    },
+    {
+      "genreName": "glitch",
+      "positioning": {
+        "top": 10664,
+        "left": 646
+      },
+      "style": {
+        "color": "#7f829d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/dce521b6eeb19252ae7c0127956cefc83184d7fa",
+        "title": "e.g. Frank Bretschneider \"A soft throbbing of time\"",
+        "trackId": "1IRR93lVJMvpGYSeGSyIAl"
+      },
+      "elementId": "item1987",
+      "href": "https://everynoise.com/engenremap-glitch.html"
+    },
+    {
+      "genreName": "finnish experimental",
+      "positioning": {
+        "top": 11343,
+        "left": 588
+      },
+      "style": {
+        "color": "#6f93b1",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e20612d25e702760c2243d3e5bc7665a98b2b17c",
+        "title": "e.g. Pan Sonic \"Lähetys / Transmission - Mixed\"",
+        "trackId": "2bsjrsR0x8wYdv65fmiLsy"
+      },
+      "elementId": "item5310",
+      "href": "https://everynoise.com/engenremap-finnishexperimental.html"
+    },
+    {
+      "genreName": "finnish techno",
+      "positioning": {
+        "top": 1651,
+        "left": 1071
+      },
+      "style": {
+        "color": "#b584cf",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1773b6d38a945bf411df026fe097fde5a17a32e6",
+        "title": "e.g. Sansibar \"Liquid Programming\"",
+        "trackId": "7jupAgtwAjpZHUOSSwRvfu"
+      },
+      "elementId": "item5674",
+      "href": "https://everynoise.com/engenremap-finnishtechno.html"
+    }
   ]
 }

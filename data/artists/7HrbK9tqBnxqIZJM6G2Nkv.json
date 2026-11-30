@@ -15,9 +15,44 @@
   },
   "elementId": "item120",
   "href": "https://everynoise.com/artistprofile.html?id=7HrbK9tqBnxqIZJM6G2Nkv",
-  "id": "7HrbK9tqBnxqIZJM6G2Nkv",
+  "spotifyId": "7HrbK9tqBnxqIZJM6G2Nkv",
+  "itunesId": 1024633087,
   "genres": [
-    "ukrainianrock",
-    "classicukrainianpop"
+    {
+      "genreName": "ukrainian rock",
+      "positioning": {
+        "top": 6302,
+        "left": 703
+      },
+      "style": {
+        "color": "#a78419",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9ca8bb4df0f3b130482e825fd23cd84e6f2f5b9a",
+        "title": "e.g. Motor'Rolla \"Восьмий колір\"",
+        "trackId": "5grohwSCKaYj35Ea8LjpUT"
+      },
+      "elementId": "item1360",
+      "href": "https://everynoise.com/engenremap-ukrainianrock.html"
+    },
+    {
+      "genreName": "classic ukrainian pop",
+      "positioning": {
+        "top": 14427,
+        "left": 561
+      },
+      "style": {
+        "color": "#818d08",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ce2732b1584593d34905e6c1bb09454a0c44b87e",
+        "title": "e.g. Василь Зінкевич \"Гуцулка Ксеня\"",
+        "trackId": "79I8lvQRU3yrhXAOeNuJwC"
+      },
+      "elementId": "item5434",
+      "href": "https://everynoise.com/engenremap-classicukrainianpop.html"
+    }
   ]
 }

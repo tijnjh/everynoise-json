@@ -15,9 +15,44 @@
   },
   "elementId": "item6",
   "href": "https://everynoise.com/artistprofile.html?id=6niO7WSbw5n0nD58jPi2Mx",
-  "id": "6niO7WSbw5n0nD58jPi2Mx",
+  "spotifyId": "6niO7WSbw5n0nD58jPi2Mx",
+  "itunesId": null,
   "genres": [
-    "industrialpop",
-    "swedishsynth"
+    {
+      "genreName": "industrial pop",
+      "positioning": {
+        "top": 2630,
+        "left": 561
+      },
+      "style": {
+        "color": "#be7b33",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/660af371ad69a40d98af3518834c6899facabe7c",
+        "title": "e.g. KANGA \"Going Red\"",
+        "trackId": "7jzumyCOXTLPX236mpjhP3"
+      },
+      "elementId": "item2880",
+      "href": "https://everynoise.com/engenremap-industrialpop.html"
+    },
+    {
+      "genreName": "swedish synth",
+      "positioning": {
+        "top": 2148,
+        "left": 777
+      },
+      "style": {
+        "color": "#bb865b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0e1db8322584dbfe4c7aada524283d24eb5c24c4",
+        "title": "e.g. Train To Spain \"My Spirit Is Free\"",
+        "trackId": "2tikUlxgcB4v7PYPgqU5aC"
+      },
+      "elementId": "item3050",
+      "href": "https://everynoise.com/engenremap-swedishsynth.html"
+    }
   ]
 }

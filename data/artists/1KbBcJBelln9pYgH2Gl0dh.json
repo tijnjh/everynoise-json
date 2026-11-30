@@ -15,9 +15,44 @@
   },
   "elementId": "item60",
   "href": "https://everynoise.com/artistprofile.html?id=1KbBcJBelln9pYgH2Gl0dh",
-  "id": "1KbBcJBelln9pYgH2Gl0dh",
+  "spotifyId": "1KbBcJBelln9pYgH2Gl0dh",
+  "itunesId": null,
   "genres": [
-    "musicamocambicana",
-    "marrabenta"
+    {
+      "genreName": "musica mocambicana",
+      "positioning": {
+        "top": 10648,
+        "left": 967
+      },
+      "style": {
+        "color": "#a58b1b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d1e9ffbd3a4d3dab32ff0afcfcc19b5628b4697c",
+        "title": "e.g. Ziqo \"Vamos Embora (Remastered)\"",
+        "trackId": "5t1Qo7f61ab1Fok1UqeBCk"
+      },
+      "elementId": "item4271",
+      "href": "https://everynoise.com/engenremap-musicamocambicana.html"
+    },
+    {
+      "genreName": "marrabenta",
+      "positioning": {
+        "top": 11167,
+        "left": 982
+      },
+      "style": {
+        "color": "#a48617",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5860f7267dcdb1b81526fed1248676a46652326b",
+        "title": "e.g. Alexandre Langa \"Nha Tihela Muchado\"",
+        "trackId": "0IUo3cALLs5mk7rVB4nwOP"
+      },
+      "elementId": "item5254",
+      "href": "https://everynoise.com/engenremap-marrabenta.html"
+    }
   ]
 }

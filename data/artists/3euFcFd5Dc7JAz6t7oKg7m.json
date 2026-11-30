@@ -15,9 +15,44 @@
   },
   "elementId": "item54",
   "href": "https://everynoise.com/artistprofile.html?id=3euFcFd5Dc7JAz6t7oKg7m",
-  "id": "3euFcFd5Dc7JAz6t7oKg7m",
+  "spotifyId": "3euFcFd5Dc7JAz6t7oKg7m",
+  "itunesId": null,
   "genres": [
-    "vpop",
-    "vietchillrap"
+    {
+      "genreName": "v-pop",
+      "positioning": {
+        "top": 10785,
+        "left": 724
+      },
+      "style": {
+        "color": "#8c9407",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3b933496e9fbf6f241ab0b5758413c3297e7524e",
+        "title": "e.g. Miu Lê \"Vì Mẹ Anh Bắt Chia Tay\"",
+        "trackId": "5mG5cQE6SEYxnGCX3I09IC"
+      },
+      "elementId": "item345",
+      "href": "https://everynoise.com/engenremap-vpop.html"
+    },
+    {
+      "genreName": "viet chill rap",
+      "positioning": {
+        "top": 11041,
+        "left": 939
+      },
+      "style": {
+        "color": "#6fa243",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a8beace33a186f069ad461da1e408844e9f86257",
+        "title": "e.g. DucMinh \"Ngủ sớm đi em\"",
+        "trackId": "4npevI1mOdm4ZQBkfBjHj4"
+      },
+      "elementId": "item2072",
+      "href": "https://everynoise.com/engenremap-vietchillrap.html"
+    }
   ]
 }

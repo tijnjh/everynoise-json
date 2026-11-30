@@ -15,9 +15,44 @@
   },
   "elementId": "item11",
   "href": "https://everynoise.com/artistprofile.html?id=5XeW4GrOw5InOknCsAo1Js",
-  "id": "5XeW4GrOw5InOknCsAo1Js",
+  "spotifyId": "5XeW4GrOw5InOknCsAo1Js",
+  "itunesId": null,
   "genres": [
-    "familygospel",
-    "baptistgospel"
+    {
+      "genreName": "family gospel",
+      "positioning": {
+        "top": 13515,
+        "left": 537
+      },
+      "style": {
+        "color": "#759409",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/877a92acd7ecc1fc1e8f17394d41f80dd432f60a",
+        "title": "e.g. The Whisnants \"Is Anything Too Hard For God?\"",
+        "trackId": "5pH7ZbZYrU4o7JC0KbyLq4"
+      },
+      "elementId": "item2887",
+      "href": "https://everynoise.com/engenremap-familygospel.html"
+    },
+    {
+      "genreName": "baptist gospel",
+      "positioning": {
+        "top": 18159,
+        "left": 341
+      },
+      "style": {
+        "color": "#4d9f16",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3ebf7cf58bb2688dba02c92c66d40bacda4a991b",
+        "title": "e.g. Hylander Singing Men \"Blessed Be the Name of the Lord\"",
+        "trackId": "4ei9Dp9BFU8z1PBlFU993y"
+      },
+      "elementId": "item4034",
+      "href": "https://everynoise.com/engenremap-baptistgospel.html"
+    }
   ]
 }

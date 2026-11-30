@@ -15,10 +15,62 @@
   },
   "elementId": "item152",
   "href": "https://everynoise.com/artistprofile.html?id=3NyNPJaemMYsL14DK2tO01",
-  "id": "3NyNPJaemMYsL14DK2tO01",
+  "spotifyId": "3NyNPJaemMYsL14DK2tO01",
+  "itunesId": null,
   "genres": [
-    "dancepop",
-    "postteenpop",
-    "talentshow"
+    {
+      "genreName": "dance pop",
+      "positioning": {
+        "top": 3478,
+        "left": 862
+      },
+      "style": {
+        "color": "#b7840b",
+        "fontSize": "131%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6de2791f84c1d637a0e24734b6df3997cc742da4",
+        "title": "e.g. Britney Spears \"Toxic\"",
+        "trackId": "6I9VzXrHxO9rA9A5euc8Ak"
+      },
+      "elementId": "item8",
+      "href": "https://everynoise.com/engenremap-dancepop.html"
+    },
+    {
+      "genreName": "post-teen pop",
+      "positioning": {
+        "top": 4676,
+        "left": 711
+      },
+      "style": {
+        "color": "#b18604",
+        "fontSize": "112%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5c12459078663a786a28fc43ad3dd306f6bf6bc5",
+        "title": "e.g. Jesse McCartney \"Beautiful Soul\"",
+        "trackId": "1HwpWwa6bnqqRhK8agG4RS"
+      },
+      "elementId": "item107",
+      "href": "https://everynoise.com/engenremap-postteenpop.html"
+    },
+    {
+      "genreName": "talent show",
+      "positioning": {
+        "top": 4617,
+        "left": 683
+      },
+      "style": {
+        "color": "#b18405",
+        "fontSize": "111%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9569ed39233720069f71c9e0503af9b2862c33d6",
+        "title": "e.g. Olly Murs \"Troublemaker (feat. Flo Rida)\"",
+        "trackId": "6s8nHXTJVqFjXE4yVZPDHR"
+      },
+      "elementId": "item112",
+      "href": "https://everynoise.com/engenremap-talentshow.html"
+    }
   ]
 }

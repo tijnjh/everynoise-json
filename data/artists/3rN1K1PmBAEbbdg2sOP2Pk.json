@@ -15,9 +15,44 @@
   },
   "elementId": "item1",
   "href": "https://everynoise.com/artistprofile.html?id=3rN1K1PmBAEbbdg2sOP2Pk",
-  "id": "3rN1K1PmBAEbbdg2sOP2Pk",
+  "spotifyId": "3rN1K1PmBAEbbdg2sOP2Pk",
+  "itunesId": 1538053275,
   "genres": [
-    "mezwed",
-    "libyanhiphop"
+    {
+      "genreName": "mezwed",
+      "positioning": {
+        "top": 11279,
+        "left": 708
+      },
+      "style": {
+        "color": "#b97102",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/be6af339268ab490bda9b98bd875058cba122b2e",
+        "title": "e.g. Hedi Donia \"Sidi Ali Azzouz\"",
+        "trackId": "0mkN0LjIxhXqooH4NPbAvI"
+      },
+      "elementId": "item4908",
+      "href": "https://everynoise.com/engenremap-mezwed.html"
+    },
+    {
+      "genreName": "libyan hip hop",
+      "positioning": {
+        "top": 12264,
+        "left": 1062
+      },
+      "style": {
+        "color": "#958e11",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a566e48f8e4151cd02f44eafa718b551327a215d",
+        "title": "e.g. Mc Zofree \"3 دقايق بس\"",
+        "trackId": "0FSqW7VZCO8HMmuUKPlmnw"
+      },
+      "elementId": "item5472",
+      "href": "https://everynoise.com/engenremap-libyanhiphop.html"
+    }
   ]
 }

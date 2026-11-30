@@ -15,9 +15,44 @@
   },
   "elementId": "item52",
   "href": "https://everynoise.com/artistprofile.html?id=417rMeQ1e1B90lsiS1iMZ1",
-  "id": "417rMeQ1e1B90lsiS1iMZ1",
+  "spotifyId": "417rMeQ1e1B90lsiS1iMZ1",
+  "itunesId": null,
   "genres": [
-    "germanrock",
-    "neuedeutschewelle"
+    {
+      "genreName": "german rock",
+      "positioning": {
+        "top": 8236,
+        "left": 621
+      },
+      "style": {
+        "color": "#ad730b",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/02aa55629a354795469a22482175e388449acb92",
+        "title": "e.g. BAP \"Verdamp lang her\"",
+        "trackId": "12Gf7Ffl7pxj7mQF1ehRBy"
+      },
+      "elementId": "item431",
+      "href": "https://everynoise.com/engenremap-germanrock.html"
+    },
+    {
+      "genreName": "neue deutsche welle",
+      "positioning": {
+        "top": 7002,
+        "left": 841
+      },
+      "style": {
+        "color": "#ad7523",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/84a9dcaf11a31b02a329b42542377706302c9538",
+        "title": "e.g. Fehlfarben \"Ein Jahr (Es geht voran)\"",
+        "trackId": "6mMUoEgOl1yuGMJ6dfHzh6"
+      },
+      "elementId": "item1631",
+      "href": "https://everynoise.com/engenremap-neuedeutschewelle.html"
+    }
   ]
 }

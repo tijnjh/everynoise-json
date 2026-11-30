@@ -15,9 +15,44 @@
   },
   "elementId": "item60",
   "href": "https://everynoise.com/artistprofile.html?id=1q3GVMB0xYtgJRpAJCVSmG",
-  "id": "1q3GVMB0xYtgJRpAJCVSmG",
+  "spotifyId": "1q3GVMB0xYtgJRpAJCVSmG",
+  "itunesId": null,
   "genres": [
-    "classicdiscopolo",
-    "classicpolishpop"
+    {
+      "genreName": "classic disco polo",
+      "positioning": {
+        "top": 1946,
+        "left": 1009
+      },
+      "style": {
+        "color": "#c78014",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/83367d7817cc19b4f48e88803df5c4c86b284471",
+        "title": "e.g. Mejk \"Tańczę z Nim do Rana\"",
+        "trackId": "4XnfcVaEFJc7mAJJbs1PNk"
+      },
+      "elementId": "item1341",
+      "href": "https://everynoise.com/engenremap-classicdiscopolo.html"
+    },
+    {
+      "genreName": "classic polish pop",
+      "positioning": {
+        "top": 15225,
+        "left": 741
+      },
+      "style": {
+        "color": "#718e07",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a9726889a2ff87b640b0d70fbea1a0df858fcbdd",
+        "title": "e.g. Zbigniew Zamachowski \"Kobiety jak te kwiaty\"",
+        "trackId": "0EUxk35x2a4KhZj9OE9uMC"
+      },
+      "elementId": "item1855",
+      "href": "https://everynoise.com/engenremap-classicpolishpop.html"
+    }
   ]
 }

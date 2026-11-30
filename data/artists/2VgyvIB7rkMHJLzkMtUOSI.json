@@ -15,9 +15,44 @@
   },
   "elementId": "item50",
   "href": "https://everynoise.com/artistprofile.html?id=2VgyvIB7rkMHJLzkMtUOSI",
-  "id": "2VgyvIB7rkMHJLzkMtUOSI",
+  "spotifyId": "2VgyvIB7rkMHJLzkMtUOSI",
+  "itunesId": null,
   "genres": [
-    "peruvianrock",
-    "rockgotico"
+    {
+      "genreName": "peruvian rock",
+      "positioning": {
+        "top": 8546,
+        "left": 588
+      },
+      "style": {
+        "color": "#b77a1c",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0823814c5199e90a5c2e7d254cc1a06eb110bddc",
+        "title": "e.g. Cementerio Club \"Inmortales\"",
+        "trackId": "79VP5Ap32a7ilnhZL0nn8v"
+      },
+      "elementId": "item1535",
+      "href": "https://everynoise.com/engenremap-peruvianrock.html"
+    },
+    {
+      "genreName": "rock gotico",
+      "positioning": {
+        "top": 4705,
+        "left": 402
+      },
+      "style": {
+        "color": "#ba7759",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2f1c704414d712120d404b3cc82658d4fc20c3a7",
+        "title": "e.g. Los Carniceros Del Norte \"Nekromanticos\"",
+        "trackId": "48v1kQF55KmH9Mo22KNSjq"
+      },
+      "elementId": "item4545",
+      "href": "https://everynoise.com/engenremap-rockgotico.html"
+    }
   ]
 }

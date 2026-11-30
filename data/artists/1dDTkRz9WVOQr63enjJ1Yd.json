@@ -15,9 +15,44 @@
   },
   "elementId": "item85",
   "href": "https://everynoise.com/artistprofile.html?id=1dDTkRz9WVOQr63enjJ1Yd",
-  "id": "1dDTkRz9WVOQr63enjJ1Yd",
+  "spotifyId": "1dDTkRz9WVOQr63enjJ1Yd",
+  "itunesId": null,
   "genres": [
-    "germantechno",
-    "minimaltechno"
+    {
+      "genreName": "german techno",
+      "positioning": {
+        "top": 1479,
+        "left": 1055
+      },
+      "style": {
+        "color": "#be848a",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/852f930a7028eed234e29ff035a9c8f42a5f5449",
+        "title": "e.g. Marc Romboy \"Atlas - Adriatique Remix\"",
+        "trackId": "1Ou1g6tCGdwp2SFnNyfZXw"
+      },
+      "elementId": "item392",
+      "href": "https://everynoise.com/engenremap-germantechno.html"
+    },
+    {
+      "genreName": "minimal techno",
+      "positioning": {
+        "top": 964,
+        "left": 1261
+      },
+      "style": {
+        "color": "#ae91c7",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a2b5c546aa604c205ddbada01421a9f938e542c8",
+        "title": "e.g. Ricardo Villalobos \"Recat\"",
+        "trackId": "5AxF9GFsJIMZMBgvxhazMi"
+      },
+      "elementId": "item809",
+      "href": "https://everynoise.com/engenremap-minimaltechno.html"
+    }
   ]
 }

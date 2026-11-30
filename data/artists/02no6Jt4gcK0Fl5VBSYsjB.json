@@ -15,9 +15,44 @@
   },
   "elementId": "item122",
   "href": "https://everynoise.com/artistprofile.html?id=02no6Jt4gcK0Fl5VBSYsjB",
-  "id": "02no6Jt4gcK0Fl5VBSYsjB",
+  "spotifyId": "02no6Jt4gcK0Fl5VBSYsjB",
+  "itunesId": null,
   "genres": [
-    "scottishrock",
-    "edinburghindie"
+    {
+      "genreName": "scottish rock",
+      "positioning": {
+        "top": 7878,
+        "left": 406
+      },
+      "style": {
+        "color": "#ae7a25",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4c4e9445462a39692536aa21df72daef1d0a71d4",
+        "title": "e.g. Frightened Rabbit \"The Woodpile\"",
+        "trackId": "5Zt5q2j5OEdcR3HtwxivZQ"
+      },
+      "elementId": "item711",
+      "href": "https://everynoise.com/engenremap-scottishrock.html"
+    },
+    {
+      "genreName": "edinburgh indie",
+      "positioning": {
+        "top": 8112,
+        "left": 422
+      },
+      "style": {
+        "color": "#a38237",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bde1c733de73f90a27cdecc15982b4f09b910875",
+        "title": "e.g. Vistas \"Stranger\"",
+        "trackId": "6rpmHPyW3hakVFHQyzQpjj"
+      },
+      "elementId": "item4184",
+      "href": "https://everynoise.com/engenremap-edinburghindie.html"
+    }
   ]
 }

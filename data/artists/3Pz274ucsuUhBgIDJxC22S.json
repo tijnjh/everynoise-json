@@ -15,9 +15,44 @@
   },
   "elementId": "item101",
   "href": "https://everynoise.com/artistprofile.html?id=3Pz274ucsuUhBgIDJxC22S",
-  "id": "3Pz274ucsuUhBgIDJxC22S",
+  "spotifyId": "3Pz274ucsuUhBgIDJxC22S",
+  "itunesId": null,
   "genres": [
-    "australianindierock",
-    "brisbaneindie"
+    {
+      "genreName": "australian indie rock",
+      "positioning": {
+        "top": 6952,
+        "left": 429
+      },
+      "style": {
+        "color": "#af8129",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/12e07d5336a7429893df329d5ccf433ecf065b38",
+        "title": "e.g. Death by Denim \"Cigarettes and Honey\"",
+        "trackId": "34lLL6GtDQhihPs0MHKwTX"
+      },
+      "elementId": "item1758",
+      "href": "https://everynoise.com/engenremap-australianindierock.html"
+    },
+    {
+      "genreName": "brisbane indie",
+      "positioning": {
+        "top": 7383,
+        "left": 374
+      },
+      "style": {
+        "color": "#b17d24",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ea3f9b4983a98deab408c6194eccfada29572e62",
+        "title": "e.g. WAAX \"Same Same\"",
+        "trackId": "5P4xggvDk42lDegvDVXDgu"
+      },
+      "elementId": "item1764",
+      "href": "https://everynoise.com/engenremap-brisbaneindie.html"
+    }
   ]
 }

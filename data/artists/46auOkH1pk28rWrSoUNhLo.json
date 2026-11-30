@@ -15,9 +15,44 @@
   },
   "elementId": "item5",
   "href": "https://everynoise.com/artistprofile.html?id=46auOkH1pk28rWrSoUNhLo",
-  "id": "46auOkH1pk28rWrSoUNhLo",
+  "spotifyId": "46auOkH1pk28rWrSoUNhLo",
+  "itunesId": 1319633580,
   "genres": [
-    "alternativecountry",
-    "queercountry"
+    {
+      "genreName": "alternative country",
+      "positioning": {
+        "top": 13454,
+        "left": 542
+      },
+      "style": {
+        "color": "#818d1a",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/262e8c745ee4b8296c04c197e56b43c7c1761847",
+        "title": "e.g. The Bottle Rockets \"Indianapolis\"",
+        "trackId": "4dCFpIPmSWi2fDQvcdp9dK"
+      },
+      "elementId": "item810",
+      "href": "https://everynoise.com/engenremap-alternativecountry.html"
+    },
+    {
+      "genreName": "queer country",
+      "positioning": {
+        "top": 13404,
+        "left": 581
+      },
+      "style": {
+        "color": "#78940a",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/24be79cfcba71cdd134c220b40ae4fb9bfb1d5eb",
+        "title": "e.g. Paisley Fields \"Ride Me Cowboy\"",
+        "trackId": "3TdwOxeKcl7yhvTas8mqiB"
+      },
+      "elementId": "item2769",
+      "href": "https://everynoise.com/engenremap-queercountry.html"
+    }
   ]
 }

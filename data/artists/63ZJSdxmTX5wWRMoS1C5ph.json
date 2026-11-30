@@ -15,10 +15,62 @@
   },
   "elementId": "item82",
   "href": "https://everynoise.com/artistprofile.html?id=63ZJSdxmTX5wWRMoS1C5ph",
-  "id": "63ZJSdxmTX5wWRMoS1C5ph",
+  "spotifyId": "63ZJSdxmTX5wWRMoS1C5ph",
+  "itunesId": null,
   "genres": [
-    "contemporaryjazz",
-    "swedishjazz",
-    "germanjazz"
+    {
+      "genreName": "contemporary jazz",
+      "positioning": {
+        "top": 17315,
+        "left": 642
+      },
+      "style": {
+        "color": "#58969b",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/66b5a0b90a8ca545cd398628caf30b5b72830a56",
+        "title": "e.g. Aaron Parks \"Doors Open\"",
+        "trackId": "5Bbz9Zy8xRLCzd2AjsXU4R"
+      },
+      "elementId": "item1526",
+      "href": "https://everynoise.com/engenremap-contemporaryjazz.html"
+    },
+    {
+      "genreName": "swedish jazz",
+      "positioning": {
+        "top": 17926,
+        "left": 721
+      },
+      "style": {
+        "color": "#4f9a62",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a1a7acbbbdb7399646f5a00c3e5d7c5ec03d173b",
+        "title": "e.g. Esbjörn Svensson Trio \"Where We Used To Live\"",
+        "trackId": "0Y6WjYBWld3reWsTMT8FTd"
+      },
+      "elementId": "item1974",
+      "href": "https://everynoise.com/engenremap-swedishjazz.html"
+    },
+    {
+      "genreName": "german jazz",
+      "positioning": {
+        "top": 17692,
+        "left": 724
+      },
+      "style": {
+        "color": "#539798",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1fc84f3f3cf9564d680c1a6a1f76299e9cc705cf",
+        "title": "e.g. Michael Wollny \"Velvet Gloves & Spit\"",
+        "trackId": "5AbvIJTlfp52S6b9WipNBC"
+      },
+      "elementId": "item2730",
+      "href": "https://everynoise.com/engenremap-germanjazz.html"
+    }
   ]
 }

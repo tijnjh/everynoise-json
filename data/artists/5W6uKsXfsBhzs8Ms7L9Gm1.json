@@ -15,9 +15,44 @@
   },
   "elementId": "item29",
   "href": "https://everynoise.com/artistprofile.html?id=5W6uKsXfsBhzs8Ms7L9Gm1",
-  "id": "5W6uKsXfsBhzs8Ms7L9Gm1",
+  "spotifyId": "5W6uKsXfsBhzs8Ms7L9Gm1",
+  "itunesId": null,
   "genres": [
-    "newwaveofspeedmetal",
-    "metalcolombiano"
+    {
+      "genreName": "new wave of speed metal",
+      "positioning": {
+        "top": 8173,
+        "left": 149
+      },
+      "style": {
+        "color": "#e84555",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4beca3816073343d46d9d27b90895c38893cfb26",
+        "title": "e.g. Vulture \"Clashing Iron\"",
+        "trackId": "2NsrYs5oiRWd7Z9ncZ7rtI"
+      },
+      "elementId": "item4380",
+      "href": "https://everynoise.com/engenremap-newwaveofspeedmetal.html"
+    },
+    {
+      "genreName": "metal colombiano",
+      "positioning": {
+        "top": 9871,
+        "left": 205
+      },
+      "style": {
+        "color": "#e24762",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/edd3818f3a3da6ef0eeca773457c3253125b995c",
+        "title": "e.g. Tears of Misery \"Dioses de Barro\"",
+        "trackId": "0y5TLhVLCtjPagLBPRBFpY"
+      },
+      "elementId": "item4448",
+      "href": "https://everynoise.com/engenremap-metalcolombiano.html"
+    }
   ]
 }

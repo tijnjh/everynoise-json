@@ -15,9 +15,44 @@
   },
   "elementId": "item8",
   "href": "https://everynoise.com/artistprofile.html?id=2RXsHRCnva6BsZ12SSAzcz",
-  "id": "2RXsHRCnva6BsZ12SSAzcz",
+  "spotifyId": "2RXsHRCnva6BsZ12SSAzcz",
+  "itunesId": 858421,
   "genres": [
-    "harlemrenaissance",
-    "cabaret"
+    {
+      "genreName": "harlem renaissance",
+      "positioning": {
+        "top": 20310,
+        "left": 975
+      },
+      "style": {
+        "color": "#478b4d",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f3d58ee1ae160241f660bb42c57033819980a16c",
+        "title": "e.g. Fats Waller \"Ain't Misbehavin'\"",
+        "trackId": "3BFRqZFLSrqtQr6cjHbAxU"
+      },
+      "elementId": "item1088",
+      "href": "https://everynoise.com/engenremap-harlemrenaissance.html"
+    },
+    {
+      "genreName": "cabaret",
+      "positioning": {
+        "top": 21099,
+        "left": 849
+      },
+      "style": {
+        "color": "#419112",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0829a40981ec4710e3536b48464d2ec0643b04f6",
+        "title": "e.g. Joséphine Baker \"De Temps en Temps\"",
+        "trackId": "76jd74pjVZT9MlEozWQM5u"
+      },
+      "elementId": "item4331",
+      "href": "https://everynoise.com/engenremap-cabaret.html"
+    }
   ]
 }

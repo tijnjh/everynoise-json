@@ -15,9 +15,44 @@
   },
   "elementId": "item104",
   "href": "https://everynoise.com/artistprofile.html?id=4bV9bocsq7wAkwKkcsoxuJ",
-  "id": "4bV9bocsq7wAkwKkcsoxuJ",
+  "spotifyId": "4bV9bocsq7wAkwKkcsoxuJ",
+  "itunesId": null,
   "genres": [
-    "newage",
-    "stringfolk"
+    {
+      "genreName": "new age",
+      "positioning": {
+        "top": 15430,
+        "left": 400
+      },
+      "style": {
+        "color": "#4fa3a3",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0748ae6f0dad1bbca9eaae6d59e2b431177fcad6",
+        "title": "e.g. Mars Lasar \"Great Challenge\"",
+        "trackId": "61mWEZycZN2HkM1o71bu9k"
+      },
+      "elementId": "item951",
+      "href": "https://everynoise.com/engenremap-newage.html"
+    },
+    {
+      "genreName": "string folk",
+      "positioning": {
+        "top": 18498,
+        "left": 713
+      },
+      "style": {
+        "color": "#46ab76",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0469a845b380593de453cd34a322bb7acbbaaf61",
+        "title": "e.g. Kim Robertson \"Dance of the Lambs\"",
+        "trackId": "1X8Niy3GcoEu1w082edqqE"
+      },
+      "elementId": "item4218",
+      "href": "https://everynoise.com/engenremap-stringfolk.html"
+    }
   ]
 }

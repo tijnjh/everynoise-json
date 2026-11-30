@@ -15,9 +15,44 @@
   },
   "elementId": "item5",
   "href": "https://everynoise.com/artistprofile.html?id=108ugtkRFQzP9nGgNiyERO",
-  "id": "108ugtkRFQzP9nGgNiyERO",
+  "spotifyId": "108ugtkRFQzP9nGgNiyERO",
+  "itunesId": null,
   "genres": [
-    "gainesvilleindie",
-    "indiepsychpop"
+    {
+      "genreName": "gainesville indie",
+      "positioning": {
+        "top": 9872,
+        "left": 462
+      },
+      "style": {
+        "color": "#a37f34",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/362a7e08b4a6c9e239bfb8f167e46f800e947081",
+        "title": "e.g. Dikembe \"Scottie Spliffin\"",
+        "trackId": "4MN6AOLeIU2TTet6LLn67k"
+      },
+      "elementId": "item2806",
+      "href": "https://everynoise.com/engenremap-gainesvilleindie.html"
+    },
+    {
+      "genreName": "indie psych-pop",
+      "positioning": {
+        "top": 10895,
+        "left": 437
+      },
+      "style": {
+        "color": "#8a8e57",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e2c5fb91c1f8defa49feca6cafa55db362708c4d",
+        "title": "e.g. Ricky Eat Acid \"Inside My House; Some Place I Keep Dreaming About\"",
+        "trackId": "0diGZ1ihw9FVAf07OEyuOO"
+      },
+      "elementId": "item4085",
+      "href": "https://everynoise.com/engenremap-indiepsychpop.html"
+    }
   ]
 }

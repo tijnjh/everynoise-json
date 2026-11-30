@@ -15,9 +15,44 @@
   },
   "elementId": "item57",
   "href": "https://everynoise.com/artistprofile.html?id=4wmmUQn3BP8uvz7xfPMZML",
-  "id": "4wmmUQn3BP8uvz7xfPMZML",
+  "spotifyId": "4wmmUQn3BP8uvz7xfPMZML",
+  "itunesId": null,
   "genres": [
-    "canadianindigenousmusic",
-    "rezcountry"
+    {
+      "genreName": "canadian indigenous music",
+      "positioning": {
+        "top": 10475,
+        "left": 724
+      },
+      "style": {
+        "color": "#808e28",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4ff94bb4a05bded491ae3602f744aa31fb10b945",
+        "title": "e.g. Quantum Tangle \"Tiny Hands\"",
+        "trackId": "2vDTHG3N9deeRmlImoCvIB"
+      },
+      "elementId": "item3314",
+      "href": "https://everynoise.com/engenremap-canadianindigenousmusic.html"
+    },
+    {
+      "genreName": "rez country",
+      "positioning": {
+        "top": 8714,
+        "left": 703
+      },
+      "style": {
+        "color": "#988224",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3736940d3dc797c85674ee96e5cd4441761c6f31",
+        "title": "e.g. Rez Boyz \"Why Did You Leave Me\"",
+        "trackId": "4UN2iaf9xBXQ5yIDMWgt1j"
+      },
+      "elementId": "item5229",
+      "href": "https://everynoise.com/engenremap-rezcountry.html"
+    }
   ]
 }

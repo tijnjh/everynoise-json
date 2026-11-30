@@ -15,10 +15,62 @@
   },
   "elementId": "item121",
   "href": "https://everynoise.com/artistprofile.html?id=1LFKKuzn302wp15dYH28id",
-  "id": "1LFKKuzn302wp15dYH28id",
+  "spotifyId": "1LFKKuzn302wp15dYH28id",
+  "itunesId": null,
   "genres": [
-    "country",
-    "countrydawn",
-    "nashvillesound"
+    {
+      "genreName": "country",
+      "positioning": {
+        "top": 12934,
+        "left": 729
+      },
+      "style": {
+        "color": "#7b8d08",
+        "fontSize": "118%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/327c020067dc3208aed124191674a27741179c52",
+        "title": "e.g. John Michael Montgomery \"Sold (The Grundy County Auction Incident)\"",
+        "trackId": "0NLBwQBYJhEM9t3KAMPFVR"
+      },
+      "elementId": "item42",
+      "href": "https://everynoise.com/engenremap-country.html"
+    },
+    {
+      "genreName": "country dawn",
+      "positioning": {
+        "top": 10957,
+        "left": 578
+      },
+      "style": {
+        "color": "#8d8e02",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/940467459b73c6524c61ade32527ab1a7d0288a2",
+        "title": "e.g. Jo Dee Messina \"Heads Carolina, Tails California\"",
+        "trackId": "6Lmx6bz3PGYuNSjKMnYBOa"
+      },
+      "elementId": "item318",
+      "href": "https://everynoise.com/engenremap-countrydawn.html"
+    },
+    {
+      "genreName": "nashville sound",
+      "positioning": {
+        "top": 16394,
+        "left": 774
+      },
+      "style": {
+        "color": "#609417",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e02121c18cea7884d32fc8e9c63b1ff163054ad8",
+        "title": "e.g. Ferlin Husky \"Wings Of A Dove\"",
+        "trackId": "7HnhPu7mOMIpouuosKBdg6"
+      },
+      "elementId": "item713",
+      "href": "https://everynoise.com/engenremap-nashvillesound.html"
+    }
   ]
 }

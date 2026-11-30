@@ -15,9 +15,44 @@
   },
   "elementId": "item67",
   "href": "https://everynoise.com/artistprofile.html?id=4R9VeIHKU1kpOn36yRzbco",
-  "id": "4R9VeIHKU1kpOn36yRzbco",
+  "spotifyId": "4R9VeIHKU1kpOn36yRzbco",
+  "itunesId": null,
   "genres": [
-    "neocrust",
-    "irishexperimentalelectronic"
+    {
+      "genreName": "neo-crust",
+      "positioning": {
+        "top": 10612,
+        "left": 117
+      },
+      "style": {
+        "color": "#d24b8b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3d98c49b5a513c22c47025bdb440cde666fd0f91",
+        "title": "e.g. Alpinist \"Abgerichtet\"",
+        "trackId": "0OdVVg7hW9CBTwYGJnZY3S"
+      },
+      "elementId": "item4480",
+      "href": "https://everynoise.com/engenremap-neocrust.html"
+    },
+    {
+      "genreName": "irish experimental electronic",
+      "positioning": {
+        "top": 5489,
+        "left": 793
+      },
+      "style": {
+        "color": "#9d86b3",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7a6ea858bd98b64c83bd813d694bdc79182be09f",
+        "title": "e.g. New Jackson \"There Will Always Be This Love\"",
+        "trackId": "51iY6pokoMObv2EEKsLe4t"
+      },
+      "elementId": "item5831",
+      "href": "https://everynoise.com/engenremap-irishexperimentalelectronic.html"
+    }
   ]
 }

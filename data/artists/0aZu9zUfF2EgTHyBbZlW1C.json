@@ -15,10 +15,62 @@
   },
   "elementId": "item245",
   "href": "https://everynoise.com/artistprofile.html?id=0aZu9zUfF2EgTHyBbZlW1C",
-  "id": "0aZu9zUfF2EgTHyBbZlW1C",
+  "spotifyId": "0aZu9zUfF2EgTHyBbZlW1C",
+  "itunesId": null,
   "genres": [
-    "germanhiphop",
-    "germancloudrap",
-    "colognehiphop"
+    {
+      "genreName": "german hip hop",
+      "positioning": {
+        "top": 9579,
+        "left": 1070
+      },
+      "style": {
+        "color": "#a68e12",
+        "fontSize": "115%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fde79b7f740702c6e292119e6ece55764b247d5d",
+        "title": "e.g. Jamule \"Liege wieder wach\"",
+        "trackId": "2knDuFWczh1Wv92eBAdPTa"
+      },
+      "elementId": "item63",
+      "href": "https://everynoise.com/engenremap-germanhiphop.html"
+    },
+    {
+      "genreName": "german cloud rap",
+      "positioning": {
+        "top": 6766,
+        "left": 1036
+      },
+      "style": {
+        "color": "#94960d",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ffdd4cb66110a802482d36f3e4278b2e5e456057",
+        "title": "e.g. Holy Modee \"Lourinhã Freestyle\"",
+        "trackId": "3CYXzM1GbsMXil8rFBEAkG"
+      },
+      "elementId": "item803",
+      "href": "https://everynoise.com/engenremap-germancloudrap.html"
+    },
+    {
+      "genreName": "cologne hip hop",
+      "positioning": {
+        "top": 9394,
+        "left": 1075
+      },
+      "style": {
+        "color": "#ab880c",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bc6ee15a923af2bbefb0d161d6cfb1a1b76935d2",
+        "title": "e.g. Fly51 \"Töte deinen Swag\"",
+        "trackId": "7hjaZaLvdPmLuBBnvL55gz"
+      },
+      "elementId": "item2049",
+      "href": "https://everynoise.com/engenremap-colognehiphop.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item35",
   "href": "https://everynoise.com/artistprofile.html?id=1DEdteKCepxFJObz41bCVO",
-  "id": "1DEdteKCepxFJObz41bCVO",
+  "spotifyId": "1DEdteKCepxFJObz41bCVO",
+  "itunesId": null,
   "genres": [
-    "instrumentalacousticguitar",
-    "japaneseguitar"
+    {
+      "genreName": "instrumental acoustic guitar",
+      "positioning": {
+        "top": 17721,
+        "left": 777
+      },
+      "style": {
+        "color": "#43afbc",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f231e79d4a1fba9787950e03df64090559bc9799",
+        "title": "e.g. Randal L Meek \"Road to Haleakala\"",
+        "trackId": "2Z85GOkCNnjUw5dnwibECh"
+      },
+      "elementId": "item2557",
+      "href": "https://everynoise.com/engenremap-instrumentalacousticguitar.html"
+    },
+    {
+      "genreName": "japanese guitar",
+      "positioning": {
+        "top": 17008,
+        "left": 937
+      },
+      "style": {
+        "color": "#4fa9c7",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/323793bc81209b5a0071c0b74390170b531e3b56",
+        "title": "e.g. paniyolo \"Color\"",
+        "trackId": "2uuykQmIKK4g0vjowVChO3"
+      },
+      "elementId": "item3133",
+      "href": "https://everynoise.com/engenremap-japaneseguitar.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item28",
   "href": "https://everynoise.com/artistprofile.html?id=5VEKmbZzSLVfWP6NrN4hRN",
-  "id": "5VEKmbZzSLVfWP6NrN4hRN",
+  "spotifyId": "5VEKmbZzSLVfWP6NrN4hRN",
+  "itunesId": null,
   "genres": [
-    "atmosphericpostrock",
-    "polishpostrock"
+    {
+      "genreName": "atmospheric post-rock",
+      "positioning": {
+        "top": 11100,
+        "left": 247
+      },
+      "style": {
+        "color": "#8494c3",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e524b938fa31fb93bf05f6b05cfc881c5c2ced07",
+        "title": "e.g. WakeThisDay \"Transmitting Light\"",
+        "trackId": "1WvIgzDBDrQDsHc1f6iwTz"
+      },
+      "elementId": "item5053",
+      "href": "https://everynoise.com/engenremap-atmosphericpostrock.html"
+    },
+    {
+      "genreName": "polish post-rock",
+      "positioning": {
+        "top": 8656,
+        "left": 270
+      },
+      "style": {
+        "color": "#948cb4",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ab65aa0d96f0a95174a975066d7196c74ff18a86",
+        "title": "e.g. Spoiwo \"Skin\"",
+        "trackId": "6kE8jI28r6FpCQNmFN3fyB"
+      },
+      "elementId": "item5477",
+      "href": "https://everynoise.com/engenremap-polishpostrock.html"
+    }
   ]
 }

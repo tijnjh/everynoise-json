@@ -15,9 +15,44 @@
   },
   "elementId": "item80",
   "href": "https://everynoise.com/artistprofile.html?id=5nTBjrSS8JuS875jFsDKJl",
-  "id": "5nTBjrSS8JuS875jFsDKJl",
+  "spotifyId": "5nTBjrSS8JuS875jFsDKJl",
+  "itunesId": 1268714817,
   "genres": [
-    "blackdeath",
-    "chileanblackmetal"
+    {
+      "genreName": "black death",
+      "positioning": {
+        "top": 11748,
+        "left": 87
+      },
+      "style": {
+        "color": "#dc3587",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/23f03e8f4f148ee74448770e24335b3b1d21dd45",
+        "title": "e.g. Diocletian \"Wretched Sons\"",
+        "trackId": "1rbPdy3TmvQYHEtqZKDGHZ"
+      },
+      "elementId": "item4651",
+      "href": "https://everynoise.com/engenremap-blackdeath.html"
+    },
+    {
+      "genreName": "chilean black metal",
+      "positioning": {
+        "top": 11161,
+        "left": 85
+      },
+      "style": {
+        "color": "#cf437b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b4888cf9c9012467e1eb412cb7daa3580c5eb200",
+        "title": "e.g. Miserycore \"Milicia de Rabia\"",
+        "trackId": "2Q9ioktLG7vwS7TG5qJNuM"
+      },
+      "elementId": "item6166",
+      "href": "https://everynoise.com/engenremap-chileanblackmetal.html"
+    }
   ]
 }

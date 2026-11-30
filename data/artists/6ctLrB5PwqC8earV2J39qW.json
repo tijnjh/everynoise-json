@@ -15,10 +15,62 @@
   },
   "elementId": "item143",
   "href": "https://everynoise.com/artistprofile.html?id=6ctLrB5PwqC8earV2J39qW",
-  "id": "6ctLrB5PwqC8earV2J39qW",
+  "spotifyId": "6ctLrB5PwqC8earV2J39qW",
+  "itunesId": null,
   "genres": [
-    "electra",
-    "experimentalambient",
-    "experimentalelectronic"
+    {
+      "genreName": "electra",
+      "positioning": {
+        "top": 5202,
+        "left": 885
+      },
+      "style": {
+        "color": "#999192",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3094334e7322da567442f5e3e4a42c360a18eb8b",
+        "title": "e.g. Laurel Halo \"Atlas\"",
+        "trackId": "2fRj10zHMEuzwNCGOirFmb"
+      },
+      "elementId": "item628",
+      "href": "https://everynoise.com/engenremap-electra.html"
+    },
+    {
+      "genreName": "experimental ambient",
+      "positioning": {
+        "top": 15751,
+        "left": 294
+      },
+      "style": {
+        "color": "#5298c0",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3e7eb35e936506a65cb32af75c02bf3399ea4b35",
+        "title": "e.g. Kaitlyn Aurelia Smith \"Stratus\"",
+        "trackId": "0DuKfzPUyHNS92DuruNqpK"
+      },
+      "elementId": "item1846",
+      "href": "https://everynoise.com/engenremap-experimentalambient.html"
+    },
+    {
+      "genreName": "experimental electronic",
+      "positioning": {
+        "top": 8199,
+        "left": 718
+      },
+      "style": {
+        "color": "#938a93",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/df4912edc782f7c25e4efbb07208a9c13301591c",
+        "title": "e.g. 7038634357 \"Square Heart\"",
+        "trackId": "1gug3DMDSRUvVabjWaH39s"
+      },
+      "elementId": "item3669",
+      "href": "https://everynoise.com/engenremap-experimentalelectronic.html"
+    }
   ]
 }

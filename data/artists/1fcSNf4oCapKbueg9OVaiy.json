@@ -15,9 +15,44 @@
   },
   "elementId": "item24",
   "href": "https://everynoise.com/artistprofile.html?id=1fcSNf4oCapKbueg9OVaiy",
-  "id": "1fcSNf4oCapKbueg9OVaiy",
+  "spotifyId": "1fcSNf4oCapKbueg9OVaiy",
+  "itunesId": 867614543,
   "genres": [
-    "puertoricanmetal",
-    "caribbeanmetal"
+    {
+      "genreName": "puerto rican metal",
+      "positioning": {
+        "top": 10245,
+        "left": 225
+      },
+      "style": {
+        "color": "#d35843",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b1928c66d3ae537871a2be3f025a989fb66dc0fc",
+        "title": "e.g. Dantesco \"Santa Croce Titulus\"",
+        "trackId": "0pdgBQJDE0eOcaXqWg6Eei"
+      },
+      "elementId": "item6163",
+      "href": "https://everynoise.com/engenremap-puertoricanmetal.html"
+    },
+    {
+      "genreName": "caribbean metal",
+      "positioning": {
+        "top": 9340,
+        "left": 270
+      },
+      "style": {
+        "color": "#dd5241",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/42db5f9af7195b58e84c33149564fc82bcea7964",
+        "title": "e.g. AntiHippie \"Chucky @ 42\"",
+        "trackId": "4xQlz2j4j016OwqOheH0m7"
+      },
+      "elementId": "item6188",
+      "href": "https://everynoise.com/engenremap-caribbeanmetal.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item38",
   "href": "https://everynoise.com/artistprofile.html?id=51D0R6qwxNJ8fo5xNnXfPp",
-  "id": "51D0R6qwxNJ8fo5xNnXfPp",
+  "spotifyId": "51D0R6qwxNJ8fo5xNnXfPp",
+  "itunesId": null,
   "genres": [
-    "classicnorwegianpop",
-    "tronderskmusikk"
+    {
+      "genreName": "classic norwegian pop",
+      "positioning": {
+        "top": 13884,
+        "left": 689
+      },
+      "style": {
+        "color": "#779309",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/27c77620bd0c56c0d467710a7164f990761fe6f7",
+        "title": "e.g. Anita Skorgan \"Jeg Vil Bygge Meg En Gård\"",
+        "trackId": "0265r9LqyHSRicBonasjlz"
+      },
+      "elementId": "item1944",
+      "href": "https://everynoise.com/engenremap-classicnorwegianpop.html"
+    },
+    {
+      "genreName": "trondersk musikk",
+      "positioning": {
+        "top": 8436,
+        "left": 604
+      },
+      "style": {
+        "color": "#9e8807",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ac5709fcace49f12caccd130248cb359c2e361a4",
+        "title": "e.g. Sie Gubba \"Fjellrypa\"",
+        "trackId": "6QuPjdfyg00PzmuyHu3NHd"
+      },
+      "elementId": "item3090",
+      "href": "https://everynoise.com/engenremap-tronderskmusikk.html"
+    }
   ]
 }

@@ -15,10 +15,62 @@
   },
   "elementId": "item103",
   "href": "https://everynoise.com/artistprofile.html?id=2JR4c1UoM1JGxm4wIJ27v1",
-  "id": "2JR4c1UoM1JGxm4wIJ27v1",
+  "spotifyId": "2JR4c1UoM1JGxm4wIJ27v1",
+  "itunesId": null,
   "genres": [
-    "thrashmetal",
-    "speedmetal",
-    "uspowermetal"
+    {
+      "genreName": "thrash metal",
+      "positioning": {
+        "top": 10007,
+        "left": 221
+      },
+      "style": {
+        "color": "#e64349",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/018e926df98287b0e47c5d7abcfe0c57fca235dd",
+        "title": "e.g. Nuclear Assault \"Critical Mass\"",
+        "trackId": "4uOq76srFzt94o98QrCVRO"
+      },
+      "elementId": "item323",
+      "href": "https://everynoise.com/engenremap-thrashmetal.html"
+    },
+    {
+      "genreName": "speed metal",
+      "positioning": {
+        "top": 8222,
+        "left": 203
+      },
+      "style": {
+        "color": "#e24a31",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fef6939070f877d0d6670492eeb2b8ae253ecc1a",
+        "title": "e.g. Metal Church \"Metal Church\"",
+        "trackId": "34LXW73avo8xz0NLiVuiow"
+      },
+      "elementId": "item435",
+      "href": "https://everynoise.com/engenremap-speedmetal.html"
+    },
+    {
+      "genreName": "us power metal",
+      "positioning": {
+        "top": 8825,
+        "left": 258
+      },
+      "style": {
+        "color": "#d35726",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/640ea7f41becec949745ca0e06433d926cf145dd",
+        "title": "e.g. Jag Panzer \"Achilles\"",
+        "trackId": "7GKjfrjaHDK0WQOFahQaef"
+      },
+      "elementId": "item2281",
+      "href": "https://everynoise.com/engenremap-uspowermetal.html"
+    }
   ]
 }

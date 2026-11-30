@@ -15,9 +15,44 @@
   },
   "elementId": "item51",
   "href": "https://everynoise.com/artistprofile.html?id=6sa0lNcq7YdXNnQKZHFb0D",
-  "id": "6sa0lNcq7YdXNnQKZHFb0D",
+  "spotifyId": "6sa0lNcq7YdXNnQKZHFb0D",
+  "itunesId": null,
   "genres": [
-    "lofibeats",
-    "lofirap"
+    {
+      "genreName": "lo-fi beats",
+      "positioning": {
+        "top": 13442,
+        "left": 1023
+      },
+      "style": {
+        "color": "#5a99ac",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b342b90b694ad3f312cb127c3890ddd00f432fcc",
+        "title": "e.g. eiji \"Ocean Drive\"",
+        "trackId": "1Ky2FrFTzEmoi8zg1B4Vjg"
+      },
+      "elementId": "item393",
+      "href": "https://everynoise.com/engenremap-lofibeats.html"
+    },
+    {
+      "genreName": "lo-fi rap",
+      "positioning": {
+        "top": 11053,
+        "left": 988
+      },
+      "style": {
+        "color": "#848d3d",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1ea3e3c5d7b113f10822d594323e9a7ce8212ece",
+        "title": "e.g. Scuare \"Hillside\"",
+        "trackId": "541h4d7WuZdj3BMzkCv4mN"
+      },
+      "elementId": "item1192",
+      "href": "https://everynoise.com/engenremap-lofirap.html"
+    }
   ]
 }

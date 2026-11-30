@@ -15,9 +15,44 @@
   },
   "elementId": "item111",
   "href": "https://everynoise.com/artistprofile.html?id=6hODpsM4hhIsyOLkYKXxdK",
-  "id": "6hODpsM4hhIsyOLkYKXxdK",
+  "spotifyId": "6hODpsM4hhIsyOLkYKXxdK",
+  "itunesId": 484586640,
   "genres": [
-    "polishpop",
-    "classicdiscopolo"
+    {
+      "genreName": "polish pop",
+      "positioning": {
+        "top": 6233,
+        "left": 659
+      },
+      "style": {
+        "color": "#a7880a",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7805c378138d8f17f152771b933e5ba9b2fc0240",
+        "title": "e.g. Lanberry \"Dzięki, że jesteś\"",
+        "trackId": "5Qw74vxmtJzAEYjy1wfVCk"
+      },
+      "elementId": "item470",
+      "href": "https://everynoise.com/engenremap-polishpop.html"
+    },
+    {
+      "genreName": "classic disco polo",
+      "positioning": {
+        "top": 1946,
+        "left": 1009
+      },
+      "style": {
+        "color": "#c78014",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/83367d7817cc19b4f48e88803df5c4c86b284471",
+        "title": "e.g. Mejk \"Tańczę z Nim do Rana\"",
+        "trackId": "4XnfcVaEFJc7mAJJbs1PNk"
+      },
+      "elementId": "item1341",
+      "href": "https://everynoise.com/engenremap-classicdiscopolo.html"
+    }
   ]
 }

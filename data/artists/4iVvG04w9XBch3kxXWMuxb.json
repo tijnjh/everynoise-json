@@ -15,9 +15,44 @@
   },
   "elementId": "item2",
   "href": "https://everynoise.com/artistprofile.html?id=4iVvG04w9XBch3kxXWMuxb",
-  "id": "4iVvG04w9XBch3kxXWMuxb",
+  "spotifyId": "4iVvG04w9XBch3kxXWMuxb",
+  "itunesId": 385028200,
   "genres": [
-    "bouzouki",
-    "greekfolk"
+    {
+      "genreName": "bouzouki",
+      "positioning": {
+        "top": 15510,
+        "left": 770
+      },
+      "style": {
+        "color": "#6f985d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f368f89e1a4b0adf1a5f544dd38665a1e5aa5ce8",
+        "title": "e.g. Thanasis Vasilas \"Varka Sto Yialo\"",
+        "trackId": "0WKkg9F1TEC6ZnzaUG6h3T"
+      },
+      "elementId": "item3504",
+      "href": "https://everynoise.com/engenremap-bouzouki.html"
+    },
+    {
+      "genreName": "greek folk",
+      "positioning": {
+        "top": 15560,
+        "left": 741
+      },
+      "style": {
+        "color": "#689d58",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b8a766057441bcd5a0edb1dbd8028b85a1e2e734",
+        "title": "e.g. Christos Tsiamoulis \"Edo Ine O Kosmos (Here's the World)\"",
+        "trackId": "2yTxkx9nEpHHHucogTUT0I"
+      },
+      "elementId": "item4755",
+      "href": "https://everynoise.com/engenremap-greekfolk.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item42",
   "href": "https://everynoise.com/artistprofile.html?id=4lyp2lQql05Ck9vJzhROxw",
-  "id": "4lyp2lQql05Ck9vJzhROxw",
+  "spotifyId": "4lyp2lQql05Ck9vJzhROxw",
+  "itunesId": 1486691939,
   "genres": [
-    "eastangliaindie",
-    "sludgecore"
+    {
+      "genreName": "east anglia indie",
+      "positioning": {
+        "top": 8457,
+        "left": 394
+      },
+      "style": {
+        "color": "#a97f16",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fa35220940d9c524a7e4ccf5100b6d5bb8ce8a90",
+        "title": "e.g. Gaffa Tape Sandy \"Beehive\"",
+        "trackId": "1KpwAU3UX0E29nGJUtDJ78"
+      },
+      "elementId": "item4226",
+      "href": "https://everynoise.com/engenremap-eastangliaindie.html"
+    },
+    {
+      "genreName": "sludgecore",
+      "positioning": {
+        "top": 10831,
+        "left": 95
+      },
+      "style": {
+        "color": "#d24f88",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/51ddd3ba75a2273584d4afe07350e828b0a8c3e3",
+        "title": "e.g. Cult Leader \"to: Achlys\"",
+        "trackId": "4SuMs8JHla5ClmNU8ZIfNV"
+      },
+      "elementId": "item5052",
+      "href": "https://everynoise.com/engenremap-sludgecore.html"
+    }
   ]
 }

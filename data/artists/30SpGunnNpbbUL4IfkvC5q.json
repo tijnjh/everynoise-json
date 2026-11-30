@@ -15,9 +15,44 @@
   },
   "elementId": "item45",
   "href": "https://everynoise.com/artistprofile.html?id=30SpGunnNpbbUL4IfkvC5q",
-  "id": "30SpGunnNpbbUL4IfkvC5q",
+  "spotifyId": "30SpGunnNpbbUL4IfkvC5q",
+  "itunesId": null,
   "genres": [
-    "bluegrass",
-    "westernswing"
+    {
+      "genreName": "bluegrass",
+      "positioning": {
+        "top": 15287,
+        "left": 834
+      },
+      "style": {
+        "color": "#729527",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c6aebdc93af4e622c9fac485c9ee4a4640c3ad40",
+        "title": "e.g. Del McCoury \"High On A Mountain\"",
+        "trackId": "2irrKhyx2kbg7BsWnpy4Jg"
+      },
+      "elementId": "item1487",
+      "href": "https://everynoise.com/engenremap-bluegrass.html"
+    },
+    {
+      "genreName": "western swing",
+      "positioning": {
+        "top": 17278,
+        "left": 911
+      },
+      "style": {
+        "color": "#5d8f14",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a0122b69f9302121300460ee814cbc6d04878981",
+        "title": "e.g. Bob Wills & His Texas Playboys \"Bubbles In My Beer\"",
+        "trackId": "1F3mSC4XyYA7h7xlo85bjt"
+      },
+      "elementId": "item1939",
+      "href": "https://everynoise.com/engenremap-westernswing.html"
+    }
   ]
 }

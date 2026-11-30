@@ -15,9 +15,44 @@
   },
   "elementId": "item172",
   "href": "https://everynoise.com/artistprofile.html?id=4QGMAP8t3LZhDCPOAuwFov",
-  "id": "4QGMAP8t3LZhDCPOAuwFov",
+  "spotifyId": "4QGMAP8t3LZhDCPOAuwFov",
+  "itunesId": 972799347,
   "genres": [
-    "midwestemo",
-    "russianemo"
+    {
+      "genreName": "midwest emo",
+      "positioning": {
+        "top": 9871,
+        "left": 333
+      },
+      "style": {
+        "color": "#b87430",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4b116b496f898e4b8f03d4e5dc7a2acba70bedc7",
+        "title": "e.g. Brave Bird \"Scared Enough\"",
+        "trackId": "6iw9Lzmdseky8d3BNerzB9"
+      },
+      "elementId": "item1475",
+      "href": "https://everynoise.com/engenremap-midwestemo.html"
+    },
+    {
+      "genreName": "russian emo",
+      "positioning": {
+        "top": 6260,
+        "left": 348
+      },
+      "style": {
+        "color": "#c57631",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ebc4d169c65b689d7e46308533a1536fb1731ff9",
+        "title": "e.g. Те Дни Прошли \"Московские прятки\"",
+        "trackId": "6da40XpCo56akT3rV3yyyV"
+      },
+      "elementId": "item4597",
+      "href": "https://everynoise.com/engenremap-russianemo.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item121",
   "href": "https://everynoise.com/artistprofile.html?id=6svzNVBhP1jLqsJGDYLaEX",
-  "id": "6svzNVBhP1jLqsJGDYLaEX",
+  "spotifyId": "6svzNVBhP1jLqsJGDYLaEX",
+  "itunesId": null,
   "genres": [
-    "czechfolk",
-    "czechfolkrock"
+    {
+      "genreName": "czech folk",
+      "positioning": {
+        "top": 14503,
+        "left": 716
+      },
+      "style": {
+        "color": "#828b08",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6490e69a34d6ea7474b49ee0ddb26fda3eb4594e",
+        "title": "e.g. Robert Krestan \"Panenka\"",
+        "trackId": "13fQlZSExVjIFl7ojFia3i"
+      },
+      "elementId": "item2012",
+      "href": "https://everynoise.com/engenremap-czechfolk.html"
+    },
+    {
+      "genreName": "czech folk rock",
+      "positioning": {
+        "top": 11881,
+        "left": 726
+      },
+      "style": {
+        "color": "#91890d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6a933ec830882ef29517389c8b23b5c9ddbfdc0c",
+        "title": "e.g. Traband \"Sáro! (Sara!)\"",
+        "trackId": "7nQ7XPVDTt6qyFxBlxh9Xu"
+      },
+      "elementId": "item3624",
+      "href": "https://everynoise.com/engenremap-czechfolkrock.html"
+    }
   ]
 }

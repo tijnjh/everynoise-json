@@ -15,10 +15,62 @@
   },
   "elementId": "item22",
   "href": "https://everynoise.com/artistprofile.html?id=4AyqbhyAqoBFWX4zwehGGN",
-  "id": "4AyqbhyAqoBFWX4zwehGGN",
+  "spotifyId": "4AyqbhyAqoBFWX4zwehGGN",
+  "itunesId": null,
   "genres": [
-    "ukdoommetal",
-    "ukstonerrock",
-    "blacksludge"
+    {
+      "genreName": "uk doom metal",
+      "positioning": {
+        "top": 11563,
+        "left": 172
+      },
+      "style": {
+        "color": "#b26d65",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7e6c349684540bd20f9b9812a32542f7218ea904",
+        "title": "e.g. Slomatics \"Seven Echoes\"",
+        "trackId": "3wgxqqklJjngKStA5K3nls"
+      },
+      "elementId": "item1089",
+      "href": "https://everynoise.com/engenremap-ukdoommetal.html"
+    },
+    {
+      "genreName": "uk stoner rock",
+      "positioning": {
+        "top": 11417,
+        "left": 207
+      },
+      "style": {
+        "color": "#bf6f54",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0bfd1a2117810c9f3aefe8fabc7823ff2b79c2da",
+        "title": "e.g. Elephant Tree \"Echoes\"",
+        "trackId": "1GfHQDtIduaP66nrjb2leG"
+      },
+      "elementId": "item4151",
+      "href": "https://everynoise.com/engenremap-ukstonerrock.html"
+    },
+    {
+      "genreName": "black sludge",
+      "positioning": {
+        "top": 11213,
+        "left": 147
+      },
+      "style": {
+        "color": "#c36290",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e551a98f385832abb2567526195ec6f5a03d90eb",
+        "title": "e.g. Inter Arma \"Purple Rain\"",
+        "trackId": "0tzfH5AOmKZElt7Q6me7Gb"
+      },
+      "elementId": "item5218",
+      "href": "https://everynoise.com/engenremap-blacksludge.html"
+    }
   ]
 }

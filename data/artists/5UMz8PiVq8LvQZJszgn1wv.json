@@ -15,11 +15,80 @@
   },
   "elementId": "item119",
   "href": "https://everynoise.com/artistprofile.html?id=5UMz8PiVq8LvQZJszgn1wv",
-  "id": "5UMz8PiVq8LvQZJszgn1wv",
+  "spotifyId": "5UMz8PiVq8LvQZJszgn1wv",
+  "itunesId": null,
   "genres": [
-    "blackmetal",
-    "blackdeath",
-    "italianblackmetal",
-    "occultblackmetal"
+    {
+      "genreName": "black metal",
+      "positioning": {
+        "top": 10538,
+        "left": 85
+      },
+      "style": {
+        "color": "#db3d80",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4ce024462ad73817d5c7d61bb0134ebbc4eba6ec",
+        "title": "e.g. Taake \"Myr\"",
+        "trackId": "45zV1C4nVWMRz7yLcQ5Rmo"
+      },
+      "elementId": "item1154",
+      "href": "https://everynoise.com/engenremap-blackmetal.html"
+    },
+    {
+      "genreName": "black death",
+      "positioning": {
+        "top": 11748,
+        "left": 87
+      },
+      "style": {
+        "color": "#dc3587",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/23f03e8f4f148ee74448770e24335b3b1d21dd45",
+        "title": "e.g. Diocletian \"Wretched Sons\"",
+        "trackId": "1rbPdy3TmvQYHEtqZKDGHZ"
+      },
+      "elementId": "item4651",
+      "href": "https://everynoise.com/engenremap-blackdeath.html"
+    },
+    {
+      "genreName": "italian black metal",
+      "positioning": {
+        "top": 9130,
+        "left": 99
+      },
+      "style": {
+        "color": "#d04d80",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2345aebb773be09a517d2d5fdf81cf74d8ca4ef6",
+        "title": "e.g. Enisum \"Chiusella's Waters - Original Mix\"",
+        "trackId": "7dri9p0nK0WBupiaXSym0O"
+      },
+      "elementId": "item5161",
+      "href": "https://everynoise.com/engenremap-italianblackmetal.html"
+    },
+    {
+      "genreName": "occult black metal",
+      "positioning": {
+        "top": 10953,
+        "left": 29
+      },
+      "style": {
+        "color": "#d13492",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/84048531765c373e635049622a42a076f031f8ed",
+        "title": "e.g. Darvaza \"Mother Of Harlots\"",
+        "trackId": "5L1rUzsJAflwRv5ExNDmgm"
+      },
+      "elementId": "item5249",
+      "href": "https://everynoise.com/engenremap-occultblackmetal.html"
+    }
   ]
 }

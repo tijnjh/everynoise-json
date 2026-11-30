@@ -15,9 +15,44 @@
   },
   "elementId": "item8",
   "href": "https://everynoise.com/artistprofile.html?id=4dXRZcf1AdzvwZ9AiRIsmT",
-  "id": "4dXRZcf1AdzvwZ9AiRIsmT",
+  "spotifyId": "4dXRZcf1AdzvwZ9AiRIsmT",
+  "itunesId": null,
   "genres": [
-    "experimentalhouse",
-    "detroithouse"
+    {
+      "genreName": "experimental house",
+      "positioning": {
+        "top": 2387,
+        "left": 1084
+      },
+      "style": {
+        "color": "#ab8db8",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c2b5f04d7d715c17379ce7d91b8ad9eecd6bc3ba",
+        "title": "e.g. SW. \"Untitled A1\"",
+        "trackId": "3qbi5cIZPpVb76GFDpzZpZ"
+      },
+      "elementId": "item3131",
+      "href": "https://everynoise.com/engenremap-experimentalhouse.html"
+    },
+    {
+      "genreName": "detroit house",
+      "positioning": {
+        "top": 1048,
+        "left": 1266
+      },
+      "style": {
+        "color": "#b188a6",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6f4fe54b05846f8f78e9cb3ea0d19112818a16af",
+        "title": "e.g. Delano Smith \"A Message For the DJ - Jimpster Red Light Remix\"",
+        "trackId": "6IpWhdNOksYp84IaGFhS77"
+      },
+      "elementId": "item3442",
+      "href": "https://everynoise.com/engenremap-detroithouse.html"
+    }
   ]
 }

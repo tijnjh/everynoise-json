@@ -15,9 +15,44 @@
   },
   "elementId": "item50",
   "href": "https://everynoise.com/artistprofile.html?id=6NZ7PrWi8ZdICNLCpeQYvl",
-  "id": "6NZ7PrWi8ZdICNLCpeQYvl",
+  "spotifyId": "6NZ7PrWi8ZdICNLCpeQYvl",
+  "itunesId": 49787115,
   "genres": [
-    "stringfolk",
-    "hammereddulcimer"
+    {
+      "genreName": "string folk",
+      "positioning": {
+        "top": 18498,
+        "left": 713
+      },
+      "style": {
+        "color": "#46ab76",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0469a845b380593de453cd34a322bb7acbbaaf61",
+        "title": "e.g. Kim Robertson \"Dance of the Lambs\"",
+        "trackId": "1X8Niy3GcoEu1w082edqqE"
+      },
+      "elementId": "item4218",
+      "href": "https://everynoise.com/engenremap-stringfolk.html"
+    },
+    {
+      "genreName": "hammered dulcimer",
+      "positioning": {
+        "top": 15663,
+        "left": 683
+      },
+      "style": {
+        "color": "#60a4a0",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bf2044545136ea182fe77b2a4d8bd1381f18223a",
+        "title": "e.g. Maggie Sansone \"Bressay Lullaby/Don Oiche\"",
+        "trackId": "0CRfeOLeXkctY5OfhzbXHC"
+      },
+      "elementId": "item5026",
+      "href": "https://everynoise.com/engenremap-hammereddulcimer.html"
+    }
   ]
 }

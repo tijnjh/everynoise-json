@@ -15,9 +15,44 @@
   },
   "elementId": "item105",
   "href": "https://everynoise.com/artistprofile.html?id=2oRTd2N9vKFAceSCA757KY",
-  "id": "2oRTd2N9vKFAceSCA757KY",
+  "spotifyId": "2oRTd2N9vKFAceSCA757KY",
+  "itunesId": null,
   "genres": [
-    "australianpop",
-    "australianindigenousmusic"
+    {
+      "genreName": "australian pop",
+      "positioning": {
+        "top": 6505,
+        "left": 694
+      },
+      "style": {
+        "color": "#a28910",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/803e0b2d3757f214588df21721da58a8425193b1",
+        "title": "e.g. Vanessa Amorosi \"Absolutely Everybody\"",
+        "trackId": "0DaOFUhUEc416QdUaW9paE"
+      },
+      "elementId": "item173",
+      "href": "https://everynoise.com/engenremap-australianpop.html"
+    },
+    {
+      "genreName": "australian indigenous music",
+      "positioning": {
+        "top": 10588,
+        "left": 670
+      },
+      "style": {
+        "color": "#8f8f0d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a3b3a9463a8f56183fb5b043d657b196de451afe",
+        "title": "e.g. Warumpi Band \"Blackfella/Whitefella\"",
+        "trackId": "0IWxEzigTcb3cSJroNUOc0"
+      },
+      "elementId": "item1743",
+      "href": "https://everynoise.com/engenremap-australianindigenousmusic.html"
+    }
   ]
 }

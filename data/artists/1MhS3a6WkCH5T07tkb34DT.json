@@ -15,9 +15,44 @@
   },
   "elementId": "item114",
   "href": "https://everynoise.com/artistprofile.html?id=1MhS3a6WkCH5T07tkb34DT",
-  "id": "1MhS3a6WkCH5T07tkb34DT",
+  "spotifyId": "1MhS3a6WkCH5T07tkb34DT",
+  "itunesId": null,
   "genres": [
-    "nwocr",
-    "belfastmetal"
+    {
+      "genreName": "nwocr",
+      "positioning": {
+        "top": 5406,
+        "left": 287
+      },
+      "style": {
+        "color": "#d36911",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/02b4d5c9cfdfffb217a1b516327a12a262082987",
+        "title": "e.g. Collateral \"Mr. Big Shot\"",
+        "trackId": "6yl9wuOxl9EjF1ApxTziUe"
+      },
+      "elementId": "item3008",
+      "href": "https://everynoise.com/engenremap-nwocr.html"
+    },
+    {
+      "genreName": "belfast metal",
+      "positioning": {
+        "top": 8210,
+        "left": 165
+      },
+      "style": {
+        "color": "#d65d44",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/dc8e484f9d092467322eab4f842f8095511bfaeb",
+        "title": "e.g. The Crawling \"March of the Worm\"",
+        "trackId": "732QLUxaqT2ZoxdKvL5okh"
+      },
+      "elementId": "item5960",
+      "href": "https://everynoise.com/engenremap-belfastmetal.html"
+    }
   ]
 }

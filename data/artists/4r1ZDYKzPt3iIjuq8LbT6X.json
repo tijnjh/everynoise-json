@@ -15,10 +15,62 @@
   },
   "elementId": "item60",
   "href": "https://everynoise.com/artistprofile.html?id=4r1ZDYKzPt3iIjuq8LbT6X",
-  "id": "4r1ZDYKzPt3iIjuq8LbT6X",
+  "spotifyId": "4r1ZDYKzPt3iIjuq8LbT6X",
+  "itunesId": null,
   "genres": [
-    "mexicanhiphop",
-    "basesdefreestyle",
-    "peruvianhiphop"
+    {
+      "genreName": "mexican hip hop",
+      "positioning": {
+        "top": 6803,
+        "left": 1112
+      },
+      "style": {
+        "color": "#a98404",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/02245b0342a74112139e08d5a6bd80d349b305bd",
+        "title": "e.g. Eptos Uno \"Un Momento\"",
+        "trackId": "1nVDfIjgVWJqVyUoKhw39u"
+      },
+      "elementId": "item144",
+      "href": "https://everynoise.com/engenremap-mexicanhiphop.html"
+    },
+    {
+      "genreName": "bases de freestyle",
+      "positioning": {
+        "top": 8964,
+        "left": 1203
+      },
+      "style": {
+        "color": "#9e894c",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a3c49bab2fa395dba257c0a1e9a611c61d1b32b8",
+        "title": "e.g. Eznar Beats \"Mozzafiato\"",
+        "trackId": "231p3phtA8BG0ejgCfGiEc"
+      },
+      "elementId": "item1013",
+      "href": "https://everynoise.com/engenremap-basesdefreestyle.html"
+    },
+    {
+      "genreName": "peruvian hip hop",
+      "positioning": {
+        "top": 10587,
+        "left": 1125
+      },
+      "style": {
+        "color": "#ae8604",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/60dda3a2bee26f272ac65785da35c6862361b8cd",
+        "title": "e.g. Daske Gaitán \"Nos Vamos\"",
+        "trackId": "6zbZr7j9rkkaycv8lOoWmi"
+      },
+      "elementId": "item1749",
+      "href": "https://everynoise.com/engenremap-peruvianhiphop.html"
+    }
   ]
 }

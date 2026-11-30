@@ -15,9 +15,44 @@
   },
   "elementId": "item22",
   "href": "https://everynoise.com/artistprofile.html?id=2qMwc65D8gaHKhMFQyjIuk",
-  "id": "2qMwc65D8gaHKhMFQyjIuk",
+  "spotifyId": "2qMwc65D8gaHKhMFQyjIuk",
+  "itunesId": null,
   "genres": [
-    "chileanhardcore",
-    "punkchileno"
+    {
+      "genreName": "chilean hardcore",
+      "positioning": {
+        "top": 5361,
+        "left": 571
+      },
+      "style": {
+        "color": "#ce6818",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ad47d21b22db792eef4fac7a8c2d3dc15076daec",
+        "title": "e.g. Valium CL \"Mezcla Perfecta\"",
+        "trackId": "2yd6bl9Px6ix6Wg8mnHb7q"
+      },
+      "elementId": "item2076",
+      "href": "https://everynoise.com/engenremap-chileanhardcore.html"
+    },
+    {
+      "genreName": "punk chileno",
+      "positioning": {
+        "top": 9267,
+        "left": 344
+      },
+      "style": {
+        "color": "#dd5c1c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0555288a82c996138d2d9a053f2159dd5ef52993",
+        "title": "e.g. Machuca \"Corazon Desilusionado\"",
+        "trackId": "7tuACuijPSvfCR78bRY5Lh"
+      },
+      "elementId": "item3310",
+      "href": "https://everynoise.com/engenremap-punkchileno.html"
+    }
   ]
 }

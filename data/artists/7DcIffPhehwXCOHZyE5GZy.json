@@ -15,9 +15,44 @@
   },
   "elementId": "item54",
   "href": "https://everynoise.com/artistprofile.html?id=7DcIffPhehwXCOHZyE5GZy",
-  "id": "7DcIffPhehwXCOHZyE5GZy",
+  "spotifyId": "7DcIffPhehwXCOHZyE5GZy",
+  "itunesId": null,
   "genres": [
-    "newcomedy",
-    "latinocomedy"
+    {
+      "genreName": "new comedy",
+      "positioning": {
+        "top": 19638,
+        "left": 1075
+      },
+      "style": {
+        "color": "#994e01",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/50a46d0e59d8cac7b99279f21224409e237ab3bb",
+        "title": "e.g. Mike Sheer \"Gentrification\"",
+        "trackId": "4vOr8RTc4SKoFwaDieD5Je"
+      },
+      "elementId": "item1795",
+      "href": "https://everynoise.com/engenremap-newcomedy.html"
+    },
+    {
+      "genreName": "latino comedy",
+      "positioning": {
+        "top": 16189,
+        "left": 996
+      },
+      "style": {
+        "color": "#a34b03",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/39c33fef80cb7d01911ebd7fb26801be6fc09bd3",
+        "title": "e.g. Pablo Francisco \"Movie Previews\"",
+        "trackId": "4nvgOOsVAilfa3xgku5fSE"
+      },
+      "elementId": "item4653",
+      "href": "https://everynoise.com/engenremap-latinocomedy.html"
+    }
   ]
 }

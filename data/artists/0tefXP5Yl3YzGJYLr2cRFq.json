@@ -15,10 +15,62 @@
   },
   "elementId": "item39",
   "href": "https://everynoise.com/artistprofile.html?id=0tefXP5Yl3YzGJYLr2cRFq",
-  "id": "0tefXP5Yl3YzGJYLr2cRFq",
+  "spotifyId": "0tefXP5Yl3YzGJYLr2cRFq",
+  "itunesId": 19516178,
   "genres": [
-    "austropop",
-    "volksmusik",
-    "zillertal"
+    {
+      "genreName": "austropop",
+      "positioning": {
+        "top": 11329,
+        "left": 832
+      },
+      "style": {
+        "color": "#91820b",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f69633c5fd69140d8d6a7b6407e25b30390a69f9",
+        "title": "e.g. Ostbahn-Kurti & Die Chefpartie \"Feuer\"",
+        "trackId": "0N6s9EmhiZv7mCOqyIUp4s"
+      },
+      "elementId": "item1053",
+      "href": "https://everynoise.com/engenremap-austropop.html"
+    },
+    {
+      "genreName": "volksmusik",
+      "positioning": {
+        "top": 7817,
+        "left": 627
+      },
+      "style": {
+        "color": "#a9870a",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1f6bec2f925893652492041082f48a030d4301e6",
+        "title": "e.g. Alpentrio Tirol \"Rot sind die Rosen\"",
+        "trackId": "60h6S5vXboPU7iXj49u4Yi"
+      },
+      "elementId": "item1814",
+      "href": "https://everynoise.com/engenremap-volksmusik.html"
+    },
+    {
+      "genreName": "zillertal",
+      "positioning": {
+        "top": 8397,
+        "left": 868
+      },
+      "style": {
+        "color": "#b48523",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0a3d073bc540efba9dab8a94f667a2660954149c",
+        "title": "e.g. Brugger Buam \"I hab an Regenbogen g'sehn\"",
+        "trackId": "2ZDmz5FB8WdIb0Gpnz5h8H"
+      },
+      "elementId": "item3184",
+      "href": "https://everynoise.com/engenremap-zillertal.html"
+    }
   ]
 }

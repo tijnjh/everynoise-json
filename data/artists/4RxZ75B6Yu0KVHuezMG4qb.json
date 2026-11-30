@@ -15,9 +15,44 @@
   },
   "elementId": "item22",
   "href": "https://everynoise.com/artistprofile.html?id=4RxZ75B6Yu0KVHuezMG4qb",
-  "id": "4RxZ75B6Yu0KVHuezMG4qb",
+  "spotifyId": "4RxZ75B6Yu0KVHuezMG4qb",
+  "itunesId": null,
   "genres": [
-    "mumbaiindie",
-    "marathihiphop"
+    {
+      "genreName": "mumbai indie",
+      "positioning": {
+        "top": 10350,
+        "left": 563
+      },
+      "style": {
+        "color": "#86912b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/12446d69c6e05d705ef5d7e4bf97545ac4ffe468",
+        "title": "e.g. Tejas \"Sunoh (From \"The Archies\")\"",
+        "trackId": "2oNcmoIOlDTBKPh7FzXSAT"
+      },
+      "elementId": "item3790",
+      "href": "https://everynoise.com/engenremap-mumbaiindie.html"
+    },
+    {
+      "genreName": "marathi hip hop",
+      "positioning": {
+        "top": 7043,
+        "left": 1032
+      },
+      "style": {
+        "color": "#a58b09",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fb4a1e40969db8bf7033173c5fb921281b85702d",
+        "title": "e.g. Rocksun \"Gulabachya Phula\"",
+        "trackId": "28LwuzM664mHiITSQQopXs"
+      },
+      "elementId": "item5141",
+      "href": "https://everynoise.com/engenremap-marathihiphop.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item32",
   "href": "https://everynoise.com/artistprofile.html?id=2cEkdzGxcB731g81iUsH6e",
-  "id": "2cEkdzGxcB731g81iUsH6e",
+  "spotifyId": "2cEkdzGxcB731g81iUsH6e",
+  "itunesId": null,
   "genres": [
-    "classicnorwegianpop",
-    "norskeviser"
+    {
+      "genreName": "classic norwegian pop",
+      "positioning": {
+        "top": 13884,
+        "left": 689
+      },
+      "style": {
+        "color": "#779309",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/27c77620bd0c56c0d467710a7164f990761fe6f7",
+        "title": "e.g. Anita Skorgan \"Jeg Vil Bygge Meg En Gård\"",
+        "trackId": "0265r9LqyHSRicBonasjlz"
+      },
+      "elementId": "item1944",
+      "href": "https://everynoise.com/engenremap-classicnorwegianpop.html"
+    },
+    {
+      "genreName": "norske viser",
+      "positioning": {
+        "top": 15159,
+        "left": 741
+      },
+      "style": {
+        "color": "#5e9a0f",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9c598c6e1754a9f85c1e138baea99cdba6aeefab",
+        "title": "e.g. Anne Grete Preus \"Når himmelen faller ned\"",
+        "trackId": "5aasUgkPxYhqKcxmNLotmH"
+      },
+      "elementId": "item2390",
+      "href": "https://everynoise.com/engenremap-norskeviser.html"
+    }
   ]
 }

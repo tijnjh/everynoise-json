@@ -15,10 +15,62 @@
   },
   "elementId": "item46",
   "href": "https://everynoise.com/artistprofile.html?id=5LE74dLXX7vQIyPK4gkv8X",
-  "id": "5LE74dLXX7vQIyPK4gkv8X",
+  "spotifyId": "5LE74dLXX7vQIyPK4gkv8X",
+  "itunesId": null,
   "genres": [
-    "danishelectronic",
-    "danishtechno",
-    "experimentaltechno"
+    {
+      "genreName": "danish electronic",
+      "positioning": {
+        "top": 1863,
+        "left": 1026
+      },
+      "style": {
+        "color": "#bd8475",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5dba0d704dc36acbe60347b6bef82775f46f2f74",
+        "title": "e.g. Morten Hampenberg \"Easy\"",
+        "trackId": "5sDsJTZWHoXZfLgVXzW6fb"
+      },
+      "elementId": "item1542",
+      "href": "https://everynoise.com/engenremap-danishelectronic.html"
+    },
+    {
+      "genreName": "danish techno",
+      "positioning": {
+        "top": 1564,
+        "left": 1137
+      },
+      "style": {
+        "color": "#b28bc3",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f915bae496e5e39161818045c775703c5d2ef7e0",
+        "title": "e.g. Sugar \"Candy from Strangers\"",
+        "trackId": "4E6D7ZDOloEH57f5mWrUBz"
+      },
+      "elementId": "item3647",
+      "href": "https://everynoise.com/engenremap-danishtechno.html"
+    },
+    {
+      "genreName": "experimental techno",
+      "positioning": {
+        "top": 2651,
+        "left": 979
+      },
+      "style": {
+        "color": "#b388c4",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/47def3a9b0e063b0df8cd37d422610ddc47dd06e",
+        "title": "e.g. Forest Drive West \"Creation Dub\"",
+        "trackId": "3jWZXDktZVgDelnDJx9DtO"
+      },
+      "elementId": "item4463",
+      "href": "https://everynoise.com/engenremap-experimentaltechno.html"
+    }
   ]
 }

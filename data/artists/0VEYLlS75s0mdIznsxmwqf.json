@@ -15,9 +15,44 @@
   },
   "elementId": "item5",
   "href": "https://everynoise.com/artistprofile.html?id=0VEYLlS75s0mdIznsxmwqf",
-  "id": "0VEYLlS75s0mdIznsxmwqf",
+  "spotifyId": "0VEYLlS75s0mdIznsxmwqf",
+  "itunesId": null,
   "genres": [
-    "deepchristianrock",
-    "jesusmovement"
+    {
+      "genreName": "deep christian rock",
+      "positioning": {
+        "top": 9131,
+        "left": 566
+      },
+      "style": {
+        "color": "#8f8114",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/786a4ed55e07622ce3eb84d8b843f953504bb526",
+        "title": "e.g. Daniel Amos \"Shotgun Angel\"",
+        "trackId": "4eSMEn7XUPJjWU7HCJv96d"
+      },
+      "elementId": "item3226",
+      "href": "https://everynoise.com/engenremap-deepchristianrock.html"
+    },
+    {
+      "genreName": "jesus movement",
+      "positioning": {
+        "top": 13331,
+        "left": 593
+      },
+      "style": {
+        "color": "#788b1a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/57fcdb4dd7529e93d0756222399a65ed6389d981",
+        "title": "e.g. Gentle Faith \"Jerusalem\"",
+        "trackId": "5pNaWphhVrdVH9rsy6dnnJ"
+      },
+      "elementId": "item3281",
+      "href": "https://everynoise.com/engenremap-jesusmovement.html"
+    }
   ]
 }

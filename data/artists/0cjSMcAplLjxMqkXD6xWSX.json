@@ -15,9 +15,44 @@
   },
   "elementId": "item24",
   "href": "https://everynoise.com/artistprofile.html?id=0cjSMcAplLjxMqkXD6xWSX",
-  "id": "0cjSMcAplLjxMqkXD6xWSX",
+  "spotifyId": "0cjSMcAplLjxMqkXD6xWSX",
+  "itunesId": null,
   "genres": [
-    "hawaiian",
-    "ukulele"
+    {
+      "genreName": "hawaiian",
+      "positioning": {
+        "top": 16189,
+        "left": 561
+      },
+      "style": {
+        "color": "#5d9d12",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/56538f52f2000d7a17c3ac7f4f9a61c90719d610",
+        "title": "e.g. Hi'ikua \"Ka Pili Oha\"",
+        "trackId": "6hBLBxmYJgqp5NkW05pFO1"
+      },
+      "elementId": "item2224",
+      "href": "https://everynoise.com/engenremap-hawaiian.html"
+    },
+    {
+      "genreName": "ukulele",
+      "positioning": {
+        "top": 16102,
+        "left": 1064
+      },
+      "style": {
+        "color": "#5f9f70",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d08429b6dfb67b00a397f2423b0724225b3c8554",
+        "title": "e.g. Jake Shimabukuro \"A Place In The Sun\"",
+        "trackId": "5IEC7XzNz9hue3aH4VA6vY"
+      },
+      "elementId": "item3556",
+      "href": "https://everynoise.com/engenremap-ukulele.html"
+    }
   ]
 }

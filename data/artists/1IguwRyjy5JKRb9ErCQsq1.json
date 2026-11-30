@@ -15,9 +15,44 @@
   },
   "elementId": "item68",
   "href": "https://everynoise.com/artistprofile.html?id=1IguwRyjy5JKRb9ErCQsq1",
-  "id": "1IguwRyjy5JKRb9ErCQsq1",
+  "spotifyId": "1IguwRyjy5JKRb9ErCQsq1",
+  "itunesId": null,
   "genres": [
-    "lithuanianpop",
-    "balticpostpunk"
+    {
+      "genreName": "lithuanian pop",
+      "positioning": {
+        "top": 4968,
+        "left": 851
+      },
+      "style": {
+        "color": "#a58816",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8c6202cc8a484001c568f8e3d52f309c0c83c9fd",
+        "title": "e.g. Leon Somov \"Dūšia\"",
+        "trackId": "6EDkypy5ljL7oAmYBALM1T"
+      },
+      "elementId": "item1963",
+      "href": "https://everynoise.com/engenremap-lithuanianpop.html"
+    },
+    {
+      "genreName": "baltic post-punk",
+      "positioning": {
+        "top": 5348,
+        "left": 512
+      },
+      "style": {
+        "color": "#ae8249",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e6a36e6756554d36fb2ba0e61b50815d9c6e386b",
+        "title": "e.g. EGOMAŠINA \"Rieda\"",
+        "trackId": "2QlUdBplLXdbq50QEdSFll"
+      },
+      "elementId": "item4284",
+      "href": "https://everynoise.com/engenremap-balticpostpunk.html"
+    }
   ]
 }

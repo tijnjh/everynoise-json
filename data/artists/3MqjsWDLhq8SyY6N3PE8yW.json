@@ -15,11 +15,80 @@
   },
   "elementId": "item68",
   "href": "https://everynoise.com/artistprofile.html?id=3MqjsWDLhq8SyY6N3PE8yW",
-  "id": "3MqjsWDLhq8SyY6N3PE8yW",
+  "spotifyId": "3MqjsWDLhq8SyY6N3PE8yW",
+  "itunesId": 296208,
   "genres": [
-    "rockenespanol",
-    "latinalternative",
-    "latinrock",
-    "colombianrock"
+    {
+      "genreName": "rock en espanol",
+      "positioning": {
+        "top": 5172,
+        "left": 739
+      },
+      "style": {
+        "color": "#b6800d",
+        "fontSize": "115%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1687c34f87c13a2c8f76e7608e065218527fa295",
+        "title": "e.g. Maldita Vecindad Y Los Hijos Del 5to. Patio \"Kumbala\"",
+        "trackId": "5EfHXTq8UPCFyPDvCNIKMm"
+      },
+      "elementId": "item65",
+      "href": "https://everynoise.com/engenremap-rockenespanol.html"
+    },
+    {
+      "genreName": "latin alternative",
+      "positioning": {
+        "top": 5892,
+        "left": 765
+      },
+      "style": {
+        "color": "#b18212",
+        "fontSize": "115%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0c11ad00229b2e9a03c0c9b1bfbdbfd34ac4f0c4",
+        "title": "e.g. Aterciopelados \"Bolero Falaz\"",
+        "trackId": "5yMXpZhVnUAFT154F3MQ8G"
+      },
+      "elementId": "item66",
+      "href": "https://everynoise.com/engenremap-latinalternative.html"
+    },
+    {
+      "genreName": "latin rock",
+      "positioning": {
+        "top": 5289,
+        "left": 711
+      },
+      "style": {
+        "color": "#b28212",
+        "fontSize": "113%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a5c1c6d54c02805228618fb5cf7496b6475086c9",
+        "title": "e.g. Los Fabulosos Cadillacs \"Vasos Vacíos - Remasterizado 2008\"",
+        "trackId": "198qSChSMQFuSimdeeY9gK"
+      },
+      "elementId": "item83",
+      "href": "https://everynoise.com/engenremap-latinrock.html"
+    },
+    {
+      "genreName": "colombian rock",
+      "positioning": {
+        "top": 6493,
+        "left": 692
+      },
+      "style": {
+        "color": "#b67a1c",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/98d2d011aac201f7e430a4bda2a7ee8810658b1b",
+        "title": "e.g. 1280 Almas \"Tu Sonrisa\"",
+        "trackId": "0KBEpTAJPI8U23yP8wSuEo"
+      },
+      "elementId": "item1733",
+      "href": "https://everynoise.com/engenremap-colombianrock.html"
+    }
   ]
 }

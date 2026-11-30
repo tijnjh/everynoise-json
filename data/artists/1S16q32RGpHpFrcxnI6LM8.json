@@ -15,9 +15,44 @@
   },
   "elementId": "item212",
   "href": "https://everynoise.com/artistprofile.html?id=1S16q32RGpHpFrcxnI6LM8",
-  "id": "1S16q32RGpHpFrcxnI6LM8",
+  "spotifyId": "1S16q32RGpHpFrcxnI6LM8",
+  "itunesId": null,
   "genres": [
-    "cantopop",
-    "hongkonghiphop"
+    {
+      "genreName": "cantopop",
+      "positioning": {
+        "top": 10425,
+        "left": 615
+      },
+      "style": {
+        "color": "#898e05",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1c9c0d009717ab8de9cf97e92ff0b62cc9e0254c",
+        "title": "e.g. Vincy Chan \"感應\"",
+        "trackId": "5JHcpKOc9zpZTWlpdaZKvo"
+      },
+      "elementId": "item495",
+      "href": "https://everynoise.com/engenremap-cantopop.html"
+    },
+    {
+      "genreName": "hong kong hip hop",
+      "positioning": {
+        "top": 6438,
+        "left": 973
+      },
+      "style": {
+        "color": "#a3881b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8dec7848989e67173442ec3edf8d8ef3289c0a18",
+        "title": "e.g. Geniuz F the FUTURE \"T.I.H.K. (feat. Novel Fergus & PetPetShawn)\"",
+        "trackId": "7I7dAuXoKQFe7WsHAnpIKY"
+      },
+      "elementId": "item2606",
+      "href": "https://everynoise.com/engenremap-hongkonghiphop.html"
+    }
   ]
 }

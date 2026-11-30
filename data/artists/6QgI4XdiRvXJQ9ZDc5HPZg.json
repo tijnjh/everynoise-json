@@ -15,9 +15,44 @@
   },
   "elementId": "item16",
   "href": "https://everynoise.com/artistprofile.html?id=6QgI4XdiRvXJQ9ZDc5HPZg",
-  "id": "6QgI4XdiRvXJQ9ZDc5HPZg",
+  "spotifyId": "6QgI4XdiRvXJQ9ZDc5HPZg",
+  "itunesId": 489292589,
   "genres": [
-    "contemporarychoir",
-    "balticchoir"
+    {
+      "genreName": "contemporary choir",
+      "positioning": {
+        "top": 22085,
+        "left": 113
+      },
+      "style": {
+        "color": "#1ba352",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/548d05ea595b2e7406e3896533399d124c1a2e4a",
+        "title": "e.g. VOCES8 \"Nimrod (Lux Aeterna)\"",
+        "trackId": "0URENFI2Nk9oVMdhz4SQKM"
+      },
+      "elementId": "item4849",
+      "href": "https://everynoise.com/engenremap-contemporarychoir.html"
+    },
+    {
+      "genreName": "baltic choir",
+      "positioning": {
+        "top": 21852,
+        "left": 111
+      },
+      "style": {
+        "color": "#299e36",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/13ec6c1c49bda8c551e2f2557d96f27d0bc3f600",
+        "title": "e.g. Youth Choir \"Kamer...\" \"O Salutaris Hostia\"",
+        "trackId": "0yliZfVDGhX9f7uYxBJWzy"
+      },
+      "elementId": "item6049",
+      "href": "https://everynoise.com/engenremap-balticchoir.html"
+    }
   ]
 }

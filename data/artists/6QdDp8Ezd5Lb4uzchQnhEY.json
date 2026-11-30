@@ -15,9 +15,44 @@
   },
   "elementId": "item109",
   "href": "https://everynoise.com/artistprofile.html?id=6QdDp8Ezd5Lb4uzchQnhEY",
-  "id": "6QdDp8Ezd5Lb4uzchQnhEY",
+  "spotifyId": "6QdDp8Ezd5Lb4uzchQnhEY",
+  "itunesId": null,
   "genres": [
-    "enka",
-    "kodomonoongaku"
+    {
+      "genreName": "enka",
+      "positioning": {
+        "top": 14991,
+        "left": 427
+      },
+      "style": {
+        "color": "#6c9d10",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/67390eae89872149438901b8bca6ae778e8678b6",
+        "title": "e.g. Eisaku Okawa \"さざんかの宿\"",
+        "trackId": "0KDuoTEuIKKIjsB5ljqBpm"
+      },
+      "elementId": "item2369",
+      "href": "https://everynoise.com/engenremap-enka.html"
+    },
+    {
+      "genreName": "kodomo no ongaku",
+      "positioning": {
+        "top": 12475,
+        "left": 1025
+      },
+      "style": {
+        "color": "#80940d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/31d0290a164cb9a917ab419d7bbfbedbfb46f119",
+        "title": "e.g. Naoko Inamura \"山の音楽家\"",
+        "trackId": "1BuRiMcq01lFBOWXnvre30"
+      },
+      "elementId": "item2474",
+      "href": "https://everynoise.com/engenremap-kodomonoongaku.html"
+    }
   ]
 }

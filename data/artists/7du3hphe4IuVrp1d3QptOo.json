@@ -15,9 +15,44 @@
   },
   "elementId": "item107",
   "href": "https://everynoise.com/artistprofile.html?id=7du3hphe4IuVrp1d3QptOo",
-  "id": "7du3hphe4IuVrp1d3QptOo",
+  "spotifyId": "7du3hphe4IuVrp1d3QptOo",
+  "itunesId": null,
   "genres": [
-    "atmosphericdoom",
-    "finnishdoommetal"
+    {
+      "genreName": "atmospheric doom",
+      "positioning": {
+        "top": 10941,
+        "left": 138
+      },
+      "style": {
+        "color": "#a2777e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0abf2f5eee36ee100c75098070c12cf84aedd564",
+        "title": "e.g. Trees of Eternity \"My Requiem\"",
+        "trackId": "0HOzDQkixIbysuYXxonLTE"
+      },
+      "elementId": "item4455",
+      "href": "https://everynoise.com/engenremap-atmosphericdoom.html"
+    },
+    {
+      "genreName": "finnish doom metal",
+      "positioning": {
+        "top": 9969,
+        "left": 124
+      },
+      "style": {
+        "color": "#b17470",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c965339fc81b314fa8ab983cbf3e7516300f3442",
+        "title": "e.g. Red Moon Architect \"Dethrone the darkness\"",
+        "trackId": "2WDWSa9NosWxgZaFsys4m5"
+      },
+      "elementId": "item4530",
+      "href": "https://everynoise.com/engenremap-finnishdoommetal.html"
+    }
   ]
 }

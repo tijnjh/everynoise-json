@@ -15,9 +15,44 @@
   },
   "elementId": "item123",
   "href": "https://everynoise.com/artistprofile.html?id=2wwfGusELjwQY2LkYDJAGS",
-  "id": "2wwfGusELjwQY2LkYDJAGS",
+  "spotifyId": "2wwfGusELjwQY2LkYDJAGS",
+  "itunesId": null,
   "genres": [
-    "indonesianindie",
-    "indonesianmetal"
+    {
+      "genreName": "indonesian indie",
+      "positioning": {
+        "top": 9959,
+        "left": 492
+      },
+      "style": {
+        "color": "#9b852e",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d45926a8e4abb4a0d72b130c36f88479cbbc9834",
+        "title": "e.g. Sore \"Karolina\"",
+        "trackId": "4zU458ZW1MrDIi3AQ0h3Wt"
+      },
+      "elementId": "item437",
+      "href": "https://everynoise.com/engenremap-indonesianindie.html"
+    },
+    {
+      "genreName": "indonesian metal",
+      "positioning": {
+        "top": 7559,
+        "left": 253
+      },
+      "style": {
+        "color": "#e3484c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1fae3be98a55e9e0c739bf318506e0bfa8daecb0",
+        "title": "e.g. Beside \"Aku Adalah Tuhan\"",
+        "trackId": "68hvpu2SvGM6kkjytKtVwv"
+      },
+      "elementId": "item3921",
+      "href": "https://everynoise.com/engenremap-indonesianmetal.html"
+    }
   ]
 }

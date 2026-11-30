@@ -15,9 +15,44 @@
   },
   "elementId": "item111",
   "href": "https://everynoise.com/artistprofile.html?id=3teb89PvEiliLcK41XhhJ8",
-  "id": "3teb89PvEiliLcK41XhhJ8",
+  "spotifyId": "3teb89PvEiliLcK41XhhJ8",
+  "itunesId": null,
   "genres": [
-    "hamburgelectronic",
-    "ambientdubtechno"
+    {
+      "genreName": "hamburg electronic",
+      "positioning": {
+        "top": 1257,
+        "left": 1152
+      },
+      "style": {
+        "color": "#bc8699",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a13be927760294938daa86aea498e942950ed218",
+        "title": "e.g. Kollektiv Turmstrasse \"Sorry I Am Late - Summer 2016 Version\"",
+        "trackId": "4HubaPJdFWVTWzgHCeeW2f"
+      },
+      "elementId": "item1321",
+      "href": "https://everynoise.com/engenremap-hamburgelectronic.html"
+    },
+    {
+      "genreName": "ambient dub techno",
+      "positioning": {
+        "top": 3110,
+        "left": 1058
+      },
+      "style": {
+        "color": "#8a93d8",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d2130d0f2f495589848c588f714213fac20820da",
+        "title": "e.g. Zzzzra \"Donjon 64 - Original Mix\"",
+        "trackId": "7eupsoz9v0rann0SSTCHfZ"
+      },
+      "elementId": "item4395",
+      "href": "https://everynoise.com/engenremap-ambientdubtechno.html"
+    }
   ]
 }

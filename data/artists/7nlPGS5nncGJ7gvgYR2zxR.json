@@ -15,12 +15,98 @@
   },
   "elementId": "item135",
   "href": "https://everynoise.com/artistprofile.html?id=7nlPGS5nncGJ7gvgYR2zxR",
-  "id": "7nlPGS5nncGJ7gvgYR2zxR",
+  "spotifyId": "7nlPGS5nncGJ7gvgYR2zxR",
+  "itunesId": null,
   "genres": [
-    "deathmetal",
-    "frenchmetal",
-    "frenchdeathmetal",
-    "deathrash",
-    "blackthrash"
+    {
+      "genreName": "death metal",
+      "positioning": {
+        "top": 10465,
+        "left": 156
+      },
+      "style": {
+        "color": "#e83b6c",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/302849f471a91be89e5dba0e4dba24e889f37c19",
+        "title": "e.g. Immolation \"Fostering the Divide\"",
+        "trackId": "4F1yCWySqmR7FkMOfPuyIX"
+      },
+      "elementId": "item744",
+      "href": "https://everynoise.com/engenremap-deathmetal.html"
+    },
+    {
+      "genreName": "french metal",
+      "positioning": {
+        "top": 7383,
+        "left": 212
+      },
+      "style": {
+        "color": "#d55957",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/281129bab48411d1fe385fda7617373063077e5f",
+        "title": "e.g. Blut Aus Nord \"Chorea Macchabeorum\"",
+        "trackId": "7m1qTSmWhE90fbB5lfGa0C"
+      },
+      "elementId": "item1943",
+      "href": "https://everynoise.com/engenremap-frenchmetal.html"
+    },
+    {
+      "genreName": "french death metal",
+      "positioning": {
+        "top": 8491,
+        "left": 167
+      },
+      "style": {
+        "color": "#e04c74",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7c153b1c254c73fe348016ce9b56c5f18a1b8f19",
+        "title": "e.g. Gojira \"Stranded\"",
+        "trackId": "60fUDmIWuKhngaeBIVhqIV"
+      },
+      "elementId": "item2234",
+      "href": "https://everynoise.com/engenremap-frenchdeathmetal.html"
+    },
+    {
+      "genreName": "deathrash",
+      "positioning": {
+        "top": 9512,
+        "left": 205
+      },
+      "style": {
+        "color": "#ea3e54",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/993c1c4134727fed2ce73a4cbdde6efec37b91ae",
+        "title": "e.g. Demolition Hammer \"Infectious Hospital Waste\"",
+        "trackId": "1JtlCg0HnOiwTlIEVoHk62"
+      },
+      "elementId": "item2393",
+      "href": "https://everynoise.com/engenremap-deathrash.html"
+    },
+    {
+      "genreName": "black thrash",
+      "positioning": {
+        "top": 10018,
+        "left": 129
+      },
+      "style": {
+        "color": "#e43773",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2efe88664fd76358e3bc43e051fdd7a103135c56",
+        "title": "e.g. Deathhammer \"Warriors of Evil\"",
+        "trackId": "6jwaOZS3PhZk4SNxII4Uof"
+      },
+      "elementId": "item2650",
+      "href": "https://everynoise.com/engenremap-blackthrash.html"
+    }
   ]
 }

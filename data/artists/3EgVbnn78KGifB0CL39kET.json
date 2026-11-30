@@ -15,9 +15,44 @@
   },
   "elementId": "item31",
   "href": "https://everynoise.com/artistprofile.html?id=3EgVbnn78KGifB0CL39kET",
-  "id": "3EgVbnn78KGifB0CL39kET",
+  "spotifyId": "3EgVbnn78KGifB0CL39kET",
+  "itunesId": null,
   "genres": [
-    "finnishdeathmetal",
-    "blackdeath"
+    {
+      "genreName": "finnish death metal",
+      "positioning": {
+        "top": 6027,
+        "left": 127
+      },
+      "style": {
+        "color": "#e15766",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7e97625f5302e18c3090d7a6031f1fdf3e354d58",
+        "title": "e.g. Eternal Tears Of Sorrow \"Sakura No Rei\"",
+        "trackId": "3BiMXYAy3O9NGByIPNcyt0"
+      },
+      "elementId": "item2197",
+      "href": "https://everynoise.com/engenremap-finnishdeathmetal.html"
+    },
+    {
+      "genreName": "black death",
+      "positioning": {
+        "top": 11748,
+        "left": 87
+      },
+      "style": {
+        "color": "#dc3587",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/23f03e8f4f148ee74448770e24335b3b1d21dd45",
+        "title": "e.g. Diocletian \"Wretched Sons\"",
+        "trackId": "1rbPdy3TmvQYHEtqZKDGHZ"
+      },
+      "elementId": "item4651",
+      "href": "https://everynoise.com/engenremap-blackdeath.html"
+    }
   ]
 }

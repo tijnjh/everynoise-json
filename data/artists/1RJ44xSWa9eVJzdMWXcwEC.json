@@ -15,9 +15,44 @@
   },
   "elementId": "item7",
   "href": "https://everynoise.com/artistprofile.html?id=1RJ44xSWa9eVJzdMWXcwEC",
-  "id": "1RJ44xSWa9eVJzdMWXcwEC",
+  "spotifyId": "1RJ44xSWa9eVJzdMWXcwEC",
+  "itunesId": null,
   "genres": [
-    "fussball",
-    "football"
+    {
+      "genreName": "fussball",
+      "positioning": {
+        "top": 10295,
+        "left": 899
+      },
+      "style": {
+        "color": "#a76e1d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/29024776b7eddd6559d75cc91727d9d01f7c64fe",
+        "title": "e.g. Andy Schade \"Am Borsigplatz geboren - Single Version\"",
+        "trackId": "6gIm2dsKKhj1rRUEXNLpIM"
+      },
+      "elementId": "item2757",
+      "href": "https://everynoise.com/engenremap-fussball.html"
+    },
+    {
+      "genreName": "football",
+      "positioning": {
+        "top": 13862,
+        "left": 591
+      },
+      "style": {
+        "color": "#a35c3e",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d9c98ee938c2ed4e6b5aa1d3043d1136bdfd15ec",
+        "title": "e.g. CTID \"Haaland (Ha Ha Ha)\"",
+        "trackId": "0hwPOwj3rojFt33NhaxNUy"
+      },
+      "elementId": "item2935",
+      "href": "https://everynoise.com/engenremap-football.html"
+    }
   ]
 }

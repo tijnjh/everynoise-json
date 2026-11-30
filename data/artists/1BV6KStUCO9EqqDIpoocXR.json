@@ -15,10 +15,62 @@
   },
   "elementId": "item32",
   "href": "https://everynoise.com/artistprofile.html?id=1BV6KStUCO9EqqDIpoocXR",
-  "id": "1BV6KStUCO9EqqDIpoocXR",
+  "spotifyId": "1BV6KStUCO9EqqDIpoocXR",
+  "itunesId": null,
   "genres": [
-    "detskepisnicky",
-    "mluveneslovo",
-    "pohadky"
+    {
+      "genreName": "detske pisnicky",
+      "positioning": {
+        "top": 15780,
+        "left": 1004
+      },
+      "style": {
+        "color": "#598b0b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ab5b0a8cb3d14289828b6d69088e40653d9ee026",
+        "title": "e.g. Josef Dvořák \"Přátelé, Chvátám, Chvátám\"",
+        "trackId": "4jsJ3pE2D6lispcVju1txE"
+      },
+      "elementId": "item3896",
+      "href": "https://everynoise.com/engenremap-detskepisnicky.html"
+    },
+    {
+      "genreName": "mluvene slovo",
+      "positioning": {
+        "top": 18323,
+        "left": 1071
+      },
+      "style": {
+        "color": "#5e7a05",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/49fac703e1e8b69a8584e156e75261180eed25f4",
+        "title": "e.g. Petr Hanicinec \"Živá Voda\"",
+        "trackId": "2CIgKqpMzaiG1z31OScIZ5"
+      },
+      "elementId": "item4914",
+      "href": "https://everynoise.com/engenremap-mluveneslovo.html"
+    },
+    {
+      "genreName": "pohadky",
+      "positioning": {
+        "top": 17884,
+        "left": 1182
+      },
+      "style": {
+        "color": "#467f03",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/dfd8a80307b57c613babdcbed795eddef254d5bd",
+        "title": "e.g. Otakar Brousek \"Janíček S Voničkou\"",
+        "trackId": "6aESNzLJy71SpQh8jIJDwy"
+      },
+      "elementId": "item5002",
+      "href": "https://everynoise.com/engenremap-pohadky.html"
+    }
   ]
 }

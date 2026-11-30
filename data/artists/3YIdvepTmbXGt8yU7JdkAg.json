@@ -15,9 +15,44 @@
   },
   "elementId": "item34",
   "href": "https://everynoise.com/artistprofile.html?id=3YIdvepTmbXGt8yU7JdkAg",
-  "id": "3YIdvepTmbXGt8yU7JdkAg",
+  "spotifyId": "3YIdvepTmbXGt8yU7JdkAg",
+  "itunesId": null,
   "genres": [
-    "canadianblackmetal",
-    "crypticblackmetal"
+    {
+      "genreName": "canadian black metal",
+      "positioning": {
+        "top": 10006,
+        "left": 64
+      },
+      "style": {
+        "color": "#cb44a1",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1ab8ff37e2184ca5f5147600e2677fa924f8f7b9",
+        "title": "e.g. The Ruins Of Beverast \"Surtur Barbaar Maritime\"",
+        "trackId": "6b6AP18w7mE8Z5zb2E8cxh"
+      },
+      "elementId": "item4669",
+      "href": "https://everynoise.com/engenremap-canadianblackmetal.html"
+    },
+    {
+      "genreName": "cryptic black metal",
+      "positioning": {
+        "top": 10685,
+        "left": 19
+      },
+      "style": {
+        "color": "#d8309b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e5f648a052112b9d425fcfd8fe738cb7301702cf",
+        "title": "e.g. Unhuman Disease \"Darkest Night\"",
+        "trackId": "6ElIL8ShR56JsB1ftgjBKU"
+      },
+      "elementId": "item6009",
+      "href": "https://everynoise.com/engenremap-crypticblackmetal.html"
+    }
   ]
 }

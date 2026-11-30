@@ -15,9 +15,44 @@
   },
   "elementId": "item68",
   "href": "https://everynoise.com/artistprofile.html?id=6JtFllJR7nhh8fa6oGefSj",
-  "id": "6JtFllJR7nhh8fa6oGefSj",
+  "spotifyId": "6JtFllJR7nhh8fa6oGefSj",
+  "itunesId": null,
   "genres": [
-    "downtempo",
-    "discohouse"
+    {
+      "genreName": "downtempo",
+      "positioning": {
+        "top": 4888,
+        "left": 802
+      },
+      "style": {
+        "color": "#9b8b78",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f146deae97241ece5e4f6c08b9acc8404882f0f8",
+        "title": "e.g. Nightmares On Wax \"You Wish\"",
+        "trackId": "6G6M4fl2I0eqEQnzyTwR8m"
+      },
+      "elementId": "item300",
+      "href": "https://everynoise.com/engenremap-downtempo.html"
+    },
+    {
+      "genreName": "disco house",
+      "positioning": {
+        "top": 1121,
+        "left": 1112
+      },
+      "style": {
+        "color": "#cc795d",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9c99487aeafe63788bdf8a698aa872419e13d56e",
+        "title": "e.g. The Shapeshifters \"Lola's Theme - Radio Edit\"",
+        "trackId": "2SCP5oOX5OSp5RT83h2rs0"
+      },
+      "elementId": "item706",
+      "href": "https://everynoise.com/engenremap-discohouse.html"
+    }
   ]
 }

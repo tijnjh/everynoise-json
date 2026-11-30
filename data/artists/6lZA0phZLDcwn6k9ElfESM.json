@@ -15,9 +15,44 @@
   },
   "elementId": "item3",
   "href": "https://everynoise.com/artistprofile.html?id=6lZA0phZLDcwn6k9ElfESM",
-  "id": "6lZA0phZLDcwn6k9ElfESM",
+  "spotifyId": "6lZA0phZLDcwn6k9ElfESM",
+  "itunesId": 1537003780,
   "genres": [
-    "hungarianpop",
-    "magyartrap"
+    {
+      "genreName": "hungarian pop",
+      "positioning": {
+        "top": 5906,
+        "left": 858
+      },
+      "style": {
+        "color": "#b47f0c",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3f0d89c56f1a6d4359e11ed9b0b1356c05978375",
+        "title": "e.g. Dér Heni \"Ég Veled\"",
+        "trackId": "0LFvSXQYM0Z2anlD3iqJ8x"
+      },
+      "elementId": "item798",
+      "href": "https://everynoise.com/engenremap-hungarianpop.html"
+    },
+    {
+      "genreName": "magyar trap",
+      "positioning": {
+        "top": 6400,
+        "left": 1043
+      },
+      "style": {
+        "color": "#939809",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9bc60f98be568d1c4a1d36480c6d6be395b30865",
+        "title": "e.g. Nasiimov \"Lefele\"",
+        "trackId": "6H2V1ko2V5VK2H2vHY0tw3"
+      },
+      "elementId": "item1510",
+      "href": "https://everynoise.com/engenremap-magyartrap.html"
+    }
   ]
 }

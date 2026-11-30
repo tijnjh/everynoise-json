@@ -15,9 +15,44 @@
   },
   "elementId": "item34",
   "href": "https://everynoise.com/artistprofile.html?id=6oVcSUWav1AjjopB8cKJ4m",
-  "id": "6oVcSUWav1AjjopB8cKJ4m",
+  "spotifyId": "6oVcSUWav1AjjopB8cKJ4m",
+  "itunesId": null,
   "genres": [
-    "dreamgaze",
-    "malmoindie"
+    {
+      "genreName": "dreamgaze",
+      "positioning": {
+        "top": 7261,
+        "left": 188
+      },
+      "style": {
+        "color": "#a97e8c",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/220f6eb459288b0d3afc0bcafd7c23b52a02c957",
+        "title": "e.g. Airiel \"In Your Room\"",
+        "trackId": "52nOQthLtPXV8b3SmG87ep"
+      },
+      "elementId": "item2529",
+      "href": "https://everynoise.com/engenremap-dreamgaze.html"
+    },
+    {
+      "genreName": "malmo indie",
+      "positioning": {
+        "top": 8595,
+        "left": 382
+      },
+      "style": {
+        "color": "#a97d4b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c61dd46d0288b84c0fbe82ff45d84a7cc9f300f2",
+        "title": "e.g. Bäddat För Trubbel \"Fakta och nostalgi\"",
+        "trackId": "1wvssW7q1pEtBGfXkRRRuV"
+      },
+      "elementId": "item4686",
+      "href": "https://everynoise.com/engenremap-malmoindie.html"
+    }
   ]
 }

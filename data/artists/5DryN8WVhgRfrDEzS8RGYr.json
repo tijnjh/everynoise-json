@@ -15,9 +15,44 @@
   },
   "elementId": "item45",
   "href": "https://everynoise.com/artistprofile.html?id=5DryN8WVhgRfrDEzS8RGYr",
-  "id": "5DryN8WVhgRfrDEzS8RGYr",
+  "spotifyId": "5DryN8WVhgRfrDEzS8RGYr",
+  "itunesId": null,
   "genres": [
-    "jazzrock",
-    "bosstownsound"
+    {
+      "genreName": "jazz rock",
+      "positioning": {
+        "top": 14488,
+        "left": 537
+      },
+      "style": {
+        "color": "#967243",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/093c792105c2f8ee6fab05c1f66c52d8ef42e567",
+        "title": "e.g. Hatfield & The North \"Didn't Matter Anyway\"",
+        "trackId": "6BohshBOIjQpbwEyuBBYQA"
+      },
+      "elementId": "item2432",
+      "href": "https://everynoise.com/engenremap-jazzrock.html"
+    },
+    {
+      "genreName": "bosstown sound",
+      "positioning": {
+        "top": 13552,
+        "left": 578
+      },
+      "style": {
+        "color": "#90842c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/690625abc3ea3fe562fda6f0a5fa2020328e2b70",
+        "title": "e.g. Phluph \"Girl In Tears\"",
+        "trackId": "7dbn5O26ClTaLzbmmac7z7"
+      },
+      "elementId": "item5420",
+      "href": "https://everynoise.com/engenremap-bosstownsound.html"
+    }
   ]
 }

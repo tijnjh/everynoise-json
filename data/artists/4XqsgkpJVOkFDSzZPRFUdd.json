@@ -15,9 +15,44 @@
   },
   "elementId": "item106",
   "href": "https://everynoise.com/artistprofile.html?id=4XqsgkpJVOkFDSzZPRFUdd",
-  "id": "4XqsgkpJVOkFDSzZPRFUdd",
+  "spotifyId": "4XqsgkpJVOkFDSzZPRFUdd",
+  "itunesId": null,
   "genres": [
-    "musicadefondo",
-    "sound"
+    {
+      "genreName": "musica de fondo",
+      "positioning": {
+        "top": 18878,
+        "left": 127
+      },
+      "style": {
+        "color": "#4370d0",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9eceba227fde7cffdb26a8e5eb5d87e22bf610d8",
+        "title": "e.g. Relajación: Por Rosa \"Brisa del Océano\"",
+        "trackId": "0V1e7A9XozoLItqebFm3K9"
+      },
+      "elementId": "item618",
+      "href": "https://everynoise.com/engenremap-musicadefondo.html"
+    },
+    {
+      "genreName": "sound",
+      "positioning": {
+        "top": 16832,
+        "left": 52
+      },
+      "style": {
+        "color": "#bd00cc",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/60da6bfd9b36ea81c5f064e4896c527d20aacfca",
+        "title": "e.g. Brain Timbre \"Open Window Thunder Sounds\"",
+        "trackId": "3ytxs8kECXDfZP8PyrnpR7"
+      },
+      "elementId": "item961",
+      "href": "https://everynoise.com/engenremap-sound.html"
+    }
   ]
 }

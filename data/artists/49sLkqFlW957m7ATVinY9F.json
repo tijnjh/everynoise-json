@@ -15,9 +15,44 @@
   },
   "elementId": "item34",
   "href": "https://everynoise.com/artistprofile.html?id=49sLkqFlW957m7ATVinY9F",
-  "id": "49sLkqFlW957m7ATVinY9F",
+  "spotifyId": "49sLkqFlW957m7ATVinY9F",
+  "itunesId": null,
   "genres": [
-    "jazzflute",
-    "scottishjazz"
+    {
+      "genreName": "jazz flute",
+      "positioning": {
+        "top": 17780,
+        "left": 939
+      },
+      "style": {
+        "color": "#599659",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7e933299a5162082cc881382cb3609230ec1cac8",
+        "title": "e.g. Herbie Mann \"Comin' Home Baby\"",
+        "trackId": "6OH7UCFY7SEJxxQkaYfAv8"
+      },
+      "elementId": "item4762",
+      "href": "https://everynoise.com/engenremap-jazzflute.html"
+    },
+    {
+      "genreName": "scottish jazz",
+      "positioning": {
+        "top": 18072,
+        "left": 815
+      },
+      "style": {
+        "color": "#55947e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fef35d19ca6f57c4546070efda2d854380744f38",
+        "title": "e.g. Matt Carmichael \"Cononbridge\"",
+        "trackId": "6AcH1igUiRu0wXJnCIq5qk"
+      },
+      "elementId": "item5050",
+      "href": "https://everynoise.com/engenremap-scottishjazz.html"
+    }
   ]
 }

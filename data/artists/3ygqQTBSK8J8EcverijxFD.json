@@ -15,9 +15,44 @@
   },
   "elementId": "item40",
   "href": "https://everynoise.com/artistprofile.html?id=3ygqQTBSK8J8EcverijxFD",
-  "id": "3ygqQTBSK8J8EcverijxFD",
+  "spotifyId": "3ygqQTBSK8J8EcverijxFD",
+  "itunesId": null,
   "genres": [
-    "kleinehoerspiel",
-    "lesen"
+    {
+      "genreName": "kleine hoerspiel",
+      "positioning": {
+        "top": 16248,
+        "left": 1259
+      },
+      "style": {
+        "color": "#766901",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c1b1ae1b74839ea4544d4a87583472d8e1fa5fdf",
+        "title": "e.g. Susi und Strolch Hörspiel \"Kapitel 02: Susi und Strolch 2: Kleine Strolche - Großes Abenteuer!\"",
+        "trackId": "5o91GfUeqN2kYKX966Igcp"
+      },
+      "elementId": "item237",
+      "href": "https://everynoise.com/engenremap-kleinehoerspiel.html"
+    },
+    {
+      "genreName": "lesen",
+      "positioning": {
+        "top": 16394,
+        "left": 1352
+      },
+      "style": {
+        "color": "#408100",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/83eb19d5d4e71fbdcae51cd19297986bc47f038e",
+        "title": "e.g. Jojo Moyes \"Kapitel 1 - Mein Leben in deinem\"",
+        "trackId": "3yhXnMyDq8s0qN9GvpJKxc"
+      },
+      "elementId": "item2253",
+      "href": "https://everynoise.com/engenremap-lesen.html"
+    }
   ]
 }

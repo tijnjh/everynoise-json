@@ -15,9 +15,44 @@
   },
   "elementId": "item17",
   "href": "https://everynoise.com/artistprofile.html?id=4Oj1cFCMX4LgHuNsgQJBr8",
-  "id": "4Oj1cFCMX4LgHuNsgQJBr8",
+  "spotifyId": "4Oj1cFCMX4LgHuNsgQJBr8",
+  "itunesId": null,
   "genres": [
-    "britishcomedy",
-    "musichall"
+    {
+      "genreName": "british comedy",
+      "positioning": {
+        "top": 18381,
+        "left": 1117
+      },
+      "style": {
+        "color": "#6b7208",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/28961fc2c64785a32c30e7787798e1397d34815e",
+        "title": "e.g. Andy Parsons \"Bus Whisperer\"",
+        "trackId": "3MB7QVX5vsX7AxGzoF0g5O"
+      },
+      "elementId": "item3510",
+      "href": "https://everynoise.com/engenremap-britishcomedy.html"
+    },
+    {
+      "genreName": "music hall",
+      "positioning": {
+        "top": 19808,
+        "left": 862
+      },
+      "style": {
+        "color": "#4f8c15",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/509cace929b5a62d370359eaf67abfcb0b95c5cd",
+        "title": "e.g. Tommy Handley \"Forty Seven Ginger Headed Sailors\"",
+        "trackId": "2j8jxS1zopQ1EyeHRUjEpi"
+      },
+      "elementId": "item3721",
+      "href": "https://everynoise.com/engenremap-musichall.html"
+    }
   ]
 }

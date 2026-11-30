@@ -15,9 +15,44 @@
   },
   "elementId": "item54",
   "href": "https://everynoise.com/artistprofile.html?id=0uNoScPvcAL4krqNZfeJBq",
-  "id": "0uNoScPvcAL4krqNZfeJBq",
+  "spotifyId": "0uNoScPvcAL4krqNZfeJBq",
+  "itunesId": null,
   "genres": [
-    "germanpop",
-    "germanindie"
+    {
+      "genreName": "german pop",
+      "positioning": {
+        "top": 6804,
+        "left": 795
+      },
+      "style": {
+        "color": "#a4850b",
+        "fontSize": "111%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6b4c397203176cc18b0b8939996c37bfc55c75a1",
+        "title": "e.g. Juli \"Perfekte Welle\"",
+        "trackId": "2LV5joNDrsyuXEh4FBARVK"
+      },
+      "elementId": "item128",
+      "href": "https://everynoise.com/engenremap-germanpop.html"
+    },
+    {
+      "genreName": "german indie",
+      "positioning": {
+        "top": 8087,
+        "left": 703
+      },
+      "style": {
+        "color": "#9a8627",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/eae3ed34d540ce647c238fda91453a714c1ad8db",
+        "title": "e.g. Gisbert Zu Knyphausen \"Dreh dich nicht um\"",
+        "trackId": "2c9NNuOGFS3L9QOs0RdB9M"
+      },
+      "elementId": "item955",
+      "href": "https://everynoise.com/engenremap-germanindie.html"
+    }
   ]
 }

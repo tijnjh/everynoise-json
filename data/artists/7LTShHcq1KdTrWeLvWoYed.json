@@ -15,10 +15,62 @@
   },
   "elementId": "item94",
   "href": "https://everynoise.com/artistprofile.html?id=7LTShHcq1KdTrWeLvWoYed",
-  "id": "7LTShHcq1KdTrWeLvWoYed",
+  "spotifyId": "7LTShHcq1KdTrWeLvWoYed",
+  "itunesId": null,
   "genres": [
-    "krap",
-    "asianamericanhiphop",
-    "battlerap"
+    {
+      "genreName": "k-rap",
+      "positioning": {
+        "top": 6666,
+        "left": 1023
+      },
+      "style": {
+        "color": "#b58511",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f9d587a28cc9380560b75d4cd94d7189f796228d",
+        "title": "e.g. Paloalto \"Turtle Ship (Feat. G2, B-Free, Okasian & ZICO) - Remix Version\"",
+        "trackId": "41oduPJNrnq4SZlkQmjf5N"
+      },
+      "elementId": "item340",
+      "href": "https://everynoise.com/engenremap-krap.html"
+    },
+    {
+      "genreName": "asian american hip hop",
+      "positioning": {
+        "top": 6224,
+        "left": 1036
+      },
+      "style": {
+        "color": "#a58b08",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2ac8e199921a558b0781afa6bc51d708e1f9df71",
+        "title": "e.g. Gee Q Pham \"Cali\"",
+        "trackId": "1U7IzfSKLzT9Elm6bmthDm"
+      },
+      "elementId": "item1274",
+      "href": "https://everynoise.com/engenremap-asianamericanhiphop.html"
+    },
+    {
+      "genreName": "battle rap",
+      "positioning": {
+        "top": 10882,
+        "left": 996
+      },
+      "style": {
+        "color": "#b57605",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/115e49824473b46b3fbdabecb8c315f1c6c33e00",
+        "title": "e.g. Styles P \"Good Times\"",
+        "trackId": "7cFpB4ozcSwXuhqjvNbrbP"
+      },
+      "elementId": "item1926",
+      "href": "https://everynoise.com/engenremap-battlerap.html"
+    }
   ]
 }

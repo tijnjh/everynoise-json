@@ -15,9 +15,44 @@
   },
   "elementId": "item106",
   "href": "https://everynoise.com/artistprofile.html?id=1tkODFCM2QlAs6FsWan89H",
-  "id": "1tkODFCM2QlAs6FsWan89H",
+  "spotifyId": "1tkODFCM2QlAs6FsWan89H",
+  "itunesId": null,
   "genres": [
-    "powerbluesrock",
-    "dutchblues"
+    {
+      "genreName": "power blues-rock",
+      "positioning": {
+        "top": 10945,
+        "left": 573
+      },
+      "style": {
+        "color": "#af7a22",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4c2d6e01b3db9b0d9b8456821790bbc406d4cb99",
+        "title": "e.g. The Beat Daddys \"These Chains\"",
+        "trackId": "5BsKgUDVlWBIoHvqdn7v6D"
+      },
+      "elementId": "item3507",
+      "href": "https://everynoise.com/engenremap-powerbluesrock.html"
+    },
+    {
+      "genreName": "dutch blues",
+      "positioning": {
+        "top": 12474,
+        "left": 593
+      },
+      "style": {
+        "color": "#978221",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5b096c6ff67cd122fdca06e9a8a50869f9dcc337",
+        "title": "e.g. Cuby & The Blizzards \"Window Of My Eyes - From \"The American\" Soundtrack\"",
+        "trackId": "5sTFozFnwuXbWyw0Qaj4LX"
+      },
+      "elementId": "item4208",
+      "href": "https://everynoise.com/engenremap-dutchblues.html"
+    }
   ]
 }

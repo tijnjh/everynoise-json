@@ -15,9 +15,44 @@
   },
   "elementId": "item123",
   "href": "https://everynoise.com/artistprofile.html?id=1DrZXxSRuq4OelmLb1oRuP",
-  "id": "1DrZXxSRuq4OelmLb1oRuP",
+  "spotifyId": "1DrZXxSRuq4OelmLb1oRuP",
+  "itunesId": null,
   "genres": [
-    "brazilianposthardcore",
-    "brazilianmetalcore"
+    {
+      "genreName": "brazilian post-hardcore",
+      "positioning": {
+        "top": 6014,
+        "left": 317
+      },
+      "style": {
+        "color": "#da5b1b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/37801b56b3edd26f3c30f3e06257d9e24c82e5d8",
+        "title": "e.g. Não Ouça Vozes Alheias \"Difusa\"",
+        "trackId": "5gIzK99n3zVq7lOkqETaqg"
+      },
+      "elementId": "item3941",
+      "href": "https://everynoise.com/engenremap-brazilianposthardcore.html"
+    },
+    {
+      "genreName": "brazilian metalcore",
+      "positioning": {
+        "top": 4822,
+        "left": 257
+      },
+      "style": {
+        "color": "#e5503a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bf33f88eebafe0daca07cd841cb8e43dc91ca238",
+        "title": "e.g. John Wayne \"Reconectar\"",
+        "trackId": "2ntUAVLfKX3B82gxuuJWku"
+      },
+      "elementId": "item5202",
+      "href": "https://everynoise.com/engenremap-brazilianmetalcore.html"
+    }
   ]
 }

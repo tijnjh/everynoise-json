@@ -15,9 +15,44 @@
   },
   "elementId": "item118",
   "href": "https://everynoise.com/artistprofile.html?id=3bvgq3mNCky67IytJJ6a3o",
-  "id": "3bvgq3mNCky67IytJJ6a3o",
+  "spotifyId": "3bvgq3mNCky67IytJJ6a3o",
+  "itunesId": null,
   "genres": [
-    "rockuruguayo",
-    "cantopopularuruguayo"
+    {
+      "genreName": "rock uruguayo",
+      "positioning": {
+        "top": 10423,
+        "left": 703
+      },
+      "style": {
+        "color": "#a18217",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/29ceb176b41c08b0b0e1ea3343b4b80164edffa3",
+        "title": "e.g. Hereford \"Bienvenida al Show\"",
+        "trackId": "22C6ipjx9USumbpTMlFCpH"
+      },
+      "elementId": "item924",
+      "href": "https://everynoise.com/engenremap-rockuruguayo.html"
+    },
+    {
+      "genreName": "canto popular uruguayo",
+      "positioning": {
+        "top": 17095,
+        "left": 935
+      },
+      "style": {
+        "color": "#6e960f",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/624070199ae13e2ebca9f85d96d4d91a4e82feac",
+        "title": "e.g. Numa Moraes \"La Patria Compañero\"",
+        "trackId": "3VVqkN6kdq7DnEH0O1QWYl"
+      },
+      "elementId": "item2623",
+      "href": "https://everynoise.com/engenremap-cantopopularuruguayo.html"
+    }
   ]
 }

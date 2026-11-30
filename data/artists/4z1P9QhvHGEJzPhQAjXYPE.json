@@ -15,9 +15,44 @@
   },
   "elementId": "item86",
   "href": "https://everynoise.com/artistprofile.html?id=4z1P9QhvHGEJzPhQAjXYPE",
-  "id": "4z1P9QhvHGEJzPhQAjXYPE",
+  "spotifyId": "4z1P9QhvHGEJzPhQAjXYPE",
+  "itunesId": 1538205017,
   "genres": [
-    "indiepop",
-    "lofiindie"
+    {
+      "genreName": "indie pop",
+      "positioning": {
+        "top": 11292,
+        "left": 573
+      },
+      "style": {
+        "color": "#81931e",
+        "fontSize": "112%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/24014ce72466a645baf03cee71fb065bfffef740",
+        "title": "e.g. Phoebe Bridgers \"Motion Sickness\"",
+        "trackId": "5xo8RrjJ9CVNrtRg2S3B1R"
+      },
+      "elementId": "item92",
+      "href": "https://everynoise.com/engenremap-indiepop.html"
+    },
+    {
+      "genreName": "lo-fi indie",
+      "positioning": {
+        "top": 13701,
+        "left": 501
+      },
+      "style": {
+        "color": "#768e76",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/dd8f04fca96a2c2d748776f5c96eb48e09a5ff2f",
+        "title": "e.g. The Loners With Parentheses \"#2\"",
+        "trackId": "7zHDZ31DUFnCO6FdfWxkbf"
+      },
+      "elementId": "item387",
+      "href": "https://everynoise.com/engenremap-lofiindie.html"
+    }
   ]
 }

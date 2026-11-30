@@ -15,9 +15,44 @@
   },
   "elementId": "item102",
   "href": "https://everynoise.com/artistprofile.html?id=2dEjLtjgTsWfw5itGqF97f",
-  "id": "2dEjLtjgTsWfw5itGqF97f",
+  "spotifyId": "2dEjLtjgTsWfw5itGqF97f",
+  "itunesId": 269737368,
   "genres": [
-    "grupera",
-    "cumbiaparaguaya"
+    {
+      "genreName": "grupera",
+      "positioning": {
+        "top": 9816,
+        "left": 921
+      },
+      "style": {
+        "color": "#9a9105",
+        "fontSize": "111%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/716615ade6dbed7c583bcf3df77ea7dc05aec60a",
+        "title": "e.g. Viento Y Sol \"Par De Anillos\"",
+        "trackId": "6ag94zXSjx4qrI20daNxwQ"
+      },
+      "elementId": "item116",
+      "href": "https://everynoise.com/engenremap-grupera.html"
+    },
+    {
+      "genreName": "cumbia paraguaya",
+      "positioning": {
+        "top": 5506,
+        "left": 1088
+      },
+      "style": {
+        "color": "#bf8602",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e5ac4d0e8d21a7e7f7e7e493002eedde388f534f",
+        "title": "e.g. Martin y su cumbia Free \"Se marcho\"",
+        "trackId": "1SFcFQyaJRNomuYn0D7zqC"
+      },
+      "elementId": "item1476",
+      "href": "https://everynoise.com/engenremap-cumbiaparaguaya.html"
+    }
   ]
 }

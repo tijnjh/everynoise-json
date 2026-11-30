@@ -15,9 +15,44 @@
   },
   "elementId": "item213",
   "href": "https://everynoise.com/artistprofile.html?id=5R5yq9WjmzgjCwtb8sI1cx",
-  "id": "5R5yq9WjmzgjCwtb8sI1cx",
+  "spotifyId": "5R5yq9WjmzgjCwtb8sI1cx",
+  "itunesId": null,
   "genres": [
-    "tierracaliente",
-    "musicamexiquense"
+    {
+      "genreName": "tierra caliente",
+      "positioning": {
+        "top": 13084,
+        "left": 1004
+      },
+      "style": {
+        "color": "#9f8b01",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/acad82fbdc33a8b95632d522619aa4765d7c7e8a",
+        "title": "e.g. Principez De Tuzantla \"La Ultima Copa\"",
+        "trackId": "1ayYCul1JRvWG1AhUzFFGU"
+      },
+      "elementId": "item989",
+      "href": "https://everynoise.com/engenremap-tierracaliente.html"
+    },
+    {
+      "genreName": "musica mexiquense",
+      "positioning": {
+        "top": 9026,
+        "left": 901
+      },
+      "style": {
+        "color": "#a68e14",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/832d69188deb430baf915f7b4991ef54526634cd",
+        "title": "e.g. El Fuego de Mexico \"Papel De Amigos\"",
+        "trackId": "1MgAIEEQpV0CZdH1xEAKKL"
+      },
+      "elementId": "item4554",
+      "href": "https://everynoise.com/engenremap-musicamexiquense.html"
+    }
   ]
 }

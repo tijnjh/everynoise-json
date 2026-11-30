@@ -15,9 +15,44 @@
   },
   "elementId": "item89",
   "href": "https://everynoise.com/artistprofile.html?id=5nEfrmSzTJTnPKfiWTzqF8",
-  "id": "5nEfrmSzTJTnPKfiWTzqF8",
+  "spotifyId": "5nEfrmSzTJTnPKfiWTzqF8",
+  "itunesId": null,
   "genres": [
-    "irishfolk",
-    "uilleannpipes"
+    {
+      "genreName": "irish folk",
+      "positioning": {
+        "top": 17278,
+        "left": 756
+      },
+      "style": {
+        "color": "#5e961c",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/53722244dc40c8dd95aed37eded2a3c604b31b0c",
+        "title": "e.g. De Dannan \"The Wren's Nest\"",
+        "trackId": "5dW0XRu5qb8sU6XsuIYlGk"
+      },
+      "elementId": "item1592",
+      "href": "https://everynoise.com/engenremap-irishfolk.html"
+    },
+    {
+      "genreName": "uilleann pipes",
+      "positioning": {
+        "top": 17061,
+        "left": 327
+      },
+      "style": {
+        "color": "#57a669",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/67433903b8229c41e494b879b42437b7311336e6",
+        "title": "e.g. Paddy Keenan \"Jutland\"",
+        "trackId": "5YZ0A6DLBMPijQDR7Am9h5"
+      },
+      "elementId": "item4408",
+      "href": "https://everynoise.com/engenremap-uilleannpipes.html"
+    }
   ]
 }

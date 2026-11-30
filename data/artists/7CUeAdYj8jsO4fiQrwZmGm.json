@@ -15,9 +15,44 @@
   },
   "elementId": "item231",
   "href": "https://everynoise.com/artistprofile.html?id=7CUeAdYj8jsO4fiQrwZmGm",
-  "id": "7CUeAdYj8jsO4fiQrwZmGm",
+  "spotifyId": "7CUeAdYj8jsO4fiQrwZmGm",
+  "itunesId": null,
   "genres": [
-    "corrido",
-    "tololoche"
+    {
+      "genreName": "corrido",
+      "positioning": {
+        "top": 13324,
+        "left": 1062
+      },
+      "style": {
+        "color": "#a28b01",
+        "fontSize": "122%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cdb979187e3efd6a89c8cd8d3688f5818d8adb48",
+        "title": "e.g. Código FN \"Mood Malandro\"",
+        "trackId": "0zhymr6RqNuvp0RMIvdpdA"
+      },
+      "elementId": "item21",
+      "href": "https://everynoise.com/engenremap-corrido.html"
+    },
+    {
+      "genreName": "tololoche",
+      "positioning": {
+        "top": 13528,
+        "left": 1070
+      },
+      "style": {
+        "color": "#a38b01",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/90476b46085dedb30d0a351e974db910fd3e6185",
+        "title": "e.g. Los Broncos De Cosala \"Las Tres Piedritas\"",
+        "trackId": "4p2rVtZjO5P9ixSE5jTnQF"
+      },
+      "elementId": "item1948",
+      "href": "https://everynoise.com/engenremap-tololoche.html"
+    }
   ]
 }

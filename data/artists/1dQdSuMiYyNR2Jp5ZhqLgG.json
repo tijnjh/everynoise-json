@@ -15,9 +15,44 @@
   },
   "elementId": "item40",
   "href": "https://everynoise.com/artistprofile.html?id=1dQdSuMiYyNR2Jp5ZhqLgG",
-  "id": "1dQdSuMiYyNR2Jp5ZhqLgG",
+  "spotifyId": "1dQdSuMiYyNR2Jp5ZhqLgG",
+  "itunesId": null,
   "genres": [
-    "latinhouse",
-    "classicprogressivehouse"
+    {
+      "genreName": "latin house",
+      "positioning": {
+        "top": 1797,
+        "left": 1144
+      },
+      "style": {
+        "color": "#d35789",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b42098b8d1df83a87f60823e579d6f70ab66841b",
+        "title": "e.g. Louie Vega \"Let It Go (with Marc E. Bassy) - Vintage Culture Remix\"",
+        "trackId": "2Rzr9nzXM1yX3NB8CwHWQg"
+      },
+      "elementId": "item2349",
+      "href": "https://everynoise.com/engenremap-latinhouse.html"
+    },
+    {
+      "genreName": "classic progressive house",
+      "positioning": {
+        "top": 1851,
+        "left": 992
+      },
+      "style": {
+        "color": "#c36eb5",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a6f3294089899cc97242f9460aaaea669566214e",
+        "title": "e.g. Bedrock \"Beautiful Strange - ambient mix\"",
+        "trackId": "1QDtdzdsz2f0cCh4PYMJGX"
+      },
+      "elementId": "item2645",
+      "href": "https://everynoise.com/engenremap-classicprogressivehouse.html"
+    }
   ]
 }

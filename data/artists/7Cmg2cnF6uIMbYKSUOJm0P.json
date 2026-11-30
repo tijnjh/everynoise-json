@@ -15,9 +15,44 @@
   },
   "elementId": "item110",
   "href": "https://everynoise.com/artistprofile.html?id=7Cmg2cnF6uIMbYKSUOJm0P",
-  "id": "7Cmg2cnF6uIMbYKSUOJm0P",
+  "spotifyId": "7Cmg2cnF6uIMbYKSUOJm0P",
+  "itunesId": null,
   "genres": [
-    "deepdiscohouse",
-    "munichelectronic"
+    {
+      "genreName": "deep disco house",
+      "positioning": {
+        "top": 621,
+        "left": 1340
+      },
+      "style": {
+        "color": "#af91b1",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/66a9a43deada4d0f1a88fddcbd600c206d0eea69",
+        "title": "e.g. Adana Twins \"Strange\"",
+        "trackId": "3d8PbKZmaZmDJxsO5hH3Qm"
+      },
+      "elementId": "item1180",
+      "href": "https://everynoise.com/engenremap-deepdiscohouse.html"
+    },
+    {
+      "genreName": "munich electronic",
+      "positioning": {
+        "top": 1232,
+        "left": 1254
+      },
+      "style": {
+        "color": "#b38eab",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3e45d82f4be9f481a7f67f6b99b45f8141ba8b40",
+        "title": "e.g. Julian Wassermann \"Rewind\"",
+        "trackId": "58pubss8RvyvlqQpElXt3c"
+      },
+      "elementId": "item3147",
+      "href": "https://everynoise.com/engenremap-munichelectronic.html"
+    }
   ]
 }

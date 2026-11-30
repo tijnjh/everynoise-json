@@ -15,9 +15,44 @@
   },
   "elementId": "item27",
   "href": "https://everynoise.com/artistprofile.html?id=534rgZ76LDMlM7xLt9xSGR",
-  "id": "534rgZ76LDMlM7xLt9xSGR",
+  "spotifyId": "534rgZ76LDMlM7xLt9xSGR",
+  "itunesId": null,
   "genres": [
-    "bostonrock",
-    "synthfunk"
+    {
+      "genreName": "boston rock",
+      "positioning": {
+        "top": 10662,
+        "left": 398
+      },
+      "style": {
+        "color": "#ae7225",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/eca7033266b0585faf8ced3f7ad1c9cd34f637b4",
+        "title": "e.g. The Breeders \"Cannonball\"",
+        "trackId": "1KdwPeY1WRWQGHCmRJTveb"
+      },
+      "elementId": "item910",
+      "href": "https://everynoise.com/engenremap-bostonrock.html"
+    },
+    {
+      "genreName": "synth funk",
+      "positioning": {
+        "top": 5063,
+        "left": 1009
+      },
+      "style": {
+        "color": "#a47830",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c21380168f4f9263a3c30505e5d1d9e5b4d99187",
+        "title": "e.g. Psychic Mirrors \"Island Girl\"",
+        "trackId": "2n2C5eahczWXA8mY08TqgR"
+      },
+      "elementId": "item1067",
+      "href": "https://everynoise.com/engenremap-synthfunk.html"
+    }
   ]
 }

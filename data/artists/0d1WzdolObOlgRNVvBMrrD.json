@@ -15,9 +15,44 @@
   },
   "elementId": "item69",
   "href": "https://everynoise.com/artistprofile.html?id=0d1WzdolObOlgRNVvBMrrD",
-  "id": "0d1WzdolObOlgRNVvBMrrD",
+  "spotifyId": "0d1WzdolObOlgRNVvBMrrD",
+  "itunesId": 51809361,
   "genres": [
-    "medieval",
-    "arssubtilior"
+    {
+      "genreName": "medieval",
+      "positioning": {
+        "top": 21316,
+        "left": 306
+      },
+      "style": {
+        "color": "#21a64f",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/387189fbcffa8104beff8e5f3f47c0543285be41",
+        "title": "e.g. Guillaume de Machaut \"Douce dame jolie\"",
+        "trackId": "16EFosNh2wJGWP6KotAsK8"
+      },
+      "elementId": "item2900",
+      "href": "https://everynoise.com/engenremap-medieval.html"
+    },
+    {
+      "genreName": "ars subtilior",
+      "positioning": {
+        "top": 22238,
+        "left": 207
+      },
+      "style": {
+        "color": "#17b14d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/100209c69e2ed9d5f1bf6ff75f00991c2fb9275a",
+        "title": "e.g. Ferrara Ensemble \"Tout par compas suy composés\"",
+        "trackId": "7pwd4GXi4szGLhNPFSRfSW"
+      },
+      "elementId": "item6152",
+      "href": "https://everynoise.com/engenremap-arssubtilior.html"
+    }
   ]
 }

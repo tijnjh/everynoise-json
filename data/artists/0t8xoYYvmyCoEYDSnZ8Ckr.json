@@ -15,9 +15,44 @@
   },
   "elementId": "item112",
   "href": "https://everynoise.com/artistprofile.html?id=0t8xoYYvmyCoEYDSnZ8Ckr",
-  "id": "0t8xoYYvmyCoEYDSnZ8Ckr",
+  "spotifyId": "0t8xoYYvmyCoEYDSnZ8Ckr",
+  "itunesId": null,
   "genres": [
-    "modernmelodichardcore",
-    "australianhardcore"
+    {
+      "genreName": "modern melodic hardcore",
+      "positioning": {
+        "top": 7804,
+        "left": 227
+      },
+      "style": {
+        "color": "#e7501e",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/29a346d34c32d1799a994d30c1d50e29c4e8aaf2",
+        "title": "e.g. Mil-Spec \"The Days Don't End\"",
+        "trackId": "2UYWP1CkAdBOy6XMgzaUCA"
+      },
+      "elementId": "item2019",
+      "href": "https://everynoise.com/engenremap-modernmelodichardcore.html"
+    },
+    {
+      "genreName": "australian hardcore",
+      "positioning": {
+        "top": 10134,
+        "left": 216
+      },
+      "style": {
+        "color": "#e74742",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d1a7dcaeecbbac76d516747dc9b814e0018d3c21",
+        "title": "e.g. Iron Mind \"Assume Your Ultimate Form\"",
+        "trackId": "3AV4Hwma9jsmY6RR2B1cmK"
+      },
+      "elementId": "item4607",
+      "href": "https://everynoise.com/engenremap-australianhardcore.html"
+    }
   ]
 }

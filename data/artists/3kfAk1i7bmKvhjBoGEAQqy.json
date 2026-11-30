@@ -15,10 +15,62 @@
   },
   "elementId": "item34",
   "href": "https://everynoise.com/artistprofile.html?id=3kfAk1i7bmKvhjBoGEAQqy",
-  "id": "3kfAk1i7bmKvhjBoGEAQqy",
+  "spotifyId": "3kfAk1i7bmKvhjBoGEAQqy",
+  "itunesId": null,
   "genres": [
-    "jazztrio",
-    "swedishjazz",
-    "modernjazztrio"
+    {
+      "genreName": "jazz trio",
+      "positioning": {
+        "top": 19328,
+        "left": 951
+      },
+      "style": {
+        "color": "#4b9b98",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9f724d8169f3b7d40bfe70255694f757c126acd4",
+        "title": "e.g. Bobo Stenson Trio \"Canción Contra La Indecisión\"",
+        "trackId": "6fTs9vrso7u7spinTkiauE"
+      },
+      "elementId": "item1294",
+      "href": "https://everynoise.com/engenremap-jazztrio.html"
+    },
+    {
+      "genreName": "swedish jazz",
+      "positioning": {
+        "top": 17926,
+        "left": 721
+      },
+      "style": {
+        "color": "#4f9a62",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a1a7acbbbdb7399646f5a00c3e5d7c5ec03d173b",
+        "title": "e.g. Esbjörn Svensson Trio \"Where We Used To Live\"",
+        "trackId": "0Y6WjYBWld3reWsTMT8FTd"
+      },
+      "elementId": "item1974",
+      "href": "https://everynoise.com/engenremap-swedishjazz.html"
+    },
+    {
+      "genreName": "modern jazz trio",
+      "positioning": {
+        "top": 17546,
+        "left": 891
+      },
+      "style": {
+        "color": "#44a1b8",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e8e70321444e0eae0b9d8a72f797c20e0dd2a36c",
+        "title": "e.g. Helge Lien Trio \"Après Un Rêve\"",
+        "trackId": "5eutZvqI6vZqKcRA0H5UNV"
+      },
+      "elementId": "item2428",
+      "href": "https://everynoise.com/engenremap-modernjazztrio.html"
+    }
   ]
 }

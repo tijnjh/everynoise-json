@@ -15,9 +15,44 @@
   },
   "elementId": "item24",
   "href": "https://everynoise.com/artistprofile.html?id=5QMBdHQUs9ki06MalXRFnk",
-  "id": "5QMBdHQUs9ki06MalXRFnk",
+  "spotifyId": "5QMBdHQUs9ki06MalXRFnk",
+  "itunesId": null,
   "genres": [
-    "pinoyindierock",
-    "bisayaindie"
+    {
+      "genreName": "pinoy indie rock",
+      "positioning": {
+        "top": 9478,
+        "left": 593
+      },
+      "style": {
+        "color": "#868967",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6ac4d01f69e2cdba865ec1b3620bce8bf5b00039",
+        "title": "e.g. spacedog spacecat \"Seeking a Friend\"",
+        "trackId": "1YHlp93kPLx5xkaaWWw0wu"
+      },
+      "elementId": "item2222",
+      "href": "https://everynoise.com/engenremap-pinoyindierock.html"
+    },
+    {
+      "genreName": "bisaya indie",
+      "positioning": {
+        "top": 9513,
+        "left": 495
+      },
+      "style": {
+        "color": "#9a8819",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f644d46a4d135e58e7dd2796dccb82355a8682d2",
+        "title": "e.g. Vincent Eco \"Ibog\"",
+        "trackId": "22HwWW6UWXawR3mA9VgywM"
+      },
+      "elementId": "item4506",
+      "href": "https://everynoise.com/engenremap-bisayaindie.html"
+    }
   ]
 }

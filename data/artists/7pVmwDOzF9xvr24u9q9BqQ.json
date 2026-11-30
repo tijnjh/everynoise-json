@@ -15,9 +15,44 @@
   },
   "elementId": "item116",
   "href": "https://everynoise.com/artistprofile.html?id=7pVmwDOzF9xvr24u9q9BqQ",
-  "id": "7pVmwDOzF9xvr24u9q9BqQ",
+  "spotifyId": "7pVmwDOzF9xvr24u9q9BqQ",
+  "itunesId": null,
   "genres": [
-    "canadianelectronic",
-    "arabelectronic"
+    {
+      "genreName": "canadian electronic",
+      "positioning": {
+        "top": 2177,
+        "left": 986
+      },
+      "style": {
+        "color": "#bf846d",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/16a85b6dfa325f9e56d90784fef549e3cd02d04c",
+        "title": "e.g. Zeds Dead \"One Three Nine\"",
+        "trackId": "5WsSAyixmdLYcl3FRMjZM1"
+      },
+      "elementId": "item851",
+      "href": "https://everynoise.com/engenremap-canadianelectronic.html"
+    },
+    {
+      "genreName": "arab electronic",
+      "positioning": {
+        "top": 2015,
+        "left": 1126
+      },
+      "style": {
+        "color": "#ac91a1",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a727a6c97d4602c1205206480f6de952c3e838e0",
+        "title": "e.g. Recham \"Yasameen\"",
+        "trackId": "47bVE60Uy0ocuG1przWZh4"
+      },
+      "elementId": "item1612",
+      "href": "https://everynoise.com/engenremap-arabelectronic.html"
+    }
   ]
 }

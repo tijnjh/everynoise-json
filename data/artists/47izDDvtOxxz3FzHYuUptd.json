@@ -15,9 +15,44 @@
   },
   "elementId": "item21",
   "href": "https://everynoise.com/artistprofile.html?id=47izDDvtOxxz3FzHYuUptd",
-  "id": "47izDDvtOxxz3FzHYuUptd",
+  "spotifyId": "47izDDvtOxxz3FzHYuUptd",
+  "itunesId": 13492528,
   "genres": [
-    "talentshow",
-    "boyband"
+    {
+      "genreName": "talent show",
+      "positioning": {
+        "top": 4617,
+        "left": 683
+      },
+      "style": {
+        "color": "#b18405",
+        "fontSize": "111%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9569ed39233720069f71c9e0503af9b2862c33d6",
+        "title": "e.g. Olly Murs \"Troublemaker (feat. Flo Rida)\"",
+        "trackId": "6s8nHXTJVqFjXE4yVZPDHR"
+      },
+      "elementId": "item112",
+      "href": "https://everynoise.com/engenremap-talentshow.html"
+    },
+    {
+      "genreName": "boy band",
+      "positioning": {
+        "top": 3653,
+        "left": 718
+      },
+      "style": {
+        "color": "#ab8303",
+        "fontSize": "111%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/261d429233ad5f69295d41d5a7a115a9b79c59ef",
+        "title": "e.g. All-4-One \"I Swear\"",
+        "trackId": "4WUnM4KNZ0kjp0CUeoyOnS"
+      },
+      "elementId": "item119",
+      "href": "https://everynoise.com/engenremap-boyband.html"
+    }
   ]
 }

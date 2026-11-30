@@ -15,9 +15,44 @@
   },
   "elementId": "item2",
   "href": "https://everynoise.com/artistprofile.html?id=18lpwfiys4GtdHWNUu9qQr",
-  "id": "18lpwfiys4GtdHWNUu9qQr",
+  "spotifyId": "18lpwfiys4GtdHWNUu9qQr",
+  "itunesId": null,
   "genres": [
-    "australiansurfrock",
-    "australianreggaefusion"
+    {
+      "genreName": "australian surf rock",
+      "positioning": {
+        "top": 5431,
+        "left": 364
+      },
+      "style": {
+        "color": "#c3790e",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/dcd067ecdd68afc5f7c2e371545b9a48fd1268ff",
+        "title": "e.g. Old Mervs \"Out Of Luck\"",
+        "trackId": "3ITiZ7MiBhQ4yCYrWpHhVK"
+      },
+      "elementId": "item898",
+      "href": "https://everynoise.com/engenremap-australiansurfrock.html"
+    },
+    {
+      "genreName": "australian reggae fusion",
+      "positioning": {
+        "top": 9039,
+        "left": 832
+      },
+      "style": {
+        "color": "#9d8b21",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6e51356d2db91a5e012b7d63642235201e1e2dc7",
+        "title": "e.g. Kingfisha \"Left It\"",
+        "trackId": "1iBVlClhPGswV9QcW1i88r"
+      },
+      "elementId": "item1041",
+      "href": "https://everynoise.com/engenremap-australianreggaefusion.html"
+    }
   ]
 }

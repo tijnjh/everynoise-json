@@ -15,9 +15,44 @@
   },
   "elementId": "item37",
   "href": "https://everynoise.com/artistprofile.html?id=5FGJZaVrbXGY5sEQEkwxv0",
-  "id": "5FGJZaVrbXGY5sEQEkwxv0",
+  "spotifyId": "5FGJZaVrbXGY5sEQEkwxv0",
+  "itunesId": null,
   "genres": [
-    "coldwave",
-    "traditionalsouthernfolk"
+    {
+      "genreName": "coldwave",
+      "positioning": {
+        "top": 4734,
+        "left": 566
+      },
+      "style": {
+        "color": "#a98468",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f65380acdba93cd5030d0a186c116219c258bc78",
+        "title": "e.g. Trisomie 21 \"The Last Song\"",
+        "trackId": "6MVcYeP1MHqJPjMmHFSejf"
+      },
+      "elementId": "item5311",
+      "href": "https://everynoise.com/engenremap-coldwave.html"
+    },
+    {
+      "genreName": "traditional southern folk",
+      "positioning": {
+        "top": 19959,
+        "left": 1005
+      },
+      "style": {
+        "color": "#508a32",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/02e5350d117d36209952a9c96a92506ac5a39328",
+        "title": "e.g. Ed Young \"I'll Be So Glad When the Sun Goes Down - Remastered\"",
+        "trackId": "4c2iaeDVlCXhXz9GhZBs6o"
+      },
+      "elementId": "item5436",
+      "href": "https://everynoise.com/engenremap-traditionalsouthernfolk.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item60",
   "href": "https://everynoise.com/artistprofile.html?id=6QBUIuGCAJSAtefEY1EEdB",
-  "id": "6QBUIuGCAJSAtefEY1EEdB",
+  "spotifyId": "6QBUIuGCAJSAtefEY1EEdB",
+  "itunesId": 26168,
   "genres": [
-    "gospel",
-    "spirituals"
+    {
+      "genreName": "gospel",
+      "positioning": {
+        "top": 14512,
+        "left": 537
+      },
+      "style": {
+        "color": "#828306",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/41fd64b70921bcba131296234e20870d2e5c24bf",
+        "title": "e.g. Kurt Carr & The Kurt Carr Singers \"In the Sanctuary - Live\"",
+        "trackId": "7hZRgQiZEKf1e8KTEVIkQN"
+      },
+      "elementId": "item847",
+      "href": "https://everynoise.com/engenremap-gospel.html"
+    },
+    {
+      "genreName": "spirituals",
+      "positioning": {
+        "top": 20690,
+        "left": 607
+      },
+      "style": {
+        "color": "#429414",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4337cefd86dbfb9fb71c0e345dd4223e36a326b1",
+        "title": "e.g. Mahalia Jackson \"His Eye Is On the Sparrow\"",
+        "trackId": "5XDOwqC7uOz4yVlXxml85M"
+      },
+      "elementId": "item4104",
+      "href": "https://everynoise.com/engenremap-spirituals.html"
+    }
   ]
 }

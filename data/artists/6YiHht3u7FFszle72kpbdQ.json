@@ -15,9 +15,44 @@
   },
   "elementId": "item168",
   "href": "https://everynoise.com/artistprofile.html?id=6YiHht3u7FFszle72kpbdQ",
-  "id": "6YiHht3u7FFszle72kpbdQ",
+  "spotifyId": "6YiHht3u7FFszle72kpbdQ",
+  "itunesId": null,
   "genres": [
-    "hiphop",
-    "floridarap"
+    {
+      "genreName": "hip hop",
+      "positioning": {
+        "top": 6854,
+        "left": 1086
+      },
+      "style": {
+        "color": "#ac7f08",
+        "fontSize": "135%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f27225424bca80900ee9a32f4a494c900a012200",
+        "title": "e.g. Nas \"N.Y. State of Mind\"",
+        "trackId": "0trHOzAhNpGCsGBEu7dOJo"
+      },
+      "elementId": "item5",
+      "href": "https://everynoise.com/engenremap-hiphop.html"
+    },
+    {
+      "genreName": "florida rap",
+      "positioning": {
+        "top": 6187,
+        "left": 1137
+      },
+      "style": {
+        "color": "#969502",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/01436bb0e29cccb34b8c6ebcaf6a8281afad7706",
+        "title": "e.g. Rico Cartel \"Hate It or Love It\"",
+        "trackId": "5HfIpePUt0QwN3PKVdwSeG"
+      },
+      "elementId": "item261",
+      "href": "https://everynoise.com/engenremap-floridarap.html"
+    }
   ]
 }

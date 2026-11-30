@@ -15,10 +15,62 @@
   },
   "elementId": "item52",
   "href": "https://everynoise.com/artistprofile.html?id=1jfFNEqIoGOvZZNaYN9BTV",
-  "id": "1jfFNEqIoGOvZZNaYN9BTV",
+  "spotifyId": "1jfFNEqIoGOvZZNaYN9BTV",
+  "itunesId": null,
   "genres": [
-    "paganblackmetal",
-    "germanblackmetal",
-    "germanpaganmetal"
+    {
+      "genreName": "pagan black metal",
+      "positioning": {
+        "top": 10440,
+        "left": 67
+      },
+      "style": {
+        "color": "#ce4590",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/859b45ec00e96a214cba13cf8f89fccf7432193d",
+        "title": "e.g. Totalselfhatred \"Enlightment\"",
+        "trackId": "1ghbMdugKTOluXxDiIc1Pp"
+      },
+      "elementId": "item2397",
+      "href": "https://everynoise.com/engenremap-paganblackmetal.html"
+    },
+    {
+      "genreName": "german black metal",
+      "positioning": {
+        "top": 10122,
+        "left": 73
+      },
+      "style": {
+        "color": "#c94a80",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/49dd168dd5f859b2c28e81e139b4c3828d741242",
+        "title": "e.g. Totenwache \"Urteil: Niedergang\"",
+        "trackId": "5qG6pdOeRyYhLwkbL7OWkE"
+      },
+      "elementId": "item3928",
+      "href": "https://everynoise.com/engenremap-germanblackmetal.html"
+    },
+    {
+      "genreName": "german pagan metal",
+      "positioning": {
+        "top": 5814,
+        "left": 147
+      },
+      "style": {
+        "color": "#dd5460",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4947110383c558fd6dd3f5e416e97866d77d34fb",
+        "title": "e.g. Gernotshagen \"Blinde Wut\"",
+        "trackId": "5dKLPDmX4yooG1qkU8IhGT"
+      },
+      "elementId": "item4007",
+      "href": "https://everynoise.com/engenremap-germanpaganmetal.html"
+    }
   ]
 }

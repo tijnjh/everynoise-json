@@ -15,10 +15,62 @@
   },
   "elementId": "item196",
   "href": "https://everynoise.com/artistprofile.html?id=0FRo8tNeO5Bseh6VYlGyA4",
-  "id": "0FRo8tNeO5Bseh6VYlGyA4",
+  "spotifyId": "0FRo8tNeO5Bseh6VYlGyA4",
+  "itunesId": null,
   "genres": [
-    "orchestra",
-    "radiosymphony",
-    "nordicorchestra"
+    {
+      "genreName": "orchestra",
+      "positioning": {
+        "top": 19871,
+        "left": 227
+      },
+      "style": {
+        "color": "#38989f",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a6c28591834f8bc48d9dfb84e07ba3e383a892d5",
+        "title": "e.g. Staatskapelle Dresden \"Tristan und Isolde, WWV 90: Prelude\"",
+        "trackId": "6OY34zgO90pHfk4g54zIHr"
+      },
+      "elementId": "item2177",
+      "href": "https://everynoise.com/engenremap-orchestra.html"
+    },
+    {
+      "genreName": "radio symphony",
+      "positioning": {
+        "top": 21242,
+        "left": 283
+      },
+      "style": {
+        "color": "#2b989a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/10681762ca6e95138a4ffffcc0557f272524737c",
+        "title": "e.g. Slovak Radio Symphony Orchestra \"Danse macabre in G Minor, Op. 40\"",
+        "trackId": "1IM8x4lxZVOOP9gpQD6c5s"
+      },
+      "elementId": "item5348",
+      "href": "https://everynoise.com/engenremap-radiosymphony.html"
+    },
+    {
+      "genreName": "nordic orchestra",
+      "positioning": {
+        "top": 20410,
+        "left": 220
+      },
+      "style": {
+        "color": "#2d9792",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7650aaf0ed74d38c6a05ff4d2ecd73d4f5ef1d80",
+        "title": "e.g. Lahti Symphony Orchestra \"Andante festivo for Strings and Timpani, JS 34b\"",
+        "trackId": "3af6PvJHP8XlFMWeuN7bF8"
+      },
+      "elementId": "item5867",
+      "href": "https://everynoise.com/engenremap-nordicorchestra.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item20",
   "href": "https://everynoise.com/artistprofile.html?id=16UXmC2zY5ECiptfegWxFQ",
-  "id": "16UXmC2zY5ECiptfegWxFQ",
+  "spotifyId": "16UXmC2zY5ECiptfegWxFQ",
+  "itunesId": 1413246063,
   "genres": [
-    "polishpop",
-    "polishrock"
+    {
+      "genreName": "polish pop",
+      "positioning": {
+        "top": 6233,
+        "left": 659
+      },
+      "style": {
+        "color": "#a7880a",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7805c378138d8f17f152771b933e5ba9b2fc0240",
+        "title": "e.g. Lanberry \"Dzięki, że jesteś\"",
+        "trackId": "5Qw74vxmtJzAEYjy1wfVCk"
+      },
+      "elementId": "item470",
+      "href": "https://everynoise.com/engenremap-polishpop.html"
+    },
+    {
+      "genreName": "polish rock",
+      "positioning": {
+        "top": 8311,
+        "left": 554
+      },
+      "style": {
+        "color": "#b17917",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b42d0776b46e00916e30b50022dd5b43277aeaed",
+        "title": "e.g. Chłopcy Z Placu Broni \"Kocham wolność - Live\"",
+        "trackId": "2WrTRx6Jzzwyr2dMhfXZ7y"
+      },
+      "elementId": "item1416",
+      "href": "https://everynoise.com/engenremap-polishrock.html"
+    }
   ]
 }

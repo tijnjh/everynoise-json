@@ -15,9 +15,44 @@
   },
   "elementId": "item155",
   "href": "https://everynoise.com/artistprofile.html?id=6kXe2uPLJcKyNrSUmR21Cw",
-  "id": "6kXe2uPLJcKyNrSUmR21Cw",
+  "spotifyId": "6kXe2uPLJcKyNrSUmR21Cw",
+  "itunesId": null,
   "genres": [
-    "modernblues",
-    "jazzfusion"
+    {
+      "genreName": "modern blues",
+      "positioning": {
+        "top": 12338,
+        "left": 703
+      },
+      "style": {
+        "color": "#9f7d21",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/61c77b7511b425011035164f239e10a1f3393daa",
+        "title": "e.g. Ana Popovic \"Slow Dance\"",
+        "trackId": "1GwzJMfSqoNDptZA5GHKqp"
+      },
+      "elementId": "item785",
+      "href": "https://everynoise.com/engenremap-modernblues.html"
+    },
+    {
+      "genreName": "jazz fusion",
+      "positioning": {
+        "top": 16752,
+        "left": 746
+      },
+      "style": {
+        "color": "#678c5d",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/698dba358765406d233768cfe749d73a29ae9ca6",
+        "title": "e.g. Return To Forever \"Where Have I Known You Before\"",
+        "trackId": "3sfkTYFCbRhJaIaO0Or0Za"
+      },
+      "elementId": "item1111",
+      "href": "https://everynoise.com/engenremap-jazzfusion.html"
+    }
   ]
 }

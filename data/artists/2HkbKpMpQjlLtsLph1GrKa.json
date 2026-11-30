@@ -15,9 +15,44 @@
   },
   "elementId": "item65",
   "href": "https://everynoise.com/artistprofile.html?id=2HkbKpMpQjlLtsLph1GrKa",
-  "id": "2HkbKpMpQjlLtsLph1GrKa",
+  "spotifyId": "2HkbKpMpQjlLtsLph1GrKa",
+  "itunesId": 985752020,
   "genres": [
-    "chainpunk",
-    "dbeat"
+    {
+      "genreName": "chain punk",
+      "positioning": {
+        "top": 10416,
+        "left": 129
+      },
+      "style": {
+        "color": "#e62e88",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2bc4c7a84966849bd0fe6843bd132c78861a89fa",
+        "title": "e.g. Gas Rag \"Body Bags\"",
+        "trackId": "0qiV9v2KW8Xdm4BzTQjtwH"
+      },
+      "elementId": "item3957",
+      "href": "https://everynoise.com/engenremap-chainpunk.html"
+    },
+    {
+      "genreName": "d-beat",
+      "positioning": {
+        "top": 10587,
+        "left": 76
+      },
+      "style": {
+        "color": "#e82c6a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a296dd80a3285eb1bc23d8b1043f46b2bd77963c",
+        "title": "e.g. Warcollapse \"Stoner punk\"",
+        "trackId": "2tgfRQEMYoz3xz7CMUN9j0"
+      },
+      "elementId": "item4673",
+      "href": "https://everynoise.com/engenremap-dbeat.html"
+    }
   ]
 }

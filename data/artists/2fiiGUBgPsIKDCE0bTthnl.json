@@ -15,9 +15,44 @@
   },
   "elementId": "item6",
   "href": "https://everynoise.com/artistprofile.html?id=2fiiGUBgPsIKDCE0bTthnl",
-  "id": "2fiiGUBgPsIKDCE0bTthnl",
+  "spotifyId": "2fiiGUBgPsIKDCE0bTthnl",
+  "itunesId": null,
   "genres": [
-    "spanishrock",
-    "ska"
+    {
+      "genreName": "spanish rock",
+      "positioning": {
+        "top": 7556,
+        "left": 639
+      },
+      "style": {
+        "color": "#a8840b",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f4b7a980c526d552da9d1c6e192b053e3b011d87",
+        "title": "e.g. Pereza \"Princesas\"",
+        "trackId": "3hlWUNjAlbZ6nOjAbrivBv"
+      },
+      "elementId": "item420",
+      "href": "https://everynoise.com/engenremap-spanishrock.html"
+    },
+    {
+      "genreName": "ska",
+      "positioning": {
+        "top": 8515,
+        "left": 832
+      },
+      "style": {
+        "color": "#be7019",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8ee69182bb2f922ff844a15ca4506816ef8d8939",
+        "title": "e.g. The Toasters \"2Tone Army\"",
+        "trackId": "6KFXNbClXf6IHzx8S1HmGJ"
+      },
+      "elementId": "item611",
+      "href": "https://everynoise.com/engenremap-ska.html"
+    }
   ]
 }

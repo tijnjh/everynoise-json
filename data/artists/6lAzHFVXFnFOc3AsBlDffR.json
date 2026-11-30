@@ -15,10 +15,62 @@
   },
   "elementId": "item31",
   "href": "https://everynoise.com/artistprofile.html?id=6lAzHFVXFnFOc3AsBlDffR",
-  "id": "6lAzHFVXFnFOc3AsBlDffR",
+  "spotifyId": "6lAzHFVXFnFOc3AsBlDffR",
+  "itunesId": null,
   "genres": [
-    "quebecindie",
-    "montrealindie",
-    "canadianpsychedelicrock"
+    {
+      "genreName": "quebec indie",
+      "positioning": {
+        "top": 9426,
+        "left": 473
+      },
+      "style": {
+        "color": "#9d8443",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6a3db4fda408335a9dd9d27db248217fbd9786c8",
+        "title": "e.g. Wolf Parade \"I'll Believe in Anything\"",
+        "trackId": "7zxikeAavSLQVGocbK2nau"
+      },
+      "elementId": "item1441",
+      "href": "https://everynoise.com/engenremap-quebecindie.html"
+    },
+    {
+      "genreName": "montreal indie",
+      "positioning": {
+        "top": 9776,
+        "left": 646
+      },
+      "style": {
+        "color": "#8b8d4c",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6f42d02b060c72f3cc7847d73f4d86355fa0a793",
+        "title": "e.g. Laurence-Anne \"Polymorphe\"",
+        "trackId": "2A8mCfjcGkxaAqnSEhCkwJ"
+      },
+      "elementId": "item2200",
+      "href": "https://everynoise.com/engenremap-montrealindie.html"
+    },
+    {
+      "genreName": "canadian psychedelic rock",
+      "positioning": {
+        "top": 9550,
+        "left": 300
+      },
+      "style": {
+        "color": "#ad7d5c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/681c1dd2fb39b64fac754058a98677fff2d5b1a8",
+        "title": "e.g. Hot Garbage \"Sometimes I Go Down\"",
+        "trackId": "6QRuCtZQCpnnYua5GLJiO9"
+      },
+      "elementId": "item4040",
+      "href": "https://everynoise.com/engenremap-canadianpsychedelicrock.html"
+    }
   ]
 }

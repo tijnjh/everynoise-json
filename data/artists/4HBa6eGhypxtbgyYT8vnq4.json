@@ -15,9 +15,44 @@
   },
   "elementId": "item85",
   "href": "https://everynoise.com/artistprofile.html?id=4HBa6eGhypxtbgyYT8vnq4",
-  "id": "4HBa6eGhypxtbgyYT8vnq4",
+  "spotifyId": "4HBa6eGhypxtbgyYT8vnq4",
+  "itunesId": null,
   "genres": [
-    "northernsoul",
-    "modernmod"
+    {
+      "genreName": "northern soul",
+      "positioning": {
+        "top": 12909,
+        "left": 746
+      },
+      "style": {
+        "color": "#917c0b",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b0316e1acba1fc49318cca666c05af45011cac05",
+        "title": "e.g. Dean Parrish \"I'm on My Way\"",
+        "trackId": "7sw0dqaBBobrSiQY5fUZQb"
+      },
+      "elementId": "item854",
+      "href": "https://everynoise.com/engenremap-northernsoul.html"
+    },
+    {
+      "genreName": "modern mod",
+      "positioning": {
+        "top": 7075,
+        "left": 412
+      },
+      "style": {
+        "color": "#bd7522",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1bc0bb37e0e482c645bd18e6033a87cd2d8266f1",
+        "title": "e.g. Men Of North Country \"I'm Com'un Home (In the Morn'un)\"",
+        "trackId": "5DO9vg8WDjecDMK4sq33qs"
+      },
+      "elementId": "item5402",
+      "href": "https://everynoise.com/engenremap-modernmod.html"
+    }
   ]
 }

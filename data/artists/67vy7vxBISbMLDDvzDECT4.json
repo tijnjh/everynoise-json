@@ -15,10 +15,62 @@
   },
   "elementId": "item90",
   "href": "https://everynoise.com/artistprofile.html?id=67vy7vxBISbMLDDvzDECT4",
-  "id": "67vy7vxBISbMLDDvzDECT4",
+  "spotifyId": "67vy7vxBISbMLDDvzDECT4",
+  "itunesId": null,
   "genres": [
-    "belgianrock",
-    "classicbelgianpop",
-    "flemishfolk"
+    {
+      "genreName": "belgian rock",
+      "positioning": {
+        "top": 8910,
+        "left": 607
+      },
+      "style": {
+        "color": "#978621",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/40069ac6b1078c090139621a237dc6f92b2eb64d",
+        "title": "e.g. De Mens \"Irene\"",
+        "trackId": "7aeMoOjk2XxtFopJOSesrO"
+      },
+      "elementId": "item1623",
+      "href": "https://everynoise.com/engenremap-belgianrock.html"
+    },
+    {
+      "genreName": "classic belgian pop",
+      "positioning": {
+        "top": 8638,
+        "left": 724
+      },
+      "style": {
+        "color": "#9d8707",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1426ae05f5fec7b7078ed026f7e6211e99b2e016",
+        "title": "e.g. Bart Van Den Bossche \"Ga Met Me Mee (Jij Bent De Zon)\"",
+        "trackId": "2x6dUEbXJQK4juw7mt3Pmi"
+      },
+      "elementId": "item1915",
+      "href": "https://everynoise.com/engenremap-classicbelgianpop.html"
+    },
+    {
+      "genreName": "flemish folk",
+      "positioning": {
+        "top": 13527,
+        "left": 751
+      },
+      "style": {
+        "color": "#7b9122",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c6ebebaa818c66194c921affc64a949a015ac564",
+        "title": "e.g. Laïs \"'t Smidje\"",
+        "trackId": "1JlrnS4a8lc0nDlMAGVlCR"
+      },
+      "elementId": "item3969",
+      "href": "https://everynoise.com/engenremap-flemishfolk.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item23",
   "href": "https://everynoise.com/artistprofile.html?id=4oNkwy8d7G0DOYZVJsPeJ2",
-  "id": "4oNkwy8d7G0DOYZVJsPeJ2",
+  "spotifyId": "4oNkwy8d7G0DOYZVJsPeJ2",
+  "itunesId": null,
   "genres": [
-    "kermis",
-    "deepgermanindie"
+    {
+      "genreName": "kermis",
+      "positioning": {
+        "top": 12734,
+        "left": 591
+      },
+      "style": {
+        "color": "#8c8b38",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1004d8d297aa085c121a4a368b77f9a61502917c",
+        "title": "e.g. John Dé \"We Gaan Nog Lang Niet Naar Bed\"",
+        "trackId": "5zErFpjeOn2yVRrdcOuLiE"
+      },
+      "elementId": "item1737",
+      "href": "https://everynoise.com/engenremap-kermis.html"
+    },
+    {
+      "genreName": "deep german indie",
+      "positioning": {
+        "top": 8249,
+        "left": 593
+      },
+      "style": {
+        "color": "#95882e",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6f6a0e43b4f1b345419b08b9a3a7d9bc3b41411f",
+        "title": "e.g. Laing \"Zeig deine Muskeln\"",
+        "trackId": "2Dj6VLSxrOpF7YgpDJeaPm"
+      },
+      "elementId": "item3054",
+      "href": "https://everynoise.com/engenremap-deepgermanindie.html"
+    }
   ]
 }

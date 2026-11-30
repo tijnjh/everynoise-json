@@ -15,10 +15,62 @@
   },
   "elementId": "item115",
   "href": "https://everynoise.com/artistprofile.html?id=0GgyFUpOyzWDRDqx8FCTDN",
-  "id": "0GgyFUpOyzWDRDqx8FCTDN",
+  "spotifyId": "0GgyFUpOyzWDRDqx8FCTDN",
+  "itunesId": null,
   "genres": [
-    "urbanolatino",
-    "traplatino",
-    "reggaeton"
+    {
+      "genreName": "urbano latino",
+      "positioning": {
+        "top": 3456,
+        "left": 1170
+      },
+      "style": {
+        "color": "#bd9002",
+        "fontSize": "136%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/486bdd86843f0ac2f401859e84ba9b5472d115cb",
+        "title": "e.g. Darell \"Lollipop\"",
+        "trackId": "3cDyocF0Ibdfs1SFQk5cLZ"
+      },
+      "elementId": "item4",
+      "href": "https://everynoise.com/engenremap-urbanolatino.html"
+    },
+    {
+      "genreName": "trap latino",
+      "positioning": {
+        "top": 3723,
+        "left": 1182
+      },
+      "style": {
+        "color": "#bc9101",
+        "fontSize": "134%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/51d496e8d53059179863411b06ed2431ca2be92a",
+        "title": "e.g. Alex Rose \"Toda - Remix\"",
+        "trackId": "5kCoykriGdZhWMlm9vrtQI"
+      },
+      "elementId": "item6",
+      "href": "https://everynoise.com/engenremap-traplatino.html"
+    },
+    {
+      "genreName": "reggaeton",
+      "positioning": {
+        "top": 3087,
+        "left": 1173
+      },
+      "style": {
+        "color": "#c08f02",
+        "fontSize": "131%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3c1278cf0eb6aba0f72552a3aa469dfed37d8e75",
+        "title": "e.g. Zion \"More\"",
+        "trackId": "0AAl3LtvIhEilWXZmYHeh5"
+      },
+      "elementId": "item7",
+      "href": "https://everynoise.com/engenremap-reggaeton.html"
+    }
   ]
 }

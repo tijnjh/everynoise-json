@@ -15,9 +15,44 @@
   },
   "elementId": "item108",
   "href": "https://everynoise.com/artistprofile.html?id=0GMUkErRsMJkrzvYlAGBTA",
-  "id": "0GMUkErRsMJkrzvYlAGBTA",
+  "spotifyId": "0GMUkErRsMJkrzvYlAGBTA",
+  "itunesId": null,
   "genres": [
-    "icelandicrock",
-    "icelandicmetal"
+    {
+      "genreName": "icelandic rock",
+      "positioning": {
+        "top": 10300,
+        "left": 588
+      },
+      "style": {
+        "color": "#98821d",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3dd8124b8c120f3b22c31f3d5337737a3e260d5d",
+        "title": "e.g. Botnleðja \"Þið eruð frábær\"",
+        "trackId": "7t6A3wrxrVPJCmSdE0eUEO"
+      },
+      "elementId": "item1278",
+      "href": "https://everynoise.com/engenremap-icelandicrock.html"
+    },
+    {
+      "genreName": "icelandic metal",
+      "positioning": {
+        "top": 9439,
+        "left": 178
+      },
+      "style": {
+        "color": "#ca5c61",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4bc40f4c493297bd6dbda71f9040d0dd4325a2c1",
+        "title": "e.g. Misþyrming \"Hælið\"",
+        "trackId": "7h9Vtbws7PZsCKAYBkxSwL"
+      },
+      "elementId": "item4880",
+      "href": "https://everynoise.com/engenremap-icelandicmetal.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item11",
   "href": "https://everynoise.com/artistprofile.html?id=1ZcnsSFqWusWlRK01vKE6b",
-  "id": "1ZcnsSFqWusWlRK01vKE6b",
+  "spotifyId": "1ZcnsSFqWusWlRK01vKE6b",
+  "itunesId": 911261016,
   "genres": [
-    "australianpop",
-    "australianindie"
+    {
+      "genreName": "australian pop",
+      "positioning": {
+        "top": 6505,
+        "left": 694
+      },
+      "style": {
+        "color": "#a28910",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/803e0b2d3757f214588df21721da58a8425193b1",
+        "title": "e.g. Vanessa Amorosi \"Absolutely Everybody\"",
+        "trackId": "0DaOFUhUEc416QdUaW9paE"
+      },
+      "elementId": "item173",
+      "href": "https://everynoise.com/engenremap-australianpop.html"
+    },
+    {
+      "genreName": "australian indie",
+      "positioning": {
+        "top": 7335,
+        "left": 533
+      },
+      "style": {
+        "color": "#a6851b",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2a7e3619d9d59d98b4d3fa4103a2db4ce69946fe",
+        "title": "e.g. San Cisco \"Awkward - EP Version\"",
+        "trackId": "6Zkl0z6XpRKOASu1KkvS0l"
+      },
+      "elementId": "item545",
+      "href": "https://everynoise.com/engenremap-australianindie.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item123",
   "href": "https://everynoise.com/artistprofile.html?id=5JsnFhU4OqgEtNXs7Sq1Vm",
-  "id": "5JsnFhU4OqgEtNXs7Sq1Vm",
+  "spotifyId": "5JsnFhU4OqgEtNXs7Sq1Vm",
+  "itunesId": 1081555087,
   "genres": [
-    "brazilianedm",
-    "brazilianbass"
+    {
+      "genreName": "brazilian edm",
+      "positioning": {
+        "top": 1465,
+        "left": 1221
+      },
+      "style": {
+        "color": "#bd8571",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e30137d137a51d956316ca24bd0740a331619474",
+        "title": "e.g. Dazzo \"Hanging Tree - Short Mix\"",
+        "trackId": "1FdMfrAMDW6a6ipX0uU8nN"
+      },
+      "elementId": "item723",
+      "href": "https://everynoise.com/engenremap-brazilianedm.html"
+    },
+    {
+      "genreName": "brazilian bass",
+      "positioning": {
+        "top": 1245,
+        "left": 1263
+      },
+      "style": {
+        "color": "#be8079",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6aea835b07c2f2a65da672d64f4fcf82f0b2f6c8",
+        "title": "e.g. Royale BR \"Turn It On\"",
+        "trackId": "6Euen4Ocjf0nMlXroL5YYO"
+      },
+      "elementId": "item2052",
+      "href": "https://everynoise.com/engenremap-brazilianbass.html"
+    }
   ]
 }

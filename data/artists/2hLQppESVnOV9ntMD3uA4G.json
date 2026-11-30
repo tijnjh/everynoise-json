@@ -15,9 +15,44 @@
   },
   "elementId": "item36",
   "href": "https://everynoise.com/artistprofile.html?id=2hLQppESVnOV9ntMD3uA4G",
-  "id": "2hLQppESVnOV9ntMD3uA4G",
+  "spotifyId": "2hLQppESVnOV9ntMD3uA4G",
+  "itunesId": null,
   "genres": [
-    "tapeclub",
-    "elephant6"
+    {
+      "genreName": "tape club",
+      "positioning": {
+        "top": 10625,
+        "left": 447
+      },
+      "style": {
+        "color": "#a08040",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f2d729fb638b9e014e25268a42e1d8617ebb292c",
+        "title": "e.g. The Aislers Set \"Chicago New York\"",
+        "trackId": "1z9qvZfQZAAZwdPjDMZwPo"
+      },
+      "elementId": "item2420",
+      "href": "https://everynoise.com/engenremap-tapeclub.html"
+    },
+    {
+      "genreName": "elephant 6",
+      "positioning": {
+        "top": 11624,
+        "left": 449
+      },
+      "style": {
+        "color": "#948447",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c67d72843c8195b5dec3aeb0789ff40ba926f0d8",
+        "title": "e.g. Pipes You See, Pipes You Don't \"If I Leave Tommorow\"",
+        "trackId": "1AYl7R0HPD5mV39r1z1Kri"
+      },
+      "elementId": "item2825",
+      "href": "https://everynoise.com/engenremap-elephant6.html"
+    }
   ]
 }

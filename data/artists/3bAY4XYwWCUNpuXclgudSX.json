@@ -15,10 +15,62 @@
   },
   "elementId": "item10",
   "href": "https://everynoise.com/artistprofile.html?id=3bAY4XYwWCUNpuXclgudSX",
-  "id": "3bAY4XYwWCUNpuXclgudSX",
+  "spotifyId": "3bAY4XYwWCUNpuXclgudSX",
+  "itunesId": 590352158,
   "genres": [
-    "classicarabpop",
-    "khaliji",
-    "jalsat"
+    {
+      "genreName": "classic arab pop",
+      "positioning": {
+        "top": 14921,
+        "left": 596
+      },
+      "style": {
+        "color": "#808815",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/434dab057783b6a4aeb585b5cc1ad7911d91cbb1",
+        "title": "e.g. Fayza Ahmed \"Set El Habayib\"",
+        "trackId": "1O4lVF8Foazqwcrc0zFb4R"
+      },
+      "elementId": "item1149",
+      "href": "https://everynoise.com/engenremap-classicarabpop.html"
+    },
+    {
+      "genreName": "khaliji",
+      "positioning": {
+        "top": 10613,
+        "left": 739
+      },
+      "style": {
+        "color": "#a78203",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/debd917f64a9fc2de9ab096f4b03aa0705a92dca",
+        "title": "e.g. Majid Almohandis \"جننت قلبي\"",
+        "trackId": "6PnSITYfgUE5vTCLRy3Y8S"
+      },
+      "elementId": "item1467",
+      "href": "https://everynoise.com/engenremap-khaliji.html"
+    },
+    {
+      "genreName": "jalsat",
+      "positioning": {
+        "top": 11157,
+        "left": 694
+      },
+      "style": {
+        "color": "#a37f01",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/aa7d2136e74f23a959662d11aa867783d6d75099",
+        "title": "e.g. Rashed Al-Majed \"وحشتيني\"",
+        "trackId": "43RAsvZjJ0Ugau59NJqoTL"
+      },
+      "elementId": "item3972",
+      "href": "https://everynoise.com/engenremap-jalsat.html"
+    }
   ]
 }

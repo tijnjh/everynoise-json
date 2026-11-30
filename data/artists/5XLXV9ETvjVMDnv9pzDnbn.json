@@ -15,9 +15,44 @@
   },
   "elementId": "item100",
   "href": "https://everynoise.com/artistprofile.html?id=5XLXV9ETvjVMDnv9pzDnbn",
-  "id": "5XLXV9ETvjVMDnv9pzDnbn",
+  "spotifyId": "5XLXV9ETvjVMDnv9pzDnbn",
+  "itunesId": 920048124,
   "genres": [
-    "metalparanaense",
-    "braziliandoommetal"
+    {
+      "genreName": "metal paranaense",
+      "positioning": {
+        "top": 8800,
+        "left": 214
+      },
+      "style": {
+        "color": "#d9505c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/63f6e3c11499f79d6b70b42ef65c4009e8f5efba",
+        "title": "e.g. Semblant \"What Lies Ahead\"",
+        "trackId": "0r1z4x797gTR4lf6z6UkXR"
+      },
+      "elementId": "item5352",
+      "href": "https://everynoise.com/engenremap-metalparanaense.html"
+    },
+    {
+      "genreName": "brazilian doom metal",
+      "positioning": {
+        "top": 11392,
+        "left": 127
+      },
+      "style": {
+        "color": "#b07371",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/775e9446385e0f49c2bc7e3eac2a760c4a78ccc2",
+        "title": "e.g. Mythological Cold Towers \"The Lost Path to Ma-Noa\"",
+        "trackId": "2wIu30L13dhaJPrhPkNMnm"
+      },
+      "elementId": "item6174",
+      "href": "https://everynoise.com/engenremap-braziliandoommetal.html"
+    }
   ]
 }

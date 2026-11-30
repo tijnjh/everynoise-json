@@ -15,10 +15,62 @@
   },
   "elementId": "item78",
   "href": "https://everynoise.com/artistprofile.html?id=0tahGtnmu4Jg9pNt7xzO9z",
-  "id": "0tahGtnmu4Jg9pNt7xzO9z",
+  "spotifyId": "0tahGtnmu4Jg9pNt7xzO9z",
+  "itunesId": 33028830,
   "genres": [
-    "classicschlager",
-    "kabarett",
-    "neuedeutschewelle"
+    {
+      "genreName": "classic schlager",
+      "positioning": {
+        "top": 10462,
+        "left": 686
+      },
+      "style": {
+        "color": "#9e8406",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b80181e4f53b820b7110a1a96bbc1667a9d1b0ed",
+        "title": "e.g. Katja Ebstein \"Wunder gibt es immer wieder\"",
+        "trackId": "68pun2nSn33MONTnLYKgpm"
+      },
+      "elementId": "item682",
+      "href": "https://everynoise.com/engenremap-classicschlager.html"
+    },
+    {
+      "genreName": "kabarett",
+      "positioning": {
+        "top": 17300,
+        "left": 1207
+      },
+      "style": {
+        "color": "#7a6502",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e328249507d78c18e07e9f01869bac33151c648a",
+        "title": "e.g. Claus von Wagner \"Claus von Wagner Korr#1\"",
+        "trackId": "5v8J7VjrWxAHU9QARKxI4m"
+      },
+      "elementId": "item1575",
+      "href": "https://everynoise.com/engenremap-kabarett.html"
+    },
+    {
+      "genreName": "neue deutsche welle",
+      "positioning": {
+        "top": 7002,
+        "left": 841
+      },
+      "style": {
+        "color": "#ad7523",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/84a9dcaf11a31b02a329b42542377706302c9538",
+        "title": "e.g. Fehlfarben \"Ein Jahr (Es geht voran)\"",
+        "trackId": "6mMUoEgOl1yuGMJ6dfHzh6"
+      },
+      "elementId": "item1631",
+      "href": "https://everynoise.com/engenremap-neuedeutschewelle.html"
+    }
   ]
 }

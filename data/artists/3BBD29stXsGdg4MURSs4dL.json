@@ -15,9 +15,44 @@
   },
   "elementId": "item43",
   "href": "https://everynoise.com/artistprofile.html?id=3BBD29stXsGdg4MURSs4dL",
-  "id": "3BBD29stXsGdg4MURSs4dL",
+  "spotifyId": "3BBD29stXsGdg4MURSs4dL",
+  "itunesId": null,
   "genres": [
-    "vancouvermetal",
-    "canadianblackmetal"
+    {
+      "genreName": "vancouver metal",
+      "positioning": {
+        "top": 8013,
+        "left": 229
+      },
+      "style": {
+        "color": "#cf595a",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4e986b86d942e87846ff6429e342ef045f6a12fd",
+        "title": "e.g. Neck of the Woods \"Bloodletting A Phantom Limb\"",
+        "trackId": "51QefLSI5YDkWcDtFtUtGc"
+      },
+      "elementId": "item2998",
+      "href": "https://everynoise.com/engenremap-vancouvermetal.html"
+    },
+    {
+      "genreName": "canadian black metal",
+      "positioning": {
+        "top": 10006,
+        "left": 64
+      },
+      "style": {
+        "color": "#cb44a1",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1ab8ff37e2184ca5f5147600e2677fa924f8f7b9",
+        "title": "e.g. The Ruins Of Beverast \"Surtur Barbaar Maritime\"",
+        "trackId": "6b6AP18w7mE8Z5zb2E8cxh"
+      },
+      "elementId": "item4669",
+      "href": "https://everynoise.com/engenremap-canadianblackmetal.html"
+    }
   ]
 }

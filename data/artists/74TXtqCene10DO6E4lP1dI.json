@@ -15,9 +15,44 @@
   },
   "elementId": "item54",
   "href": "https://everynoise.com/artistprofile.html?id=74TXtqCene10DO6E4lP1dI",
-  "id": "74TXtqCene10DO6E4lP1dI",
+  "spotifyId": "74TXtqCene10DO6E4lP1dI",
+  "itunesId": null,
   "genres": [
-    "modrevival",
-    "trashrock"
+    {
+      "genreName": "mod revival",
+      "positioning": {
+        "top": 9488,
+        "left": 469
+      },
+      "style": {
+        "color": "#bf6a21",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/334fd8dbca4c6a725b6e13d72ce9614f0fa7bf00",
+        "title": "e.g. The Directions \"Three Bands Tonite\"",
+        "trackId": "6FvFLJjRGTGak0CyKnzeQF"
+      },
+      "elementId": "item2456",
+      "href": "https://everynoise.com/engenremap-modrevival.html"
+    },
+    {
+      "genreName": "trash rock",
+      "positioning": {
+        "top": 9688,
+        "left": 327
+      },
+      "style": {
+        "color": "#da5a2d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f826e210efe6111f2b994cb445c35e90c133ffc4",
+        "title": "e.g. Las Aspiradoras \"Ni Rastro de Polvo\"",
+        "trackId": "62OjmFPzPgWizsKQ722M80"
+      },
+      "elementId": "item4616",
+      "href": "https://everynoise.com/engenremap-trashrock.html"
+    }
   ]
 }

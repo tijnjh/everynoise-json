@@ -15,9 +15,44 @@
   },
   "elementId": "item209",
   "href": "https://everynoise.com/artistprofile.html?id=4llqCChMq4zPzCB84OrTck",
-  "id": "4llqCChMq4zPzCB84OrTck",
+  "spotifyId": "4llqCChMq4zPzCB84OrTck",
+  "itunesId": 540960397,
   "genres": [
-    "indietronica",
-    "balearic"
+    {
+      "genreName": "indietronica",
+      "positioning": {
+        "top": 5143,
+        "left": 677
+      },
+      "style": {
+        "color": "#a78747",
+        "fontSize": "115%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5f13f4fe96ec9766dfcf0ea5b977190245502a4b",
+        "title": "e.g. Phantogram \"Black Out Days\"",
+        "trackId": "6xWIuPEnPIODp4dCRsAd5I"
+      },
+      "elementId": "item62",
+      "href": "https://everynoise.com/engenremap-indietronica.html"
+    },
+    {
+      "genreName": "balearic",
+      "positioning": {
+        "top": 2116,
+        "left": 1019
+      },
+      "style": {
+        "color": "#ab8d99",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/16cda80eb65af1f9d86c5146458afa3cb2c09253",
+        "title": "e.g. 40 Thieves \"Don't Turn It off (Feat. Qzen)\"",
+        "trackId": "5H8ZaA6z9uDvBNYEy7NsgR"
+      },
+      "elementId": "item2569",
+      "href": "https://everynoise.com/engenremap-balearic.html"
+    }
   ]
 }

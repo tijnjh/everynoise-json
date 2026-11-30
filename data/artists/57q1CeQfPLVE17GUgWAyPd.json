@@ -15,9 +15,44 @@
   },
   "elementId": "item79",
   "href": "https://everynoise.com/artistprofile.html?id=57q1CeQfPLVE17GUgWAyPd",
-  "id": "57q1CeQfPLVE17GUgWAyPd",
+  "spotifyId": "57q1CeQfPLVE17GUgWAyPd",
+  "itunesId": null,
   "genres": [
-    "grislydeathmetal",
-    "russiandeathmetal"
+    {
+      "genreName": "grisly death metal",
+      "positioning": {
+        "top": 8322,
+        "left": 147
+      },
+      "style": {
+        "color": "#e94189",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3d2c5233139e062e98bc25c54c65a9760379d90d",
+        "title": "e.g. Skeletal Remains \"Void of Despair\"",
+        "trackId": "7KfqeyqviGbEwOKDziI4Ay"
+      },
+      "elementId": "item5510",
+      "href": "https://everynoise.com/engenremap-grislydeathmetal.html"
+    },
+    {
+      "genreName": "russian death metal",
+      "positioning": {
+        "top": 5114,
+        "left": 221
+      },
+      "style": {
+        "color": "#e55082",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4de0565a3fe19991329cbcae11abd0786cc77cd1",
+        "title": "e.g. Cannibalistic Infancy \"Brain Penetration\"",
+        "trackId": "2NwoUQqHPXEDE6BCqZMQps"
+      },
+      "elementId": "item5640",
+      "href": "https://everynoise.com/engenremap-russiandeathmetal.html"
+    }
   ]
 }

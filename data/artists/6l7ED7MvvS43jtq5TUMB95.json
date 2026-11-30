@@ -15,9 +15,44 @@
   },
   "elementId": "item44",
   "href": "https://everynoise.com/artistprofile.html?id=6l7ED7MvvS43jtq5TUMB95",
-  "id": "6l7ED7MvvS43jtq5TUMB95",
+  "spotifyId": "6l7ED7MvvS43jtq5TUMB95",
+  "itunesId": null,
   "genres": [
-    "ethiopianpop",
-    "tigrignapop"
+    {
+      "genreName": "ethiopian pop",
+      "positioning": {
+        "top": 8778,
+        "left": 864
+      },
+      "style": {
+        "color": "#a48711",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bf0535a118ff3cffe9a651453a7b9f32e936f8f7",
+        "title": "e.g. Hibist Tiruneh \"Tagesegne\"",
+        "trackId": "3gCRg8SPI7BVIleirElqBo"
+      },
+      "elementId": "item2680",
+      "href": "https://everynoise.com/engenremap-ethiopianpop.html"
+    },
+    {
+      "genreName": "tigrigna pop",
+      "positioning": {
+        "top": 12724,
+        "left": 746
+      },
+      "style": {
+        "color": "#af8709",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0fe5d5988f216d0c4e67d56106b5cc6c1e34b87c",
+        "title": "e.g. Rahel Haile \"Heji Grem\"",
+        "trackId": "1MLxlcFoOER9XusaVuc7Kd"
+      },
+      "elementId": "item4797",
+      "href": "https://everynoise.com/engenremap-tigrignapop.html"
+    }
   ]
 }

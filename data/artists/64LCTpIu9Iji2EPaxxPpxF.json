@@ -15,9 +15,44 @@
   },
   "elementId": "item8",
   "href": "https://everynoise.com/artistprofile.html?id=64LCTpIu9Iji2EPaxxPpxF",
-  "id": "64LCTpIu9Iji2EPaxxPpxF",
+  "spotifyId": "64LCTpIu9Iji2EPaxxPpxF",
+  "itunesId": 27541729,
   "genres": [
-    "chanson",
-    "chansonpaillarde"
+    {
+      "genreName": "chanson",
+      "positioning": {
+        "top": 16202,
+        "left": 756
+      },
+      "style": {
+        "color": "#6b9007",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8de86861b43512362a32d9e5afb72ae98a9a6a14",
+        "title": "e.g. Alain Souchon \"Foule sentimentale\"",
+        "trackId": "2W4ZxAHZAXOf6r65pCskGR"
+      },
+      "elementId": "item259",
+      "href": "https://everynoise.com/engenremap-chanson.html"
+    },
+    {
+      "genreName": "chanson paillarde",
+      "positioning": {
+        "top": 13782,
+        "left": 1015
+      },
+      "style": {
+        "color": "#8e8004",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/056c1bb1fefe7e4a2df1bccbb620b0a8c78b9bc8",
+        "title": "e.g. Bézu \"Bali balo\"",
+        "trackId": "1WbrQwJj2V3a2K7jWhfcDk"
+      },
+      "elementId": "item2201",
+      "href": "https://everynoise.com/engenremap-chansonpaillarde.html"
+    }
   ]
 }

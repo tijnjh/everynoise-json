@@ -15,9 +15,44 @@
   },
   "elementId": "item367",
   "href": "https://everynoise.com/artistprofile.html?id=34WSUJVe3CCDGoNzcy42Et",
-  "id": "34WSUJVe3CCDGoNzcy42Et",
+  "spotifyId": "34WSUJVe3CCDGoNzcy42Et",
+  "itunesId": null,
   "genres": [
-    "filmi",
-    "bhojpuripop"
+    {
+      "genreName": "filmi",
+      "positioning": {
+        "top": 15070,
+        "left": 772
+      },
+      "style": {
+        "color": "#8b8719",
+        "fontSize": "124%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2fae1d6e0e7a0c6ffdeb22472b8df6ddc9cef296",
+        "title": "e.g. Kavita Krishnamurthy \"Koi Mil Gaya\"",
+        "trackId": "5L9fLNHSj5SuGvJRljdWJb"
+      },
+      "elementId": "item15",
+      "href": "https://everynoise.com/engenremap-filmi.html"
+    },
+    {
+      "genreName": "bhojpuri pop",
+      "positioning": {
+        "top": 7186,
+        "left": 790
+      },
+      "style": {
+        "color": "#e15f01",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/978bc1f08542412581d800934d65e2501cc430e5",
+        "title": "e.g. Rakesh Mishra \"Ye Raja Jai Na Bahriya\"",
+        "trackId": "3ma2gdmjTPg5NNYHRzSUWj"
+      },
+      "elementId": "item527",
+      "href": "https://everynoise.com/engenremap-bhojpuripop.html"
+    }
   ]
 }

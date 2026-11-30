@@ -15,9 +15,44 @@
   },
   "elementId": "item12",
   "href": "https://everynoise.com/artistprofile.html?id=5T0B801ciM1Ykt36ibGL3f",
-  "id": "5T0B801ciM1Ykt36ibGL3f",
+  "spotifyId": "5T0B801ciM1Ykt36ibGL3f",
+  "itunesId": null,
   "genres": [
-    "traditionalenglishfolk",
-    "northumbrianfolk"
+    {
+      "genreName": "traditional english folk",
+      "positioning": {
+        "top": 17955,
+        "left": 781
+      },
+      "style": {
+        "color": "#47a114",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/de387b2253dd3dd07d23d4a98e5d9abd0e361ffa",
+        "title": "e.g. Fay Hield \"Hare Spell\"",
+        "trackId": "6T4z6YNlwJVyBHyO4HXYap"
+      },
+      "elementId": "item4531",
+      "href": "https://everynoise.com/engenremap-traditionalenglishfolk.html"
+    },
+    {
+      "genreName": "northumbrian folk",
+      "positioning": {
+        "top": 18118,
+        "left": 864
+      },
+      "style": {
+        "color": "#4ea45c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a58df197f2b0c1c63f3425513afced74d2cda02f",
+        "title": "e.g. Kathryn Tickell \"Our Kate / The Welcome Home\"",
+        "trackId": "2743eq8qN6GfBvAueKwohg"
+      },
+      "elementId": "item6020",
+      "href": "https://everynoise.com/engenremap-northumbrianfolk.html"
+    }
   ]
 }

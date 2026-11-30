@@ -15,10 +15,62 @@
   },
   "elementId": "item118",
   "href": "https://everynoise.com/artistprofile.html?id=7MlqvtHDWZFP7tnlUoX17D",
-  "id": "7MlqvtHDWZFP7tnlUoX17D",
+  "spotifyId": "7MlqvtHDWZFP7tnlUoX17D",
+  "itunesId": 5538108,
   "genres": [
-    "ranchera",
-    "mariachi",
-    "mexicanrockandroll"
+    {
+      "genreName": "ranchera",
+      "positioning": {
+        "top": 14637,
+        "left": 834
+      },
+      "style": {
+        "color": "#769507",
+        "fontSize": "115%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c854bfb4703a1edc834234811c4d89119b6ae116",
+        "title": "e.g. Lucha Villa \"No Discutamos\"",
+        "trackId": "1kEWmwBPNkG1LtMb1H0xtZ"
+      },
+      "elementId": "item60",
+      "href": "https://everynoise.com/engenremap-ranchera.html"
+    },
+    {
+      "genreName": "mariachi",
+      "positioning": {
+        "top": 15208,
+        "left": 765
+      },
+      "style": {
+        "color": "#6b992a",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4a82ad861eef70378068813c7ac9e6ac6f9eb935",
+        "title": "e.g. Mariachi Juvenil Tecalitlan \"El Sinaloense\"",
+        "trackId": "1mJfI3URp5PhC2jCH14lz7"
+      },
+      "elementId": "item202",
+      "href": "https://everynoise.com/engenremap-mariachi.html"
+    },
+    {
+      "genreName": "mexican rock-and-roll",
+      "positioning": {
+        "top": 14749,
+        "left": 790
+      },
+      "style": {
+        "color": "#828e09",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/19cb27ebb3b7df384dbc78d0ceec695ba8b09873",
+        "title": "e.g. Los Johnny Jets \"Es Lupe (Hang on Sloopy)\"",
+        "trackId": "2f1peFe1ZsooujEetXrmPn"
+      },
+      "elementId": "item753",
+      "href": "https://everynoise.com/engenremap-mexicanrockandroll.html"
+    }
   ]
 }

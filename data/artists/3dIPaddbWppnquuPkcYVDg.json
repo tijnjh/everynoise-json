@@ -15,9 +15,44 @@
   },
   "elementId": "item42",
   "href": "https://everynoise.com/artistprofile.html?id=3dIPaddbWppnquuPkcYVDg",
-  "id": "3dIPaddbWppnquuPkcYVDg",
+  "spotifyId": "3dIPaddbWppnquuPkcYVDg",
+  "itunesId": 4788360,
   "genres": [
-    "orchestra",
-    "britishorchestra"
+    {
+      "genreName": "orchestra",
+      "positioning": {
+        "top": 19871,
+        "left": 227
+      },
+      "style": {
+        "color": "#38989f",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a6c28591834f8bc48d9dfb84e07ba3e383a892d5",
+        "title": "e.g. Staatskapelle Dresden \"Tristan und Isolde, WWV 90: Prelude\"",
+        "trackId": "6OY34zgO90pHfk4g54zIHr"
+      },
+      "elementId": "item2177",
+      "href": "https://everynoise.com/engenremap-orchestra.html"
+    },
+    {
+      "genreName": "british orchestra",
+      "positioning": {
+        "top": 19258,
+        "left": 251
+      },
+      "style": {
+        "color": "#359aa9",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a9328ebab3b3a8e505c7f8c597ce3652fd84d6ac",
+        "title": "e.g. Royal Liverpool Philharmonic Orchestra \"Cavalleria rusticana: Intermezzo\"",
+        "trackId": "6wKkWFhgOPKgiE360T6NNs"
+      },
+      "elementId": "item2877",
+      "href": "https://everynoise.com/engenremap-britishorchestra.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item102",
   "href": "https://everynoise.com/artistprofile.html?id=3bOkLJPBmQFU7AwYn3SFyR",
-  "id": "3bOkLJPBmQFU7AwYn3SFyR",
+  "spotifyId": "3bOkLJPBmQFU7AwYn3SFyR",
+  "itunesId": 564950519,
   "genres": [
-    "blackgaze",
-    "ukpostmetal"
+    {
+      "genreName": "blackgaze",
+      "positioning": {
+        "top": 9884,
+        "left": 87
+      },
+      "style": {
+        "color": "#b4609f",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/851b3485a1f3ddb46ceb671d86724ed35eaeee58",
+        "title": "e.g. Heretoir \"Golden Dust\"",
+        "trackId": "4nVuebCW2HxCAmTEpBSapc"
+      },
+      "elementId": "item2493",
+      "href": "https://everynoise.com/engenremap-blackgaze.html"
+    },
+    {
+      "genreName": "uk post-metal",
+      "positioning": {
+        "top": 9855,
+        "left": 108
+      },
+      "style": {
+        "color": "#a377af",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/77a7b9d82b1ce61c47edff9988bc070519a78059",
+        "title": "e.g. Conjurer \"Endeavour\"",
+        "trackId": "0HZpa8uOznXxk6uGirHHLo"
+      },
+      "elementId": "item5266",
+      "href": "https://everynoise.com/engenremap-ukpostmetal.html"
+    }
   ]
 }

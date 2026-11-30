@@ -15,10 +15,62 @@
   },
   "elementId": "item75",
   "href": "https://everynoise.com/artistprofile.html?id=5zyNXVd952fWOjkdGHCvPd",
-  "id": "5zyNXVd952fWOjkdGHCvPd",
+  "spotifyId": "5zyNXVd952fWOjkdGHCvPd",
+  "itunesId": 1043130,
   "genres": [
-    "classical",
-    "earlymodernclassical",
-    "neoclassicism"
+    {
+      "genreName": "classical",
+      "positioning": {
+        "top": 21730,
+        "left": 380
+      },
+      "style": {
+        "color": "#24a193",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/13025c200f29b51f981e9821274b18090cd7d2d0",
+        "title": "e.g. Richard Strauss \"Morgen, Op. 27 No. 4 (Arr. Reger for Piano)\"",
+        "trackId": "1YHB1xwXPgCkuGjQ0prNdb"
+      },
+      "elementId": "item151",
+      "href": "https://everynoise.com/engenremap-classical.html"
+    },
+    {
+      "genreName": "early modern classical",
+      "positioning": {
+        "top": 21889,
+        "left": 370
+      },
+      "style": {
+        "color": "#209d99",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/657f11208b7634b7e309a9e2f59e4af51633e838",
+        "title": "e.g. Arnold Bax \"Folk Tale\"",
+        "trackId": "43RnDSM6Odhajk4TVhwxAa"
+      },
+      "elementId": "item816",
+      "href": "https://everynoise.com/engenremap-earlymodernclassical.html"
+    },
+    {
+      "genreName": "neoclassicism",
+      "positioning": {
+        "top": 21852,
+        "left": 372
+      },
+      "style": {
+        "color": "#219a9f",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f5d3ee7dc3fa2be2076aab342ba503f0cc197f40",
+        "title": "e.g. Paul Hindemith \"In einer Nacht, Op. 15: No. 2, Sehr langsam\"",
+        "trackId": "0b0NXgRU5fX5U6dfjYsgKe"
+      },
+      "elementId": "item1747",
+      "href": "https://everynoise.com/engenremap-neoclassicism.html"
+    }
   ]
 }

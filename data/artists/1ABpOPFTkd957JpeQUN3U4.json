@@ -15,9 +15,44 @@
   },
   "elementId": "item31",
   "href": "https://everynoise.com/artistprofile.html?id=1ABpOPFTkd957JpeQUN3U4",
-  "id": "1ABpOPFTkd957JpeQUN3U4",
+  "spotifyId": "1ABpOPFTkd957JpeQUN3U4",
+  "itunesId": null,
   "genres": [
-    "edmontonindie",
-    "canadianindigenousmusic"
+    {
+      "genreName": "edmonton indie",
+      "positioning": {
+        "top": 9465,
+        "left": 554
+      },
+      "style": {
+        "color": "#97862a",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ed3c14456957606eab7464734c0784d102e7f7e4",
+        "title": "e.g. Scenic Route to Alaska \"Love Keeps\"",
+        "trackId": "23IJVlSoWA8WDFGcpeya6H"
+      },
+      "elementId": "item564",
+      "href": "https://everynoise.com/engenremap-edmontonindie.html"
+    },
+    {
+      "genreName": "canadian indigenous music",
+      "positioning": {
+        "top": 10475,
+        "left": 724
+      },
+      "style": {
+        "color": "#808e28",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4ff94bb4a05bded491ae3602f744aa31fb10b945",
+        "title": "e.g. Quantum Tangle \"Tiny Hands\"",
+        "trackId": "2vDTHG3N9deeRmlImoCvIB"
+      },
+      "elementId": "item3314",
+      "href": "https://everynoise.com/engenremap-canadianindigenousmusic.html"
+    }
   ]
 }

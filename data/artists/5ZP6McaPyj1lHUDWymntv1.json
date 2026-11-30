@@ -15,9 +15,44 @@
   },
   "elementId": "item32",
   "href": "https://everynoise.com/artistprofile.html?id=5ZP6McaPyj1lHUDWymntv1",
-  "id": "5ZP6McaPyj1lHUDWymntv1",
+  "spotifyId": "5ZP6McaPyj1lHUDWymntv1",
+  "itunesId": 174342149,
   "genres": [
-    "persiantraditional",
-    "persianneotraditional"
+    {
+      "genreName": "persian traditional",
+      "positioning": {
+        "top": 19942,
+        "left": 573
+      },
+      "style": {
+        "color": "#4aa06f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/81c0076c25f07e287c2538afd229e2166c7cae49",
+        "title": "e.g. Jalil Shahnaz \"Bayat Raje\"",
+        "trackId": "2cEMGVZD0Hsr0dgu92kUtr"
+      },
+      "elementId": "item3673",
+      "href": "https://everynoise.com/engenremap-persiantraditional.html"
+    },
+    {
+      "genreName": "persian neo-traditional",
+      "positioning": {
+        "top": 18845,
+        "left": 540
+      },
+      "style": {
+        "color": "#4da197",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/56357952bd86119880f0fd253e0ae25b780ed179",
+        "title": "e.g. Ali Samadpour \"The Original Past Memories 2\"",
+        "trackId": "0x3JwTalRf9bObmtz6xtXJ"
+      },
+      "elementId": "item4841",
+      "href": "https://everynoise.com/engenremap-persianneotraditional.html"
+    }
   ]
 }

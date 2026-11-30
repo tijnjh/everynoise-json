@@ -15,9 +15,44 @@
   },
   "elementId": "item31",
   "href": "https://everynoise.com/artistprofile.html?id=2Ff6cmqM2qNNpYx2uZtcey",
-  "id": "2Ff6cmqM2qNNpYx2uZtcey",
+  "spotifyId": "2Ff6cmqM2qNNpYx2uZtcey",
+  "itunesId": null,
   "genres": [
-    "belfastmetal",
-    "irishhardcore"
+    {
+      "genreName": "belfast metal",
+      "positioning": {
+        "top": 8210,
+        "left": 165
+      },
+      "style": {
+        "color": "#d65d44",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/dc8e484f9d092467322eab4f842f8095511bfaeb",
+        "title": "e.g. The Crawling \"March of the Worm\"",
+        "trackId": "732QLUxaqT2ZoxdKvL5okh"
+      },
+      "elementId": "item5960",
+      "href": "https://everynoise.com/engenremap-belfastmetal.html"
+    },
+    {
+      "genreName": "irish hardcore",
+      "positioning": {
+        "top": 9451,
+        "left": 317
+      },
+      "style": {
+        "color": "#df5041",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cc9cef1e9e92334800d1fbaf716adb3be725a069",
+        "title": "e.g. Bitter Pill \"Dog Days\"",
+        "trackId": "6yqkBteKcQwb9angYK8SmS"
+      },
+      "elementId": "item6133",
+      "href": "https://everynoise.com/engenremap-irishhardcore.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item32",
   "href": "https://everynoise.com/artistprofile.html?id=5DMn0jsqI3AoVwtynkSOif",
-  "id": "5DMn0jsqI3AoVwtynkSOif",
+  "spotifyId": "5DMn0jsqI3AoVwtynkSOif",
+  "itunesId": null,
   "genres": [
-    "blackdeath",
-    "danishdeathmetal"
+    {
+      "genreName": "black death",
+      "positioning": {
+        "top": 11748,
+        "left": 87
+      },
+      "style": {
+        "color": "#dc3587",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/23f03e8f4f148ee74448770e24335b3b1d21dd45",
+        "title": "e.g. Diocletian \"Wretched Sons\"",
+        "trackId": "1rbPdy3TmvQYHEtqZKDGHZ"
+      },
+      "elementId": "item4651",
+      "href": "https://everynoise.com/engenremap-blackdeath.html"
+    },
+    {
+      "genreName": "danish death metal",
+      "positioning": {
+        "top": 6690,
+        "left": 149
+      },
+      "style": {
+        "color": "#e84781",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/950f66f35ca73e4d712e815dbd7f4c010906839e",
+        "title": "e.g. Illdisposed \"I Believe in Me\"",
+        "trackId": "0MFLaPIIryLx1zNOXGlPwY"
+      },
+      "elementId": "item4693",
+      "href": "https://everynoise.com/engenremap-danishdeathmetal.html"
+    }
   ]
 }

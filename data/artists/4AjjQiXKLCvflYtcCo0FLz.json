@@ -15,9 +15,44 @@
   },
   "elementId": "item208",
   "href": "https://everynoise.com/artistprofile.html?id=4AjjQiXKLCvflYtcCo0FLz",
-  "id": "4AjjQiXKLCvflYtcCo0FLz",
+  "spotifyId": "4AjjQiXKLCvflYtcCo0FLz",
+  "itunesId": 41297987,
   "genres": [
-    "suomirock",
-    "finnishjazz"
+    {
+      "genreName": "suomi rock",
+      "positioning": {
+        "top": 8934,
+        "left": 599
+      },
+      "style": {
+        "color": "#a97e10",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cbdf284169459662d42bdb6a244dcaed53fe7029",
+        "title": "e.g. Ismo Alanko \"Taiteilijaelämää\"",
+        "trackId": "5Jrw5bbvh56dZVDwQGs23d"
+      },
+      "elementId": "item940",
+      "href": "https://everynoise.com/engenremap-suomirock.html"
+    },
+    {
+      "genreName": "finnish jazz",
+      "positioning": {
+        "top": 14909,
+        "left": 646
+      },
+      "style": {
+        "color": "#70917a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9213dba825453fc2e37a7b76f7e4403cf664a237",
+        "title": "e.g. Verneri Pohjola \"Of Our Children\"",
+        "trackId": "0Er3yzZ0wnpToUIuYc9Rzi"
+      },
+      "elementId": "item4364",
+      "href": "https://everynoise.com/engenremap-finnishjazz.html"
+    }
   ]
 }

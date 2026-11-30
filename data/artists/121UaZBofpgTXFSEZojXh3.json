@@ -15,9 +15,44 @@
   },
   "elementId": "item62",
   "href": "https://everynoise.com/artistprofile.html?id=121UaZBofpgTXFSEZojXh3",
-  "id": "121UaZBofpgTXFSEZojXh3",
+  "spotifyId": "121UaZBofpgTXFSEZojXh3",
+  "itunesId": null,
   "genres": [
-    "chileanindie",
-    "nuevatrovachilena"
+    {
+      "genreName": "chilean indie",
+      "positioning": {
+        "top": 8613,
+        "left": 650
+      },
+      "style": {
+        "color": "#998b2f",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8338e5ac34ad64bff3f03decc13c6aa7f18695e3",
+        "title": "e.g. Chini and The Technicians \"Arriba\"",
+        "trackId": "7o3kKOdoMX38izCcM4PdRQ"
+      },
+      "elementId": "item1625",
+      "href": "https://everynoise.com/engenremap-chileanindie.html"
+    },
+    {
+      "genreName": "nueva trova chilena",
+      "positioning": {
+        "top": 15839,
+        "left": 806
+      },
+      "style": {
+        "color": "#669d0e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f1518c9e9eec434132420fb2f3b4435a7e6f39bb",
+        "title": "e.g. Nano Stern \"Carnavalito del Ciempiés\"",
+        "trackId": "3LM1vsxyUxNvfYbFiJYTGK"
+      },
+      "elementId": "item3302",
+      "href": "https://everynoise.com/engenremap-nuevatrovachilena.html"
+    }
   ]
 }

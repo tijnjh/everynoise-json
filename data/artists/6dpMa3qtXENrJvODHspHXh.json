@@ -15,9 +15,44 @@
   },
   "elementId": "item95",
   "href": "https://everynoise.com/artistprofile.html?id=6dpMa3qtXENrJvODHspHXh",
-  "id": "6dpMa3qtXENrJvODHspHXh",
+  "spotifyId": "6dpMa3qtXENrJvODHspHXh",
+  "itunesId": null,
   "genres": [
-    "electropop",
-    "viennaindie"
+    {
+      "genreName": "electropop",
+      "positioning": {
+        "top": 5199,
+        "left": 781
+      },
+      "style": {
+        "color": "#a38c17",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1842c05cf1ff91f264b06f7ef3f24ac9f9d0235d",
+        "title": "e.g. La Roux \"Bulletproof\"",
+        "trackId": "0SyxZC4wlqAwf20cHE6Xon"
+      },
+      "elementId": "item177",
+      "href": "https://everynoise.com/engenremap-electropop.html"
+    },
+    {
+      "genreName": "vienna indie",
+      "positioning": {
+        "top": 9049,
+        "left": 586
+      },
+      "style": {
+        "color": "#96892f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d452ac1623eda956872181bc3da364342d48bb4e",
+        "title": "e.g. Der Nino aus Wien \"Praterlied\"",
+        "trackId": "6B8Hwh474opq3MP8qvDCSV"
+      },
+      "elementId": "item3351",
+      "href": "https://everynoise.com/engenremap-viennaindie.html"
+    }
   ]
 }

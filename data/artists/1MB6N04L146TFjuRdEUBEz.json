@@ -15,9 +15,44 @@
   },
   "elementId": "item103",
   "href": "https://everynoise.com/artistprofile.html?id=1MB6N04L146TFjuRdEUBEz",
-  "id": "1MB6N04L146TFjuRdEUBEz",
+  "spotifyId": "1MB6N04L146TFjuRdEUBEz",
+  "itunesId": 440439029,
   "genres": [
-    "symphonicblackmetal",
-    "belarusianmetal"
+    {
+      "genreName": "symphonic black metal",
+      "positioning": {
+        "top": 8419,
+        "left": 101
+      },
+      "style": {
+        "color": "#d74c76",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0bc8c6e24a9271344c43d802cf2ffa61d13c0eee",
+        "title": "e.g. Old Man's Child \"Black Seeds On Virgin Soil\"",
+        "trackId": "4vbAYKo9MTCfsmDD47JTk2"
+      },
+      "elementId": "item2080",
+      "href": "https://everynoise.com/engenremap-symphonicblackmetal.html"
+    },
+    {
+      "genreName": "belarusian metal",
+      "positioning": {
+        "top": 6063,
+        "left": 160
+      },
+      "style": {
+        "color": "#d4597c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e01b76a71b5e8baa9c1a343e36abe3a1719b7aa4",
+        "title": "e.g. Gods Tower \"People in the Swamp (Belarusian Version)\"",
+        "trackId": "22fIVOjywu7qjcuf7DvxP7"
+      },
+      "elementId": "item5592",
+      "href": "https://everynoise.com/engenremap-belarusianmetal.html"
+    }
   ]
 }

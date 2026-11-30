@@ -15,9 +15,44 @@
   },
   "elementId": "item120",
   "href": "https://everynoise.com/artistprofile.html?id=1PVNb6a2uGbeciKIxQlz33",
-  "id": "1PVNb6a2uGbeciKIxQlz33",
+  "spotifyId": "1PVNb6a2uGbeciKIxQlz33",
+  "itunesId": null,
   "genres": [
-    "hammondorgan",
-    "modernmod"
+    {
+      "genreName": "hammond organ",
+      "positioning": {
+        "top": 14662,
+        "left": 893
+      },
+      "style": {
+        "color": "#82877a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/99f2f8044d9d2391d598619e6f2a7b83ed995805",
+        "title": "e.g. Jimmy Smith \"Midnight Special - Remastered 2007/Rudy Van Gelder Edition\"",
+        "trackId": "6oWhUfePc5h9r5pfw7wvPN"
+      },
+      "elementId": "item3125",
+      "href": "https://everynoise.com/engenremap-hammondorgan.html"
+    },
+    {
+      "genreName": "modern mod",
+      "positioning": {
+        "top": 7075,
+        "left": 412
+      },
+      "style": {
+        "color": "#bd7522",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1bc0bb37e0e482c645bd18e6033a87cd2d8266f1",
+        "title": "e.g. Men Of North Country \"I'm Com'un Home (In the Morn'un)\"",
+        "trackId": "5DO9vg8WDjecDMK4sq33qs"
+      },
+      "elementId": "item5402",
+      "href": "https://everynoise.com/engenremap-modernmod.html"
+    }
   ]
 }

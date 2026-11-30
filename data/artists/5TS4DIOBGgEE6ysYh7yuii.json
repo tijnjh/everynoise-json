@@ -15,10 +15,62 @@
   },
   "elementId": "item8",
   "href": "https://everynoise.com/artistprofile.html?id=5TS4DIOBGgEE6ysYh7yuii",
-  "id": "5TS4DIOBGgEE6ysYh7yuii",
+  "spotifyId": "5TS4DIOBGgEE6ysYh7yuii",
+  "itunesId": null,
   "genres": [
-    "fourthworld",
-    "experimentalambient",
-    "jambient"
+    {
+      "genreName": "fourth world",
+      "positioning": {
+        "top": 16248,
+        "left": 386
+      },
+      "style": {
+        "color": "#4c99b2",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3985acee9036419ab6048fbfd1d643a28f352099",
+        "title": "e.g. Jon Hassell \"Caracas Night September 11, 1975\"",
+        "trackId": "7dUACqKWi92PQti04r4cLO"
+      },
+      "elementId": "item1632",
+      "href": "https://everynoise.com/engenremap-fourthworld.html"
+    },
+    {
+      "genreName": "experimental ambient",
+      "positioning": {
+        "top": 15751,
+        "left": 294
+      },
+      "style": {
+        "color": "#5298c0",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3e7eb35e936506a65cb32af75c02bf3399ea4b35",
+        "title": "e.g. Kaitlyn Aurelia Smith \"Stratus\"",
+        "trackId": "0DuKfzPUyHNS92DuruNqpK"
+      },
+      "elementId": "item1846",
+      "href": "https://everynoise.com/engenremap-experimentalambient.html"
+    },
+    {
+      "genreName": "j-ambient",
+      "positioning": {
+        "top": 16014,
+        "left": 441
+      },
+      "style": {
+        "color": "#5498b1",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d6700c89578179c6744d9a16f4e45f5a7aab1495",
+        "title": "e.g. Daisuke Miyatani \"Memories of Furniture\"",
+        "trackId": "4rMUYNfP8tZGSr9oojyhGA"
+      },
+      "elementId": "item1850",
+      "href": "https://everynoise.com/engenremap-jambient.html"
+    }
   ]
 }

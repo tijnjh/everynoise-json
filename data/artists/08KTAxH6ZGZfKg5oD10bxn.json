@@ -15,10 +15,62 @@
   },
   "elementId": "item35",
   "href": "https://everynoise.com/artistprofile.html?id=08KTAxH6ZGZfKg5oD10bxn",
-  "id": "08KTAxH6ZGZfKg5oD10bxn",
+  "spotifyId": "08KTAxH6ZGZfKg5oD10bxn",
+  "itunesId": null,
   "genres": [
-    "contemporarychoir",
-    "chamberchoir",
-    "polishchoir"
+    {
+      "genreName": "contemporary choir",
+      "positioning": {
+        "top": 22085,
+        "left": 113
+      },
+      "style": {
+        "color": "#1ba352",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/548d05ea595b2e7406e3896533399d124c1a2e4a",
+        "title": "e.g. VOCES8 \"Nimrod (Lux Aeterna)\"",
+        "trackId": "0URENFI2Nk9oVMdhz4SQKM"
+      },
+      "elementId": "item4849",
+      "href": "https://everynoise.com/engenremap-contemporarychoir.html"
+    },
+    {
+      "genreName": "chamber choir",
+      "positioning": {
+        "top": 22151,
+        "left": 110
+      },
+      "style": {
+        "color": "#219c45",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/24df2c05eef7506802f54787cf3ec8ab06f698f1",
+        "title": "e.g. Tenebrae \"Miserere\"",
+        "trackId": "2ED1VZ53iRImo252U2PEsu"
+      },
+      "elementId": "item5238",
+      "href": "https://everynoise.com/engenremap-chamberchoir.html"
+    },
+    {
+      "genreName": "polish choir",
+      "positioning": {
+        "top": 21926,
+        "left": 185
+      },
+      "style": {
+        "color": "#2c9c32",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d59d13531ad943eaa60a1b45bdfe6527b2dd5ca1",
+        "title": "e.g. Dominikański Ośrodek Liturgiczny \"Hymn na cześć Eucharystii\"",
+        "trackId": "0aL2jkyDglYOFA2k3oSHZ7"
+      },
+      "elementId": "item6221",
+      "href": "https://everynoise.com/engenremap-polishchoir.html"
+    }
   ]
 }

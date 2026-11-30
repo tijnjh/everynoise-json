@@ -15,9 +15,44 @@
   },
   "elementId": "item74",
   "href": "https://everynoise.com/artistprofile.html?id=0rwpbs2Jd8ZOmnDNBSlxGo",
-  "id": "0rwpbs2Jd8ZOmnDNBSlxGo",
+  "spotifyId": "0rwpbs2Jd8ZOmnDNBSlxGo",
+  "itunesId": null,
   "genres": [
-    "etherpop",
-    "frenchsynthpop"
+    {
+      "genreName": "etherpop",
+      "positioning": {
+        "top": 10398,
+        "left": 512
+      },
+      "style": {
+        "color": "#829239",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0dc5e0eb19be75c6015e5f1fb3db15a6fd115fc5",
+        "title": "e.g. Bat For Lashes \"Daniel\"",
+        "trackId": "5VvsZvy1mwx4teyvI7O9rs"
+      },
+      "elementId": "item610",
+      "href": "https://everynoise.com/engenremap-etherpop.html"
+    },
+    {
+      "genreName": "french synthpop",
+      "positioning": {
+        "top": 5319,
+        "left": 607
+      },
+      "style": {
+        "color": "#9f8d48",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/efedfba82d81ac898dddc76777397e19bab37b60",
+        "title": "e.g. Flavien Berger \"La fête noire\"",
+        "trackId": "0zHTtxEVQhE643OzB3XI1U"
+      },
+      "elementId": "item762",
+      "href": "https://everynoise.com/engenremap-frenchsynthpop.html"
+    }
   ]
 }

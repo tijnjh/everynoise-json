@@ -15,10 +15,62 @@
   },
   "elementId": "item25",
   "href": "https://everynoise.com/artistprofile.html?id=3mYFuz6iY7D9X78rOXg5CG",
-  "id": "3mYFuz6iY7D9X78rOXg5CG",
+  "spotifyId": "3mYFuz6iY7D9X78rOXg5CG",
+  "itunesId": null,
   "genres": [
-    "latinhiphop",
-    "mexicanhiphop",
-    "chicanorap"
+    {
+      "genreName": "latin hip hop",
+      "positioning": {
+        "top": 3185,
+        "left": 1153
+      },
+      "style": {
+        "color": "#c68603",
+        "fontSize": "113%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/da63a8ebe906550c058431a03e5cb0f31b3b839a",
+        "title": "e.g. Tito \"El Bambino\" \"Mi Cama Huele a Ti\"",
+        "trackId": "00p72ntTVOSpoW8eM7z4ho"
+      },
+      "elementId": "item78",
+      "href": "https://everynoise.com/engenremap-latinhiphop.html"
+    },
+    {
+      "genreName": "mexican hip hop",
+      "positioning": {
+        "top": 6803,
+        "left": 1112
+      },
+      "style": {
+        "color": "#a98404",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/02245b0342a74112139e08d5a6bd80d349b305bd",
+        "title": "e.g. Eptos Uno \"Un Momento\"",
+        "trackId": "1nVDfIjgVWJqVyUoKhw39u"
+      },
+      "elementId": "item144",
+      "href": "https://everynoise.com/engenremap-mexicanhiphop.html"
+    },
+    {
+      "genreName": "chicano rap",
+      "positioning": {
+        "top": 4571,
+        "left": 1143
+      },
+      "style": {
+        "color": "#a88208",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/95e96903e108903cdefb181cfe317ce380599c30",
+        "title": "e.g. Chino Grande \"Callin My Name\"",
+        "trackId": "0kZY4RAdyiKIdUISi3nR2K"
+      },
+      "elementId": "item746",
+      "href": "https://everynoise.com/engenremap-chicanorap.html"
+    }
   ]
 }

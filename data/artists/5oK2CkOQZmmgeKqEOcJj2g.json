@@ -15,9 +15,44 @@
   },
   "elementId": "item42",
   "href": "https://everynoise.com/artistprofile.html?id=5oK2CkOQZmmgeKqEOcJj2g",
-  "id": "5oK2CkOQZmmgeKqEOcJj2g",
+  "spotifyId": "5oK2CkOQZmmgeKqEOcJj2g",
+  "itunesId": 1014456937,
   "genres": [
-    "vispop",
-    "bisrock"
+    {
+      "genreName": "vispop",
+      "positioning": {
+        "top": 8497,
+        "left": 703
+      },
+      "style": {
+        "color": "#92901c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2216d4255cc52f74183d01c12bd757e80ecb77ef",
+        "title": "e.g. Jacky Chang \"Pero Atik Ra\"",
+        "trackId": "3xhcnKHG0I1ZMHbuXr8Rh8"
+      },
+      "elementId": "item4238",
+      "href": "https://everynoise.com/engenremap-vispop.html"
+    },
+    {
+      "genreName": "bisrock",
+      "positioning": {
+        "top": 11044,
+        "left": 618
+      },
+      "style": {
+        "color": "#a3820b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/53f8671afb8c697a96884c777c4585b3bc058645",
+        "title": "e.g. Aggressive Audio \"Liar Evil\"",
+        "trackId": "2xZLTp89afKEKiuW8UqvfB"
+      },
+      "elementId": "item4252",
+      "href": "https://everynoise.com/engenremap-bisrock.html"
+    }
   ]
 }

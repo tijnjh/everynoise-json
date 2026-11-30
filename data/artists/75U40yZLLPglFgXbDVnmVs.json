@@ -15,9 +15,44 @@
   },
   "elementId": "item25",
   "href": "https://everynoise.com/artistprofile.html?id=75U40yZLLPglFgXbDVnmVs",
-  "id": "75U40yZLLPglFgXbDVnmVs",
+  "spotifyId": "75U40yZLLPglFgXbDVnmVs",
+  "itunesId": null,
   "genres": [
-    "garagerock",
-    "elpasoindie"
+    {
+      "genreName": "garage rock",
+      "positioning": {
+        "top": 9106,
+        "left": 396
+      },
+      "style": {
+        "color": "#c6662d",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cc73c19243cd3f3a33b726d2bceec7d49429abc7",
+        "title": "e.g. The Raconteurs \"Steady, As She Goes\"",
+        "trackId": "4xlEKYv7HmC8zXoJIbpZKM"
+      },
+      "elementId": "item148",
+      "href": "https://everynoise.com/engenremap-garagerock.html"
+    },
+    {
+      "genreName": "el paso indie",
+      "positioning": {
+        "top": 9157,
+        "left": 360
+      },
+      "style": {
+        "color": "#b67746",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/42dd00723c56b34764a80cf3db3c4a5499155e35",
+        "title": "e.g. Sparta \"Cut Your Ribbon\"",
+        "trackId": "1DYud4lcStjYxJ8JBBva6g"
+      },
+      "elementId": "item489",
+      "href": "https://everynoise.com/engenremap-elpasoindie.html"
+    }
   ]
 }

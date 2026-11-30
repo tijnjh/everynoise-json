@@ -15,10 +15,62 @@
   },
   "elementId": "item104",
   "href": "https://everynoise.com/artistprofile.html?id=7m7tqSW9C7alkliDAZYvF0",
-  "id": "7m7tqSW9C7alkliDAZYvF0",
+  "spotifyId": "7m7tqSW9C7alkliDAZYvF0",
+  "itunesId": null,
   "genres": [
-    "finnishhiphop",
-    "finnishdancepop",
-    "finnishreggae"
+    {
+      "genreName": "finnish hip hop",
+      "positioning": {
+        "top": 5935,
+        "left": 1021
+      },
+      "style": {
+        "color": "#af8408",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a6fd31894c8c2fef07afb03b64c72629de438902",
+        "title": "e.g. Heikki Kuula \"Kaksi karamellia\"",
+        "trackId": "3ets2aXsDgNkbZFz8EnplX"
+      },
+      "elementId": "item685",
+      "href": "https://everynoise.com/engenremap-finnishhiphop.html"
+    },
+    {
+      "genreName": "finnish dance pop",
+      "positioning": {
+        "top": 4413,
+        "left": 866
+      },
+      "style": {
+        "color": "#b58505",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3d71cd86a965444675ef4e25196591d638dfd238",
+        "title": "e.g. Nikke Ankara \"Rikkinäinen Prinsessa\"",
+        "trackId": "5eKpOnlRJC70PfzunR3UWO"
+      },
+      "elementId": "item836",
+      "href": "https://everynoise.com/engenremap-finnishdancepop.html"
+    },
+    {
+      "genreName": "finnish reggae",
+      "positioning": {
+        "top": 5375,
+        "left": 1099
+      },
+      "style": {
+        "color": "#9f8d11",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/51939515cc2d7882b3a6f20da74ec4ed6da1d001",
+        "title": "e.g. Raappana \"Chilii (feat. SINI YASEMIN)\"",
+        "trackId": "1pzg9aSA6u4anSbXXM7Qgn"
+      },
+      "elementId": "item4450",
+      "href": "https://everynoise.com/engenremap-finnishreggae.html"
+    }
   ]
 }

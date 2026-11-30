@@ -15,9 +15,44 @@
   },
   "elementId": "item61",
   "href": "https://everynoise.com/artistprofile.html?id=4LSgIUOMJoKu4Egt0F6JML",
-  "id": "4LSgIUOMJoKu4Egt0F6JML",
+  "spotifyId": "4LSgIUOMJoKu4Egt0F6JML",
+  "itunesId": null,
   "genres": [
-    "soulblues",
-    "powerbluesrock"
+    {
+      "genreName": "soul blues",
+      "positioning": {
+        "top": 16423,
+        "left": 854
+      },
+      "style": {
+        "color": "#728412",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e2d93ca798309a135b8e9a687b738f26e2c936fa",
+        "title": "e.g. John Primer \"Pay the Price\"",
+        "trackId": "7wWH5g020mkyhjo0zzL3ty"
+      },
+      "elementId": "item579",
+      "href": "https://everynoise.com/engenremap-soulblues.html"
+    },
+    {
+      "genreName": "power blues-rock",
+      "positioning": {
+        "top": 10945,
+        "left": 573
+      },
+      "style": {
+        "color": "#af7a22",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4c2d6e01b3db9b0d9b8456821790bbc406d4cb99",
+        "title": "e.g. The Beat Daddys \"These Chains\"",
+        "trackId": "5BsKgUDVlWBIoHvqdn7v6D"
+      },
+      "elementId": "item3507",
+      "href": "https://everynoise.com/engenremap-powerbluesrock.html"
+    }
   ]
 }

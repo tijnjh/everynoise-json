@@ -15,9 +15,44 @@
   },
   "elementId": "item52",
   "href": "https://everynoise.com/artistprofile.html?id=7eYoqLpLD211aYrxb64AzN",
-  "id": "7eYoqLpLD211aYrxb64AzN",
+  "spotifyId": "7eYoqLpLD211aYrxb64AzN",
+  "itunesId": null,
   "genres": [
-    "world",
-    "worldfusion"
+    {
+      "genreName": "world",
+      "positioning": {
+        "top": 13287,
+        "left": 843
+      },
+      "style": {
+        "color": "#8f8623",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/77892dd370309c6180876ae705496e8896288cf6",
+        "title": "e.g. Ali Farka Touré \"Ai Du (with Ry Cooder)\"",
+        "trackId": "5ksSzUpY892Gga1BlDN9ey"
+      },
+      "elementId": "item677",
+      "href": "https://everynoise.com/engenremap-world.html"
+    },
+    {
+      "genreName": "world fusion",
+      "positioning": {
+        "top": 6581,
+        "left": 772
+      },
+      "style": {
+        "color": "#938f79",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/905a7af67bc5238c4595609231586519445278cc",
+        "title": "e.g. Cheb i Sabbah \"Qalanderi\"",
+        "trackId": "5yXMdFKXTuTfkMUOOLPgVa"
+      },
+      "elementId": "item2150",
+      "href": "https://everynoise.com/engenremap-worldfusion.html"
+    }
   ]
 }

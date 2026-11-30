@@ -15,10 +15,62 @@
   },
   "elementId": "item111",
   "href": "https://everynoise.com/artistprofile.html?id=78WaEUeSjw3KIq1YVb4ROk",
-  "id": "78WaEUeSjw3KIq1YVb4ROk",
+  "spotifyId": "78WaEUeSjw3KIq1YVb4ROk",
+  "itunesId": null,
   "genres": [
-    "turkishrock",
-    "turkishfolk",
-    "turkishjazz"
+    {
+      "genreName": "turkish rock",
+      "positioning": {
+        "top": 10932,
+        "left": 554
+      },
+      "style": {
+        "color": "#90891d",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3fd76c35dd584858b3506d00b2b6106340411d10",
+        "title": "e.g. Gece \"Ben Öldüm\"",
+        "trackId": "3de9GVjuFpwVM6uC5YLQS2"
+      },
+      "elementId": "item200",
+      "href": "https://everynoise.com/engenremap-turkishrock.html"
+    },
+    {
+      "genreName": "turkish folk",
+      "positioning": {
+        "top": 15746,
+        "left": 609
+      },
+      "style": {
+        "color": "#779212",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8a34e5df38d6d6d255373f2dd026f536982cb5b8",
+        "title": "e.g. Hüseyin Turan \"Edremit'in Gelini\"",
+        "trackId": "4u6nd30NTdh5sjE815I6N3"
+      },
+      "elementId": "item571",
+      "href": "https://everynoise.com/engenremap-turkishfolk.html"
+    },
+    {
+      "genreName": "turkish jazz",
+      "positioning": {
+        "top": 15208,
+        "left": 650
+      },
+      "style": {
+        "color": "#659650",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c2a93d9790458a32a9b28cbe100a1e7583f9cba0",
+        "title": "e.g. Birsen Tezer \"Sanki Rüya\"",
+        "trackId": "694a4ZvjAz7B1RKGEZFMrU"
+      },
+      "elementId": "item1287",
+      "href": "https://everynoise.com/engenremap-turkishjazz.html"
+    }
   ]
 }

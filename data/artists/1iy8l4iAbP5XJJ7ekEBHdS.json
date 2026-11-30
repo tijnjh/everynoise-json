@@ -15,10 +15,62 @@
   },
   "elementId": "item66",
   "href": "https://everynoise.com/artistprofile.html?id=1iy8l4iAbP5XJJ7ekEBHdS",
-  "id": "1iy8l4iAbP5XJJ7ekEBHdS",
+  "spotifyId": "1iy8l4iAbP5XJJ7ekEBHdS",
+  "itunesId": 983233042,
   "genres": [
-    "jmetal",
-    "southeastasianpostrock",
-    "taiwanpostrock"
+    {
+      "genreName": "j-metal",
+      "positioning": {
+        "top": 5664,
+        "left": 234
+      },
+      "style": {
+        "color": "#df572f",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5a950b85d96ec72bddb316029891cb6d67ea002b",
+        "title": "e.g. lynch. \"DEVIL\"",
+        "trackId": "4PZTh5kZJuGEJ4T2Dgq1K3"
+      },
+      "elementId": "item1346",
+      "href": "https://everynoise.com/engenremap-jmetal.html"
+    },
+    {
+      "genreName": "southeast asian post-rock",
+      "positioning": {
+        "top": 9181,
+        "left": 329
+      },
+      "style": {
+        "color": "#9f88ac",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/854b329342cc7d1f97fe2a66c16be3e42a4e731f",
+        "title": "e.g. 聲子蟲 Bugs of Phonon \"送往繁星\"",
+        "trackId": "7oxs96ZFW7WGkNGgXm8USU"
+      },
+      "elementId": "item4251",
+      "href": "https://everynoise.com/engenremap-southeastasianpostrock.html"
+    },
+    {
+      "genreName": "taiwan post-rock",
+      "positioning": {
+        "top": 10325,
+        "left": 382
+      },
+      "style": {
+        "color": "#8f8ea8",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ab19f2c150a3a53cda877e5fc37a15038d65bd3b",
+        "title": "e.g. 昴宿 Pleiades \"阿波羅之言\"",
+        "trackId": "0id8HCKWHDLrMMXyUFSDdY"
+      },
+      "elementId": "item4353",
+      "href": "https://everynoise.com/engenremap-taiwanpostrock.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item68",
   "href": "https://everynoise.com/artistprofile.html?id=7fRJOAhjCEvsraeapz0aoU",
-  "id": "7fRJOAhjCEvsraeapz0aoU",
+  "spotifyId": "7fRJOAhjCEvsraeapz0aoU",
+  "itunesId": null,
   "genres": [
-    "traditionalcountry",
-    "vintageoldtime"
+    {
+      "genreName": "traditional country",
+      "positioning": {
+        "top": 17926,
+        "left": 901
+      },
+      "style": {
+        "color": "#539411",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e65d9d027f74707829b248443bc657a716b232ef",
+        "title": "e.g. Roy Acuff \"Wabash Cannonball\"",
+        "trackId": "5RKPe1oN9lGayUCKn00fYi"
+      },
+      "elementId": "item1961",
+      "href": "https://everynoise.com/engenremap-traditionalcountry.html"
+    },
+    {
+      "genreName": "vintage old-time",
+      "positioning": {
+        "top": 20422,
+        "left": 949
+      },
+      "style": {
+        "color": "#569538",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fbe5f79515ff13b26b7148136f40d07e60cd21f9",
+        "title": "e.g. Bradley Kincaid \"Barbara Allen\"",
+        "trackId": "7IKviaNxgzeaTe5L4xABaS"
+      },
+      "elementId": "item5966",
+      "href": "https://everynoise.com/engenremap-vintageoldtime.html"
+    }
   ]
 }

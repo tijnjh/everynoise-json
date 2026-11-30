@@ -15,9 +15,44 @@
   },
   "elementId": "item13",
   "href": "https://everynoise.com/artistprofile.html?id=2qvP9yerCZCS0U1gZU8wYp",
-  "id": "2qvP9yerCZCS0U1gZU8wYp",
+  "spotifyId": "2qvP9yerCZCS0U1gZU8wYp",
+  "itunesId": 372716646,
   "genres": [
-    "orchestralsoundtrack",
-    "epicore"
+    {
+      "genreName": "orchestral soundtrack",
+      "positioning": {
+        "top": 17224,
+        "left": 247
+      },
+      "style": {
+        "color": "#3f9bbd",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e8ec3e571c1898f6959896f0e081d8e4e7108dc7",
+        "title": "e.g. John Powell \"Test Drive - From How To Train Your Dragon Music From The Motion Picture\"",
+        "trackId": "2QTDuJIGKUjR7E2Q6KupIh"
+      },
+      "elementId": "item215",
+      "href": "https://everynoise.com/engenremap-orchestralsoundtrack.html"
+    },
+    {
+      "genreName": "epicore",
+      "positioning": {
+        "top": 8595,
+        "left": 319
+      },
+      "style": {
+        "color": "#8684c0",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b3b94d4c0ebfaa0b97b119d90eab979c878a0b17",
+        "title": "e.g. PostHaste Music \"Aurora\"",
+        "trackId": "5ZGjDiKbSGSdaFt3TPT15i"
+      },
+      "elementId": "item740",
+      "href": "https://everynoise.com/engenremap-epicore.html"
+    }
   ]
 }

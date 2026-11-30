@@ -15,10 +15,62 @@
   },
   "elementId": "item21",
   "href": "https://everynoise.com/artistprofile.html?id=33ugw9bYFDMlAhgq1aAi0h",
-  "id": "33ugw9bYFDMlAhgq1aAi0h",
+  "spotifyId": "33ugw9bYFDMlAhgq1aAi0h",
+  "itunesId": 400549530,
   "genres": [
-    "greekfolk",
-    "nisiotika",
-    "pontianfolk"
+    {
+      "genreName": "greek folk",
+      "positioning": {
+        "top": 15560,
+        "left": 741
+      },
+      "style": {
+        "color": "#689d58",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b8a766057441bcd5a0edb1dbd8028b85a1e2e734",
+        "title": "e.g. Christos Tsiamoulis \"Edo Ine O Kosmos (Here's the World)\"",
+        "trackId": "2yTxkx9nEpHHHucogTUT0I"
+      },
+      "elementId": "item4755",
+      "href": "https://everynoise.com/engenremap-greekfolk.html"
+    },
+    {
+      "genreName": "nisiotika",
+      "positioning": {
+        "top": 15070,
+        "left": 607
+      },
+      "style": {
+        "color": "#87920d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/56dd7a4669437bf022f1f8929fe37d695fa94c32",
+        "title": "e.g. Giorgos Konitopoulos \"Sousta\"",
+        "trackId": "3Zs2EpRaak8PBtMprvEYHO"
+      },
+      "elementId": "item4856",
+      "href": "https://everynoise.com/engenremap-nisiotika.html"
+    },
+    {
+      "genreName": "pontian folk",
+      "positioning": {
+        "top": 16540,
+        "left": 607
+      },
+      "style": {
+        "color": "#978a0a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/205276bb70296e5bae4cbb7e93fea6662d1c10c3",
+        "title": "e.g. Anestis Moisis \"Ki kleo nto ime ftohos - Live\"",
+        "trackId": "7jBP330GX9wH2tYDkHSpXL"
+      },
+      "elementId": "item5483",
+      "href": "https://everynoise.com/engenremap-pontianfolk.html"
+    }
   ]
 }

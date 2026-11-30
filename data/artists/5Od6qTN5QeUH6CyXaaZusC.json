@@ -15,9 +15,44 @@
   },
   "elementId": "item3",
   "href": "https://everynoise.com/artistprofile.html?id=5Od6qTN5QeUH6CyXaaZusC",
-  "id": "5Od6qTN5QeUH6CyXaaZusC",
+  "spotifyId": "5Od6qTN5QeUH6CyXaaZusC",
+  "itunesId": null,
   "genres": [
-    "taiwaninstrumental",
-    "taiwanpostrock"
+    {
+      "genreName": "taiwan instrumental",
+      "positioning": {
+        "top": 16248,
+        "left": 481
+      },
+      "style": {
+        "color": "#49a2a1",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/dc31b3a23db7515a112fd430f0fe93025648a7ad",
+        "title": "e.g. Ken Yang \"日出旅程(星夜版) Journey at Sunrise (Starlit Night Version)\"",
+        "trackId": "4WEDsL9aV8okYN11HH5dkY"
+      },
+      "elementId": "item3843",
+      "href": "https://everynoise.com/engenremap-taiwaninstrumental.html"
+    },
+    {
+      "genreName": "taiwan post-rock",
+      "positioning": {
+        "top": 10325,
+        "left": 382
+      },
+      "style": {
+        "color": "#8f8ea8",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ab19f2c150a3a53cda877e5fc37a15038d65bd3b",
+        "title": "e.g. 昴宿 Pleiades \"阿波羅之言\"",
+        "trackId": "0id8HCKWHDLrMMXyUFSDdY"
+      },
+      "elementId": "item4353",
+      "href": "https://everynoise.com/engenremap-taiwanpostrock.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item116",
   "href": "https://everynoise.com/artistprofile.html?id=7ms6aYjSs0U25xDVdvTZt9",
-  "id": "7ms6aYjSs0U25xDVdvTZt9",
+  "spotifyId": "7ms6aYjSs0U25xDVdvTZt9",
+  "itunesId": null,
   "genres": [
-    "classicrussianpop",
-    "russianjazz"
+    {
+      "genreName": "classic russian pop",
+      "positioning": {
+        "top": 8651,
+        "left": 821
+      },
+      "style": {
+        "color": "#9c820a",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4da500af403c3221a992ae5e83ea0c2d9380cda0",
+        "title": "e.g. Alexander Buinov \"Пусть\"",
+        "trackId": "16EATs4npJbeIrBnO5WZnv"
+      },
+      "elementId": "item1135",
+      "href": "https://everynoise.com/engenremap-classicrussianpop.html"
+    },
+    {
+      "genreName": "russian jazz",
+      "positioning": {
+        "top": 18189,
+        "left": 765
+      },
+      "style": {
+        "color": "#5a8d54",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/89e88876f989f38510c2fb237b3eecec3e13de93",
+        "title": "e.g. Leonid Utyosov \"Первым делом - самолёты\"",
+        "trackId": "0YdUlCEsbI1OXxzkivfMc1"
+      },
+      "elementId": "item5716",
+      "href": "https://everynoise.com/engenremap-russianjazz.html"
+    }
   ]
 }

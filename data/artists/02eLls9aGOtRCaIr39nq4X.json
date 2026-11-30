@@ -15,9 +15,44 @@
   },
   "elementId": "item11",
   "href": "https://everynoise.com/artistprofile.html?id=02eLls9aGOtRCaIr39nq4X",
-  "id": "02eLls9aGOtRCaIr39nq4X",
+  "spotifyId": "02eLls9aGOtRCaIr39nq4X",
+  "itunesId": null,
   "genres": [
-    "dfwrap",
-    "jazzrap"
+    {
+      "genreName": "dfw rap",
+      "positioning": {
+        "top": 5581,
+        "left": 1097
+      },
+      "style": {
+        "color": "#9d8f02",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/54d242c4fafada31774b8ee17e5535c3e7044137",
+        "title": "e.g. Trapboy Freddy \"Freddy (feat. Young Thug)\"",
+        "trackId": "6f7yC0a5lTaUkZcSZ4Dz71"
+      },
+      "elementId": "item223",
+      "href": "https://everynoise.com/engenremap-dfwrap.html"
+    },
+    {
+      "genreName": "jazz rap",
+      "positioning": {
+        "top": 6717,
+        "left": 1119
+      },
+      "style": {
+        "color": "#a37932",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/943a8bd5a5c3df04b6d40d1f0e13543f1801e100",
+        "title": "e.g. Lone Catalysts \"Renaissance\"",
+        "trackId": "2me9IwYb6MkNI9tTqtm3zi"
+      },
+      "elementId": "item832",
+      "href": "https://everynoise.com/engenremap-jazzrap.html"
+    }
   ]
 }

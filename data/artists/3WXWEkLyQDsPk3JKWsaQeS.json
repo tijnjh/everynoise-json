@@ -15,9 +15,44 @@
   },
   "elementId": "item90",
   "href": "https://everynoise.com/artistprofile.html?id=3WXWEkLyQDsPk3JKWsaQeS",
-  "id": "3WXWEkLyQDsPk3JKWsaQeS",
+  "spotifyId": "3WXWEkLyQDsPk3JKWsaQeS",
+  "itunesId": 336549347,
   "genres": [
-    "stockholmindie",
-    "swedishemo"
+    {
+      "genreName": "stockholm indie",
+      "positioning": {
+        "top": 8972,
+        "left": 404
+      },
+      "style": {
+        "color": "#a38433",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ae1c2fb17772117f0c12cedc06015ae4935b6608",
+        "title": "e.g. Les Big Byrd \"Two Man Gang\"",
+        "trackId": "0QmFeNR1JRxUos2gGRsXnb"
+      },
+      "elementId": "item3386",
+      "href": "https://everynoise.com/engenremap-stockholmindie.html"
+    },
+    {
+      "genreName": "swedish emo",
+      "positioning": {
+        "top": 9786,
+        "left": 185
+      },
+      "style": {
+        "color": "#bc6f3d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3a7b4862a1ffcf1c622be0368846b1a9710945f5",
+        "title": "e.g. Shirokuma \"Black Lungs\"",
+        "trackId": "2GV5VLs3apPKmPlpVNbkWt"
+      },
+      "elementId": "item5330",
+      "href": "https://everynoise.com/engenremap-swedishemo.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item88",
   "href": "https://everynoise.com/artistprofile.html?id=3Aut8hgiqZSy2qmJluZMU9",
-  "id": "3Aut8hgiqZSy2qmJluZMU9",
+  "spotifyId": "3Aut8hgiqZSy2qmJluZMU9",
+  "itunesId": null,
   "genres": [
-    "indiefolk",
-    "irishsingersongwriter"
+    {
+      "genreName": "indie folk",
+      "positioning": {
+        "top": 14512,
+        "left": 593
+      },
+      "style": {
+        "color": "#689921",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3d04dae43ab370eb9042255a155e7a84381a3f8a",
+        "title": "e.g. Gregory Alan Isakov \"Big Black Car\"",
+        "trackId": "3Kj2EWpIBnvETsYq4cq0IH"
+      },
+      "elementId": "item149",
+      "href": "https://everynoise.com/engenremap-indiefolk.html"
+    },
+    {
+      "genreName": "irish singer-songwriter",
+      "positioning": {
+        "top": 14377,
+        "left": 549
+      },
+      "style": {
+        "color": "#689813",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e73fdfee386c9d09d47a58155d83fd235ab6cb89",
+        "title": "e.g. Declan O'Rourke \"Galileo\"",
+        "trackId": "25zuRjCrTJXn28pmOKVpkE"
+      },
+      "elementId": "item422",
+      "href": "https://everynoise.com/engenremap-irishsingersongwriter.html"
+    }
   ]
 }

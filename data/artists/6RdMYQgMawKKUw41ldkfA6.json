@@ -15,9 +15,44 @@
   },
   "elementId": "item18",
   "href": "https://everynoise.com/artistprofile.html?id=6RdMYQgMawKKUw41ldkfA6",
-  "id": "6RdMYQgMawKKUw41ldkfA6",
+  "spotifyId": "6RdMYQgMawKKUw41ldkfA6",
+  "itunesId": null,
   "genres": [
-    "pianissimo",
-    "chinesebgm"
+    {
+      "genreName": "pianissimo",
+      "positioning": {
+        "top": 19725,
+        "left": 751
+      },
+      "style": {
+        "color": "#13afe6",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bddbbd65a8a088398e830e6c40739d595ef0f6c4",
+        "title": "e.g. Eleonore Baumann \"Watching the Sunset\"",
+        "trackId": "7ukqqilHzOGgONHa0eRjCh"
+      },
+      "elementId": "item1290",
+      "href": "https://everynoise.com/engenremap-pianissimo.html"
+    },
+    {
+      "genreName": "chinese bgm",
+      "positioning": {
+        "top": 17008,
+        "left": 746
+      },
+      "style": {
+        "color": "#38a1ba",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/dd245efbb2848727f1cf1ef2374964fbea213bdb",
+        "title": "e.g. 轻松音乐 \"玫瑰的少年 -小提琴\"",
+        "trackId": "4sop68H7ocDod4s6TQ73xv"
+      },
+      "elementId": "item1971",
+      "href": "https://everynoise.com/engenremap-chinesebgm.html"
+    }
   ]
 }

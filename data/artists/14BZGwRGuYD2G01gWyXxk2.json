@@ -15,9 +15,44 @@
   },
   "elementId": "item42",
   "href": "https://everynoise.com/artistprofile.html?id=14BZGwRGuYD2G01gWyXxk2",
-  "id": "14BZGwRGuYD2G01gWyXxk2",
+  "spotifyId": "14BZGwRGuYD2G01gWyXxk2",
+  "itunesId": null,
   "genres": [
-    "christianthrashmetal",
-    "christiandoommetal"
+    {
+      "genreName": "christian thrash metal",
+      "positioning": {
+        "top": 8668,
+        "left": 312
+      },
+      "style": {
+        "color": "#da5741",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/127a157120fcb008ca46732ffad7598090f0c72b",
+        "title": "e.g. Grave Forsaken \"Run for Your Life\"",
+        "trackId": "7ubEMBU23vhBGv6cTkJQIZ"
+      },
+      "elementId": "item5544",
+      "href": "https://everynoise.com/engenremap-christianthrashmetal.html"
+    },
+    {
+      "genreName": "christian doom metal",
+      "positioning": {
+        "top": 10699,
+        "left": 236
+      },
+      "style": {
+        "color": "#b86e4e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a15c754cd6d2844e933eb7076f0b9fe2f97002ef",
+        "title": "e.g. Anaemia \"The Second Incarnation\"",
+        "trackId": "3v58be0jzIz69AulUj1i0f"
+      },
+      "elementId": "item5814",
+      "href": "https://everynoise.com/engenremap-christiandoommetal.html"
+    }
   ]
 }

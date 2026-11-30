@@ -15,9 +15,44 @@
   },
   "elementId": "item13",
   "href": "https://everynoise.com/artistprofile.html?id=2DBsooS9qDY79dtnqMBRuF",
-  "id": "2DBsooS9qDY79dtnqMBRuF",
+  "spotifyId": "2DBsooS9qDY79dtnqMBRuF",
+  "itunesId": null,
   "genres": [
-    "rockalternativobrasileiro",
-    "rockcaipira"
+    {
+      "genreName": "rock alternativo brasileiro",
+      "positioning": {
+        "top": 7199,
+        "left": 490
+      },
+      "style": {
+        "color": "#c37412",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9bab2773e679ddac06af6f3673481287b87797c4",
+        "title": "e.g. Vivendo do Ócio \"Nostalgia\"",
+        "trackId": "3skv0Lg9u0Tqkoqqnb7hR9"
+      },
+      "elementId": "item881",
+      "href": "https://everynoise.com/engenremap-rockalternativobrasileiro.html"
+    },
+    {
+      "genreName": "rock caipira",
+      "positioning": {
+        "top": 8509,
+        "left": 551
+      },
+      "style": {
+        "color": "#bb791c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/68f317f8230b308a4e00b2b68cac380def9f8c4a",
+        "title": "e.g. Hillbilly Rawhide \"O Enxofre e a Cachaça\"",
+        "trackId": "6a2wEyecNdSGVVdUcYUZ86"
+      },
+      "elementId": "item5188",
+      "href": "https://everynoise.com/engenremap-rockcaipira.html"
+    }
   ]
 }

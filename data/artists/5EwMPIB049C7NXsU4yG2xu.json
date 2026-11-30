@@ -15,9 +15,44 @@
   },
   "elementId": "item97",
   "href": "https://everynoise.com/artistprofile.html?id=5EwMPIB049C7NXsU4yG2xu",
-  "id": "5EwMPIB049C7NXsU4yG2xu",
+  "spotifyId": "5EwMPIB049C7NXsU4yG2xu",
+  "itunesId": null,
   "genres": [
-    "jazzdoublebass",
-    "contrabass"
+    {
+      "genreName": "jazz double bass",
+      "positioning": {
+        "top": 18686,
+        "left": 795
+      },
+      "style": {
+        "color": "#4d9474",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3e9b95a5dc21a8cb3ccb12c1b73b945348e5520f",
+        "title": "e.g. Dave Holland \"Another Land\"",
+        "trackId": "4hXCLt55j8I2NGm9nhhglr"
+      },
+      "elementId": "item3215",
+      "href": "https://everynoise.com/engenremap-jazzdoublebass.html"
+    },
+    {
+      "genreName": "contrabass",
+      "positioning": {
+        "top": 21230,
+        "left": 488
+      },
+      "style": {
+        "color": "#249fa2",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c113661fa8d2ebb4970aa4bc0c42c8e00903284f",
+        "title": "e.g. Wies de Boevé \"Bottesini: Double Bass Concerto in B Minor: I. Allegro moderato\"",
+        "trackId": "5St6fgJTIbxXmTVJCbtAzS"
+      },
+      "elementId": "item4009",
+      "href": "https://everynoise.com/engenremap-contrabass.html"
+    }
   ]
 }

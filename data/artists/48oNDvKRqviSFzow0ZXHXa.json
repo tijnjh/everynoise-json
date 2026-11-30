@@ -15,9 +15,44 @@
   },
   "elementId": "item69",
   "href": "https://everynoise.com/artistprofile.html?id=48oNDvKRqviSFzow0ZXHXa",
-  "id": "48oNDvKRqviSFzow0ZXHXa",
+  "spotifyId": "48oNDvKRqviSFzow0ZXHXa",
+  "itunesId": null,
   "genres": [
-    "rootsrock",
-    "alternativerootsrock"
+    {
+      "genreName": "roots rock",
+      "positioning": {
+        "top": 14045,
+        "left": 683
+      },
+      "style": {
+        "color": "#828618",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3358b2e58d10a0e6356fc3aa8a3d20547eaa627e",
+        "title": "e.g. Son Volt \"Windfall - 2015 Remaster\"",
+        "trackId": "52iyhfd6jgU2wYB8QIYs6t"
+      },
+      "elementId": "item406",
+      "href": "https://everynoise.com/engenremap-rootsrock.html"
+    },
+    {
+      "genreName": "alternative roots rock",
+      "positioning": {
+        "top": 11514,
+        "left": 458
+      },
+      "style": {
+        "color": "#a57d19",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b88b4dfde88a68342f26d18dee53918eb7772574",
+        "title": "e.g. Battleme \"Hey Hey, My My - From \"Sons of Anarchy\"\"",
+        "trackId": "4zsHQVzoHRAkUaRdMro1tB"
+      },
+      "elementId": "item1807",
+      "href": "https://everynoise.com/engenremap-alternativerootsrock.html"
+    }
   ]
 }

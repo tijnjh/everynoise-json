@@ -15,9 +15,44 @@
   },
   "elementId": "item74",
   "href": "https://everynoise.com/artistprofile.html?id=0ofu3spkMmDV3INNoMtXbM",
-  "id": "0ofu3spkMmDV3INNoMtXbM",
+  "spotifyId": "0ofu3spkMmDV3INNoMtXbM",
+  "itunesId": null,
   "genres": [
-    "pianorock",
-    "christianrock"
+    {
+      "genreName": "piano rock",
+      "positioning": {
+        "top": 12549,
+        "left": 588
+      },
+      "style": {
+        "color": "#9a820c",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/12219c6fd17e96b5196e2ec083d825ee8d13b8e3",
+        "title": "e.g. Jack's Mannequin \"Dark Blue - 2015 Remastered\"",
+        "trackId": "3tZwKujD64Ad6vlDVxZOrg"
+      },
+      "elementId": "item139",
+      "href": "https://everynoise.com/engenremap-pianorock.html"
+    },
+    {
+      "genreName": "christian rock",
+      "positioning": {
+        "top": 3899,
+        "left": 287
+      },
+      "style": {
+        "color": "#d26a10",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7dfd9d09f5dddf8da5764ace4a31e2cbe3cde465",
+        "title": "e.g. As We Ascend \"Tell Me\"",
+        "trackId": "0681lQWtB4ZP2n8YAxGqaZ"
+      },
+      "elementId": "item561",
+      "href": "https://everynoise.com/engenremap-christianrock.html"
+    }
   ]
 }

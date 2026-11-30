@@ -15,9 +15,44 @@
   },
   "elementId": "item12",
   "href": "https://everynoise.com/artistprofile.html?id=5N3sPtDHs7cuLS1CUwc5Cw",
-  "id": "5N3sPtDHs7cuLS1CUwc5Cw",
+  "spotifyId": "5N3sPtDHs7cuLS1CUwc5Cw",
+  "itunesId": null,
   "genres": [
-    "reggaemaghreb",
-    "algerianfolk"
+    {
+      "genreName": "reggae maghreb",
+      "positioning": {
+        "top": 7864,
+        "left": 885
+      },
+      "style": {
+        "color": "#ad8517",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e2fa46d1a6c19c071cfc15c5a0a943dffba8f425",
+        "title": "e.g. Djmawi Africa \"Hchiche & pois chiche\"",
+        "trackId": "5V7EotvGDNireKAENkDlRt"
+      },
+      "elementId": "item3263",
+      "href": "https://everynoise.com/engenremap-reggaemaghreb.html"
+    },
+    {
+      "genreName": "algerian folk",
+      "positioning": {
+        "top": 17680,
+        "left": 708
+      },
+      "style": {
+        "color": "#838c24",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/01980ae5f636c96cf572398dac443246acdd58dd",
+        "title": "e.g. Dahmane El Harrachi \"Bahdja beida\"",
+        "trackId": "4GB1jiCyUr6Yk0SYiBkSMW"
+      },
+      "elementId": "item4704",
+      "href": "https://everynoise.com/engenremap-algerianfolk.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item65",
   "href": "https://everynoise.com/artistprofile.html?id=6wCypaPtud9fC2djKw9PDX",
-  "id": "6wCypaPtud9fC2djKw9PDX",
+  "spotifyId": "6wCypaPtud9fC2djKw9PDX",
+  "itunesId": null,
   "genres": [
-    "countrypop",
-    "texascountry"
+    {
+      "genreName": "country pop",
+      "positioning": {
+        "top": 6394,
+        "left": 537
+      },
+      "style": {
+        "color": "#a78902",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7f89d9a7d71a197df028f78f82fea448eea66730",
+        "title": "e.g. Brandon Ray \"Hold On (feat. Lauren Weintraub)\"",
+        "trackId": "1SaOxracjoBQ9I49nHP4a6"
+      },
+      "elementId": "item430",
+      "href": "https://everynoise.com/engenremap-countrypop.html"
+    },
+    {
+      "genreName": "texas country",
+      "positioning": {
+        "top": 7448,
+        "left": 512
+      },
+      "style": {
+        "color": "#a28b02",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d3d2cf5184f2b3be38c59829c61fca85e5895dee",
+        "title": "e.g. Seth Ward \"She Was Mine\"",
+        "trackId": "7JFGM3KDT7be00SlbTTvR6"
+      },
+      "elementId": "item728",
+      "href": "https://everynoise.com/engenremap-texascountry.html"
+    }
   ]
 }

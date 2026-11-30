@@ -15,9 +15,44 @@
   },
   "elementId": "item15",
   "href": "https://everynoise.com/artistprofile.html?id=4ZwENj9UHL3ujCD3k7DfNH",
-  "id": "4ZwENj9UHL3ujCD3k7DfNH",
+  "spotifyId": "4ZwENj9UHL3ujCD3k7DfNH",
+  "itunesId": null,
   "genres": [
-    "ukmetalcore",
-    "slayer"
+    {
+      "genreName": "uk metalcore",
+      "positioning": {
+        "top": 5965,
+        "left": 214
+      },
+      "style": {
+        "color": "#dd591c",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d07d041e6882504c93433806e2adb9e50a919e1c",
+        "title": "e.g. While She Sleeps \"Silence Speaks\"",
+        "trackId": "2hpiAF6SdteB0RbSTSMaXq"
+      },
+      "elementId": "item487",
+      "href": "https://everynoise.com/engenremap-ukmetalcore.html"
+    },
+    {
+      "genreName": "slayer",
+      "positioning": {
+        "top": 4725,
+        "left": 232
+      },
+      "style": {
+        "color": "#d66321",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8e7eac205eb437de3cce28d05f490ac977e6af55",
+        "title": "e.g. Synlakross \"Dark Seed\"",
+        "trackId": "1E3zOBwEqZJrQdJOfgPJrf"
+      },
+      "elementId": "item1426",
+      "href": "https://everynoise.com/engenremap-slayer.html"
+    }
   ]
 }

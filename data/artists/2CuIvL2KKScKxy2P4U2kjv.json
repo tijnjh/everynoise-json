@@ -15,9 +15,44 @@
   },
   "elementId": "item23",
   "href": "https://everynoise.com/artistprofile.html?id=2CuIvL2KKScKxy2P4U2kjv",
-  "id": "2CuIvL2KKScKxy2P4U2kjv",
+  "spotifyId": "2CuIvL2KKScKxy2P4U2kjv",
+  "itunesId": 81053957,
   "genres": [
-    "polyphony",
-    "bulgarianfolk"
+    {
+      "genreName": "polyphony",
+      "positioning": {
+        "top": 19825,
+        "left": 258
+      },
+      "style": {
+        "color": "#3d9f12",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/960dc5bac6dae8387ca80850f333919c60a1e3aa",
+        "title": "e.g. Voci di a Gravona \"Sucietà\"",
+        "trackId": "6Bbdmt1zcZb1yDNW455cht"
+      },
+      "elementId": "item3789",
+      "href": "https://everynoise.com/engenremap-polyphony.html"
+    },
+    {
+      "genreName": "bulgarian folk",
+      "positioning": {
+        "top": 18644,
+        "left": 362
+      },
+      "style": {
+        "color": "#699539",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e1eafe260e9641fadf0d3033d80daf9d21b61421",
+        "title": "e.g. Philip Koutev Ensemble \"Polegnala E Tudora - Tudora Has Lied Down\"",
+        "trackId": "7AZUIuctnjZucItLDfYpvo"
+      },
+      "elementId": "item5451",
+      "href": "https://everynoise.com/engenremap-bulgarianfolk.html"
+    }
   ]
 }

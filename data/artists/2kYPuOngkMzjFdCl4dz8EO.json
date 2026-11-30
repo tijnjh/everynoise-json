@@ -15,9 +15,44 @@
   },
   "elementId": "item30",
   "href": "https://everynoise.com/artistprofile.html?id=2kYPuOngkMzjFdCl4dz8EO",
-  "id": "2kYPuOngkMzjFdCl4dz8EO",
+  "spotifyId": "2kYPuOngkMzjFdCl4dz8EO",
+  "itunesId": null,
   "genres": [
-    "indierockitaliano",
-    "milanindie"
+    {
+      "genreName": "indie rock italiano",
+      "positioning": {
+        "top": 7136,
+        "left": 508
+      },
+      "style": {
+        "color": "#b37d33",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/725060abcfaa3aeace9b18b820373eb3803204e0",
+        "title": "e.g. Fine Before You Came \"Capire settembre\"",
+        "trackId": "0wvzyQ7HcNz6ISipO3kNxm"
+      },
+      "elementId": "item526",
+      "href": "https://everynoise.com/engenremap-indierockitaliano.html"
+    },
+    {
+      "genreName": "milan indie",
+      "positioning": {
+        "top": 7173,
+        "left": 674
+      },
+      "style": {
+        "color": "#a5871c",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fe77059249db85aa26d46c3aef0375548637f39f",
+        "title": "e.g. Generic Animal \"Broncio\"",
+        "trackId": "69SEAsla3QUFqyQDVBrwb6"
+      },
+      "elementId": "item886",
+      "href": "https://everynoise.com/engenremap-milanindie.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item23",
   "href": "https://everynoise.com/artistprofile.html?id=6SiyKSeJo6gcsS2NvuAbsl",
-  "id": "6SiyKSeJo6gcsS2NvuAbsl",
+  "spotifyId": "6SiyKSeJo6gcsS2NvuAbsl",
+  "itunesId": null,
   "genres": [
-    "funkmetal",
-    "skatepunk"
+    {
+      "genreName": "funk metal",
+      "positioning": {
+        "top": 7273,
+        "left": 499
+      },
+      "style": {
+        "color": "#ca651d",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5a7418b48e2ce653e9f2fd5c68b74973d1ff18bf",
+        "title": "e.g. Faith No More \"Epic\"",
+        "trackId": "4ReyTz0y3TGkX48wO3Llot"
+      },
+      "elementId": "item192",
+      "href": "https://everynoise.com/engenremap-funkmetal.html"
+    },
+    {
+      "genreName": "skate punk",
+      "positioning": {
+        "top": 7409,
+        "left": 342
+      },
+      "style": {
+        "color": "#e5530d",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/239ca6e880cb7edd95afd8e5e36c49b51bf26ad5",
+        "title": "e.g. Lagwagon \"May 16\"",
+        "trackId": "2y2E0ix0iJWQWUMmlbTWjg"
+      },
+      "elementId": "item428",
+      "href": "https://everynoise.com/engenremap-skatepunk.html"
+    }
   ]
 }

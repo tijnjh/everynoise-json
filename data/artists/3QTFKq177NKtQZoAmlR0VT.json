@@ -15,9 +15,44 @@
   },
   "elementId": "item8",
   "href": "https://everynoise.com/artistprofile.html?id=3QTFKq177NKtQZoAmlR0VT",
-  "id": "3QTFKq177NKtQZoAmlR0VT",
+  "spotifyId": "3QTFKq177NKtQZoAmlR0VT",
+  "itunesId": null,
   "genres": [
-    "basesdefreestyle",
-    "raptico"
+    {
+      "genreName": "bases de freestyle",
+      "positioning": {
+        "top": 8964,
+        "left": 1203
+      },
+      "style": {
+        "color": "#9e894c",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a3c49bab2fa395dba257c0a1e9a611c61d1b32b8",
+        "title": "e.g. Eznar Beats \"Mozzafiato\"",
+        "trackId": "231p3phtA8BG0ejgCfGiEc"
+      },
+      "elementId": "item1013",
+      "href": "https://everynoise.com/engenremap-basesdefreestyle.html"
+    },
+    {
+      "genreName": "rap tico",
+      "positioning": {
+        "top": 9213,
+        "left": 1103
+      },
+      "style": {
+        "color": "#af881e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/39ff8941cbeb77963bb725a71277ef917e901bd6",
+        "title": "e.g. Mariano SL \"Nido De Ratas\"",
+        "trackId": "2ynvhwBMF5b8gx2DZseWBS"
+      },
+      "elementId": "item3737",
+      "href": "https://everynoise.com/engenremap-raptico.html"
+    }
   ]
 }

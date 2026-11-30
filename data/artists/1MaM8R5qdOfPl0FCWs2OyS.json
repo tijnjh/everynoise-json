@@ -15,9 +15,44 @@
   },
   "elementId": "item18",
   "href": "https://everynoise.com/artistprofile.html?id=1MaM8R5qdOfPl0FCWs2OyS",
-  "id": "1MaM8R5qdOfPl0FCWs2OyS",
+  "spotifyId": "1MaM8R5qdOfPl0FCWs2OyS",
+  "itunesId": 1768065653,
   "genres": [
-    "mexicanpowermetal",
-    "chileanblackmetal"
+    {
+      "genreName": "mexican power metal",
+      "positioning": {
+        "top": 6916,
+        "left": 249
+      },
+      "style": {
+        "color": "#d16729",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9aed1a55ac5ed882daa0c21924daa84364b93dbf",
+        "title": "e.g. Saga Heroica \"A Tu Nombre\"",
+        "trackId": "7fhOghpKdT5sRLgYwrntww"
+      },
+      "elementId": "item5874",
+      "href": "https://everynoise.com/engenremap-mexicanpowermetal.html"
+    },
+    {
+      "genreName": "chilean black metal",
+      "positioning": {
+        "top": 11161,
+        "left": 85
+      },
+      "style": {
+        "color": "#cf437b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b4888cf9c9012467e1eb412cb7daa3580c5eb200",
+        "title": "e.g. Miserycore \"Milicia de Rabia\"",
+        "trackId": "2Q9ioktLG7vwS7TG5qJNuM"
+      },
+      "elementId": "item6166",
+      "href": "https://everynoise.com/engenremap-chileanblackmetal.html"
+    }
   ]
 }

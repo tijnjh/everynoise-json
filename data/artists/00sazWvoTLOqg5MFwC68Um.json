@@ -15,9 +15,44 @@
   },
   "elementId": "item5",
   "href": "https://everynoise.com/artistprofile.html?id=00sazWvoTLOqg5MFwC68Um",
-  "id": "00sazWvoTLOqg5MFwC68Um",
+  "spotifyId": "00sazWvoTLOqg5MFwC68Um",
+  "itunesId": 16401316,
   "genres": [
-    "compositionalambient",
-    "frenchsoundtrack"
+    {
+      "genreName": "compositional ambient",
+      "positioning": {
+        "top": 20317,
+        "left": 366
+      },
+      "style": {
+        "color": "#29a5be",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cdf16706e57a63373e0969bf6b1de5a0cfa47550",
+        "title": "e.g. Jóhann Jóhannsson \"A Model of the Universe\"",
+        "trackId": "5ay0cvjtVAbMLOe8gTadFh"
+      },
+      "elementId": "item314",
+      "href": "https://everynoise.com/engenremap-compositionalambient.html"
+    },
+    {
+      "genreName": "french soundtrack",
+      "positioning": {
+        "top": 17534,
+        "left": 350
+      },
+      "style": {
+        "color": "#3e9fa9",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/29c571db42bf56de28ddb468959b2d543bd6d64d",
+        "title": "e.g. Philippe Sarde \"Les Choses De La Vie\"",
+        "trackId": "4YvI6J1WvQWIJccExRQRFr"
+      },
+      "elementId": "item1130",
+      "href": "https://everynoise.com/engenremap-frenchsoundtrack.html"
+    }
   ]
 }

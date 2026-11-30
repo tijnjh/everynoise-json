@@ -15,9 +15,44 @@
   },
   "elementId": "item32",
   "href": "https://everynoise.com/artistprofile.html?id=7bLFuuccJopbrVGDbD0zyf",
-  "id": "7bLFuuccJopbrVGDbD0zyf",
+  "spotifyId": "7bLFuuccJopbrVGDbD0zyf",
+  "itunesId": null,
   "genres": [
-    "rbenespanol",
-    "reggaetonmexicano"
+    {
+      "genreName": "r&b en espanol",
+      "positioning": {
+        "top": 5718,
+        "left": 1073
+      },
+      "style": {
+        "color": "#9c9607",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2af7375deca4e01a75e489b1c836be677d1f673e",
+        "title": "e.g. Jesse Baez \"Malibú\"",
+        "trackId": "4GR2VDGNBpGyE4wZy0VTSj"
+      },
+      "elementId": "item294",
+      "href": "https://everynoise.com/engenremap-rbenespanol.html"
+    },
+    {
+      "genreName": "reggaeton mexicano",
+      "positioning": {
+        "top": 4033,
+        "left": 1097
+      },
+      "style": {
+        "color": "#ad910a",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/35ba33e365aa8d7e6f4abc4af8920cea7f658da6",
+        "title": "e.g. Ghetto Kids \"Tra Tra Tra Remix - Remix\"",
+        "trackId": "4YqCBC4FwzGXuhixt5cgmm"
+      },
+      "elementId": "item770",
+      "href": "https://everynoise.com/engenremap-reggaetonmexicano.html"
+    }
   ]
 }

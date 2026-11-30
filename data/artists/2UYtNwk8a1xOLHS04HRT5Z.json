@@ -15,10 +15,62 @@
   },
   "elementId": "item88",
   "href": "https://everynoise.com/artistprofile.html?id=2UYtNwk8a1xOLHS04HRT5Z",
-  "id": "2UYtNwk8a1xOLHS04HRT5Z",
+  "spotifyId": "2UYtNwk8a1xOLHS04HRT5Z",
+  "itunesId": 258896547,
   "genres": [
-    "hungarianpop",
-    "hungarianrock",
-    "magyarmulatos"
+    {
+      "genreName": "hungarian pop",
+      "positioning": {
+        "top": 5906,
+        "left": 858
+      },
+      "style": {
+        "color": "#b47f0c",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3f0d89c56f1a6d4359e11ed9b0b1356c05978375",
+        "title": "e.g. Dér Heni \"Ég Veled\"",
+        "trackId": "0LFvSXQYM0Z2anlD3iqJ8x"
+      },
+      "elementId": "item798",
+      "href": "https://everynoise.com/engenremap-hungarianpop.html"
+    },
+    {
+      "genreName": "hungarian rock",
+      "positioning": {
+        "top": 5938,
+        "left": 486
+      },
+      "style": {
+        "color": "#c56f1d",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1b877a584eb1b7e60eeda8ce2523c92233b6ec34",
+        "title": "e.g. Fish! \"Ne Is Figyelj Rám\"",
+        "trackId": "64c5fPDTH8tXThIoayvX4M"
+      },
+      "elementId": "item1721",
+      "href": "https://everynoise.com/engenremap-hungarianrock.html"
+    },
+    {
+      "genreName": "magyar mulatos",
+      "positioning": {
+        "top": 2989,
+        "left": 937
+      },
+      "style": {
+        "color": "#cd7a0b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/aa71200551e5526e17e00b828d7bb9e3a2015f2e",
+        "title": "e.g. Roberto \"Nem Kell Póráz - Anyós Dal\"",
+        "trackId": "39Jk2vn3Q5bwlvdaGDp3Xq"
+      },
+      "elementId": "item4078",
+      "href": "https://everynoise.com/engenremap-magyarmulatos.html"
+    }
   ]
 }

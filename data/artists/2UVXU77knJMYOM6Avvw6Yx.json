@@ -15,10 +15,62 @@
   },
   "elementId": "item19",
   "href": "https://everynoise.com/artistprofile.html?id=2UVXU77knJMYOM6Avvw6Yx",
-  "id": "2UVXU77knJMYOM6Avvw6Yx",
+  "spotifyId": "2UVXU77knJMYOM6Avvw6Yx",
+  "itunesId": 14243264,
   "genres": [
-    "choral",
-    "chamberchoir",
-    "germanchoir"
+    {
+      "genreName": "choral",
+      "positioning": {
+        "top": 21864,
+        "left": 147
+      },
+      "style": {
+        "color": "#219f4d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e233d69c5322017aebc4ddcde71260446b41e6d5",
+        "title": "e.g. Stile Antico \"Retire My Soul\"",
+        "trackId": "3Exm7AbsGA7TLRvTjSrnxI"
+      },
+      "elementId": "item2944",
+      "href": "https://everynoise.com/engenremap-choral.html"
+    },
+    {
+      "genreName": "chamber choir",
+      "positioning": {
+        "top": 22151,
+        "left": 110
+      },
+      "style": {
+        "color": "#219c45",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/24df2c05eef7506802f54787cf3ec8ab06f698f1",
+        "title": "e.g. Tenebrae \"Miserere\"",
+        "trackId": "2ED1VZ53iRImo252U2PEsu"
+      },
+      "elementId": "item5238",
+      "href": "https://everynoise.com/engenremap-chamberchoir.html"
+    },
+    {
+      "genreName": "german choir",
+      "positioning": {
+        "top": 21571,
+        "left": 268
+      },
+      "style": {
+        "color": "#2e981f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/355c4e55fc74527e810fa237de9cf053a70fbe15",
+        "title": "e.g. RIAS Kammerchor \"St. Matthew Passion, BWV 244, Part I: No. 1, \"Kommt, ihr Töchter, helft mir klagen\" (Chorus I & II)\"",
+        "trackId": "7nVJBlD3jmbaq3w6iv6Ygm"
+      },
+      "elementId": "item5672",
+      "href": "https://everynoise.com/engenremap-germanchoir.html"
+    }
   ]
 }

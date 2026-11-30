@@ -15,9 +15,44 @@
   },
   "elementId": "item28",
   "href": "https://everynoise.com/artistprofile.html?id=4jVvsFGggOdlGKDTOT9o23",
-  "id": "4jVvsFGggOdlGKDTOT9o23",
+  "spotifyId": "4jVvsFGggOdlGKDTOT9o23",
+  "itunesId": 645979025,
   "genres": [
-    "australianpsych",
-    "modernhardrock"
+    {
+      "genreName": "australian psych",
+      "positioning": {
+        "top": 9512,
+        "left": 275
+      },
+      "style": {
+        "color": "#c46e45",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3c94979af4fb63b224eaf55e0a0d23ec8e7cca8b",
+        "title": "e.g. Jack Harlon & the Dead Crows \"The Magnetic Ridge\"",
+        "trackId": "4rtHxFp5Zj5Zvsp3E02htc"
+      },
+      "elementId": "item544",
+      "href": "https://everynoise.com/engenremap-australianpsych.html"
+    },
+    {
+      "genreName": "modern hard rock",
+      "positioning": {
+        "top": 6038,
+        "left": 281
+      },
+      "style": {
+        "color": "#d36511",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ffbe5edee400bebd26371b8b3e7d551fad618c05",
+        "title": "e.g. Wayward Sons \"Until the End\"",
+        "trackId": "1sGZXEaPsQh6haktBQgHzT"
+      },
+      "elementId": "item840",
+      "href": "https://everynoise.com/engenremap-modernhardrock.html"
+    }
   ]
 }

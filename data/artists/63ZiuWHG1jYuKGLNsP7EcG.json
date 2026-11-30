@@ -15,10 +15,62 @@
   },
   "elementId": "item45",
   "href": "https://everynoise.com/artistprofile.html?id=63ZiuWHG1jYuKGLNsP7EcG",
-  "id": "63ZiuWHG1jYuKGLNsP7EcG",
+  "spotifyId": "63ZiuWHG1jYuKGLNsP7EcG",
+  "itunesId": 420824313,
   "genres": [
-    "ontarioindie",
-    "kingstononindie",
-    "canadiangaragerock"
+    {
+      "genreName": "ontario indie",
+      "positioning": {
+        "top": 10428,
+        "left": 484
+      },
+      "style": {
+        "color": "#9c8528",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c754c470ec1a3d303c2e76517a5ac824b0ee3900",
+        "title": "e.g. Great Lake Swimmers \"Your Rocky Spine\"",
+        "trackId": "0N0r9fZeAPf7OmPnUEMQtv"
+      },
+      "elementId": "item2416",
+      "href": "https://everynoise.com/engenremap-ontarioindie.html"
+    },
+    {
+      "genreName": "kingston on indie",
+      "positioning": {
+        "top": 10464,
+        "left": 499
+      },
+      "style": {
+        "color": "#a67d27",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/662902ff898f115aa27fb1d9c8932c127ba3dcd1",
+        "title": "e.g. The Glorious Sons \"S.O.S. (Sawed Off Shotgun)\"",
+        "trackId": "1FjvK5qumqi0sMbw8yqmMX"
+      },
+      "elementId": "item2433",
+      "href": "https://everynoise.com/engenremap-kingstononindie.html"
+    },
+    {
+      "genreName": "canadian garage rock",
+      "positioning": {
+        "top": 10415,
+        "left": 386
+      },
+      "style": {
+        "color": "#c46239",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/09828267d4f05cf0dc5c9001daa7ab8a9fdbccfe",
+        "title": "e.g. The Spaceshits \"Can't Fool With Me\"",
+        "trackId": "5VQe4YIBhwcs7XsiHond9O"
+      },
+      "elementId": "item3026",
+      "href": "https://everynoise.com/engenremap-canadiangaragerock.html"
+    }
   ]
 }

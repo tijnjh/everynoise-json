@@ -15,9 +15,44 @@
   },
   "elementId": "item111",
   "href": "https://everynoise.com/artistprofile.html?id=7LOHocDfDRSAznhI11LhJ5",
-  "id": "7LOHocDfDRSAznhI11LhJ5",
+  "spotifyId": "7LOHocDfDRSAznhI11LhJ5",
+  "itunesId": null,
   "genres": [
-    "nudisco",
-    "electrofox"
+    {
+      "genreName": "nu disco",
+      "positioning": {
+        "top": 1515,
+        "left": 1084
+      },
+      "style": {
+        "color": "#b7896d",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/64f0a04a8c88b9962a3361eb3b8659f71195f063",
+        "title": "e.g. Classixx \"1 More Sng - Lazywax Remix\"",
+        "trackId": "2MybfULnK3iJ4mfkFpyxj9"
+      },
+      "elementId": "item821",
+      "href": "https://everynoise.com/engenremap-nudisco.html"
+    },
+    {
+      "genreName": "electrofox",
+      "positioning": {
+        "top": 2265,
+        "left": 877
+      },
+      "style": {
+        "color": "#b68662",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b0c50b6ea47305fd64f02454b0fd3158435f8666",
+        "title": "e.g. Yuksek \"Cadenza - Edit\"",
+        "trackId": "2eurAydCrpvsrW2nwaKDez"
+      },
+      "elementId": "item1661",
+      "href": "https://everynoise.com/engenremap-electrofox.html"
+    }
   ]
 }

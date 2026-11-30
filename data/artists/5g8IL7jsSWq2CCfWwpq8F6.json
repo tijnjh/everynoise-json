@@ -15,10 +15,62 @@
   },
   "elementId": "item117",
   "href": "https://everynoise.com/artistprofile.html?id=5g8IL7jsSWq2CCfWwpq8F6",
-  "id": "5g8IL7jsSWq2CCfWwpq8F6",
+  "spotifyId": "5g8IL7jsSWq2CCfWwpq8F6",
+  "itunesId": null,
   "genres": [
-    "avantgardemetal",
-    "avantgardeblackmetal",
-    "italianblackmetal"
+    {
+      "genreName": "avant-garde metal",
+      "positioning": {
+        "top": 10452,
+        "left": 220
+      },
+      "style": {
+        "color": "#c05e6d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/81b909158a2f83dabbcd6cfb96fd6bddd07be3a1",
+        "title": "e.g. Thy Catafalque \"Sirály\"",
+        "trackId": "4gwuy8dyF1WQYJlUoItxug"
+      },
+      "elementId": "item2685",
+      "href": "https://everynoise.com/engenremap-avantgardemetal.html"
+    },
+    {
+      "genreName": "avant-garde black metal",
+      "positioning": {
+        "top": 10098,
+        "left": 106
+      },
+      "style": {
+        "color": "#c6507b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b66c75f1fb67cc09bba98ac763deab93d6864be4",
+        "title": "e.g. Ved Buens Ende \"I Sang for the Swans\"",
+        "trackId": "0hi38sQ6FM69mepBRJEpmq"
+      },
+      "elementId": "item4602",
+      "href": "https://everynoise.com/engenremap-avantgardeblackmetal.html"
+    },
+    {
+      "genreName": "italian black metal",
+      "positioning": {
+        "top": 9130,
+        "left": 99
+      },
+      "style": {
+        "color": "#d04d80",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2345aebb773be09a517d2d5fdf81cf74d8ca4ef6",
+        "title": "e.g. Enisum \"Chiusella's Waters - Original Mix\"",
+        "trackId": "7dri9p0nK0WBupiaXSym0O"
+      },
+      "elementId": "item5161",
+      "href": "https://everynoise.com/engenremap-italianblackmetal.html"
+    }
   ]
 }

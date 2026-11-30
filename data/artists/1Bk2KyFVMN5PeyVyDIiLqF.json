@@ -15,10 +15,62 @@
   },
   "elementId": "item58",
   "href": "https://everynoise.com/artistprofile.html?id=1Bk2KyFVMN5PeyVyDIiLqF",
-  "id": "1Bk2KyFVMN5PeyVyDIiLqF",
+  "spotifyId": "1Bk2KyFVMN5PeyVyDIiLqF",
+  "itunesId": null,
   "genres": [
-    "trapqueen",
-    "afroswing",
-    "birminghamhiphop"
+    {
+      "genreName": "trap queen",
+      "positioning": {
+        "top": 4161,
+        "left": 1166
+      },
+      "style": {
+        "color": "#a88e03",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/66dbda13ccfbb397b607852e73c7d1b406e5cca8",
+        "title": "e.g. Renni Rucci \"Hands On Ya Knees (feat. Kevin Gates)\"",
+        "trackId": "3r6Y0k1n0fn8FXwq5Hbeac"
+      },
+      "elementId": "item271",
+      "href": "https://everynoise.com/engenremap-trapqueen.html"
+    },
+    {
+      "genreName": "afroswing",
+      "positioning": {
+        "top": 11090,
+        "left": 1084
+      },
+      "style": {
+        "color": "#a39108",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3a1580e32d1a577428f64d1aeb5ea347f4f71d4b",
+        "title": "e.g. One Acen \"Vice Versa\"",
+        "trackId": "7fxEeYZRHYKOncVaQ8aDoy"
+      },
+      "elementId": "item787",
+      "href": "https://everynoise.com/engenremap-afroswing.html"
+    },
+    {
+      "genreName": "birmingham hip hop",
+      "positioning": {
+        "top": 12363,
+        "left": 1051
+      },
+      "style": {
+        "color": "#a68412",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/dc35c7c9fb6d38239c59aab6b013d5abc1cb7c6c",
+        "title": "e.g. Stardom \"Hashtag\"",
+        "trackId": "6qU3NYZdDkpBHdLWsD0uRR"
+      },
+      "elementId": "item2023",
+      "href": "https://everynoise.com/engenremap-birminghamhiphop.html"
+    }
   ]
 }

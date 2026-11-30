@@ -15,11 +15,80 @@
   },
   "elementId": "item41",
   "href": "https://everynoise.com/artistprofile.html?id=25THA9HUHoxpCT4LBp7UsZ",
-  "id": "25THA9HUHoxpCT4LBp7UsZ",
+  "spotifyId": "25THA9HUHoxpCT4LBp7UsZ",
+  "itunesId": 33451411,
   "genres": [
-    "rockenespanol",
-    "latinalternative",
-    "latinrock",
-    "argentinerock"
+    {
+      "genreName": "rock en espanol",
+      "positioning": {
+        "top": 5172,
+        "left": 739
+      },
+      "style": {
+        "color": "#b6800d",
+        "fontSize": "115%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1687c34f87c13a2c8f76e7608e065218527fa295",
+        "title": "e.g. Maldita Vecindad Y Los Hijos Del 5to. Patio \"Kumbala\"",
+        "trackId": "5EfHXTq8UPCFyPDvCNIKMm"
+      },
+      "elementId": "item65",
+      "href": "https://everynoise.com/engenremap-rockenespanol.html"
+    },
+    {
+      "genreName": "latin alternative",
+      "positioning": {
+        "top": 5892,
+        "left": 765
+      },
+      "style": {
+        "color": "#b18212",
+        "fontSize": "115%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0c11ad00229b2e9a03c0c9b1bfbdbfd34ac4f0c4",
+        "title": "e.g. Aterciopelados \"Bolero Falaz\"",
+        "trackId": "5yMXpZhVnUAFT154F3MQ8G"
+      },
+      "elementId": "item66",
+      "href": "https://everynoise.com/engenremap-latinalternative.html"
+    },
+    {
+      "genreName": "latin rock",
+      "positioning": {
+        "top": 5289,
+        "left": 711
+      },
+      "style": {
+        "color": "#b28212",
+        "fontSize": "113%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a5c1c6d54c02805228618fb5cf7496b6475086c9",
+        "title": "e.g. Los Fabulosos Cadillacs \"Vasos Vacíos - Remasterizado 2008\"",
+        "trackId": "198qSChSMQFuSimdeeY9gK"
+      },
+      "elementId": "item83",
+      "href": "https://everynoise.com/engenremap-latinrock.html"
+    },
+    {
+      "genreName": "argentine rock",
+      "positioning": {
+        "top": 9011,
+        "left": 615
+      },
+      "style": {
+        "color": "#aa7d15",
+        "fontSize": "111%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8643135dd3bed8ccc58e7702530d16c5f2e782e5",
+        "title": "e.g. Pappo \"Juntos a la Par\"",
+        "trackId": "1Ig4pCPanhzXl7C86MmBUc"
+      },
+      "elementId": "item130",
+      "href": "https://everynoise.com/engenremap-argentinerock.html"
+    }
   ]
 }

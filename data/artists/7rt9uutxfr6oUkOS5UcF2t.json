@@ -15,9 +15,44 @@
   },
   "elementId": "item23",
   "href": "https://everynoise.com/artistprofile.html?id=7rt9uutxfr6oUkOS5UcF2t",
-  "id": "7rt9uutxfr6oUkOS5UcF2t",
+  "spotifyId": "7rt9uutxfr6oUkOS5UcF2t",
+  "itunesId": null,
   "genres": [
-    "swedishfolkpop",
-    "gotlandskmusik"
+    {
+      "genreName": "swedish folk pop",
+      "positioning": {
+        "top": 12600,
+        "left": 612
+      },
+      "style": {
+        "color": "#729527",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0fa8b005c4b158f84b76c206b917bfbb4deb7c17",
+        "title": "e.g. Sara Zacharias \"Börja Om\"",
+        "trackId": "1voYsDwEAjE2bwTRuGAl9Y"
+      },
+      "elementId": "item3964",
+      "href": "https://everynoise.com/engenremap-swedishfolkpop.html"
+    },
+    {
+      "genreName": "gotlandsk musik",
+      "positioning": {
+        "top": 14451,
+        "left": 540
+      },
+      "style": {
+        "color": "#709230",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0b23cc0d4d4f26de1f4ef4681c1c26563b14a6f8",
+        "title": "e.g. Clara Klingenström \"Kan nått fint få hända sen\"",
+        "trackId": "0QLmMEaOJKgLy1D6ICVNzF"
+      },
+      "elementId": "item4910",
+      "href": "https://everynoise.com/engenremap-gotlandskmusik.html"
+    }
   ]
 }

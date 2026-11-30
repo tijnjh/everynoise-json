@@ -15,9 +15,44 @@
   },
   "elementId": "item144",
   "href": "https://everynoise.com/artistprofile.html?id=4HH8B4vTfVx3oB1ComeTwc",
-  "id": "4HH8B4vTfVx3oB1ComeTwc",
+  "spotifyId": "4HH8B4vTfVx3oB1ComeTwc",
+  "itunesId": null,
   "genres": [
-    "videogamemusic",
-    "ambient"
+    {
+      "genreName": "video game music",
+      "positioning": {
+        "top": 12423,
+        "left": 272
+      },
+      "style": {
+        "color": "#5f91c7",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2ee4bde1aba818882e17f66eab4f158b463faaff",
+        "title": "e.g. Inon Zur \"Fallout 4 Main Theme\"",
+        "trackId": "11wKe8bZjcb3npZX6aAcXi"
+      },
+      "elementId": "item410",
+      "href": "https://everynoise.com/engenremap-videogamemusic.html"
+    },
+    {
+      "genreName": "ambient",
+      "positioning": {
+        "top": 15167,
+        "left": 234
+      },
+      "style": {
+        "color": "#4f94c4",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fa4c9f32b8a404941292e7a05f7156b04c6223b7",
+        "title": "e.g. Loscil \"Angle of List\"",
+        "trackId": "6lgDvkxcWNnCefaT2qeJPf"
+      },
+      "elementId": "item995",
+      "href": "https://everynoise.com/engenremap-ambient.html"
+    }
   ]
 }

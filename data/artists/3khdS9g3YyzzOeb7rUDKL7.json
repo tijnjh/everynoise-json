@@ -15,9 +15,44 @@
   },
   "elementId": "item42",
   "href": "https://everynoise.com/artistprofile.html?id=3khdS9g3YyzzOeb7rUDKL7",
-  "id": "3khdS9g3YyzzOeb7rUDKL7",
+  "spotifyId": "3khdS9g3YyzzOeb7rUDKL7",
+  "itunesId": null,
   "genres": [
-    "gospelantigas",
-    "musicacristareformada"
+    {
+      "genreName": "gospel antigas",
+      "positioning": {
+        "top": 12129,
+        "left": 563
+      },
+      "style": {
+        "color": "#859418",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a803ed39be65d93b6b0bde07493491b303640c20",
+        "title": "e.g. Vitorino Silva \"Há Um Porquê\"",
+        "trackId": "7Cy7MtG0BohC6E1965kL0p"
+      },
+      "elementId": "item1590",
+      "href": "https://everynoise.com/engenremap-gospelantigas.html"
+    },
+    {
+      "genreName": "musica crista reformada",
+      "positioning": {
+        "top": 13318,
+        "left": 460
+      },
+      "style": {
+        "color": "#799610",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2bba67c54bc958d12a6c1beaf00e657bf735fe0c",
+        "title": "e.g. Eduardo Mano \"Verdades Eternas\"",
+        "trackId": "75zwrIpRgQhn3zUdSODnJS"
+      },
+      "elementId": "item3085",
+      "href": "https://everynoise.com/engenremap-musicacristareformada.html"
+    }
   ]
 }

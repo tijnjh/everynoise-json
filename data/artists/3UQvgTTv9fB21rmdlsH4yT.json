@@ -15,9 +15,44 @@
   },
   "elementId": "item250",
   "href": "https://everynoise.com/artistprofile.html?id=3UQvgTTv9fB21rmdlsH4yT",
-  "id": "3UQvgTTv9fB21rmdlsH4yT",
+  "spotifyId": "3UQvgTTv9fB21rmdlsH4yT",
+  "itunesId": null,
   "genres": [
-    "synthwave",
-    "spacewave"
+    {
+      "genreName": "synthwave",
+      "positioning": {
+        "top": 2450,
+        "left": 573
+      },
+      "style": {
+        "color": "#b491a3",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/18cfb6baa649686f000e3de0d1c7eea698a358a9",
+        "title": "e.g. Phaserland \"Kissing in Berlin\"",
+        "trackId": "1BfhVwH9qy1BYIT8Ernu9x"
+      },
+      "elementId": "item1048",
+      "href": "https://everynoise.com/engenremap-synthwave.html"
+    },
+    {
+      "genreName": "spacewave",
+      "positioning": {
+        "top": 2791,
+        "left": 521
+      },
+      "style": {
+        "color": "#ab96ad",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b4e2c9c3e90a825e50bff870937627efc6c184f4",
+        "title": "e.g. Stilz \"Test Pilot\"",
+        "trackId": "03RyqN0APr814lnjzziKtT"
+      },
+      "elementId": "item2705",
+      "href": "https://everynoise.com/engenremap-spacewave.html"
+    }
   ]
 }

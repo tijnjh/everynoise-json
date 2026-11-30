@@ -15,9 +15,44 @@
   },
   "elementId": "item65",
   "href": "https://everynoise.com/artistprofile.html?id=1UGUF4voyBXt5wXrLjvS5s",
-  "id": "1UGUF4voyBXt5wXrLjvS5s",
+  "spotifyId": "1UGUF4voyBXt5wXrLjvS5s",
+  "itunesId": null,
   "genres": [
-    "deepeurohouse",
-    "melodictechno"
+    {
+      "genreName": "deep euro house",
+      "positioning": {
+        "top": 945,
+        "left": 1275
+      },
+      "style": {
+        "color": "#a498a6",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8d4d1722315642e499f08abc1a09a80977a276e0",
+        "title": "e.g. Oliver Schories \"Caprice\"",
+        "trackId": "6UJTyXQvDe3hv8NQXOKOCl"
+      },
+      "elementId": "item584",
+      "href": "https://everynoise.com/engenremap-deepeurohouse.html"
+    },
+    {
+      "genreName": "melodic techno",
+      "positioning": {
+        "top": 714,
+        "left": 1263
+      },
+      "style": {
+        "color": "#af9ace",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3c44003e61d08199d5801bec82fc5790da473288",
+        "title": "e.g. SOEL \"Meliora\"",
+        "trackId": "09f3RAJTRpOwdwTad4RO0z"
+      },
+      "elementId": "item1770",
+      "href": "https://everynoise.com/engenremap-melodictechno.html"
+    }
   ]
 }

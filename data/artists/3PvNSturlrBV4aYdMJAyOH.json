@@ -15,9 +15,44 @@
   },
   "elementId": "item163",
   "href": "https://everynoise.com/artistprofile.html?id=3PvNSturlrBV4aYdMJAyOH",
-  "id": "3PvNSturlrBV4aYdMJAyOH",
+  "spotifyId": "3PvNSturlrBV4aYdMJAyOH",
+  "itunesId": null,
   "genres": [
-    "metropopolis",
-    "swedishindiepop"
+    {
+      "genreName": "metropopolis",
+      "positioning": {
+        "top": 5410,
+        "left": 535
+      },
+      "style": {
+        "color": "#a78926",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/60c0795cc706877dc802903376c2d3a2ac370644",
+        "title": "e.g. MS MR \"Hurricane\"",
+        "trackId": "4YLrDf8qrpEfGo8Btndj08"
+      },
+      "elementId": "item147",
+      "href": "https://everynoise.com/engenremap-metropopolis.html"
+    },
+    {
+      "genreName": "swedish indie pop",
+      "positioning": {
+        "top": 9036,
+        "left": 510
+      },
+      "style": {
+        "color": "#958d2e",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b3365560ce1e3cbc19c6b7fe41cd2a8baa2da726",
+        "title": "e.g. Säkert! \"Vi kommer att dö samtidigt\"",
+        "trackId": "1sQxrKrojCSuBk6XuaT8vm"
+      },
+      "elementId": "item959",
+      "href": "https://everynoise.com/engenremap-swedishindiepop.html"
+    }
   ]
 }

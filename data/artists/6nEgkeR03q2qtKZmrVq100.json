@@ -15,9 +15,44 @@
   },
   "elementId": "item20",
   "href": "https://everynoise.com/artistprofile.html?id=6nEgkeR03q2qtKZmrVq100",
-  "id": "6nEgkeR03q2qtKZmrVq100",
+  "spotifyId": "6nEgkeR03q2qtKZmrVq100",
+  "itunesId": 515824876,
   "genres": [
-    "cumbiapop",
-    "cumbiavillera"
+    {
+      "genreName": "cumbia pop",
+      "positioning": {
+        "top": 6412,
+        "left": 1075
+      },
+      "style": {
+        "color": "#b88802",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3a6a61d5516a571c6ca27617e17ff5fe0528311f",
+        "title": "e.g. Marka Akme \"Linda - Remix\"",
+        "trackId": "7HrgGbnNKZKhBL70aFKpXk"
+      },
+      "elementId": "item335",
+      "href": "https://everynoise.com/engenremap-cumbiapop.html"
+    },
+    {
+      "genreName": "cumbia villera",
+      "positioning": {
+        "top": 9668,
+        "left": 1011
+      },
+      "style": {
+        "color": "#bb8703",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d16c3658f45b37e4c159ee12931dda3e15c763ec",
+        "title": "e.g. Altos Cumbieros \"No voy a llorar\"",
+        "trackId": "0bCzLxE6tIXD9RNYErYrIE"
+      },
+      "elementId": "item398",
+      "href": "https://everynoise.com/engenremap-cumbiavillera.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item36",
   "href": "https://everynoise.com/artistprofile.html?id=0OzDyhPnwvUVGRNWrVILlg",
-  "id": "0OzDyhPnwvUVGRNWrVILlg",
+  "spotifyId": "0OzDyhPnwvUVGRNWrVILlg",
+  "itunesId": null,
   "genres": [
-    "popflamenco",
-    "rockandaluz"
+    {
+      "genreName": "pop flamenco",
+      "positioning": {
+        "top": 9955,
+        "left": 849
+      },
+      "style": {
+        "color": "#ac8408",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d477cfb6ce33eceb5e1c983e54fcab072f8b1eb5",
+        "title": "e.g. Decai \"En Una Calita\"",
+        "trackId": "42WqMWzEVa0BKYezO9IBHD"
+      },
+      "elementId": "item362",
+      "href": "https://everynoise.com/engenremap-popflamenco.html"
+    },
+    {
+      "genreName": "rock andaluz",
+      "positioning": {
+        "top": 10628,
+        "left": 650
+      },
+      "style": {
+        "color": "#b67a0f",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f0326fa645f4ab00b3302cf143f5dd4ff72becad",
+        "title": "e.g. MARTIRES DEL COMPAS \"Colores\"",
+        "trackId": "7DuGsuSO82wJJLSrVS1Mqe"
+      },
+      "elementId": "item1595",
+      "href": "https://everynoise.com/engenremap-rockandaluz.html"
+    }
   ]
 }

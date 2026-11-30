@@ -15,9 +15,44 @@
   },
   "elementId": "item55",
   "href": "https://everynoise.com/artistprofile.html?id=6UYwzZChuolxsylHcZcBBP",
-  "id": "6UYwzZChuolxsylHcZcBBP",
+  "spotifyId": "6UYwzZChuolxsylHcZcBBP",
+  "itunesId": null,
   "genres": [
-    "shoegaze",
-    "britpop"
+    {
+      "genreName": "shoegaze",
+      "positioning": {
+        "top": 9401,
+        "left": 255
+      },
+      "style": {
+        "color": "#a97473",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c47ffeed1dfaaf95a2a3e0ef1c750126dec83493",
+        "title": "e.g. Chapterhouse \"Pearl\"",
+        "trackId": "19QGKOXTqmk1ezHQpiUIwA"
+      },
+      "elementId": "item286",
+      "href": "https://everynoise.com/engenremap-shoegaze.html"
+    },
+    {
+      "genreName": "britpop",
+      "positioning": {
+        "top": 6827,
+        "left": 374
+      },
+      "style": {
+        "color": "#b97620",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/965410f1ef2fedb9474077ae8c6f4de167493863",
+        "title": "e.g. The Bluetones \"Slight Return\"",
+        "trackId": "3SyPTIK2xO4UhlpmKPsnK6"
+      },
+      "elementId": "item288",
+      "href": "https://everynoise.com/engenremap-britpop.html"
+    }
   ]
 }

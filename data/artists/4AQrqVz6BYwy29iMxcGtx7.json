@@ -15,10 +15,62 @@
   },
   "elementId": "item6",
   "href": "https://everynoise.com/artistprofile.html?id=4AQrqVz6BYwy29iMxcGtx7",
-  "id": "4AQrqVz6BYwy29iMxcGtx7",
+  "spotifyId": "4AQrqVz6BYwy29iMxcGtx7",
+  "itunesId": 135143726,
   "genres": [
-    "nudisco",
-    "shiverpop",
-    "indieemo"
+    {
+      "genreName": "nu disco",
+      "positioning": {
+        "top": 1515,
+        "left": 1084
+      },
+      "style": {
+        "color": "#b7896d",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/64f0a04a8c88b9962a3361eb3b8659f71195f063",
+        "title": "e.g. Classixx \"1 More Sng - Lazywax Remix\"",
+        "trackId": "2MybfULnK3iJ4mfkFpyxj9"
+      },
+      "elementId": "item821",
+      "href": "https://everynoise.com/engenremap-nudisco.html"
+    },
+    {
+      "genreName": "shiver pop",
+      "positioning": {
+        "top": 6581,
+        "left": 689
+      },
+      "style": {
+        "color": "#9c8d42",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/866012baf012be6c4516c656e8c357ab93b4224d",
+        "title": "e.g. Empress Of \"Kiss Me (feat. Rina Sawayama)\"",
+        "trackId": "7iUvtFAYg293pzSfKNBGlG"
+      },
+      "elementId": "item848",
+      "href": "https://everynoise.com/engenremap-shiverpop.html"
+    },
+    {
+      "genreName": "indie emo",
+      "positioning": {
+        "top": 8812,
+        "left": 497
+      },
+      "style": {
+        "color": "#bd704b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/dd07d30bcf17f694ade87641f277b2f743c88e08",
+        "title": "e.g. Nuzzle \"The Sorting That Evens Things Out\"",
+        "trackId": "1Z1O0hbJ8s7A5I3gDkooqY"
+      },
+      "elementId": "item3219",
+      "href": "https://everynoise.com/engenremap-indieemo.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item5",
   "href": "https://everynoise.com/artistprofile.html?id=7daexEpVdKDbvlUHZ2rWbe",
-  "id": "7daexEpVdKDbvlUHZ2rWbe",
+  "spotifyId": "7daexEpVdKDbvlUHZ2rWbe",
+  "itunesId": null,
   "genres": [
-    "electronicachilena",
-    "cologneelectronic"
+    {
+      "genreName": "electronica chilena",
+      "positioning": {
+        "top": 2847,
+        "left": 1090
+      },
+      "style": {
+        "color": "#a7899a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/54d2ca5854444bdf836c588b3ca34fe9ba2a82b7",
+        "title": "e.g. Alejandro Paz \"El House\"",
+        "trackId": "0KYk7CjvXEfYlrVUr1vwch"
+      },
+      "elementId": "item4139",
+      "href": "https://everynoise.com/engenremap-electronicachilena.html"
+    },
+    {
+      "genreName": "cologne electronic",
+      "positioning": {
+        "top": 2481,
+        "left": 1099
+      },
+      "style": {
+        "color": "#9692bd",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8a2204cc2e81fadc2510785dfe93b9b971cfa141",
+        "title": "e.g. The Modernist \"The Price Of Love\"",
+        "trackId": "7bGQ2aD3YLO2iKhBxGcAtI"
+      },
+      "elementId": "item4264",
+      "href": "https://everynoise.com/engenremap-cologneelectronic.html"
+    }
   ]
 }

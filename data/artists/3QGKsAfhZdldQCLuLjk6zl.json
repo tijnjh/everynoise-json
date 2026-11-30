@@ -15,9 +15,44 @@
   },
   "elementId": "item28",
   "href": "https://everynoise.com/artistprofile.html?id=3QGKsAfhZdldQCLuLjk6zl",
-  "id": "3QGKsAfhZdldQCLuLjk6zl",
+  "spotifyId": "3QGKsAfhZdldQCLuLjk6zl",
+  "itunesId": null,
   "genres": [
-    "viralpop",
-    "folkpop"
+    {
+      "genreName": "viral pop",
+      "positioning": {
+        "top": 10233,
+        "left": 765
+      },
+      "style": {
+        "color": "#849506",
+        "fontSize": "111%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/514581d4aa2483fc1ad89a46417418893aa387f1",
+        "title": "e.g. Sam Tsui \"Easy On Me - Piano Acoustic\"",
+        "trackId": "2obimSIFiANEV0k8LMX1GQ"
+      },
+      "elementId": "item111",
+      "href": "https://everynoise.com/engenremap-viralpop.html"
+    },
+    {
+      "genreName": "folk-pop",
+      "positioning": {
+        "top": 11056,
+        "left": 583
+      },
+      "style": {
+        "color": "#88910a",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/91913c54e76ab68663419c0710d9fba7e2e9c82e",
+        "title": "e.g. The Head And The Heart \"Rivers and Roads\"",
+        "trackId": "3z7kvwJVRfA4HCOfm9ngog"
+      },
+      "elementId": "item188",
+      "href": "https://everynoise.com/engenremap-folkpop.html"
+    }
   ]
 }

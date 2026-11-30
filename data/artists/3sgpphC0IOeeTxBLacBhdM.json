@@ -15,9 +15,44 @@
   },
   "elementId": "item80",
   "href": "https://everynoise.com/artistprofile.html?id=3sgpphC0IOeeTxBLacBhdM",
-  "id": "3sgpphC0IOeeTxBLacBhdM",
+  "spotifyId": "3sgpphC0IOeeTxBLacBhdM",
+  "itunesId": 295624212,
   "genres": [
-    "actionrock",
-    "danishpunk"
+    {
+      "genreName": "action rock",
+      "positioning": {
+        "top": 7669,
+        "left": 181
+      },
+      "style": {
+        "color": "#e25021",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3f06c9519c4d0ccd384081dd2f21f58db41a7034",
+        "title": "e.g. Scumbag Millionaire \"Full Speed Go\"",
+        "trackId": "6AkbB07TdDuPGUkWPm8bpR"
+      },
+      "elementId": "item3590",
+      "href": "https://everynoise.com/engenremap-actionrock.html"
+    },
+    {
+      "genreName": "danish punk",
+      "positioning": {
+        "top": 8923,
+        "left": 335
+      },
+      "style": {
+        "color": "#d65932",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1788f4971acd5a6ca9211b96e2fd04acc524fd5a",
+        "title": "e.g. Sods \"Pathetic - 2011 Remaster\"",
+        "trackId": "0T2ys5LB2l1BiJqRVvpi3m"
+      },
+      "elementId": "item4804",
+      "href": "https://everynoise.com/engenremap-danishpunk.html"
+    }
   ]
 }

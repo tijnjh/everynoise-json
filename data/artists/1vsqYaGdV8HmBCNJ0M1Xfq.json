@@ -15,9 +15,44 @@
   },
   "elementId": "item21",
   "href": "https://everynoise.com/artistprofile.html?id=1vsqYaGdV8HmBCNJ0M1Xfq",
-  "id": "1vsqYaGdV8HmBCNJ0M1Xfq",
+  "spotifyId": "1vsqYaGdV8HmBCNJ0M1Xfq",
+  "itunesId": 1499213607,
   "genres": [
-    "emomexicano",
-    "latincore"
+    {
+      "genreName": "emo mexicano",
+      "positioning": {
+        "top": 6210,
+        "left": 339
+      },
+      "style": {
+        "color": "#c77020",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4928cd5a81b73d7f7942525b8a70cc26b15168f9",
+        "title": "e.g. Sureste \"Empezar, Pt. 2\"",
+        "trackId": "2wbpmuS49PoYDfmjETmK0v"
+      },
+      "elementId": "item1872",
+      "href": "https://everynoise.com/engenremap-emomexicano.html"
+    },
+    {
+      "genreName": "latincore",
+      "positioning": {
+        "top": 5156,
+        "left": 289
+      },
+      "style": {
+        "color": "#da6412",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/232d9d1c3f9795fa36282befd1d1601642c3c9e3",
+        "title": "e.g. Uniones \"Perdido\"",
+        "trackId": "05O0bLNxtlZ9XeoywBskXj"
+      },
+      "elementId": "item2523",
+      "href": "https://everynoise.com/engenremap-latincore.html"
+    }
   ]
 }

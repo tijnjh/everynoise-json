@@ -15,13 +15,116 @@
   },
   "elementId": "item110",
   "href": "https://everynoise.com/artistprofile.html?id=5WCrzTQZ6S6EgebqI57Ilg",
-  "id": "5WCrzTQZ6S6EgebqI57Ilg",
+  "spotifyId": "5WCrzTQZ6S6EgebqI57Ilg",
+  "itunesId": null,
   "genres": [
-    "punk",
-    "oldschoolthrash",
-    "hardcorepunk",
-    "crossoverthrash",
-    "hardcore",
-    "nyhc"
+    {
+      "genreName": "punk",
+      "positioning": {
+        "top": 8873,
+        "left": 350
+      },
+      "style": {
+        "color": "#d75421",
+        "fontSize": "111%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fca55654c7bbd62eaa1455a33b0dfaf8c9503d1c",
+        "title": "e.g. Dead Kennedys \"Holiday in Cambodia - Single Version\"",
+        "trackId": "6ZR7gzHIvcj4qvo5q4kqXN"
+      },
+      "elementId": "item114",
+      "href": "https://everynoise.com/engenremap-punk.html"
+    },
+    {
+      "genreName": "old school thrash",
+      "positioning": {
+        "top": 10048,
+        "left": 238
+      },
+      "style": {
+        "color": "#e4443e",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a0c497784123f075a8a9997aa5d19d5008fa5e97",
+        "title": "e.g. Sadus \"Certain Death\"",
+        "trackId": "6K6bdBIpKj3pL0IrA4b1Kt"
+      },
+      "elementId": "item312",
+      "href": "https://everynoise.com/engenremap-oldschoolthrash.html"
+    },
+    {
+      "genreName": "hardcore punk",
+      "positioning": {
+        "top": 10687,
+        "left": 287
+      },
+      "style": {
+        "color": "#df452d",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/dabdf303a572a3ed0a43df6061a21d7416a3878a",
+        "title": "e.g. Gang Green \"Alcohol\"",
+        "trackId": "3VLCU9gSkSHgmgXaLQ4I8I"
+      },
+      "elementId": "item796",
+      "href": "https://everynoise.com/engenremap-hardcorepunk.html"
+    },
+    {
+      "genreName": "crossover thrash",
+      "positioning": {
+        "top": 10855,
+        "left": 240
+      },
+      "style": {
+        "color": "#e73e38",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/40e1ab2159aad0f1dd6cd997c6e30eb631c62b43",
+        "title": "e.g. Cryptic Slaughter \"Lowlife\"",
+        "trackId": "5BPPlNliU7Ddz1uU20MQcG"
+      },
+      "elementId": "item1891",
+      "href": "https://everynoise.com/engenremap-crossoverthrash.html"
+    },
+    {
+      "genreName": "hardcore",
+      "positioning": {
+        "top": 10415,
+        "left": 321
+      },
+      "style": {
+        "color": "#e64c27",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3cd3b82459d53d1453688bdeb1cdc714c956227f",
+        "title": "e.g. Warzone \"Always - A Friend For Life\"",
+        "trackId": "4eKXxBigaMftkFQQphl1eO"
+      },
+      "elementId": "item2033",
+      "href": "https://everynoise.com/engenremap-hardcore.html"
+    },
+    {
+      "genreName": "nyhc",
+      "positioning": {
+        "top": 10330,
+        "left": 300
+      },
+      "style": {
+        "color": "#e44a2e",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f5cd1a0a7c431965e943d29c228cdb028551c06b",
+        "title": "e.g. Killing Time \"Brightside\"",
+        "trackId": "53Wri0D3sPS5csSbIktN0M"
+      },
+      "elementId": "item2567",
+      "href": "https://everynoise.com/engenremap-nyhc.html"
+    }
   ]
 }

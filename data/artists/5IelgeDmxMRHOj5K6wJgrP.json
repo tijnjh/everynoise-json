@@ -15,9 +15,44 @@
   },
   "elementId": "item25",
   "href": "https://everynoise.com/artistprofile.html?id=5IelgeDmxMRHOj5K6wJgrP",
-  "id": "5IelgeDmxMRHOj5K6wJgrP",
+  "spotifyId": "5IelgeDmxMRHOj5K6wJgrP",
+  "itunesId": null,
   "genres": [
-    "polishfolk",
-    "georgianfolk"
+    {
+      "genreName": "polish folk",
+      "positioning": {
+        "top": 14636,
+        "left": 596
+      },
+      "style": {
+        "color": "#74961f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2e7e6958864f58b80f68c5599056b5ad2d04e99d",
+        "title": "e.g. Kapela Maliszów \"Zielona Lipka\"",
+        "trackId": "1P1ZLkgmzrIeXEnHsKHRVG"
+      },
+      "elementId": "item4442",
+      "href": "https://everynoise.com/engenremap-polishfolk.html"
+    },
+    {
+      "genreName": "georgian folk",
+      "positioning": {
+        "top": 20451,
+        "left": 312
+      },
+      "style": {
+        "color": "#469f29",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/971ea28e109795c6f2929d21e8d8b5f452e221fa",
+        "title": "e.g. Niaz Diasamidze \"Ai Mtazeda\"",
+        "trackId": "2oPTAEgD5eAlcCrvMk2HQ0"
+      },
+      "elementId": "item4950",
+      "href": "https://everynoise.com/engenremap-georgianfolk.html"
+    }
   ]
 }

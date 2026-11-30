@@ -15,9 +15,44 @@
   },
   "elementId": "item13",
   "href": "https://everynoise.com/artistprofile.html?id=3oXyi8Qg1omMK96jXg8Wic",
-  "id": "3oXyi8Qg1omMK96jXg8Wic",
+  "spotifyId": "3oXyi8Qg1omMK96jXg8Wic",
+  "itunesId": null,
   "genres": [
-    "zydeco",
-    "cajun"
+    {
+      "genreName": "zydeco",
+      "positioning": {
+        "top": 11117,
+        "left": 872
+      },
+      "style": {
+        "color": "#a78116",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c1aebba03480401609c3536fb28044f40168a59c",
+        "title": "e.g. John Delafose \"Joe Pete Got Two Women\"",
+        "trackId": "0stDdXiPGJPamGJmPhq7Fm"
+      },
+      "elementId": "item4248",
+      "href": "https://everynoise.com/engenremap-zydeco.html"
+    },
+    {
+      "genreName": "cajun",
+      "positioning": {
+        "top": 14676,
+        "left": 802
+      },
+      "style": {
+        "color": "#8c8f2d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/aff92c41bfd2216287d48c02359d8dd9ac1aa028",
+        "title": "e.g. Iry LeJeune \"J'Ai Été Au Bal\"",
+        "trackId": "25AI1sW1UdULjWBtUV2Zoj"
+      },
+      "elementId": "item5019",
+      "href": "https://everynoise.com/engenremap-cajun.html"
+    }
   ]
 }

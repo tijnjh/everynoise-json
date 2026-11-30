@@ -15,10 +15,62 @@
   },
   "elementId": "item84",
   "href": "https://everynoise.com/artistprofile.html?id=7icDkrFloDss50hoqQ3Kkj",
-  "id": "7icDkrFloDss50hoqQ3Kkj",
+  "spotifyId": "7icDkrFloDss50hoqQ3Kkj",
+  "itunesId": null,
   "genres": [
-    "noisepop",
-    "dancepunk",
-    "artpunk"
+    {
+      "genreName": "noise pop",
+      "positioning": {
+        "top": 10637,
+        "left": 337
+      },
+      "style": {
+        "color": "#ad725a",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3a8c27d8264a0a8de4ba68fd472e4bb490015214",
+        "title": "e.g. Deerhunter \"Revival\"",
+        "trackId": "2h1tUggJBTBYNbi2SqM4tK"
+      },
+      "elementId": "item434",
+      "href": "https://everynoise.com/engenremap-noisepop.html"
+    },
+    {
+      "genreName": "dance-punk",
+      "positioning": {
+        "top": 3565,
+        "left": 639
+      },
+      "style": {
+        "color": "#c17640",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/704b4ddb7afe9346a76723d741b75d5fb41ae10a",
+        "title": "e.g. The Rapture \"Echoes\"",
+        "trackId": "7wg5h9uqPvRngy5WUQKlAs"
+      },
+      "elementId": "item631",
+      "href": "https://everynoise.com/engenremap-dancepunk.html"
+    },
+    {
+      "genreName": "art punk",
+      "positioning": {
+        "top": 10239,
+        "left": 542
+      },
+      "style": {
+        "color": "#b9643b",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/29dd9c281ae1abf5f78f17d7cb9579a78e8c55a2",
+        "title": "e.g. Wire \"Mannequin - 2006 Remastered Version\"",
+        "trackId": "5LEwYNnwG1RSVseSmMZQpo"
+      },
+      "elementId": "item1073",
+      "href": "https://everynoise.com/engenremap-artpunk.html"
+    }
   ]
 }

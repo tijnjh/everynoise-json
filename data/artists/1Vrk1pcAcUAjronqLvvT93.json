@@ -15,9 +15,44 @@
   },
   "elementId": "item81",
   "href": "https://everynoise.com/artistprofile.html?id=1Vrk1pcAcUAjronqLvvT93",
-  "id": "1Vrk1pcAcUAjronqLvvT93",
+  "spotifyId": "1Vrk1pcAcUAjronqLvvT93",
+  "itunesId": null,
   "genres": [
-    "classicsoundtrack",
-    "deepsoundtrack"
+    {
+      "genreName": "classic soundtrack",
+      "positioning": {
+        "top": 18902,
+        "left": 300
+      },
+      "style": {
+        "color": "#45979e",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3824a8a05295f15095bc642ebcd99cf5dffe8655",
+        "title": "e.g. Alfred Newman \"Airport Love Theme #2\"",
+        "trackId": "4ts4qtl704shlLJb1jkffh"
+      },
+      "elementId": "item1093",
+      "href": "https://everynoise.com/engenremap-classicsoundtrack.html"
+    },
+    {
+      "genreName": "deep soundtrack",
+      "positioning": {
+        "top": 17300,
+        "left": 212
+      },
+      "style": {
+        "color": "#35a2c1",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/48ce2717c6578f70d7c6aa2aae866132615428ed",
+        "title": "e.g. Fabrizio Bondi \"Onde - Tema d'amore\"",
+        "trackId": "1frrsFFZ5JApDaGJmj2mKO"
+      },
+      "elementId": "item3285",
+      "href": "https://everynoise.com/engenremap-deepsoundtrack.html"
+    }
   ]
 }

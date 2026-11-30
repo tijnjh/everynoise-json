@@ -15,9 +15,44 @@
   },
   "elementId": "item79",
   "href": "https://everynoise.com/artistprofile.html?id=7wxLYZxFPf1HWPIaGesxAg",
-  "id": "7wxLYZxFPf1HWPIaGesxAg",
+  "spotifyId": "7wxLYZxFPf1HWPIaGesxAg",
+  "itunesId": null,
   "genres": [
-    "floathouse",
-    "jazzhouse"
+    {
+      "genreName": "float house",
+      "positioning": {
+        "top": 1768,
+        "left": 1148
+      },
+      "style": {
+        "color": "#ab8ebd",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/aee38fd9392fa212568de86985c235b28dc6e4e0",
+        "title": "e.g. Lauer \"Make It Stay (Gerd Janson Remix)\"",
+        "trackId": "3CDcPx2e1fWeZpLMmkMCdf"
+      },
+      "elementId": "item957",
+      "href": "https://everynoise.com/engenremap-floathouse.html"
+    },
+    {
+      "genreName": "jazz house",
+      "positioning": {
+        "top": 1440,
+        "left": 1265
+      },
+      "style": {
+        "color": "#ae88af",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5f331286613eba71100da41c91986e470c1d050a",
+        "title": "e.g. Tour-Maubourg \"Floating on Silence\"",
+        "trackId": "0x29CeLQLR31LY4OtWkcPp"
+      },
+      "elementId": "item2289",
+      "href": "https://everynoise.com/engenremap-jazzhouse.html"
+    }
   ]
 }

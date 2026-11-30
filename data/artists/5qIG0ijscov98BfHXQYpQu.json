@@ -15,9 +15,44 @@
   },
   "elementId": "item30",
   "href": "https://everynoise.com/artistprofile.html?id=5qIG0ijscov98BfHXQYpQu",
-  "id": "5qIG0ijscov98BfHXQYpQu",
+  "spotifyId": "5qIG0ijscov98BfHXQYpQu",
+  "itunesId": 440669622,
   "genres": [
-    "euskalmusica",
-    "euskalreggae"
+    {
+      "genreName": "euskal musica",
+      "positioning": {
+        "top": 12897,
+        "left": 556
+      },
+      "style": {
+        "color": "#829113",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/327a4b0ee83efc8a383ebed82c3eb1d5e3b6bc03",
+        "title": "e.g. Izaki Gardenak \"Amaieratik hasi\"",
+        "trackId": "77xpAdqm6lXB42a0JsjU6j"
+      },
+      "elementId": "item2612",
+      "href": "https://everynoise.com/engenremap-euskalmusica.html"
+    },
+    {
+      "genreName": "euskal reggae",
+      "positioning": {
+        "top": 4775,
+        "left": 965
+      },
+      "style": {
+        "color": "#b6821b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/324250b081a9899bd97e06f285ef3c8b3663f93c",
+        "title": "e.g. Skabidean \"Gure Unea\"",
+        "trackId": "5mUnHrXlQ7qlVXFIozbQSY"
+      },
+      "elementId": "item4420",
+      "href": "https://everynoise.com/engenremap-euskalreggae.html"
+    }
   ]
 }

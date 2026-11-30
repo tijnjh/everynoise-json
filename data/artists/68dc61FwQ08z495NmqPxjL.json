@@ -15,9 +15,44 @@
   },
   "elementId": "item55",
   "href": "https://everynoise.com/artistprofile.html?id=68dc61FwQ08z495NmqPxjL",
-  "id": "68dc61FwQ08z495NmqPxjL",
+  "spotifyId": "68dc61FwQ08z495NmqPxjL",
+  "itunesId": null,
   "genres": [
-    "shamanic",
-    "kirtan"
+    {
+      "genreName": "shamanic",
+      "positioning": {
+        "top": 15033,
+        "left": 630
+      },
+      "style": {
+        "color": "#5b9f35",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f890e6c9f55519d494a83ccd8523518f37172be1",
+        "title": "e.g. Shimshai & Susana \"Abuelito Fuego\"",
+        "trackId": "6SdfOVq0IK6aDDWqWM4pbL"
+      },
+      "elementId": "item1024",
+      "href": "https://everynoise.com/engenremap-shamanic.html"
+    },
+    {
+      "genreName": "kirtan",
+      "positioning": {
+        "top": 14068,
+        "left": 495
+      },
+      "style": {
+        "color": "#5b9d41",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6002038fe9b0f2ea6a6a9a88176f10f900bec058",
+        "title": "e.g. Wah! \"Anusara Prayer\"",
+        "trackId": "70Wv2n3KvfDwPaqrh5PAo6"
+      },
+      "elementId": "item1251",
+      "href": "https://everynoise.com/engenremap-kirtan.html"
+    }
   ]
 }

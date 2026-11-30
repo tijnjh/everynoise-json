@@ -15,9 +15,44 @@
   },
   "elementId": "item70",
   "href": "https://everynoise.com/artistprofile.html?id=3bn2qVoBuaKlhkBX5WOku1",
-  "id": "3bn2qVoBuaKlhkBX5WOku1",
+  "spotifyId": "3bn2qVoBuaKlhkBX5WOku1",
+  "itunesId": null,
   "genres": [
-    "canadianlatin",
-    "rapmontrealais"
+    {
+      "genreName": "canadian latin",
+      "positioning": {
+        "top": 4305,
+        "left": 990
+      },
+      "style": {
+        "color": "#b5810d",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/eea85766bf660bae4eab51468cc78bb2540e7edf",
+        "title": "e.g. Boogát \"Wow\"",
+        "trackId": "0z6ZIn5eEZWEzahWrVsK0k"
+      },
+      "elementId": "item1012",
+      "href": "https://everynoise.com/engenremap-canadianlatin.html"
+    },
+    {
+      "genreName": "rap montrealais",
+      "positioning": {
+        "top": 9015,
+        "left": 1066
+      },
+      "style": {
+        "color": "#979404",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/865702cb1209142941cb3df8eed4b81f141e22f5",
+        "title": "e.g. Le Ice \"FILATURE\"",
+        "trackId": "2baZ6gzDzqGckTnbiWisjA"
+      },
+      "elementId": "item2287",
+      "href": "https://everynoise.com/engenremap-rapmontrealais.html"
+    }
   ]
 }

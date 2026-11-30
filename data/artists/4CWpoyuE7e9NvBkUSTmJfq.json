@@ -15,9 +15,44 @@
   },
   "elementId": "item13",
   "href": "https://everynoise.com/artistprofile.html?id=4CWpoyuE7e9NvBkUSTmJfq",
-  "id": "4CWpoyuE7e9NvBkUSTmJfq",
+  "spotifyId": "4CWpoyuE7e9NvBkUSTmJfq",
+  "itunesId": null,
   "genres": [
-    "japanesechillhop",
-    "rochestermnindie"
+    {
+      "genreName": "japanese chillhop",
+      "positioning": {
+        "top": 11580,
+        "left": 959
+      },
+      "style": {
+        "color": "#689aa6",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f22004a7bdfa1bf3d8e2248464955c6c5279e7c3",
+        "title": "e.g. Fırat Durak \"Glances\"",
+        "trackId": "70bnX6D0JIBlQmesIaIPER"
+      },
+      "elementId": "item947",
+      "href": "https://everynoise.com/engenremap-japanesechillhop.html"
+    },
+    {
+      "genreName": "rochester mn indie",
+      "positioning": {
+        "top": 11120,
+        "left": 481
+      },
+      "style": {
+        "color": "#938545",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ab0bf0682e578cb1adf371a52569b4deb618cd8c",
+        "title": "e.g. Vansire \"Metamodernity\"",
+        "trackId": "4RGWHfQeJftd5XrP8JUgFj"
+      },
+      "elementId": "item1705",
+      "href": "https://everynoise.com/engenremap-rochestermnindie.html"
+    }
   ]
 }

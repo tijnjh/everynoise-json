@@ -15,9 +15,44 @@
   },
   "elementId": "item64",
   "href": "https://everynoise.com/artistprofile.html?id=2O195J8iMcWlrREjNJgxAP",
-  "id": "2O195J8iMcWlrREjNJgxAP",
+  "spotifyId": "2O195J8iMcWlrREjNJgxAP",
+  "itunesId": null,
   "genres": [
-    "newwaveofosdm",
-    "blackdeath"
+    {
+      "genreName": "new wave of osdm",
+      "positioning": {
+        "top": 11076,
+        "left": 78
+      },
+      "style": {
+        "color": "#e23fb0",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/243456ddff307509b85d6955ae18962df1b1b62a",
+        "title": "e.g. Undergang \"Efter obduktionen\"",
+        "trackId": "35lgcjprv8qpvggT6hi9ql"
+      },
+      "elementId": "item4278",
+      "href": "https://everynoise.com/engenremap-newwaveofosdm.html"
+    },
+    {
+      "genreName": "black death",
+      "positioning": {
+        "top": 11748,
+        "left": 87
+      },
+      "style": {
+        "color": "#dc3587",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/23f03e8f4f148ee74448770e24335b3b1d21dd45",
+        "title": "e.g. Diocletian \"Wretched Sons\"",
+        "trackId": "1rbPdy3TmvQYHEtqZKDGHZ"
+      },
+      "elementId": "item4651",
+      "href": "https://everynoise.com/engenremap-blackdeath.html"
+    }
   ]
 }

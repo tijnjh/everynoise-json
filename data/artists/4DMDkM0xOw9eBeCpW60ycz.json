@@ -15,9 +15,44 @@
   },
   "elementId": "item47",
   "href": "https://everynoise.com/artistprofile.html?id=4DMDkM0xOw9eBeCpW60ycz",
-  "id": "4DMDkM0xOw9eBeCpW60ycz",
+  "spotifyId": "4DMDkM0xOw9eBeCpW60ycz",
+  "itunesId": null,
   "genres": [
-    "deeptropicalhouse",
-    "austrianpop"
+    {
+      "genreName": "deep tropical house",
+      "positioning": {
+        "top": 2752,
+        "left": 967
+      },
+      "style": {
+        "color": "#b38f3e",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4d3060a47633205144c4e8dd9f6dfc5b02564ebd",
+        "title": "e.g. Nicolas Haelg \"Mind Games\"",
+        "trackId": "5wMgfgCLaIb3dZsL6koWj9"
+      },
+      "elementId": "item1028",
+      "href": "https://everynoise.com/engenremap-deeptropicalhouse.html"
+    },
+    {
+      "genreName": "austrian pop",
+      "positioning": {
+        "top": 5974,
+        "left": 765
+      },
+      "style": {
+        "color": "#999021",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c19e89cef08bba048588aa9884c1f78dea835698",
+        "title": "e.g. Bilderbuch \"Maschin\"",
+        "trackId": "2Lg1njXKvhgv72U9QkrwXi"
+      },
+      "elementId": "item1401",
+      "href": "https://everynoise.com/engenremap-austrianpop.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item90",
   "href": "https://everynoise.com/artistprofile.html?id=2zRUJl2CGyWrg4wrh8KYe9",
-  "id": "2zRUJl2CGyWrg4wrh8KYe9",
+  "spotifyId": "2zRUJl2CGyWrg4wrh8KYe9",
+  "itunesId": 1024425893,
   "genres": [
-    "latinrock",
-    "mexicanpoppunk"
+    {
+      "genreName": "latin rock",
+      "positioning": {
+        "top": 5289,
+        "left": 711
+      },
+      "style": {
+        "color": "#b28212",
+        "fontSize": "113%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a5c1c6d54c02805228618fb5cf7496b6475086c9",
+        "title": "e.g. Los Fabulosos Cadillacs \"Vasos Vacíos - Remasterizado 2008\"",
+        "trackId": "198qSChSMQFuSimdeeY9gK"
+      },
+      "elementId": "item83",
+      "href": "https://everynoise.com/engenremap-latinrock.html"
+    },
+    {
+      "genreName": "mexican pop punk",
+      "positioning": {
+        "top": 5492,
+        "left": 342
+      },
+      "style": {
+        "color": "#cf6b0f",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/15fff8c87d37df07030d80a166987652858e9e1a",
+        "title": "e.g. Diez Veces Yo \"Distancias\"",
+        "trackId": "7ERijR9hA3srvop0osPQCA"
+      },
+      "elementId": "item1474",
+      "href": "https://everynoise.com/engenremap-mexicanpoppunk.html"
+    }
   ]
 }

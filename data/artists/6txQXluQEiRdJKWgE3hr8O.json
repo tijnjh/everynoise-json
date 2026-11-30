@@ -15,9 +15,44 @@
   },
   "elementId": "item2",
   "href": "https://everynoise.com/artistprofile.html?id=6txQXluQEiRdJKWgE3hr8O",
-  "id": "6txQXluQEiRdJKWgE3hr8O",
+  "spotifyId": "6txQXluQEiRdJKWgE3hr8O",
+  "itunesId": 268329501,
   "genres": [
-    "jugendchor",
-    "germanchoir"
+    {
+      "genreName": "jugendchor",
+      "positioning": {
+        "top": 20134,
+        "left": 358
+      },
+      "style": {
+        "color": "#399707",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/dc5f8772189ea11ed6f4f5eaf268383575b57895",
+        "title": "e.g. Kölner Jugendchor St. Stephan \"Carol of the Bells\"",
+        "trackId": "6HQFPItDJGrzKP6NwhlKsb"
+      },
+      "elementId": "item5615",
+      "href": "https://everynoise.com/engenremap-jugendchor.html"
+    },
+    {
+      "genreName": "german choir",
+      "positioning": {
+        "top": 21571,
+        "left": 268
+      },
+      "style": {
+        "color": "#2e981f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/355c4e55fc74527e810fa237de9cf053a70fbe15",
+        "title": "e.g. RIAS Kammerchor \"St. Matthew Passion, BWV 244, Part I: No. 1, \"Kommt, ihr Töchter, helft mir klagen\" (Chorus I & II)\"",
+        "trackId": "7nVJBlD3jmbaq3w6iv6Ygm"
+      },
+      "elementId": "item5672",
+      "href": "https://everynoise.com/engenremap-germanchoir.html"
+    }
   ]
 }

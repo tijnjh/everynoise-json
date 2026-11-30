@@ -15,10 +15,62 @@
   },
   "elementId": "item2",
   "href": "https://everynoise.com/artistprofile.html?id=4FmJD0mpgQ70SNt2EKK8tq",
-  "id": "4FmJD0mpgQ70SNt2EKK8tq",
+  "spotifyId": "4FmJD0mpgQ70SNt2EKK8tq",
+  "itunesId": 418956023,
   "genres": [
-    "antiviralpop",
-    "geekfolk",
-    "irishmetal"
+    {
+      "genreName": "antiviral pop",
+      "positioning": {
+        "top": 6433,
+        "left": 824
+      },
+      "style": {
+        "color": "#ae7d27",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3178c29241ec4f6ec3fc56198bf353323a47f7c5",
+        "title": "e.g. Brad Knauber \"Don't Mine At Night - Minecraft Parody\"",
+        "trackId": "68qjS7DsWSTfxuaKLcPc3j"
+      },
+      "elementId": "item1023",
+      "href": "https://everynoise.com/engenremap-antiviralpop.html"
+    },
+    {
+      "genreName": "geek folk",
+      "positioning": {
+        "top": 13959,
+        "left": 729
+      },
+      "style": {
+        "color": "#739010",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4e44ac9a635e064e23c922e2c2decf4841441558",
+        "title": "e.g. Kathy Mar \"Merlin\"",
+        "trackId": "4ukObiikaYN1zNuLPNzW2w"
+      },
+      "elementId": "item2331",
+      "href": "https://everynoise.com/engenremap-geekfolk.html"
+    },
+    {
+      "genreName": "irish metal",
+      "positioning": {
+        "top": 8334,
+        "left": 156
+      },
+      "style": {
+        "color": "#cf565a",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a656526d15fb6347c2a272910ed242255b52ed7e",
+        "title": "e.g. Ten Ton Slug \"Matriarch of Slime\"",
+        "trackId": "2LaqAG5yaeIADkmzZQLz9b"
+      },
+      "elementId": "item2517",
+      "href": "https://everynoise.com/engenremap-irishmetal.html"
+    }
   ]
 }

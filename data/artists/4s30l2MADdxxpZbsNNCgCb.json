@@ -15,9 +15,44 @@
   },
   "elementId": "item72",
   "href": "https://everynoise.com/artistprofile.html?id=4s30l2MADdxxpZbsNNCgCb",
-  "id": "4s30l2MADdxxpZbsNNCgCb",
+  "spotifyId": "4s30l2MADdxxpZbsNNCgCb",
+  "itunesId": null,
   "genres": [
-    "colombianrock",
-    "colombianindie"
+    {
+      "genreName": "colombian rock",
+      "positioning": {
+        "top": 6493,
+        "left": 692
+      },
+      "style": {
+        "color": "#b67a1c",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/98d2d011aac201f7e430a4bda2a7ee8810658b1b",
+        "title": "e.g. 1280 Almas \"Tu Sonrisa\"",
+        "trackId": "0KBEpTAJPI8U23yP8wSuEo"
+      },
+      "elementId": "item1733",
+      "href": "https://everynoise.com/engenremap-colombianrock.html"
+    },
+    {
+      "genreName": "colombian indie",
+      "positioning": {
+        "top": 7090,
+        "left": 797
+      },
+      "style": {
+        "color": "#988f2e",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/365146733ec0edd3b7ec88d270129bc96cea5f92",
+        "title": "e.g. Las Yumbeñas \"El Tema de Amor Que Esperabas\"",
+        "trackId": "7J4Ax9xslsyY7aw8ku7I6j"
+      },
+      "elementId": "item1813",
+      "href": "https://everynoise.com/engenremap-colombianindie.html"
+    }
   ]
 }

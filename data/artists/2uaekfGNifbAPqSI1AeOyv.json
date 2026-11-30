@@ -15,9 +15,44 @@
   },
   "elementId": "item79",
   "href": "https://everynoise.com/artistprofile.html?id=2uaekfGNifbAPqSI1AeOyv",
-  "id": "2uaekfGNifbAPqSI1AeOyv",
+  "spotifyId": "2uaekfGNifbAPqSI1AeOyv",
+  "itunesId": 287940320,
   "genres": [
-    "psychobilly",
-    "frenchpunk"
+    {
+      "genreName": "psychobilly",
+      "positioning": {
+        "top": 9206,
+        "left": 429
+      },
+      "style": {
+        "color": "#db5324",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c39f248d83d9615d5fdddf783efbe95d38618c48",
+        "title": "e.g. The Quakes \"Paint it black\"",
+        "trackId": "331SBcTVAaP8zeQ7zX1wBw"
+      },
+      "elementId": "item2064",
+      "href": "https://everynoise.com/engenremap-psychobilly.html"
+    },
+    {
+      "genreName": "french punk",
+      "positioning": {
+        "top": 6591,
+        "left": 400
+      },
+      "style": {
+        "color": "#d95b17",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/31b1f996e4676a136ce46b3a8f129aa4bd035734",
+        "title": "e.g. Guerilla Poubelle \"Demain il pleut\"",
+        "trackId": "2h1aovvKPbIupnb8DQLPy6"
+      },
+      "elementId": "item3051",
+      "href": "https://everynoise.com/engenremap-frenchpunk.html"
+    }
   ]
 }

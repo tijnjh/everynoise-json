@@ -15,9 +15,44 @@
   },
   "elementId": "item45",
   "href": "https://everynoise.com/artistprofile.html?id=6L6Gh1qaHyuKJtyWNP99tc",
-  "id": "6L6Gh1qaHyuKJtyWNP99tc",
+  "spotifyId": "6L6Gh1qaHyuKJtyWNP99tc",
+  "itunesId": null,
   "genres": [
-    "darksynth",
-    "synthwavebrasileiro"
+    {
+      "genreName": "darksynth",
+      "positioning": {
+        "top": 2542,
+        "left": 452
+      },
+      "style": {
+        "color": "#c487ad",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/236742fcdd7d3cb6c7c837e59961a1af7863579c",
+        "title": "e.g. Shredder 1984 \"Resistance\"",
+        "trackId": "686Fx44fjUILYqlWtS7hkx"
+      },
+      "elementId": "item1831",
+      "href": "https://everynoise.com/engenremap-darksynth.html"
+    },
+    {
+      "genreName": "synthwave brasileiro",
+      "positioning": {
+        "top": 3653,
+        "left": 549
+      },
+      "style": {
+        "color": "#a0909c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/833a9765627853f61ef2ceb0cb2838f0bbaed756",
+        "title": "e.g. Misanthropix \"Boostergangs\"",
+        "trackId": "0K7u9s0WKPh3gGS5YdtJWd"
+      },
+      "elementId": "item4365",
+      "href": "https://everynoise.com/engenremap-synthwavebrasileiro.html"
+    }
   ]
 }

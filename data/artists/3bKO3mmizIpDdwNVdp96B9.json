@@ -15,10 +15,62 @@
   },
   "elementId": "item20",
   "href": "https://everynoise.com/artistprofile.html?id=3bKO3mmizIpDdwNVdp96B9",
-  "id": "3bKO3mmizIpDdwNVdp96B9",
+  "spotifyId": "3bKO3mmizIpDdwNVdp96B9",
+  "itunesId": 214025803,
   "genres": [
-    "rocknacionalbrasileiro",
-    "poprockbrasileiro",
-    "rockgaucho"
+    {
+      "genreName": "rock nacional brasileiro",
+      "positioning": {
+        "top": 7931,
+        "left": 650
+      },
+      "style": {
+        "color": "#b17b10",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6e94837c8b90a2077f1e1791874e52c1af268e35",
+        "title": "e.g. Uns E Outros \"Carta aos Missionários\"",
+        "trackId": "5RrMvmwiodi2XKjoaV7Edl"
+      },
+      "elementId": "item331",
+      "href": "https://everynoise.com/engenremap-rocknacionalbrasileiro.html"
+    },
+    {
+      "genreName": "pop rock brasileiro",
+      "positioning": {
+        "top": 6208,
+        "left": 563
+      },
+      "style": {
+        "color": "#bb7c08",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6fcf81a240b52de791020c065999914d66c6506b",
+        "title": "e.g. Detonautas Roque Clube \"Quando o sol se for\"",
+        "trackId": "6Sk1mETx99njkPH3MIRTn3"
+      },
+      "elementId": "item521",
+      "href": "https://everynoise.com/engenremap-poprockbrasileiro.html"
+    },
+    {
+      "genreName": "rock gaucho",
+      "positioning": {
+        "top": 8662,
+        "left": 561
+      },
+      "style": {
+        "color": "#b37a12",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c3dc619854c7be89f17cd015e7dd18e0df9352f1",
+        "title": "e.g. Acústicos & Valvulados \"Fim de Tarde Com Você\"",
+        "trackId": "64n3vgI6JuqMv7F2H7kYdX"
+      },
+      "elementId": "item1120",
+      "href": "https://everynoise.com/engenremap-rockgaucho.html"
+    }
   ]
 }

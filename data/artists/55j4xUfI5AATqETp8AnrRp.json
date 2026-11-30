@@ -15,9 +15,44 @@
   },
   "elementId": "item82",
   "href": "https://everynoise.com/artistprofile.html?id=55j4xUfI5AATqETp8AnrRp",
-  "id": "55j4xUfI5AATqETp8AnrRp",
+  "spotifyId": "55j4xUfI5AATqETp8AnrRp",
+  "itunesId": 83250496,
   "genres": [
-    "argentinerock",
-    "blueslatinoamericano"
+    {
+      "genreName": "argentine rock",
+      "positioning": {
+        "top": 9011,
+        "left": 615
+      },
+      "style": {
+        "color": "#aa7d15",
+        "fontSize": "111%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8643135dd3bed8ccc58e7702530d16c5f2e782e5",
+        "title": "e.g. Pappo \"Juntos a la Par\"",
+        "trackId": "1Ig4pCPanhzXl7C86MmBUc"
+      },
+      "elementId": "item130",
+      "href": "https://everynoise.com/engenremap-argentinerock.html"
+    },
+    {
+      "genreName": "blues latinoamericano",
+      "positioning": {
+        "top": 11218,
+        "left": 633
+      },
+      "style": {
+        "color": "#a97d1a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6a1d9363264c507beb44d5ac85a1fbb64d63a425",
+        "title": "e.g. Pappo's Blues \"Ruta 66\"",
+        "trackId": "2X9gEPPboRpGLLRv0Blc6Y"
+      },
+      "elementId": "item3676",
+      "href": "https://everynoise.com/engenremap-blueslatinoamericano.html"
+    }
   ]
 }

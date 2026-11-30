@@ -15,9 +15,44 @@
   },
   "elementId": "item34",
   "href": "https://everynoise.com/artistprofile.html?id=3042u3iyDJ3xtjUOh3oTEn",
-  "id": "3042u3iyDJ3xtjUOh3oTEn",
+  "spotifyId": "3042u3iyDJ3xtjUOh3oTEn",
+  "itunesId": 329385960,
   "genres": [
-    "visor",
-    "swedishprog"
+    {
+      "genreName": "visor",
+      "positioning": {
+        "top": 18995,
+        "left": 862
+      },
+      "style": {
+        "color": "#47990b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9c6528865d69d84880bc46844396567e0ed9bcf6",
+        "title": "e.g. Olle Adolphson \"Det gåtfulla folket\"",
+        "trackId": "2LXIDbMQe5KEvJ0g31vA8C"
+      },
+      "elementId": "item3640",
+      "href": "https://everynoise.com/engenremap-visor.html"
+    },
+    {
+      "genreName": "swedish prog",
+      "positioning": {
+        "top": 14538,
+        "left": 566
+      },
+      "style": {
+        "color": "#808b36",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c20c454c685682f6192e7e885340f5f5c8bb72bc",
+        "title": "e.g. Kebnekajse \"Barkbrödslåten\"",
+        "trackId": "4gEkzCGvWNQkT6sVGqChuu"
+      },
+      "elementId": "item3970",
+      "href": "https://everynoise.com/engenremap-swedishprog.html"
+    }
   ]
 }

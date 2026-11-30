@@ -15,9 +15,44 @@
   },
   "elementId": "item116",
   "href": "https://everynoise.com/artistprofile.html?id=3i5LcJGj2zSY2oxHXu4SMS",
-  "id": "3i5LcJGj2zSY2oxHXu4SMS",
+  "spotifyId": "3i5LcJGj2zSY2oxHXu4SMS",
+  "itunesId": null,
   "genres": [
-    "newcomedy",
-    "blackcomedy"
+    {
+      "genreName": "new comedy",
+      "positioning": {
+        "top": 19638,
+        "left": 1075
+      },
+      "style": {
+        "color": "#994e01",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/50a46d0e59d8cac7b99279f21224409e237ab3bb",
+        "title": "e.g. Mike Sheer \"Gentrification\"",
+        "trackId": "4vOr8RTc4SKoFwaDieD5Je"
+      },
+      "elementId": "item1795",
+      "href": "https://everynoise.com/engenremap-newcomedy.html"
+    },
+    {
+      "genreName": "black comedy",
+      "positioning": {
+        "top": 18878,
+        "left": 1075
+      },
+      "style": {
+        "color": "#9e4807",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/40c715ebf9e82b23fdfe8fdb6f96f1f051199093",
+        "title": "e.g. Michael Colyar \"Cracker Barrel\"",
+        "trackId": "3Sfb1HGIHn8RIKDL7cAqyE"
+      },
+      "elementId": "item3524",
+      "href": "https://everynoise.com/engenremap-blackcomedy.html"
+    }
   ]
 }

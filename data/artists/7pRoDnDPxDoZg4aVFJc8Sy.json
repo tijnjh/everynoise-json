@@ -15,11 +15,80 @@
   },
   "elementId": "item40",
   "href": "https://everynoise.com/artistprofile.html?id=7pRoDnDPxDoZg4aVFJc8Sy",
-  "id": "7pRoDnDPxDoZg4aVFJc8Sy",
+  "spotifyId": "7pRoDnDPxDoZg4aVFJc8Sy",
+  "itunesId": null,
   "genres": [
-    "blaskapelle",
-    "zillertal",
-    "oberkrainer",
-    "slovenianfolk"
+    {
+      "genreName": "blaskapelle",
+      "positioning": {
+        "top": 19696,
+        "left": 777
+      },
+      "style": {
+        "color": "#5b92a8",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3843a640ef0cf7b8a91d25e648a45e9639838d64",
+        "title": "e.g. Robert Payer Und Seine Original Burgenlandkapelle \"In der Weinschenke\"",
+        "trackId": "0dvilfmZdOsWG0wO0tWDxD"
+      },
+      "elementId": "item3070",
+      "href": "https://everynoise.com/engenremap-blaskapelle.html"
+    },
+    {
+      "genreName": "zillertal",
+      "positioning": {
+        "top": 8397,
+        "left": 868
+      },
+      "style": {
+        "color": "#b48523",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0a3d073bc540efba9dab8a94f667a2660954149c",
+        "title": "e.g. Brugger Buam \"I hab an Regenbogen g'sehn\"",
+        "trackId": "2ZDmz5FB8WdIb0Gpnz5h8H"
+      },
+      "elementId": "item3184",
+      "href": "https://everynoise.com/engenremap-zillertal.html"
+    },
+    {
+      "genreName": "oberkrainer",
+      "positioning": {
+        "top": 14007,
+        "left": 959
+      },
+      "style": {
+        "color": "#9b8f4e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5fdaf9a791fddebd2d6d1ece552146a1bc02e283",
+        "title": "e.g. Original Oberkrainer Sextett \"Sascha Polka\"",
+        "trackId": "3inquVv8y779TUxYgSa1FW"
+      },
+      "elementId": "item4205",
+      "href": "https://everynoise.com/engenremap-oberkrainer.html"
+    },
+    {
+      "genreName": "slovenian folk",
+      "positioning": {
+        "top": 13640,
+        "left": 973
+      },
+      "style": {
+        "color": "#8d8e29",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/48a962aa6cfae1e45336213a6947ccc0d3b1a3b9",
+        "title": "e.g. Ansambel bratov Poljansek \"Veselo v Kamnik\"",
+        "trackId": "3KLcpn4B8cL0B3c4vWicZs"
+      },
+      "elementId": "item4895",
+      "href": "https://everynoise.com/engenremap-slovenianfolk.html"
+    }
   ]
 }

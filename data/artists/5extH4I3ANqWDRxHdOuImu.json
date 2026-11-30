@@ -15,9 +15,44 @@
   },
   "elementId": "item102",
   "href": "https://everynoise.com/artistprofile.html?id=5extH4I3ANqWDRxHdOuImu",
-  "id": "5extH4I3ANqWDRxHdOuImu",
+  "spotifyId": "5extH4I3ANqWDRxHdOuImu",
+  "itunesId": null,
   "genres": [
-    "swissindie",
-    "swissalternativerock"
+    {
+      "genreName": "swiss indie",
+      "positioning": {
+        "top": 8224,
+        "left": 703
+      },
+      "style": {
+        "color": "#918d23",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cae16e6b52e35f910ab6b8c14f2d18e1507f34ab",
+        "title": "e.g. Jeans for Jesus \"Wosch no chli blibä\"",
+        "trackId": "2TM3OJa7OdmGOPyDOo4OwW"
+      },
+      "elementId": "item2180",
+      "href": "https://everynoise.com/engenremap-swissindie.html"
+    },
+    {
+      "genreName": "swiss alternative rock",
+      "positioning": {
+        "top": 6677,
+        "left": 458
+      },
+      "style": {
+        "color": "#b67729",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e67f995fa2b3c90e0811e3fa9da4402b5ed07405",
+        "title": "e.g. Velvet Two Stripes \"Boots Walkin' All over You\"",
+        "trackId": "26FT7b8OmWRAQvxV2KSvIM"
+      },
+      "elementId": "item4050",
+      "href": "https://everynoise.com/engenremap-swissalternativerock.html"
+    }
   ]
 }

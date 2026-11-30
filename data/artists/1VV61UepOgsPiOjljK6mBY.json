@@ -15,11 +15,80 @@
   },
   "elementId": "item12",
   "href": "https://everynoise.com/artistprofile.html?id=1VV61UepOgsPiOjljK6mBY",
-  "id": "1VV61UepOgsPiOjljK6mBY",
+  "spotifyId": "1VV61UepOgsPiOjljK6mBY",
+  "itunesId": null,
   "genres": [
-    "latinmetal",
-    "deathgrind",
-    "mexicanmetal",
-    "mexicandeathmetal"
+    {
+      "genreName": "latin metal",
+      "positioning": {
+        "top": 9081,
+        "left": 298
+      },
+      "style": {
+        "color": "#d65b20",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1ccdd1056d95ad460f530a6345dd44e9ea3b6c8f",
+        "title": "e.g. Tren Loco \"Pueblo Motoquero\"",
+        "trackId": "3Qwk2xcvEh6VDp5QiKdmS4"
+      },
+      "elementId": "item1365",
+      "href": "https://everynoise.com/engenremap-latinmetal.html"
+    },
+    {
+      "genreName": "deathgrind",
+      "positioning": {
+        "top": 10746,
+        "left": 136
+      },
+      "style": {
+        "color": "#e83381",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/91125255844f723b39e15aeaf60028430998f7d3",
+        "title": "e.g. Exhumed \"Necromaniac\"",
+        "trackId": "6E3CfnXv6GKVC9rBfGptp6"
+      },
+      "elementId": "item1744",
+      "href": "https://everynoise.com/engenremap-deathgrind.html"
+    },
+    {
+      "genreName": "mexican metal",
+      "positioning": {
+        "top": 8613,
+        "left": 251
+      },
+      "style": {
+        "color": "#dc5342",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/deb3c86c1f72f85a20f5b96b2308183492fcdaea",
+        "title": "e.g. Lethal Creation \"Oídos Sordos\"",
+        "trackId": "2O5p5Q5wxrzTD1MUePdeGL"
+      },
+      "elementId": "item2783",
+      "href": "https://everynoise.com/engenremap-mexicanmetal.html"
+    },
+    {
+      "genreName": "mexican death metal",
+      "positioning": {
+        "top": 11136,
+        "left": 188
+      },
+      "style": {
+        "color": "#e5416a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cae5505950cf2b173e9fc49897c4d67f459a65d2",
+        "title": "e.g. Transmetal \"Killers\"",
+        "trackId": "2IdZSBTHTSDSkAwZw8q4u7"
+      },
+      "elementId": "item4694",
+      "href": "https://everynoise.com/engenremap-mexicandeathmetal.html"
+    }
   ]
 }

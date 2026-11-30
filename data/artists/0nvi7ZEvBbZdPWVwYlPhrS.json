@@ -15,9 +15,44 @@
   },
   "elementId": "item200",
   "href": "https://everynoise.com/artistprofile.html?id=0nvi7ZEvBbZdPWVwYlPhrS",
-  "id": "0nvi7ZEvBbZdPWVwYlPhrS",
+  "spotifyId": "0nvi7ZEvBbZdPWVwYlPhrS",
+  "itunesId": 1606355216,
   "genres": [
-    "otacore",
-    "animelofi"
+    {
+      "genreName": "otacore",
+      "positioning": {
+        "top": 7261,
+        "left": 607
+      },
+      "style": {
+        "color": "#a48251",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/68f4a36446bd960ce5460109650ba4990d4e9dee",
+        "title": "e.g. PegasYs \"Hinterland (Rabbit Hole)\"",
+        "trackId": "1tNeldRcnAZt6oQnXju0qA"
+      },
+      "elementId": "item229",
+      "href": "https://everynoise.com/engenremap-otacore.html"
+    },
+    {
+      "genreName": "anime lo-fi",
+      "positioning": {
+        "top": 12141,
+        "left": 887
+      },
+      "style": {
+        "color": "#4ea3cc",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/95c094f61c43876fdcb7fd70c25722cc01445983",
+        "title": "e.g. Cadred \"Red Swan Lofi\"",
+        "trackId": "5dOeOUJemhbvoprbZgpYFl"
+      },
+      "elementId": "item797",
+      "href": "https://everynoise.com/engenremap-animelofi.html"
+    }
   ]
 }

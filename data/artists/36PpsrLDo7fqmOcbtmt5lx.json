@@ -15,9 +15,44 @@
   },
   "elementId": "item192",
   "href": "https://everynoise.com/artistprofile.html?id=36PpsrLDo7fqmOcbtmt5lx",
-  "id": "36PpsrLDo7fqmOcbtmt5lx",
+  "spotifyId": "36PpsrLDo7fqmOcbtmt5lx",
+  "itunesId": null,
   "genres": [
-    "earlymusicensemble",
-    "italianchoir"
+    {
+      "genreName": "early music ensemble",
+      "positioning": {
+        "top": 21230,
+        "left": 327
+      },
+      "style": {
+        "color": "#21a658",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c0024769625b11ea0fbf8d6684ec8863ecca2646",
+        "title": "e.g. The Rose Consort Of Viols \"Pavan\"",
+        "trackId": "2jaVkgkBqhb6OLH3qi4Qjr"
+      },
+      "elementId": "item2482",
+      "href": "https://everynoise.com/engenremap-earlymusicensemble.html"
+    },
+    {
+      "genreName": "italian choir",
+      "positioning": {
+        "top": 22455,
+        "left": 64
+      },
+      "style": {
+        "color": "#27a649",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/93b308c0dce7cb8ee4ac14eaf874db1cb58e7bee",
+        "title": "e.g. Sistine Chapel Choir \"Missa Papae Marcelli: I. Kyrie\"",
+        "trackId": "7C5egNfLY7qELLhPnQIFtP"
+      },
+      "elementId": "item6269",
+      "href": "https://everynoise.com/engenremap-italianchoir.html"
+    }
   ]
 }

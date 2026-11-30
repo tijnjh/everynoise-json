@@ -15,10 +15,62 @@
   },
   "elementId": "item60",
   "href": "https://everynoise.com/artistprofile.html?id=0u3m5Sy2zsq4Gk0aduH9s7",
-  "id": "0u3m5Sy2zsq4Gk0aduH9s7",
+  "spotifyId": "0u3m5Sy2zsq4Gk0aduH9s7",
+  "itunesId": 886493050,
   "genres": [
-    "cantopop",
-    "hkpop",
-    "hongkongindie"
+    {
+      "genreName": "cantopop",
+      "positioning": {
+        "top": 10425,
+        "left": 615
+      },
+      "style": {
+        "color": "#898e05",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1c9c0d009717ab8de9cf97e92ff0b62cc9e0254c",
+        "title": "e.g. Vincy Chan \"感應\"",
+        "trackId": "5JHcpKOc9zpZTWlpdaZKvo"
+      },
+      "elementId": "item495",
+      "href": "https://everynoise.com/engenremap-cantopop.html"
+    },
+    {
+      "genreName": "hk-pop",
+      "positioning": {
+        "top": 10313,
+        "left": 689
+      },
+      "style": {
+        "color": "#889306",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a700773bbb9a0f13115feefd92a834926d702d5d",
+        "title": "e.g. ONE PROMISE \"明年見 - Duet Version\"",
+        "trackId": "6lWAt25ixwwHs9SnLSQ6zD"
+      },
+      "elementId": "item1148",
+      "href": "https://everynoise.com/engenremap-hkpop.html"
+    },
+    {
+      "genreName": "hong kong indie",
+      "positioning": {
+        "top": 10170,
+        "left": 556
+      },
+      "style": {
+        "color": "#8d8a20",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/654e858d535ede873ecfd194d9b585a9fbad6d4c",
+        "title": "e.g. The Hertz \"末日快車\"",
+        "trackId": "2WTRgaLFAuv8yNJYXV5FYN"
+      },
+      "elementId": "item2372",
+      "href": "https://everynoise.com/engenremap-hongkongindie.html"
+    }
   ]
 }

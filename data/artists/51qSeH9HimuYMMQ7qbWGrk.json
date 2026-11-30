@@ -15,9 +15,44 @@
   },
   "elementId": "item3",
   "href": "https://everynoise.com/artistprofile.html?id=51qSeH9HimuYMMQ7qbWGrk",
-  "id": "51qSeH9HimuYMMQ7qbWGrk",
+  "spotifyId": "51qSeH9HimuYMMQ7qbWGrk",
+  "itunesId": null,
   "genres": [
-    "popambient",
-    "cologneelectronic"
+    {
+      "genreName": "pop ambient",
+      "positioning": {
+        "top": 7161,
+        "left": 724
+      },
+      "style": {
+        "color": "#7598c7",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a0b4287bfacea5cc0a3af4525df2d389b795e82f",
+        "title": "e.g. Triola \"Ag Penthouse\"",
+        "trackId": "0gszaxCVJqaceiOTjfLajg"
+      },
+      "elementId": "item2945",
+      "href": "https://everynoise.com/engenremap-popambient.html"
+    },
+    {
+      "genreName": "cologne electronic",
+      "positioning": {
+        "top": 2481,
+        "left": 1099
+      },
+      "style": {
+        "color": "#9692bd",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8a2204cc2e81fadc2510785dfe93b9b971cfa141",
+        "title": "e.g. The Modernist \"The Price Of Love\"",
+        "trackId": "7bGQ2aD3YLO2iKhBxGcAtI"
+      },
+      "elementId": "item4264",
+      "href": "https://everynoise.com/engenremap-cologneelectronic.html"
+    }
   ]
 }

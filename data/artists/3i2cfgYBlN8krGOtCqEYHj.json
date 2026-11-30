@@ -15,10 +15,62 @@
   },
   "elementId": "item142",
   "href": "https://everynoise.com/artistprofile.html?id=3i2cfgYBlN8krGOtCqEYHj",
-  "id": "3i2cfgYBlN8krGOtCqEYHj",
+  "spotifyId": "3i2cfgYBlN8krGOtCqEYHj",
+  "itunesId": null,
   "genres": [
-    "anime",
-    "jidol",
-    "seiyu"
+    {
+      "genreName": "anime",
+      "positioning": {
+        "top": 5555,
+        "left": 414
+      },
+      "style": {
+        "color": "#b9792d",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/65c332d8b05c373ab3bbee46ceafe2d1a55059da",
+        "title": "e.g. 亜咲花 \"SHINY DAYS\"",
+        "trackId": "3exMduVgbfvLO7FiKgO3tk"
+      },
+      "elementId": "item167",
+      "href": "https://everynoise.com/engenremap-anime.html"
+    },
+    {
+      "genreName": "j-idol",
+      "positioning": {
+        "top": 2525,
+        "left": 466
+      },
+      "style": {
+        "color": "#da702d",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/668f44e1fdf95922631c1d474339d8e8e9b7a55f",
+        "title": "e.g. SKE48 \"パレオはエメラルド\"",
+        "trackId": "3qqcLmcc1UaohHKAL3RY9Q"
+      },
+      "elementId": "item1374",
+      "href": "https://everynoise.com/engenremap-jidol.html"
+    },
+    {
+      "genreName": "seiyu",
+      "positioning": {
+        "top": 3390,
+        "left": 458
+      },
+      "style": {
+        "color": "#d07519",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2aa8e17bb4d46a0d404f89a978d3e8e70a75ca43",
+        "title": "e.g. 大橋彩香 \"Please, please!\"",
+        "trackId": "2Y8X7mYmu8dDK4o5mFaI0G"
+      },
+      "elementId": "item2123",
+      "href": "https://everynoise.com/engenremap-seiyu.html"
+    }
   ]
 }

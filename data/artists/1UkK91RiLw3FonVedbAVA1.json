@@ -15,9 +15,44 @@
   },
   "elementId": "item81",
   "href": "https://everynoise.com/artistprofile.html?id=1UkK91RiLw3FonVedbAVA1",
-  "id": "1UkK91RiLw3FonVedbAVA1",
+  "spotifyId": "1UkK91RiLw3FonVedbAVA1",
+  "itunesId": null,
   "genres": [
-    "trance",
-    "russiantrance"
+    {
+      "genreName": "trance",
+      "positioning": {
+        "top": 2046,
+        "left": 624
+      },
+      "style": {
+        "color": "#d27b78",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f5772c1fee26107803f17f0bade49c83829adebd",
+        "title": "e.g. Solarstone \"Seven Cities - Solarstone's Atlantis Mix\"",
+        "trackId": "1Tz10EYl3RFRItgJU8bJWu"
+      },
+      "elementId": "item295",
+      "href": "https://everynoise.com/engenremap-trance.html"
+    },
+    {
+      "genreName": "russian trance",
+      "positioning": {
+        "top": 1812,
+        "left": 501
+      },
+      "style": {
+        "color": "#dd797c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/266c25d191405481d967c6e5e81b1c8f37061a11",
+        "title": "e.g. Michael Milov \"Pray For Me\"",
+        "trackId": "3gEdX5Dl5qHTRZwy9k5TLM"
+      },
+      "elementId": "item3115",
+      "href": "https://everynoise.com/engenremap-russiantrance.html"
+    }
   ]
 }

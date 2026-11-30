@@ -15,9 +15,44 @@
   },
   "elementId": "item122",
   "href": "https://everynoise.com/artistprofile.html?id=2MpVlqznBG6wuAoCtZbcKM",
-  "id": "2MpVlqznBG6wuAoCtZbcKM",
+  "spotifyId": "2MpVlqznBG6wuAoCtZbcKM",
+  "itunesId": 318313739,
   "genres": [
-    "folkpunk",
-    "deathgrass"
+    {
+      "genreName": "folk punk",
+      "positioning": {
+        "top": 12909,
+        "left": 581
+      },
+      "style": {
+        "color": "#99800d",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/83d2ea614b844c7b93e8fc669876fd6cd9cc4615",
+        "title": "e.g. Mischief Brew \"Coffee, God, And Cigarettes\"",
+        "trackId": "0SQmgir2AkvVKa3snPcn2z"
+      },
+      "elementId": "item1196",
+      "href": "https://everynoise.com/engenremap-folkpunk.html"
+    },
+    {
+      "genreName": "deathgrass",
+      "positioning": {
+        "top": 12500,
+        "left": 549
+      },
+      "style": {
+        "color": "#b66d1c",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8c4b434a3cd991a4513cb449cb2c1320d81472a1",
+        "title": "e.g. Filthy Still \"Everyone's Sinnin' but Me\"",
+        "trackId": "6avorRD8J6bRhI13xfQ4br"
+      },
+      "elementId": "item1847",
+      "href": "https://everynoise.com/engenremap-deathgrass.html"
+    }
   ]
 }

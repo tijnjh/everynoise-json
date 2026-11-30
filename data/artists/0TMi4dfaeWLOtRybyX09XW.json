@@ -15,9 +15,44 @@
   },
   "elementId": "item29",
   "href": "https://everynoise.com/artistprofile.html?id=0TMi4dfaeWLOtRybyX09XW",
-  "id": "0TMi4dfaeWLOtRybyX09XW",
+  "spotifyId": "0TMi4dfaeWLOtRybyX09XW",
+  "itunesId": null,
   "genres": [
-    "nouvellechansonfrancaise",
-    "frenchsynthpop"
+    {
+      "genreName": "nouvelle chanson francaise",
+      "positioning": {
+        "top": 11280,
+        "left": 758
+      },
+      "style": {
+        "color": "#80931e",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8798183e12852f74771390bd9c3a9c505311ab68",
+        "title": "e.g. Jeanne Cherhal \"Brandt Rhapsodie (Bonus)\"",
+        "trackId": "7qu5ioF2pG4H4PRUVXGvSy"
+      },
+      "elementId": "item587",
+      "href": "https://everynoise.com/engenremap-nouvellechansonfrancaise.html"
+    },
+    {
+      "genreName": "french synthpop",
+      "positioning": {
+        "top": 5319,
+        "left": 607
+      },
+      "style": {
+        "color": "#9f8d48",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/efedfba82d81ac898dddc76777397e19bab37b60",
+        "title": "e.g. Flavien Berger \"La fête noire\"",
+        "trackId": "0zHTtxEVQhE643OzB3XI1U"
+      },
+      "elementId": "item762",
+      "href": "https://everynoise.com/engenremap-frenchsynthpop.html"
+    }
   ]
 }

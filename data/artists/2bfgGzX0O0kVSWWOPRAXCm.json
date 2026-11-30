@@ -15,9 +15,44 @@
   },
   "elementId": "item43",
   "href": "https://everynoise.com/artistprofile.html?id=2bfgGzX0O0kVSWWOPRAXCm",
-  "id": "2bfgGzX0O0kVSWWOPRAXCm",
+  "spotifyId": "2bfgGzX0O0kVSWWOPRAXCm",
+  "itunesId": 1062974917,
   "genres": [
-    "musicbox",
-    "musicaperbambini"
+    {
+      "genreName": "music box",
+      "positioning": {
+        "top": 15194,
+        "left": 973
+      },
+      "style": {
+        "color": "#36b7a9",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/45caef1edde96041a36b1be68d756e22cc8ebb81",
+        "title": "e.g. Irving Simon \"Cloud Castles\"",
+        "trackId": "6Fq1ceTEqN9eMDq7QNPMld"
+      },
+      "elementId": "item1634",
+      "href": "https://everynoise.com/engenremap-musicbox.html"
+    },
+    {
+      "genreName": "musica per bambini",
+      "positioning": {
+        "top": 8248,
+        "left": 931
+      },
+      "style": {
+        "color": "#8f8d26",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c00b5aa7f4658726e14e40de7aeadead60ffcbfb",
+        "title": "e.g. Babies Singers \"Bia la sfida della magia\"",
+        "trackId": "1bzeVbbT35OrTs4RkN5987"
+      },
+      "elementId": "item1820",
+      "href": "https://everynoise.com/engenremap-musicaperbambini.html"
+    }
   ]
 }

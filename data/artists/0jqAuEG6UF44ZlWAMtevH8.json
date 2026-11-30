@@ -15,9 +15,44 @@
   },
   "elementId": "item151",
   "href": "https://everynoise.com/artistprofile.html?id=0jqAuEG6UF44ZlWAMtevH8",
-  "id": "0jqAuEG6UF44ZlWAMtevH8",
+  "spotifyId": "0jqAuEG6UF44ZlWAMtevH8",
+  "itunesId": null,
   "genres": [
-    "chillhop",
-    "nerdcore"
+    {
+      "genreName": "chillhop",
+      "positioning": {
+        "top": 10969,
+        "left": 1060
+      },
+      "style": {
+        "color": "#769098",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e45bc3a30a3664f22b8b11c9d9957e216d0284c5",
+        "title": "e.g. FloFilz \"Inside Out\"",
+        "trackId": "6ZwlLE1Z7PKjx80do9HwCP"
+      },
+      "elementId": "item554",
+      "href": "https://everynoise.com/engenremap-chillhop.html"
+    },
+    {
+      "genreName": "nerdcore",
+      "positioning": {
+        "top": 6575,
+        "left": 1011
+      },
+      "style": {
+        "color": "#b3791c",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f9322c274cf0b68287bc42a3b9f24897b4c30e2b",
+        "title": "e.g. Beefy \"Game Store Girl\"",
+        "trackId": "3ESfTgqBuA8rUR1APQ97Zh"
+      },
+      "elementId": "item2655",
+      "href": "https://everynoise.com/engenremap-nerdcore.html"
+    }
   ]
 }

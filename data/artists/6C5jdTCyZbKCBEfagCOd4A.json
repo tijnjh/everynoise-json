@@ -15,9 +15,44 @@
   },
   "elementId": "item87",
   "href": "https://everynoise.com/artistprofile.html?id=6C5jdTCyZbKCBEfagCOd4A",
-  "id": "6C5jdTCyZbKCBEfagCOd4A",
+  "spotifyId": "6C5jdTCyZbKCBEfagCOd4A",
+  "itunesId": null,
   "genres": [
-    "austropop",
-    "neuevolksmusik"
+    {
+      "genreName": "austropop",
+      "positioning": {
+        "top": 11329,
+        "left": 832
+      },
+      "style": {
+        "color": "#91820b",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f69633c5fd69140d8d6a7b6407e25b30390a69f9",
+        "title": "e.g. Ostbahn-Kurti & Die Chefpartie \"Feuer\"",
+        "trackId": "0N6s9EmhiZv7mCOqyIUp4s"
+      },
+      "elementId": "item1053",
+      "href": "https://everynoise.com/engenremap-austropop.html"
+    },
+    {
+      "genreName": "neue volksmusik",
+      "positioning": {
+        "top": 12042,
+        "left": 905
+      },
+      "style": {
+        "color": "#88881c",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/dcb938c909de4cea828ddddc3a34ee77241f11d0",
+        "title": "e.g. Hubert von Goisern \"Brenna tuats guat\"",
+        "trackId": "6Xf5mUhAthMuUunKV3OCjc"
+      },
+      "elementId": "item2500",
+      "href": "https://everynoise.com/engenremap-neuevolksmusik.html"
+    }
   ]
 }

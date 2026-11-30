@@ -15,9 +15,44 @@
   },
   "elementId": "item70",
   "href": "https://everynoise.com/artistprofile.html?id=2uKa2aof6d27OnI3uF1xeo",
-  "id": "2uKa2aof6d27OnI3uF1xeo",
+  "spotifyId": "2uKa2aof6d27OnI3uF1xeo",
+  "itunesId": 42569013,
   "genres": [
-    "swissrock",
-    "bernindie"
+    {
+      "genreName": "swiss rock",
+      "positioning": {
+        "top": 8273,
+        "left": 547
+      },
+      "style": {
+        "color": "#a1831e",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3f09362f81a53e5c0e9caf21af54ce73a3fda2db",
+        "title": "e.g. Züri West \"I schänke dr mis Härz\"",
+        "trackId": "16yQMAq01OKNB5oiEFajio"
+      },
+      "elementId": "item2370",
+      "href": "https://everynoise.com/engenremap-swissrock.html"
+    },
+    {
+      "genreName": "bern indie",
+      "positioning": {
+        "top": 8424,
+        "left": 703
+      },
+      "style": {
+        "color": "#978641",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/47e0485cb84433fdbfbc2de1d5c088082d275512",
+        "title": "e.g. Trummer \"Chunnt scho guet\"",
+        "trackId": "3QI79sRgBA7urgIrCRvzMk"
+      },
+      "elementId": "item5386",
+      "href": "https://everynoise.com/engenremap-bernindie.html"
+    }
   ]
 }

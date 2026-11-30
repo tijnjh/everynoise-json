@@ -15,9 +15,44 @@
   },
   "elementId": "item19",
   "href": "https://everynoise.com/artistprofile.html?id=2zZ8py1CLFzH10bc2unTpn",
-  "id": "2zZ8py1CLFzH10bc2unTpn",
+  "spotifyId": "2zZ8py1CLFzH10bc2unTpn",
+  "itunesId": null,
   "genres": [
-    "indiequebecois",
-    "auteurcompositeurinterpretequebecois"
+    {
+      "genreName": "indie quebecois",
+      "positioning": {
+        "top": 11381,
+        "left": 593
+      },
+      "style": {
+        "color": "#858f26",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/14088ae72905a6910814ede2f9c36ccfb6574d7c",
+        "title": "e.g. Philippe B \"Explosion\"",
+        "trackId": "0JKO9jlTWf5yzIMSyiS78i"
+      },
+      "elementId": "item994",
+      "href": "https://everynoise.com/engenremap-indiequebecois.html"
+    },
+    {
+      "genreName": "auteur-compositeur-interprete quebecois",
+      "positioning": {
+        "top": 14971,
+        "left": 729
+      },
+      "style": {
+        "color": "#70930f",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3be61150517df9cc879c86883764090564a2db36",
+        "title": "e.g. Luc De Larochellière \"Si fragile\"",
+        "trackId": "1LTXnatIwSDf8mfhOOwpF0"
+      },
+      "elementId": "item2583",
+      "href": "https://everynoise.com/engenremap-auteurcompositeurinterpretequebecois.html"
+    }
   ]
 }

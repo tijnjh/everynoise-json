@@ -15,9 +15,44 @@
   },
   "elementId": "item9",
   "href": "https://everynoise.com/artistprofile.html?id=6HBVTGmPHytchERPb8YGPr",
-  "id": "6HBVTGmPHytchERPb8YGPr",
+  "spotifyId": "6HBVTGmPHytchERPb8YGPr",
+  "itunesId": 694912655,
   "genres": [
-    "jazzmexicano",
-    "jazzdoublebass"
+    {
+      "genreName": "jazz mexicano",
+      "positioning": {
+        "top": 15110,
+        "left": 788
+      },
+      "style": {
+        "color": "#729164",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4ad214b14ac1df935a254c4bc15f755facc41d60",
+        "title": "e.g. Iraida Noriega \"La Puerta\"",
+        "trackId": "43ZmGAx61ddujbcz63hAVm"
+      },
+      "elementId": "item2981",
+      "href": "https://everynoise.com/engenremap-jazzmexicano.html"
+    },
+    {
+      "genreName": "jazz double bass",
+      "positioning": {
+        "top": 18686,
+        "left": 795
+      },
+      "style": {
+        "color": "#4d9474",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3e9b95a5dc21a8cb3ccb12c1b73b945348e5520f",
+        "title": "e.g. Dave Holland \"Another Land\"",
+        "trackId": "4hXCLt55j8I2NGm9nhhglr"
+      },
+      "elementId": "item3215",
+      "href": "https://everynoise.com/engenremap-jazzdoublebass.html"
+    }
   ]
 }

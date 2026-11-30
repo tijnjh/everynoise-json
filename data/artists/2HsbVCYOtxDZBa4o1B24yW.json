@@ -15,10 +15,62 @@
   },
   "elementId": "item47",
   "href": "https://everynoise.com/artistprofile.html?id=2HsbVCYOtxDZBa4o1B24yW",
-  "id": "2HsbVCYOtxDZBa4o1B24yW",
+  "spotifyId": "2HsbVCYOtxDZBa4o1B24yW",
+  "itunesId": 416093604,
   "genres": [
-    "protometal",
-    "japanesepsychedelic",
-    "psychedelicbluesrock"
+    {
+      "genreName": "proto-metal",
+      "positioning": {
+        "top": 11844,
+        "left": 410
+      },
+      "style": {
+        "color": "#b06a37",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c65a8dcb6aa4a0e392553daedb54728e84495db6",
+        "title": "e.g. Josefus \"Crazy Man\"",
+        "trackId": "0tkmvYPlP8g50El1lKO3N2"
+      },
+      "elementId": "item1107",
+      "href": "https://everynoise.com/engenremap-protometal.html"
+    },
+    {
+      "genreName": "japanese psychedelic",
+      "positioning": {
+        "top": 13898,
+        "left": 378
+      },
+      "style": {
+        "color": "#98767f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9305b116c688673de6eea7d2c051d1b7a37c08aa",
+        "title": "e.g. Les Rallizes Dénudés \"White Awakening\"",
+        "trackId": "3YYEXhRV0bi1ic3QvanBPt"
+      },
+      "elementId": "item3898",
+      "href": "https://everynoise.com/engenremap-japanesepsychedelic.html"
+    },
+    {
+      "genreName": "psychedelic blues-rock",
+      "positioning": {
+        "top": 12832,
+        "left": 490
+      },
+      "style": {
+        "color": "#a97432",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ec6b3f214bf93771a79ec70ffc13e39d3e3990af",
+        "title": "e.g. Ancient Grease \"Mother Grease The Cat\"",
+        "trackId": "1UPfRJpEOCWUjq19OoCpdD"
+      },
+      "elementId": "item4378",
+      "href": "https://everynoise.com/engenremap-psychedelicbluesrock.html"
+    }
   ]
 }

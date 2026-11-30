@@ -15,9 +15,44 @@
   },
   "elementId": "item115",
   "href": "https://everynoise.com/artistprofile.html?id=5BHGIdYuoOW01ip5QZLIKP",
-  "id": "5BHGIdYuoOW01ip5QZLIKP",
+  "spotifyId": "5BHGIdYuoOW01ip5QZLIKP",
+  "itunesId": null,
   "genres": [
-    "fado",
-    "folcloreportugues"
+    {
+      "genreName": "fado",
+      "positioning": {
+        "top": 17797,
+        "left": 726
+      },
+      "style": {
+        "color": "#589e13",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/908d5103de6e77db69c17c0c6112002a1d724fed",
+        "title": "e.g. Maria Da Fé \"Divino Fado\"",
+        "trackId": "5WNZmij2ac5Z6YQu8blvC5"
+      },
+      "elementId": "item1799",
+      "href": "https://everynoise.com/engenremap-fado.html"
+    },
+    {
+      "genreName": "folclore portugues",
+      "positioning": {
+        "top": 12761,
+        "left": 781
+      },
+      "style": {
+        "color": "#838e13",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ff8ec46b82b28824f305d9cdc8b1eb85e9f628d4",
+        "title": "e.g. Rancho Folclórico Divino Salvador de Delães \"Malhão da Nossa Terra\"",
+        "trackId": "4CWR2ArjoLSJj5RiEdLghV"
+      },
+      "elementId": "item5460",
+      "href": "https://everynoise.com/engenremap-folcloreportugues.html"
+    }
   ]
 }

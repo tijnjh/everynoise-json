@@ -15,12 +15,98 @@
   },
   "elementId": "item43",
   "href": "https://everynoise.com/artistprofile.html?id=3VdjlG06JkVAnZ19TR7ZHZ",
-  "id": "3VdjlG06JkVAnZ19TR7ZHZ",
+  "spotifyId": "3VdjlG06JkVAnZ19TR7ZHZ",
+  "itunesId": 23878881,
   "genres": [
-    "instrumentalrock",
-    "postrock",
-    "instrumentalpostrock",
-    "dronemetal",
-    "darkjazz"
+    {
+      "genreName": "instrumental rock",
+      "positioning": {
+        "top": 11343,
+        "left": 404
+      },
+      "style": {
+        "color": "#ae7085",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/76e8776be2f4c4f3352fa7bb091b25271746aa04",
+        "title": "e.g. Tony MacAlpine \"Chrome Castles\"",
+        "trackId": "38DzeSvpFtWlBVleELTTKp"
+      },
+      "elementId": "item1002",
+      "href": "https://everynoise.com/engenremap-instrumentalrock.html"
+    },
+    {
+      "genreName": "post-rock",
+      "positioning": {
+        "top": 11835,
+        "left": 234
+      },
+      "style": {
+        "color": "#8187b2",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0b8207f7a56ed3fd491176b96a0789555d00a987",
+        "title": "e.g. MONO \"Silent Flight, Sleeping Dawn\"",
+        "trackId": "2wjKSNOc132gQx8wcHl0kI"
+      },
+      "elementId": "item1454",
+      "href": "https://everynoise.com/engenremap-postrock.html"
+    },
+    {
+      "genreName": "instrumental post-rock",
+      "positioning": {
+        "top": 11161,
+        "left": 225
+      },
+      "style": {
+        "color": "#8291c7",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/32cc74becb4ff69d013d77570f1ede592ebc771b",
+        "title": "e.g. Collapse Under The Empire \"Captured Moments\"",
+        "trackId": "4ckmG9O7QH2qNA67QbDzjk"
+      },
+      "elementId": "item1674",
+      "href": "https://everynoise.com/engenremap-instrumentalpostrock.html"
+    },
+    {
+      "genreName": "drone metal",
+      "positioning": {
+        "top": 11661,
+        "left": 120
+      },
+      "style": {
+        "color": "#a66bad",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a0e2a665b11c5fe106842c9e784a4f018d0e0dc4",
+        "title": "e.g. Earth \"Omens And Portents 1: The Driver\"",
+        "trackId": "6XGLiFTNkatlSjGimT0tGU"
+      },
+      "elementId": "item2292",
+      "href": "https://everynoise.com/engenremap-dronemetal.html"
+    },
+    {
+      "genreName": "dark jazz",
+      "positioning": {
+        "top": 13947,
+        "left": 370
+      },
+      "style": {
+        "color": "#5f94a8",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8e5794d7e8dc4b9cba3b649d4de803a364cb98f2",
+        "title": "e.g. The Dale Cooper Quartet \"Aucun Cave\"",
+        "trackId": "7GVcObmcdQiTFWfTvqovhN"
+      },
+      "elementId": "item3165",
+      "href": "https://everynoise.com/engenremap-darkjazz.html"
+    }
   ]
 }

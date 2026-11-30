@@ -15,9 +15,44 @@
   },
   "elementId": "item25",
   "href": "https://everynoise.com/artistprofile.html?id=1AJTOpZU3peSGGx7SivbCc",
-  "id": "1AJTOpZU3peSGGx7SivbCc",
+  "spotifyId": "1AJTOpZU3peSGGx7SivbCc",
+  "itunesId": null,
   "genres": [
-    "rockchapin",
-    "guatemalanmetal"
+    {
+      "genreName": "rock chapin",
+      "positioning": {
+        "top": 7323,
+        "left": 535
+      },
+      "style": {
+        "color": "#b07d18",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f2bc8e555b75d695ab2183d78cce62c7d243d54f",
+        "title": "e.g. Fabulas Aticas \"Sin Tocarte\"",
+        "trackId": "6Dq0vDQM4f7zUOlEaYwXOE"
+      },
+      "elementId": "item3059",
+      "href": "https://everynoise.com/engenremap-rockchapin.html"
+    },
+    {
+      "genreName": "guatemalan metal",
+      "positioning": {
+        "top": 9611,
+        "left": 232
+      },
+      "style": {
+        "color": "#cc5c4b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/542c3e5f114ed55abd7026f25c5c79d49811f26a",
+        "title": "e.g. The Maximones \"Tambores de Guerra\"",
+        "trackId": "1Mx3rGJGtr4tgMfUn1NmLK"
+      },
+      "elementId": "item5526",
+      "href": "https://everynoise.com/engenremap-guatemalanmetal.html"
+    }
   ]
 }

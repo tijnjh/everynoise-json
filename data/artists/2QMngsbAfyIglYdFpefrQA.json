@@ -15,9 +15,44 @@
   },
   "elementId": "item84",
   "href": "https://everynoise.com/artistprofile.html?id=2QMngsbAfyIglYdFpefrQA",
-  "id": "2QMngsbAfyIglYdFpefrQA",
+  "spotifyId": "2QMngsbAfyIglYdFpefrQA",
+  "itunesId": null,
   "genres": [
-    "groovemetal",
-    "thrashgroovemetal"
+    {
+      "genreName": "groove metal",
+      "positioning": {
+        "top": 8552,
+        "left": 242
+      },
+      "style": {
+        "color": "#e6473b",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0caff60ca782cce034748c592e4823915d03f96c",
+        "title": "e.g. Cavalera Conspiracy \"Inflikted\"",
+        "trackId": "3bSnE01X7tezLVR8ppZjvB"
+      },
+      "elementId": "item374",
+      "href": "https://everynoise.com/engenremap-groovemetal.html"
+    },
+    {
+      "genreName": "thrash-groove metal",
+      "positioning": {
+        "top": 5051,
+        "left": 270
+      },
+      "style": {
+        "color": "#e54e2d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7d44b661d46dee287160bcc0c19c1f64f2e4b990",
+        "title": "e.g. Tenside \"Cannibals (They Don't Care) - Zardonic Remix\"",
+        "trackId": "2rde0CoQep8VEYrDlGAwKX"
+      },
+      "elementId": "item5756",
+      "href": "https://everynoise.com/engenremap-thrashgroovemetal.html"
+    }
   ]
 }

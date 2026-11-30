@@ -15,9 +15,44 @@
   },
   "elementId": "item166",
   "href": "https://everynoise.com/artistprofile.html?id=4lWGfxuk3gXKG0v4fI4mqi",
-  "id": "4lWGfxuk3gXKG0v4fI4mqi",
+  "spotifyId": "4lWGfxuk3gXKG0v4fI4mqi",
+  "itunesId": null,
   "genres": [
-    "lofisleep",
-    "chillbeats"
+    {
+      "genreName": "lo-fi sleep",
+      "positioning": {
+        "top": 14333,
+        "left": 832
+      },
+      "style": {
+        "color": "#3ca8ce",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/dafca1cd37e43986df9034acde77edda9224e701",
+        "title": "e.g. Eamon Lee \"I'm a mess\"",
+        "trackId": "7fPXTTjuwm171IHGEPIzH8"
+      },
+      "elementId": "item802",
+      "href": "https://everynoise.com/engenremap-lofisleep.html"
+    },
+    {
+      "genreName": "chill beats",
+      "positioning": {
+        "top": 4248,
+        "left": 979
+      },
+      "style": {
+        "color": "#85a2ba",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ab428552c1cbe397aee3b3c6a1cc649856efaf35",
+        "title": "e.g. Chill Cole \"Himalayas\"",
+        "trackId": "5wMKNBeln1ZRrUlSKJ8U2i"
+      },
+      "elementId": "item2156",
+      "href": "https://everynoise.com/engenremap-chillbeats.html"
+    }
   ]
 }

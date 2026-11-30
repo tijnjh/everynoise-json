@@ -15,9 +15,44 @@
   },
   "elementId": "item64",
   "href": "https://everynoise.com/artistprofile.html?id=1TVta41xrglUQxVheaXZJx",
-  "id": "1TVta41xrglUQxVheaXZJx",
+  "spotifyId": "1TVta41xrglUQxVheaXZJx",
+  "itunesId": null,
   "genres": [
-    "raplatina",
-    "argentinetelepop"
+    {
+      "genreName": "rap latina",
+      "positioning": {
+        "top": 5401,
+        "left": 1148
+      },
+      "style": {
+        "color": "#ad8f06",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b58e83d7ff00c1f727481d953d9edc5ae0e7ab56",
+        "title": "e.g. Sara Hebe \"Tuve que quemar\"",
+        "trackId": "0FT8y5P1ju2dsFMaM3XtMd"
+      },
+      "elementId": "item336",
+      "href": "https://everynoise.com/engenremap-raplatina.html"
+    },
+    {
+      "genreName": "argentine telepop",
+      "positioning": {
+        "top": 6605,
+        "left": 718
+      },
+      "style": {
+        "color": "#a58d06",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ab6432d07ffad31424850c48ddc751ff04fe4085",
+        "title": "e.g. Benjamín Amadeo \"Volaré\"",
+        "trackId": "34mvkVskpYxe7CfkEs3XCY"
+      },
+      "elementId": "item855",
+      "href": "https://everynoise.com/engenremap-argentinetelepop.html"
+    }
   ]
 }

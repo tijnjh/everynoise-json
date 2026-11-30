@@ -15,9 +15,44 @@
   },
   "elementId": "item80",
   "href": "https://everynoise.com/artistprofile.html?id=2BCYfI0XuvghQM3PZZleyE",
-  "id": "2BCYfI0XuvghQM3PZZleyE",
+  "spotifyId": "2BCYfI0XuvghQM3PZZleyE",
+  "itunesId": 30746841,
   "genres": [
-    "southernsoulblues",
-    "gamecore"
+    {
+      "genreName": "southern soul blues",
+      "positioning": {
+        "top": 5138,
+        "left": 1045
+      },
+      "style": {
+        "color": "#988b0a",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0ce46fa37845dfff459fa1703aa0b1d8beef0253",
+        "title": "e.g. Stan Mosley \"Stomp\"",
+        "trackId": "5sraRdhps6BIkOFFVaBpGS"
+      },
+      "elementId": "item2638",
+      "href": "https://everynoise.com/engenremap-southernsoulblues.html"
+    },
+    {
+      "genreName": "gamecore",
+      "positioning": {
+        "top": 4746,
+        "left": 734
+      },
+      "style": {
+        "color": "#a68b97",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a53583c52a6de100635449515deacefc34b0a453",
+        "title": "e.g. Joshua Morse \"Shop FUNKY Flights\"",
+        "trackId": "190WVA0VoDoVVmavzcEJXd"
+      },
+      "elementId": "item4120",
+      "href": "https://everynoise.com/engenremap-gamecore.html"
+    }
   ]
 }

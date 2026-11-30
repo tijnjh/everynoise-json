@@ -15,9 +15,44 @@
   },
   "elementId": "item20",
   "href": "https://everynoise.com/artistprofile.html?id=4jq4Xdd8m4ES1wMaHNgKIH",
-  "id": "4jq4Xdd8m4ES1wMaHNgKIH",
+  "spotifyId": "4jq4Xdd8m4ES1wMaHNgKIH",
+  "itunesId": 473841132,
   "genres": [
-    "huayno",
-    "huaynopopular"
+    {
+      "genreName": "huayno",
+      "positioning": {
+        "top": 14687,
+        "left": 941
+      },
+      "style": {
+        "color": "#9e8e10",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/53a8f7008e67842b7aa259d74026da4bc3d38b7d",
+        "title": "e.g. Amanda Portales \"Diccionario\"",
+        "trackId": "5bFWY0XlT1Vqe4YnAsd4rP"
+      },
+      "elementId": "item2230",
+      "href": "https://everynoise.com/engenremap-huayno.html"
+    },
+    {
+      "genreName": "huayno popular",
+      "positioning": {
+        "top": 13287,
+        "left": 911
+      },
+      "style": {
+        "color": "#bd8d04",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c3ac1d1fa1aa2394b377e5e36bfb27a4b2ac34bc",
+        "title": "e.g. Los Pukas Del Perú \"Agua del Olvido\"",
+        "trackId": "4KgJgPeNyJhEU888Nw9Qtp"
+      },
+      "elementId": "item2856",
+      "href": "https://everynoise.com/engenremap-huaynopopular.html"
+    }
   ]
 }

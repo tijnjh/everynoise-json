@@ -15,9 +15,44 @@
   },
   "elementId": "item83",
   "href": "https://everynoise.com/artistprofile.html?id=0lGHTzI7DtmSGJq85VGjuH",
-  "id": "0lGHTzI7DtmSGJq85VGjuH",
+  "spotifyId": "0lGHTzI7DtmSGJq85VGjuH",
+  "itunesId": null,
   "genres": [
-    "healinghz",
-    "asmr"
+    {
+      "genreName": "healing hz",
+      "positioning": {
+        "top": 19499,
+        "left": 108
+      },
+      "style": {
+        "color": "#3398d9",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b1b672ca784a6e9de63117c4fc733a4fa86d5403",
+        "title": "e.g. Chaccara \"Naname 528 Hz\"",
+        "trackId": "2maqfMMJ5PBFwolrqMwmK7"
+      },
+      "elementId": "item334",
+      "href": "https://everynoise.com/engenremap-healinghz.html"
+    },
+    {
+      "genreName": "asmr",
+      "positioning": {
+        "top": 15546,
+        "left": 443
+      },
+      "style": {
+        "color": "#79009a",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7192d131a1692eda01c9f78edc936173e050a8c2",
+        "title": "e.g. Alexa ASMR \"Intense Crinkle Sounds for Sleep\"",
+        "trackId": "47kEl0e0BGd3Y1afqIPWIM"
+      },
+      "elementId": "item817",
+      "href": "https://everynoise.com/engenremap-asmr.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item111",
   "href": "https://everynoise.com/artistprofile.html?id=5bmZknkoIF6iJRvKRsMN7B",
-  "id": "5bmZknkoIF6iJRvKRsMN7B",
+  "spotifyId": "5bmZknkoIF6iJRvKRsMN7B",
+  "itunesId": 193508408,
   "genres": [
-    "classiccitypop",
-    "bemani"
+    {
+      "genreName": "classic city pop",
+      "positioning": {
+        "top": 7956,
+        "left": 734
+      },
+      "style": {
+        "color": "#9f8418",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f7292a164a3bf9d63efc5367d30c84dacb70137d",
+        "title": "e.g. Yu Hayami \"夏色のナンシー\"",
+        "trackId": "2sBR4bPZoFmvZzpz1O8NlJ"
+      },
+      "elementId": "item1132",
+      "href": "https://everynoise.com/engenremap-classiccitypop.html"
+    },
+    {
+      "genreName": "bemani",
+      "positioning": {
+        "top": 18673,
+        "left": 71
+      },
+      "style": {
+        "color": "#28a1d1",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5d64bfee123c3c811d4dc2f69d855ebdf9e53a10",
+        "title": "e.g. DJ YOSHITAKA \"Flower - Orchestra Arr.\"",
+        "trackId": "2CYzjeZDr6cIBNpsHUPfUk"
+      },
+      "elementId": "item3760",
+      "href": "https://everynoise.com/engenremap-bemani.html"
+    }
   ]
 }

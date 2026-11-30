@@ -15,9 +15,44 @@
   },
   "elementId": "item11",
   "href": "https://everynoise.com/artistprofile.html?id=3YjDpwwHUnDUtOCripMmYa",
-  "id": "3YjDpwwHUnDUtOCripMmYa",
+  "spotifyId": "3YjDpwwHUnDUtOCripMmYa",
+  "itunesId": 1329060500,
   "genres": [
-    "greekcontemporaryclassical",
-    "wandelweiser"
+    {
+      "genreName": "greek contemporary classical",
+      "positioning": {
+        "top": 18581,
+        "left": 490
+      },
+      "style": {
+        "color": "#4b9972",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/687e3f20d7cb81fda00b6eca94c1e033e8f50a9e",
+        "title": "e.g. Eleni Karaindrou \"The Weeping Meadow\"",
+        "trackId": "4HzD8n7PyUr8gkGRj59hGv"
+      },
+      "elementId": "item3776",
+      "href": "https://everynoise.com/engenremap-greekcontemporaryclassical.html"
+    },
+    {
+      "genreName": "wandelweiser",
+      "positioning": {
+        "top": 20355,
+        "left": 317
+      },
+      "style": {
+        "color": "#0e9d8e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/db18caed4e9bd34c711dba5d83471d97af3987a7",
+        "title": "e.g. Jürg Frey \"Extended Circular Music No. 1\"",
+        "trackId": "3ihd0xJwz5Tatd8z7RVyKS"
+      },
+      "elementId": "item6264",
+      "href": "https://everynoise.com/engenremap-wandelweiser.html"
+    }
   ]
 }

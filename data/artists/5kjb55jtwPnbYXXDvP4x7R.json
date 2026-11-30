@@ -15,9 +15,44 @@
   },
   "elementId": "item4",
   "href": "https://everynoise.com/artistprofile.html?id=5kjb55jtwPnbYXXDvP4x7R",
-  "id": "5kjb55jtwPnbYXXDvP4x7R",
+  "spotifyId": "5kjb55jtwPnbYXXDvP4x7R",
+  "itunesId": 16440139,
   "genres": [
-    "frenchsoundtrack",
-    "bajki"
+    {
+      "genreName": "french soundtrack",
+      "positioning": {
+        "top": 17534,
+        "left": 350
+      },
+      "style": {
+        "color": "#3e9fa9",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/29c571db42bf56de28ddb468959b2d543bd6d64d",
+        "title": "e.g. Philippe Sarde \"Les Choses De La Vie\"",
+        "trackId": "4YvI6J1WvQWIJccExRQRFr"
+      },
+      "elementId": "item1130",
+      "href": "https://everynoise.com/engenremap-frenchsoundtrack.html"
+    },
+    {
+      "genreName": "bajki",
+      "positioning": {
+        "top": 17341,
+        "left": 797
+      },
+      "style": {
+        "color": "#44894b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3f5634656513acdf59db833c51a89278bccdf2e6",
+        "title": "e.g. Malgorzata Marciniak \"O Mrówkojadzie Ktory Zadawal Za Duzo Pytan\"",
+        "trackId": "7cdACuDSOxhWD0yryo6PQa"
+      },
+      "elementId": "item2917",
+      "href": "https://everynoise.com/engenremap-bajki.html"
+    }
   ]
 }

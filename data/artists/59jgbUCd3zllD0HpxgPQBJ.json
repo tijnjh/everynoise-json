@@ -15,9 +15,44 @@
   },
   "elementId": "item87",
   "href": "https://everynoise.com/artistprofile.html?id=59jgbUCd3zllD0HpxgPQBJ",
-  "id": "59jgbUCd3zllD0HpxgPQBJ",
+  "spotifyId": "59jgbUCd3zllD0HpxgPQBJ",
+  "itunesId": null,
   "genres": [
-    "laindie",
-    "dancepunk"
+    {
+      "genreName": "la indie",
+      "positioning": {
+        "top": 7149,
+        "left": 492
+      },
+      "style": {
+        "color": "#a8812d",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6082516f3c05520cc2cf8cecd17e4ce8667c459e",
+        "title": "e.g. GROUPLOVE \"Tongue Tied\"",
+        "trackId": "0GO8y8jQk1PkHzS31d699N"
+      },
+      "elementId": "item343",
+      "href": "https://everynoise.com/engenremap-laindie.html"
+    },
+    {
+      "genreName": "dance-punk",
+      "positioning": {
+        "top": 3565,
+        "left": 639
+      },
+      "style": {
+        "color": "#c17640",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/704b4ddb7afe9346a76723d741b75d5fb41ae10a",
+        "title": "e.g. The Rapture \"Echoes\"",
+        "trackId": "7wg5h9uqPvRngy5WUQKlAs"
+      },
+      "elementId": "item631",
+      "href": "https://everynoise.com/engenremap-dancepunk.html"
+    }
   ]
 }

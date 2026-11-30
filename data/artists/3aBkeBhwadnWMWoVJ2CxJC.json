@@ -15,10 +15,62 @@
   },
   "elementId": "item97",
   "href": "https://everynoise.com/artistprofile.html?id=3aBkeBhwadnWMWoVJ2CxJC",
-  "id": "3aBkeBhwadnWMWoVJ2CxJC",
+  "spotifyId": "3aBkeBhwadnWMWoVJ2CxJC",
+  "itunesId": null,
   "genres": [
-    "postgrunge",
-    "neomellow",
-    "poprock"
+    {
+      "genreName": "post-grunge",
+      "positioning": {
+        "top": 5075,
+        "left": 372
+      },
+      "style": {
+        "color": "#cc6c0f",
+        "fontSize": "118%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6056f92c7dcd49c7abfa4fd5454772861b2e17ba",
+        "title": "e.g. Seether \"Fake It\"",
+        "trackId": "4eAwB5pnKFTmsgc3zWoYO0"
+      },
+      "elementId": "item38",
+      "href": "https://everynoise.com/engenremap-postgrunge.html"
+    },
+    {
+      "genreName": "neo mellow",
+      "positioning": {
+        "top": 10411,
+        "left": 568
+      },
+      "style": {
+        "color": "#908e06",
+        "fontSize": "113%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c1b502bb0df9f6392a788ef786bf7cb14b9bf070",
+        "title": "e.g. Matt Nathanson \"Come On Get Higher\"",
+        "trackId": "38YgZVHPWOWsKrsCXz6JyP"
+      },
+      "elementId": "item81",
+      "href": "https://everynoise.com/engenremap-neomellow.html"
+    },
+    {
+      "genreName": "pop rock",
+      "positioning": {
+        "top": 6766,
+        "left": 469
+      },
+      "style": {
+        "color": "#b18007",
+        "fontSize": "113%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/30e2a899a94a089d5c341b782b00aa802fd87610",
+        "title": "e.g. The Goo Goo Dolls \"Iris\"",
+        "trackId": "6Qyc6fS4DsZjB2mRW9DsQs"
+      },
+      "elementId": "item82",
+      "href": "https://everynoise.com/engenremap-poprock.html"
+    }
   ]
 }

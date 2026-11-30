@@ -15,9 +15,44 @@
   },
   "elementId": "item30",
   "href": "https://everynoise.com/artistprofile.html?id=2oLMqtx0PbqCXJDXs5lRvA",
-  "id": "2oLMqtx0PbqCXJDXs5lRvA",
+  "spotifyId": "2oLMqtx0PbqCXJDXs5lRvA",
+  "itunesId": null,
   "genres": [
-    "bristolelectronic",
-    "experimentalclub"
+    {
+      "genreName": "bristol electronic",
+      "positioning": {
+        "top": 2765,
+        "left": 1011
+      },
+      "style": {
+        "color": "#b58799",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a32f31d51b80a0d7d3230ad5cb8ef3fe60aaec47",
+        "title": "e.g. Peverelist \"Roll with the Punches\"",
+        "trackId": "1DxvkBAExfcsgq8H916RUL"
+      },
+      "elementId": "item3320",
+      "href": "https://everynoise.com/engenremap-bristolelectronic.html"
+    },
+    {
+      "genreName": "experimental club",
+      "positioning": {
+        "top": 4751,
+        "left": 907
+      },
+      "style": {
+        "color": "#b47d90",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/86876efff8bc109a7db6a2e7514fa1f1d58bd298",
+        "title": "e.g. TSVI \"Darabukka\"",
+        "trackId": "1aLHP1msobCiEZu3gW9Adm"
+      },
+      "elementId": "item4243",
+      "href": "https://everynoise.com/engenremap-experimentalclub.html"
+    }
   ]
 }

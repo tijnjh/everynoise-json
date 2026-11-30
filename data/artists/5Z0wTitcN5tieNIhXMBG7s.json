@@ -15,9 +15,44 @@
   },
   "elementId": "item91",
   "href": "https://everynoise.com/artistprofile.html?id=5Z0wTitcN5tieNIhXMBG7s",
-  "id": "5Z0wTitcN5tieNIhXMBG7s",
+  "spotifyId": "5Z0wTitcN5tieNIhXMBG7s",
+  "itunesId": null,
   "genres": [
-    "jewishpop",
-    "chasidicpop"
+    {
+      "genreName": "jewish pop",
+      "positioning": {
+        "top": 9365,
+        "left": 583
+      },
+      "style": {
+        "color": "#a5850b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/02765bc4ad60d0a4c48b9a03a2556974d74d11e1",
+        "title": "e.g. Tzvi Silberstein \"Poseach\"",
+        "trackId": "5yVWXdY719nWtEK8JuMtKI"
+      },
+      "elementId": "item1913",
+      "href": "https://everynoise.com/engenremap-jewishpop.html"
+    },
+    {
+      "genreName": "chasidic pop",
+      "positioning": {
+        "top": 10195,
+        "left": 604
+      },
+      "style": {
+        "color": "#a7800c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/842ac23abe8774a5f479f8000939ac8e92196b1e",
+        "title": "e.g. Yisroel Werdyger \"Nigun Simcha Chabad\"",
+        "trackId": "3ZjEI7Hf2HtFmFEBM2P33Y"
+      },
+      "elementId": "item3390",
+      "href": "https://everynoise.com/engenremap-chasidicpop.html"
+    }
   ]
 }

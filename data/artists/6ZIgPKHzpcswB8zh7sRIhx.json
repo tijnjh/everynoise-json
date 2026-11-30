@@ -15,10 +15,62 @@
   },
   "elementId": "item54",
   "href": "https://everynoise.com/artistprofile.html?id=6ZIgPKHzpcswB8zh7sRIhx",
-  "id": "6ZIgPKHzpcswB8zh7sRIhx",
+  "spotifyId": "6ZIgPKHzpcswB8zh7sRIhx",
+  "itunesId": 1530120,
   "genres": [
-    "rockenespanol",
-    "argentinerock",
-    "skaargentino"
+    {
+      "genreName": "rock en espanol",
+      "positioning": {
+        "top": 5172,
+        "left": 739
+      },
+      "style": {
+        "color": "#b6800d",
+        "fontSize": "115%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1687c34f87c13a2c8f76e7608e065218527fa295",
+        "title": "e.g. Maldita Vecindad Y Los Hijos Del 5to. Patio \"Kumbala\"",
+        "trackId": "5EfHXTq8UPCFyPDvCNIKMm"
+      },
+      "elementId": "item65",
+      "href": "https://everynoise.com/engenremap-rockenespanol.html"
+    },
+    {
+      "genreName": "argentine rock",
+      "positioning": {
+        "top": 9011,
+        "left": 615
+      },
+      "style": {
+        "color": "#aa7d15",
+        "fontSize": "111%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8643135dd3bed8ccc58e7702530d16c5f2e782e5",
+        "title": "e.g. Pappo \"Juntos a la Par\"",
+        "trackId": "1Ig4pCPanhzXl7C86MmBUc"
+      },
+      "elementId": "item130",
+      "href": "https://everynoise.com/engenremap-argentinerock.html"
+    },
+    {
+      "genreName": "ska argentino",
+      "positioning": {
+        "top": 6642,
+        "left": 841
+      },
+      "style": {
+        "color": "#b4800e",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2f3c32f00e77b46df9609a4b4c132c499929a4df",
+        "title": "e.g. Karamelo Santo \"Como Te Voy a Olvidar - Edit\"",
+        "trackId": "1vNuHEbQONnN0DJUBKeUXJ"
+      },
+      "elementId": "item369",
+      "href": "https://everynoise.com/engenremap-skaargentino.html"
+    }
   ]
 }

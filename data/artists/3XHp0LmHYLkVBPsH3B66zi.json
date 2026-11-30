@@ -15,9 +15,44 @@
   },
   "elementId": "item12",
   "href": "https://everynoise.com/artistprofile.html?id=3XHp0LmHYLkVBPsH3B66zi",
-  "id": "3XHp0LmHYLkVBPsH3B66zi",
+  "spotifyId": "3XHp0LmHYLkVBPsH3B66zi",
+  "itunesId": 310658154,
   "genres": [
-    "malianblues",
-    "desertblues"
+    {
+      "genreName": "malian blues",
+      "positioning": {
+        "top": 12947,
+        "left": 901
+      },
+      "style": {
+        "color": "#8d9135",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/941e53604da6330e93a2a20e27a18e875d1296d4",
+        "title": "e.g. Toumani Diabaté \"Rachid Ouiguini\"",
+        "trackId": "3SDZOWEfwMV9wDhK6ISQL9"
+      },
+      "elementId": "item2335",
+      "href": "https://everynoise.com/engenremap-malianblues.html"
+    },
+    {
+      "genreName": "desert blues",
+      "positioning": {
+        "top": 12823,
+        "left": 921
+      },
+      "style": {
+        "color": "#938d2e",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1ead60effd79e1768fd40fedd8c955923d11fc15",
+        "title": "e.g. Terakaft \"Tahra a Issasnane\"",
+        "trackId": "51y5kEOYPs4JHFgbPTvuKe"
+      },
+      "elementId": "item2688",
+      "href": "https://everynoise.com/engenremap-desertblues.html"
+    }
   ]
 }

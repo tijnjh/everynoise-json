@@ -15,9 +15,44 @@
   },
   "elementId": "item61",
   "href": "https://everynoise.com/artistprofile.html?id=6ZKF58jmZ1Bm3gwdtjGxGa",
-  "id": "6ZKF58jmZ1Bm3gwdtjGxGa",
+  "spotifyId": "6ZKF58jmZ1Bm3gwdtjGxGa",
+  "itunesId": null,
   "genres": [
-    "swedishamericana",
-    "ballroom"
+    {
+      "genreName": "swedish americana",
+      "positioning": {
+        "top": 14020,
+        "left": 479
+      },
+      "style": {
+        "color": "#76951b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/940b47ac359f1be27a841f244fdb73ed9e910d1f",
+        "title": "e.g. Christian Kjellvander \"Disgust for the Poor\"",
+        "trackId": "7xU5i6qt7niIoGyB62rlg7"
+      },
+      "elementId": "item1888",
+      "href": "https://everynoise.com/engenremap-swedishamericana.html"
+    },
+    {
+      "genreName": "ballroom",
+      "positioning": {
+        "top": 12820,
+        "left": 716
+      },
+      "style": {
+        "color": "#73947e",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3581b8b91d20fa87eb5003e13a907587aaec403d",
+        "title": "e.g. Tony Evans and His Orchestra \"Spanish Gypsy Dance - Paso Doble\"",
+        "trackId": "0mwCuuRz3IVfCHiNJx9IE0"
+      },
+      "elementId": "item2605",
+      "href": "https://everynoise.com/engenremap-ballroom.html"
+    }
   ]
 }

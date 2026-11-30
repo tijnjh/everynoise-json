@@ -15,9 +15,44 @@
   },
   "elementId": "item8",
   "href": "https://everynoise.com/artistprofile.html?id=7d86ERlvO5UG44j7Va0Y0C",
-  "id": "7d86ERlvO5UG44j7Va0Y0C",
+  "spotifyId": "7d86ERlvO5UG44j7Va0Y0C",
+  "itunesId": null,
   "genres": [
-    "indonesianpop",
-    "indonesiansingersongwriter"
+    {
+      "genreName": "indonesian pop",
+      "positioning": {
+        "top": 9650,
+        "left": 568
+      },
+      "style": {
+        "color": "#8f9109",
+        "fontSize": "115%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1ea7ef6bda7fc8f4510440e442102bb912695aad",
+        "title": "e.g. Jaz \"Bersamamu\"",
+        "trackId": "2GUp5FWzjfs422g45y16HQ"
+      },
+      "elementId": "item58",
+      "href": "https://everynoise.com/engenremap-indonesianpop.html"
+    },
+    {
+      "genreName": "indonesian singer-songwriter",
+      "positioning": {
+        "top": 13737,
+        "left": 596
+      },
+      "style": {
+        "color": "#6f990e",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fa8129a3d9c493f4a0a8e63306a3a8f46ab6fe0c",
+        "title": "e.g. Kunto Aji \"Rehat\"",
+        "trackId": "7mjO4RbTZIb1SfE8G673Lm"
+      },
+      "elementId": "item476",
+      "href": "https://everynoise.com/engenremap-indonesiansingersongwriter.html"
+    }
   ]
 }

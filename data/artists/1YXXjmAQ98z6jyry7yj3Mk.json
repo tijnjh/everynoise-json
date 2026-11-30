@@ -15,9 +15,44 @@
   },
   "elementId": "item14",
   "href": "https://everynoise.com/artistprofile.html?id=1YXXjmAQ98z6jyry7yj3Mk",
-  "id": "1YXXjmAQ98z6jyry7yj3Mk",
+  "spotifyId": "1YXXjmAQ98z6jyry7yj3Mk",
+  "itunesId": 1502707809,
   "genres": [
-    "furry",
-    "mashcore"
+    {
+      "genreName": "furry",
+      "positioning": {
+        "top": 7014,
+        "left": 689
+      },
+      "style": {
+        "color": "#948860",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bedb53c251ec39149753f2e71b1213568bd40563",
+        "title": "e.g. daryl dee \"cut it out\"",
+        "trackId": "7dtLaXlmmCkuzQdXEH2tI9"
+      },
+      "elementId": "item2165",
+      "href": "https://everynoise.com/engenremap-furry.html"
+    },
+    {
+      "genreName": "mashcore",
+      "positioning": {
+        "top": 3390,
+        "left": 646
+      },
+      "style": {
+        "color": "#d76476",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c3547dec1f0964a59135d280e2a028ad3a4c5e13",
+        "title": "e.g. Shoebill \"improvised mashcore\"",
+        "trackId": "67eouqMP5Y40ZqmzeZPswm"
+      },
+      "elementId": "item3592",
+      "href": "https://everynoise.com/engenremap-mashcore.html"
+    }
   ]
 }

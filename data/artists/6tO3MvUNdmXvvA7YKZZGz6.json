@@ -15,9 +15,44 @@
   },
   "elementId": "item104",
   "href": "https://everynoise.com/artistprofile.html?id=6tO3MvUNdmXvvA7YKZZGz6",
-  "id": "6tO3MvUNdmXvvA7YKZZGz6",
+  "spotifyId": "6tO3MvUNdmXvvA7YKZZGz6",
+  "itunesId": null,
   "genres": [
-    "afrosoul",
-    "southafricanhiphop"
+    {
+      "genreName": "afro soul",
+      "positioning": {
+        "top": 4880,
+        "left": 1011
+      },
+      "style": {
+        "color": "#a78b1c",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5b625cfe6a622cad0dbbafbe3445b2ae1890b6b7",
+        "title": "e.g. Musa \"Mthande\"",
+        "trackId": "3bW1gXFSmF4JCDYeu7Nzx4"
+      },
+      "elementId": "item1315",
+      "href": "https://everynoise.com/engenremap-afrosoul.html"
+    },
+    {
+      "genreName": "south african hip hop",
+      "positioning": {
+        "top": 9644,
+        "left": 1041
+      },
+      "style": {
+        "color": "#a48908",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/847680f2b37834ac3355decf9cd345b4ed6216d7",
+        "title": "e.g. Okmalumkoolkat \"Amalobolo (Slow Jam Sase Mlazi)\"",
+        "trackId": "7EfCRUZ7MYQKtZVBpuT5Q3"
+      },
+      "elementId": "item1399",
+      "href": "https://everynoise.com/engenremap-southafricanhiphop.html"
+    }
   ]
 }

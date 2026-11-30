@@ -15,9 +15,44 @@
   },
   "elementId": "item18",
   "href": "https://everynoise.com/artistprofile.html?id=3byKtMzSP9AhdnWbWz7geB",
-  "id": "3byKtMzSP9AhdnWbWz7geB",
+  "spotifyId": "3byKtMzSP9AhdnWbWz7geB",
+  "itunesId": null,
   "genres": [
-    "classicarabpop",
-    "khaliji"
+    {
+      "genreName": "classic arab pop",
+      "positioning": {
+        "top": 14921,
+        "left": 596
+      },
+      "style": {
+        "color": "#808815",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/434dab057783b6a4aeb585b5cc1ad7911d91cbb1",
+        "title": "e.g. Fayza Ahmed \"Set El Habayib\"",
+        "trackId": "1O4lVF8Foazqwcrc0zFb4R"
+      },
+      "elementId": "item1149",
+      "href": "https://everynoise.com/engenremap-classicarabpop.html"
+    },
+    {
+      "genreName": "khaliji",
+      "positioning": {
+        "top": 10613,
+        "left": 739
+      },
+      "style": {
+        "color": "#a78203",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/debd917f64a9fc2de9ab096f4b03aa0705a92dca",
+        "title": "e.g. Majid Almohandis \"جننت قلبي\"",
+        "trackId": "6PnSITYfgUE5vTCLRy3Y8S"
+      },
+      "elementId": "item1467",
+      "href": "https://everynoise.com/engenremap-khaliji.html"
+    }
   ]
 }

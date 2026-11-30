@@ -15,9 +15,44 @@
   },
   "elementId": "item8",
   "href": "https://everynoise.com/artistprofile.html?id=7LyNzazhGasc5A4Pt2d8rU",
-  "id": "7LyNzazhGasc5A4Pt2d8rU",
+  "spotifyId": "7LyNzazhGasc5A4Pt2d8rU",
+  "itunesId": null,
   "genres": [
-    "hammondorgan",
-    "classichungarianrock"
+    {
+      "genreName": "hammond organ",
+      "positioning": {
+        "top": 14662,
+        "left": 893
+      },
+      "style": {
+        "color": "#82877a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/99f2f8044d9d2391d598619e6f2a7b83ed995805",
+        "title": "e.g. Jimmy Smith \"Midnight Special - Remastered 2007/Rudy Van Gelder Edition\"",
+        "trackId": "6oWhUfePc5h9r5pfw7wvPN"
+      },
+      "elementId": "item3125",
+      "href": "https://everynoise.com/engenremap-hammondorgan.html"
+    },
+    {
+      "genreName": "classic hungarian rock",
+      "positioning": {
+        "top": 10982,
+        "left": 506
+      },
+      "style": {
+        "color": "#a77716",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/749684a002f9c26a61ddca6a8d6b8de8d9c15d1b",
+        "title": "e.g. V'Moto Rock \"Tűzvarázsló\"",
+        "trackId": "3VUNCsPqA7k24BCU9VL1ga"
+      },
+      "elementId": "item3425",
+      "href": "https://everynoise.com/engenremap-classichungarianrock.html"
+    }
   ]
 }

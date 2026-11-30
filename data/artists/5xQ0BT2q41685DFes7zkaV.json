@@ -15,9 +15,44 @@
   },
   "elementId": "item132",
   "href": "https://everynoise.com/artistprofile.html?id=5xQ0BT2q41685DFes7zkaV",
-  "id": "5xQ0BT2q41685DFes7zkaV",
+  "spotifyId": "5xQ0BT2q41685DFes7zkaV",
+  "itunesId": null,
   "genres": [
-    "minimaltechhouse",
-    "electrojazz"
+    {
+      "genreName": "minimal tech house",
+      "positioning": {
+        "top": 726,
+        "left": 1365
+      },
+      "style": {
+        "color": "#ad90c6",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0cf0b75ae7b2e89c1fec13ec9d40207b012fdd30",
+        "title": "e.g. Burnski \"Pacific\"",
+        "trackId": "1LZthX8JbKcffC5QYhHtMd"
+      },
+      "elementId": "item1390",
+      "href": "https://everynoise.com/engenremap-minimaltechhouse.html"
+    },
+    {
+      "genreName": "electro jazz",
+      "positioning": {
+        "top": 4670,
+        "left": 971
+      },
+      "style": {
+        "color": "#9c8d78",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d517c7a72e3ba070bc74af01b7df30305f0ca3b3",
+        "title": "e.g. Michael Robinson \"The Bonny Light Horseman\"",
+        "trackId": "42RwmNjC12ZIadqRQJHQcG"
+      },
+      "elementId": "item1776",
+      "href": "https://everynoise.com/engenremap-electrojazz.html"
+    }
   ]
 }

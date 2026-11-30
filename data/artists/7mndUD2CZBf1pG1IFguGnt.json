@@ -15,9 +15,44 @@
   },
   "elementId": "item65",
   "href": "https://everynoise.com/artistprofile.html?id=7mndUD2CZBf1pG1IFguGnt",
-  "id": "7mndUD2CZBf1pG1IFguGnt",
+  "spotifyId": "7mndUD2CZBf1pG1IFguGnt",
+  "itunesId": null,
   "genres": [
-    "desertblues",
-    "ngoni"
+    {
+      "genreName": "desert blues",
+      "positioning": {
+        "top": 12823,
+        "left": 921
+      },
+      "style": {
+        "color": "#938d2e",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1ead60effd79e1768fd40fedd8c955923d11fc15",
+        "title": "e.g. Terakaft \"Tahra a Issasnane\"",
+        "trackId": "51y5kEOYPs4JHFgbPTvuKe"
+      },
+      "elementId": "item2688",
+      "href": "https://everynoise.com/engenremap-desertblues.html"
+    },
+    {
+      "genreName": "ngoni",
+      "positioning": {
+        "top": 13745,
+        "left": 1023
+      },
+      "style": {
+        "color": "#8d8f35",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5a7a26c358bddb184ffef0d524655a3a1111969d",
+        "title": "e.g. Abou Diarra \"Koya Blues\"",
+        "trackId": "1h6fyYyKfPTu4QCvPOz3pB"
+      },
+      "elementId": "item5098",
+      "href": "https://everynoise.com/engenremap-ngoni.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item55",
   "href": "https://everynoise.com/artistprofile.html?id=2SUMymjTXdgxBj2vAmeiQ7",
-  "id": "2SUMymjTXdgxBj2vAmeiQ7",
+  "spotifyId": "2SUMymjTXdgxBj2vAmeiQ7",
+  "itunesId": null,
   "genres": [
-    "gamelan",
-    "javanesegamelan"
+    {
+      "genreName": "gamelan",
+      "positioning": {
+        "top": 14676,
+        "left": 858
+      },
+      "style": {
+        "color": "#68a397",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b297f67defb38f9ef9518a2f92d80a63c5985cd7",
+        "title": "e.g. Karawitan Condhong Raos \"Ldr. Balabak\"",
+        "trackId": "3qFlocNLj9kSVH6wqI45bt"
+      },
+      "elementId": "item4267",
+      "href": "https://everynoise.com/engenremap-gamelan.html"
+    },
+    {
+      "genreName": "javanese gamelan",
+      "positioning": {
+        "top": 19930,
+        "left": 499
+      },
+      "style": {
+        "color": "#42a265",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c768a449b7dd1b1c4a3b11cbfe18e1e07406a593",
+        "title": "e.g. Keluarga Karawitan Surakarta \"Kebo Giro\"",
+        "trackId": "2H2lQLf5JNZgAOL2wtycEw"
+      },
+      "elementId": "item5581",
+      "href": "https://everynoise.com/engenremap-javanesegamelan.html"
+    }
   ]
 }

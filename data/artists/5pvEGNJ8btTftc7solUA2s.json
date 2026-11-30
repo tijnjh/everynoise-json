@@ -15,9 +15,44 @@
   },
   "elementId": "item43",
   "href": "https://everynoise.com/artistprofile.html?id=5pvEGNJ8btTftc7solUA2s",
-  "id": "5pvEGNJ8btTftc7solUA2s",
+  "spotifyId": "5pvEGNJ8btTftc7solUA2s",
+  "itunesId": null,
   "genres": [
-    "ukrainianmetal",
-    "deathdoom"
+    {
+      "genreName": "ukrainian metal",
+      "positioning": {
+        "top": 6407,
+        "left": 190
+      },
+      "style": {
+        "color": "#d35e63",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d501a45bdee6e17f824c3a04c38b0a508fa44e3f",
+        "title": "e.g. Khors \"My Cossack Way\"",
+        "trackId": "5reDt7BnskO7ni7ERCPbfr"
+      },
+      "elementId": "item4536",
+      "href": "https://everynoise.com/engenremap-ukrainianmetal.html"
+    },
+    {
+      "genreName": "death doom",
+      "positioning": {
+        "top": 10551,
+        "left": 74
+      },
+      "style": {
+        "color": "#c15ea3",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/522f14d6c674470bd6b9d6370cd2778f384bd3e4",
+        "title": "e.g. Mortiferum \"Eternal Procession\"",
+        "trackId": "6sWQO7NNedv8IHKUNZo6TO"
+      },
+      "elementId": "item4776",
+      "href": "https://everynoise.com/engenremap-deathdoom.html"
+    }
   ]
 }

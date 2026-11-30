@@ -15,9 +15,44 @@
   },
   "elementId": "item104",
   "href": "https://everynoise.com/artistprofile.html?id=1bqJuUDox9e4a9MbRxloAZ",
-  "id": "1bqJuUDox9e4a9MbRxloAZ",
+  "spotifyId": "1bqJuUDox9e4a9MbRxloAZ",
+  "itunesId": null,
   "genres": [
-    "powerelectronics",
-    "italianindustrial"
+    {
+      "genreName": "power electronics",
+      "positioning": {
+        "top": 13355,
+        "left": 122
+      },
+      "style": {
+        "color": "#a43eaa",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/87e5db3a27a9cfa4111bc18e64b3a1dada3bf073",
+        "title": "e.g. Anenzephalia \"Infarkt\"",
+        "trackId": "2eEn2cNUx1Cw5ktqz9e75S"
+      },
+      "elementId": "item5231",
+      "href": "https://everynoise.com/engenremap-powerelectronics.html"
+    },
+    {
+      "genreName": "italian industrial",
+      "positioning": {
+        "top": 11380,
+        "left": 244
+      },
+      "style": {
+        "color": "#9a6781",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b8ab929fd37b4f09a52e54ae3bdb3d0483b115e9",
+        "title": "e.g. Mai Mai Mai \"Fimmine Fimmine\"",
+        "trackId": "3PAxNbb4NnIJBnrH5QnFol"
+      },
+      "elementId": "item6012",
+      "href": "https://everynoise.com/engenremap-italianindustrial.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item52",
   "href": "https://everynoise.com/artistprofile.html?id=2MmFBCxIletSWC5RSlVzqY",
-  "id": "2MmFBCxIletSWC5RSlVzqY",
+  "spotifyId": "2MmFBCxIletSWC5RSlVzqY",
+  "itunesId": null,
   "genres": [
-    "finnishpowermetal",
-    "oulumetal"
+    {
+      "genreName": "finnish power metal",
+      "positioning": {
+        "top": 4537,
+        "left": 210
+      },
+      "style": {
+        "color": "#d36922",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9da12aa9436a2e9b733cd661499b8f571eeff0a3",
+        "title": "e.g. Thunderstone \"Tool of the Devil\"",
+        "trackId": "7wU6KPcoUeoA49VsJ3G1cr"
+      },
+      "elementId": "item1279",
+      "href": "https://everynoise.com/engenremap-finnishpowermetal.html"
+    },
+    {
+      "genreName": "oulu metal",
+      "positioning": {
+        "top": 7039,
+        "left": 160
+      },
+      "style": {
+        "color": "#dc594f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6332302dd1d5e662d4b2ea3ab263dd15f94eaaf6",
+        "title": "e.g. Sentenced \"Mourn\"",
+        "trackId": "4KcNupwVIuM2AOoiKdgpRf"
+      },
+      "elementId": "item3502",
+      "href": "https://everynoise.com/engenremap-oulumetal.html"
+    }
   ]
 }

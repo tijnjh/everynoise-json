@@ -15,9 +15,44 @@
   },
   "elementId": "item60",
   "href": "https://everynoise.com/artistprofile.html?id=3E36oZAR8Oy1OBLJ4258os",
-  "id": "3E36oZAR8Oy1OBLJ4258os",
+  "spotifyId": "3E36oZAR8Oy1OBLJ4258os",
+  "itunesId": null,
   "genres": [
-    "reggaeenespanol",
-    "puertoricanrock"
+    {
+      "genreName": "reggae en espanol",
+      "positioning": {
+        "top": 5285,
+        "left": 1119
+      },
+      "style": {
+        "color": "#a98d08",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f825ba7c9e2b267a10b0be7c447822ff96166981",
+        "title": "e.g. La Muza \"Una Vez Mas\"",
+        "trackId": "4FfNa7HIrMUzHm3veqXr2i"
+      },
+      "elementId": "item1255",
+      "href": "https://everynoise.com/engenremap-reggaeenespanol.html"
+    },
+    {
+      "genreName": "puerto rican rock",
+      "positioning": {
+        "top": 8100,
+        "left": 724
+      },
+      "style": {
+        "color": "#b7790f",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f230a0fab0f1febfc4ac022d1450312d83165acb",
+        "title": "e.g. Sol D' Menta \"Calle Luna, Calle Sol\"",
+        "trackId": "3foEqhJnuLeZRrYgi2dZSu"
+      },
+      "elementId": "item1553",
+      "href": "https://everynoise.com/engenremap-puertoricanrock.html"
+    }
   ]
 }

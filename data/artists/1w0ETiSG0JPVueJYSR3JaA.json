@@ -15,9 +15,44 @@
   },
   "elementId": "item103",
   "href": "https://everynoise.com/artistprofile.html?id=1w0ETiSG0JPVueJYSR3JaA",
-  "id": "1w0ETiSG0JPVueJYSR3JaA",
+  "spotifyId": "1w0ETiSG0JPVueJYSR3JaA",
+  "itunesId": 209114434,
   "genres": [
-    "dancepunk",
-    "electropowerpop"
+    {
+      "genreName": "dance-punk",
+      "positioning": {
+        "top": 3565,
+        "left": 639
+      },
+      "style": {
+        "color": "#c17640",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/704b4ddb7afe9346a76723d741b75d5fb41ae10a",
+        "title": "e.g. The Rapture \"Echoes\"",
+        "trackId": "7wg5h9uqPvRngy5WUQKlAs"
+      },
+      "elementId": "item631",
+      "href": "https://everynoise.com/engenremap-dancepunk.html"
+    },
+    {
+      "genreName": "electropowerpop",
+      "positioning": {
+        "top": 3068,
+        "left": 559
+      },
+      "style": {
+        "color": "#c8730e",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/71067ba0ae2f57ca5cdc80911c3023600922ba70",
+        "title": "e.g. Kill Paradise \"Fall From A Star\"",
+        "trackId": "1CY4v3ZrJgLNhDGBGtqLyL"
+      },
+      "elementId": "item1307",
+      "href": "https://everynoise.com/engenremap-electropowerpop.html"
+    }
   ]
 }

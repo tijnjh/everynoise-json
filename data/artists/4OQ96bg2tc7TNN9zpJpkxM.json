@@ -15,9 +15,44 @@
   },
   "elementId": "item80",
   "href": "https://everynoise.com/artistprofile.html?id=4OQ96bg2tc7TNN9zpJpkxM",
-  "id": "4OQ96bg2tc7TNN9zpJpkxM",
+  "spotifyId": "4OQ96bg2tc7TNN9zpJpkxM",
+  "itunesId": null,
   "genres": [
-    "peruvianindie",
-    "indierockperuano"
+    {
+      "genreName": "peruvian indie",
+      "positioning": {
+        "top": 7781,
+        "left": 713
+      },
+      "style": {
+        "color": "#9c8b2d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3f969dd98a1c65151b6c451f8ea234946ff20291",
+        "title": "e.g. Almirante Ackbar \"Messi 420\"",
+        "trackId": "125D7RhrIHxzCNckQqmumX"
+      },
+      "elementId": "item2582",
+      "href": "https://everynoise.com/engenremap-peruvianindie.html"
+    },
+    {
+      "genreName": "indie rock peruano",
+      "positioning": {
+        "top": 6717,
+        "left": 431
+      },
+      "style": {
+        "color": "#b08129",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/977249b01c4d06e10670249b22d6f20badd61818",
+        "title": "e.g. Juan Gris \"Me Odio Más de Lo Que Te Quiero\"",
+        "trackId": "4iZDl7xmLotd30q7wRiyoM"
+      },
+      "elementId": "item3272",
+      "href": "https://everynoise.com/engenremap-indierockperuano.html"
+    }
   ]
 }

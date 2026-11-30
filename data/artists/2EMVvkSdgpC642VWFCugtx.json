@@ -15,9 +15,44 @@
   },
   "elementId": "item56",
   "href": "https://everynoise.com/artistprofile.html?id=2EMVvkSdgpC642VWFCugtx",
-  "id": "2EMVvkSdgpC642VWFCugtx",
+  "spotifyId": "2EMVvkSdgpC642VWFCugtx",
+  "itunesId": null,
   "genres": [
-    "experimentalbigband",
-    "estonianjazz"
+    {
+      "genreName": "experimental big band",
+      "positioning": {
+        "top": 16306,
+        "left": 542
+      },
+      "style": {
+        "color": "#6e7f64",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3856a5586aa102a540d14b5657f526e367d59f34",
+        "title": "e.g. Fire! Orchestra \"ECHOES: Forest without shadows\"",
+        "trackId": "0EnDCl05LSKGmvgRhXh7Y9"
+      },
+      "elementId": "item5776",
+      "href": "https://everynoise.com/engenremap-experimentalbigband.html"
+    },
+    {
+      "genreName": "estonian jazz",
+      "positioning": {
+        "top": 16932,
+        "left": 683
+      },
+      "style": {
+        "color": "#579d77",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/18d6fa00407a7a079faadae55324edd66d4e6f17",
+        "title": "e.g. Kadri Voorand \"Energy\"",
+        "trackId": "6tVfcij9lPfatWzVWgIOkK"
+      },
+      "elementId": "item6130",
+      "href": "https://everynoise.com/engenremap-estonianjazz.html"
+    }
   ]
 }

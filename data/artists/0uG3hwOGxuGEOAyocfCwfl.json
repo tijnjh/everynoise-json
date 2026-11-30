@@ -15,9 +15,44 @@
   },
   "elementId": "item32",
   "href": "https://everynoise.com/artistprofile.html?id=0uG3hwOGxuGEOAyocfCwfl",
-  "id": "0uG3hwOGxuGEOAyocfCwfl",
+  "spotifyId": "0uG3hwOGxuGEOAyocfCwfl",
+  "itunesId": null,
   "genres": [
-    "germanindie",
-    "austrianpop"
+    {
+      "genreName": "german indie",
+      "positioning": {
+        "top": 8087,
+        "left": 703
+      },
+      "style": {
+        "color": "#9a8627",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/eae3ed34d540ce647c238fda91453a714c1ad8db",
+        "title": "e.g. Gisbert Zu Knyphausen \"Dreh dich nicht um\"",
+        "trackId": "2c9NNuOGFS3L9QOs0RdB9M"
+      },
+      "elementId": "item955",
+      "href": "https://everynoise.com/engenremap-germanindie.html"
+    },
+    {
+      "genreName": "austrian pop",
+      "positioning": {
+        "top": 5974,
+        "left": 765
+      },
+      "style": {
+        "color": "#999021",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c19e89cef08bba048588aa9884c1f78dea835698",
+        "title": "e.g. Bilderbuch \"Maschin\"",
+        "trackId": "2Lg1njXKvhgv72U9QkrwXi"
+      },
+      "elementId": "item1401",
+      "href": "https://everynoise.com/engenremap-austrianpop.html"
+    }
   ]
 }

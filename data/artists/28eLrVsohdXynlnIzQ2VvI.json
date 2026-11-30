@@ -15,9 +15,44 @@
   },
   "elementId": "item4",
   "href": "https://everynoise.com/artistprofile.html?id=28eLrVsohdXynlnIzQ2VvI",
-  "id": "28eLrVsohdXynlnIzQ2VvI",
+  "spotifyId": "28eLrVsohdXynlnIzQ2VvI",
+  "itunesId": 327165319,
   "genres": [
-    "neuedeutscheharte",
-    "darkrock"
+    {
+      "genreName": "neue deutsche harte",
+      "positioning": {
+        "top": 2878,
+        "left": 433
+      },
+      "style": {
+        "color": "#ce6a2b",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/831e45955d26b089e2fda48820f4e957d4c26b14",
+        "title": "e.g. Unzucht \"Nein\"",
+        "trackId": "4glfnQrRrsQZtPVimVJipA"
+      },
+      "elementId": "item528",
+      "href": "https://everynoise.com/engenremap-neuedeutscheharte.html"
+    },
+    {
+      "genreName": "dark rock",
+      "positioning": {
+        "top": 4099,
+        "left": 298
+      },
+      "style": {
+        "color": "#c4722e",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f131709a62e37b1b72291c5ed20dbe6f79695ab7",
+        "title": "e.g. Lacrimas Profundere \"My Release In Pain\"",
+        "trackId": "437t8y6w8ZKPF6zSRKRzaV"
+      },
+      "elementId": "item1880",
+      "href": "https://everynoise.com/engenremap-darkrock.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item18",
   "href": "https://everynoise.com/artistprofile.html?id=5JZautVqz7ojSZdWHldk7b",
-  "id": "5JZautVqz7ojSZdWHldk7b",
+  "spotifyId": "5JZautVqz7ojSZdWHldk7b",
+  "itunesId": null,
   "genres": [
-    "animescore",
-    "japanesepiano"
+    {
+      "genreName": "anime score",
+      "positioning": {
+        "top": 14733,
+        "left": 454
+      },
+      "style": {
+        "color": "#509ab6",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/82ab4ee41c4ca181d96bcaac1d78ec8d8acc4ba1",
+        "title": "e.g. Katsu Hoshi \"Safflower - Piano Version\"",
+        "trackId": "6TYRnUhbIi830ERWtGKbSy"
+      },
+      "elementId": "item537",
+      "href": "https://everynoise.com/engenremap-animescore.html"
+    },
+    {
+      "genreName": "japanese piano",
+      "positioning": {
+        "top": 19645,
+        "left": 519
+      },
+      "style": {
+        "color": "#2fa3c3",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/eee229c7d6efb7b40af432c886b827319b30ecb6",
+        "title": "e.g. Itoko Toma \"Erica\"",
+        "trackId": "4PYHW0oWq4kLX0XtCcizUR"
+      },
+      "elementId": "item2140",
+      "href": "https://everynoise.com/engenremap-japanesepiano.html"
+    }
   ]
 }

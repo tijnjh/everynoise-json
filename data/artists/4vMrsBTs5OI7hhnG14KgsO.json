@@ -15,9 +15,44 @@
   },
   "elementId": "item73",
   "href": "https://everynoise.com/artistprofile.html?id=4vMrsBTs5OI7hhnG14KgsO",
-  "id": "4vMrsBTs5OI7hhnG14KgsO",
+  "spotifyId": "4vMrsBTs5OI7hhnG14KgsO",
+  "itunesId": null,
   "genres": [
-    "chinesetraditional",
-    "guqin"
+    {
+      "genreName": "chinese traditional",
+      "positioning": {
+        "top": 19345,
+        "left": 181
+      },
+      "style": {
+        "color": "#27a1b7",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fae68aa5880aa717ae489853f8830b1b2a911cbe",
+        "title": "e.g. Xiang Sihua \"The Lofty Mountain And Running Water\"",
+        "trackId": "1igZdImTTMlFTk69hQRrVI"
+      },
+      "elementId": "item3098",
+      "href": "https://everynoise.com/engenremap-chinesetraditional.html"
+    },
+    {
+      "genreName": "guqin",
+      "positioning": {
+        "top": 22092,
+        "left": 971
+      },
+      "style": {
+        "color": "#1c9a86",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b3dec14907c58e7fbc1796d959d5c83329cb59ba",
+        "title": "e.g. Wu Jinglue \"Chat Between A Fisherman And A Woodcutter\"",
+        "trackId": "3iL9Vktt4kb9rNx6PitM2T"
+      },
+      "elementId": "item5880",
+      "href": "https://everynoise.com/engenremap-guqin.html"
+    }
   ]
 }

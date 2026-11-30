@@ -15,9 +15,44 @@
   },
   "elementId": "item32",
   "href": "https://everynoise.com/artistprofile.html?id=0oLMsmHeN5mtftSTtlLUlK",
-  "id": "0oLMsmHeN5mtftSTtlLUlK",
+  "spotifyId": "0oLMsmHeN5mtftSTtlLUlK",
+  "itunesId": null,
   "genres": [
-    "murciaindie",
-    "rockalternativoespanol"
+    {
+      "genreName": "murcia indie",
+      "positioning": {
+        "top": 6837,
+        "left": 499
+      },
+      "style": {
+        "color": "#ad8420",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/04f02fb240125b684150eecf0d450655abf4cc7a",
+        "title": "e.g. Second \"Rincón Exquisito\"",
+        "trackId": "2UfGBO7lPSc9JUDV4BpwAu"
+      },
+      "elementId": "item1665",
+      "href": "https://everynoise.com/engenremap-murciaindie.html"
+    },
+    {
+      "genreName": "rock alternativo espanol",
+      "positioning": {
+        "top": 6026,
+        "left": 348
+      },
+      "style": {
+        "color": "#c5711b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/35df9b4b336f80faefcc4697c9afcd9da3546f2e",
+        "title": "e.g. Viva Suecia \"El Bien\"",
+        "trackId": "6IuZFiKCeyQINqL0Id3xF2"
+      },
+      "elementId": "item1968",
+      "href": "https://everynoise.com/engenremap-rockalternativoespanol.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item15",
   "href": "https://everynoise.com/artistprofile.html?id=5nbu0z9YPCdLMUr4OsiQ9w",
-  "id": "5nbu0z9YPCdLMUr4OsiQ9w",
+  "spotifyId": "5nbu0z9YPCdLMUr4OsiQ9w",
+  "itunesId": 1479457615,
   "genres": [
-    "romantico",
-    "guitarramexicana"
+    {
+      "genreName": "romantico",
+      "positioning": {
+        "top": 15132,
+        "left": 971
+      },
+      "style": {
+        "color": "#44aabd",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3fcdaf78801d51dd7f8f6878d34f53f5c62d6635",
+        "title": "e.g. François Gilbert \"Sigamos Pecando\"",
+        "trackId": "2zPJiZNdo5TqajLpZmpu1A"
+      },
+      "elementId": "item1339",
+      "href": "https://everynoise.com/engenremap-romantico.html"
+    },
+    {
+      "genreName": "guitarra mexicana",
+      "positioning": {
+        "top": 16406,
+        "left": 1099
+      },
+      "style": {
+        "color": "#31aeb5",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/31bdc9f8e974d8ed6ef4e27b98a7266c82138835",
+        "title": "e.g. Ramon Dona-Dio \"Guadalajara\"",
+        "trackId": "57dWY6ZFcJ0WMnrPKehhj8"
+      },
+      "elementId": "item2622",
+      "href": "https://everynoise.com/engenremap-guitarramexicana.html"
+    }
   ]
 }

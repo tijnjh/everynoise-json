@@ -15,10 +15,62 @@
   },
   "elementId": "item6",
   "href": "https://everynoise.com/artistprofile.html?id=0x1TC6WVnTjMnomqLYzcSw",
-  "id": "0x1TC6WVnTjMnomqLYzcSw",
+  "spotifyId": "0x1TC6WVnTjMnomqLYzcSw",
+  "itunesId": null,
   "genres": [
-    "vintagecantonesepop",
-    "vintagechinesepop",
-    "chinesenewyear"
+    {
+      "genreName": "vintage cantonese pop",
+      "positioning": {
+        "top": 13416,
+        "left": 630
+      },
+      "style": {
+        "color": "#7c9404",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a8122d1d5b24d2c5e92939d2ea9ff2f44d50c83d",
+        "title": "e.g. 李香琴 \"你回來吧\"",
+        "trackId": "5uRV89ZRLLoWbiiFGhP2EY"
+      },
+      "elementId": "item4126",
+      "href": "https://everynoise.com/engenremap-vintagecantonesepop.html"
+    },
+    {
+      "genreName": "vintage chinese pop",
+      "positioning": {
+        "top": 15617,
+        "left": 515
+      },
+      "style": {
+        "color": "#6a9a08",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f1a317578e6e352e16328cd69c03c92880019e78",
+        "title": "e.g. 白虹 \"醉人的口紅\"",
+        "trackId": "5WN1OQDR4Cdq5e1fyFJPdE"
+      },
+      "elementId": "item4332",
+      "href": "https://everynoise.com/engenremap-vintagechinesepop.html"
+    },
+    {
+      "genreName": "chinese new year",
+      "positioning": {
+        "top": 8790,
+        "left": 703
+      },
+      "style": {
+        "color": "#9e8d0a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8b231a0524fb5ae56bc9dfdcab85d7ef87177f2e",
+        "title": "e.g. Queenzy Cheng 莊群施 \"大地回春\"",
+        "trackId": "6mGXc72WVrRDrO8D9OD0IO"
+      },
+      "elementId": "item5407",
+      "href": "https://everynoise.com/engenremap-chinesenewyear.html"
+    }
   ]
 }

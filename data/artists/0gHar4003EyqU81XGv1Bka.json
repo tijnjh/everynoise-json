@@ -15,10 +15,62 @@
   },
   "elementId": "item9",
   "href": "https://everynoise.com/artistprofile.html?id=0gHar4003EyqU81XGv1Bka",
-  "id": "0gHar4003EyqU81XGv1Bka",
+  "spotifyId": "0gHar4003EyqU81XGv1Bka",
+  "itunesId": null,
   "genres": [
-    "classicaltenor",
-    "opera",
-    "classicalbass"
+    {
+      "genreName": "classical tenor",
+      "positioning": {
+        "top": 21730,
+        "left": 264
+      },
+      "style": {
+        "color": "#4b9710",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c284fd732be6c7102150628170da113819ce5556",
+        "title": "e.g. Jon Vickers \"Die Walküre, WWV 86B / Erster Akt: \"Winterstürme wichen dem Wonnemond\"\"",
+        "trackId": "6d54qrjMN7Asr8mwVliHr7"
+      },
+      "elementId": "item1887",
+      "href": "https://everynoise.com/engenremap-classicaltenor.html"
+    },
+    {
+      "genreName": "opera",
+      "positioning": {
+        "top": 22268,
+        "left": 315
+      },
+      "style": {
+        "color": "#329824",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9c719490a3fc20ea39b937ccb995b2f2be12d38d",
+        "title": "e.g. Joyce DiDonato \"Handel: Rinaldo, HWV 7, Act 2: \"Lascia ch'io pianga\" (Almirena)\"",
+        "trackId": "2Sbb5o2R6zci4L0xEQhsvK"
+      },
+      "elementId": "item2615",
+      "href": "https://everynoise.com/engenremap-opera.html"
+    },
+    {
+      "genreName": "classical bass",
+      "positioning": {
+        "top": 21987,
+        "left": 404
+      },
+      "style": {
+        "color": "#369031",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4eac45d26e97f09e6d9decb0707e363b5cd7bf62",
+        "title": "e.g. George London \"Das Rheingold, WWV 86A / Scene 2: \"Auf, Loge, hinab zu mir!...Hehe! Hehe!\"\"",
+        "trackId": "0pT8EyJBlbEYPYc0GLfsUQ"
+      },
+      "elementId": "item5920",
+      "href": "https://everynoise.com/engenremap-classicalbass.html"
+    }
   ]
 }

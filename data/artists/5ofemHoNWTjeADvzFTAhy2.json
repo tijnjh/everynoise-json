@@ -15,9 +15,44 @@
   },
   "elementId": "item41",
   "href": "https://everynoise.com/artistprofile.html?id=5ofemHoNWTjeADvzFTAhy2",
-  "id": "5ofemHoNWTjeADvzFTAhy2",
+  "spotifyId": "5ofemHoNWTjeADvzFTAhy2",
+  "itunesId": null,
   "genres": [
-    "jazzquartet",
-    "jazzviolin"
+    {
+      "genreName": "jazz quartet",
+      "positioning": {
+        "top": 18644,
+        "left": 883
+      },
+      "style": {
+        "color": "#4a9a56",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/803866951c20a5780dfd9fbc43ba3db4702789bc",
+        "title": "e.g. Charlie Parker Quartet \"Laird Baird\"",
+        "trackId": "3vwLF3EZd4LqUqZe8K1C0c"
+      },
+      "elementId": "item1957",
+      "href": "https://everynoise.com/engenremap-jazzquartet.html"
+    },
+    {
+      "genreName": "jazz violin",
+      "positioning": {
+        "top": 18293,
+        "left": 808
+      },
+      "style": {
+        "color": "#5c9269",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b74030db0313f034b93b6cf8cece096ac6b45947",
+        "title": "e.g. Stéphane Grappelli \"Les Valseuses\"",
+        "trackId": "0iPBmj4tOQjQv1k20vVf77"
+      },
+      "elementId": "item4346",
+      "href": "https://everynoise.com/engenremap-jazzviolin.html"
+    }
   ]
 }

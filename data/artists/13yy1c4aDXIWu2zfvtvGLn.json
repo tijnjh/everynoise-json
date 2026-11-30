@@ -15,9 +15,44 @@
   },
   "elementId": "item4",
   "href": "https://everynoise.com/artistprofile.html?id=13yy1c4aDXIWu2zfvtvGLn",
-  "id": "13yy1c4aDXIWu2zfvtvGLn",
+  "spotifyId": "13yy1c4aDXIWu2zfvtvGLn",
+  "itunesId": 5034308,
   "genres": [
-    "onepersonband",
-    "ottawaindie"
+    {
+      "genreName": "one-person band",
+      "positioning": {
+        "top": 10438,
+        "left": 593
+      },
+      "style": {
+        "color": "#9c7f47",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4cf53d6a3a7b9bfaad0d3eed33642a4a05c844f1",
+        "title": "e.g. Scott H. Biram \"Blood Sweat & Murder\"",
+        "trackId": "6SBTPHeoGdEBOoP1DLWtdR"
+      },
+      "elementId": "item3618",
+      "href": "https://everynoise.com/engenremap-onepersonband.html"
+    },
+    {
+      "genreName": "ottawa indie",
+      "positioning": {
+        "top": 8632,
+        "left": 456
+      },
+      "style": {
+        "color": "#a08131",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/aab5ed3febbad25697ba92a0e40f7d4edb8500ca",
+        "title": "e.g. Hollerado \"Juliette\"",
+        "trackId": "0YJOBRvAkRpgi4CIyYss2U"
+      },
+      "elementId": "item4326",
+      "href": "https://everynoise.com/engenremap-ottawaindie.html"
+    }
   ]
 }

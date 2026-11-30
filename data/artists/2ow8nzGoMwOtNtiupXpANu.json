@@ -15,9 +15,44 @@
   },
   "elementId": "item214",
   "href": "https://everynoise.com/artistprofile.html?id=2ow8nzGoMwOtNtiupXpANu",
-  "id": "2ow8nzGoMwOtNtiupXpANu",
+  "spotifyId": "2ow8nzGoMwOtNtiupXpANu",
+  "itunesId": 375233841,
   "genres": [
-    "mariachi",
-    "mexicantraditional"
+    {
+      "genreName": "mariachi",
+      "positioning": {
+        "top": 15208,
+        "left": 765
+      },
+      "style": {
+        "color": "#6b992a",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4a82ad861eef70378068813c7ac9e6ac6f9eb935",
+        "title": "e.g. Mariachi Juvenil Tecalitlan \"El Sinaloense\"",
+        "trackId": "1mJfI3URp5PhC2jCH14lz7"
+      },
+      "elementId": "item202",
+      "href": "https://everynoise.com/engenremap-mariachi.html"
+    },
+    {
+      "genreName": "mexican traditional",
+      "positioning": {
+        "top": 15070,
+        "left": 947
+      },
+      "style": {
+        "color": "#779310",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/599ada7e7cfecac100cc0d35c5f4e14dd5f81f1b",
+        "title": "e.g. El Palomo Y El Gorrion \"Ingratos Ojos Mios\"",
+        "trackId": "3FjRafiedw6oeuRwMT0MKF"
+      },
+      "elementId": "item4088",
+      "href": "https://everynoise.com/engenremap-mexicantraditional.html"
+    }
   ]
 }

@@ -15,11 +15,80 @@
   },
   "elementId": "item42",
   "href": "https://everynoise.com/artistprofile.html?id=04vj3iPUiVh5melWr0w3xT",
-  "id": "04vj3iPUiVh5melWr0w3xT",
+  "spotifyId": "04vj3iPUiVh5melWr0w3xT",
+  "itunesId": null,
   "genres": [
-    "artpop",
-    "metropopolis",
-    "shimmerpop",
-    "electropopfrancais"
+    {
+      "genreName": "art pop",
+      "positioning": {
+        "top": 9611,
+        "left": 599
+      },
+      "style": {
+        "color": "#8c8b3b",
+        "fontSize": "117%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/559376c76e6833bf834b2cd49190be0c1531a456",
+        "title": "e.g. Julia Holter \"Sun Girl\"",
+        "trackId": "0sMgwHapnEjJ7ixPHuvE8m"
+      },
+      "elementId": "item43",
+      "href": "https://everynoise.com/engenremap-artpop.html"
+    },
+    {
+      "genreName": "metropopolis",
+      "positioning": {
+        "top": 5410,
+        "left": 535
+      },
+      "style": {
+        "color": "#a78926",
+        "fontSize": "110%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/60c0795cc706877dc802903376c2d3a2ac370644",
+        "title": "e.g. MS MR \"Hurricane\"",
+        "trackId": "4YLrDf8qrpEfGo8Btndj08"
+      },
+      "elementId": "item147",
+      "href": "https://everynoise.com/engenremap-metropopolis.html"
+    },
+    {
+      "genreName": "shimmer pop",
+      "positioning": {
+        "top": 5231,
+        "left": 573
+      },
+      "style": {
+        "color": "#a9862b",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3f7dd00abe1ba0d6feeee3ff3756ddf56290df77",
+        "title": "e.g. St. Lucia \"Dancing On Glass\"",
+        "trackId": "0aersVHlGGXcHeRvHtuaSt"
+      },
+      "elementId": "item424",
+      "href": "https://everynoise.com/engenremap-shimmerpop.html"
+    },
+    {
+      "genreName": "electro-pop francais",
+      "positioning": {
+        "top": 5588,
+        "left": 877
+      },
+      "style": {
+        "color": "#949535",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/00be3a1cf12bfb38563a8c8244248388f9990173",
+        "title": "e.g. The Pirouettes \"L'escalier\"",
+        "trackId": "5hzrMB6Z3ut3wGnm5e8vfy"
+      },
+      "elementId": "item1297",
+      "href": "https://everynoise.com/engenremap-electropopfrancais.html"
+    }
   ]
 }

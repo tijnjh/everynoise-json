@@ -15,9 +15,44 @@
   },
   "elementId": "item23",
   "href": "https://everynoise.com/artistprofile.html?id=66CFozLd71FDNMYa8kaHAw",
-  "id": "66CFozLd71FDNMYa8kaHAw",
+  "spotifyId": "66CFozLd71FDNMYa8kaHAw",
+  "itunesId": 730757107,
   "genres": [
-    "cumbiasonorense",
-    "cumbialagunera"
+    {
+      "genreName": "cumbia sonorense",
+      "positioning": {
+        "top": 12685,
+        "left": 1071
+      },
+      "style": {
+        "color": "#a68909",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6a9815872075586ffb205402d8ddfade561e3578",
+        "title": "e.g. Grupo PautAzul \"La Pergola\"",
+        "trackId": "6dHS9VwI5uiikL7ndmUXy1"
+      },
+      "elementId": "item1240",
+      "href": "https://everynoise.com/engenremap-cumbiasonorense.html"
+    },
+    {
+      "genreName": "cumbia lagunera",
+      "positioning": {
+        "top": 8001,
+        "left": 1126
+      },
+      "style": {
+        "color": "#b38b09",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/97f19b503a001d081392844617b2043a2b459018",
+        "title": "e.g. Furia Rebelde \"Osito Gominola\"",
+        "trackId": "1gHHKyZkiTJxcHic92fIij"
+      },
+      "elementId": "item1940",
+      "href": "https://everynoise.com/engenremap-cumbialagunera.html"
+    }
   ]
 }

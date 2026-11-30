@@ -15,10 +15,62 @@
   },
   "elementId": "item53",
   "href": "https://everynoise.com/artistprofile.html?id=0e7j7UZLXvRC62EozoSTc5",
-  "id": "0e7j7UZLXvRC62EozoSTc5",
+  "spotifyId": "0e7j7UZLXvRC62EozoSTc5",
+  "itunesId": 3324577,
   "genres": [
-    "earlymusic",
-    "renaissance",
-    "francoflemishschool"
+    {
+      "genreName": "early music",
+      "positioning": {
+        "top": 20660,
+        "left": 388
+      },
+      "style": {
+        "color": "#2ba47a",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f05d0ddeea2bbc7851327f842d186db8e02ef682",
+        "title": "e.g. Johannes Ockeghem \"Intemerata Dei mater\"",
+        "trackId": "13dTXGC6c4t9XPMaAzumtU"
+      },
+      "elementId": "item493",
+      "href": "https://everynoise.com/engenremap-earlymusic.html"
+    },
+    {
+      "genreName": "renaissance",
+      "positioning": {
+        "top": 21852,
+        "left": 244
+      },
+      "style": {
+        "color": "#20a65b",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/54c100ee480cfbf28970502441b02c4042ffbb1c",
+        "title": "e.g. Jacob Obrecht \"Salve Regina\"",
+        "trackId": "0bDp3oq2bu2DM696YPAAdE"
+      },
+      "elementId": "item2682",
+      "href": "https://everynoise.com/engenremap-renaissance.html"
+    },
+    {
+      "genreName": "franco-flemish school",
+      "positioning": {
+        "top": 22110,
+        "left": 143
+      },
+      "style": {
+        "color": "#23a74d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6ec58fd70c0afcc2cd5e4882d0758d6b9bd032e7",
+        "title": "e.g. Heinrich Isaac \"Argentum et aurum\"",
+        "trackId": "6Hksgfzl7gMrXnZGhHqXLX"
+      },
+      "elementId": "item4528",
+      "href": "https://everynoise.com/engenremap-francoflemishschool.html"
+    }
   ]
 }

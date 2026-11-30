@@ -15,9 +15,44 @@
   },
   "elementId": "item111",
   "href": "https://everynoise.com/artistprofile.html?id=6wM2ScKuNRfXbJZQ8spfVp",
-  "id": "6wM2ScKuNRfXbJZQ8spfVp",
+  "spotifyId": "6wM2ScKuNRfXbJZQ8spfVp",
+  "itunesId": null,
   "genres": [
-    "traprun",
-    "samuraitrap"
+    {
+      "genreName": "traprun",
+      "positioning": {
+        "top": 3857,
+        "left": 746
+      },
+      "style": {
+        "color": "#ba8d4e",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5df7c3bdafed6e735872024dcc23d000221acf0e",
+        "title": "e.g. NOIXES \"Secret\"",
+        "trackId": "3pssrlLEYML2bdUvvfTc3B"
+      },
+      "elementId": "item863",
+      "href": "https://everynoise.com/engenremap-traprun.html"
+    },
+    {
+      "genreName": "samurai trap",
+      "positioning": {
+        "top": 3026,
+        "left": 903
+      },
+      "style": {
+        "color": "#b1917c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fd22454a740d68e0a8211b2c912dfd3dc7249242",
+        "title": "e.g. K4rl \"Shiro\"",
+        "trackId": "33ilaYDC2HGXVEKj8rtYMy"
+      },
+      "elementId": "item3112",
+      "href": "https://everynoise.com/engenremap-samuraitrap.html"
+    }
   ]
 }

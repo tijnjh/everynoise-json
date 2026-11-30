@@ -15,13 +15,116 @@
   },
   "elementId": "item109",
   "href": "https://everynoise.com/artistprofile.html?id=0DjAjUeZwSixK0dRwplBXb",
-  "id": "0DjAjUeZwSixK0dRwplBXb",
+  "spotifyId": "0DjAjUeZwSixK0dRwplBXb",
+  "itunesId": null,
   "genres": [
-    "musicamexicana",
-    "corrido",
-    "norteno",
-    "sierreno",
-    "sadsierreno",
-    "banda"
+    {
+      "genreName": "musica mexicana",
+      "positioning": {
+        "top": 13121,
+        "left": 986
+      },
+      "style": {
+        "color": "#988f04",
+        "fontSize": "126%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/77d607329b195dceb8adc4fac811e2456c5ef410",
+        "title": "e.g. Voz De Mando \"Levantando Polvadera\"",
+        "trackId": "4rQyZTWAh23M9fndTO0TWG"
+      },
+      "elementId": "item12",
+      "href": "https://everynoise.com/engenremap-musicamexicana.html"
+    },
+    {
+      "genreName": "corrido",
+      "positioning": {
+        "top": 13324,
+        "left": 1062
+      },
+      "style": {
+        "color": "#a28b01",
+        "fontSize": "122%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cdb979187e3efd6a89c8cd8d3688f5818d8adb48",
+        "title": "e.g. Código FN \"Mood Malandro\"",
+        "trackId": "0zhymr6RqNuvp0RMIvdpdA"
+      },
+      "elementId": "item21",
+      "href": "https://everynoise.com/engenremap-corrido.html"
+    },
+    {
+      "genreName": "norteno",
+      "positioning": {
+        "top": 12859,
+        "left": 1021
+      },
+      "style": {
+        "color": "#988e03",
+        "fontSize": "122%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5de4dbcb2385cecb5cb6f73d8f85438f956ff897",
+        "title": "e.g. Los Huracanes del Norte \"El Gato De Chihuahua\"",
+        "trackId": "1PKoT3dROitNnZQch89TgT"
+      },
+      "elementId": "item23",
+      "href": "https://everynoise.com/engenremap-norteno.html"
+    },
+    {
+      "genreName": "sierreno",
+      "positioning": {
+        "top": 13402,
+        "left": 1032
+      },
+      "style": {
+        "color": "#9f8d01",
+        "fontSize": "121%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3c714f7761f69f05e01a9ef084e6f31d2f4a643d",
+        "title": "e.g. Hijos De Barron \"Y Si Se Quiere Ir\"",
+        "trackId": "2qWX4mvuOfCvGgHAV1sWQO"
+      },
+      "elementId": "item24",
+      "href": "https://everynoise.com/engenremap-sierreno.html"
+    },
+    {
+      "genreName": "sad sierreno",
+      "positioning": {
+        "top": 13185,
+        "left": 1005
+      },
+      "style": {
+        "color": "#9a9101",
+        "fontSize": "121%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6b696210aaae9dd245c0a6c0adc6e9dd8afee523",
+        "title": "e.g. Nivel \"Adueñarme\"",
+        "trackId": "4zneNpRMfRSdhsFTZbYZLN"
+      },
+      "elementId": "item28",
+      "href": "https://everynoise.com/engenremap-sadsierreno.html"
+    },
+    {
+      "genreName": "banda",
+      "positioning": {
+        "top": 11092,
+        "left": 994
+      },
+      "style": {
+        "color": "#998e06",
+        "fontSize": "118%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a9da152ba095773913e1826bfd19c78609b43496",
+        "title": "e.g. Banda Clave Nueva \"Cuál Adiós\"",
+        "trackId": "5R9lPFnoJGppR1MsI7vHxy"
+      },
+      "elementId": "item37",
+      "href": "https://everynoise.com/engenremap-banda.html"
+    }
   ]
 }

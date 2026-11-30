@@ -15,9 +15,44 @@
   },
   "elementId": "item101",
   "href": "https://everynoise.com/artistprofile.html?id=6t7nbFAc2dUa7oNu7kBOui",
-  "id": "6t7nbFAc2dUa7oNu7kBOui",
+  "spotifyId": "6t7nbFAc2dUa7oNu7kBOui",
+  "itunesId": 549176,
   "genres": [
-    "hippop",
-    "gospelrb"
+    {
+      "genreName": "hip pop",
+      "positioning": {
+        "top": 5113,
+        "left": 1013
+      },
+      "style": {
+        "color": "#a68605",
+        "fontSize": "111%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/53db459e35419d85ead0512b5144df7e1e176f6b",
+        "title": "e.g. Eve \"Let Me Blow Ya Mind\"",
+        "trackId": "3RmKpob8xzv1pzHEQrMJah"
+      },
+      "elementId": "item126",
+      "href": "https://everynoise.com/engenremap-hippop.html"
+    },
+    {
+      "genreName": "gospel r&b",
+      "positioning": {
+        "top": 10056,
+        "left": 694
+      },
+      "style": {
+        "color": "#958607",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/985f1fc115d4671ab2f3f15422bfbed261b62282",
+        "title": "e.g. Alexis Spight \"Imagine Me\"",
+        "trackId": "3YKEAKFs6FBjAAolCIFOsv"
+      },
+      "elementId": "item1515",
+      "href": "https://everynoise.com/engenremap-gospelrb.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item69",
   "href": "https://everynoise.com/artistprofile.html?id=7zjlJAChJEJweQEw5cwAnO",
-  "id": "7zjlJAChJEJweQEw5cwAnO",
+  "spotifyId": "7zjlJAChJEJweQEw5cwAnO",
+  "itunesId": null,
   "genres": [
-    "surfpunk",
-    "canadiangaragerock"
+    {
+      "genreName": "surf punk",
+      "positioning": {
+        "top": 8210,
+        "left": 306
+      },
+      "style": {
+        "color": "#cd5e59",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e231893d615d5b3bcbc6093dc1e35aa44590af82",
+        "title": "e.g. Beach Goons \"Hunny Bunnies\"",
+        "trackId": "5f374Wc8HcUD37RHmNxDNO"
+      },
+      "elementId": "item1394",
+      "href": "https://everynoise.com/engenremap-surfpunk.html"
+    },
+    {
+      "genreName": "canadian garage rock",
+      "positioning": {
+        "top": 10415,
+        "left": 386
+      },
+      "style": {
+        "color": "#c46239",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/09828267d4f05cf0dc5c9001daa7ab8a9fdbccfe",
+        "title": "e.g. The Spaceshits \"Can't Fool With Me\"",
+        "trackId": "5VQe4YIBhwcs7XsiHond9O"
+      },
+      "elementId": "item3026",
+      "href": "https://everynoise.com/engenremap-canadiangaragerock.html"
+    }
   ]
 }

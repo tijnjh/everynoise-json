@@ -15,9 +15,44 @@
   },
   "elementId": "item217",
   "href": "https://everynoise.com/artistprofile.html?id=5IezamU3T11aVld0KDGL0A",
-  "id": "5IezamU3T11aVld0KDGL0A",
+  "spotifyId": "5IezamU3T11aVld0KDGL0A",
+  "itunesId": 1455633264,
   "genres": [
-    "neoclassical",
-    "israelifolk"
+    {
+      "genreName": "neo-classical",
+      "positioning": {
+        "top": 20923,
+        "left": 512
+      },
+      "style": {
+        "color": "#27abda",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/619f2e72c100b8f8fbc45c0ed96cd0f457054132",
+        "title": "e.g. Jesse Brown \"Under A Tree\"",
+        "trackId": "4NdYGPJgcPBMYhHea8oCVg"
+      },
+      "elementId": "item411",
+      "href": "https://everynoise.com/engenremap-neoclassical.html"
+    },
+    {
+      "genreName": "israeli folk",
+      "positioning": {
+        "top": 15107,
+        "left": 519
+      },
+      "style": {
+        "color": "#5da160",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7e8e0a618d0affabf742d0fd38ddd6439e632ac0",
+        "title": "e.g. Alawan Ensemble \"Shahrazad\"",
+        "trackId": "3a9lHdoJq3kL8CE7gLVQCq"
+      },
+      "elementId": "item2503",
+      "href": "https://everynoise.com/engenremap-israelifolk.html"
+    }
   ]
 }

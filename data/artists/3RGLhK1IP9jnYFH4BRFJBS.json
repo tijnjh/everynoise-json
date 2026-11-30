@@ -15,11 +15,80 @@
   },
   "elementId": "item108",
   "href": "https://everynoise.com/artistprofile.html?id=3RGLhK1IP9jnYFH4BRFJBS",
-  "id": "3RGLhK1IP9jnYFH4BRFJBS",
+  "spotifyId": "3RGLhK1IP9jnYFH4BRFJBS",
+  "itunesId": null,
   "genres": [
-    "rock",
-    "permanentwave",
-    "alternativerock",
-    "punk"
+    {
+      "genreName": "rock",
+      "positioning": {
+        "top": 11552,
+        "left": 563
+      },
+      "style": {
+        "color": "#ac7119",
+        "fontSize": "141%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c5efbed38649f0676181dc6bb6e3c8644925726e",
+        "title": "e.g. Black Sabbath \"Paranoid - 2012 - Remaster\"",
+        "trackId": "1Y373MqadDRtclJNdnUXVc"
+      },
+      "elementId": "item3",
+      "href": "https://everynoise.com/engenremap-rock.html"
+    },
+    {
+      "genreName": "permanent wave",
+      "positioning": {
+        "top": 8984,
+        "left": 488
+      },
+      "style": {
+        "color": "#ab791f",
+        "fontSize": "124%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/03da0b85c9fa2fb5e621e97d4fb145a17aaf7ef1",
+        "title": "e.g. Pixies \"Where Is My Mind? - Remastered\"",
+        "trackId": "7wCmS9TTVUcIhRalDYFgPy"
+      },
+      "elementId": "item16",
+      "href": "https://everynoise.com/engenremap-permanentwave.html"
+    },
+    {
+      "genreName": "alternative rock",
+      "positioning": {
+        "top": 9647,
+        "left": 416
+      },
+      "style": {
+        "color": "#b86d33",
+        "fontSize": "118%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/eca519f0a85862d9510d57d59df557081d375e3a",
+        "title": "e.g. The White Stripes \"Seven Nation Army\"",
+        "trackId": "3dPQuX8Gs42Y7b454ybpMR"
+      },
+      "elementId": "item36",
+      "href": "https://everynoise.com/engenremap-alternativerock.html"
+    },
+    {
+      "genreName": "punk",
+      "positioning": {
+        "top": 8873,
+        "left": 350
+      },
+      "style": {
+        "color": "#d75421",
+        "fontSize": "111%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fca55654c7bbd62eaa1455a33b0dfaf8c9503d1c",
+        "title": "e.g. Dead Kennedys \"Holiday in Cambodia - Single Version\"",
+        "trackId": "6ZR7gzHIvcj4qvo5q4kqXN"
+      },
+      "elementId": "item114",
+      "href": "https://everynoise.com/engenremap-punk.html"
+    }
   ]
 }

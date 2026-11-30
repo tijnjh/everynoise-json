@@ -15,9 +15,44 @@
   },
   "elementId": "item143",
   "href": "https://everynoise.com/artistprofile.html?id=0b2GL7Y02vu50qieoQmw1w",
-  "id": "0b2GL7Y02vu50qieoQmw1w",
+  "spotifyId": "0b2GL7Y02vu50qieoQmw1w",
+  "itunesId": null,
   "genres": [
-    "reggaeton",
-    "cubaton"
+    {
+      "genreName": "reggaeton",
+      "positioning": {
+        "top": 3087,
+        "left": 1173
+      },
+      "style": {
+        "color": "#c08f02",
+        "fontSize": "131%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3c1278cf0eb6aba0f72552a3aa469dfed37d8e75",
+        "title": "e.g. Zion \"More\"",
+        "trackId": "0AAl3LtvIhEilWXZmYHeh5"
+      },
+      "elementId": "item7",
+      "href": "https://everynoise.com/engenremap-reggaeton.html"
+    },
+    {
+      "genreName": "cubaton",
+      "positioning": {
+        "top": 4342,
+        "left": 1084
+      },
+      "style": {
+        "color": "#ce8602",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f8ad9af83db58ba44957bcb1e99aff51026a27fe",
+        "title": "e.g. El Yonki \"La Envidia No Mata Pero Mortifica\"",
+        "trackId": "6swvzZ99RBvdlPsbic0oEE"
+      },
+      "elementId": "item917",
+      "href": "https://everynoise.com/engenremap-cubaton.html"
+    }
   ]
 }

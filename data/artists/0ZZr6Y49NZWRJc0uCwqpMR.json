@@ -15,9 +15,44 @@
   },
   "elementId": "item32",
   "href": "https://everynoise.com/artistprofile.html?id=0ZZr6Y49NZWRJc0uCwqpMR",
-  "id": "0ZZr6Y49NZWRJc0uCwqpMR",
+  "spotifyId": "0ZZr6Y49NZWRJc0uCwqpMR",
+  "itunesId": 158574,
   "genres": [
-    "britpop",
-    "welshrock"
+    {
+      "genreName": "britpop",
+      "positioning": {
+        "top": 6827,
+        "left": 374
+      },
+      "style": {
+        "color": "#b97620",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/965410f1ef2fedb9474077ae8c6f4de167493863",
+        "title": "e.g. The Bluetones \"Slight Return\"",
+        "trackId": "3SyPTIK2xO4UhlpmKPsnK6"
+      },
+      "elementId": "item288",
+      "href": "https://everynoise.com/engenremap-britpop.html"
+    },
+    {
+      "genreName": "welsh rock",
+      "positioning": {
+        "top": 7174,
+        "left": 380
+      },
+      "style": {
+        "color": "#b6771a",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4eafc99653bae4e5815fed3ae6467726e98341d0",
+        "title": "e.g. Yr Ods \"Y Bêl yn Rowlio\"",
+        "trackId": "7ixzHhNTLNmlQ0sOLrwLnm"
+      },
+      "elementId": "item1347",
+      "href": "https://everynoise.com/engenremap-welshrock.html"
+    }
   ]
 }

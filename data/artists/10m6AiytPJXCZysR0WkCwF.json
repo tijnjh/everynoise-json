@@ -15,10 +15,62 @@
   },
   "elementId": "item74",
   "href": "https://everynoise.com/artistprofile.html?id=10m6AiytPJXCZysR0WkCwF",
-  "id": "10m6AiytPJXCZysR0WkCwF",
+  "spotifyId": "10m6AiytPJXCZysR0WkCwF",
+  "itunesId": null,
   "genres": [
-    "japanesejazz",
-    "classicjapanesejazz",
-    "spiritualjazz"
+    {
+      "genreName": "japanese jazz",
+      "positioning": {
+        "top": 14552,
+        "left": 779
+      },
+      "style": {
+        "color": "#7a8d97",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a1ba59e6e4bb0465d51a9053457e852f75ad6695",
+        "title": "e.g. Chihiro Yamanaka \"To S.\"",
+        "trackId": "1fxupOuHbut5ml1Dsu4q2c"
+      },
+      "elementId": "item2564",
+      "href": "https://everynoise.com/engenremap-japanesejazz.html"
+    },
+    {
+      "genreName": "classic japanese jazz",
+      "positioning": {
+        "top": 14847,
+        "left": 736
+      },
+      "style": {
+        "color": "#708d7d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7d9b430325223f7d8756d9d0903121cba18c9423",
+        "title": "e.g. TAKAO UEMATSU \"Invitation\"",
+        "trackId": "0cUwc8zyR080D1XEBBsl7J"
+      },
+      "elementId": "item2667",
+      "href": "https://everynoise.com/engenremap-classicjapanesejazz.html"
+    },
+    {
+      "genreName": "spiritual jazz",
+      "positioning": {
+        "top": 17212,
+        "left": 680
+      },
+      "style": {
+        "color": "#6e8360",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/089cc3f9b9a67642a4726347e41f086772e28254",
+        "title": "e.g. Alice Coltrane \"Turiya & Ramakrishna\"",
+        "trackId": "4DVu7YgHVJaeN0C7HNpy2q"
+      },
+      "elementId": "item3630",
+      "href": "https://everynoise.com/engenremap-spiritualjazz.html"
+    }
   ]
 }

@@ -15,10 +15,62 @@
   },
   "elementId": "item24",
   "href": "https://everynoise.com/artistprofile.html?id=3AA28KZvwAUcZuOKwyblJQ",
-  "id": "3AA28KZvwAUcZuOKwyblJQ",
+  "spotifyId": "3AA28KZvwAUcZuOKwyblJQ",
+  "itunesId": 567072,
   "genres": [
-    "rock",
-    "modernrock",
-    "alternativehiphop"
+    {
+      "genreName": "rock",
+      "positioning": {
+        "top": 11552,
+        "left": 563
+      },
+      "style": {
+        "color": "#ac7119",
+        "fontSize": "141%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c5efbed38649f0676181dc6bb6e3c8644925726e",
+        "title": "e.g. Black Sabbath \"Paranoid - 2012 - Remaster\"",
+        "trackId": "1Y373MqadDRtclJNdnUXVc"
+      },
+      "elementId": "item3",
+      "href": "https://everynoise.com/engenremap-rock.html"
+    },
+    {
+      "genreName": "modern rock",
+      "positioning": {
+        "top": 5689,
+        "left": 471
+      },
+      "style": {
+        "color": "#bd7812",
+        "fontSize": "127%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a7a72315d777f4ed078d955238f9db158c915fc1",
+        "title": "e.g. Cage The Elephant \"Cigarette Daydreams\"",
+        "trackId": "2tznHmp70DxMyr2XhWLOW0"
+      },
+      "elementId": "item10",
+      "href": "https://everynoise.com/engenremap-modernrock.html"
+    },
+    {
+      "genreName": "alternative hip hop",
+      "positioning": {
+        "top": 11265,
+        "left": 977
+      },
+      "style": {
+        "color": "#b17722",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e509ca2df41771f01e4f5ca6fad82ba6827d5423",
+        "title": "e.g. Jaylib \"The Official\"",
+        "trackId": "4hKn3UprlDFgjOZ1CtufBr"
+      },
+      "elementId": "item210",
+      "href": "https://everynoise.com/engenremap-alternativehiphop.html"
+    }
   ]
 }

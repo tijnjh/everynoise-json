@@ -15,9 +15,44 @@
   },
   "elementId": "item42",
   "href": "https://everynoise.com/artistprofile.html?id=6HIK2qYmw1qzQCrEixfkiE",
-  "id": "6HIK2qYmw1qzQCrEixfkiE",
+  "spotifyId": "6HIK2qYmw1qzQCrEixfkiE",
+  "itunesId": 1287645332,
   "genres": [
-    "deeptalentshow",
-    "fortwayneindie"
+    {
+      "genreName": "deep talent show",
+      "positioning": {
+        "top": 9819,
+        "left": 544
+      },
+      "style": {
+        "color": "#939007",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b0318a0f310a196742a2ccb01a12aa53f3fc0125",
+        "title": "e.g. Sylvia Yacoub \"My Heart Will Go On - The Voice Performance\"",
+        "trackId": "1uW6765CbPampKjVnltYaP"
+      },
+      "elementId": "item1835",
+      "href": "https://everynoise.com/engenremap-deeptalentshow.html"
+    },
+    {
+      "genreName": "fort wayne indie",
+      "positioning": {
+        "top": 10158,
+        "left": 484
+      },
+      "style": {
+        "color": "#a77b3c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5db59d08b4db8124be6106ca12a9e7f46b603236",
+        "title": "e.g. Addison Agen \"Tennessee Rain - The Voice Performance\"",
+        "trackId": "54p39OJ544KF6iFeCzbVjs"
+      },
+      "elementId": "item5316",
+      "href": "https://everynoise.com/engenremap-fortwayneindie.html"
+    }
   ]
 }

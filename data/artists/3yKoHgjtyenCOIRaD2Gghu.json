@@ -15,9 +15,44 @@
   },
   "elementId": "item1",
   "href": "https://everynoise.com/artistprofile.html?id=3yKoHgjtyenCOIRaD2Gghu",
-  "id": "3yKoHgjtyenCOIRaD2Gghu",
+  "spotifyId": "3yKoHgjtyenCOIRaD2Gghu",
+  "itunesId": 1028904635,
   "genres": [
-    "backgroundmusic",
-    "dinnerjazz"
+    {
+      "genreName": "background music",
+      "positioning": {
+        "top": 18907,
+        "left": 158
+      },
+      "style": {
+        "color": "#2b98ce",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d889afe3171faa7254340bdf8b5b327d4042f322",
+        "title": "e.g. Miranda Moniz \"Vá Devagar\"",
+        "trackId": "34ttyToe7nrqpvxu9XMyr0"
+      },
+      "elementId": "item638",
+      "href": "https://everynoise.com/engenremap-backgroundmusic.html"
+    },
+    {
+      "genreName": "dinner jazz",
+      "positioning": {
+        "top": 15839,
+        "left": 1026
+      },
+      "style": {
+        "color": "#32a9b7",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6faab8d97cc4047d38341908bc6ec1fcc36e54d4",
+        "title": "e.g. Bossa Nova Jams Café \"Morning Coffee House\"",
+        "trackId": "3FvzUIeQVSZxcPKaX3vMWO"
+      },
+      "elementId": "item934",
+      "href": "https://everynoise.com/engenremap-dinnerjazz.html"
+    }
   ]
 }

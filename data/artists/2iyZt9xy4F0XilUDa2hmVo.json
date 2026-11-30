@@ -15,9 +15,44 @@
   },
   "elementId": "item102",
   "href": "https://everynoise.com/artistprofile.html?id=2iyZt9xy4F0XilUDa2hmVo",
-  "id": "2iyZt9xy4F0XilUDa2hmVo",
+  "spotifyId": "2iyZt9xy4F0XilUDa2hmVo",
+  "itunesId": 637091746,
   "genres": [
-    "psychgaze",
-    "australianshoegaze"
+    {
+      "genreName": "psych gaze",
+      "positioning": {
+        "top": 8730,
+        "left": 196
+      },
+      "style": {
+        "color": "#ab7e80",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/10dbc2603aaa383462a27af9feb91a279522ea44",
+        "title": "e.g. Black Market Karma \"Looner\"",
+        "trackId": "1JNcxkr2wBGkoNMIMVJreN"
+      },
+      "elementId": "item3655",
+      "href": "https://everynoise.com/engenremap-psychgaze.html"
+    },
+    {
+      "genreName": "australian shoegaze",
+      "positioning": {
+        "top": 8668,
+        "left": 156
+      },
+      "style": {
+        "color": "#ab7d94",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e5b39e5927ec551a1ac726e05341bdd51ede26f5",
+        "title": "e.g. Flyying Colours \"Long Holiday\"",
+        "trackId": "3Lp99XSPw1pywTDOL3MaUm"
+      },
+      "elementId": "item5432",
+      "href": "https://everynoise.com/engenremap-australianshoegaze.html"
+    }
   ]
 }

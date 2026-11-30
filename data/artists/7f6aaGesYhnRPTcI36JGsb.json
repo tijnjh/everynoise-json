@@ -15,10 +15,62 @@
   },
   "elementId": "item189",
   "href": "https://everynoise.com/artistprofile.html?id=7f6aaGesYhnRPTcI36JGsb",
-  "id": "7f6aaGesYhnRPTcI36JGsb",
+  "spotifyId": "7f6aaGesYhnRPTcI36JGsb",
+  "itunesId": null,
   "genres": [
-    "metalcore",
-    "numetalcore",
-    "melodichardcore"
+    {
+      "genreName": "metalcore",
+      "positioning": {
+        "top": 5143,
+        "left": 207
+      },
+      "style": {
+        "color": "#e65121",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8e092b34292c9e65ebb185de3e118d15bfd39093",
+        "title": "e.g. Kingdom Of Giants \"Wasted Space\"",
+        "trackId": "2swqb0ij8Xpksi4A7tqE6i"
+      },
+      "elementId": "item172",
+      "href": "https://everynoise.com/engenremap-metalcore.html"
+    },
+    {
+      "genreName": "nu-metalcore",
+      "positioning": {
+        "top": 3937,
+        "left": 296
+      },
+      "style": {
+        "color": "#e35723",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/25ab3edbf2de44fe9a478176fe95aa9748df68da",
+        "title": "e.g. VCTMS \"The Duality Of Suffering\"",
+        "trackId": "0F64ZLNFwud7JHbVQeh9ts"
+      },
+      "elementId": "item1058",
+      "href": "https://everynoise.com/engenremap-numetalcore.html"
+    },
+    {
+      "genreName": "melodic hardcore",
+      "positioning": {
+        "top": 8693,
+        "left": 245
+      },
+      "style": {
+        "color": "#e74e15",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a013b987d3c93c8a6073acb358d47d07b0c5b0ce",
+        "title": "e.g. Strike Anywhere \"I'm Your Opposite Number\"",
+        "trackId": "4eFitXM5sj5S708388O7D3"
+      },
+      "elementId": "item2006",
+      "href": "https://everynoise.com/engenremap-melodichardcore.html"
+    }
   ]
 }

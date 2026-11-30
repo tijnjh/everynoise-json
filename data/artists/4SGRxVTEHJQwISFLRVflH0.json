@@ -15,9 +15,44 @@
   },
   "elementId": "item32",
   "href": "https://everynoise.com/artistprofile.html?id=4SGRxVTEHJQwISFLRVflH0",
-  "id": "4SGRxVTEHJQwISFLRVflH0",
+  "spotifyId": "4SGRxVTEHJQwISFLRVflH0",
+  "itunesId": 19449699,
   "genres": [
-    "irishclassical",
-    "irishcontemporaryclassical"
+    {
+      "genreName": "irish classical",
+      "positioning": {
+        "top": 21902,
+        "left": 310
+      },
+      "style": {
+        "color": "#1fa085",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fd0593c5de6c785e64725cfd36b87733615aad2a",
+        "title": "e.g. John Field \"Nocturne No. 2 in C Minor\"",
+        "trackId": "6cDytuMZ5Z4iMEhK65HiHL"
+      },
+      "elementId": "item4163",
+      "href": "https://everynoise.com/engenremap-irishclassical.html"
+    },
+    {
+      "genreName": "irish contemporary classical",
+      "positioning": {
+        "top": 19633,
+        "left": 368
+      },
+      "style": {
+        "color": "#30987c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3c01e1f2836854f5f9824cfa4fd6d31e28d1abe0",
+        "title": "e.g. Michael McGlynn \"Where All Roses Go\"",
+        "trackId": "7npTo4frjnKFXRS1QzipYP"
+      },
+      "elementId": "item5430",
+      "href": "https://everynoise.com/engenremap-irishcontemporaryclassical.html"
+    }
   ]
 }

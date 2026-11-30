@@ -15,9 +15,44 @@
   },
   "elementId": "item113",
   "href": "https://everynoise.com/artistprofile.html?id=7qTUKYzO77RvL1Kxie0xUO",
-  "id": "7qTUKYzO77RvL1Kxie0xUO",
+  "spotifyId": "7qTUKYzO77RvL1Kxie0xUO",
+  "itunesId": null,
   "genres": [
-    "modernalternativerock",
-    "rebelblues"
+    {
+      "genreName": "modern alternative rock",
+      "positioning": {
+        "top": 5114,
+        "left": 443
+      },
+      "style": {
+        "color": "#be7713",
+        "fontSize": "112%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/19089162cd7d61e5cc80fbc1623332df0c59baa3",
+        "title": "e.g. Nothing But Thieves \"Overcome\"",
+        "trackId": "2YmJZWGcy0yONMCsEKOuVD"
+      },
+      "elementId": "item91",
+      "href": "https://everynoise.com/engenremap-modernalternativerock.html"
+    },
+    {
+      "genreName": "rebel blues",
+      "positioning": {
+        "top": 4951,
+        "left": 559
+      },
+      "style": {
+        "color": "#ab8447",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/26568a57fcd5719eddf13424a4cac3efa6c8645c",
+        "title": "e.g. JAXSON GAMBLE \"Let's Go\"",
+        "trackId": "6RSuGXM9GVMdXaI8ifGm8d"
+      },
+      "elementId": "item986",
+      "href": "https://everynoise.com/engenremap-rebelblues.html"
+    }
   ]
 }

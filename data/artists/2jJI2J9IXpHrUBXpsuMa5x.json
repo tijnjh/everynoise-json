@@ -15,10 +15,62 @@
   },
   "elementId": "item130",
   "href": "https://everynoise.com/artistprofile.html?id=2jJI2J9IXpHrUBXpsuMa5x",
-  "id": "2jJI2J9IXpHrUBXpsuMa5x",
+  "spotifyId": "2jJI2J9IXpHrUBXpsuMa5x",
+  "itunesId": 2532130,
   "genres": [
-    "rocksteady",
-    "earlyreggae",
-    "vintagereggae"
+    {
+      "genreName": "rocksteady",
+      "positioning": {
+        "top": 8495,
+        "left": 1210
+      },
+      "style": {
+        "color": "#839029",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7ae04efcca8453e89de2e356228cfc5ae6318366",
+        "title": "e.g. The Clarendonians \"Rudie Bam Bam\"",
+        "trackId": "13hpBbo65O7oKUhXmJPBKM"
+      },
+      "elementId": "item1557",
+      "href": "https://everynoise.com/engenremap-rocksteady.html"
+    },
+    {
+      "genreName": "early reggae",
+      "positioning": {
+        "top": 9028,
+        "left": 1200
+      },
+      "style": {
+        "color": "#848f3d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7774f00f6549d76abe39f70c39c9c05c2f529f82",
+        "title": "e.g. Lloyd Charmers \"Lost Without You\"",
+        "trackId": "7eK4dCRo8c2lVfMM6gdauz"
+      },
+      "elementId": "item2885",
+      "href": "https://everynoise.com/engenremap-earlyreggae.html"
+    },
+    {
+      "genreName": "vintage reggae",
+      "positioning": {
+        "top": 7667,
+        "left": 1244
+      },
+      "style": {
+        "color": "#7f924e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/72571794a137beae0af15115d614beacadab44e5",
+        "title": "e.g. Carlton & The Shoes \"Love Me Forever\"",
+        "trackId": "1z0We51LrOGniEJVk9Aid9"
+      },
+      "elementId": "item5205",
+      "href": "https://everynoise.com/engenremap-vintagereggae.html"
+    }
   ]
 }

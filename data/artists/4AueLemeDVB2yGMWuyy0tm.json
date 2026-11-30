@@ -15,9 +15,44 @@
   },
   "elementId": "item104",
   "href": "https://everynoise.com/artistprofile.html?id=4AueLemeDVB2yGMWuyy0tm",
-  "id": "4AueLemeDVB2yGMWuyy0tm",
+  "spotifyId": "4AueLemeDVB2yGMWuyy0tm",
+  "itunesId": null,
   "genres": [
-    "hardwave",
-    "neogrime"
+    {
+      "genreName": "hardwave",
+      "positioning": {
+        "top": 4705,
+        "left": 537
+      },
+      "style": {
+        "color": "#ab917f",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3d3a345234bfa36f0641129dd0764350a8a372dc",
+        "title": "e.g. Affectwave \"Npg\"",
+        "trackId": "0lQ4x9DsByICeyJNJBLnSQ"
+      },
+      "elementId": "item877",
+      "href": "https://everynoise.com/engenremap-hardwave.html"
+    },
+    {
+      "genreName": "neo grime",
+      "positioning": {
+        "top": 4208,
+        "left": 627
+      },
+      "style": {
+        "color": "#af918c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cd24239f301f353a1f015026f721b204c0828eb0",
+        "title": "e.g. Vexxy \"All Night\"",
+        "trackId": "2WZvt5N4E2nKCY6fgQFWwE"
+      },
+      "elementId": "item4728",
+      "href": "https://everynoise.com/engenremap-neogrime.html"
+    }
   ]
 }

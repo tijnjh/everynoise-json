@@ -15,10 +15,62 @@
   },
   "elementId": "item45",
   "href": "https://everynoise.com/artistprofile.html?id=4j9NljhcHVYRIg9GPVs0QW",
-  "id": "4j9NljhcHVYRIg9GPVs0QW",
+  "spotifyId": "4j9NljhcHVYRIg9GPVs0QW",
+  "itunesId": null,
   "genres": [
-    "polishmetal",
-    "polishblackmetal",
-    "avantgardeblackmetal"
+    {
+      "genreName": "polish metal",
+      "positioning": {
+        "top": 7645,
+        "left": 192
+      },
+      "style": {
+        "color": "#db4f48",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/01ddbd0991e9928e345e54df07a0c81af424cb65",
+        "title": "e.g. Kat & Roman Kostrzewski \"Łza dla cieniów minionych\"",
+        "trackId": "0sEc7dzGAYl5qoIYalwu94"
+      },
+      "elementId": "item2596",
+      "href": "https://everynoise.com/engenremap-polishmetal.html"
+    },
+    {
+      "genreName": "polish black metal",
+      "positioning": {
+        "top": 9328,
+        "left": 88
+      },
+      "style": {
+        "color": "#d64282",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c3ef79def8921e958a019524cea2bcb84734bc48",
+        "title": "e.g. Martwa Aura \"Ślepowidzenie\"",
+        "trackId": "29QGkYU8hC19PuhARX4BxP"
+      },
+      "elementId": "item3348",
+      "href": "https://everynoise.com/engenremap-polishblackmetal.html"
+    },
+    {
+      "genreName": "avant-garde black metal",
+      "positioning": {
+        "top": 10098,
+        "left": 106
+      },
+      "style": {
+        "color": "#c6507b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b66c75f1fb67cc09bba98ac763deab93d6864be4",
+        "title": "e.g. Ved Buens Ende \"I Sang for the Swans\"",
+        "trackId": "0hi38sQ6FM69mepBRJEpmq"
+      },
+      "elementId": "item4602",
+      "href": "https://everynoise.com/engenremap-avantgardeblackmetal.html"
+    }
   ]
 }

@@ -15,10 +15,62 @@
   },
   "elementId": "item130",
   "href": "https://everynoise.com/artistprofile.html?id=4DuwXHC9jOlAZZtQCkH5G1",
-  "id": "4DuwXHC9jOlAZZtQCkH5G1",
+  "spotifyId": "4DuwXHC9jOlAZZtQCkH5G1",
+  "itunesId": null,
   "genres": [
-    "mathcore",
-    "atlantametal",
-    "blackenedscreamo"
+    {
+      "genreName": "mathcore",
+      "positioning": {
+        "top": 10477,
+        "left": 181
+      },
+      "style": {
+        "color": "#dd4564",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/085980fbbd0da7b80fa370ddf6dfdce85f08e7af",
+        "title": "e.g. Black Matter Device \"Buckshot Mouthwash\"",
+        "trackId": "1QXMjcNWf8YJUK3p8HtEck"
+      },
+      "elementId": "item2042",
+      "href": "https://everynoise.com/engenremap-mathcore.html"
+    },
+    {
+      "genreName": "atlanta metal",
+      "positioning": {
+        "top": 5978,
+        "left": 201
+      },
+      "style": {
+        "color": "#e44f42",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8b34dc989432523386f059bda8ef6217b35ee9d2",
+        "title": "e.g. Mastodon \"Blood and Thunder\"",
+        "trackId": "3jagGO7eHHuaD53ibehkux"
+      },
+      "elementId": "item2194",
+      "href": "https://everynoise.com/engenremap-atlantametal.html"
+    },
+    {
+      "genreName": "blackened screamo",
+      "positioning": {
+        "top": 10391,
+        "left": 203
+      },
+      "style": {
+        "color": "#c25e7f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c73d9085fea374f86c6b93a27bd6b9ed58865830",
+        "title": "e.g. Respire \"To Our Dead Friends\"",
+        "trackId": "6FbOV9p0ZCJKzuynV7mhqU"
+      },
+      "elementId": "item4125",
+      "href": "https://everynoise.com/engenremap-blackenedscreamo.html"
+    }
   ]
 }

@@ -15,10 +15,62 @@
   },
   "elementId": "item103",
   "href": "https://everynoise.com/artistprofile.html?id=6M0BcAcPSDpABYnNPf8oQE",
-  "id": "6M0BcAcPSDpABYnNPf8oQE",
+  "spotifyId": "6M0BcAcPSDpABYnNPf8oQE",
+  "itunesId": null,
   "genres": [
-    "nederpop",
-    "hammondorgan",
-    "dutchprog"
+    {
+      "genreName": "nederpop",
+      "positioning": {
+        "top": 12338,
+        "left": 615
+      },
+      "style": {
+        "color": "#868713",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/25242b870979fd70243b80448294fc4b5f85b5fe",
+        "title": "e.g. Earth & Fire \"Weekend\"",
+        "trackId": "5COEZEGmgolCyrMZPvWviH"
+      },
+      "elementId": "item1188",
+      "href": "https://everynoise.com/engenremap-nederpop.html"
+    },
+    {
+      "genreName": "hammond organ",
+      "positioning": {
+        "top": 14662,
+        "left": 893
+      },
+      "style": {
+        "color": "#82877a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/99f2f8044d9d2391d598619e6f2a7b83ed995805",
+        "title": "e.g. Jimmy Smith \"Midnight Special - Remastered 2007/Rudy Van Gelder Edition\"",
+        "trackId": "6oWhUfePc5h9r5pfw7wvPN"
+      },
+      "elementId": "item3125",
+      "href": "https://everynoise.com/engenremap-hammondorgan.html"
+    },
+    {
+      "genreName": "dutch prog",
+      "positioning": {
+        "top": 12154,
+        "left": 503
+      },
+      "style": {
+        "color": "#948639",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4a1f3950515c1228cdd99752e00c0afd4a7337c6",
+        "title": "e.g. Kayak \"Ruthless Queen\"",
+        "trackId": "3QtSipg5he2abXSKDw8K5e"
+      },
+      "elementId": "item3246",
+      "href": "https://everynoise.com/engenremap-dutchprog.html"
+    }
   ]
 }

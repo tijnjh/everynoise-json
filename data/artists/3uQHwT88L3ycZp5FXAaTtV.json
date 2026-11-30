@@ -15,9 +15,44 @@
   },
   "elementId": "item94",
   "href": "https://everynoise.com/artistprofile.html?id=3uQHwT88L3ycZp5FXAaTtV",
-  "id": "3uQHwT88L3ycZp5FXAaTtV",
+  "spotifyId": "3uQHwT88L3ycZp5FXAaTtV",
+  "itunesId": null,
   "genres": [
-    "swedishmetal",
-    "gothenburgmetal"
+    {
+      "genreName": "swedish metal",
+      "positioning": {
+        "top": 7891,
+        "left": 156
+      },
+      "style": {
+        "color": "#d9515e",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b50626139688fb2d89577134403b88f96607c41d",
+        "title": "e.g. Necrophobic \"Black Moon Rising\"",
+        "trackId": "07joZaONeftWMUyrXi7F7a"
+      },
+      "elementId": "item731",
+      "href": "https://everynoise.com/engenremap-swedishmetal.html"
+    },
+    {
+      "genreName": "gothenburg metal",
+      "positioning": {
+        "top": 6432,
+        "left": 194
+      },
+      "style": {
+        "color": "#dd5457",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f4f4e646e4c0d2d5e284730b8eb703b2cfdc8e07",
+        "title": "e.g. In Flames \"Only for the Weak\"",
+        "trackId": "0JBQnLKfLXmlkquabLtAgd"
+      },
+      "elementId": "item1573",
+      "href": "https://everynoise.com/engenremap-gothenburgmetal.html"
+    }
   ]
 }

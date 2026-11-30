@@ -15,9 +15,44 @@
   },
   "elementId": "item202",
   "href": "https://everynoise.com/artistprofile.html?id=5Uja5NwAaord75KaD0jLXv",
-  "id": "5Uja5NwAaord75KaD0jLXv",
+  "spotifyId": "5Uja5NwAaord75KaD0jLXv",
+  "itunesId": null,
   "genres": [
-    "melodicmetalcore",
-    "groovemetal"
+    {
+      "genreName": "melodic metalcore",
+      "positioning": {
+        "top": 5715,
+        "left": 201
+      },
+      "style": {
+        "color": "#e94c2f",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/819ad3103bc07695733e8148d15a569a08041464",
+        "title": "e.g. Unearth \"My Will Be Done\"",
+        "trackId": "76u2aab2a33Ohs7dOKoUOa"
+      },
+      "elementId": "item208",
+      "href": "https://everynoise.com/engenremap-melodicmetalcore.html"
+    },
+    {
+      "genreName": "groove metal",
+      "positioning": {
+        "top": 8552,
+        "left": 242
+      },
+      "style": {
+        "color": "#e6473b",
+        "fontSize": "106%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0caff60ca782cce034748c592e4823915d03f96c",
+        "title": "e.g. Cavalera Conspiracy \"Inflikted\"",
+        "trackId": "3bSnE01X7tezLVR8ppZjvB"
+      },
+      "elementId": "item374",
+      "href": "https://everynoise.com/engenremap-groovemetal.html"
+    }
   ]
 }

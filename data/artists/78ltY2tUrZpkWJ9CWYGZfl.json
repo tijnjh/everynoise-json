@@ -15,10 +15,62 @@
   },
   "elementId": "item57",
   "href": "https://everynoise.com/artistprofile.html?id=78ltY2tUrZpkWJ9CWYGZfl",
-  "id": "78ltY2tUrZpkWJ9CWYGZfl",
+  "spotifyId": "78ltY2tUrZpkWJ9CWYGZfl",
+  "itunesId": null,
   "genres": [
-    "taiwanpop",
-    "taiwanmetal",
-    "chinesemetalcore"
+    {
+      "genreName": "taiwan pop",
+      "positioning": {
+        "top": 8815,
+        "left": 581
+      },
+      "style": {
+        "color": "#948b0e",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a8cb1bdc83782deb3844b6ba7c66c41d0e0906e6",
+        "title": "e.g. Quarterback \"當我們不在一起\"",
+        "trackId": "2IrxQL5LAsqdXNOkDP4sAP"
+      },
+      "elementId": "item551",
+      "href": "https://everynoise.com/engenremap-taiwanpop.html"
+    },
+    {
+      "genreName": "taiwan metal",
+      "positioning": {
+        "top": 4834,
+        "left": 183
+      },
+      "style": {
+        "color": "#de505a",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bb75d9328cfea72271bbe834c4c0d7e0e3f58693",
+        "title": "e.g. Infernal Chaos \"Return Of Chaos\"",
+        "trackId": "1aVQ9HCavOyHNCw3mX1GpL"
+      },
+      "elementId": "item4969",
+      "href": "https://everynoise.com/engenremap-taiwanmetal.html"
+    },
+    {
+      "genreName": "chinese metalcore",
+      "positioning": {
+        "top": 3565,
+        "left": 247
+      },
+      "style": {
+        "color": "#e05829",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fcaa61223406ef32e4cfc830913f058149fe245d",
+        "title": "e.g. Instinct of Sight \"定格\"",
+        "trackId": "6h3dKpvznGDDhmr0WiO2AY"
+      },
+      "elementId": "item4971",
+      "href": "https://everynoise.com/engenremap-chinesemetalcore.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item141",
   "href": "https://everynoise.com/artistprofile.html?id=2ZXIEujgkSOHFk47ra8Z1m",
-  "id": "2ZXIEujgkSOHFk47ra8Z1m",
+  "spotifyId": "2ZXIEujgkSOHFk47ra8Z1m",
+  "itunesId": null,
   "genres": [
-    "turkishpop",
-    "karadenizturkuleri"
+    {
+      "genreName": "turkish pop",
+      "positioning": {
+        "top": 7681,
+        "left": 744
+      },
+      "style": {
+        "color": "#a2880b",
+        "fontSize": "112%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0402af5596e6ca5b7a9dbedc81b0621e2fbd13d4",
+        "title": "e.g. Burcu Güneş \"Anıları Yak\"",
+        "trackId": "46f5m73YzI227nseI9LquF"
+      },
+      "elementId": "item100",
+      "href": "https://everynoise.com/engenremap-turkishpop.html"
+    },
+    {
+      "genreName": "karadeniz turkuleri",
+      "positioning": {
+        "top": 12712,
+        "left": 718
+      },
+      "style": {
+        "color": "#97850d",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b30fcd5356d3f8267e78beddf2144bbcbee4f596",
+        "title": "e.g. Selçuk Balcı \"Deniz Üstünde Fener\"",
+        "trackId": "4ubZtLpRW7cFkjjvBxhYcp"
+      },
+      "elementId": "item1055",
+      "href": "https://everynoise.com/engenremap-karadenizturkuleri.html"
+    }
   ]
 }

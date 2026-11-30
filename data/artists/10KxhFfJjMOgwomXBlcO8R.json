@@ -15,12 +15,98 @@
   },
   "elementId": "item55",
   "href": "https://everynoise.com/artistprofile.html?id=10KxhFfJjMOgwomXBlcO8R",
-  "id": "10KxhFfJjMOgwomXBlcO8R",
+  "spotifyId": "10KxhFfJjMOgwomXBlcO8R",
+  "itunesId": null,
   "genres": [
-    "violao",
-    "latinclassical",
-    "brazilianclassical",
-    "choro",
-    "braziliancontemporaryclassical"
+    {
+      "genreName": "violao",
+      "positioning": {
+        "top": 18026,
+        "left": 899
+      },
+      "style": {
+        "color": "#549d60",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9d816b508d67ad6b8c74605cb784b0cbe365940a",
+        "title": "e.g. Marco Pereira \"Sons de Carrilhões\"",
+        "trackId": "6S7LRtGJhZ60R0M1ltcWmy"
+      },
+      "elementId": "item1204",
+      "href": "https://everynoise.com/engenremap-violao.html"
+    },
+    {
+      "genreName": "latin classical",
+      "positioning": {
+        "top": 20953,
+        "left": 748
+      },
+      "style": {
+        "color": "#3d9c7f",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5ab39045cf6947669f008767ede5cefdcdd5cc70",
+        "title": "e.g. Camargo Guarnieri \"Dansa brasileira\"",
+        "trackId": "1cLcL6WQY5wN92sHHGVZUu"
+      },
+      "elementId": "item1576",
+      "href": "https://everynoise.com/engenremap-latinclassical.html"
+    },
+    {
+      "genreName": "brazilian classical",
+      "positioning": {
+        "top": 20427,
+        "left": 537
+      },
+      "style": {
+        "color": "#34a19d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d514041bf7e6acf2016042836201d200c140c585",
+        "title": "e.g. Henrique Oswald \"En nacelle\"",
+        "trackId": "35otBCRXC8HdmRqndFStL0"
+      },
+      "elementId": "item2383",
+      "href": "https://everynoise.com/engenremap-brazilianclassical.html"
+    },
+    {
+      "genreName": "choro",
+      "positioning": {
+        "top": 18235,
+        "left": 901
+      },
+      "style": {
+        "color": "#5e9f91",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6fde1a384a4ad9c26e1d4267e231dd051f2e7b93",
+        "title": "e.g. Benedito Lacerda \"Um A Zero\"",
+        "trackId": "7hcGLZfZ9AW25kYaxeg1wa"
+      },
+      "elementId": "item3198",
+      "href": "https://everynoise.com/engenremap-choro.html"
+    },
+    {
+      "genreName": "brazilian contemporary classical",
+      "positioning": {
+        "top": 20865,
+        "left": 599
+      },
+      "style": {
+        "color": "#35a2b3",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9d2d13d07210ccc7fa840c8bffc2d9909e4cc158",
+        "title": "e.g. Radamés Gnattali \"Valsas Para Piano: Valsa No. 1, Lento\"",
+        "trackId": "2Bbl6TasRwoU9QIDoHBWhK"
+      },
+      "elementId": "item5654",
+      "href": "https://everynoise.com/engenremap-braziliancontemporaryclassical.html"
+    }
   ]
 }

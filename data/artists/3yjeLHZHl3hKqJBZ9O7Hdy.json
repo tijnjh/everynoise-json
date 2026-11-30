@@ -15,9 +15,44 @@
   },
   "elementId": "item10",
   "href": "https://everynoise.com/artistprofile.html?id=3yjeLHZHl3hKqJBZ9O7Hdy",
-  "id": "3yjeLHZHl3hKqJBZ9O7Hdy",
+  "spotifyId": "3yjeLHZHl3hKqJBZ9O7Hdy",
+  "itunesId": null,
   "genres": [
-    "australiantechno",
-    "nuelectro"
+    {
+      "genreName": "australian techno",
+      "positioning": {
+        "top": 1096,
+        "left": 1186
+      },
+      "style": {
+        "color": "#bc8cc8",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/081226097e5b2bb52e695b523f632291c7093659",
+        "title": "e.g. Nite Fleit \"Parallax\"",
+        "trackId": "3Zqb7PKdnTZ8vxKlOyUBfg"
+      },
+      "elementId": "item4318",
+      "href": "https://everynoise.com/engenremap-australiantechno.html"
+    },
+    {
+      "genreName": "nu electro",
+      "positioning": {
+        "top": 1478,
+        "left": 1219
+      },
+      "style": {
+        "color": "#b48ebb",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a236788d39af98594672839b3b77e3915ed78cfc",
+        "title": "e.g. Raw Mechanics \"Multifunction Assign\"",
+        "trackId": "0tRaTCXy6SZLm6PNqvRWDb"
+      },
+      "elementId": "item4931",
+      "href": "https://everynoise.com/engenremap-nuelectro.html"
+    }
   ]
 }

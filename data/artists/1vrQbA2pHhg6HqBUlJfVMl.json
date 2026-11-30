@@ -15,9 +15,44 @@
   },
   "elementId": "item99",
   "href": "https://everynoise.com/artistprofile.html?id=1vrQbA2pHhg6HqBUlJfVMl",
-  "id": "1vrQbA2pHhg6HqBUlJfVMl",
+  "spotifyId": "1vrQbA2pHhg6HqBUlJfVMl",
+  "itunesId": 276890162,
   "genres": [
-    "paganblackmetal",
-    "vikingblackmetal"
+    {
+      "genreName": "pagan black metal",
+      "positioning": {
+        "top": 10440,
+        "left": 67
+      },
+      "style": {
+        "color": "#ce4590",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/859b45ec00e96a214cba13cf8f89fccf7432193d",
+        "title": "e.g. Totalselfhatred \"Enlightment\"",
+        "trackId": "1ghbMdugKTOluXxDiIc1Pp"
+      },
+      "elementId": "item2397",
+      "href": "https://everynoise.com/engenremap-paganblackmetal.html"
+    },
+    {
+      "genreName": "viking black metal",
+      "positioning": {
+        "top": 8656,
+        "left": 78
+      },
+      "style": {
+        "color": "#cd537b",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/35f701eb5af62221a6ab423bfaaf9dcd7a7bd372",
+        "title": "e.g. Windir \"Journey to the End\"",
+        "trackId": "6heyQdo27FXSVTR0VS5F5H"
+      },
+      "elementId": "item3792",
+      "href": "https://everynoise.com/engenremap-vikingblackmetal.html"
+    }
   ]
 }

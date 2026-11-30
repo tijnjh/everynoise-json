@@ -15,9 +15,44 @@
   },
   "elementId": "item8",
   "href": "https://everynoise.com/artistprofile.html?id=1vGLThg91o4DzDa04sENLa",
-  "id": "1vGLThg91o4DzDa04sENLa",
+  "spotifyId": "1vGLThg91o4DzDa04sENLa",
+  "itunesId": null,
   "genres": [
-    "leipzigelectronic",
-    "leipzigindie"
+    {
+      "genreName": "leipzig electronic",
+      "positioning": {
+        "top": 1318,
+        "left": 1254
+      },
+      "style": {
+        "color": "#a397be",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/61330ad9ea6f6f48d0a51b95d36661f1fea79dd2",
+        "title": "e.g. Panthera Krause \"Birthday Club\"",
+        "trackId": "0wfZuSr3J9mAaTKCj05ir1"
+      },
+      "elementId": "item2376",
+      "href": "https://everynoise.com/engenremap-leipzigelectronic.html"
+    },
+    {
+      "genreName": "leipzig indie",
+      "positioning": {
+        "top": 6618,
+        "left": 788
+      },
+      "style": {
+        "color": "#948b51",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9857e86342d83c92f283eba8b504a23840370253",
+        "title": "e.g. Das Paradies \"Das große Versprechen\"",
+        "trackId": "3wFLSDMNdr2HJlM9i8kHFh"
+      },
+      "elementId": "item4002",
+      "href": "https://everynoise.com/engenremap-leipzigindie.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item46",
   "href": "https://everynoise.com/artistprofile.html?id=51WgvyqgTbqdJHZ4goH7cj",
-  "id": "51WgvyqgTbqdJHZ4goH7cj",
+  "spotifyId": "51WgvyqgTbqdJHZ4goH7cj",
+  "itunesId": null,
   "genres": [
-    "spedup",
-    "nightcore"
+    {
+      "genreName": "sped up",
+      "positioning": {
+        "top": 5314,
+        "left": 864
+      },
+      "style": {
+        "color": "#989336",
+        "fontSize": "111%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/05956518dbeace260858a0d29f13c006381dcb25",
+        "title": "e.g. sped up nightcore \"SPIT IN MY FACE! (ThxSoMch) - Sped Up Version\"",
+        "trackId": "7ASpv7mIovCn7biq7AB8VV"
+      },
+      "elementId": "item109",
+      "href": "https://everynoise.com/engenremap-spedup.html"
+    },
+    {
+      "genreName": "nightcore",
+      "positioning": {
+        "top": 5212,
+        "left": 788
+      },
+      "style": {
+        "color": "#b08626",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e2bdf6c3e644d595f2c275a687b0ae856fa30efd",
+        "title": "e.g. Nightcore by Halocene \"In The Name Of Love\"",
+        "trackId": "6zHqnGtXUUEa68V6qaUGaH"
+      },
+      "elementId": "item1318",
+      "href": "https://everynoise.com/engenremap-nightcore.html"
+    }
   ]
 }

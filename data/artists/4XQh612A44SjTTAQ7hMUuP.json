@@ -15,9 +15,44 @@
   },
   "elementId": "item122",
   "href": "https://everynoise.com/artistprofile.html?id=4XQh612A44SjTTAQ7hMUuP",
-  "id": "4XQh612A44SjTTAQ7hMUuP",
+  "spotifyId": "4XQh612A44SjTTAQ7hMUuP",
+  "itunesId": null,
   "genres": [
-    "neoclassical",
-    "oceaniasoundtrack"
+    {
+      "genreName": "neo-classical",
+      "positioning": {
+        "top": 20923,
+        "left": 512
+      },
+      "style": {
+        "color": "#27abda",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/619f2e72c100b8f8fbc45c0ed96cd0f457054132",
+        "title": "e.g. Jesse Brown \"Under A Tree\"",
+        "trackId": "4NdYGPJgcPBMYhHea8oCVg"
+      },
+      "elementId": "item411",
+      "href": "https://everynoise.com/engenremap-neoclassical.html"
+    },
+    {
+      "genreName": "oceania soundtrack",
+      "positioning": {
+        "top": 16043,
+        "left": 207
+      },
+      "style": {
+        "color": "#3e9fbc",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f2b1eaac9c337a394732cf455c6793ed1029b7e6",
+        "title": "e.g. Lisa Gerrard \"Now We Are Free\"",
+        "trackId": "6k41naacsmD4L3i9AzCFom"
+      },
+      "elementId": "item2585",
+      "href": "https://everynoise.com/engenremap-oceaniasoundtrack.html"
+    }
   ]
 }

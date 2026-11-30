@@ -15,9 +15,44 @@
   },
   "elementId": "item35",
   "href": "https://everynoise.com/artistprofile.html?id=2TPiybKVxxOjDQW0jJW8B1",
-  "id": "2TPiybKVxxOjDQW0jJW8B1",
+  "spotifyId": "2TPiybKVxxOjDQW0jJW8B1",
+  "itunesId": null,
   "genres": [
-    "swedishhouse",
-    "rominimal"
+    {
+      "genreName": "swedish house",
+      "positioning": {
+        "top": 1391,
+        "left": 1217
+      },
+      "style": {
+        "color": "#ab8ca7",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6f5ff735f85005af4aa85b80f855a6db1f445f0e",
+        "title": "e.g. Kornél Kovács \"Szikra\"",
+        "trackId": "3qAvjZ84KUD5cCWkt4iCcb"
+      },
+      "elementId": "item3228",
+      "href": "https://everynoise.com/engenremap-swedishhouse.html"
+    },
+    {
+      "genreName": "rominimal",
+      "positioning": {
+        "top": 73,
+        "left": 1500
+      },
+      "style": {
+        "color": "#a698d9",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e47cff5b821aa192b154f95257caaa408aa895fe",
+        "title": "e.g. BRYZ \"Morning Light\"",
+        "trackId": "7wtn4FwUIRsyPKPgkUkGey"
+      },
+      "elementId": "item5422",
+      "href": "https://everynoise.com/engenremap-rominimal.html"
+    }
   ]
 }

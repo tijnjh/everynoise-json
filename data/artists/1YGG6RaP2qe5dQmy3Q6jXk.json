@@ -15,9 +15,44 @@
   },
   "elementId": "item55",
   "href": "https://everynoise.com/artistprofile.html?id=1YGG6RaP2qe5dQmy3Q6jXk",
-  "id": "1YGG6RaP2qe5dQmy3Q6jXk",
+  "spotifyId": "1YGG6RaP2qe5dQmy3Q6jXk",
+  "itunesId": null,
   "genres": [
-    "classiccanadianrock",
-    "canadianpunk"
+    {
+      "genreName": "classic canadian rock",
+      "positioning": {
+        "top": 10514,
+        "left": 517
+      },
+      "style": {
+        "color": "#a47b11",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d52ce440040e1a18adcdd48342cf9e99095e3599",
+        "title": "e.g. The Payolas \"Eyes Of A Stranger\"",
+        "trackId": "7D241eUcI43whoQZxLIY2I"
+      },
+      "elementId": "item530",
+      "href": "https://everynoise.com/engenremap-classiccanadianrock.html"
+    },
+    {
+      "genreName": "canadian punk",
+      "positioning": {
+        "top": 7063,
+        "left": 258
+      },
+      "style": {
+        "color": "#e3501d",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/885da2d988f70504fd9b275a721bb81f6d8fc60c",
+        "title": "e.g. The Flatliners \"Fred's Got Slacks\"",
+        "trackId": "5GPrVZItFl0cxKNeRPDcPp"
+      },
+      "elementId": "item781",
+      "href": "https://everynoise.com/engenremap-canadianpunk.html"
+    }
   ]
 }

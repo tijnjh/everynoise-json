@@ -15,11 +15,80 @@
   },
   "elementId": "item56",
   "href": "https://everynoise.com/artistprofile.html?id=2QSPrJfYeRXaltEEiriXN9",
-  "id": "2QSPrJfYeRXaltEEiriXN9",
+  "spotifyId": "2QSPrJfYeRXaltEEiriXN9",
+  "itunesId": null,
   "genres": [
-    "electropop",
-    "swedishpop",
-    "swedishelectropop",
-    "swedishsynthpop"
+    {
+      "genreName": "electropop",
+      "positioning": {
+        "top": 5199,
+        "left": 781
+      },
+      "style": {
+        "color": "#a38c17",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1842c05cf1ff91f264b06f7ef3f24ac9f9d0235d",
+        "title": "e.g. La Roux \"Bulletproof\"",
+        "trackId": "0SyxZC4wlqAwf20cHE6Xon"
+      },
+      "elementId": "item177",
+      "href": "https://everynoise.com/engenremap-electropop.html"
+    },
+    {
+      "genreName": "swedish pop",
+      "positioning": {
+        "top": 6679,
+        "left": 677
+      },
+      "style": {
+        "color": "#a48809",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/36cf13b4e5318f5e11e4fcd3f62db48468379492",
+        "title": "e.g. Miriam Bryant \"Under någon ny\"",
+        "trackId": "2eOLvT5HNiHZQb4BTSiwQl"
+      },
+      "elementId": "item180",
+      "href": "https://everynoise.com/engenremap-swedishpop.html"
+    },
+    {
+      "genreName": "swedish electropop",
+      "positioning": {
+        "top": 3039,
+        "left": 783
+      },
+      "style": {
+        "color": "#af8a30",
+        "fontSize": "105%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e769e43b715b75d65b8a0c6a7bd11369c345b903",
+        "title": "e.g. Little Jinder \"Säg mig var du står\"",
+        "trackId": "492z4HhkIEmaKS7lbXzeDK"
+      },
+      "elementId": "item468",
+      "href": "https://everynoise.com/engenremap-swedishelectropop.html"
+    },
+    {
+      "genreName": "swedish synthpop",
+      "positioning": {
+        "top": 2820,
+        "left": 731
+      },
+      "style": {
+        "color": "#b08943",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f98bc590b4eaf9070462946798197fbadcf6fea3",
+        "title": "e.g. Mr Jones Machine \"Augustiljus\"",
+        "trackId": "0NDiKC84Qzonfo9QWo6zDj"
+      },
+      "elementId": "item907",
+      "href": "https://everynoise.com/engenremap-swedishsynthpop.html"
+    }
   ]
 }

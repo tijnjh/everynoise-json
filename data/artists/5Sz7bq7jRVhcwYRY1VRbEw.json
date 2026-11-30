@@ -15,10 +15,62 @@
   },
   "elementId": "item35",
   "href": "https://everynoise.com/artistprofile.html?id=5Sz7bq7jRVhcwYRY1VRbEw",
-  "id": "5Sz7bq7jRVhcwYRY1VRbEw",
+  "spotifyId": "5Sz7bq7jRVhcwYRY1VRbEw",
+  "itunesId": null,
   "genres": [
-    "garagepunk",
-    "frenchgaragerock",
-    "frenchhardcore"
+    {
+      "genreName": "garage punk",
+      "positioning": {
+        "top": 9106,
+        "left": 210
+      },
+      "style": {
+        "color": "#df4c43",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6790d973e4254a09b92f1239f238320094a9e735",
+        "title": "e.g. The Marked Men \"A Little Time\"",
+        "trackId": "4MRBl3Jc6yDREJekAb1NeQ"
+      },
+      "elementId": "item3829",
+      "href": "https://everynoise.com/engenremap-garagepunk.html"
+    },
+    {
+      "genreName": "french garage rock",
+      "positioning": {
+        "top": 7842,
+        "left": 323
+      },
+      "style": {
+        "color": "#cb654e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/79b5ab2309cc93d6b9493ff6f190482e7c99df33",
+        "title": "e.g. Th Da Freak \"Serie A\"",
+        "trackId": "79XDTCqnEDBEeDWXzUKC6f"
+      },
+      "elementId": "item3833",
+      "href": "https://everynoise.com/engenremap-frenchgaragerock.html"
+    },
+    {
+      "genreName": "french hardcore",
+      "positioning": {
+        "top": 7657,
+        "left": 207
+      },
+      "style": {
+        "color": "#e84c37",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/69579ca63ae009176a05ffdebe515b83eaa2e12d",
+        "title": "e.g. Hard Mind \"Life and Death\"",
+        "trackId": "6jaskwVluM9mVOPWxBiosN"
+      },
+      "elementId": "item4581",
+      "href": "https://everynoise.com/engenremap-frenchhardcore.html"
+    }
   ]
 }

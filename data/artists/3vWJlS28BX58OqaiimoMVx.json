@@ -15,9 +15,44 @@
   },
   "elementId": "item82",
   "href": "https://everynoise.com/artistprofile.html?id=3vWJlS28BX58OqaiimoMVx",
-  "id": "3vWJlS28BX58OqaiimoMVx",
+  "spotifyId": "3vWJlS28BX58OqaiimoMVx",
+  "itunesId": null,
   "genres": [
-    "thairock",
-    "thaiindie"
+    {
+      "genreName": "thai rock",
+      "positioning": {
+        "top": 5652,
+        "left": 591
+      },
+      "style": {
+        "color": "#a5860e",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fc30365fd591bc89f3d5b8f37bc457a9e3f2b10e",
+        "title": "e.g. I-Zax \"ดอกไม้กับหัวใจ\"",
+        "trackId": "0R9UxSKqvmt73ApXuDb3fr"
+      },
+      "elementId": "item1161",
+      "href": "https://everynoise.com/engenremap-thairock.html"
+    },
+    {
+      "genreName": "thai indie",
+      "positioning": {
+        "top": 6166,
+        "left": 697
+      },
+      "style": {
+        "color": "#a78419",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5ff38a3395df575d047e38d6734e4590e948d432",
+        "title": "e.g. Buddhist Holiday \"นาฬิกา\"",
+        "trackId": "69WUpoc2ExZxcyNrvaeKOD"
+      },
+      "elementId": "item2190",
+      "href": "https://everynoise.com/engenremap-thaiindie.html"
+    }
   ]
 }

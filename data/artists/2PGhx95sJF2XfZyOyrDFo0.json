@@ -15,9 +15,44 @@
   },
   "elementId": "item106",
   "href": "https://everynoise.com/artistprofile.html?id=2PGhx95sJF2XfZyOyrDFo0",
-  "id": "2PGhx95sJF2XfZyOyrDFo0",
+  "spotifyId": "2PGhx95sJF2XfZyOyrDFo0",
+  "itunesId": null,
   "genres": [
-    "classicswedishpop",
-    "fotbollslatar"
+    {
+      "genreName": "classic swedish pop",
+      "positioning": {
+        "top": 11193,
+        "left": 686
+      },
+      "style": {
+        "color": "#8f8809",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/82fd5159ca860623c820b252b2643087a4b4adf2",
+        "title": "e.g. Marie Fredriksson \"Ännu doftar kärlek\"",
+        "trackId": "2cvgUpzXjHLtoE6P8SccL6"
+      },
+      "elementId": "item538",
+      "href": "https://everynoise.com/engenremap-classicswedishpop.html"
+    },
+    {
+      "genreName": "fotbollslatar",
+      "positioning": {
+        "top": 8766,
+        "left": 788
+      },
+      "style": {
+        "color": "#a5800c",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/bb94eebd5d99019ad14285d992378dc72949cb67",
+        "title": "e.g. De Vet Du \"SUPA\"",
+        "trackId": "4gORd3Ws62ueWU2tQ2Fe16"
+      },
+      "elementId": "item1657",
+      "href": "https://everynoise.com/engenremap-fotbollslatar.html"
+    }
   ]
 }

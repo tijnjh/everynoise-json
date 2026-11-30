@@ -15,10 +15,62 @@
   },
   "elementId": "item10",
   "href": "https://everynoise.com/artistprofile.html?id=08H8B226x5IRKwbm8TD8bz",
-  "id": "08H8B226x5IRKwbm8TD8bz",
+  "spotifyId": "08H8B226x5IRKwbm8TD8bz",
+  "itunesId": 68318122,
   "genres": [
-    "norwegianrock",
-    "classicnorwegianpop",
-    "tronderskmusikk"
+    {
+      "genreName": "norwegian rock",
+      "positioning": {
+        "top": 9786,
+        "left": 374
+      },
+      "style": {
+        "color": "#b57121",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4259b9ca04625bb3b8dcfb8703b61e13af10a30a",
+        "title": "e.g. Raga Rockers \"Noen å hate\"",
+        "trackId": "7BF9qnpZtRuQ0jxhEL327e"
+      },
+      "elementId": "item1857",
+      "href": "https://everynoise.com/engenremap-norwegianrock.html"
+    },
+    {
+      "genreName": "classic norwegian pop",
+      "positioning": {
+        "top": 13884,
+        "left": 689
+      },
+      "style": {
+        "color": "#779309",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/27c77620bd0c56c0d467710a7164f990761fe6f7",
+        "title": "e.g. Anita Skorgan \"Jeg Vil Bygge Meg En Gård\"",
+        "trackId": "0265r9LqyHSRicBonasjlz"
+      },
+      "elementId": "item1944",
+      "href": "https://everynoise.com/engenremap-classicnorwegianpop.html"
+    },
+    {
+      "genreName": "trondersk musikk",
+      "positioning": {
+        "top": 8436,
+        "left": 604
+      },
+      "style": {
+        "color": "#9e8807",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ac5709fcace49f12caccd130248cb359c2e361a4",
+        "title": "e.g. Sie Gubba \"Fjellrypa\"",
+        "trackId": "6QuPjdfyg00PzmuyHu3NHd"
+      },
+      "elementId": "item3090",
+      "href": "https://everynoise.com/engenremap-tronderskmusikk.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item64",
   "href": "https://everynoise.com/artistprofile.html?id=00343mHWRiLupS3HtnzhUD",
-  "id": "00343mHWRiLupS3HtnzhUD",
+  "spotifyId": "00343mHWRiLupS3HtnzhUD",
+  "itunesId": null,
   "genres": [
-    "nzmetal",
-    "atmosphericdoom"
+    {
+      "genreName": "nz metal",
+      "positioning": {
+        "top": 7322,
+        "left": 192
+      },
+      "style": {
+        "color": "#dc5061",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8f38112b639be13a09912a5d151c313a1771c934",
+        "title": "e.g. 8 Foot Sativa \"8 Foot Sativa, Pt. 2\"",
+        "trackId": "0V77kzM8oObHXHSaYt4jAP"
+      },
+      "elementId": "item4418",
+      "href": "https://everynoise.com/engenremap-nzmetal.html"
+    },
+    {
+      "genreName": "atmospheric doom",
+      "positioning": {
+        "top": 10941,
+        "left": 138
+      },
+      "style": {
+        "color": "#a2777e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0abf2f5eee36ee100c75098070c12cf84aedd564",
+        "title": "e.g. Trees of Eternity \"My Requiem\"",
+        "trackId": "0HOzDQkixIbysuYXxonLTE"
+      },
+      "elementId": "item4455",
+      "href": "https://everynoise.com/engenremap-atmosphericdoom.html"
+    }
   ]
 }

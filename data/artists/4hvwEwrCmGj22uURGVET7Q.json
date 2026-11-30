@@ -15,10 +15,62 @@
   },
   "elementId": "item10",
   "href": "https://everynoise.com/artistprofile.html?id=4hvwEwrCmGj22uURGVET7Q",
-  "id": "4hvwEwrCmGj22uURGVET7Q",
+  "spotifyId": "4hvwEwrCmGj22uURGVET7Q",
+  "itunesId": null,
   "genres": [
-    "stonerrock",
-    "stonermetal",
-    "southernmetal"
+    {
+      "genreName": "stoner rock",
+      "positioning": {
+        "top": 11234,
+        "left": 247
+      },
+      "style": {
+        "color": "#c56757",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c20f76f2f8f4b4505c092018e7bdb1669df4f205",
+        "title": "e.g. Orange Goblin \"Scorpionica\"",
+        "trackId": "0ff6bZqSzawPPiRMOfQWzu"
+      },
+      "elementId": "item596",
+      "href": "https://everynoise.com/engenremap-stonerrock.html"
+    },
+    {
+      "genreName": "stoner metal",
+      "positioning": {
+        "top": 11173,
+        "left": 234
+      },
+      "style": {
+        "color": "#c36963",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6e603f4447af04fd67c4bd91a72ab39118f8f2fb",
+        "title": "e.g. Goatsnake \"Innocent\"",
+        "trackId": "3fzDxRXvN39hxFyGosiUiT"
+      },
+      "elementId": "item859",
+      "href": "https://everynoise.com/engenremap-stonermetal.html"
+    },
+    {
+      "genreName": "southern metal",
+      "positioning": {
+        "top": 7396,
+        "left": 283
+      },
+      "style": {
+        "color": "#da5e28",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fefeb759d104b59c8e62afce7b4f31289bee744d",
+        "title": "e.g. The Sign of the Southern Cross \"The South Is Rising\"",
+        "trackId": "2dzswWZOg4Sf0B2vEYMAnj"
+      },
+      "elementId": "item2252",
+      "href": "https://everynoise.com/engenremap-southernmetal.html"
+    }
   ]
 }

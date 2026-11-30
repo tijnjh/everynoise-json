@@ -15,9 +15,44 @@
   },
   "elementId": "item43",
   "href": "https://everynoise.com/artistprofile.html?id=3t4f7jfxke1oDZnLoOTwWJ",
-  "id": "3t4f7jfxke1oDZnLoOTwWJ",
+  "spotifyId": "3t4f7jfxke1oDZnLoOTwWJ",
+  "itunesId": null,
   "genres": [
-    "asmr",
-    "water"
+    {
+      "genreName": "asmr",
+      "positioning": {
+        "top": 15546,
+        "left": 443
+      },
+      "style": {
+        "color": "#79009a",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/7192d131a1692eda01c9f78edc936173e050a8c2",
+        "title": "e.g. Alexa ASMR \"Intense Crinkle Sounds for Sleep\"",
+        "trackId": "47kEl0e0BGd3Y1afqIPWIM"
+      },
+      "elementId": "item817",
+      "href": "https://everynoise.com/engenremap-asmr.html"
+    },
+    {
+      "genreName": "water",
+      "positioning": {
+        "top": 17241,
+        "left": 22
+      },
+      "style": {
+        "color": "#b700cb",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2d02bec3ebde9ff3ae4f3932edc407309c306b9c",
+        "title": "e.g. Sea Bright Waves \"Timeless Ocean Serenade\"",
+        "trackId": "7yRChsISQZp3z58fm1HPS4"
+      },
+      "elementId": "item852",
+      "href": "https://everynoise.com/engenremap-water.html"
+    }
   ]
 }

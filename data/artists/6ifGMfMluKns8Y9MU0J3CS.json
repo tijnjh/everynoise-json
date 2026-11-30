@@ -15,10 +15,62 @@
   },
   "elementId": "item196",
   "href": "https://everynoise.com/artistprofile.html?id=6ifGMfMluKns8Y9MU0J3CS",
-  "id": "6ifGMfMluKns8Y9MU0J3CS",
+  "spotifyId": "6ifGMfMluKns8Y9MU0J3CS",
+  "itunesId": null,
   "genres": [
-    "neosynthpop",
-    "futurepop",
-    "darkelectro"
+    {
+      "genreName": "neo-synthpop",
+      "positioning": {
+        "top": 2718,
+        "left": 734
+      },
+      "style": {
+        "color": "#b68447",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/551fa43f4dc5cf78435eb1ed2de49faa2bb1398e",
+        "title": "e.g. Rupesh Cartel \"Embers\"",
+        "trackId": "3pzeBXcv4FNQfVnnPbsTh9"
+      },
+      "elementId": "item241",
+      "href": "https://everynoise.com/engenremap-neosynthpop.html"
+    },
+    {
+      "genreName": "futurepop",
+      "positioning": {
+        "top": 1476,
+        "left": 624
+      },
+      "style": {
+        "color": "#d0765a",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/aab90758e2681635421b28979fbdfc3740ec82a3",
+        "title": "e.g. Pride And Fall \"December\"",
+        "trackId": "6uVrk5d7WroJan5BrPlKsc"
+      },
+      "elementId": "item2304",
+      "href": "https://everynoise.com/engenremap-futurepop.html"
+    },
+    {
+      "genreName": "dark electro",
+      "positioning": {
+        "top": 1300,
+        "left": 683
+      },
+      "style": {
+        "color": "#d07b55",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/02af8886fa44d9fd1cc6bc4249421fde6b640f07",
+        "title": "e.g. Elektrostaub \"Funeral of Love\"",
+        "trackId": "7GsdW3XxSwzxySkqY5Vj3V"
+      },
+      "elementId": "item4403",
+      "href": "https://everynoise.com/engenremap-darkelectro.html"
+    }
   ]
 }

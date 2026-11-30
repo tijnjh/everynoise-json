@@ -15,9 +15,44 @@
   },
   "elementId": "item96",
   "href": "https://everynoise.com/artistprofile.html?id=5MZoKAgi8S6KTHlrq8zQ1K",
-  "id": "5MZoKAgi8S6KTHlrq8zQ1K",
+  "spotifyId": "5MZoKAgi8S6KTHlrq8zQ1K",
+  "itunesId": null,
   "genres": [
-    "virginiapunk",
-    "charlottesvilleindie"
+    {
+      "genreName": "virginia punk",
+      "positioning": {
+        "top": 10281,
+        "left": 268
+      },
+      "style": {
+        "color": "#df4e35",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4ae7f7a151fb6d43160dd7e4805e4e5b1f44fc56",
+        "title": "e.g. Avail \"Simple Song\"",
+        "trackId": "7tAXcpfuwnnlPYgJU3H1lA"
+      },
+      "elementId": "item3253",
+      "href": "https://everynoise.com/engenremap-virginiapunk.html"
+    },
+    {
+      "genreName": "charlottesville indie",
+      "positioning": {
+        "top": 11622,
+        "left": 526
+      },
+      "style": {
+        "color": "#868f22",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2fdd3a408154014504da9ab08b368a2751c39b5d",
+        "title": "e.g. Kate Bollinger \"Yards / Gardens\"",
+        "trackId": "3PphHkiVdhRaO1EWH6ZWqZ"
+      },
+      "elementId": "item3406",
+      "href": "https://everynoise.com/engenremap-charlottesvilleindie.html"
+    }
   ]
 }

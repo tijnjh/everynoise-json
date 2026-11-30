@@ -15,9 +15,44 @@
   },
   "elementId": "item103",
   "href": "https://everynoise.com/artistprofile.html?id=25lhnMsY7bzLRo0EoiK8yd",
-  "id": "25lhnMsY7bzLRo0EoiK8yd",
+  "spotifyId": "25lhnMsY7bzLRo0EoiK8yd",
+  "itunesId": null,
   "genres": [
-    "italiansoprano",
-    "vintageclassicalsinging"
+    {
+      "genreName": "italian soprano",
+      "positioning": {
+        "top": 22061,
+        "left": 331
+      },
+      "style": {
+        "color": "#329e1f",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b972958bb95382b3028ef0f327c3254ebf688e58",
+        "title": "e.g. Maria Caniglia \"La forza del Destino: \"Pace, Pace mio dio\"\"",
+        "trackId": "0w0iooiuZJ0G3PJ3C88Oa0"
+      },
+      "elementId": "item5819",
+      "href": "https://everynoise.com/engenremap-italiansoprano.html"
+    },
+    {
+      "genreName": "vintage classical singing",
+      "positioning": {
+        "top": 22601,
+        "left": 370
+      },
+      "style": {
+        "color": "#32a31e",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4eb2ff83fa8aa7908eb5baaef3648cd91ebbaa05",
+        "title": "e.g. Nellie Melba \"La Bohème / Act 1: \"O soave fanciulla\"\"",
+        "trackId": "3BJ7Krkypk3Nr9ADRAQIqE"
+      },
+      "elementId": "item5882",
+      "href": "https://everynoise.com/engenremap-vintageclassicalsinging.html"
+    }
   ]
 }

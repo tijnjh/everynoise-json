@@ -15,12 +15,98 @@
   },
   "elementId": "item2",
   "href": "https://everynoise.com/artistprofile.html?id=6kBDZFXuLrZgHnvmPu9NsG",
-  "id": "6kBDZFXuLrZgHnvmPu9NsG",
+  "spotifyId": "6kBDZFXuLrZgHnvmPu9NsG",
+  "itunesId": 39883194,
   "genres": [
-    "electronica",
-    "intelligentdancemusic",
-    "ambient",
-    "ukexperimentalelectronic",
-    "braindance"
+    {
+      "genreName": "electronica",
+      "positioning": {
+        "top": 4483,
+        "left": 817
+      },
+      "style": {
+        "color": "#9e8982",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/723823fc69400fdf4dd0ada971633170961b668e",
+        "title": "e.g. Caribou \"Can't Do Without You\"",
+        "trackId": "2f14cB0pXqhgQDeNmQDkXf"
+      },
+      "elementId": "item224",
+      "href": "https://everynoise.com/engenremap-electronica.html"
+    },
+    {
+      "genreName": "intelligent dance music",
+      "positioning": {
+        "top": 6136,
+        "left": 772
+      },
+      "style": {
+        "color": "#9885b0",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b938d7e5addec0a27260b7002b94fce4fe53f152",
+        "title": "e.g. Autechre \"Bike\"",
+        "trackId": "65aOpbmM4eUogQaVEx8fCp"
+      },
+      "elementId": "item887",
+      "href": "https://everynoise.com/engenremap-intelligentdancemusic.html"
+    },
+    {
+      "genreName": "ambient",
+      "positioning": {
+        "top": 15167,
+        "left": 234
+      },
+      "style": {
+        "color": "#4f94c4",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/fa4c9f32b8a404941292e7a05f7156b04c6223b7",
+        "title": "e.g. Loscil \"Angle of List\"",
+        "trackId": "6lgDvkxcWNnCefaT2qeJPf"
+      },
+      "elementId": "item995",
+      "href": "https://everynoise.com/engenremap-ambient.html"
+    },
+    {
+      "genreName": "uk experimental electronic",
+      "positioning": {
+        "top": 8840,
+        "left": 627
+      },
+      "style": {
+        "color": "#9283ac",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f9f1b2bfa5251b435acba4b98556991cb7f68bdb",
+        "title": "e.g. Lee Gamble \"Blurring\"",
+        "trackId": "0Zy9FyTQc5cBpYqKe6FwPQ"
+      },
+      "elementId": "item1698",
+      "href": "https://everynoise.com/engenremap-ukexperimentalelectronic.html"
+    },
+    {
+      "genreName": "braindance",
+      "positioning": {
+        "top": 3478,
+        "left": 961
+      },
+      "style": {
+        "color": "#ab88bd",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/de35c6d8e62f0921f857c36b9e3d93c51651daf8",
+        "title": "e.g. Rolando Simmons \"Decay - Mixed\"",
+        "trackId": "4h3C6vHQRtihmnCBzIoAKy"
+      },
+      "elementId": "item2005",
+      "href": "https://everynoise.com/engenremap-braindance.html"
+    }
   ]
 }

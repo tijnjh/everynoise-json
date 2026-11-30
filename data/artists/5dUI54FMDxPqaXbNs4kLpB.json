@@ -15,9 +15,44 @@
   },
   "elementId": "item30",
   "href": "https://everynoise.com/artistprofile.html?id=5dUI54FMDxPqaXbNs4kLpB",
-  "id": "5dUI54FMDxPqaXbNs4kLpB",
+  "spotifyId": "5dUI54FMDxPqaXbNs4kLpB",
+  "itunesId": 2663856,
   "genres": [
-    "nujazz",
-    "jazztronica"
+    {
+      "genreName": "nu jazz",
+      "positioning": {
+        "top": 5453,
+        "left": 967
+      },
+      "style": {
+        "color": "#9c8b6a",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a006b643d6c7bcfd6af72b8ea0653899d99f2698",
+        "title": "e.g. Waldeck \"Make My Day\"",
+        "trackId": "3NQbkhzvrro9W7XbshnJUW"
+      },
+      "elementId": "item737",
+      "href": "https://everynoise.com/engenremap-nujazz.html"
+    },
+    {
+      "genreName": "jazztronica",
+      "positioning": {
+        "top": 5705,
+        "left": 895
+      },
+      "style": {
+        "color": "#a2877f",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/75bffc08ffdcab989bf6dd535cd8d20d20b01153",
+        "title": "e.g. Fila Brazillia \"A Zed And Two L's\"",
+        "trackId": "0zaNoKovmrdck2PeLdGpeQ"
+      },
+      "elementId": "item1091",
+      "href": "https://everynoise.com/engenremap-jazztronica.html"
+    }
   ]
 }

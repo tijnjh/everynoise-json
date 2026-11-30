@@ -15,9 +15,44 @@
   },
   "elementId": "item123",
   "href": "https://everynoise.com/artistprofile.html?id=6wYROOAfZ97gNh5TzasS50",
-  "id": "6wYROOAfZ97gNh5TzasS50",
+  "spotifyId": "6wYROOAfZ97gNh5TzasS50",
+  "itunesId": 1522364533,
   "genres": [
-    "germanpop",
-    "turkishtrappop"
+    {
+      "genreName": "german pop",
+      "positioning": {
+        "top": 6804,
+        "left": 795
+      },
+      "style": {
+        "color": "#a4850b",
+        "fontSize": "111%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/6b4c397203176cc18b0b8939996c37bfc55c75a1",
+        "title": "e.g. Juli \"Perfekte Welle\"",
+        "trackId": "2LV5joNDrsyuXEh4FBARVK"
+      },
+      "elementId": "item128",
+      "href": "https://everynoise.com/engenremap-germanpop.html"
+    },
+    {
+      "genreName": "turkish trap pop",
+      "positioning": {
+        "top": 6627,
+        "left": 963
+      },
+      "style": {
+        "color": "#959a09",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/50dfcb70c06e4f8222b4a115f6c1e9f9004287ab",
+        "title": "e.g. 6iant \"Bulutlara Çarptım\"",
+        "trackId": "6MN1IpLKPq99JCDAzta1DL"
+      },
+      "elementId": "item1083",
+      "href": "https://everynoise.com/engenremap-turkishtrappop.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item13",
   "href": "https://everynoise.com/artistprofile.html?id=4eya6fZKZ1iOJjX2cP1oYW",
-  "id": "4eya6fZKZ1iOJjX2cP1oYW",
+  "spotifyId": "4eya6fZKZ1iOJjX2cP1oYW",
+  "itunesId": null,
   "genres": [
-    "musicanicaraguense",
-    "rocknica"
+    {
+      "genreName": "musica nicaraguense",
+      "positioning": {
+        "top": 12178,
+        "left": 907
+      },
+      "style": {
+        "color": "#948f08",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/4c817769ab0f1fcc231ef3d35be64c4257391ca6",
+        "title": "e.g. Luis Enrique Mejia Godoy \"Pobre la María\"",
+        "trackId": "5g7BNcoaZGE7JVdouzWfJ6"
+      },
+      "elementId": "item2737",
+      "href": "https://everynoise.com/engenremap-musicanicaraguense.html"
+    },
+    {
+      "genreName": "rock nica",
+      "positioning": {
+        "top": 3608,
+        "left": 851
+      },
+      "style": {
+        "color": "#c17d59",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9c2334c6caf16bb62deeedb05ee58a0db652c0d5",
+        "title": "e.g. Q69k \"La Rutina Cansa\"",
+        "trackId": "2ubBoeZltqHDyo9v2PNjFu"
+      },
+      "elementId": "item5681",
+      "href": "https://everynoise.com/engenremap-rocknica.html"
+    }
   ]
 }

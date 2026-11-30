@@ -15,9 +15,44 @@
   },
   "elementId": "item176",
   "href": "https://everynoise.com/artistprofile.html?id=5Lqnrp0ClCB1azQmVIfnyM",
-  "id": "5Lqnrp0ClCB1azQmVIfnyM",
+  "spotifyId": "5Lqnrp0ClCB1azQmVIfnyM",
+  "itunesId": null,
   "genres": [
-    "librarymusic",
-    "crossoverprog"
+    {
+      "genreName": "library music",
+      "positioning": {
+        "top": 15868,
+        "left": 667
+      },
+      "style": {
+        "color": "#609093",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/9545fd0bfa68d16ab60f2a2bdecd624a9a61cb0e",
+        "title": "e.g. Syd Dale \"Solo Theme\"",
+        "trackId": "1SQmnvbrEF8Ff0Arr78YZp"
+      },
+      "elementId": "item3032",
+      "href": "https://everynoise.com/engenremap-librarymusic.html"
+    },
+    {
+      "genreName": "crossover prog",
+      "positioning": {
+        "top": 9933,
+        "left": 325
+      },
+      "style": {
+        "color": "#98892c",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/42647e5275fb68a4287c2cfe881827d4e2843ab9",
+        "title": "e.g. Vienna Circle \"Envy\"",
+        "trackId": "4XsEbuh42ZERbmOHqfjMNO"
+      },
+      "elementId": "item4475",
+      "href": "https://everynoise.com/engenremap-crossoverprog.html"
+    }
   ]
 }

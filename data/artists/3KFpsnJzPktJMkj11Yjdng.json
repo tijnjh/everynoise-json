@@ -15,9 +15,44 @@
   },
   "elementId": "item122",
   "href": "https://everynoise.com/artistprofile.html?id=3KFpsnJzPktJMkj11Yjdng",
-  "id": "3KFpsnJzPktJMkj11Yjdng",
+  "spotifyId": "3KFpsnJzPktJMkj11Yjdng",
+  "itunesId": null,
   "genres": [
-    "brazilianrock",
-    "hardrockbrasileiro"
+    {
+      "genreName": "brazilian rock",
+      "positioning": {
+        "top": 7956,
+        "left": 596
+      },
+      "style": {
+        "color": "#b7790b",
+        "fontSize": "108%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/16e478ed3dd84061a7882efd75b79ffa8e1d6b83",
+        "title": "e.g. menores atos \"À Distância\"",
+        "trackId": "67BLxClTNYBMrzdqKe3Rqr"
+      },
+      "elementId": "item255",
+      "href": "https://everynoise.com/engenremap-brazilianrock.html"
+    },
+    {
+      "genreName": "hard rock brasileiro",
+      "positioning": {
+        "top": 7581,
+        "left": 477
+      },
+      "style": {
+        "color": "#d56410",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/585443222ac885b7d3d714858f32246530587b46",
+        "title": "e.g. Harppia \"Salém - Cidade das Bruxas\"",
+        "trackId": "6MfpkQyeCf02GDvIvKYQUv"
+      },
+      "elementId": "item789",
+      "href": "https://everynoise.com/engenremap-hardrockbrasileiro.html"
+    }
   ]
 }

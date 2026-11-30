@@ -15,9 +15,44 @@
   },
   "elementId": "item114",
   "href": "https://everynoise.com/artistprofile.html?id=6cwRc5LsrJ0fbfILYWMFnC",
-  "id": "6cwRc5LsrJ0fbfILYWMFnC",
+  "spotifyId": "6cwRc5LsrJ0fbfILYWMFnC",
+  "itunesId": null,
   "genres": [
-    "frenchjazz",
-    "preparedpiano"
+    {
+      "genreName": "french jazz",
+      "positioning": {
+        "top": 18732,
+        "left": 971
+      },
+      "style": {
+        "color": "#589093",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c9f76f6ed608c9f36d84afd646001191257463e6",
+        "title": "e.g. Laurent De Wilde \"Easy come easy go - Edit\"",
+        "trackId": "0TPnEGIdWuqnW85mIVqoie"
+      },
+      "elementId": "item1822",
+      "href": "https://everynoise.com/engenremap-frenchjazz.html"
+    },
+    {
+      "genreName": "prepared piano",
+      "positioning": {
+        "top": 16423,
+        "left": 683
+      },
+      "style": {
+        "color": "#5291a3",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/1dc06a2c8fcbaba9933dcfa7046f83bb36af75fc",
+        "title": "e.g. Grandbrothers \"Bloodflow\"",
+        "trackId": "4ygSSIuPuM0EYu22s8YF4t"
+      },
+      "elementId": "item4813",
+      "href": "https://everynoise.com/engenremap-preparedpiano.html"
+    }
   ]
 }

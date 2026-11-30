@@ -15,9 +15,44 @@
   },
   "elementId": "item65",
   "href": "https://everynoise.com/artistprofile.html?id=7Ecp5ysbsn59Uz1V8AUHUX",
-  "id": "7Ecp5ysbsn59Uz1V8AUHUX",
+  "spotifyId": "7Ecp5ysbsn59Uz1V8AUHUX",
+  "itunesId": null,
   "genres": [
-    "ecuadorianindie",
-    "metalecuatoriano"
+    {
+      "genreName": "ecuadorian indie",
+      "positioning": {
+        "top": 8174,
+        "left": 700
+      },
+      "style": {
+        "color": "#9c8634",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b4f9e28ed9f7c8c0be6ad7481a1a2f47e10cafb3",
+        "title": "e.g. Jodamassa \"Charanga\"",
+        "trackId": "1FX3XsuFn2xIOMncjF2iSV"
+      },
+      "elementId": "item2749",
+      "href": "https://everynoise.com/engenremap-ecuadorianindie.html"
+    },
+    {
+      "genreName": "metal ecuatoriano",
+      "positioning": {
+        "top": 8681,
+        "left": 296
+      },
+      "style": {
+        "color": "#d35c40",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/269f1487c7737ca2b52c6a26f1df9d9de27b0494",
+        "title": "e.g. Descomunal \"Punto sin retorno\"",
+        "trackId": "4g387kvAXAbuNqhONeYIPE"
+      },
+      "elementId": "item5138",
+      "href": "https://everynoise.com/engenremap-metalecuatoriano.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item1",
   "href": "https://everynoise.com/artistprofile.html?id=5j4HeCoUlzhfWtjAfM1acR",
-  "id": "5j4HeCoUlzhfWtjAfM1acR",
+  "spotifyId": "5j4HeCoUlzhfWtjAfM1acR",
+  "itunesId": 270954369,
   "genres": [
-    "belgianpop",
-    "ghouse"
+    {
+      "genreName": "belgian pop",
+      "positioning": {
+        "top": 6691,
+        "left": 793
+      },
+      "style": {
+        "color": "#988e15",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d0e1dd2428b6e8189a804cc2f4104f90f074d4b1",
+        "title": "e.g. Bazart \"Goud\"",
+        "trackId": "7mrKDTg9hyGJYwNWPczjQT"
+      },
+      "elementId": "item843",
+      "href": "https://everynoise.com/engenremap-belgianpop.html"
+    },
+    {
+      "genreName": "g-house",
+      "positioning": {
+        "top": 2740,
+        "left": 1060
+      },
+      "style": {
+        "color": "#b68b3b",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d52b6a750387f6b18a8a3e375135d9ca748ccdcb",
+        "title": "e.g. Payin' Top Dolla \"Add It Up\"",
+        "trackId": "6CIQtjbzvexXy7y7lf6JkI"
+      },
+      "elementId": "item1082",
+      "href": "https://everynoise.com/engenremap-ghouse.html"
+    }
   ]
 }

@@ -15,10 +15,62 @@
   },
   "elementId": "item30",
   "href": "https://everynoise.com/artistprofile.html?id=5vBh0nve44zwwVF5KWtCwA",
-  "id": "5vBh0nve44zwwVF5KWtCwA",
+  "spotifyId": "5vBh0nve44zwwVF5KWtCwA",
+  "itunesId": 4317211,
   "genres": [
-    "classicalperformance",
-    "classicalpiano",
-    "austrianclassicalpiano"
+    {
+      "genreName": "classical performance",
+      "positioning": {
+        "top": 21596,
+        "left": 362
+      },
+      "style": {
+        "color": "#279a7d",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/e64ae1b6e789c754036bfd2db6630fe93250b688",
+        "title": "e.g. René Jacobs \"Le Nozze di Figaro, K. 492: Sinfonia\"",
+        "trackId": "4rjnWmrSRqXVkFWdKMG3pV"
+      },
+      "elementId": "item2340",
+      "href": "https://everynoise.com/engenremap-classicalperformance.html"
+    },
+    {
+      "genreName": "classical piano",
+      "positioning": {
+        "top": 22297,
+        "left": 515
+      },
+      "style": {
+        "color": "#20a2d5",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/83e86903458eda0bd082214175d2bb75ceffdc64",
+        "title": "e.g. Arcadi Volodos \"Sechs Klavierstücke, Op. 118: II. Intermezzo in A Major\"",
+        "trackId": "1Oo7XEqkrwifJn17aA0ocF"
+      },
+      "elementId": "item2471",
+      "href": "https://everynoise.com/engenremap-classicalpiano.html"
+    },
+    {
+      "genreName": "austrian classical piano",
+      "positioning": {
+        "top": 22350,
+        "left": 571
+      },
+      "style": {
+        "color": "#20a2cb",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/31d36178770bbf91924d0ce1215c8294c3ffd628",
+        "title": "e.g. Alfred Brendel \"Fantasia in D Minor, K. 397\"",
+        "trackId": "7IHEJdJhju1F2rhIiwgawx"
+      },
+      "elementId": "item5993",
+      "href": "https://everynoise.com/engenremap-austrianclassicalpiano.html"
+    }
   ]
 }

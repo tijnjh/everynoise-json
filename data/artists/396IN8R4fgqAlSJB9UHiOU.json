@@ -15,9 +15,44 @@
   },
   "elementId": "item26",
   "href": "https://everynoise.com/artistprofile.html?id=396IN8R4fgqAlSJB9UHiOU",
-  "id": "396IN8R4fgqAlSJB9UHiOU",
+  "spotifyId": "396IN8R4fgqAlSJB9UHiOU",
+  "itunesId": null,
   "genres": [
-    "irishmetal",
-    "irishblackmetal"
+    {
+      "genreName": "irish metal",
+      "positioning": {
+        "top": 8334,
+        "left": 156
+      },
+      "style": {
+        "color": "#cf565a",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a656526d15fb6347c2a272910ed242255b52ed7e",
+        "title": "e.g. Ten Ton Slug \"Matriarch of Slime\"",
+        "trackId": "2LaqAG5yaeIADkmzZQLz9b"
+      },
+      "elementId": "item2517",
+      "href": "https://everynoise.com/engenremap-irishmetal.html"
+    },
+    {
+      "genreName": "irish black metal",
+      "positioning": {
+        "top": 10672,
+        "left": 64
+      },
+      "style": {
+        "color": "#c75181",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/5ef7357cb3f95db2c0150dd516475ed01d423c98",
+        "title": "e.g. Primordial \"How It Ends\"",
+        "trackId": "2hoKErPIma0BF2dYQ7Ynzd"
+      },
+      "elementId": "item5256",
+      "href": "https://everynoise.com/engenremap-irishblackmetal.html"
+    }
   ]
 }

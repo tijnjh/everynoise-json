@@ -15,9 +15,44 @@
   },
   "elementId": "item22",
   "href": "https://everynoise.com/artistprofile.html?id=3nObMfqDBJUUXojjU2kyzp",
-  "id": "3nObMfqDBJUUXojjU2kyzp",
+  "spotifyId": "3nObMfqDBJUUXojjU2kyzp",
+  "itunesId": null,
   "genres": [
-    "swedishposthardcore",
-    "swedishemo"
+    {
+      "genreName": "swedish post-hardcore",
+      "positioning": {
+        "top": 7076,
+        "left": 220
+      },
+      "style": {
+        "color": "#d66031",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/8bf3ce137623eb195c8abce25efab1db983efc3e",
+        "title": "e.g. Aim For The Sunrise \"Wear The Crown\"",
+        "trackId": "6JzEDngwpEDBgHj7bjeRlu"
+      },
+      "elementId": "item4397",
+      "href": "https://everynoise.com/engenremap-swedishposthardcore.html"
+    },
+    {
+      "genreName": "swedish emo",
+      "positioning": {
+        "top": 9786,
+        "left": 185
+      },
+      "style": {
+        "color": "#bc6f3d",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3a7b4862a1ffcf1c622be0368846b1a9710945f5",
+        "title": "e.g. Shirokuma \"Black Lungs\"",
+        "trackId": "2GV5VLs3apPKmPlpVNbkWt"
+      },
+      "elementId": "item5330",
+      "href": "https://everynoise.com/engenremap-swedishemo.html"
+    }
   ]
 }

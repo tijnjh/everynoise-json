@@ -15,9 +15,44 @@
   },
   "elementId": "item6",
   "href": "https://everynoise.com/artistprofile.html?id=2lbUjuMzHkT4qIECvk2f3L",
-  "id": "2lbUjuMzHkT4qIECvk2f3L",
+  "spotifyId": "2lbUjuMzHkT4qIECvk2f3L",
+  "itunesId": null,
   "genres": [
-    "chineseidolpop",
-    "chinesehiphop"
+    {
+      "genreName": "chinese idol pop",
+      "positioning": {
+        "top": 5085,
+        "left": 751
+      },
+      "style": {
+        "color": "#a88a17",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0392dc38966c41a1a7b65dd8218c0d37f3c4e588",
+        "title": "e.g. 朱正廷 (Theo Zhu) \"Empty Space\"",
+        "trackId": "2cz0MFWl0O14pCx79k0Ref"
+      },
+      "elementId": "item1843",
+      "href": "https://everynoise.com/engenremap-chineseidolpop.html"
+    },
+    {
+      "genreName": "chinese hip hop",
+      "positioning": {
+        "top": 6967,
+        "left": 1007
+      },
+      "style": {
+        "color": "#ab880c",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/2946346f85f5f860beab5c0e8cf8651f57cf1829",
+        "title": "e.g. 李佳隆 \"Room\"",
+        "trackId": "2y2pYNWONj7dodKJLsEI8U"
+      },
+      "elementId": "item1904",
+      "href": "https://everynoise.com/engenremap-chinesehiphop.html"
+    }
   ]
 }

@@ -15,9 +15,44 @@
   },
   "elementId": "item105",
   "href": "https://everynoise.com/artistprofile.html?id=253gZRy5Pp54iepfzYTPfE",
-  "id": "253gZRy5Pp54iepfzYTPfE",
+  "spotifyId": "253gZRy5Pp54iepfzYTPfE",
+  "itunesId": null,
   "genres": [
-    "rockgaucho",
-    "brazilianpunkrock"
+    {
+      "genreName": "rock gaucho",
+      "positioning": {
+        "top": 8662,
+        "left": 561
+      },
+      "style": {
+        "color": "#b37a12",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c3dc619854c7be89f17cd015e7dd18e0df9352f1",
+        "title": "e.g. Acústicos & Valvulados \"Fim de Tarde Com Você\"",
+        "trackId": "64n3vgI6JuqMv7F2H7kYdX"
+      },
+      "elementId": "item1120",
+      "href": "https://everynoise.com/engenremap-rockgaucho.html"
+    },
+    {
+      "genreName": "brazilian punk rock",
+      "positioning": {
+        "top": 7903,
+        "left": 321
+      },
+      "style": {
+        "color": "#e45519",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/d2e7eb077e5066a71730b81908a87061b6dad2d8",
+        "title": "e.g. Blind Pigs \"Conformismo e Resistência\"",
+        "trackId": "5b0PT5CNOUiBJIBWDQXBtV"
+      },
+      "elementId": "item2660",
+      "href": "https://everynoise.com/engenremap-brazilianpunkrock.html"
+    }
   ]
 }

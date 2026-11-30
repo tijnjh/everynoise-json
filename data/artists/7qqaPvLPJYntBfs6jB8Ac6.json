@@ -15,9 +15,44 @@
   },
   "elementId": "item51",
   "href": "https://everynoise.com/artistprofile.html?id=7qqaPvLPJYntBfs6jB8Ac6",
-  "id": "7qqaPvLPJYntBfs6jB8Ac6",
+  "spotifyId": "7qqaPvLPJYntBfs6jB8Ac6",
+  "itunesId": null,
   "genres": [
-    "hawaiian",
-    "vintagehawaiian"
+    {
+      "genreName": "hawaiian",
+      "positioning": {
+        "top": 16189,
+        "left": 561
+      },
+      "style": {
+        "color": "#5d9d12",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/56538f52f2000d7a17c3ac7f4f9a61c90719d610",
+        "title": "e.g. Hi'ikua \"Ka Pili Oha\"",
+        "trackId": "6hBLBxmYJgqp5NkW05pFO1"
+      },
+      "elementId": "item2224",
+      "href": "https://everynoise.com/engenremap-hawaiian.html"
+    },
+    {
+      "genreName": "vintage hawaiian",
+      "positioning": {
+        "top": 19562,
+        "left": 889
+      },
+      "style": {
+        "color": "#3b9467",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0e1c0b923e4953a69de57d3f150ee1e9705f779c",
+        "title": "e.g. Hawaii Calls \"Hawaiian Wedding Song (Ke Kali Nei Au)\"",
+        "trackId": "3Uzyf4ONVkG8RcZsWZoOLl"
+      },
+      "elementId": "item5808",
+      "href": "https://everynoise.com/engenremap-vintagehawaiian.html"
+    }
   ]
 }

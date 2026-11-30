@@ -15,9 +15,44 @@
   },
   "elementId": "item36",
   "href": "https://everynoise.com/artistprofile.html?id=7sAmHLY4Fs2rweYwdcQtft",
-  "id": "7sAmHLY4Fs2rweYwdcQtft",
+  "spotifyId": "7sAmHLY4Fs2rweYwdcQtft",
+  "itunesId": null,
   "genres": [
-    "turkishrock",
-    "turkceslowsarkilar"
+    {
+      "genreName": "turkish rock",
+      "positioning": {
+        "top": 10932,
+        "left": 554
+      },
+      "style": {
+        "color": "#90891d",
+        "fontSize": "109%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/3fd76c35dd584858b3506d00b2b6106340411d10",
+        "title": "e.g. Gece \"Ben Öldüm\"",
+        "trackId": "3de9GVjuFpwVM6uC5YLQS2"
+      },
+      "elementId": "item200",
+      "href": "https://everynoise.com/engenremap-turkishrock.html"
+    },
+    {
+      "genreName": "turkce slow sarkilar",
+      "positioning": {
+        "top": 11292,
+        "left": 677
+      },
+      "style": {
+        "color": "#779806",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/63e1b700442046def43915730998af6bb1627b0d",
+        "title": "e.g. Furkan Olgaç \"Benim İklimim İncitmez Seni\"",
+        "trackId": "3meXJ4EucHos4ay2kMDzQz"
+      },
+      "elementId": "item903",
+      "href": "https://everynoise.com/engenremap-turkceslowsarkilar.html"
+    }
   ]
 }

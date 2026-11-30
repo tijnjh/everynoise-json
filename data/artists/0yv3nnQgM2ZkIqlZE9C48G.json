@@ -15,9 +15,44 @@
   },
   "elementId": "item74",
   "href": "https://everynoise.com/artistprofile.html?id=0yv3nnQgM2ZkIqlZE9C48G",
-  "id": "0yv3nnQgM2ZkIqlZE9C48G",
+  "spotifyId": "0yv3nnQgM2ZkIqlZE9C48G",
+  "itunesId": null,
   "genres": [
-    "frenchpunk",
-    "frenchrockabilly"
+    {
+      "genreName": "french punk",
+      "positioning": {
+        "top": 6591,
+        "left": 400
+      },
+      "style": {
+        "color": "#d95b17",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/31b1f996e4676a136ce46b3a8f129aa4bd035734",
+        "title": "e.g. Guerilla Poubelle \"Demain il pleut\"",
+        "trackId": "2h1aovvKPbIupnb8DQLPy6"
+      },
+      "elementId": "item3051",
+      "href": "https://everynoise.com/engenremap-frenchpunk.html"
+    },
+    {
+      "genreName": "french rockabilly",
+      "positioning": {
+        "top": 12573,
+        "left": 694
+      },
+      "style": {
+        "color": "#a87b11",
+        "fontSize": "100%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/b128ea41b1c4ecad90272476f21f61b21ea30de2",
+        "title": "e.g. Howlin' Jaws \"Lost Songs\"",
+        "trackId": "7nzUVkUliZUg4L34C0GM0e"
+      },
+      "elementId": "item6043",
+      "href": "https://everynoise.com/engenremap-frenchrockabilly.html"
+    }
   ]
 }

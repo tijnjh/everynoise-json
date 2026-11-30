@@ -15,9 +15,44 @@
   },
   "elementId": "item72",
   "href": "https://everynoise.com/artistprofile.html?id=24DinDXSaOyHPz3JhdL9Qb",
-  "id": "24DinDXSaOyHPz3JhdL9Qb",
+  "spotifyId": "24DinDXSaOyHPz3JhdL9Qb",
+  "itunesId": null,
   "genres": [
-    "postdisco",
-    "italodisco"
+    {
+      "genreName": "post-disco",
+      "positioning": {
+        "top": 5326,
+        "left": 1023
+      },
+      "style": {
+        "color": "#aa7619",
+        "fontSize": "103%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/f7d82f9af425649813b2eb83882539839559ba85",
+        "title": "e.g. D-Train \"You're the One for Me\"",
+        "trackId": "66i1lieIMso7ef4P7KdWcE"
+      },
+      "elementId": "item766",
+      "href": "https://everynoise.com/engenremap-postdisco.html"
+    },
+    {
+      "genreName": "italo disco",
+      "positioning": {
+        "top": 2054,
+        "left": 977
+      },
+      "style": {
+        "color": "#ba823f",
+        "fontSize": "102%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/29cb5b8e51042c8c0704fcc7b41b456410404fab",
+        "title": "e.g. Miko Mission \"How old are you\"",
+        "trackId": "6hJHHOcgca3bZJsqPtg2og"
+      },
+      "elementId": "item1141",
+      "href": "https://everynoise.com/engenremap-italodisco.html"
+    }
   ]
 }

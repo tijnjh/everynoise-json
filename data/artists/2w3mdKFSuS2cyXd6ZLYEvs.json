@@ -15,10 +15,62 @@
   },
   "elementId": "item70",
   "href": "https://everynoise.com/artistprofile.html?id=2w3mdKFSuS2cyXd6ZLYEvs",
-  "id": "2w3mdKFSuS2cyXd6ZLYEvs",
+  "spotifyId": "2w3mdKFSuS2cyXd6ZLYEvs",
+  "itunesId": null,
   "genres": [
-    "jamband",
-    "jamtronica",
-    "daytonindie"
+    {
+      "genreName": "jam band",
+      "positioning": {
+        "top": 12961,
+        "left": 677
+      },
+      "style": {
+        "color": "#9c7d3a",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/200e9d6f400bb3bbd51f880d78a7705b38ffbac6",
+        "title": "e.g. moe. \"In A Big Country\"",
+        "trackId": "11WtZDdbNlLxLyMo9xozCb"
+      },
+      "elementId": "item566",
+      "href": "https://everynoise.com/engenremap-jamband.html"
+    },
+    {
+      "genreName": "jamtronica",
+      "positioning": {
+        "top": 6990,
+        "left": 663
+      },
+      "style": {
+        "color": "#b88274",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/cd0c43e33ac288f7000f0db993fa784c10db56a2",
+        "title": "e.g. The Werks \"Into the Moss\"",
+        "trackId": "7HIbBLyPDrjqH3PJcwMAyX"
+      },
+      "elementId": "item2415",
+      "href": "https://everynoise.com/engenremap-jamtronica.html"
+    },
+    {
+      "genreName": "dayton indie",
+      "positioning": {
+        "top": 10843,
+        "left": 366
+      },
+      "style": {
+        "color": "#b37329",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/04363078489f8e402e3367afdcc6952a1ae6ac25",
+        "title": "e.g. The Boxcar Suite \"Turndt Awn\"",
+        "trackId": "57DlGWg9rIXZNMpIcJMlVz"
+      },
+      "elementId": "item2814",
+      "href": "https://everynoise.com/engenremap-daytonindie.html"
+    }
   ]
 }

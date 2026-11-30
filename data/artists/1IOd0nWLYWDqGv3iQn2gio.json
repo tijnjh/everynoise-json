@@ -15,9 +15,44 @@
   },
   "elementId": "item45",
   "href": "https://everynoise.com/artistprofile.html?id=1IOd0nWLYWDqGv3iQn2gio",
-  "id": "1IOd0nWLYWDqGv3iQn2gio",
+  "spotifyId": "1IOd0nWLYWDqGv3iQn2gio",
+  "itunesId": null,
   "genres": [
-    "shoegaze",
-    "turkishalternativerock"
+    {
+      "genreName": "shoegaze",
+      "positioning": {
+        "top": 9401,
+        "left": 255
+      },
+      "style": {
+        "color": "#a97473",
+        "fontSize": "107%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/c47ffeed1dfaaf95a2a3e0ef1c750126dec83493",
+        "title": "e.g. Chapterhouse \"Pearl\"",
+        "trackId": "19QGKOXTqmk1ezHQpiUIwA"
+      },
+      "elementId": "item286",
+      "href": "https://everynoise.com/engenremap-shoegaze.html"
+    },
+    {
+      "genreName": "turkish alternative rock",
+      "positioning": {
+        "top": 8149,
+        "left": 490
+      },
+      "style": {
+        "color": "#9b8928",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/a9fb9ce35ac1875262fb4b9c8a385453533579cc",
+        "title": "e.g. Yok Öyle Kararlı Şeyler \"Özümden Çok\"",
+        "trackId": "1ow3QzXfJEyhRU9UXZBlSf"
+      },
+      "elementId": "item657",
+      "href": "https://everynoise.com/engenremap-turkishalternativerock.html"
+    }
   ]
 }

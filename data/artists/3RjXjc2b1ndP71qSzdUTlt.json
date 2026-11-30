@@ -15,9 +15,44 @@
   },
   "elementId": "item59",
   "href": "https://everynoise.com/artistprofile.html?id=3RjXjc2b1ndP71qSzdUTlt",
-  "id": "3RjXjc2b1ndP71qSzdUTlt",
+  "spotifyId": "3RjXjc2b1ndP71qSzdUTlt",
+  "itunesId": null,
   "genres": [
-    "cumbia",
-    "cumbiacolombianaregia"
+    {
+      "genreName": "cumbia",
+      "positioning": {
+        "top": 11440,
+        "left": 1141
+      },
+      "style": {
+        "color": "#a18c10",
+        "fontSize": "104%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/ea4a02dd4edf39ca3e65af84a7bc4c630f367842",
+        "title": "e.g. Gabriel Romero \"La Subienda\"",
+        "trackId": "17drX2eiXycTkC7Fjj44wf"
+      },
+      "elementId": "item675",
+      "href": "https://everynoise.com/engenremap-cumbia.html"
+    },
+    {
+      "genreName": "cumbia colombiana regia",
+      "positioning": {
+        "top": 9319,
+        "left": 1126
+      },
+      "style": {
+        "color": "#9f9109",
+        "fontSize": "101%"
+      },
+      "preview": {
+        "url": "https://p.scdn.co/mp3-preview/0699a5bb962db56935ce1c0dd8fb7cb81868c4b0",
+        "title": "e.g. Javier López y Sus Reyes Vallenatos \"Quizá\"",
+        "trackId": "1XKIjovcLucTWxMJKQYPIq"
+      },
+      "elementId": "item2114",
+      "href": "https://everynoise.com/engenremap-cumbiacolombianaregia.html"
+    }
   ]
 }
