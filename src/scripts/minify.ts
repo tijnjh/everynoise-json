@@ -1,50 +1,69 @@
-import {
-  cp,
-  readFile,
-  readdir,
-  rm,
-  writeFile,
-} from "node:fs/promises";
+// Mirrors data/ into data-min/ with every json file minified. Only writes files that changed and
+// removes ones whose source is gone, so it's cheap to run after small changes (the hourly job does).
+//
+// data/artist-mappings is left out: noisedex reads it from data/ on main, since it changes hourly.
+
+import { mkdir, readFile, readdir, rm, writeFile } from "node:fs/promises";
 import path from "node:path";
-import { cwd } from "node:process";
+import { fileURLToPath } from "node:url";
 
-const dataDir = path.join(cwd(), "data");
-const minifiedDataDir = path.join(cwd(), "data-min");
+const root = fileURLToPath(new URL("../../", import.meta.url));
+const dataDir = path.join(root, "data");
+const minifiedDataDir = path.join(root, "data-min");
+const skipped = new Set([path.join(dataDir, "artist-mappings")]);
+const concurrency = 64;
 
-await rm(minifiedDataDir, { force: true, recursive: true });
-// the artist mapping progress is only for resuming lookups, the built mappings next to it are what gets served
-const artistMappingProgressDir = path.join(dataDir, "artist-mappings", "progress");
-await cp(dataDir, minifiedDataDir, {
-  recursive: true,
-  filter: (source) => path.resolve(source) !== artistMappingProgressDir,
-});
+let written = 0;
+let unchanged = 0;
+let removed = 0;
 
-async function minifyJsonFiles(directory: string): Promise<number> {
-  const entries = await readdir(directory, { withFileTypes: true });
-  let minifiedCount = 0;
-
-  for (const entry of entries) {
-    const entryPath = path.join(directory, entry.name);
-
-    if (entry.isDirectory()) {
-      minifiedCount += await minifyJsonFiles(entryPath);
-      continue;
-    }
-
-    if (!entry.isFile() || !entry.name.endsWith(".json")) {
-      continue;
-    }
-
-    const json = await readFile(entryPath, "utf8");
-    await writeFile(entryPath, JSON.stringify(JSON.parse(json)) + "\n");
-    minifiedCount += 1;
-  }
-
-  return minifiedCount;
+async function readdirOrEmpty(directory: string) {
+  return readdir(directory, { withFileTypes: true }).catch((error) => {
+    if ((error as NodeJS.ErrnoException).code === "ENOENT") return [];
+    throw error;
+  });
 }
 
-const minifiedCount = await minifyJsonFiles(minifiedDataDir);
-console.log(
-  `Minified ${minifiedCount} JSON files into ${path.relative(cwd(), minifiedDataDir)}`,
-);
+async function mirror(source: string, destination: string) {
+  await mkdir(destination, { recursive: true });
+  const entries = (await readdirOrEmpty(source)).filter(
+    (entry) => !skipped.has(path.join(source, entry.name)),
+  );
+  const names = new Set(entries.map((entry) => entry.name));
 
+  // whatever is in data-min but no longer in data
+  for (const existing of await readdirOrEmpty(destination)) {
+    if (names.has(existing.name)) continue;
+    await rm(path.join(destination, existing.name), { recursive: true, force: true });
+    removed++;
+  }
+
+  const files = entries.filter((entry) => entry.isFile());
+  for (let i = 0; i < files.length; i += concurrency) {
+    await Promise.all(
+      files.slice(i, i + concurrency).map(async ({ name }) => {
+        const contents = await readFile(path.join(source, name));
+        const output = name.endsWith(".json")
+          ? Buffer.from(JSON.stringify(JSON.parse(contents.toString("utf8"))) + "\n")
+          : contents;
+        const target = path.join(destination, name);
+        const current = await readFile(target).catch(() => undefined);
+        if (current?.equals(output)) {
+          unchanged++;
+          return;
+        }
+        await writeFile(target, output);
+        written++;
+      }),
+    );
+  }
+
+  for (const entry of entries) {
+    if (entry.isDirectory()) await mirror(path.join(source, entry.name), path.join(destination, entry.name));
+  }
+}
+
+await mirror(dataDir, minifiedDataDir);
+console.log(
+  `data-min: wrote ${written} files, ${unchanged} already up to date, removed ${removed} stale entries`,
+);

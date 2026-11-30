@@ -56,16 +56,22 @@ await mkdir(artistsDir, { recursive: true });
 let written = 0;
 let unchanged = 0;
 
-for (const [id, { artist, genres }] of artists) {
-  const file = path.join(artistsDir, `${id}.json`);
-  const contents = JSON.stringify({ ...artist, genres }, null, 2);
-  if ((await readFile(file, "utf8").catch(() => undefined)) === contents) {
-    unchanged++;
-    continue;
-  }
-  await writeFile(`${file}.tmp`, contents);
-  await rename(`${file}.tmp`, file);
-  if (++written % 10_000 === 0) console.log(`${written} artist files written...`);
+const entries = [...artists];
+const concurrency = 64;
+for (let i = 0; i < entries.length; i += concurrency) {
+  await Promise.all(
+    entries.slice(i, i + concurrency).map(async ([id, { artist, genres }]) => {
+      const file = path.join(artistsDir, `${id}.json`);
+      const contents = JSON.stringify({ ...artist, genres }, null, 2);
+      if ((await readFile(file, "utf8").catch(() => undefined)) === contents) {
+        unchanged++;
+        return;
+      }
+      await writeFile(`${file}.tmp`, contents);
+      await rename(`${file}.tmp`, file);
+      if (++written % 10_000 === 0) console.log(`${written} artist files written...`);
+    }),
+  );
 }
 
 console.log(`Wrote ${written} artist files, ${unchanged} already up to date`);
