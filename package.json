@@ -5,6 +5,8 @@
     "minify": "node src/scripts/minify.ts",
     "pregenerate:genres": "node src/scripts/genres.ts",
     "pregenerate:genre-pages": "node src/scripts/genre-pages.ts",
+    "map:genre-pages": "node src/scripts/genre-page-artist-ids.ts",
+    "build:artists": "node src/scripts/artists.ts",
     "map:artists": "node src/scripts/artist-mappings.ts"
   },
   "devDependencies": {

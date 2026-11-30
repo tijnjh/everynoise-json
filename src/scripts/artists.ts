@@ -1,49 +1,71 @@
+// Builds data/artists/<spotify id>.json from the saved genre pages. No requests.
+//
+// Each artist file is the artist as it appears on the first genre page it's on (in genres.json
+// order), including `spotifyId` and `itunesId` once `pnpm map:genre-pages` has run, plus
+// `genres`: every genre the artist is in, as the full homepage genre object from genres.json
+// (name, color, preview, ...), so it can be shown as a genre chip without another fetch.
+//
+// Rebuilt from scratch every run, so it's safe to rerun. Files are only written when they change.
+
+import { mkdir, readFile, rename, writeFile } from "node:fs/promises";
 import path from "node:path";
+import { fileURLToPath } from "node:url";
 import genres from "../../data/genres.json" with { type: "json" };
-import { genreNameToSlug } from "../utils";
-import { cwd } from "node:process";
-import { readFile, writeFile } from "node:fs/promises";
-import type genrePage from "../../data/genres/21stcenturyclassical.json";
-import { existsSync } from "node:fs";
-type GenrePage = typeof genrePage;
+import { genreNameToSlug } from "../utils.ts";
 
-// const promises = genresJson.map(async (genre) => {
+const root = fileURLToPath(new URL("../../", import.meta.url));
+const genresDir = path.join(root, "data/genres");
+const artistsDir = path.join(root, "data/artists");
+
+type HomepageGenre = (typeof genres)[number];
+interface PageArtist {
+  spotifyId?: string;
+  /** Older genre pages, before `pnpm map:genre-pages` ran on them. */
+  id?: string;
+  [key: string]: unknown;
+}
+
+const artists = new Map<string, { artist: PageArtist; genres: HomepageGenre[] }>();
+let missingPages = 0;
+
 for (const genre of genres) {
-  const genreSlug = genreNameToSlug(genre.genreName);
-  const filePath = path.join(cwd(), "data", "genres", `${genreSlug}.json`);
-
-  console.log("extracting artists from " + genreSlug);
-
-  let genrePageJson: string;
-
+  const slug = genreNameToSlug(genre.genreName);
+  let page: { artists?: PageArtist[] };
   try {
-    genrePageJson = await readFile(filePath, "utf8");
-  } catch (err: any) {
-    if (err.code === "ENOENT") {
-      console.log(`cant find genre page for ${genreSlug}, skipping`);
-      continue;
-    }
-
-    throw err;
+    page = JSON.parse(await readFile(path.join(genresDir, `${slug}.json`), "utf8"));
+  } catch (error) {
+    if ((error as NodeJS.ErrnoException).code !== "ENOENT") throw error;
+    missingPages++;
+    continue;
   }
 
-  const genrePage = JSON.parse(genrePageJson) as GenrePage;
-
-  for (const artist of genrePage.artists) {
-    const artistFilePath = path.join(
-      cwd(),
-      "data",
-      "artists",
-      `${artist.id}.json`,
-    );
-
-    const prevContent = await readFile(artistFilePath, "utf-8").catch(() => "");
-
-    const prevObj = JSON.parse(prevContent || JSON.stringify(artist));
-
-    prevObj.genres = [...(prevObj?.genres ?? []), genreSlug];
-
-    await writeFile(artistFilePath, JSON.stringify(prevObj, null, 2));
+  for (const artist of page.artists ?? []) {
+    const id = artist.spotifyId ?? artist.id;
+    if (!id || !/^[a-zA-Z0-9]{22}$/.test(id)) continue;
+    const entry = artists.get(id) ?? { artist, genres: [] };
+    if (!entry.genres.includes(genre)) entry.genres.push(genre);
+    artists.set(id, entry);
   }
 }
-// });
+
+console.log(
+  `Read ${genres.length - missingPages} genre pages (${missingPages} missing), found ${artists.size} artists`,
+);
+
+await mkdir(artistsDir, { recursive: true });
+let written = 0;
+let unchanged = 0;
+
+for (const [id, { artist, genres }] of artists) {
+  const file = path.join(artistsDir, `${id}.json`);
+  const contents = JSON.stringify({ ...artist, genres }, null, 2);
+  if ((await readFile(file, "utf8").catch(() => undefined)) === contents) {
+    unchanged++;
+    continue;
+  }
+  await writeFile(`${file}.tmp`, contents);
+  await rename(`${file}.tmp`, file);
+  if (++written % 10_000 === 0) console.log(`${written} artist files written...`);
+}
+
+console.log(`Wrote ${written} artist files, ${unchanged} already up to date`);

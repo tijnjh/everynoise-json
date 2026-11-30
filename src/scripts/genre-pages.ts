@@ -43,16 +43,18 @@ export function parseGenrePage(html: string, genreName: string) {
     .map((_, el) => ({
       artistName: trimLinkPostfix($(el).text()),
       ...readMapElement($(el)),
-      id:
+      spotifyId:
         new URL(
           $(el).find("a").attr("href") ?? "",
           everynoiseUrl,
         ).searchParams.get("id") ?? undefined,
+      // filled in by `pnpm map:genre-pages` from the artist mappings
+      itunesId: null as number | null,
     }))
     .get()
     .filter(
-      (artist): artist is typeof artist & { id: string } =>
-        !!artist.id && /^[a-zA-Z0-9]{22}$/.test(artist.id),
+      (artist): artist is typeof artist & { spotifyId: string } =>
+        !!artist.spotifyId && /^[a-zA-Z0-9]{22}$/.test(artist.spotifyId),
     );
   const links = titleEl
     .find("a[href]")

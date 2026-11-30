@@ -87,15 +87,17 @@ async function readGenres() {
   const genres: Genre[] = [];
   for (const file of files) {
     const page = JSON.parse(await readFile(path.join(genresDir, file), "utf8")) as {
-      artists?: { id?: string; artistName?: string }[];
+      // `id` on pages that `pnpm map:genre-pages` hasn't rewritten to `spotifyId` yet
+      artists?: { spotifyId?: string; id?: string; artistName?: string }[];
     };
     const seen = new Set<string>();
     const artists: Genre["artists"] = [];
     for (const artist of page.artists ?? []) {
       const name = artist.artistName?.trim();
-      if (!artist.id || !/^[a-zA-Z0-9]{22}$/.test(artist.id) || !name || seen.has(artist.id)) continue;
-      seen.add(artist.id);
-      artists.push({ id: artist.id, name });
+      const id = artist.spotifyId ?? artist.id;
+      if (!id || !/^[a-zA-Z0-9]{22}$/.test(id) || !name || seen.has(id)) continue;
+      seen.add(id);
+      artists.push({ id, name });
     }
     genres.push({ slug: file.slice(0, -".json".length), artists });
   }

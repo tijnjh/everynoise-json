@@ -1,1 +1,3 @@
 node_modules
+# minify copies these, but they go stale within the hour, data/artist-mappings is what gets read
+data-min/artist-mappings/
